@@ -1,0 +1,1 @@
+{"name":"mon-carnet-francais","private":true,"type":"module","scripts":{"test":"node --test tests/core.test.mjs","check":"node --check dist/app.js && node --check dist/core.js"}}

@@ -1,0 +1,81 @@
+# id	group	target	example	translation	correct	distractor1	distractor2	distractor3
+V0866	生活日常	boîte	Nora met les livres dans une boîte.	诺拉把书放进一个箱子里。	箱子	桌子	房间	书架
+V0857	生活日常	voisin	Mon voisin habite juste à côté de chez moi.	我的邻居就住在我家旁边。	邻居	同事	游客	店员
+V0986	生活日常	immeuble	Il y a dix appartements dans cet immeuble.	这栋楼里有十套公寓。	公寓楼	花园	街道	村庄
+V0950	生活日常	disponible	Je suis disponible demain après-midi.	我明天下午有空。	有空的	疲惫的	迟到的	担心的
+V0951	生活日常	lit	Le chat dort sur mon lit.	猫睡在我的床上。	床	地板	椅子	屋顶
+V0953	生活日常	garder le lit	Le médecin lui conseille de garder le lit.	医生建议他卧床休息。	卧床休息	整理床铺	买一张床	提早起床
+V0049	生活日常	attend	Paul attend le bus devant la gare.	保罗在车站前等公交车。	等待	驾驶	离开	修理
+V0145	生活日常	choisit	Elle choisit une robe bleue.	她选了一条蓝色连衣裙。	选择	借出	清洗	丢掉
+V0562	生活日常	oublié	J’ai oublié mes clés à la maison.	我把钥匙忘在家里了。	忘记	找到	藏起	借到
+V0068	生活日常	besoin de	J’ai besoin de ton aide.	我需要你的帮助。	需要	害怕	拒绝	忘记
+V0069	生活日常	envie de	J’ai envie de me promener.	我想去散步。	想要	不得不	刚刚	禁止
+V0682	生活日常	rendez-vous	J’ai rendez-vous avec le médecin à dix heures.	我约了医生，时间是十点。	预约会面	一场考试	一份工作	一次购物
+V0170	生活日常	conseil	Merci pour ton conseil, il m’a beaucoup aidé.	谢谢你的建议，它帮了我很大的忙。	建议	邀请	礼物	问题
+V0605	生活日常	place	Il reste une place près de la fenêtre.	窗边还剩一个位置。	位置	窗帘	地图	车票
+V0869	生活日常	semaine	Je reste à Paris pendant une semaine.	我在巴黎待一个星期。	一周	一天	一个月	一年
+V0920	生活日常	membre	Elle est membre de notre équipe.	她是我们团队的一员。	成员	负责人	对手	观众
+V0766	生活日常	souvenir	J’achète un petit souvenir de mon voyage.	我买了一件旅行纪念品。	纪念品	车票	行李箱	地图
+V0134	生活日常	chemin	Nous prenons un petit chemin dans la forêt.	我们走森林里的一条小路。	小路	桥梁	山顶	河流
+V0660	表达辨析	propose	Paul propose de préparer le dîner.	保罗提议准备晚餐。	提议	禁止	忘记	拒绝
+V0683	表达辨析	rendre	Je dois rendre ce livre à Léa.	我得把这本书还给莱娅。	归还	出售	阅读	扔掉
+V0736	表达辨析	me rends compte	Je me rends compte que j’ai oublié mon sac.	我意识到我忘了拿包。	意识到	考虑到	归还	依赖
+V0794	表达辨析	tenir compte du	Il faut tenir compte du prix avant d’acheter.	买之前要考虑价格。	考虑到	意识到	算出	支付
+V0444	表达辨析	laisse	Elle laisse son sac sur la chaise.	她把包留在椅子上。	留下	拿走	打开	寻找
+V0954	表达辨析	dispose	Je dispose les chaises en cercle.	我把椅子摆成一圈。	摆放	拥有可用的	提出	修理
+V0955	表达辨析	disposons de	Nous disposons de deux heures pour finir.	我们有两个小时可以用来完成。	有……可供使用	摆放	浪费	需要
+V0957	表达辨析	à votre disposition	Ces livres sont à votre disposition.	这些书可供你们使用。	可供你们使用	属于你们的责任	需要你们购买	等待你们归还
+V0959	表达辨析	reconnu	J’ai reconnu mon ancien professeur dans la rue.	我在街上认出了以前的老师。	认出	介绍	感谢	邀请
+V0960	表达辨析	reconnu	C’est un scientifique reconnu par ses collègues.	这是一位得到同行认可的科学家。	得到认可的	刚入职的	已经退休的	鲜为人知的
+V0962	表达辨析	apparaît	Un message apparaît sur l’écran.	屏幕上出现了一条消息。	出现	消失	结束	改变
+V0963	表达辨析	disparaît	Le soleil disparaît derrière les nuages.	太阳消失在云层后面。	消失	出现	升起	照耀
+V0211	表达辨析	découvert	J’ai découvert un petit café près de chez moi.	我发现了家附近的一家小咖啡馆。	发现	关闭	经营	忘记
+V0648	表达辨析	prévu	Nous avons prévu une sortie samedi.	我们计划了周六的一次出游。	计划	取消	错过	结束
+V0655	表达辨析	profite du	Elle profite du soleil pour se promener.	她趁着有阳光去散步。	利用	躲避	等待	抱怨
+V0696	表达辨析	réussi	Elle a réussi son examen.	她通过了考试。	通过	错过	准备	推迟
+V0909	表达辨析	mettons en œuvre	Nous mettons en œuvre un nouveau plan.	我们正在实施一个新计划。	实施	放弃	讨论	忘记
+V0912	表达辨析	améliorer	Nous voulons améliorer ce service.	我们想改善这项服务。	改善	取消	收费	选择
+V0931	表达辨析	offre	Elle offre des fleurs à sa mère.	她送花给母亲。	赠送	借入	索要	收回
+V0928	表达辨析	accorde	Le directeur nous accorde une journée de congé.	经理准许我们休一天假。	给予、准予	拒绝	取消	要求
+V0925	表达辨析	remercie	Je te remercie pour ton aide.	我感谢你的帮助。	感谢	提醒	责备	询问
+V0946	表达辨析	confie	Je confie mes clés à ma voisine.	我把钥匙交托给邻居。	托付	展示	出售	取回
+V0947	表达辨析	se confie à	Elle se confie à une amie quand elle est triste.	她难过的时候向一位朋友倾诉。	向……倾诉	与……争吵	向……借钱	与……道别
+V0945	表达辨析	me fie à	Je me fie à ton expérience.	我相信你的经验。	信任	怀疑	忘记	模仿
+V0887	出行通知	train	Nous prenons le train pour Lyon.	我们乘火车去里昂。	火车	飞机	轮船	公交车
+V0867	出行通知	ligne	Cette ligne relie Paris à Rouen.	这条线路连接巴黎和鲁昂。	线路	时刻表	车票	站台
+V0918	出行通知	trajet	Le trajet dure deux heures.	这段行程需要两个小时。	行程	假期	会议	午餐
+V0922	出行通知	passagers	Les passagers attendent sur le quai.	乘客们在站台上等候。	乘客	司机	售票员	邻居
+V0900	出行通知	voies	Des arbres sont tombés sur les voies.	一些树倒在了铁轨上。	铁轨	车顶	座位	道路标志
+V0902	出行通知	tempête	La tempête a retardé les trains.	暴风雨使火车晚点了。	暴风雨	罢工	维修	交通灯
+V0935	出行通知	panne	Une panne a arrêté le train.	一次故障使火车停了下来。	故障	假期	通知	规定
+V0937	出行通知	en panne	L’ascenseur est en panne.	电梯处于故障状态。	坏了、不能运行	正在使用	已经满员	即将到达
+V0938	出行通知	tombée en panne	Ma voiture est tombée en panne ce matin.	我的车今天早上出了故障。	出了故障	发生碰撞	刚刚启动	到达目的地
+V0939	出行通知	grève	Les trains ne circulent pas à cause de la grève.	因为罢工，火车没有运行。	罢工	暴风雨	节日	事故
+V0933	出行通知	interrompu	Les travaux ont interrompu la circulation.	施工中断了交通。	中断	改善	恢复	加快
+V0944	出行通知	circulent	Les bus circulent normalement aujourd’hui.	今天公交车正常运行。	运行	停运	维修	出售
+V0897	出行通知	perturbe	La neige perturbe la circulation.	降雪扰乱了交通。	扰乱	恢复	加速	观察
+V0901	出行通知	lors de	J’ai rencontré Paul lors de cette réunion.	我在那次会议期间遇到了保罗。	在……期间	在……之前	为了	尽管
+V0890	出行通知	sauf	Tout le monde est venu, sauf Paul.	除了保罗，大家都来了。	除……以外（排除）	除了……还（追加）	因为	尤其是
+V0888	出行通知	Outre	Outre le français, elle parle anglais.	除了法语，她还说英语。	除了……还（追加）	除……以外（排除）	由于	代替
+V0970	出行通知	aura lieu	La réunion aura lieu demain à neuf heures.	会议将于明天九点举行。	举行	取消	推迟	结束
+V0934	出行通知	suite à	Le trafic est interrompu suite à une panne.	由于一次故障，交通运行中断了。	由于	尽管	为了	直到
+V0979	分类环保	trier	Il faut trier les déchets.	垃圾需要分类。	分类	焚烧	运输	减少
+V0942	分类环保	jette	Il jette le papier à la poubelle.	他把纸扔进垃圾桶。	扔掉	捡起	分类	折叠
+V0985	分类环保	affiche	Nora affiche une annonce dans l’entrée.	诺拉在门厅张贴一张通知。	张贴	撕下	阅读	修改
+V0993	分类环保	propres	Ces bouteilles sont propres.	这些瓶子是干净的。	干净的	自己的	满的	坏的
+V0994	分类环保	secs	Les papiers doivent être secs.	这些纸必须是干燥的。	干燥的	干净的	柔软的	厚的
+V0980	分类环保	emballage	Cet emballage protège le produit.	这个包装保护着产品。	包装	价格	说明书	商店
+V0982	分类环保	recyclable	Cette bouteille est recyclable.	这个瓶子是可回收利用的。	可回收利用的	可饮用的	透明的	一次性的
+V0983	分类环保	déchets	Ne laissez pas vos déchets dans le parc.	不要把垃圾留在公园里。	垃圾	行李	宠物	鞋子
+V0991	分类环保	conteneur	Mettez ces déchets dans le conteneur gris.	把这些垃圾放进灰色的大垃圾箱里。	大型垃圾箱	纸袋	抽屉	水槽
+V0992	分类环保	Aplatissez	Aplatissez les cartons avant de les jeter.	把纸箱压扁再扔。	压平	装满	清洗	打开
+V1005	分类环保	verre	Cette bouteille est en verre.	这个瓶子是玻璃做的。	玻璃	杯子	塑料	金属
+V1006	分类环保	plastique	Ce sac est en plastique.	这个袋子是塑料做的。	塑料	纸	玻璃	布
+V1007	分类环保	métal	Cette boîte est en métal.	这个盒子是金属做的。	金属	纸板	塑料	玻璃
+V1008	分类环保	carton	Cette boîte est en carton.	这个盒子是纸板做的。	纸板	玻璃	木材	金属
+V1003	分类环保	poubelle	La poubelle de la cuisine est pleine.	厨房的垃圾桶满了。	垃圾桶	冰箱	水池	橱柜
+V0972	分类环保	eau courante	Cette maison n’a pas l’eau courante.	这所房子没有自来水。	自来水	饮用水	雨水	热水
+V0973	分类环保	eau potable	On distribue de l’eau potable aux habitants.	有人向居民分发饮用水。	饮用水	自来水	海水	废水
+V0969	分类环保	distribue	Elle distribue les documents aux étudiants.	她把文件分发给学生们。	分发	收回	阅读	打印
+V0997	分类环保	pompe	Cette pompe retire l’eau de la cave.	这台泵把地下室的水抽走。	泵	水罐	管道	水龙头
+V1010	分类环保	mode d’emploi	Lisez le mode d’emploi avant de commencer.	开始之前请阅读使用说明。	使用说明	价目表	菜单	时刻表
