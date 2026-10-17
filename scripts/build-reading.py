@@ -49,7 +49,7 @@ for line in record.split('## 学习事件总览',1)[1].split('<a id=',1)[0].spli
  if len(cells)!=5 or not re.fullmatch(r'[HSMRDW]\d{3}',cells[0]) or cells[0]=='M001':continue
  eid,date,title,status,_=cells
  section=re.search(r'^## '+eid+r'\b.*?(?=^## |\Z)',record,re.M|re.S)
- ids=list(dict.fromkeys(re.findall(r'· (V\d{4})\]',section[0] if section else '')))
+ ids=list(dict.fromkeys(re.findall(r'\b(V\d{4})\b',section[0] if section else '')))
  if eid=='H001': ids=[w['id'] for w in words if any('Leçon' in s for s in w['sources'])]
  if eid.startswith('R'):state='待学习 · 材料准备'
  elif eid.startswith('D'):state='对话学习 · 含辨义、形式与拓展'
