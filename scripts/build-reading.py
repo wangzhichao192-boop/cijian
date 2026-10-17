@@ -1,0 +1,62 @@
+"""Publish curated reading and event summaries; never raw conversations or local links."""
+import json,re
+from pathlib import Path
+root=Path(__file__).resolve().parents[1]; workspace=root.parent.parent
+p=root/'public/data.json';data=json.loads(p.read_text());words=data['words']; byid={w['id']:w for w in words}
+def clean(s):
+ s=re.sub(r'\[([^\]]+)\]\([^)]*\)',r'\1',s)
+ return s.replace('**','').replace('`','').strip()
+for block in re.split(r'(?=^### .+ · V\d+)',(workspace/'单词库.md').read_text(),flags=re.M)[1:]:
+ wid=re.match(r'### .+ · (V\d+)',block)[1];w=byid[wid]
+ w['forms']=[clean(m) for m in re.findall(r'^- (?:词形／别名|形式／搭配)：(.+)$',block,re.M)]
+ w['sources']=list(dict.fromkeys(re.findall(r'\[([^\]]+)\]\(', '\n'.join(l for l in block.splitlines() if l.startswith('- 来源：')))))
+ w['usage']=[clean(m) for m in re.findall(r'^- (?:本次义项|搭配|用法)：(.+)$',block,re.M)]
+ state=re.search(r'^- 理解：(.+)$',block,re.M)
+ w['needsPractice']=bool(state and re.search('不太好|需巩固|需要巩固',state[1]))
+ w['memory']='把这个表达放进一个与你有关的短句，连同介词一起记。' if ' ' in w['word'] else ('把动作、对象和常搭配的介词连起来，想象一个具体场景。' if 'v' in w['pos'].lower() or '动' in w['pos'] else '用一个具体画面联想词义；名词连同冠词一起记。')
+ w['examples']=[{'fr':c['example'],'zh':c['translation']} for c in data['cards'] if c['wordId']==wid]
+ if w['example'] and not w['examples']:w['examples']=[{'fr':w['example'],'zh':''}]
+articles=[]
+for file in sorted((workspace/'阅读文本').glob('*.md')):
+ raw=file.read_text(); num=file.name[:2]; title=raw.splitlines()[0].lstrip('# ')
+ sections=re.split(r'^## (.+)\n',raw,flags=re.M); sections=dict(zip(sections[1::2],sections[2::2]))
+ body=next((v for k,v in sections.items() if k.startswith('Texte')),'')
+ if num=='03':
+  body='Salut ! Tu n’es pas venu au travail ce matin. Comment vas-tu ? Tu es malade ? Je suis inquiet. Je ne t’ai pas appelé pour ne pas te déranger. Est-ce que je peux te parler maintenant ?'
+  title='Un message à un ami'
+ if not body.strip():continue
+ questions=next((v for k,v in sections.items() if k.startswith('Questions')),'')
+ translation=next((v for k,v in sections.items() if '译文' in k),'')
+ notes=[clean(l[2:]) for k,v in sections.items() if any(x in k for x in ['词汇','表达','新词']) for l in v.splitlines() if l.startswith('- ')]
+ article={'id':'r'+num,'number':num,'title':title,'level':'A2','kind':'趣味拓展' if int(num)>=6 else '我的阅读','status':'已完成阅读' if num=='01' else '已提交写作' if num=='03' else '待学习','paragraphs':[clean(x) for x in body.strip().split('\n\n') if x.strip()], 'questions':[clean(x) for x in re.findall(r'^\d\. (.+)$',questions,re.M)],'translation':[clean(x) for x in translation.strip().split('\n\n') if x.strip()], 'notes':notes}
+ article['wordCount']=len(re.findall(r"[A-Za-zÀ-ÿŒœ]+",body))
+ articles.append(article)
+# Attach real reading sentences as contextual examples, without fabricating learning.
+for w in words:
+ if len(w['examples'])>=3:continue
+ term=re.sub(r"^(?:un |une |le |la |les |l['’])",'',w['word']).strip()
+ if len(term)<3:continue
+ pattern=re.compile(r'(?<![A-Za-zÀ-ÿ])'+re.escape(term)+r'(?![A-Za-zÀ-ÿ])',re.I)
+ for a in articles:
+  for paragraph in a['paragraphs']:
+   for sentence in re.split(r'(?<=[.!?])\s+',paragraph):
+    if pattern.search(sentence) and len(w['examples'])<3 and not any(x['fr']==sentence for x in w['examples']):
+     w['examples'].append({'fr':sentence,'zh':'阅读语境 · '+a['title']})
+data['articles']=articles
+record=(workspace/'学习记录.md').read_text(); events=[]
+for line in record.split('## 学习事件总览',1)[1].split('<a id=',1)[0].splitlines():
+ cells=[x.strip() for x in line.split('|')[1:-1]]
+ if len(cells)!=5 or not re.fullmatch(r'[HSMRDW]\d{3}',cells[0]) or cells[0]=='M001':continue
+ eid,date,title,status,_=cells
+ section=re.search(r'^## '+eid+r'\b.*?(?=^## |\Z)',record,re.M|re.S)
+ ids=list(dict.fromkeys(re.findall(r'· (V\d{4})\]',section[0] if section else '')))
+ if eid=='H001': ids=[w['id'] for w in words if any('Leçon' in s for s in w['sources'])]
+ if eid.startswith('R'):state='待学习 · 材料准备'
+ elif eid.startswith('D'):state='对话学习 · 含辨义、形式与拓展'
+ elif eid=='W001':state='已提交独立写作 · 按用户约定完成相关阅读'
+ elif eid=='S001':state='已完成阅读 · 回忆题未提交'
+ else:state='已报告学过 · 历史日期未记录'
+ events.append({'id':eid,'date':date,'title':title,'status':state,'wordIds':[i for i in ids if i in byid],'pending':eid.startswith('R')})
+data['learningEvents']=events
+p.write_text(json.dumps(data,ensure_ascii=False,separators=(',',':')))
+print(f'{len(articles)} readings; {len(events)} curated learning summaries')

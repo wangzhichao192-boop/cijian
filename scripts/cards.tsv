@@ -79,3 +79,9 @@ V0973	分类环保	eau potable	On distribue de l’eau potable aux habitants.	�
 V0969	分类环保	distribue	Elle distribue les documents aux étudiants.	她把文件分发给学生们。	分发	收回	阅读	打印
 V0997	分类环保	pompe	Cette pompe retire l’eau de la cave.	这台泵把地下室的水抽走。	泵	水罐	管道	水龙头
 V1010	分类环保	mode d’emploi	Lisez le mode d’emploi avant de commencer.	开始之前请阅读使用说明。	使用说明	价目表	菜单	时刻表
+V0117-01	生活日常	carte	Nous regardons la carte pour trouver le musée.	我们看地图，寻找博物馆。	地图	账单	车票	信封
+V0117-02	生活日常	carte	Au restaurant, le serveur nous apporte la carte.	在餐厅，服务员给我们拿来菜单。	菜单	地图	银行卡	身份证
+V0634-01	出行通知	prends	Je prends le bus pour aller à l’université.	我乘公交车去大学。	乘坐	修理	等待	驾驶
+V0634-02	生活日常	prend	Elle prend son sac avant de sortir.	她出门前拿起自己的包。	拿起	寻找	打开	忘记
+V0578-01	表达辨析	parle à	Je parle à ma sœur au téléphone.	我在电话里跟姐姐或妹妹说话。	跟……说话	谈论……	等待……	替……写信
+V0578-02	表达辨析	parlons de	Nous parlons de nos vacances pendant le dîner.	晚餐时，我们谈论自己的假期。	谈论……	跟……说话	为……做准备	忘记……

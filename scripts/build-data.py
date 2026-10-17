@@ -1,6 +1,8 @@
 """Publish vocabulary facts only; never copy private event history or mutate source files."""
 import json, re, hashlib
 from pathlib import Path
+from datetime import datetime
+from zoneinfo import ZoneInfo
 
 root = Path(__file__).resolve().parents[1]
 source = root.parent.parent / '单词库.md'
@@ -18,13 +20,31 @@ cards = []
 for line in (root / 'scripts/cards.tsv').read_text().splitlines():
     if not line or line.startswith('#'): continue
     fields = line.split('\t')
-    assert len(fields) == 9, (len(fields), line)
-    wid, group, target, example, translation, correct, a, b, c = fields
+    assert len(fields) in (9,10), (len(fields), line)
+    key, group, target, example, translation, correct, a, b, c = fields[:9]
+    wid = key.split('-')[0]
+    cid = key if '-' in key else wid+'-01'
     assert wid in by_id, wid
     assert target.lower() in example.lower(), (wid, target)
     assert len({correct, a, b, c}) == 4, wid
-    cards.append(dict(id=wid+'-01', wordId=wid, group=group, target=target, example=example, translation=translation, answer=correct, distractors=[a,b,c]))
+    cards.append(dict(id=cid, revision=int(fields[9]) if len(fields)==10 else 1, wordId=wid, group=group, target=target, example=example, translation=translation, answer=correct, distractors=[a,b,c]))
 assert len({c['id'] for c in cards}) == len(cards)
-data = dict(version=1, snapshotDate='2026-10-16', sourceHash=hashlib.sha256(raw.encode()).hexdigest(), words=words, cards=cards)
-(root/'dist/data.json').write_text(json.dumps(data, ensure_ascii=False, separators=(',', ':')))
+archive_path = root/'public/card-history.json'
+archive = json.loads(archive_path.read_text()) if archive_path.exists() else []
+known = {(c['id'], c.get('revision', 1)): c for c in archive}
+for card in cards:
+    key = (card['id'], card['revision'])
+    if key in known:
+        old = {**known[key], 'revision': known[key].get('revision', 1)}
+        if old != card:
+            raise ValueError('Question content changed without a new revision: '+card['id'])
+    else:
+        archive.append(card)
+archive_path.write_text(json.dumps(archive, ensure_ascii=False, separators=(',', ':')))
+data = dict(version=1, snapshotDate=datetime.now(ZoneInfo('Asia/Shanghai')).date().isoformat(), sourceHash=hashlib.sha256(raw.encode()).hexdigest(), words=words, cards=cards)
+(root/'public/data.json').write_text(json.dumps(data, ensure_ascii=False, separators=(',', ':')))
 print(f'{len(words)} searchable entries; {len(cards)} checked quiz cards. Source unchanged.')
+
+import runpy
+runpy.run_path(str(root/"scripts/build-reading.py"))
+runpy.run_path(str(root/"scripts/build-glossary.py"))

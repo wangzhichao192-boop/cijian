@@ -12,11 +12,13 @@
 <body>
   <header class="site-header">
     <a class="brand" href="#review" aria-label="词间首页"><span class="brand-icon" aria-hidden="true">词</span><span>词间<small>MON CARNET FRANÇAIS</small></span></a>
-    <nav aria-label="主要导航"><button data-view="review" class="nav active" aria-current="page">复习</button><button data-view="library" class="nav">词库</button><button data-view="journal" class="nav">足迹</button></nav>
+    <nav aria-label="主要导航"><button data-view="review" class="nav active" aria-current="page">复习</button><button data-view="reading" class="nav">阅读</button><button data-view="library" class="nav">词库</button><button data-view="journal" class="nav">足迹</button></nav>
     <span class="header-note"><i></i> 每天，一点法语</span>
   </header>
   <main id="main">
     <div id="load-state" role="status">正在打开你的法语词库…</div>
+    <button id="sync-status" class="sync-status" type="button" aria-live="polite">正在连接云端…</button>
+    <a id="sync-login" class="text-btn" href="/signin-with-chatgpt?return_to=/" target="_top" hidden>登录后继续同步 →</a>
     <div id="storage-warning" class="notice" hidden>当前浏览器无法保存进度。可以继续练习；离开前请到“足迹”导出记录。</div>
     <section id="review-view" hidden aria-labelledby="review-title">
       <div class="intro"><div><p class="eyebrow">UN PETIT MOMENT DE FRANÇAIS</p><h1 id="review-title">让熟悉的词，<em>再见一面。</em></h1><p class="subtitle">读一句法语，选一个意思。慢慢来，也是在前进。</p></div><span class="date-label" id="date-label"></span></div>
@@ -30,10 +32,11 @@
         <aside class="sidebar">
           <section class="daily-panel"><p class="eyebrow">PETIT À PETIT</p><h2>今天的小进步</h2><div class="daily-number"><strong id="today-count">0</strong><span>/ 10 个词</span><span class="leaf" aria-hidden="true">❧</span></div><div class="meter"><span id="today-meter"></span></div><p id="today-message">从一个词开始，就很好。</p><div class="mini-stats"><div><strong id="today-correct">—</strong><span>今日首次答对</span></div><div><strong id="days-count">0</strong><span>有练习的日子</span></div></div></section>
           <section class="note-panel"><span class="note-number">01 / LE CARNET</span><h2>你的词库，<br>有了一个小花园。</h2><p><strong id="word-count">—</strong> 个原有词条可随时查找。<br><strong id="card-count">—</strong> 道例句题，按具体词义练习。</p><button data-go="library" class="arrow-link">去词库逛逛 <span>↗</span></button></section>
-          <p class="storage-caption">进度保存在当前浏览器。<br>换设备时，可在「足迹」导出和导入。</p>
+          <p class="storage-caption">作答与收藏随账号同步。<br>断网时先存本机，恢复网络后补传。</p>
         </aside>
       </div>
     </section>
+    <section id="reading-view" hidden><div class="intro"><div><p class="eyebrow">QUELQUES PAGES POUR SOI</p><h1>读一个故事，<em>遇见一些词。</em></h1><p class="subtitle">你的阅读文章，也有一点轻松的趣味拓展。释义藏在词里，轻点即可。</p></div></div><div id="reading-content"></div></section>
     <section id="library-view" hidden aria-labelledby="library-title">
       <div class="intro"><div><p class="eyebrow">LES MOTS À GARDER</p><h1 id="library-title">每个词，都有<em>来处。</em></h1><p class="subtitle">来自你的单词库。支持中文、法语，也不用担心重音符号。</p></div></div>
       <div class="library-controls"><label class="search-wrap"><span aria-hidden="true">⌕</span><input id="search" type="search" placeholder="搜索一个词或中文意思…" aria-label="搜索词库" autocomplete="off"></label><label class="check-label"><input type="checkbox" id="only-favorites">只看收藏</label><label class="check-label"><input type="checkbox" id="only-quizzes">有例句题</label></div>
@@ -41,14 +44,15 @@
     </section>
     <section id="journal-view" hidden aria-labelledby="journal-title">
       <div class="intro"><div><p class="eyebrow">CHAQUE PETIT PAS COMPTE</p><h1 id="journal-title">一点一点，<em>留下足迹。</em></h1><p class="subtitle">记录每一次真实作答，也给还不熟的词一点时间。</p></div></div>
-      <div id="journal-stats" class="journal-stats"></div>
-      <div class="journal-grid"><section class="panel"><h2>最近 14 天</h2><p class="muted">按北京时间统计，每天练过的不同词。</p><div id="activity" class="activity"></div></section><section class="panel backup-panel"><h2>把进步带在身边</h2><p>换手机、换浏览器前，导出一份备份。导入会合并记录，相同作答不会重复计算。</p><div class="button-row"><button id="export" class="primary">导出记录 ↓</button><button id="import" class="secondary">导入备份 ↑</button><input type="file" id="import-file" accept="application/json,.json" hidden></div><p class="fine">本版不自动跨设备同步，也不会自动改写电脑里的学习记录。</p></section></div>
+      <section class="panel learning-panel"><h2>我的学习记录</h2><p>来自学习记录的摘要。展开每次活动，查看对应词项。</p><div id="learning-timeline"></div></section><div id="journal-stats" class="journal-stats"></div>
+      <div class="journal-grid"><section class="panel"><h2>最近 14 天</h2><p class="muted">按北京时间统计，每天练过的不同词。</p><div id="activity" class="activity"></div></section><section class="panel backup-panel"><h2>把进步带在身边</h2><p>使用同一账号，手机和电脑共享作答与收藏。也可以保留一份文件备份，重复导入不会增加相同作答。</p><div class="button-row"><button id="export" class="primary">导出记录 ↓</button><button id="import" class="secondary">导入备份 ↑</button><input type="file" id="import-file" accept="application/json,.json" hidden></div><p class="fine">云端同步成功后，助手可读取新增作答，并在下一次学习维护时写入电脑学习记录。当前这组题的答题位置保留在本机。</p></section></div>
       <section class="panel recent-panel"><div class="section-heading"><h2>最近作答</h2><span class="muted">词义选择 · 有例句和选项</span></div><div id="recent-list"></div></section>
-      <details class="about"><summary>关于练习与记录</summary><p>选择题记录的是你在给定例句和选项下对具体词义的判断。答对不会被标成“已经会拼写、发音或主动使用”，也不代表这个词的所有意思都已掌握。相同词在另一次练习中可以再次作答；今日首次答对只统计每个词今天的第一次作答。</p><p>网站词库是 2026-10-16 的本地词库快照；电脑中的词库后来有修改时，需要更新网站。完整词库可以搜索，已经配好例句和选项的词才进入练习。法语朗读使用设备自带语音，支持情况随浏览器而异。</p></details>
+      <details class="about"><summary>关于练习与记录</summary><p>选择题记录的是你在给定例句和选项下对具体词义的判断。答对不会被标成“已经会拼写、发音或主动使用”，也不代表这个词的所有意思都已掌握。相同词在另一次练习中可以再次作答；今日首次答对只统计每个词今天的第一次作答。</p><p>词库快照日期见「词库」页面。助手维护电脑词库后，会同步发布网站。完整词库可以搜索，已经配好例句和选项的词才进入练习。法语朗读使用设备自带语音，支持情况随浏览器而异。</p></details>
     </section>
   </main>
   <footer><span>词间 <span class="footer-fr">· Un mot à la fois.</span></span><span>不赶进度，只让每次相遇有一点收获。</span></footer>
   <div id="toast" class="toast" role="status" hidden></div>
   <dialog id="word-dialog" aria-labelledby="detail-title"><div class="dialog-head"><span class="eyebrow">DANS MON CARNET</span><button id="close-dialog" class="icon-btn" aria-label="关闭词条">×</button></div><div id="word-detail"></div></dialog>
+<dialog id="lookup-dialog" aria-labelledby="lookup-detail"><div class="dialog-head"><span></span><button id="close-lookup" class="icon-btn" aria-label="关闭查词">×</button></div><div id="lookup-detail"></div></dialog>
 </body>
 </html>
