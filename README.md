@@ -48,6 +48,6 @@ npm run dev -- --port 8766 --hostname 127.0.0.1
 
 ## ElevenLabs 配音
 
-public/audio-index.json 将完整原文映射到保存的 MP3；短词按音频时间段播放，其余内容使用独立音频。public/audio.js 统一播放和停止，短文播放器提供正常与保留音高的 0.8 倍慢速。页面浏览不会请求 ElevenLabs API。
+public/audio-index.json 将完整原文映射到保存的 MP3；短词按音频时间段播放，其余内容使用独立音频。public/audio.js 统一播放和停止，短文播放器提供0.9 倍正常与保留音高的 0.8 倍慢速。页面浏览不会请求 ElevenLabs API。
 
 更新内容后，运行 node scripts/prepare-audio.mjs 查看字符预算，再经授权运行 python3 scripts/generate-audio.py。生成脚本从被忽略的 .env.elevenlabs.local 读取密钥，结果缓存在 work/audio-results，已生成片段会复用；请求错误时停止，避免自动重试消耗额度。密钥不进入 public 或部署包。

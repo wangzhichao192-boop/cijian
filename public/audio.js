@@ -29,13 +29,15 @@ export async function playRecording(text,onError){
 }
 export function bindReaderAudio(host){
  const audio=host.querySelector('[data-reader-audio]');if(!audio)return;
+ audio.defaultPlaybackRate=Number(host.querySelector('[data-reader-speed][aria-pressed="true"]')?.dataset.readerSpeed||0.9);
+ audio.playbackRate=audio.defaultPlaybackRate;
  audio.preservesPitch=true;
  audio.addEventListener('play',()=>{
   if(active)active.pause();sequence++;clearTimeout(stopTimer);cancelAnimationFrame(frame);
   if('speechSynthesis' in window)speechSynthesis.cancel();
  });
  host.querySelectorAll('[data-reader-speed]').forEach(button=>button.addEventListener('click',()=>{
-  audio.playbackRate=Number(button.dataset.readerSpeed);audio.preservesPitch=true;
+  audio.defaultPlaybackRate=Number(button.dataset.readerSpeed);audio.playbackRate=audio.defaultPlaybackRate;audio.preservesPitch=true;
   host.querySelectorAll('[data-reader-speed]').forEach(b=>{const selected=b===button;b.classList.toggle('selected',selected);b.setAttribute('aria-pressed',String(selected));});
  }));
 }
