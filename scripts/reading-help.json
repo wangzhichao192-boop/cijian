@@ -1,0 +1,656 @@
+{
+  "r01": [
+    {
+      "text": "Samedi matin, Lucas s’est réveillé plus tard que d’habitude. Il n’avait aucun programme précis, mais il ne voulait pas rester toute la journée dans son appartement. Après avoir pris son petit déjeuner, il a décidé de faire une promenade dans son quartier.",
+      "sentences": [
+        {
+          "fr": "Samedi matin, Lucas s’est réveillé plus tard que d’habitude.",
+          "zh": "星期六早上，Lucas 醒得比平时晚。"
+        },
+        {
+          "fr": "Il n’avait aucun programme précis, mais il ne voulait pas rester toute la journée dans son appartement.",
+          "zh": "他没有明确的安排，但也不想整天待在公寓里。"
+        },
+        {
+          "fr": "Après avoir pris son petit déjeuner, il a décidé de faire une promenade dans son quartier.",
+          "zh": "吃过早饭后，他决定到自己的街区散步。"
+        }
+      ]
+    },
+    {
+      "text": "Il faisait doux et les rues étaient déjà pleines de monde. En passant devant une boulangerie, Lucas a senti l’odeur du pain chaud. Il est entré pour acheter une baguette et deux croissants. Comme il n’était pas pressé, il a discuté quelques minutes avec la boulangère. Elle lui a conseillé d’aller au marché qui se trouvait près de la gare.",
+      "sentences": [
+        {
+          "fr": "Il faisait doux et les rues étaient déjà pleines de monde.",
+          "zh": "天气温和，街上已经有很多人。"
+        },
+        {
+          "fr": "En passant devant une boulangerie, Lucas a senti l’odeur du pain chaud.",
+          "zh": "经过面包店时，Lucas 闻到了热面包的香味。"
+        },
+        {
+          "fr": "Il est entré pour acheter une baguette et deux croissants.",
+          "zh": "他走进去，想买一根法棍和两个羊角面包。"
+        },
+        {
+          "fr": "Comme il n’était pas pressé, il a discuté quelques minutes avec la boulangère.",
+          "zh": "因为不赶时间，他和面包店女店员聊了几分钟。"
+        },
+        {
+          "fr": "Elle lui a conseillé d’aller au marché qui se trouvait près de la gare.",
+          "zh": "她建议他去火车站附近的市场。"
+        }
+      ]
+    },
+    {
+      "text": "Lucas ne connaissait pas encore ce marché. Il a donc suivi son conseil. Sur place, il a découvert des fruits de saison, des légumes frais et plusieurs produits locaux. Un commerçant lui a proposé de goûter un morceau de fromage. Au début, Lucas hésitait, car l’odeur était assez forte. Finalement, il l’a goûté et l’a trouvé délicieux.",
+      "sentences": [
+        {
+          "fr": "Lucas ne connaissait pas encore ce marché.",
+          "zh": "Lucas 还不知道这个市场。"
+        },
+        {
+          "fr": "Il a donc suivi son conseil.",
+          "zh": "于是他听从了她的建议。"
+        },
+        {
+          "fr": "Sur place, il a découvert des fruits de saison, des légumes frais et plusieurs produits locaux.",
+          "zh": "到了那里，他发现了应季水果、新鲜蔬菜和多种当地产品。"
+        },
+        {
+          "fr": "Un commerçant lui a proposé de goûter un morceau de fromage.",
+          "zh": "一位商贩邀请他尝一块奶酪。"
+        },
+        {
+          "fr": "Au début, Lucas hésitait, car l’odeur était assez forte.",
+          "zh": "Lucas 起初有些犹豫，因为奶酪的气味相当浓烈。"
+        },
+        {
+          "fr": "Finalement, il l’a goûté et l’a trouvé délicieux.",
+          "zh": "最后他还是尝了尝，觉得非常美味。"
+        }
+      ]
+    },
+    {
+      "text": "À midi, il avait déjà beaucoup marché. Il s’est assis à la terrasse d’un petit restaurant et a choisi la formule du jour. Le repas était simple mais très agréable. À la table voisine, deux touristes cherchaient leur chemin sur une carte. Lucas leur a expliqué comment aller au musée situé au centre-ville.",
+      "sentences": [
+        {
+          "fr": "À midi, il avait déjà beaucoup marché.",
+          "zh": "到中午时，他已经走了很久。"
+        },
+        {
+          "fr": "Il s’est assis à la terrasse d’un petit restaurant et a choisi la formule du jour.",
+          "zh": "他在一家小餐馆的露天座位坐下，选了当天的套餐。"
+        },
+        {
+          "fr": "Le repas était simple mais très agréable.",
+          "zh": "饭菜简单，却很令人愉快。"
+        },
+        {
+          "fr": "À la table voisine, deux touristes cherchaient leur chemin sur une carte.",
+          "zh": "邻桌的两名游客正对着地图找路。"
+        },
+        {
+          "fr": "Lucas leur a expliqué comment aller au musée situé au centre-ville.",
+          "zh": "Lucas 告诉了他们怎样去位于市中心的博物馆。"
+        }
+      ]
+    },
+    {
+      "text": "En rentrant chez lui, il s’est rendu compte qu’une journée sans programme pouvait être pleine de surprises. Il n’avait rien organisé, mais il avait découvert un nouveau marché, goûté un fromage inconnu et aidé deux personnes. Depuis ce jour-là, il essaie de laisser parfois un peu de place à l’imprévu.",
+      "sentences": [
+        {
+          "fr": "En rentrant chez lui, il s’est rendu compte qu’une journée sans programme pouvait être pleine de surprises.",
+          "zh": "回家时，他意识到，没有安排的一天也可以充满惊喜。"
+        },
+        {
+          "fr": "Il n’avait rien organisé, mais il avait découvert un nouveau marché, goûté un fromage inconnu et aidé deux personnes.",
+          "zh": "他什么都没有计划，却发现了一个新市场，尝了一种陌生的奶酪，还帮助了两个人。"
+        },
+        {
+          "fr": "Depuis ce jour-là, il essaie de laisser parfois un peu de place à l’imprévu.",
+          "zh": "从那天起，他有时会试着给意料之外的事情留一点空间。"
+        }
+      ]
+    }
+  ],
+  "r02": [
+    {
+      "text": "Vendredi soir, Emma reçoit un message de son ami Sami : « Tu es libre dimanche ? On pourrait passer la journée au bord du lac. » Elle trouve l’idée agréable, mais elle regarde d’abord la météo. Il va faire frais le matin, puis le soleil va revenir.",
+      "sentences": [
+        {
+          "fr": "Vendredi soir, Emma reçoit un message de son ami Sami : « Tu es libre dimanche ?",
+          "zh": "星期五晚上，Emma 收到朋友 Sami 的消息：“你星期天有空吗？"
+        },
+        {
+          "fr": "On pourrait passer la journée au bord du lac. »",
+          "zh": "我们可以去湖边待一天。”"
+        },
+        {
+          "fr": "Elle trouve l’idée agréable, mais elle regarde d’abord la météo.",
+          "zh": "她觉得这个主意不错，但先看了天气预报。"
+        },
+        {
+          "fr": "Il va faire frais le matin, puis le soleil va revenir.",
+          "zh": "早晨会有点凉，之后太阳会重新出来。"
+        }
+      ]
+    },
+    {
+      "text": "Ils discutent de leur départ. Sami veut partir à huit heures, mais Emma préfère prendre le train suivant. « D’habitude, je me réveille tôt, mais dimanche, j’aimerais dormir un peu plus longtemps », explique-t-elle. Ils choisissent donc un train à neuf heures. Avant d’acheter les billets, ils tiennent compte du prix : avec leur carte de réduction, le voyage coûte moins cher.",
+      "sentences": [
+        {
+          "fr": "Ils discutent de leur départ.",
+          "zh": "他们讨论出发的安排。"
+        },
+        {
+          "fr": "Sami veut partir à huit heures, mais Emma préfère prendre le train suivant.",
+          "zh": "Sami 想八点出发，Emma 却更愿意坐下一班火车。"
+        },
+        {
+          "fr": "« D’habitude, je me réveille tôt, mais dimanche, j’aimerais dormir un peu plus longtemps », explique-t-elle.",
+          "zh": "“平时我醒得早，但星期天想多睡一会儿。”她解释说。"
+        },
+        {
+          "fr": "Ils choisissent donc un train à neuf heures.",
+          "zh": "于是他们选了九点的火车。"
+        },
+        {
+          "fr": "Avant d’acheter les billets, ils tiennent compte du prix : avec leur carte de réduction, le voyage coûte moins cher.",
+          "zh": "买票前，他们考虑了价格：有优惠卡，旅程就便宜一些。"
+        }
+      ]
+    },
+    {
+      "text": "Dimanche matin, Emma prépare son sac. Elle y met une bouteille d’eau, une veste et les sandwichs qu’elle a préparés. Au moment de sortir, elle cherche ses clés. Elle les trouve enfin sous un livre, puis part sans prendre son parapluie.",
+      "sentences": [
+        {
+          "fr": "Dimanche matin, Emma prépare son sac.",
+          "zh": "星期天早晨，Emma 收拾自己的包。"
+        },
+        {
+          "fr": "Elle y met une bouteille d’eau, une veste et les sandwichs qu’elle a préparés.",
+          "zh": "她往包里放了一瓶水、一件外套和自己做的三明治。"
+        },
+        {
+          "fr": "Au moment de sortir, elle cherche ses clés.",
+          "zh": "正要出门时，她开始找钥匙。"
+        },
+        {
+          "fr": "Elle les trouve enfin sous un livre, puis part sans prendre son parapluie.",
+          "zh": "她终于在一本书下面找到了钥匙，随后没带雨伞就出门了。"
+        }
+      ]
+    },
+    {
+      "text": "À la gare, Sami l’attend devant l’entrée. Pendant le trajet, ils regardent le paysage et essaient de reconnaître les villages. Une heure plus tard, ils arrivent dans une petite ville qu’ils ne connaissent pas encore. Une dame leur conseille de suivre le chemin qui passe derrière l’église.",
+      "sentences": [
+        {
+          "fr": "À la gare, Sami l’attend devant l’entrée.",
+          "zh": "在火车站，Sami 在入口前等她。"
+        },
+        {
+          "fr": "Pendant le trajet, ils regardent le paysage et essaient de reconnaître les villages.",
+          "zh": "途中，他们看着风景，试着辨认沿途的村庄。"
+        },
+        {
+          "fr": "Une heure plus tard, ils arrivent dans une petite ville qu’ils ne connaissent pas encore.",
+          "zh": "一小时后，他们到了一座还不熟悉的小城。"
+        },
+        {
+          "fr": "Une dame leur conseille de suivre le chemin qui passe derrière l’église.",
+          "zh": "一位女士建议他们沿着教堂后面的那条路走。"
+        }
+      ]
+    },
+    {
+      "text": "Au bord du lac, ils découvrent un endroit calme pour déjeuner. Ils s’assoient sous un arbre et laissent leurs sacs à côté d’eux. Mais après quelques minutes, Emma sent une goutte sur sa main. Il commence à pleuvoir ! Ils rangent vite leurs affaires et courent jusqu’à un café.",
+      "sentences": [
+        {
+          "fr": "Au bord du lac, ils découvrent un endroit calme pour déjeuner.",
+          "zh": "在湖边，他们发现了一个适合吃午饭的安静地方。"
+        },
+        {
+          "fr": "Ils s’assoient sous un arbre et laissent leurs sacs à côté d’eux.",
+          "zh": "他们在一棵树下坐下，把包放在身旁。"
+        },
+        {
+          "fr": "Mais après quelques minutes, Emma sent une goutte sur sa main.",
+          "zh": "但几分钟后，Emma 感到一滴水落在手上。"
+        },
+        {
+          "fr": "Il commence à pleuvoir !",
+          "zh": "开始下雨了！"
+        },
+        {
+          "fr": "Ils rangent vite leurs affaires et courent jusqu’à un café.",
+          "zh": "他们赶紧收好东西，跑到一家咖啡馆。"
+        }
+      ]
+    },
+    {
+      "text": "« On n’a pas eu de chance avec la météo », dit Sami en riant. Emma commande un chocolat chaud. Par la fenêtre, elle voit la pluie tomber sur le lac. Finalement, elle trouve ce moment très agréable. Ils restent au café pour discuter et attendent la fin de la pluie avant de rentrer.",
+      "sentences": [
+        {
+          "fr": "« On n’a pas eu de chance avec la météo », dit Sami en riant.",
+          "zh": "“今天的天气对我们不太友好。”Sami 笑着说。"
+        },
+        {
+          "fr": "Emma commande un chocolat chaud.",
+          "zh": "Emma 点了一杯热巧克力。"
+        },
+        {
+          "fr": "Par la fenêtre, elle voit la pluie tomber sur le lac.",
+          "zh": "透过窗户，她看见雨落在湖面上。"
+        },
+        {
+          "fr": "Finalement, elle trouve ce moment très agréable.",
+          "zh": "最后，她觉得这一刻也很惬意。"
+        },
+        {
+          "fr": "Ils restent au café pour discuter et attendent la fin de la pluie avant de rentrer.",
+          "zh": "他们留在咖啡馆里聊天，等雨停了再回家。"
+        }
+      ]
+    }
+  ],
+  "r03": [
+    {
+      "text": "Salut ! Tu n’es pas venu au travail ce matin. Comment vas-tu ? Tu es malade ? Je suis inquiet. Je ne t’ai pas appelé pour ne pas te déranger. Est-ce que je peux te parler maintenant ?",
+      "sentences": [
+        {
+          "fr": "Salut !",
+          "zh": "嗨！"
+        },
+        {
+          "fr": "Tu n’es pas venu au travail ce matin.",
+          "zh": "你今天早上没来上班。"
+        },
+        {
+          "fr": "Comment vas-tu ?",
+          "zh": "你怎么样？"
+        },
+        {
+          "fr": "Tu es malade ?",
+          "zh": "你生病了吗？"
+        },
+        {
+          "fr": "Je suis inquiet.",
+          "zh": "我很担心。"
+        },
+        {
+          "fr": "Je ne t’ai pas appelé pour ne pas te déranger.",
+          "zh": "我没给你打电话，是为了不打扰你。"
+        },
+        {
+          "fr": "Est-ce que je peux te parler maintenant ?",
+          "zh": "现在我可以和你说话吗？"
+        }
+      ]
+    }
+  ],
+  "r04": [
+    {
+      "text": "Lina et Karim organisent une soirée cinéma à l’université vendredi. Ils disposent d’une salle de trente places. Ils choisissent un film français et invitent les étudiants de leur classe. La séance doit commencer à dix-neuf heures. Après le film, tout le monde peut rester pour discuter.",
+      "sentences": [
+        {
+          "fr": "Lina et Karim organisent une soirée cinéma à l’université vendredi.",
+          "zh": "Lina 和 Karim 要在星期五在大学里组织一场电影晚会。"
+        },
+        {
+          "fr": "Ils disposent d’une salle de trente places.",
+          "zh": "他们有一间三十座的房间可供使用。"
+        },
+        {
+          "fr": "Ils choisissent un film français et invitent les étudiants de leur classe.",
+          "zh": "他们选了一部法国电影，并邀请班上的同学参加。"
+        },
+        {
+          "fr": "La séance doit commencer à dix-neuf heures.",
+          "zh": "放映计划十九点开始。"
+        },
+        {
+          "fr": "Après le film, tout le monde peut rester pour discuter.",
+          "zh": "电影结束后，大家可以留下来聊天。"
+        }
+      ]
+    },
+    {
+      "text": "Mardi, ils regardent le début du film dans la salle. Après une minute, le projecteur tombe en panne et l’écran reste noir. Lina appelle la bibliothèque. « Nous pouvons vous prêter un projecteur jusqu’à lundi, mais il faut venir le chercher vendredi avant dix-sept heures », explique une employée.",
+      "sentences": [
+        {
+          "fr": "Mardi, ils regardent le début du film dans la salle.",
+          "zh": "星期二，他们在房间里看了电影的开头。"
+        },
+        {
+          "fr": "Après une minute, le projecteur tombe en panne et l’écran reste noir.",
+          "zh": "过了一分钟，投影仪出了故障，银幕一直是黑的。"
+        },
+        {
+          "fr": "Lina appelle la bibliothèque.",
+          "zh": "Lina 给图书馆打电话。"
+        },
+        {
+          "fr": "« Nous pouvons vous prêter un projecteur jusqu’à lundi, mais il faut venir le chercher vendredi avant dix-sept heures », explique une employée.",
+          "zh": "一位女工作人员解释说：“我们可以借给你们一台投影仪，用到星期一，但你们必须星期五十七点前来取。”"
+        }
+      ]
+    },
+    {
+      "text": "Lina a cours vendredi après-midi, mais Karim est disponible. Il propose d’emprunter le projecteur et de le rendre lundi matin. Lina lui demande d’arriver assez tôt vendredi pour préparer la salle.",
+      "sentences": [
+        {
+          "fr": "Lina a cours vendredi après-midi, mais Karim est disponible.",
+          "zh": "Lina 星期五下午有课，但 Karim 有空。"
+        },
+        {
+          "fr": "Il propose d’emprunter le projecteur et de le rendre lundi matin.",
+          "zh": "他提议去借投影仪，并在星期一早上归还。"
+        },
+        {
+          "fr": "Lina lui demande d’arriver assez tôt vendredi pour préparer la salle.",
+          "zh": "Lina 请他星期五早点到，好准备放映的房间。"
+        }
+      ]
+    },
+    {
+      "text": "Mercredi, quarante étudiants disent qu’ils veulent venir. La salle est trop petite pour tout le monde. Lina tient compte des places disponibles et propose deux séances, à dix-neuf heures et à vingt et une heures. Les étudiants doivent s’inscrire par message et choisir une séance.",
+      "sentences": [
+        {
+          "fr": "Mercredi, quarante étudiants disent qu’ils veulent venir.",
+          "zh": "星期三，四十名学生说想来。"
+        },
+        {
+          "fr": "La salle est trop petite pour tout le monde.",
+          "zh": "房间太小，坐不下所有人。"
+        },
+        {
+          "fr": "Lina tient compte des places disponibles et propose deux séances, à dix-neuf heures et à vingt et une heures.",
+          "zh": "Lina 考虑到可用座位的数量，提议安排两场放映，分别在十九点和二十一点。"
+        },
+        {
+          "fr": "Les étudiants doivent s’inscrire par message et choisir une séance.",
+          "zh": "学生们需要发消息报名，并选择其中一场。"
+        }
+      ]
+    },
+    {
+      "text": "Vendredi, Karim arrive avec le projecteur, et le film commence à l’heure. Lors de la deuxième séance, quelques places restent libres. Deux étudiants viennent sans inscription. Lina les invite à s’asseoir avec les autres. Après le film, ils restent un moment pour discuter en français.",
+      "sentences": [
+        {
+          "fr": "Vendredi, Karim arrive avec le projecteur, et le film commence à l’heure.",
+          "zh": "星期五，Karim 带着投影仪到了，电影准时开始。"
+        },
+        {
+          "fr": "Lors de la deuxième séance, quelques places restent libres.",
+          "zh": "第二场放映时，还有几个空座位。"
+        },
+        {
+          "fr": "Deux étudiants viennent sans inscription.",
+          "zh": "两名没有事先报名的学生来了。"
+        },
+        {
+          "fr": "Lina les invite à s’asseoir avec les autres.",
+          "zh": "Lina 请他们和其他人一起坐下。"
+        },
+        {
+          "fr": "Après le film, ils restent un moment pour discuter en français.",
+          "zh": "电影结束后，他们又留了一会儿，用法语聊天。"
+        }
+      ]
+    }
+  ],
+  "r05": [
+    {
+      "text": "Samedi matin, Nora veut faire de la place dans sa chambre. Elle a beaucoup de livres qu’elle ne lit plus, mais elle ne veut pas les jeter. Elle propose à son voisin Paul de préparer une boîte de livres pour les voisins de leur immeuble. Paul est disponible et vient l’aider.",
+      "sentences": [
+        {
+          "fr": "Samedi matin, Nora veut faire de la place dans sa chambre.",
+          "zh": "星期六早上，Nora 想给自己的房间腾出一些空间。"
+        },
+        {
+          "fr": "Elle a beaucoup de livres qu’elle ne lit plus, mais elle ne veut pas les jeter.",
+          "zh": "她有很多已经不再看的书，但不想把它们扔掉。"
+        },
+        {
+          "fr": "Elle propose à son voisin Paul de préparer une boîte de livres pour les voisins de leur immeuble.",
+          "zh": "她向邻居 Paul 提议，准备一箱书，供同一栋楼里的邻居们取阅。"
+        },
+        {
+          "fr": "Paul est disponible et vient l’aider.",
+          "zh": "Paul 有空，就来帮她。"
+        }
+      ]
+    },
+    {
+      "text": "Ils commencent par trier les livres sur la table. Ils choisissent des livres pour enfants et des livres de cuisine. Dans un autre livre, Nora trouve le nom de son amie Léa. Elle se rend compte que ce livre n’est pas à elle. Elle le garde pour le rendre à Léa lundi.",
+      "sentences": [
+        {
+          "fr": "Ils commencent par trier les livres sur la table.",
+          "zh": "他们先在桌子上把书分类。"
+        },
+        {
+          "fr": "Ils choisissent des livres pour enfants et des livres de cuisine.",
+          "zh": "他们选出儿童书和烹饪书。"
+        },
+        {
+          "fr": "Dans un autre livre, Nora trouve le nom de son amie Léa.",
+          "zh": "在另一本书里，Nora 发现了朋友 Léa 的名字。"
+        },
+        {
+          "fr": "Elle se rend compte que ce livre n’est pas à elle.",
+          "zh": "她意识到这本书不是自己的。"
+        },
+        {
+          "fr": "Elle le garde pour le rendre à Léa lundi.",
+          "zh": "她把书留下，准备星期一还给 Léa。"
+        }
+      ]
+    },
+    {
+      "text": "Ensuite, ils cherchent une place pour la boîte. Dans l’entrée de l’immeuble, il y a une petite table près de la porte. Ils y mettent la boîte. Nora affiche une annonce : « Ces livres sont gratuits. Vous pouvez prendre un livre ou en laisser un. »",
+      "sentences": [
+        {
+          "fr": "Ensuite, ils cherchent une place pour la boîte.",
+          "zh": "接着，他们寻找放书箱的地方。"
+        },
+        {
+          "fr": "Dans l’entrée de l’immeuble, il y a une petite table près de la porte.",
+          "zh": "门厅里靠近门的地方有一张小桌子。"
+        },
+        {
+          "fr": "Ils y mettent la boîte.",
+          "zh": "他们把书箱放在那里。"
+        },
+        {
+          "fr": "Nora affiche une annonce : « Ces livres sont gratuits.",
+          "zh": "Nora 张贴了一则告示：“这些书免费。"
+        },
+        {
+          "fr": "Vous pouvez prendre un livre ou en laisser un. »",
+          "zh": "你们可以拿走一本，也可以留下一本。”"
+        }
+      ]
+    },
+    {
+      "text": "L’après-midi, un voisin choisit un livre de cuisine. Une autre voisine laisse trois livres pour enfants. Elle demande à Nora si elle peut aussi laisser des livres en anglais. Nora lui répond : « Oui, s’ils sont propres. »",
+      "sentences": [
+        {
+          "fr": "L’après-midi, un voisin choisit un livre de cuisine.",
+          "zh": "下午，一位邻居选了一本烹饪书。"
+        },
+        {
+          "fr": "Une autre voisine laisse trois livres pour enfants.",
+          "zh": "另一位女邻居留下了三本儿童书。"
+        },
+        {
+          "fr": "Elle demande à Nora si elle peut aussi laisser des livres en anglais.",
+          "zh": "她问 Nora，是否也可以留下英文书。"
+        },
+        {
+          "fr": "Nora lui répond : « Oui, s’ils sont propres. »",
+          "zh": "Nora 回答：“可以，只要书是干净的。”"
+        }
+      ]
+    },
+    {
+      "text": "Le soir, Nora regarde la boîte avec Paul. Il reste encore plusieurs livres, mais ce ne sont plus tous les mêmes. Ils décident de laisser la boîte sur la table et de regarder chaque samedi si tout est en bon état.",
+      "sentences": [
+        {
+          "fr": "Le soir, Nora regarde la boîte avec Paul.",
+          "zh": "晚上，Nora 和 Paul 一起查看书箱。"
+        },
+        {
+          "fr": "Il reste encore plusieurs livres, mais ce ne sont plus tous les mêmes.",
+          "zh": "里面还有好几本书，但已经不全是原来的那些了。"
+        },
+        {
+          "fr": "Ils décident de laisser la boîte sur la table et de regarder chaque samedi si tout est en bon état.",
+          "zh": "他们决定把书箱留在桌上，每个星期六检查一下，看看书是否都保存完好。"
+        }
+      ]
+    }
+  ],
+  "r06": [
+    {
+      "text": "Dans un petit café, Alice trouve une boîte près de la porte. Sur la boîte, il y a une phrase : « Vous avez oublié quelque chose ? Regardez ici ! » À l’intérieur, elle voit un livre, trois clés et une petite cuillère.",
+      "sentences": [
+        {
+          "fr": "Dans un petit café, Alice trouve une boîte près de la porte.",
+          "zh": "在一家小咖啡馆里，Alice 在门边发现了一个盒子。"
+        },
+        {
+          "fr": "Sur la boîte, il y a une phrase : « Vous avez oublié quelque chose ?",
+          "zh": "盒子上写着一句话：“你们忘了什么东西吗？"
+        },
+        {
+          "fr": "Regardez ici ! »",
+          "zh": "看看这里！”"
+        },
+        {
+          "fr": "À l’intérieur, elle voit un livre, trois clés et une petite cuillère.",
+          "zh": "里面有一本书、三把钥匙和一把小勺子。"
+        }
+      ]
+    },
+    {
+      "text": "Alice demande au serveur pourquoi il garde cette cuillère. Il répond : « Une cliente l’a apportée de chez elle. Elle dit que le café est meilleur avec sa cuillère préférée ! » Alice trouve cette idée amusante.",
+      "sentences": [
+        {
+          "fr": "Alice demande au serveur pourquoi il garde cette cuillère.",
+          "zh": "Alice 问服务员为什么留着这把勺子。"
+        },
+        {
+          "fr": "Il répond : « Une cliente l’a apportée de chez elle.",
+          "zh": "他回答：“一位女顾客从家里带来了它。"
+        },
+        {
+          "fr": "Elle dit que le café est meilleur avec sa cuillère préférée ! »",
+          "zh": "她说，用自己最喜欢的勺子喝咖啡更好喝！”"
+        },
+        {
+          "fr": "Alice trouve cette idée amusante.",
+          "zh": "Alice 觉得这个想法很有趣。"
+        }
+      ]
+    },
+    {
+      "text": "Quelques minutes plus tard, une vieille dame entre. Elle cherche sa cuillère, mais elle découvre aussi son livre. « J’oublie beaucoup de choses, dit-elle, mais jamais l’heure du café ! » Tout le monde sourit. Avant de partir, Alice vérifie son sac. Son téléphone est encore sur la table.",
+      "sentences": [
+        {
+          "fr": "Quelques minutes plus tard, une vieille dame entre.",
+          "zh": "过了一会儿，一位老太太走了进来。"
+        },
+        {
+          "fr": "Elle cherche sa cuillère, mais elle découvre aussi son livre.",
+          "zh": "她在找勺子，却也发现了自己的书。"
+        },
+        {
+          "fr": "« J’oublie beaucoup de choses, dit-elle, mais jamais l’heure du café ! »",
+          "zh": "“我忘很多东西，”她说，“但从不忘喝咖啡的时间！”"
+        },
+        {
+          "fr": "Tout le monde sourit.",
+          "zh": "大家都笑了。"
+        },
+        {
+          "fr": "Avant de partir, Alice vérifie son sac.",
+          "zh": "离开前，Alice 检查自己的包。"
+        },
+        {
+          "fr": "Son téléphone est encore sur la table.",
+          "zh": "她的手机还在桌子上。"
+        }
+      ]
+    }
+  ],
+  "r07": [
+    {
+      "text": "Vendredi soir, Hugo invite deux amis à dîner. Il veut préparer une soupe et un gâteau au chocolat. Mais il lit trop vite sa liste : il achète beaucoup de chocolat et oublie les légumes.",
+      "sentences": [
+        {
+          "fr": "Vendredi soir, Hugo invite deux amis à dîner.",
+          "zh": "星期五晚上，Hugo 邀请两个朋友吃饭。"
+        },
+        {
+          "fr": "Il veut préparer une soupe et un gâteau au chocolat.",
+          "zh": "他想做汤和巧克力蛋糕。"
+        },
+        {
+          "fr": "Mais il lit trop vite sa liste : il achète beaucoup de chocolat et oublie les légumes.",
+          "zh": "但他看购物清单太快：买了很多巧克力，却忘了蔬菜。"
+        }
+      ]
+    },
+    {
+      "text": "Quand ses amis arrivent, le gâteau est prêt, mais la soupe n’existe pas. Hugo est un peu gêné. « On peut commencer par le dessert », propose Inès. Les trois amis mangent donc une petite part de gâteau avant de sortir ensemble.",
+      "sentences": [
+        {
+          "fr": "Quand ses amis arrivent, le gâteau est prêt, mais la soupe n’existe pas.",
+          "zh": "朋友们到达时，蛋糕做好了，汤却没有。"
+        },
+        {
+          "fr": "Hugo est un peu gêné.",
+          "zh": "Hugo 有点尴尬。"
+        },
+        {
+          "fr": "« On peut commencer par le dessert », propose Inès.",
+          "zh": "“我们可以先吃甜点。”Inès 提议说。"
+        },
+        {
+          "fr": "Les trois amis mangent donc une petite part de gâteau avant de sortir ensemble.",
+          "zh": "于是三个朋友先吃了一小份蛋糕，再一起出门。"
+        }
+      ]
+    },
+    {
+      "text": "Au marché du quartier, ils choisissent des carottes et des pommes de terre. De retour chez Hugo, chacun prépare quelque chose. La soupe est enfin prête à neuf heures. « C’est un dîner à l’envers, dit Hugo. Mais c’est plus amusant de cuisiner ensemble ! » Cette fois, personne n’a besoin de dessert.",
+      "sentences": [
+        {
+          "fr": "Au marché du quartier, ils choisissent des carottes et des pommes de terre.",
+          "zh": "在街区的市场里，他们选了胡萝卜和土豆。"
+        },
+        {
+          "fr": "De retour chez Hugo, chacun prépare quelque chose.",
+          "zh": "回到 Hugo 家后，每个人都准备一些东西。"
+        },
+        {
+          "fr": "La soupe est enfin prête à neuf heures.",
+          "zh": "汤终于在九点做好了。"
+        },
+        {
+          "fr": "« C’est un dîner à l’envers, dit Hugo.",
+          "zh": "“这顿晚餐的顺序反过来了。”Hugo 说。"
+        },
+        {
+          "fr": "Mais c’est plus amusant de cuisiner ensemble ! »",
+          "zh": "“不过一起做饭更有趣！”"
+        },
+        {
+          "fr": "Cette fois, personne n’a besoin de dessert.",
+          "zh": "这一次，谁都不需要甜点了。"
+        }
+      ]
+    }
+  ]
+}

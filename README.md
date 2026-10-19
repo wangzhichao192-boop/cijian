@@ -51,3 +51,15 @@ npm run dev -- --port 8766 --hostname 127.0.0.1
 public/audio-index.json 将完整原文映射到保存的 MP3；短词按音频时间段播放，其余内容使用独立音频。public/audio.js 统一播放和停止，短文播放器提供0.9 倍正常与保留音高的 0.8 倍慢速。页面浏览不会请求 ElevenLabs API。
 
 更新内容后，运行 node scripts/prepare-audio.mjs 查看字符预算，再经授权运行 python3 scripts/generate-audio.py。生成脚本从被忽略的 .env.elevenlabs.local 读取密钥，结果缓存在 work/audio-results，已生成片段会复用；请求错误时停止，避免自动重试消耗额度。密钥不进入 public 或部署包。
+# 阅读器与词条讲解（2026-10-20）
+
+阅读页使用独立浮动播放器，底栏可直接播放／暂停，展开后调速、拖动进度及前后跳转。默认正常 0.9×、慢速 0.8×，每篇播放位置与速度存在独立本机键 `cijian.reader.positions.v1`；不写学习事件。查词暂停并在关闭后恢复原播放状态；词语／例句播放与正文互斥。
+
+`scripts/reading-help.json` 保存经过核对的原文、逐句译文；`scripts/sentence-notes.json` 保存重点结构说明；`scripts/extra-translations.json` 保存轻松内容逐句译文。`scripts/lexicon-source.mjs` 是独立词典知识；`lexicon-example-refs.json` 固定选用的既有例句，避免规则调整时自动换例句并重复产生配音。当前82个详细讲解，不代表全库均已补齐。`scripts/lookup-supplement.json` 是辅助释义，不进入个人已学词库。
+
+`scripts/build-reader.mjs` 核对原句后生成 `public/reader-data.json`，包括具体位置、原形／词性／短语关联、译文及详细词条。`build-data.py` 已串接此步骤；修改文章后必须人工更新对应原句及译文，否则构建拒绝静默错位。`prepare-reading-help.mjs` 仅用于初次建源，已有文件时不会覆盖。
+
+`public/context.js` 提供词形与语境规则及固定表达匹配；生成时提前保存现有内容的结果，点击时无需付费模型。它不是通用语法解析器，新增歧义必须加入有上下文的核对和回归例；没有可靠判断时显示候选，不标成确定掌握。`public/word-help.js` 统一管理快查、完整讲解、句解与学习足迹的返回栈。
+
+配音计划现在按现有索引计算缺失量，包含所有展示的词条例句；生成器合并旧索引，只生成缺失文本。执行前检查字符总量；`--max-new-characters` 限制本轮新增字符。已有内容不因改速／布局重复配音。单句播放只在有独立配音时出现，不用整篇字数比例伪造切分时间。
+

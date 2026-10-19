@@ -8,7 +8,8 @@
   <link rel="icon" href="icon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="style.css">
   <link rel="stylesheet" href="relax.css">
-  <script type="module" src="app.js?v=20261020-record-refresh"></script>
+  <link rel="stylesheet" href="reader.css">
+  <script type="module" src="app.js?v=20261020-reader-2"></script>
 </head>
 <body>
   <header class="site-header">
@@ -39,7 +40,7 @@
     </section>
     <section id="reading-view" hidden><div class="intro"><div><p class="eyebrow">QUELQUES PAGES POUR SOI</p><h1>读一个故事，<em>遇见一些词。</em></h1><p class="subtitle">你的阅读文章，也有一点轻松的趣味拓展。释义藏在词里，轻点即可。</p></div></div><div id="reading-content"></div></section>
     <section id="library-view" hidden aria-labelledby="library-title">
-      <div class="intro"><div><p class="eyebrow">LES MOTS À GARDER</p><h1 id="library-title">每个词，都有<em>来处。</em></h1><p class="subtitle">来自你的单词库。支持中文、法语，也不用担心重音符号。</p></div></div>
+      <div class="intro"><div><p class="eyebrow">LES MOTS À GARDER</p><h1 id="library-title">每个词，都有<em>来处。</em></h1><p class="subtitle">查词义，也读懂用法。支持中文、法语和句中变形。</p></div></div>
       <div class="library-controls"><label class="search-wrap"><span aria-hidden="true">⌕</span><input id="search" type="search" placeholder="搜索一个词或中文意思…" aria-label="搜索词库" autocomplete="off"></label><label class="check-label"><input type="checkbox" id="only-favorites">只看收藏</label><label class="check-label"><input type="checkbox" id="only-quizzes">有例句题</label></div>
       <div class="list-heading"><span id="search-count"></span><span>词库快照 · <span id="snapshot-date"></span></span></div><div id="word-list" class="word-list"></div><button id="load-more" class="secondary center-btn" hidden>再看 40 个词</button>
     </section>

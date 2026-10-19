@@ -3,7 +3,6 @@ import {STORAGE_KEY,normalize,dayKey,escapeHtml as esc,shuffle,emptyState,mistak
 import {installInlineLookup} from './inline-lookup.js';
 import {initRelax} from './relax.js';
 import {createReading} from './reading.js';
-import {renderEncounters} from './encounters.js';
 import {connectSync} from './sync.js';
 let sync,reading,cardHistory=[];
 const $=s=>document.querySelector(s);
@@ -15,7 +14,7 @@ const uid=()=>crypto.randomUUID();
 const announce=(message,error=false)=>{clearTimeout(toastTimer);const el=$('#toast');el.textContent=message;el.classList.toggle('error',error);el.hidden=false;toastTimer=setTimeout(()=>el.hidden=true,4500);};
 const persist=(skipSync=false)=>{try{if(loadError)throw Error('Preserve unreadable original');const stored=localStorage.getItem(storageKey);if(stored){const previous=validateBackup(JSON.parse(stored),data.cards,data.words,cardHistory);state=mergeBackup(state,{events:previous.events,favorites:[]});const saved=JSON.parse(stored);state.favoriteOps=mergeFavoriteOps(state.favoriteOps,validateFavoriteOps(saved.favoriteOps||[],data.words));state.favorites=state.favoriteOps.filter(o=>o.saved).map(o=>o.wordId);}localStorage.setItem(storageKey,JSON.stringify(state));if(!skipSync)sync?.schedule();}catch{memoryOnly=true;$('#storage-warning').hidden=false;}};
 const favorite=id=>state.favorites.includes(id);
-function saveFavorite(id){const saved=!favorite(id);state.favoriteOps=mergeFavoriteOps(state.favoriteOps,[{wordId:id,saved,changedAt:new Date().toISOString(),operationId:uid()}]);state.favorites=state.favoriteOps.filter(o=>o.saved).map(o=>o.wordId);persist();renderStats();if(view==='library')renderLibrary();if(view==='review')renderCard();if($('#word-dialog').open)openWord(id);}
+function saveFavorite(id){const saved=!favorite(id);state.favoriteOps=mergeFavoriteOps(state.favoriteOps,[{wordId:id,saved,changedAt:new Date().toISOString(),operationId:uid()}]);state.favorites=state.favoriteOps.filter(o=>o.saved).map(o=>o.wordId);persist();renderStats();if(view==='library')renderLibrary();if(view==='review')renderCard();if($('#word-dialog').open)reading?.refreshHelp();}
 const starButton=id=>`<button class="icon-btn ${favorite(id)?'saved':''}" data-star="${id}" aria-label="${favorite(id)?'取消收藏':'收藏词条'}" aria-pressed="${favorite(id)}">${favorite(id)?'★':'☆'}</button>`;
 const audioButton=(text,label='朗读法语')=>`<button class="icon-btn" data-speak="${esc(text)}" aria-label="${label}" title="${label}"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M11 5 6 9H3v6h3l5 4zM15 8c2 2 2 6 0 8m3-11c4 4 4 10 0 14"/></svg></button>`;
 function speak(text){
@@ -37,7 +36,7 @@ function renderStats(){
   $('#word-count').textContent=data.words.length;$('#card-count').textContent=data.cards.length;
 }
 function setView(next){
-  if(!['review','reading','library','relax','journal'].includes(next))next='review';if(next!==view)stopAudio();view=next;
+  if(!['review','reading','library','relax','journal'].includes(next))next='review';if(next!==view){reading?.leave();stopAudio();}view=next;
   for(const name of ['review','reading','library','relax','journal'])$(`#${name}-view`).hidden=name!==next;
   document.querySelectorAll('[data-view]').forEach(b=>{b.classList.toggle('active',b.dataset.view===next);if(b.dataset.view===next)b.setAttribute('aria-current','page');else b.removeAttribute('aria-current');});
   if(next==='reading')reading?.render();if(next==='library')renderLibrary();if(next==='journal')renderJournal();if(next==='review')renderCard();
@@ -49,7 +48,7 @@ function startRound(mode='daily',ids=null){
   state.active={sessionId:uid(),ids:queue,index:0,answers:[],mode,topic,orders:queue.map(id=>shuffle([cardMap.get(id).answer,...cardMap.get(id).distractors])),revealed:false};
   persist();setView('review');renderStats();
 }
-function highlight(card){const i=card.example.toLowerCase().indexOf(card.target.toLowerCase());const t=s=>reading?reading.text(s):esc(s);return i<0?t(card.example):t(card.example.slice(0,i))+'<mark>'+t(card.example.slice(i,i+card.target.length))+'</mark>'+t(card.example.slice(i+card.target.length));}
+function highlight(card){return reading?reading.text(card.example,false,{target:card.target}):esc(card.example);}
 
 function renderCard(){
   const round=state.active;if(!round)return;
@@ -61,7 +60,7 @@ function renderCard(){
   const card=cardMap.get(round.ids[round.index]),word=wordMap.get(card.wordId),answer=round.answers[round.index];
   const reveal=!state.delayed||round.revealed||answer;
   $('#quiz-card').innerHTML=`<div class="card-meta"><span class="badge">${esc(card.group)}</span><span class="counter"><span class="progress-dots" aria-hidden="true">${round.ids.map((_,i)=>`<i class="${i<round.index?'done':i===round.index?'now':''}"></i>`).join('')}</span>${String(round.index+1).padStart(2,'0')} / ${String(round.ids.length).padStart(2,'0')}</span></div>
-  <div class="word-area"><div class="word-line"><h2 class="word-title ${word.word.length>20?'long':''}" lang="fr">${esc(word.word)}</h2><div class="word-actions">${audioButton(card.example,'朗读例句')}${starButton(word.id)}</div></div><p class="word-pos">${esc(word.pos)} <span aria-hidden="true">·</span> ${word.id}</p><p class="example" lang="fr">${highlight(card)}</p><p class="question">${reveal?'这个词在这句话里，是什么意思？':'先在心里想一想，这个词在句中是什么意思？'}</p></div>
+  <div class="word-area"><div class="word-line"><h2 class="word-title ${word.word.length>20?'long':''}" lang="fr">${esc(word.word)}</h2><div class="word-actions">${audioButton(card.example,'朗读例句')}${starButton(word.id)}</div></div><p class="word-pos">${esc(word.pos)} <span aria-hidden="true">·</span> ${word.id}</p><p class="example" lang="fr">${highlight(card)}</p><button class="text-btn quiz-sentence-help" data-explain-text="${esc(card.example)}">看整句 · 会显示译文 ↗</button><p class="question">${reveal?'这个词在这句话里，是什么意思？':'先在心里想一想，这个词在句中是什么意思？'}</p></div>
   ${reveal?`<div class="options">${round.orders[round.index].map((choice,i)=>`<button class="option ${answer?(choice===card.answer?'correct':choice===answer.choice?'wrong':'dim'):''}" data-choice="${i}" ${answer?'disabled':''}><span class="option-letter">${answer&&choice===card.answer?'✓':answer&&choice===answer.choice?'×':String.fromCharCode(65+i)}</span><span>${esc(choice)}</span></button>`).join('')}</div>`:'<div class="reveal-wrap"><button class="secondary" data-action="reveal">想好了，看看选项</button></div>'}
   ${answer?`<div class="feedback ${answer.correct?'':'incorrect'}" role="status"><div class="feedback-head">${answer.correct?'✓ 选对了。':answer.choice==='__unknown__'?'先记住这个意思，再遇见它。':'差一点，这句话里是：'+esc(card.answer)}</div><p>${esc(card.translation)}</p><p>本句词义：${esc(card.answer)}${card.target!==word.word?' · 句中形式：<span lang="fr">'+esc(card.target)+'</span>':''}</p><button class="primary" data-action="next"><span>${round.index+1===round.ids.length?'看看本轮结果':'下一个词'}</span><span>→</span></button></div>`:'<div style="padding:0 32px 18px;text-align:center"><button class="text-btn" data-action="unknown">还想不起来，看看意思</button></div>'}`;
 }
@@ -74,19 +73,14 @@ function answerQuestion(choice){
 }
 function renderLibrary(){
   const query=normalize($('#search').value.trim()),fav=$('#only-favorites').checked,only=$('#only-quizzes').checked,quizWords=new Set(data.cards.map(c=>c.wordId));
-  const result=data.words.filter(w=>(!fav||favorite(w.id))&&(!only||quizWords.has(w.id))&&(!query||normalize(w.word+' '+w.meaning+' '+w.id).includes(query)));
-  $('#search-count').textContent=`找到 ${result.length} 个词条${fav?' · 我的收藏':''}`;$('#snapshot-date').textContent=data.snapshotDate;
-  $('#word-list').innerHTML=result.length?result.slice(0,visibleWords).map(w=>`<article class="word-item"><button class="word-open" data-word="${w.id}" aria-label="查看 ${esc(w.word)}"><strong lang="fr">${esc(w.word)}</strong><small>${esc(w.pos)}${quizWords.has(w.id)?' · 有例句题':''}</small><p>${esc(w.meaning.length>70?w.meaning.slice(0,70)+'…':w.meaning)}</p></button>${starButton(w.id)}</article>`).join(''):'<div class="empty"><h2>还没有找到这个词</h2><p>试试中文意思、法语原形，或取消筛选。</p></div>';
+  const result=data.words.filter(w=>(!fav||favorite(w.id))&&(!only||quizWords.has(w.id))&&(!query||normalize(w.word+' '+w.meaning+' '+w.id+' '+(reading?.searchText(w)||'')).includes(query)));
+  const extras=query&&!fav&&!only?(reading?.searchExtras(query)||[]):[];
+  $('#search-count').textContent=`找到 ${result.length+extras.length} 个词条${fav?' · 我的收藏':''}`;$('#snapshot-date').textContent=data.snapshotDate;
+  $('#word-list').innerHTML=result.length?result.slice(0,visibleWords).map(w=>`<article class="word-item"><button class="word-open" data-word="${w.id}" aria-label="查看 ${esc(w.word)}"><strong lang="fr">${esc(w.word)}</strong><small>${esc(w.pos)}${quizWords.has(w.id)?' · 有例句题':''}</small><p>${esc(w.meaning.length>70?w.meaning.slice(0,70)+'…':w.meaning)}</p></button>${starButton(w.id)}</article>`).join(''):extras.length?'':'<div class="empty"><h2>还没有找到这个词</h2><p>试试中文意思、法语原形，或取消筛选。</p></div>';
+  if(extras.length)$('#word-list').insertAdjacentHTML('beforeend',extras.map(k=>`<article class="word-item"><button class="word-open" data-lexicon="${esc(k.lemma)}"><strong lang="fr">${esc(k.lemma)}</strong><small>${esc(k.pos)} · 拓展词典</small><p>${esc(k.summary)}</p></button></article>`).join(''));
   $('#load-more').hidden=result.length<=visibleWords;
 }
-function openWord(id){
- const word=wordMap.get(id);if(!word)return;const cards=data.cards.filter(c=>c.wordId===id);
- $('#word-detail').innerHTML=`<h2 id="detail-title" lang="fr">${esc(word.word)}</h2><p>${esc(word.pos)} · ${word.id}</p><p>${esc(word.meaning)}</p><div class="detail-actions">${audioButton(word.word)}${starButton(id)}</div>${cards.length?cards.map((card,i)=>{const attempts=state.events.filter(e=>e.cardId===card.id);const latest=[...attempts].sort((a,b)=>b.at.localeCompare(a.at)||b.id.localeCompare(a.id))[0];return `<section class="sense-card"><p class="eyebrow">用法 ${i+1} · ${esc(card.answer)}</p><p class="example" lang="fr">${highlight(card)}</p><p>${esc(card.translation)}</p><p class="fine">${attempts.length?'练过 '+attempts.length+' 次 · 最近'+(latest.correct?'词义选对':'需要再巩固'):'这个用法尚未练习'}</p><div class="detail-actions">${audioButton(card.example)}<button class="secondary" data-practice="${card.id}">练习这个用法 →</button></div></section>`;}).join(''):word.example?`<p class="example" lang="fr">${esc(word.example)}</p>${recordingForText(word.example)?audioButton(word.example,'朗读例句'):''}<p class="muted">例句题尚未加入。</p>`:'<p class="muted">这个词目前可查阅，例句题尚未加入。</p>'}`;
- const extra=`<details class="reader-extra" open><summary>用法与形式</summary><p>${esc(word.meaning)}</p>${[...(word.forms||[]),...(word.usage||[])].map(x=>`<p>${esc(x)}</p>`).join('')}</details><details class="reader-extra"><summary>例句 · ${(word.examples||[]).length} 条</summary>${(word.examples||[]).length?word.examples.map(x=>`<p class="example" lang="fr">${esc(x.fr)}</p><p>${esc(x.zh)}</p>${recordingForText(x.fr)?audioButton(x.fr,'朗读例句'):''}`).join(''):'<p>这条的例句还在补充中，可以先看用法说明。</p>'}</details><details class="reader-extra"><summary>记忆方法</summary><p>${esc(word.memory||'把它放进一个与你有关的短句。')}</p><p class="fine">这是记忆建议，不是词源解释或掌握程度判断。</p></details><details class="reader-extra"><summary>来源 · ${(word.sources||[]).length} 处</summary><div class="source-tags">${(word.sources||[]).map(x=>`<span>${esc(x)}</span>`).join('')||'个人单词库'}</div></details>`;
- $('#word-detail').insertAdjacentHTML('beforeend',extra);
- $('#word-detail .detail-actions').insertAdjacentHTML('afterend',renderEncounters(word,data,state.events));
- if(!$('#word-dialog').open)$('#word-dialog').showModal();
-}
+function openWord(id){reading?.openWord(id);}
 function renderJournal(){
   reading?.journal();
   $('#learning-snapshot').textContent=`词库更新于 ${data.snapshotDate} · ${data.words.length} 个词条 · ${(data.learningEvents||[]).length} 项学习记录`;
@@ -112,7 +106,7 @@ async function init(){
   $('#load-state').hidden=true;if(qaMode){const note=document.createElement('p');note.className='notice';note.textContent='界面测试模式：测试作答与个人学习进度分开保存。';$('#main').prepend(note);}$('#date-label').textContent=new Intl.DateTimeFormat('fr-FR',{timeZone:'Asia/Shanghai',day:'numeric',month:'long',year:'numeric'}).format(new Date());
   if(state.active){$('#topic').value=['all','生活日常','表达辨析','出行通知','分类环保'].includes(state.active.topic)?state.active.topic:'all';}else startRound();
   await loadRecordings();
-  reading=createReading({data,setView,getState:()=>state,openWord,announce,onLookup:()=>{if(state.active&&!state.active.answers[state.active.index]){state.active.lookupUsed=true;persist();}}});await reading.ready;
+  reading=createReading({data,setView,getState:()=>state,starButton,audioButton,announce,onLookup:()=>{if(state.active&&!state.active.answers[state.active.index]){state.active.lookupUsed=true;persist();}}});await reading.ready;
   initRelax();renderStats();setView(initialView||'review');installInlineLookup(reading);
   sync=connectSync({key:storageKey,data,history:cardHistory,enabled:!qaMode&&!loadError,getState:()=>state,apply:merged=>{state=merged;persist(true);renderStats();if(view==='journal')renderJournal();if(view==='library')renderLibrary();}});
   document.addEventListener('click',event=>{
@@ -127,6 +121,7 @@ async function init(){
     else if(b.matches('[data-source-event]')){$('#word-dialog').close();setView('journal');const row=document.getElementById('event-'+b.dataset.sourceEvent);if(row){row.open=true;row.scrollIntoView({block:'start'});row.querySelector('summary').focus();}}
     else if(b.matches('[data-source-return]'))openWord(b.dataset.sourceReturn);
     else if(b.matches('[data-word]'))openWord(b.dataset.word);
+    else if(b.matches('[data-lexicon]'))reading?.openLemma(b.dataset.lexicon);
     else if(b.matches('[data-practice]')){$('#word-dialog').close();startRound('single',[b.dataset.practice]);}
     else if(b.matches('[data-choice]'))answerQuestion(state.active.orders[state.active.index][Number(b.dataset.choice)]);
     else if(b.dataset.action==='unknown')answerQuestion('__unknown__');
@@ -148,6 +143,6 @@ async function init(){
   window.addEventListener('hashchange',()=>setView(location.hash.slice(1)));
   window.addEventListener('storage',event=>{if(event.key!==storageKey||!event.newValue)return;try{const incoming=validateBackup(JSON.parse(event.newValue),data.cards,data.words,cardHistory);state=mergeBackup(state,{events:incoming.events,favorites:[]});const other=JSON.parse(event.newValue);state.favoriteOps=mergeFavoriteOps(state.favoriteOps,validateFavoriteOps(other.favoriteOps||[],data.words));state.favorites=state.favoriteOps.filter(o=>o.saved).map(o=>o.wordId);sync?.schedule();renderStats();if(view==='journal')renderJournal();if(view==='library')renderLibrary();if(view==='review')renderCard();}catch{announce('另一个页面的记录暂时无法合并，请先导出当前进度。',true);}});
   document.addEventListener('visibilitychange',()=>{if(!document.hidden&&dayKey()!==lastDay){lastDay=dayKey();renderStats();if(view==='journal')renderJournal();}});
-  document.addEventListener('keydown',event=>{if(view!=='review'||$('#word-dialog').open||event.repeat||event.altKey||event.ctrlKey||event.metaKey||/INPUT|TEXTAREA|SELECT/.test(event.target.tagName))return;const n=Number(event.key)-1;if(n>=0&&n<4&&(!state.delayed||state.active.revealed))$('#quiz-card [data-choice="'+n+'"]')?.click();});
+  document.addEventListener('keydown',event=>{if(view!=='review'||document.querySelector('dialog[open]')||event.repeat||event.altKey||event.ctrlKey||event.metaKey||/INPUT|TEXTAREA|SELECT/.test(event.target.tagName))return;const n=Number(event.key)-1;if(n>=0&&n<4&&(!state.delayed||state.active.revealed))$('#quiz-card [data-choice="'+n+'"]')?.click();});
 }
 init();

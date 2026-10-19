@@ -1,9 +1,11 @@
 """Generate cached ElevenLabs recordings. Secrets stay in the local ignored env file."""
-import base64,concurrent.futures,json,ssl,urllib.request,urllib.error,threading
+import argparse,base64,concurrent.futures,json,ssl,urllib.request,urllib.error,threading
 from pathlib import Path
 root=Path(__file__).resolve().parents[1]
 plan=json.loads((root/'work/audio-plan.json').read_text())
-if sum(len(t['text']) for t in plan)>29000:raise SystemExit('Text budget exceeded; inspect plan first.')
+parser=argparse.ArgumentParser();parser.add_argument('--max-new-characters',type=int,default=29000);args=parser.parse_args()
+pending=[t for t in plan if not ((root/'work/audio-results'/(t['id']+'.json')).exists() and (root/'public/audio'/(t['id']+'.mp3')).exists())]
+if sum(len(t['text']) for t in pending)>args.max_new_characters:raise SystemExit('Text budget exceeded; inspect delta plan first.')
 key=next(x.split('=',1)[1].strip().strip('\"\x27') for x in (root/'.env.elevenlabs.local').read_text().splitlines() if x.startswith('ELEVENLABS_API_KEY='))
 ctx=ssl.create_default_context(cafile='/etc/ssl/cert.pem')
 folder=root/'public/audio';folder.mkdir(exist_ok=True)
@@ -36,7 +38,7 @@ def run(t):
   except:print('API error',e.code,flush=True)
  except Exception as e:stop.set();print('Generation stopped:',type(e).__name__,flush=True)
 with concurrent.futures.ThreadPoolExecutor(max_workers=3) as ex:list(ex.map(run,plan))
-manifest={};missing=[]
+manifest=json.loads((root/'public/audio-index.json').read_text()).get('recordings',{});missing=[]
 for t in plan:
  meta=cache/(t['id']+'.json')
  if not meta.exists():missing.append(t['id']);continue

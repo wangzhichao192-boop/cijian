@@ -49,3 +49,7 @@ import runpy
 runpy.run_path(str(root/"scripts/build-reading.py"))
 runpy.run_path(str(root/"scripts/build-glossary.py"))
 runpy.run_path(str(root/"scripts/build-encounters.py"))
+
+# Curated knowledge and contextual help must survive every vocabulary rebuild.
+import subprocess
+subprocess.run(["node",str(root/"scripts/build-reader.mjs")],cwd=root,check=True)

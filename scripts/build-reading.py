@@ -13,7 +13,6 @@ for block in re.split(r'(?=^### .+ · V\d+)',(workspace/'单词库.md').read_tex
  w['usage']=[clean(m) for m in re.findall(r'^- (?:本次义项|搭配|用法)：(.+)$',block,re.M)]
  state=re.search(r'^- 理解：(.+)$',block,re.M)
  w['needsPractice']=bool(state and re.search('不太好|需巩固|需要巩固',state[1]))
- w['memory']='把这个表达放进一个与你有关的短句，连同介词一起记。' if ' ' in w['word'] else ('把动作、对象和常搭配的介词连起来，想象一个具体场景。' if 'v' in w['pos'].lower() or '动' in w['pos'] else '用一个具体画面联想词义；名词连同冠词一起记。')
  w['examples']=[{'fr':c['example'],'zh':c['translation']} for c in data['cards'] if c['wordId']==wid]
  if w['example'] and not w['examples']:w['examples']=[{'fr':w['example'],'zh':''}]
 articles=[]

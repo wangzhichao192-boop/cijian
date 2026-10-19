@@ -1,0 +1,52 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import fs from 'node:fs';
+import {makeContextEngine,tokens,sentences} from '../public/context.js';
+const data=JSON.parse(fs.readFileSync(new URL('../public/data.json',import.meta.url)));
+const reader=JSON.parse(fs.readFileSync(new URL('../public/reader-data.json',import.meta.url)));
+const engine=makeContextEngine(data,reader.glossary,reader.lexicon);
+function at(fr,token,last=false){const occurrences=tokens(fr).filter(t=>t.text===token);const start=occurrences.at(last?-1:0)?.start??(last?fr.lastIndexOf(token):fr.indexOf(token));return engine.resolve(fr,token,start);}
+test('homographs resolve by the actual occurrence, not a global spelling entry',()=>{
+ const fr='Il prend une part de gâteau, puis part.';
+ assert.equal(at(fr,'part').lemma,'part');assert.equal(at(fr,'part',true).lemma,'partir');
+ assert.equal(at('Emma part demain.','part').lemma,'partir');
+ assert.equal(at('Je suis fatigué.','suis').lemma,'être');assert.equal(at('Je suis ce chemin.','suis').lemma,'suivre');
+ assert.equal(at('À midi, il avait déjà beaucoup marché.','marché').lemma,'marcher');
+ assert.equal(at('Il a regardé le marché.','marché').lemma,'marché');
+ assert.equal(at('Le marché est ouvert.','marché').lemma,'marché');
+ assert.equal(at('Lina a cours vendredi.','cours').lemma,'cours');
+ assert.equal(at('Je cours après le bus.','cours').lemma,'courir');
+ assert.equal(at('Mon lit avait un autre programme.','lit').lemma,'lit');
+ assert.equal(at('Elle lit son livre.','lit').lemma,'lire');
+ assert.equal(at('La porte est ouverte.','porte').lemma,'porte');
+ assert.equal(at('Elle porte une veste.','porte').lemma,'porter');
+ assert.equal(at('Elle le garde.','le').pos,'代词');
+ assert.equal(at('Le livre est ici.','Le').pos,'冠词');
+ assert.equal(at('Elle leur répond.','leur').pos,'代词');
+ assert.equal(at('Leur maison est ici.','Leur').pos,'限定词');
+});
+test('prepositions, elisions and fixed expressions preserve their identity',()=>{
+ assert.equal(at('Ils disposent d’une salle de trente places.','disposent').lemma,'disposer de');
+ assert.equal(at('Ils disposent d’une salle de trente places.','d’une').lemma,'disposer de');
+ assert.equal(at('Lina dispose les chaises.','dispose').lemma,'disposer');
+ assert.notEqual(at('La disposition est pratique.','disposition').lemma,'disposer');
+ assert.equal(at('Elle prend part au débat.','part').lemma,'prendre part à');
+ assert.equal(at('Elle se rend compte que le livre est là.','rend').lemma,'se rendre compte de');
+ assert.notEqual(at('Il vient de Paris.','vient').lemma,'venir de');
+ assert.equal(at('Je viens de manger.','viens').lemma,'venir de');
+ assert.equal(at('Ils vont vers l’est.','l’est').meaning,'东；东方');
+});
+test('all articles have exact, reviewed sentence translations, with no silent realignment',()=>{
+ for(const a of data.articles){assert.equal(reader.articles[a.id].length,a.paragraphs.length);
+  a.paragraphs.forEach((p,i)=>{const help=reader.articles[a.id][i];assert.equal(help.text,p);assert.deepEqual(help.sentences.map(s=>s.fr),sentences(p).map(s=>s.text));for(const s of help.sentences)assert.ok(s.zh.length>0);});
+ }
+});
+test('published annotations point to exact text and never contain fabricated personal evidence',()=>{
+ const ids=new Set(data.words.map(w=>w.id));
+ for(const [fr,rs]of Object.entries(reader.contexts)){assert.equal(rs.length,tokens(fr).length);for(const r of rs){assert.equal(fr.slice(r.start,r.end),r.token);if(r.wordId)assert.ok(ids.has(r.wordId));assert.ok(r.known,fr+' / '+r.token);assert.equal(r.correct,undefined);assert.equal(r.learned,undefined);}}
+});
+test('curated entries contain specific usages and memory explanations, outside learning history',()=>{
+ assert.equal(Object.keys(reader.lexicon).length,reader.coverage.detailedEntries);
+ const memories=new Set();for(const k of Object.values(reader.lexicon)){assert.ok(k.summary);assert.ok(k.uses.length);assert.ok(k.memory.length>15);memories.add(k.memory);for(const u of k.uses){assert.ok(u.pattern&&u.explain);}if(k.etym)assert.match(k.etym.url,/^https:\/\//);}
+ assert.ok(memories.size>70);assert.ok(reader.lexicon.disposer.etym);assert.ok(reader.lexicon.part.uses.length>1);
+});

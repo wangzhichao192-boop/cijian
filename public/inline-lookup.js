@@ -1,7 +1,7 @@
 // Add lookup to French prose, including content rendered after navigation.
 export function installInlineLookup({text}) {
- const selector='[lang="fr"], #word-detail .reader-extra p, .reader-extra p, .source-excerpt';
- const skip='button,a,input,textarea,select,summary,script,style,[data-lookup],#lookup-dialog,.eyebrow';
+ const selector='[lang="fr"]';
+ const skip='button,a,input,textarea,select,summary,script,style,[data-lookup],#lookup-dialog,.eyebrow,[data-context-ready],.lexicon-heading,.surface-form';
  function enhance(){
   observer.disconnect();
   for(const host of document.querySelectorAll(selector)){
