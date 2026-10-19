@@ -1,5 +1,5 @@
 import {escapeHtml as esc,shuffle} from './core.js';
-const notes=[
+export const notes=[
  ['joke','Mon réveil et moi, on n’est pas d’accord sur l’heure du matin.','我的闹钟和我，对早晨该几点开始意见不一。'],
  ['joke','J’ai acheté un livre sur le rangement. Maintenant, je ne le trouve plus.','我买了一本整理收纳的书。现在找不到它了。'],
  ['joke','Je fais du sport : je cours après le bus.','我有运动：追公交车。'],
@@ -19,7 +19,7 @@ const notes=[
  ['gentle','Il reste peut-être un peu de soleil au coin de la rue.','街角也许还留着一点阳光。'],
  ['gentle','Un jour calme peut être un très beau jour.','平静的一天，也可以是很好的一天。'],
 ];
-const cats=[
+export const cats=[
  ['Aujourd’hui, je suis très occupé : dormir, puis dormir encore.','今天我很忙：睡觉，然后再睡觉。'],
  ['Cette chaise est à toi ? Maintenant, elle est à moi.','这把椅子是你的？现在是我的了。'],
  ['Je ne suis pas paresseux. J’économise mon énergie.','我不是懒。我在节约能量。'],
@@ -33,7 +33,7 @@ const cats=[
  ['Le soleil a bougé. Je dois changer de place. Encore du travail !','太阳挪位置了。我得换个地方。又有活儿干了！'],
  ['Miaou. Traduction : ouvre la porte. Non, l’autre porte.','喵。翻译：开门。不，是另一扇门。']
 ];
-const shop=[
+export const shop=[
  {id:'bread',name:'une baguette',zh:'一根法棍',fr:'La boulangère garde une baguette pour son voisin. Il arrive toujours cinq minutes avant la fermeture.',story:'面包师给邻居留了一根法棍。他总是在关门前五分钟赶来。'},
  {id:'coffee',name:'un café',zh:'一杯咖啡',fr:'Cette tasse est pour toi. Le serveur a dessiné un petit cœur dans la mousse.',story:'这杯是给你的。服务员在奶泡里画了一颗小小的心。'},
  {id:'menu',name:'la carte',zh:'菜单',fr:'Sur la carte, il y a un gâteau mystérieux. Le serveur sourit : « Le mystère, c’est qu’il n’en reste plus ! »',story:'菜单上有一款神秘蛋糕。服务员笑了：“神秘之处在于——已经卖光啦！”'},

@@ -1,3 +1,4 @@
+import {loadRecordings,playRecording,stopAudio,recordingFor as recordingForText} from './audio.js';
 import {STORAGE_KEY,normalize,dayKey,escapeHtml as esc,shuffle,emptyState,mistakeIds,firstToday,makeRound,validateBackup,mergeBackup,mergeFavoriteOps,validateFavoriteOps} from './core.js';
 import {installInlineLookup} from './inline-lookup.js';
 import {initRelax} from './relax.js';
@@ -18,6 +19,15 @@ function saveFavorite(id){const saved=!favorite(id);state.favoriteOps=mergeFavor
 const starButton=id=>`<button class="icon-btn ${favorite(id)?'saved':''}" data-star="${id}" aria-label="${favorite(id)?'取消收藏':'收藏词条'}" aria-pressed="${favorite(id)}">${favorite(id)?'★':'☆'}</button>`;
 const audioButton=(text,label='朗读法语')=>`<button class="icon-btn" data-speak="${esc(text)}" aria-label="${label}" title="${label}"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M11 5 6 9H3v6h3l5 4zM15 8c2 2 2 6 0 8m3-11c4 4 4 10 0 14"/></svg></button>`;
 function speak(text){
+  if(playSaved(text))return;
+  speakDevice(text);
+}
+function playSaved(text){
+  if(!recordingForText(text))return false;
+  playRecording(text,()=>announce('配音暂时无法播放，请检查网络后重试。',true));return true;
+}
+function speakDevice(text){
+  stopAudio();
   if(!('speechSynthesis' in window)||!('SpeechSynthesisUtterance' in window)){announce('这个浏览器暂不支持朗读，可以换用 Safari 或 Chrome。',true);return;}
   speechSynthesis.cancel();const utterance=new SpeechSynthesisUtterance(text);utterance.lang='fr-FR';utterance.rate=.85;const voice=speechSynthesis.getVoices().find(v=>v.lang.startsWith('fr'));if(voice)utterance.voice=voice;utterance.onerror=e=>{if(!['interrupted','canceled'].includes(e.error))announce('设备的法语语音暂时不可用。',true);};speechSynthesis.speak(utterance);
 }
@@ -27,7 +37,7 @@ function renderStats(){
   $('#word-count').textContent=data.words.length;$('#card-count').textContent=data.cards.length;
 }
 function setView(next){
-  if(!['review','reading','library','relax','journal'].includes(next))next='review';view=next;
+  if(!['review','reading','library','relax','journal'].includes(next))next='review';if(next!==view)stopAudio();view=next;
   for(const name of ['review','reading','library','relax','journal'])$(`#${name}-view`).hidden=name!==next;
   document.querySelectorAll('[data-view]').forEach(b=>{b.classList.toggle('active',b.dataset.view===next);if(b.dataset.view===next)b.setAttribute('aria-current','page');else b.removeAttribute('aria-current');});
   if(next==='reading')reading?.render();if(next==='library')renderLibrary();if(next==='journal')renderJournal();if(next==='review')renderCard();
@@ -100,6 +110,7 @@ async function init(){
   state.favoriteOps??=[];
   $('#load-state').hidden=true;if(qaMode){const note=document.createElement('p');note.className='notice';note.textContent='界面测试模式：测试作答与个人学习进度分开保存。';$('#main').prepend(note);}$('#date-label').textContent=new Intl.DateTimeFormat('fr-FR',{timeZone:'Asia/Shanghai',day:'numeric',month:'long',year:'numeric'}).format(new Date());
   if(state.active){$('#topic').value=['all','生活日常','表达辨析','出行通知','分类环保'].includes(state.active.topic)?state.active.topic:'all';}else startRound();
+  await loadRecordings();
   reading=createReading({data,setView,getState:()=>state,openWord,announce,onLookup:()=>{if(state.active&&!state.active.answers[state.active.index]){state.active.lookupUsed=true;persist();}}});await reading.ready;
   initRelax();renderStats();setView(initialView||'review');installInlineLookup(reading);
   sync=connectSync({key:storageKey,data,history:cardHistory,enabled:!qaMode&&!loadError,getState:()=>state,apply:merged=>{state=merged;persist(true);renderStats();if(view==='journal')renderJournal();if(view==='library')renderLibrary();}});

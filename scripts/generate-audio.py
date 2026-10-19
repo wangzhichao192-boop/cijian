@@ -1,0 +1,66 @@
+"""Generate cached ElevenLabs recordings. Secrets stay in the local ignored env file."""
+import base64,concurrent.futures,json,ssl,urllib.request,urllib.error,threading
+from pathlib import Path
+root=Path(__file__).resolve().parents[1]
+plan=json.loads((root/'work/audio-plan.json').read_text())
+if sum(len(t['text']) for t in plan)>29000:raise SystemExit('Text budget exceeded; inspect plan first.')
+key=next(x.split('=',1)[1].strip().strip('\"\x27') for x in (root/'.env.elevenlabs.local').read_text().splitlines() if x.startswith('ELEVENLABS_API_KEY='))
+ctx=ssl.create_default_context(cafile='/etc/ssl/cert.pem')
+folder=root/'public/audio';folder.mkdir(exist_ok=True)
+cache=root/'work/audio-results';cache.mkdir(exist_ok=True)
+lock=threading.Lock();completed=0;stop=threading.Event()
+voices={'male':'JBFqnCBsd6RMkjVDRZzb','female':'21m00Tcm4TlvDq8ikWAM'}
+def run(t):
+ global completed
+ meta=cache/(t['id']+'.json');file=folder/(t['id']+'.mp3')
+ if meta.exists() and file.exists():return
+ if stop.is_set():return
+ body={'text':t['text'],'model_id':'eleven_multilingual_v2','voice_settings':{'stability':0.4 if t['voice']=='male' else 0.65,'similarity_boost':0.75,'style':0.15,'use_speaker_boost':True,'speed':0.92 if t['voice']=='male' else 0.90}}
+ suffix='/with-timestamps' if t['kind']=='words' else ''
+ req=urllib.request.Request('https://api.elevenlabs.io/v1/text-to-speech/'+voices[t['voice']]+suffix+'?output_format=mp3_44100_128',data=json.dumps(body).encode(),headers={'xi-api-key':key,'Content-Type':'application/json'},method='POST')
+ try:
+  with urllib.request.urlopen(req,context=ctx,timeout=120) as r:
+   raw=r.read();cost=r.headers.get('character-cost');ctype=r.headers.get('Content-Type','')
+  result={'id':t['id'],'characters':len(t['text']),'cost':cost,'kind':t['kind']}
+  if t['kind']=='words':
+   data=json.loads(raw);raw=base64.b64decode(data['audio_base64']);result['alignment']=data['alignment']
+  elif not ctype.startswith('audio/'):raise ValueError('Unexpected content type')
+  if len(raw)<1000:raise ValueError('Audio too short')
+  file.write_bytes(raw);meta.write_text(json.dumps(result))
+  with lock:
+   completed+=1
+   if completed%5==0:print('本轮已生成',completed,'段',flush=True)
+ except urllib.error.HTTPError as e:
+  stop.set()
+  try:detail=json.loads(e.read()).get('detail',{});print('API error',e.code,detail.get('status') or detail.get('code'),flush=True)
+  except:print('API error',e.code,flush=True)
+ except Exception as e:stop.set();print('Generation stopped:',type(e).__name__,flush=True)
+with concurrent.futures.ThreadPoolExecutor(max_workers=3) as ex:list(ex.map(run,plan))
+manifest={};missing=[]
+for t in plan:
+ meta=cache/(t['id']+'.json')
+ if not meta.exists():missing.append(t['id']);continue
+ r=json.loads(meta.read_text());src='audio/'+t['id']+'.mp3'
+ if t['kind']=='words':
+  a=r['alignment'];chars=''.join(a['characters'])
+  if chars!=t['text']:raise SystemExit('Word alignment mismatch; keep cache and inspect before regenerating.')
+  offset=0
+  for word in t['items']:
+   first=offset;last=offset+len(word)-1
+   start=max(0,a['character_start_times_seconds'][first]-.04)
+   end=a['character_end_times_seconds'][last]+.08
+   manifest.setdefault(word,{'src':src,'start':round(start,3),'end':round(end,3)})
+   offset+=len(word)+3
+ else:manifest[t['text']]={'src':src}
+# Split only overlapping silence padding; keep the spoken word intact.
+groups={}
+for r in manifest.values():
+ if 'start' in r:groups.setdefault(r['src'],[]).append(r)
+for segments in groups.values():
+ segments.sort(key=lambda r:r['start'])
+ for left,right in zip(segments,segments[1:]):
+  if left['end']>right['start']:
+   boundary=round((left['end']+right['start'])/2,3);left['end']=boundary;right['start']=boundary
+(root/'public/audio-index.json').write_text(json.dumps({'provider':'ElevenLabs','model':'eleven_multilingual_v2','recordings':manifest},ensure_ascii=False,separators=(',',':')))
+results=[json.loads(p.read_text()) for p in cache.glob('*.json')]
+print(json.dumps({'finished':not missing,'missing':len(missing),'playableTexts':len(manifest),'charactersGenerated':sum(x['characters'] for x in results),'reportedCost':sum(int(x['cost'] or 0) for x in results)},ensure_ascii=False),flush=True)
