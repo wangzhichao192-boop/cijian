@@ -1,5 +1,6 @@
 import {STORAGE_KEY,normalize,dayKey,escapeHtml as esc,shuffle,emptyState,mistakeIds,firstToday,makeRound,validateBackup,mergeBackup,mergeFavoriteOps,validateFavoriteOps} from './core.js';
 import {createReading} from './reading.js';
+import {renderEncounters} from './encounters.js';
 import {connectSync} from './sync.js';
 let sync,reading,cardHistory=[];
 const $=s=>document.querySelector(s);
@@ -71,6 +72,7 @@ function openWord(id){
  $('#word-detail').innerHTML=`<h2 id="detail-title" lang="fr">${esc(word.word)}</h2><p>${esc(word.pos)} · ${word.id}</p><p>${esc(word.meaning)}</p><div class="detail-actions">${audioButton(word.word)}${starButton(id)}</div>${cards.length?cards.map((card,i)=>{const attempts=state.events.filter(e=>e.cardId===card.id);const latest=[...attempts].sort((a,b)=>b.at.localeCompare(a.at)||b.id.localeCompare(a.id))[0];return `<section class="sense-card"><p class="eyebrow">用法 ${i+1} · ${esc(card.answer)}</p><p class="example" lang="fr">${highlight(card)}</p><p>${esc(card.translation)}</p><p class="fine">${attempts.length?'练过 '+attempts.length+' 次 · 最近'+(latest.correct?'词义选对':'需要再巩固'):'这个用法尚未练习'}</p><div class="detail-actions">${audioButton(card.example)}<button class="secondary" data-practice="${card.id}">练习这个用法 →</button></div></section>`;}).join(''):word.example?`<p class="example" lang="fr">${esc(word.example)}</p><p class="muted">例句题尚未加入。</p>`:'<p class="muted">这个词目前可查阅，例句题尚未加入。</p>'}`;
  const extra=`<details class="reader-extra" open><summary>用法与形式</summary><p>${esc(word.meaning)}</p>${[...(word.forms||[]),...(word.usage||[])].map(x=>`<p>${esc(x)}</p>`).join('')}</details><details class="reader-extra"><summary>例句 · ${(word.examples||[]).length} 条</summary>${(word.examples||[]).length?word.examples.map(x=>`<p class="example" lang="fr">${esc(x.fr)}</p><p>${esc(x.zh)}</p>`).join(''):'<p>这条的例句还在补充中，可以先看用法说明。</p>'}</details><details class="reader-extra"><summary>记忆方法</summary><p>${esc(word.memory||'把它放进一个与你有关的短句。')}</p><p class="fine">这是记忆建议，不是词源解释或掌握程度判断。</p></details><details class="reader-extra"><summary>来源 · ${(word.sources||[]).length} 处</summary><div class="source-tags">${(word.sources||[]).map(x=>`<span>${esc(x)}</span>`).join('')||'个人单词库'}</div></details>`;
  $('#word-detail').insertAdjacentHTML('beforeend',extra);
+ $('#word-detail .detail-actions').insertAdjacentHTML('afterend',renderEncounters(word,data,state.events));
  if(!$('#word-dialog').open)$('#word-dialog').showModal();
 }
 function renderJournal(){
@@ -96,7 +98,7 @@ async function init(){
   state.favoriteOps??=[];
   $('#load-state').hidden=true;if(qaMode){const note=document.createElement('p');note.className='notice';note.textContent='界面测试模式：测试作答与个人学习进度分开保存。';$('#main').prepend(note);}$('#date-label').textContent=new Intl.DateTimeFormat('fr-FR',{timeZone:'Asia/Shanghai',day:'numeric',month:'long',year:'numeric'}).format(new Date());
   if(state.active){$('#topic').value=['all','生活日常','表达辨析','出行通知','分类环保'].includes(state.active.topic)?state.active.topic:'all';}else startRound();
-  reading=createReading({data,getState:()=>state,openWord,announce,onLookup:()=>{if(state.active&&!state.active.answers[state.active.index]){state.active.lookupUsed=true;persist();}}});await reading.ready;
+  reading=createReading({data,setView,getState:()=>state,openWord,announce,onLookup:()=>{if(state.active&&!state.active.answers[state.active.index]){state.active.lookupUsed=true;persist();}}});await reading.ready;
   renderStats();setView(initialView||'review');
   sync=connectSync({key:storageKey,data,history:cardHistory,enabled:!qaMode&&!loadError,getState:()=>state,apply:merged=>{state=merged;persist(true);renderStats();if(view==='journal')renderJournal();if(view==='library')renderLibrary();}});
   document.addEventListener('click',event=>{
@@ -107,6 +109,9 @@ async function init(){
     else if(b.matches('[data-mode]'))startRound(b.dataset.mode);
     else if(b.matches('[data-star]'))saveFavorite(b.dataset.star);
     else if(b.matches('[data-speak]'))speak(b.dataset.speak);
+    else if(b.matches('[data-source-article]')){$('#word-dialog').close();reading.openArticle(b.dataset.sourceArticle,Number(b.dataset.sourceParagraph),b.dataset.sourceWord);}
+    else if(b.matches('[data-source-event]')){$('#word-dialog').close();setView('journal');const row=document.getElementById('event-'+b.dataset.sourceEvent);if(row){row.open=true;row.scrollIntoView({block:'start'});row.querySelector('summary').focus();}}
+    else if(b.matches('[data-source-return]'))openWord(b.dataset.sourceReturn);
     else if(b.matches('[data-word]'))openWord(b.dataset.word);
     else if(b.matches('[data-practice]')){$('#word-dialog').close();startRound('single',[b.dataset.practice]);}
     else if(b.matches('[data-choice]'))answerQuestion(state.active.orders[state.active.index][Number(b.dataset.choice)]);

@@ -48,3 +48,4 @@ print(f'{len(words)} searchable entries; {len(cards)} checked quiz cards. Source
 import runpy
 runpy.run_path(str(root/"scripts/build-reading.py"))
 runpy.run_path(str(root/"scripts/build-glossary.py"))
+runpy.run_path(str(root/"scripts/build-encounters.py"))
