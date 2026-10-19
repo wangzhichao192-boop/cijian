@@ -1,4 +1,5 @@
 import {STORAGE_KEY,normalize,dayKey,escapeHtml as esc,shuffle,emptyState,mistakeIds,firstToday,makeRound,validateBackup,mergeBackup,mergeFavoriteOps,validateFavoriteOps} from './core.js';
+import {initRelax} from './relax.js';
 import {createReading} from './reading.js';
 import {renderEncounters} from './encounters.js';
 import {connectSync} from './sync.js';
@@ -25,8 +26,8 @@ function renderStats(){
   $('#word-count').textContent=data.words.length;$('#card-count').textContent=data.cards.length;
 }
 function setView(next){
-  if(!['review','reading','library','journal'].includes(next))next='review';view=next;
-  for(const name of ['review','reading','library','journal'])$(`#${name}-view`).hidden=name!==next;
+  if(!['review','reading','library','relax','journal'].includes(next))next='review';view=next;
+  for(const name of ['review','reading','library','relax','journal'])$(`#${name}-view`).hidden=name!==next;
   document.querySelectorAll('[data-view]').forEach(b=>{b.classList.toggle('active',b.dataset.view===next);if(b.dataset.view===next)b.setAttribute('aria-current','page');else b.removeAttribute('aria-current');});
   if(next==='reading')reading?.render();if(next==='library')renderLibrary();if(next==='journal')renderJournal();if(next==='review')renderCard();
   history.replaceState(null,'','#'+next);
@@ -99,7 +100,7 @@ async function init(){
   $('#load-state').hidden=true;if(qaMode){const note=document.createElement('p');note.className='notice';note.textContent='界面测试模式：测试作答与个人学习进度分开保存。';$('#main').prepend(note);}$('#date-label').textContent=new Intl.DateTimeFormat('fr-FR',{timeZone:'Asia/Shanghai',day:'numeric',month:'long',year:'numeric'}).format(new Date());
   if(state.active){$('#topic').value=['all','生活日常','表达辨析','出行通知','分类环保'].includes(state.active.topic)?state.active.topic:'all';}else startRound();
   reading=createReading({data,setView,getState:()=>state,openWord,announce,onLookup:()=>{if(state.active&&!state.active.answers[state.active.index]){state.active.lookupUsed=true;persist();}}});await reading.ready;
-  renderStats();setView(initialView||'review');
+  initRelax();renderStats();setView(initialView||'review');
   sync=connectSync({key:storageKey,data,history:cardHistory,enabled:!qaMode&&!loadError,getState:()=>state,apply:merged=>{state=merged;persist(true);renderStats();if(view==='journal')renderJournal();if(view==='library')renderLibrary();}});
   document.addEventListener('click',event=>{
     const b=event.target.closest('button,a');if(!b)return;

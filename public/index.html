@@ -7,12 +7,13 @@
   <title>词间 · Mon carnet français</title>
   <link rel="icon" href="icon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="relax.css">
   <script type="module" src="app.js"></script>
 </head>
 <body>
   <header class="site-header">
     <a class="brand" href="#review" aria-label="词间首页"><span class="brand-icon" aria-hidden="true">词</span><span>词间<small>MON CARNET FRANÇAIS</small></span></a>
-    <nav aria-label="主要导航"><button data-view="review" class="nav active" aria-current="page">复习</button><button data-view="reading" class="nav">阅读</button><button data-view="library" class="nav">词库</button><button data-view="journal" class="nav">足迹</button></nav>
+    <nav aria-label="主要导航"><button data-view="review" class="nav active" aria-current="page">复习</button><button data-view="reading" class="nav">阅读</button><button data-view="library" class="nav">词库</button><button data-view="relax" class="nav">歇一会儿</button><button data-view="journal" class="nav">足迹</button></nav>
     <span class="header-note"><i></i> 每天，一点法语</span>
   </header>
   <main id="main">
@@ -42,6 +43,7 @@
       <div class="library-controls"><label class="search-wrap"><span aria-hidden="true">⌕</span><input id="search" type="search" placeholder="搜索一个词或中文意思…" aria-label="搜索词库" autocomplete="off"></label><label class="check-label"><input type="checkbox" id="only-favorites">只看收藏</label><label class="check-label"><input type="checkbox" id="only-quizzes">有例句题</label></div>
       <div class="list-heading"><span id="search-count"></span><span>词库快照 · <span id="snapshot-date"></span></span></div><div id="word-list" class="word-list"></div><button id="load-more" class="secondary center-btn" hidden>再看 40 个词</button>
     </section>
+    <section id="relax-view" hidden aria-labelledby="relax-title"><div class="intro"><div><p class="eyebrow">UNE PETITE PAUSE</p><h1 id="relax-title">歇一会儿，<em>法语也可以很轻。</em></h1><p class="subtitle">抽一张纸条，逛逛小店，听小猫说两句。这里没有分数，也不用打卡。</p></div></div><div id="relax-content"></div></section>
     <section id="journal-view" hidden aria-labelledby="journal-title">
       <div class="intro"><div><p class="eyebrow">CHAQUE PETIT PAS COMPTE</p><h1 id="journal-title">一点一点，<em>留下足迹。</em></h1><p class="subtitle">记录每一次真实作答，也给还不熟的词一点时间。</p></div></div>
       <section class="panel learning-panel"><h2>我的学习记录</h2><p>来自学习记录的摘要。展开每次活动，查看对应词项。</p><div id="learning-timeline"></div></section><div id="journal-stats" class="journal-stats"></div>
