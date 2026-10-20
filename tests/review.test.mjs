@@ -1,0 +1,48 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {reviewSchedule,reviewQueue,makeRound,validateBackup,mergeBackup,emptyState,masteredIds} from '../public/core.js';
+const a={id:'V0001-01',wordId:'V0001',revision:1,group:'生活日常',answer:'有',distractors:['无','去','来'],example:'Il a un livre.'};
+const b={...a,id:'V0002-01',wordId:'V0002'};
+const c={...a,id:'V0003-01',wordId:'V0003'};
+const words=[{id:a.wordId,review:{suggestedDate:'2026-10-18'}},{id:b.wordId,review:{suggestedDate:'2026-10-20'}},{id:c.wordId,review:{suggestedDate:'2026-10-25'}}];
+const attempt=(day,correct=true,lookupUsed=false,card=a)=>({id:day+card.id,sessionId:'test',at:day+'T02:00:00Z',cardId:card.id,revision:1,wordId:card.wordId,choice:correct?card.answer:'__unknown__',correct,lookupUsed});
+const op=(saved,date='2026-10-19',wordId=a.wordId)=>({wordId,saved,changedAt:date+'T01:00:00.000Z',operationId:date+String(saved)});
+test('overdue words roll forward, future words wait, today never repeats across senses',()=>{
+ const options={words,today:'2026-10-20'};
+ assert.deepEqual(reviewQueue([b,c,a],options).map(r=>r.card.id),[a.id,b.id]);
+ const secondSense={...a,id:'V0001-02'};
+ assert.deepEqual(reviewQueue([a,b,c,secondSense],{...options,events:[attempt('2026-10-20',false)]}).map(r=>r.card.id),[b.id]);
+ assert.equal(reviewSchedule(a,words[0],[attempt('2026-10-20',false)]).due,'2026-10-21');
+});
+test('recognition spacing advances only after a real due interval; hints reset to tomorrow',()=>{
+ const first=attempt('2026-10-18');
+ assert.equal(reviewSchedule(a,words[0],[first]).due,'2026-10-21');
+ assert.equal(reviewSchedule(a,words[0],[first,attempt('2026-10-19')]).due,'2026-10-21');
+ assert.equal(reviewSchedule(a,words[0],[first,attempt('2026-10-21')]).due,'2026-10-28');
+ assert.equal(reviewSchedule(a,words[0],[first,attempt('2026-10-21',true,true)]).due,'2026-10-22');
+ const failed=attempt('2026-10-18',false),later={...first,id:'retry',at:'2026-10-18T03:00:00Z'};
+ assert.equal(reviewSchedule(a,words[0],[failed,later]).due,'2026-10-19');
+});
+test('unknown dates establish a baseline without being falsely called overdue',()=>{
+ const queue=reviewQueue([b,a],{words:[words[1],{id:a.wordId}],today:'2026-10-20'});
+ assert.equal(queue[1].due,null);assert.equal(queue[1].reason,'待建复习基线');
+});
+test('manual mastery excludes all automatic modes but allows an explicit single practice',()=>{
+ for(const mode of ['daily','favorites','mistakes']){
+  const ids=makeRound([a,b],{mode,words,events:[attempt('2026-10-18',false)],favorites:[a.wordId,b.wordId],masteredOps:[op(true)],seed:'2026-10-20'});
+  assert.ok(!ids.includes(a.id));
+ }
+ assert.deepEqual(makeRound([a],{mode:'single',ids:[a.id],masteredOps:[op(true)]}),[a.id]);
+ assert.deepEqual(reviewQueue([a],{words,masteredOps:[op(false)],today:'2026-10-20'}).map(r=>r.card.id),[a.id]);
+});
+test('mastery cancellation wins over an offline device and old backup cannot resurrect it',()=>{
+ const checked=x=>validateBackup({version:1,events:[],favorites:[],...x},[a,b],words);
+ const original=mergeBackup(emptyState(),checked({masteredOps:[op(true)]}));
+ const cancelled=mergeBackup(original,checked({masteredOps:[op(false,'2026-10-20')]}));
+ assert.equal(masteredIds(cancelled).size,0);
+ assert.equal(masteredIds(mergeBackup(cancelled,checked({masteredOps:[op(true)]}))).size,0);
+ assert.equal(masteredIds(mergeBackup(original,checked({}))).size,1);
+ assert.equal(cancelled.events.length,0);
+ assert.throws(()=>checked({masteredOps:[op(true,'2026-10-19','V9999')]}));
+ assert.throws(()=>checked({masteredOps:[op(true,'2999-01-01')]}));
+});

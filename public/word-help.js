@@ -2,12 +2,12 @@ import {escapeHtml as esc} from './core.js';
 import {bare,tokens} from './context.js';
 import {recordingFor,pauseForHelp,leaveHelp,stopAudio} from './audio.js';
 import {renderEncounters} from './encounters.js';
-export function createWordHelp({data,bundle,engine,text,getState,onLookup,starButton,audioButton,announce}){
+export function createWordHelp({data,bundle,engine,text,getState,onLookup,starButton,masteryButton,audioButton,announce}){
  const dialog=document.querySelector('#word-dialog'),host=document.querySelector('#word-detail');let stack=[],pageY=0,opener=null,restoreOnClose=true,openingHash='';
  const head=dialog.querySelector('.dialog-head');head.innerHTML='<button class="help-back text-btn" data-help-back aria-label="返回上一个解释">← 返回</button><span class="help-location">随手查词</span><button id="close-dialog" class="icon-btn" aria-label="关闭词条">×</button>';
  dialog.classList.add('help-sheet');
  const audio=(fr,label='听这句')=>recordingFor(fr)?audioButton(fr,label):'';
- function title(w,k){const name=w?.word||k?.lemma||'';return `<div class="lexicon-heading"><div>${k?'':'<p class="section-kicker">基础词条</p>'}<h2 id="detail-title" lang="fr">${esc(name)}</h2><p class="lexicon-meta">${esc(k?.pos||w?.pos||'')}${k?.ipa?' <span class="ipa">/'+esc(k.ipa)+'/</span>':''}</p></div><div class="lexicon-tools">${audio(name,'听单词')}${w?.id?starButton(w.id):''}</div></div>`;}
+ function title(w,k){const name=w?.word||k?.lemma||'';return `<div class="lexicon-heading"><div>${k?'':'<p class="section-kicker">基础词条</p>'}<h2 id="detail-title" lang="fr">${esc(name)}</h2><p class="lexicon-meta">${esc(k?.pos||w?.pos||'')}${k?.ipa?' <span class="ipa">/'+esc(k.ipa)+'/</span>':''}</p></div><div class="lexicon-tools">${audio(name,'听单词')}${w?.id?starButton(w.id)+masteryButton(w.id):''}</div></div>`;}
  function open(item,push=true){
   if(!dialog.open){stack=[];pageY=window.scrollY;opener=document.activeElement;restoreOnClose=true;openingHash=location.hash;pauseForHelp();document.documentElement.classList.add('help-is-open');}
   if(push&&stack.length)stack.at(-1).scroll=dialog.scrollTop;
@@ -20,17 +20,17 @@ export function createWordHelp({data,bundle,engine,text,getState,onLookup,starBu
   if(r.phrase&&tokens(r.phrase.text).length>1){const pieces=tokens(r.phrase.text).slice(0,5).map(t=>engine.resolve(sentence,t.text,r.phrase.start+t.start,{components:true}));host.insertAdjacentHTML('beforeend',`<div class="phrase-components"><span>看组成词</span>${pieces.map(c=>`<button class="text-btn" data-help-lemma="${esc(c.lemma)}" lang="fr">${esc(c.lemma)}</button>`).join('')}</div>`);}
  }
  function renderFull(item){const w=engine.byId.get(item.id)||engine.find(item.lemma),lemma=item.lemma||bare(w?.word||''),k=bundle.lexicon[bare(lemma)]||bundle.lexicon[bare(w?.word||'')];
-  if(!w&&!k){host.innerHTML=`${title({word:lemma,pos:item.r?.pos||''})}<p class="lexicon-summary">${esc(item.r?.meaning||'这个词的详细讲解还未整理。')}</p>${item.sentence?contextCard(item.r,item.sentence):''}<p class="fine">可以查看当前句子，或复制原句到 GPT 继续询问。</p>`;return;}
+  if(!w&&!k){host.innerHTML=`${title({word:lemma,pos:item.r?.pos||''})}<p class="lexicon-summary">${esc(bundle.glossary[bare(lemma)]?.meaning||'这个词的详细讲解还未整理。')}</p><p class="fine">这里保留词语本身的资料，更多用法可继续补充。</p>`;return;}
   const examples=[],cards=data.cards.filter(c=>c.wordId===w?.id);
   for(const e of [...(k?.examples||[]),...(w?.examples||[]),...cards.map(c=>({fr:c.example,zh:c.translation}))])if(!examples.some(x=>x.fr===e.fr))examples.push(e);
   const forms=[...new Set([...(k?.forms||[]),...(w?.forms||[]),...(w?.usage||[])])];
-  host.innerHTML=`${title(w,k)}<p class="lexicon-summary">${esc(k?.summary||w.meaning)}</p>${item.r&&item.sentence?contextCard(item.r,item.sentence):''}<nav class="lexicon-index" aria-label="词条内导航">${k?.uses?.length?'<a href="#lexicon-uses" data-help-anchor="lexicon-uses">用法</a>':''}${examples.length?'<a href="#lexicon-examples" data-help-anchor="lexicon-examples">例句</a>':''}${forms.length?'<a href="#lexicon-forms" data-help-anchor="lexicon-forms">形式</a>':''}${k?.memory?'<a href="#lexicon-memory" data-help-anchor="lexicon-memory">理解与联想</a>':''}<a href="#lexicon-origin" data-help-anchor="lexicon-origin">词源与出处</a></nav>
+  host.innerHTML=`${title(w,k)}<p class="lexicon-summary">${esc(k?.summary||w.meaning)}</p><nav class="lexicon-index" aria-label="词条内导航">${k?.uses?.length?'<a href="#lexicon-uses" data-help-anchor="lexicon-uses">用法</a>':''}${examples.length?'<a href="#lexicon-examples" data-help-anchor="lexicon-examples">例句</a>':''}${forms.length?'<a href="#lexicon-forms" data-help-anchor="lexicon-forms">形式</a>':''}${k?.memory?'<a href="#lexicon-memory" data-help-anchor="lexicon-memory">理解与联想</a>':''}<a href="#lexicon-origin" data-help-anchor="lexicon-origin">词源与出处</a></nav>
   ${k?.uses?.length?`<section class="lexicon-section" id="lexicon-uses"><h3>怎么用</h3>${k.uses.map((u,i)=>`<article class="usage-block"><span class="usage-number">${String(i+1).padStart(2,'0')}</span><div><h4>${esc(u.title)}</h4><p class="usage-pattern" lang="fr">${text(u.pattern,false)}</p><p>${esc(u.explain)}</p></div></article>`).join('')}</section>`:''}
   ${examples.length?`<section class="lexicon-section" id="lexicon-examples"><h3>放进句子里</h3>${examples.map(e=>{const zh=bundle.translations[e.fr]||(e.zh.startsWith('阅读语境')?'':e.zh);return `<article class="lexicon-example"><div class="example-with-audio"><p lang="fr">${text(e.fr,false)}</p>${audio(e.fr)}</div>${zh?`<p class="example-translation">${esc(zh)}</p>`:''}<button class="text-btn" data-explain-text="${esc(e.fr)}">看这句的结构 ↗</button></article>`;}).join('')}</section>`:''}
   ${forms.length?`<section class="lexicon-section" id="lexicon-forms"><h3>形式与搭配提醒</h3><ul class="form-list">${forms.map(f=>`<li>${text(f,false)}</li>`).join('')}</ul></section>`:''}
   ${k?.memory?`<section class="lexicon-section" id="lexicon-memory"><h3>这样理解，更容易记住</h3><p>${esc(k.memory)}</p>${k.family?.length?`<div class="word-family">${k.family.map(f=>`<button data-help-lemma="${esc(f.word)}"><span lang="fr">${esc(f.word)}</span><span>${esc(f.zh)}</span><small>${esc(f.relation)}</small></button>`).join('')}</div>`:''}</section>`:''}
   ${cards.length?`<section class="lexicon-section"><h3>想试试这个用法？</h3><div class="practice-links">${cards.map(c=>`<button class="secondary" data-practice="${c.id}">${esc(c.answer)} →</button>`).join('')}</div></section>`:''}
-  <section class="lexicon-section origin-section" id="lexicon-origin"><h3>词源与出处</h3>${k?.etym?`<p>${esc(k.etym.summary)}</p><a class="reference-link" href="${esc(k.etym.url)}" target="_blank" rel="noopener noreferrer">${esc(k.etym.label)} ↗</a>`:`<p class="fine">${k?'词源待补充。':'当前为基础词条，详细词源待补充。'}</p>`}${w?.sources?.length?`<p class="fine">原词条资料：${w.sources.map(esc).join(' · ')}</p>`:''}</section>
+  <section class="lexicon-section origin-section" id="lexicon-origin"><h3>词源与出处</h3>${k?.etym?`<p>${esc(k.etym.summary)}</p><a class="reference-link" href="${esc(k.etym.url)}" target="_blank" rel="noopener noreferrer">${esc(k.etym.label)} ↗</a>`:`<p class="fine">${k?'词源待补充。':'当前为基础词条，详细词源待补充。'}</p>`}</section>
   ${w?`<button class="learning-trail-link" data-help-trail="${w.id}"><span>我的学习足迹</span><span>我在哪见过这个词 ↗</span></button>`:''}`;
  }
  function renderSentence(item){const sentence=item.sentence,zh=bundle.translations[sentence]||item.translation;const notes=bundle.notes[sentence]||[],rs=(bundle.contexts[sentence]||tokens(sentence).map(t=>engine.resolve(sentence,t.text,t.start)));
@@ -46,7 +46,7 @@ export function createWordHelp({data,bundle,engine,text,getState,onLookup,starBu
   const current=stack.at(-1);if(b.matches('[data-source-article],[data-source-event],[data-practice]')){restoreOnClose=false;stopAudio();}
   if(b.id==='close-dialog')close();
   if(b.hasAttribute('data-help-back')&&stack.length>1){stack.pop();const previous=stack.at(-1);render(previous);dialog.scrollTop=previous.scroll||0;}
-  if(b.hasAttribute('data-help-full'))open({type:'full',id:current.r.wordId,lemma:current.r.lemma,r:current.r,sentence:current.sentence,fromQuiz:current.fromQuiz});
+  if(b.hasAttribute('data-help-full'))open({type:'full',id:current.r.wordId,lemma:current.r.lemma,fromQuiz:current.fromQuiz});
   if(b.hasAttribute('data-help-sentence'))sentence(current.sentence,current.fromQuiz);
   if(b.dataset.explainText)sentence(b.dataset.explainText,current.fromQuiz);
   if(b.dataset.helpWord)openWord(b.dataset.helpWord,current);
@@ -56,6 +56,6 @@ export function createWordHelp({data,bundle,engine,text,getState,onLookup,starBu
   if(b.hasAttribute('data-copy-sentence')){try{await navigator.clipboard.writeText(current.sentence+'\n我的问题：');announce('原句已复制，可以粘贴到 GPT。');}catch{announce('暂时无法复制，可以手动选择原句。',true);}}
  });
  function sentence(fr,fromQuiz=false,translation){if(fromQuiz)onLookup();open({type:'sentence',sentence:fr,fromQuiz,translation});}
- function openWord(id,context){open({type:'full',id,...(context?{r:context.r,sentence:context.sentence,fromQuiz:context.fromQuiz}:{})});}
+ function openWord(id,context){open({type:'full',id,...(context?{fromQuiz:context.fromQuiz}:{})});}
  return {openWord,openLemma:lemma=>open({type:'full',lemma}),openQuick(sentence,token,start,fromQuiz){if(fromQuiz)onLookup();const r=bundle.contexts[sentence]?.find(r=>r.start===start&&r.token===token)||engine.resolve(sentence,token,start);open({type:'quick',r,sentence,fromQuiz});},sentence,paragraph:p=>open({type:'paragraph',paragraph:p}),close,refresh(){if(dialog.open&&stack.at(-1))render(stack.at(-1));}};
 }

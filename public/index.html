@@ -6,10 +6,12 @@
   <meta name="description" content="词间：在一句自然的法语里，遇见熟悉的词。例句选义、错词重练、个人词库与学习足迹。">
   <title>词间 · Mon carnet français</title>
   <link rel="icon" href="icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="fonts.css">
   <link rel="stylesheet" href="style.css">
   <link rel="stylesheet" href="relax.css">
   <link rel="stylesheet" href="reader.css">
-  <script type="module" src="app.js?v=20261020-reader-2"></script>
+  <link rel="stylesheet" href="refinements.css">
+  <script type="module" src="app.js?v=20261020-review-3"></script>
 </head>
 <body>
   <header class="site-header">
@@ -26,29 +28,29 @@
       <div class="intro"><div><p class="eyebrow">UN PETIT MOMENT DE FRANÇAIS</p><h1 id="review-title">让熟悉的词，<em>再见一面。</em></h1><p class="subtitle">读一句法语，选一个意思。慢慢来，也是在前进。</p></div><span class="date-label" id="date-label"></span></div>
       <div class="workspace">
         <div class="practice-column">
-          <div class="toolbar"><div class="mode-tabs" aria-label="复习方式"><button data-mode="daily" class="selected">每日 10 词</button><button data-mode="random">随心练</button><button data-mode="mistakes">错词重练 <span id="mistake-badge">0</span></button></div><button id="favorite-mode" class="text-btn">☆ 收藏复习</button></div>
-          <div class="filter-row"><label for="topic">这次练什么</label><select id="topic"><option value="all">全部主题</option><option>生活日常</option><option>表达辨析</option><option>出行通知</option><option>分类环保</option></select><button id="new-round" class="text-btn">换一组 ↻</button></div>
-          <article class="quiz-card" id="quiz-card" aria-live="polite"></article>
+          <div class="toolbar"><div class="mode-tabs" aria-label="复习方式"><button data-mode="daily" class="selected">每日复习</button><button data-mode="mistakes">错词重练 <span id="mistake-badge">0</span></button></div><button id="favorite-mode" class="text-btn">☆ 收藏复习</button></div>
+          <div class="filter-row"><label for="topic">这次练什么</label><select id="topic"><option value="all">全部主题</option><option>生活日常</option><option>表达辨析</option><option>出行通知</option><option>分类环保</option></select><button id="new-round" class="text-btn">先歇一会儿</button></div>
+          <p id="queue-intro" class="queue-intro">先看最该复习的词，做到哪里都可以停。</p><article class="quiz-card" id="quiz-card" aria-live="polite"></article>
           <div class="practice-bottom"><span><span class="small-dot"></span> 先想一想，再做选择</span><button class="text-btn" id="toggle-delayed" aria-pressed="false">开启「先想再选」</button></div>
         </div>
         <aside class="sidebar">
-          <section class="daily-panel"><p class="eyebrow">PETIT À PETIT</p><h2>今天的小进步</h2><div class="daily-number"><strong id="today-count">0</strong><span>/ 10 个词</span><span class="leaf" aria-hidden="true">❧</span></div><div class="meter"><span id="today-meter"></span></div><p id="today-message">从一个词开始，就很好。</p><div class="mini-stats"><div><strong id="today-correct">—</strong><span>今日首次答对</span></div><div><strong id="days-count">0</strong><span>有练习的日子</span></div></div></section>
+          <section class="daily-panel"><p class="eyebrow">PETIT À PETIT</p><h2>今天的小进步</h2><div class="daily-number"><strong id="today-count">0</strong><span id="today-total">已练</span><span class="leaf" aria-hidden="true">❧</span></div><div class="meter"><span id="today-meter"></span></div><p id="today-message">从一个词开始，就很好。</p><div class="mini-stats"><div><strong id="today-correct">—</strong><span>今日首次答对</span></div><div><strong id="days-count">0</strong><span>有练习的日子</span></div></div></section>
           <section class="note-panel"><span class="note-number">01 / LE CARNET</span><h2>你的词库，<br>有了一个小花园。</h2><p><strong id="word-count">—</strong> 个原有词条可随时查找。<br><strong id="card-count">—</strong> 道例句题，按具体词义练习。</p><button data-go="library" class="arrow-link">去词库逛逛 <span>↗</span></button></section>
-          <p class="storage-caption">作答与收藏随账号同步。<br>断网时先存本机，恢复网络后补传。</p>
+          <details class="schedule-explainer"><summary>今天的词是怎么选的？</summary><p>从词库的复现建议和网站作答中安排：先到期、先复习；逾期未做的保留到今天。每词每天自动安排一次，不凑满固定数量。</p><p>答错或看过提示，次日再遇见；首次无提示答对约3天后再练，之后在到期日答对，逐步延长到7、14、30、60天。这是可调整的默认规则。</p><p>已学会的词不再主动安排，收藏仍可保留。不同词义分别留成绩，同一天优先练一个用法。</p><p id="coverage-note"></p></details><p class="storage-caption">作答、收藏与已学会标记随账号同步。<br>断网时先存本机，恢复网络后补传。</p>
         </aside>
       </div>
     </section>
     <section id="reading-view" hidden><div class="intro"><div><p class="eyebrow">QUELQUES PAGES POUR SOI</p><h1>读一个故事，<em>遇见一些词。</em></h1><p class="subtitle">你的阅读文章，也有一点轻松的趣味拓展。释义藏在词里，轻点即可。</p></div></div><div id="reading-content"></div></section>
     <section id="library-view" hidden aria-labelledby="library-title">
       <div class="intro"><div><p class="eyebrow">LES MOTS À GARDER</p><h1 id="library-title">每个词，都有<em>来处。</em></h1><p class="subtitle">查词义，也读懂用法。支持中文、法语和句中变形。</p></div></div>
-      <div class="library-controls"><label class="search-wrap"><span aria-hidden="true">⌕</span><input id="search" type="search" placeholder="搜索一个词或中文意思…" aria-label="搜索词库" autocomplete="off"></label><label class="check-label"><input type="checkbox" id="only-favorites">只看收藏</label><label class="check-label"><input type="checkbox" id="only-quizzes">有例句题</label></div>
+      <div class="library-controls"><label class="search-wrap"><span aria-hidden="true">⌕</span><input id="search" type="search" placeholder="搜索一个词或中文意思…" aria-label="搜索词库" autocomplete="off"></label><label class="check-label"><input type="checkbox" id="only-favorites">只看收藏</label><label class="check-label"><input type="checkbox" id="only-quizzes">有例句题</label><label class="mastery-filter-label">学习标记 <select id="mastery-filter"><option value="all">全部词条</option><option value="learning">尚未标记学会</option><option value="learned">已学会</option></select></label></div>
       <div class="list-heading"><span id="search-count"></span><span>词库快照 · <span id="snapshot-date"></span></span></div><div id="word-list" class="word-list"></div><button id="load-more" class="secondary center-btn" hidden>再看 40 个词</button>
     </section>
     <section id="relax-view" hidden aria-labelledby="relax-title"><div class="intro"><div><p class="eyebrow">UNE PETITE PAUSE</p><h1 id="relax-title">歇一会儿，<em>法语也可以很轻。</em></h1><p class="subtitle">抽一张纸条，逛逛小店，听小猫说两句。点法语词可查意思。这里没有分数，也不用打卡。</p></div></div><div id="relax-content"></div></section>
     <section id="journal-view" hidden aria-labelledby="journal-title">
       <div class="intro"><div><p class="eyebrow">CHAQUE PETIT PAS COMPTE</p><h1 id="journal-title">一点一点，<em>留下足迹。</em></h1><p class="subtitle">记录每一次真实作答，也给还不熟的词一点时间。</p></div></div>
       <section class="panel learning-panel"><div class="section-heading"><h2>我的学习记录</h2><button id="refresh-learning" class="secondary">更新学习记录 ↻</button></div><p>来自学习记录的摘要。展开每次活动，查看对应词项。</p><p id="learning-snapshot" class="fine" role="status"></p><div id="learning-timeline"></div></section><div id="journal-stats" class="journal-stats"></div>
-      <div class="journal-grid"><section class="panel"><h2>最近 14 天</h2><p class="muted">按北京时间统计，每天练过的不同词。</p><div id="activity" class="activity"></div></section><section class="panel backup-panel"><h2>把进步带在身边</h2><p>使用同一账号，手机和电脑共享作答与收藏。也可以保留一份文件备份，重复导入不会增加相同作答。</p><div class="button-row"><button id="export" class="primary">导出记录 ↓</button><button id="import" class="secondary">导入备份 ↑</button><input type="file" id="import-file" accept="application/json,.json" hidden></div><p class="fine">云端同步成功后，助手可读取新增作答，并在下一次学习维护时写入电脑学习记录。当前这组题的答题位置保留在本机。</p></section></div>
+      <div class="journal-grid"><section class="panel"><h2>最近 14 天</h2><p class="muted">按北京时间统计，每天练过的不同词。</p><div id="activity" class="activity"></div></section><section class="panel backup-panel"><h2>把进步带在身边</h2><p>使用同一账号，手机和电脑共享作答、收藏与已学会标记。也可以保留一份文件备份，重复导入不会增加相同作答。</p><div class="button-row"><button id="export" class="primary">导出记录 ↓</button><button id="import" class="secondary">导入备份 ↑</button><input type="file" id="import-file" accept="application/json,.json" hidden></div><p class="fine">云端同步成功后，助手可读取新增作答，并在下一次学习维护时写入电脑学习记录。当前练习的答题位置保留在本机。</p></section></div>
       <section class="panel recent-panel"><div class="section-heading"><h2>最近作答</h2><span class="muted">词义选择 · 有例句和选项</span></div><div id="recent-list"></div></section>
       <details class="about"><summary>关于练习与记录</summary><p>选择题记录的是你在给定例句和选项下对具体词义的判断。答对不会被标成“已经会拼写、发音或主动使用”，也不代表这个词的所有意思都已掌握。相同词在另一次练习中可以再次作答；今日首次答对只统计每个词今天的第一次作答。</p><p>词库快照日期见「词库」页面。助手维护电脑词库后，会同步发布网站。完整词库可以搜索，已经配好例句和选项的词才进入练习。已有内容使用保存的 ElevenLabs AI 配音。尚未录制的新内容使用设备语音，支持情况随浏览器而异。</p></details>
     </section>

@@ -1,5 +1,13 @@
 # 词间 · 法语复习
 
+## 2026-10-20 复习与阅读更新
+
+每日复习按 `core.js` 的透明日期规则安排，取消随心练与固定10题上限。同日不自动重复同一词条，已学会标记可撤销并随账号同步；标记不生成作答事件。词库日期由 `scripts/build-data.py` 导出，原学习数据与网站识别成绩保持区分。`get_review_preferences` 向后续学习助手提供只读安排偏好，`get_pending_reviews` 同时返回该快照。
+
+首次点词显示本句，完整词条为固定独立知识；段末译文开关位置固定。字体资产在 `public/fonts/`（保留OFL许可），400/600字重覆盖当前显示语料。新增字符时运行 `python3 scripts/build-fonts.py`，先在忽略目录 `work/font-source/` 放入官方 NotoSerif.ttf、NotoSerifSC.ttf 和 NotoSansSC.ttf；Python需要 FontTools 与 Brotli。生成字体不调用配音服务。
+
+测试包括 `npm test`、`python3 tests/importer_test.py`，以及本地D1迁移后的已学会设置／取消／旧设备重传／用户隔离检查。浏览器测试请用本地 `?qa`，不上传模拟作答。不得因测试修改线上进度。
+
 私人网站：https://mon-carnet-francais.wzccccccccc.chatgpt.site
 
 2026-10-17升级为Sites Vinext + D1，保留原站点、原词条编号及`cijian.progress.v1`。1012个词条可查询，86道例句题；未配题的词仍可查。无需AI API密钥。

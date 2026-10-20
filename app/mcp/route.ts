@@ -1,5 +1,6 @@
-import {identity,list,receipt} from '../../lib/progress';
+import {identity,list,receipt,reviewPreferences} from '../../lib/progress';
 const tools=[
+ {name:'get_review_preferences',description:'读取当前用户自报的已学会标记及取消记录。安排网站练习、阅读重点复现或其他主动复习时先排除masteredWordIds；允许高频词自然出现。标记不等同逐义项测试成绩，不改写历史学习记录。返回完整当前快照，无需导入回执。',inputSchema:{type:'object',properties:{},additionalProperties:false},annotations:{readOnlyHint:true}},
  {name:'get_pending_reviews',description:'读取当前用户尚未导入电脑学习记录的真实网站作答，按序分页。结果是有例句和选项的词义识别，不能记为自由回忆或主动使用。cursor起始为0，hasMore为true时继续。',inputSchema:{type:'object',properties:{cursor:{type:'integer',minimum:0}},additionalProperties:false},annotations:{readOnlyHint:true}},
  {name:'acknowledge_reviews',description:'仅在助手已成功保存学习事件和词库后，标记对应作答已导入。不能提前确认。不会删除作答；网站发布失败须另记待同步。',inputSchema:{type:'object',properties:{eventIds:{type:'array',items:{type:'string'},maxItems:250}},required:['eventIds'],additionalProperties:false},annotations:{readOnlyHint:false,destructiveHint:false,idempotentHint:true}}
 ];
@@ -9,12 +10,13 @@ export async function POST(request:Request){
   const user=identity(request);const raw=await request.text();if(raw.length>100000)throw Error('请求过大');const msg=JSON.parse(raw);id=msg.id??null;
   const reply=(result:any)=>Response.json({jsonrpc:'2.0',id,result},{headers:{'Cache-Control':'no-store'}});
   if(msg.method==='server/discover')return reply({supportedVersions:['2026-07-28'],capabilities:{tools:{}}});
-  if(msg.method==='initialize')return reply({protocolVersion:'2025-03-26',capabilities:{tools:{}},serverInfo:{name:'cijian-learning',version:'2.0.0'}});
+  if(msg.method==='initialize')return reply({protocolVersion:'2025-03-26',capabilities:{tools:{}},serverInfo:{name:'cijian-learning',version:'2.1.0'}});
   if(msg.method?.startsWith('notifications/'))return new Response(null,{status:202});
   if(msg.method==='tools/list')return reply({tools});
   if(msg.method==='tools/call'){
    try{const args=msg.params.arguments??{};let result;
-    if(msg.params.name==='get_pending_reviews'){const c=args.cursor??0;if(!Number.isSafeInteger(c)||c<0)throw Error('游标无效');result=await list(user,c,true,200);}
+    if(msg.params.name==='get_review_preferences')result=await reviewPreferences(user);
+    else if(msg.params.name==='get_pending_reviews'){const c=args.cursor??0;if(!Number.isSafeInteger(c)||c<0)throw Error('游标无效');result=await list(user,c,true,200);}
     else if(msg.params.name==='acknowledge_reviews')result=await receipt(user,args.eventIds);
     else throw Error('未知工具');
     return reply({content:[{type:'text',text:JSON.stringify(result)}]});

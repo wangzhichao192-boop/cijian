@@ -1,5 +1,6 @@
 import {validateBackup,validateFavoriteOps,mergeBackup,mergeFavoriteOps} from './core.js';
-export function connectSync({key,data,history,getState,apply,enabled=true}) {
+export function connectSync({key,data,history,getState,apply,enabled=true,onReady=()=>{}}) {
+ let notified=false;const readyOnce=()=>{if(!notified){notified=true;onReady();}};
  let busy=false,dirty=false,timer,meta={account:null,cursor:0,accepted:[]},message='正在连接云端…';
  try{const m=JSON.parse(localStorage.getItem(key+'.cloud')||'null');if(m&&Array.isArray(m.accepted)&&Number.isSafeInteger(m.cursor))meta=m;}catch{}
  const accepted=new Set(meta.accepted);
@@ -7,9 +8,9 @@ export function connectSync({key,data,history,getState,apply,enabled=true}) {
  const keepMeta=()=>{meta.accepted=[...accepted];try{localStorage.setItem(key+'.cloud',JSON.stringify(meta));}catch{}};
  async function request(path,options){const r=await fetch(path,{...options,cache:'no-store',signal:AbortSignal.timeout(20000)});const body=await r.json().catch(()=>({error:r.status===401?'请登录后同步。':'云端暂时无法连接。'}));if(r.status===401)document.querySelector('#sync-login').hidden=false;if(!r.ok)throw Error(body.error||'同步暂不可用。');document.querySelector('#sync-login').hidden=true;return body;}
  async function run(){
-  if(!enabled){status('本地测试 · 不上传学习记录');return;}
+  if(!enabled){status('本地测试 · 不上传学习记录');readyOnce();return;}
   if(busy)return;
-  if(!navigator.onLine){status('离线 · 新记录保存在本机，联网后补传',true);return;}
+  if(!navigator.onLine){status('离线 · 新记录保存在本机，联网后补传',true);readyOnce();return;}
   busy=true;dirty=false;status('正在同步…');
   try{
    let cursor=0;
@@ -27,12 +28,12 @@ export function connectSync({key,data,history,getState,apply,enabled=true}) {
    const pending=getState().events.filter(e=>!accepted.has(e.id));
    // Send favorites even if this device has no new attempts.
    for(let i=0;i<pending.length||i===0;i+=250){
-    const body=await request('/api/progress',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({events:pending.slice(i,i+250),favoriteOps:getState().favoriteOps||[]})});
+    const body=await request('/api/progress',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({events:pending.slice(i,i+250),favoriteOps:getState().favoriteOps||[],masteredOps:getState().masteredOps||[]})});
     for(const id of body.accepted)accepted.add(id);keepMeta();
    }
    status('云端已同步 · '+new Intl.DateTimeFormat('zh-CN',{hour:'2-digit',minute:'2-digit',hour12:false}).format(new Date()));
   }catch(e){status((e.message||'连接失败')+' · 本机记录保留，可点此重试',true);}
-  finally{busy=false;if(dirty)schedule();}
+  finally{busy=false;readyOnce();if(dirty)schedule();}
  }
  function schedule(){if(busy){dirty=true;return;}if(!busy){clearTimeout(timer);timer=setTimeout(run,1000);}}
  document.querySelector('#sync-status').onclick=run;

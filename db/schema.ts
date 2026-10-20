@@ -5,3 +5,8 @@ export const attempts = sqliteTable("attempts", {
 export const favorites = sqliteTable("favorites", {
  userId:text("user_id").notNull(), wordId:text("word_id").notNull(), saved:integer("saved").notNull(), changedAt:text("changed_at").notNull(), operationId:text("operation_id").notNull()
 }, t=>[uniqueIndex("favorite_user_word").on(t.userId,t.wordId)]);
+
+// User self-report controls targeting; it never rewrites attempt scores.
+export const mastery = sqliteTable("mastery", {
+ userId:text("user_id").notNull(), wordId:text("word_id").notNull(), saved:integer("saved").notNull(), changedAt:text("changed_at").notNull(), operationId:text("operation_id").notNull()
+}, t=>[uniqueIndex("mastery_user_word").on(t.userId,t.wordId)]);

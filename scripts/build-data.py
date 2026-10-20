@@ -15,6 +15,10 @@ for block in re.split(r'(?=^### .+ · V\d+)', raw, flags=re.M)[1:]:
         raise ValueError('Unparsed entry: ' + block[:100])
     example = re.search(r'^- 例句：(.*)$', block, re.M)
     words.append(dict(id=heading[2], word=heading[1], pos=definition[1], meaning=definition[2], example=example[1] if example else ''))
+    planned = re.findall(r'^- 下次阅读：(.*)$', block, re.M)
+    due = re.match(r'(\d{4}-\d{2}-\d{2})', planned[-1]) if planned else None
+    seen = re.findall(r'(?:上次学习|最近学习／本篇阅读)：?\s*(\d{4}-\d{2}-\d{2})', block)
+    words[-1]['review'] = dict(suggestedDate=due[1] if due else None, lastSeen=max(seen) if seen else None, source='reading-plan')
 by_id = {w['id']: w for w in words}
 cards = []
 for line in (root / 'scripts/cards.tsv').read_text().splitlines():
