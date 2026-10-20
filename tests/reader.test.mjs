@@ -7,6 +7,10 @@ const reader=JSON.parse(fs.readFileSync(new URL('../public/reader-data.json',imp
 const engine=makeContextEngine(data,reader.glossary,reader.lexicon);
 function at(fr,token,last=false){const occurrences=tokens(fr).filter(t=>t.text===token);const start=occurrences.at(last?-1:0)?.start??(last?fr.lastIndexOf(token):fr.indexOf(token));return engine.resolve(fr,token,start);}
 test('homographs resolve by the actual occurrence, not a global spelling entry',()=>{
+ const postal=at('Je vais à la poste.','poste'),job=at('Elle cherche un poste.','poste');
+ assert.match(postal.meaning,/邮/);assert.match(job.meaning,/职位/);
+ assert.equal(data.words.find(w=>w.id===postal.wordId)?.word,'la poste');
+ assert.equal(data.words.find(w=>w.id===job.wordId)?.word,'un poste');
  const fr='Il prend une part de gâteau, puis part.';
  assert.equal(at(fr,'part').lemma,'part');assert.equal(at(fr,'part',true).lemma,'partir');
  assert.equal(at('Emma part demain.','part').lemma,'partir');

@@ -64,7 +64,7 @@ export function makeContextEngine(data,glossary={},lexicon={}){
   const original=token,raw=normalizeForm(token),before=normalizeForm(sentence.slice(0,start)),after=normalizeForm(sentence.slice(start+token.length));
   // Elided clitics stay with the visible token; resolve the lexical part explicitly.
   const elision=raw.match(/^(l|d|j|t|m|s|n|c|qu)['’](.+)$/),surface=(elision?elision[2]:raw).replace(/\((?:e|s|es)\)/g,'');
-  let lemma,meaning,pos,sense,reason,phrase;
+  let lemma,meaning,pos,sense,reason,phrase,preferredWordId;
   if(!settings.components)for(const [name,re,zh] of phraseRules){re.lastIndex=0;for(const m of sentence.matchAll(re)){const tail=/['’]$/.test(m[0])?(sentence.slice(m.index+m[0].length).match(/^[A-Za-zÀ-ÿŒœ]+/)?.[0]||''):'';if(start>=m.index&&start+token.length<=m.index+m[0].length+tail.length){
    // Negation covers a discontinuous span: don't relabel its intervening verb as ne.
    if(name.startsWith('ne')&&!/^(?:ne|n'|pas|plus)/.test(raw))continue;
@@ -109,6 +109,13 @@ export function makeContextEngine(data,glossary={},lexicon={}){
    const pairs={cours:['courir','跑；奔跑','课程；课'],lit:['lire','阅读','床'],porte:['porter','携带；穿着','门'],bois:['boire','喝','木材；树林'],aide:['aider','帮助','帮助；助手'],place:['placer','摆放；安置','位置；空间'],ferme:['fermer','关上','农场'],reste:['rester','留下；剩下','剩余部分'],souris:['sourire','微笑','老鼠'],été:['être','构成复合时态的过去分词 été','夏天']};
    const pair=pairs[surface];if(nominal){lemma=surface;pos='名词';meaning=pair[2];reason='这里处在名词短语中，不能按同形的动词形式解释。';}else{lemma=pair[0];pos='动词';meaning=pair[1];reason='这里是 '+lemma+' 的动词形式。';}sense=pos;
   }
+  if(!lemma&&surface==='poste'){
+   const postal=/\bla\s*$/.test(before);
+   lemma='poste';pos='名词';sense=postal?'postal':'job';
+   meaning=postal?'邮政；邮局':'职位；岗位';
+   preferredWordId=data.words.find(w=>normalizeForm(w.word)===(postal?'la poste':'un poste'))?.id;
+   reason=postal?'这里是阴性 la poste，指邮政或邮局。':'这里是阳性 poste，指职位或岗位。';
+  }
   if(!lemma){const g=glossary[surface]||glossary[raw];const explicit=g?.meaning?.includes('｜')?g.meaning.split('｜')[0]:null;
    lemma=(formMap.get(surface)||[])[0]||explicit||surface;const word=g?.wordId?byId.get(g.wordId):find(lemma);
    if(explicit&&explicit.includes('：'))lemma=surface;
@@ -137,7 +144,7 @@ export function makeContextEngine(data,glossary={},lexicon={}){
    if(lemma==='être')exact=/^\s+(?:allé|venu|entré|sorti|rentré|resté|arrivé|parti|tombé)/.test(after)||elision?.[1]==='s'?'助动词，帮助构成复合时态':'是；处于某种状态或位置';
    if(exact){meaning=exact;sense='usage:'+lemma;}
   }
-  let word=cardWordId?byId.get(cardWordId):find(lemma,pos);if(sense==='language')word=(byLemma.get('français')||[]).find(w=>/名/.test(w.pos)&&/法语/.test(w.meaning));
+  let word=cardWordId?byId.get(cardWordId):preferredWordId?byId.get(preferredWordId):find(lemma,pos);if(sense==='language')word=(byLemma.get('français')||[]).find(w=>/名/.test(w.pos)&&/法语/.test(w.meaning));
   const knowledge=lexicon[bare(lemma)]||lexicon[lemma];
   meaning=meaning||knowledge?.summary;
   const options=(byLemma.get(bare(lemma))||[]).map(w=>({id:w.id,word:w.word,pos:w.pos,meaning:w.meaning}));
