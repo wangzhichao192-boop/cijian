@@ -15,6 +15,15 @@ for block in re.split(r'(?=^### .+ · V\d+)',(workspace/'单词库.md').read_tex
  w['needsPractice']=bool(state and re.search('不太好|需巩固|需要巩固',state[1]))
  w['examples']=[{'fr':c['example'],'zh':c['translation']} for c in data['cards'] if c['wordId']==wid]
  if w['example'] and not w['examples']:w['examples']=[{'fr':w['example'],'zh':''}]
+record=(workspace/'学习记录.md').read_text()
+overview={}
+for line in record.split('## 学习事件总览',1)[1].split('<a id=',1)[0].splitlines():
+ cells=[x.strip() for x in line.split('|')[1:-1]]
+ if len(cells)==5:overview[cells[0]]=cells
+article_events={'01':'S001','02':'R002','03':'W001','04':'R004','05':'R005'}
+def completed(eid):
+ cells=overview.get(eid,[])
+ return bool(cells and ('全文已完成' in cells[3] or '已完成阅读' in cells[3]))
 articles=[]
 for file in sorted((workspace/'阅读文本').glob('*.md')):
  raw=file.read_text(); num=file.name[:2]; title=raw.splitlines()[0].lstrip('# ')
@@ -27,7 +36,7 @@ for file in sorted((workspace/'阅读文本').glob('*.md')):
  questions=next((v for k,v in sections.items() if k.startswith('Questions')),'')
  translation=next((v for k,v in sections.items() if '译文' in k),'')
  notes=[clean(l[2:]) for k,v in sections.items() if any(x in k for x in ['词汇','表达','新词']) for l in v.splitlines() if l.startswith('- ')]
- article={'id':'r'+num,'number':num,'title':title,'level':'A2','kind':'趣味拓展' if int(num)>=6 else '我的阅读','status':'已完成阅读' if num=='01' else '已提交写作' if num=='03' else '待学习','paragraphs':[clean(x) for x in body.strip().split('\n\n') if x.strip()], 'questions':[clean(x) for x in re.findall(r'^\d\. (.+)$',questions,re.M)],'translation':[clean(x) for x in translation.strip().split('\n\n') if x.strip()], 'notes':notes}
+ article={'id':'r'+num,'number':num,'title':title,'level':'A2','kind':'趣味拓展' if int(num)>=6 else '我的阅读','status':'已完成阅读' if completed(article_events.get(num)) else '已提交写作' if num=='03' else '待学习','paragraphs':[clean(x) for x in body.strip().split('\n\n') if x.strip()], 'questions':[clean(x) for x in re.findall(r'^\d\. (.+)$',questions,re.M)],'translation':[clean(x) for x in translation.strip().split('\n\n') if x.strip()], 'notes':notes}
  article['wordCount']=len(re.findall(r"[A-Za-zÀ-ÿŒœ]+",body))
  articles.append(article)
 # Attach real reading sentences as contextual examples, without fabricating learning.
@@ -50,15 +59,17 @@ for line in record.split('## 学习事件总览',1)[1].split('<a id=',1)[0].spli
  section=re.search(r'^## '+eid+r'\b.*?(?=^## |\Z)',record,re.M|re.S)
  if eid=='WWEB':section=re.search(r'<!-- cijian-reviews:start -->.*?<!-- cijian-reviews:end -->',record,re.S)
  ids=list(dict.fromkeys(re.findall(r'\b(V\d{4})\b',section[0] if section else '')))
+ if section and re.search(r'^- 同一会话归并：',section[0],re.M):continue
  if eid=='H001': ids=[w['id'] for w in words if any('Leçon' in s for s in w['sources'])]
- if eid.startswith('R'):state='待学习 · 材料准备'
+ pending=eid.startswith('R') and not completed(eid)
+ if eid.startswith('R'):state='待学习 · 材料准备' if pending else status
  elif eid.startswith('D'):state='对话学习 · 含辨义、形式与拓展'
  elif eid=='W001':state='已提交独立写作 · 按用户约定完成相关阅读'
  elif eid=='S001':state='已完成阅读 · 回忆题未提交'
  elif eid.startswith('L'):state=status
  elif eid=='WWEB':state='网站词义识别 · 按实际作答日期记录'
  else:state='已报告学过 · 历史日期未记录'
- events.append({'id':eid,'date':date,'title':title,'status':state,'wordIds':[i for i in ids if i in byid],'pending':eid.startswith('R')})
+ events.append({'id':eid,'date':date,'title':title,'status':state,'wordIds':[i for i in ids if i in byid],'pending':pending})
 data['learningEvents']=events
 p.write_text(json.dumps(data,ensure_ascii=False,separators=(',',':')))
 print(f'{len(articles)} readings; {len(events)} curated learning summaries')

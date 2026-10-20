@@ -50,3 +50,16 @@ test('curated entries contain specific usages and memory explanations, outside l
  const memories=new Set();for(const k of Object.values(reader.lexicon)){assert.ok(k.summary);assert.ok(k.uses.length);assert.ok(k.memory.length>15);memories.add(k.memory);for(const u of k.uses){assert.ok(u.pattern&&u.explain);}if(k.etym)assert.match(k.etym.url,/^https:\/\//);}
  assert.ok(memories.size>70);assert.ok(reader.lexicon.disposer.etym);assert.ok(reader.lexicon.part.uses.length>1);
 });
+
+test('reading 02 keeps noun, verb and relative-pronoun evidence distinct',()=>{
+ assert.equal(at('À la gare, Sami l’attend devant l’entrée.','l’entrée').wordId,'V1120');
+ assert.equal(at('Emma commande un chocolat chaud.','commande').wordId,'V0159');
+ assert.equal(at('Une heure plus tard, ils arrivent dans une petite ville qu’ils ne connaissent pas encore.','qu’ils').wordId,'V0666');
+});
+test('reading completion follows the learning event and merged questions do not duplicate it',()=>{
+ const article=data.articles.find(a=>a.id==='r02'),event=data.learningEvents.find(e=>e.id==='R002');
+ assert.equal(article.status,'已完成阅读');assert.equal(event.pending,false);
+ assert.ok(event.wordIds.includes('V0738'));assert.ok(event.wordIds.includes('V1126'));
+ assert.ok(!data.learningEvents.some(e=>e.id==='D005'));
+ assert.equal(data.articles.find(a=>a.id==='r04').status,'待学习');
+});

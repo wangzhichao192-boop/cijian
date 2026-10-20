@@ -72,6 +72,8 @@ export function makeContextEngine(data,glossary={},lexicon={}){
   }}if(phrase)break;}
   if(!phrase&&!settings.components){const normalized=normalizeForm(sentence);for(const f of fixed){let at=normalized.indexOf(f.text);while(at>=0){const end=at+f.text.length,left=normalized[at-1],right=normalized[end];if(start>=at&&start+token.length<=end&&!/[a-zà-ÿœ]/i.test(left||'')&&!/[a-zà-ÿœ]/i.test(right||'')){phrase={lemma:f.text,text:sentence.slice(at,end),meaning:f.word.meaning,start:at,end};break;}at=normalized.indexOf(f.text,at+1);}if(phrase)break;}}
   if(phrase){lemma=phrase.lemma;meaning=phrase.meaning;reason=phrase.lemma==='disposer de'?'动词原形是 disposer；这里带 de，说明有资源可供使用。':'这里使用整个表达 '+phrase.lemma+'，不是逐词相加的意思。';sense=lemma;}
+  if(!lemma&&surface==='entrée'&&elision?.[1]==='l'){lemma='entrée';pos='名词';meaning='入口；入口处';sense='entrance';reason='l’entrée 是名词短语；这里不是 entrer 的动词形式。';}
+  if(!lemma&&surface==='commande'&&/\b(?:je|tu|il|elle|on|emma)\s*$/.test(before)){lemma='commander';pos='动词';meaning='点餐；点一份饮品或食物';sense='order';reason='这里的 commande 是主语所做的动作，来自 commander；不是订单名词 commande。';}
   if(!lemma&&surface==='part'){if(/\b(?:une|la|sa|ta|ma|petite|dernière|chaque|leur)\s*$/.test(before)){lemma='part';pos='名词';meaning='一份；一部分';reason='这里说的是分出来的一份，属于阴性名词 une part。';}else {lemma='partir';pos='动词';meaning='离开；出发';reason='part 是 partir 的直陈式现在时第三人称单数。';}sense=lemma;}
   if(!lemma&&surface==='suis'){const followsObject=/^\s+(?:ce|cette|ces|le|la|les|un|une|mon|ma|mes|son|sa|ses)\s+(?:chemin|route|cours|conseil|guide|personne|ami|amie|professeur)/.test(after);lemma=followsObject?'suivre':'être';pos='动词';meaning=followsObject?'沿着；跟随':'是；处于某种状态';reason='suis 在这里是 '+lemma+' 的直陈式现在时第一人称单数。';sense=lemma;}
   if(!lemma&&surface==='marché'){const verb=/\b(?:ai|as|a|avons|avez|ont|avait|avais|avaient|ayant)(?:\s+(?:déjà|beaucoup|bien|longtemps|encore|souvent|vite|trop|peu)){0,4}\s*$/.test(before);lemma=verb?'marcher':'marché';pos=verb?'动词':'名词';meaning=verb?'走路':'市场';reason=verb?'前面有 avoir 助动词；marché 是 marcher 的过去分词。':'这里指可以买卖东西的市场：le marché。';sense=lemma;}
@@ -81,7 +83,7 @@ export function makeContextEngine(data,glossary={},lexicon={}){
   if(!lemma&&surface==='en'){lemma='en';pos=/\b(?:y|ou|pouvez|veux|peut|peux|je|tu|il|elle|on|nous|vous|ils|elles|n')\s*$/.test(before)||/^(?:\s+(?:ai|as|a|ont|laisser|prendre|reste|faut|veux|veut))/.test(after)?'代词':'介词';meaning=pos==='代词'?'代替前面提到的事物或数量中的一部分':'在……中；以……方式／材料';sense=pos;}
   if(!lemma&&['que','qu'].includes(surface)||!lemma&&elision?.[1]==='qu'){
    lemma='que';const content=/\b(?:dit|disent|dire|pense|pensent|sait|sais|savent|savoir|compte|répond|explique|crois|croit|espère|veux|veut|voulais|voudrais)\s*$/.test(before);
-   if(/(?:plus|moins|aussi)[^.!?]*$/.test(before)){pos='连接词';meaning='比较结构中的“比／和……一样”';reason='与前面的比较词一起理解，不是关系代词。';}
+   if(/(?:plus|moins|aussi)[^.!?,;:]*$/.test(before)){pos='连接词';meaning='比较结构中的“比／和……一样”';reason='与前面的比较词一起理解，不是关系代词。';}
    else if(/est-ce\s*$/.test(before)){pos='连接词';meaning='est-ce que 疑问结构的一部分';reason='这组表达帮助构成一般疑问句，不逐词翻译。';}
    else if(content){pos='连接词';meaning='引出所说、所想或意识到的事实';reason='que 后面接一个完整事实，作为前面表达的内容。';}
    else{pos='代词';meaning='指回前面的事物，在后面的从句里作宾语';reason='把前面的事物代回从句，就能找到这里 que 的作用。';}
