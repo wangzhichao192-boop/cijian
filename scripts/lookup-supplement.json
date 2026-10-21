@@ -510,5 +510,66 @@
   },
   "verbe": {
     "meaning": "verbe｜动词"
+  },
+  "shanghai": {
+    "lemma": "Shanghai",
+    "pos": "专名",
+    "meaning": "上海"
+  },
+  "tes": {
+    "lemma": "ton",
+    "pos": "限定词",
+    "meaning": "你的（tes用于复数名词）",
+    "wordId": "V0804"
+  },
+  "autour": {
+    "lemma": "autour de",
+    "pos": "介词短语",
+    "meaning": "在……周围"
+  },
+  "bonbons": {
+    "lemma": "bonbon",
+    "pos": "名词",
+    "meaning": "糖果，bonbon的复数",
+    "wordId": "V1239"
+  },
+  "bruit": {
+    "lemma": "bruit",
+    "pos": "名词",
+    "meaning": "声音、噪声"
+  },
+  "m’agace": {
+    "lemma": "agacer",
+    "pos": "动词",
+    "meaning": "使我烦躁，m’为直接宾语",
+    "wordId": "V1238"
+  },
+  "occupe": {
+    "lemma": "occuper",
+    "pos": "动词",
+    "meaning": "担任、占据；这里指担任教席"
+  },
+  "philosophie": {
+    "lemma": "philosophie",
+    "pos": "名词",
+    "meaning": "哲学"
+  },
+  "pourrais": {
+    "lemma": "pouvoir",
+    "pos": "动词",
+    "meaning": "可以／也许能够；条件式第二人称单数，提出建议",
+    "wordId": "V0629"
+  },
+  "problèmes": {
+    "lemma": "problème",
+    "pos": "名词",
+    "meaning": "问题、麻烦；复数",
+    "wordId": "V1259"
+  },
+  "sales": {
+    "lemma": "sale",
+    "pos": "形容词",
+    "meaning": "脏的；复数形式",
+    "wordId": "V1236"
   }
 }
