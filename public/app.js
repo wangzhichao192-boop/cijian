@@ -134,7 +134,7 @@ async function init(){
   if(state.active){$('#topic').value=['all','生活日常','表达辨析','出行通知','分类环保'].includes(state.active.topic)?state.active.topic:'all';}else startRound();
   await loadRecordings();
   reading=createReading({data,setView,getState:()=>state,starButton,masteryButton,audioButton,announce,onLookup:()=>{if(state.active&&!state.active.answers[state.active.index]){state.active.lookupUsed=true;persist();}}});await reading.ready;
-  initRelax();renderStats();setView(initialView||'review');installInlineLookup(reading);
+  initRelax({qa:qaMode,announce});renderStats();setView(initialView||'review');installInlineLookup(reading);
   sync=connectSync({key:storageKey,data,history:cardHistory,enabled:!qaMode&&!loadError,getState:()=>state,apply:merged=>{state=merged;persist(true);renderStats();reading?.refreshMarks();if(view==='journal')renderJournal();if(view==='library')renderLibrary();if(view==='review')renderCard();},onReady:()=>{syncReady=true;if(state.active?.mode==='daily'&&!state.active?.answers.some(Boolean)){const previousView=view;startRound('daily');if(previousView!=='review')setView(previousView);}else{reconcileRound();renderCard();}}});
   document.addEventListener('click',event=>{
     const b=event.target.closest('button,a');if(!b)return;

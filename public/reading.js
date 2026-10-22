@@ -5,7 +5,7 @@ import {createWordHelp} from './word-help.js';
 export function createReading({data,setView,getState,announce,onLookup,starButton,masteryButton,audioButton}){
  let selected=null,marks=true,sourceWord=null,sourceParagraph=null,rendered=null,mode='original',bundle,engine,help;
  const byId=new Map(data.words.map(w=>[w.id,w])),player=createReaderPlayer(announce),expanded=new Set(),collapsed=new Set();
- const ready=fetch('reader-data.json').then(r=>{if(!r.ok)throw Error('reader-data');return r.json();}).then(b=>{bundle=b;engine=makeContextEngine(data,b.glossary,b.lexicon);help=createWordHelp({data,bundle,engine,text,getState,onLookup,starButton,masteryButton,audioButton,announce});}).catch(()=>{announce('阅读帮助暂时未加载成功，刷新后可重试。',true);});
+ const ready=fetch('reader-data.json').then(r=>{if(!r.ok)throw Error('reader-data');return r.json();}).then(b=>{bundle=b;engine=makeContextEngine(data,b.glossary,b.lexicon,b.curated);help=createWordHelp({data,bundle,engine,text,getState,onLookup,starButton,masteryButton,audioButton,announce});}).catch(()=>{announce('阅读帮助暂时未加载成功，刷新后可重试。',true);});
  function resolution(fr,t){return bundle?.contexts[fr]?.find(r=>r.start===t.start&&r.token===t.text)||engine?.resolve(fr,t.text,t.start);}
  function weak(r,fr){if(!marks||!r?.wordId||r.ambiguous||getState().masteredOps?.some(o=>o.wordId===r.wordId&&o.saved))return false;const events=getState().events.filter(e=>e.wordId===r.wordId&&e.example===fr).sort((a,b)=>a.at.localeCompare(b.at));return events.length?!events.at(-1).correct:!!byId.get(r.wordId)?.needsPractice&&!bundle.lexicon[r.lemma]?.uses?.length;}
  function text(fr,markWeak=true,options={}){

@@ -15,6 +15,13 @@
       "when": 1792495850411,
       "tag": "0001_bored_harpoon",
       "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "6",
+      "when": 1792602742167,
+      "tag": "0002_old_old_lace",
+      "breakpoints": true
     }
   ]
 }

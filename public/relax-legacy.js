@@ -1,0 +1,42 @@
+export const notes=[
+ ['joke','Mon réveil et moi, on n’est pas d’accord sur l’heure du matin.','我的闹钟和我，对早晨该几点开始意见不一。'],
+ ['joke','J’ai acheté un livre sur le rangement. Maintenant, je ne le trouve plus.','我买了一本整理收纳的书。现在找不到它了。'],
+ ['joke','Je fais du sport : je cours après le bus.','我有运动：追公交车。'],
+ ['joke','Mon café est froid. J’ai passé trop de temps à le prendre en photo.','我的咖啡凉了。我给它拍照拍了太久。'],
+ ['joke','Je parle à mes plantes. Elles ne répondent pas, mais elles restent.','我跟植物说话。它们不回答，但也没走。'],
+ ['joke','Je voulais faire une petite sieste. Mon lit avait un autre programme.','我本来只想小睡一下。我的床另有安排。'],
+ ['dialogue','— Tu veux un café ?\n— Oui, et cinq minutes sans rien faire.','——喝杯咖啡吗？\n——好，还要五分钟什么都不做的时间。'],
+ ['dialogue','— Tu cherches quoi ?\n— Mes lunettes.\n— Elles sont sur ta tête.','——你在找什么？\n——我的眼镜。\n——就在你头上。'],
+ ['dialogue','— On sort ?\n— Il pleut.\n— Alors, on regarde la pluie.','——出去吗？\n——下雨了。\n——那我们看雨吧。'],
+ ['dialogue','— Tu as un programme pour dimanche ?\n— Oui : ne pas avoir de programme.','——周日有什么安排？\n——有：不做安排。'],
+ ['dialogue','— Tu veux la dernière part ?\n— Je pensais que tu ne demanderais jamais !','——最后一块你要吗？\n——我还以为你永远不会问呢！'],
+ ['dialogue','— Pourquoi tu souris ?\n— Le pain est encore chaud.','——你为什么笑？\n——面包还是热的。'],
+ ['gentle','Tu peux prendre ton temps. Le café aussi doit refroidir.','你可以慢慢来。咖啡也需要时间放凉。'],
+ ['gentle','Aujourd’hui, une petite chose suffit.','今天，做一件小事就够了。'],
+ ['gentle','Tu n’as pas besoin de tout finir ce soir.','你不需要今晚就把所有事做完。'],
+ ['gentle','Ouvre la fenêtre. Écoute un instant.','打开窗，静静听一会儿。'],
+ ['gentle','Il reste peut-être un peu de soleil au coin de la rue.','街角也许还留着一点阳光。'],
+ ['gentle','Un jour calme peut être un très beau jour.','平静的一天，也可以是很好的一天。'],
+];
+export const cats=[
+ ['Aujourd’hui, je suis très occupé : dormir, puis dormir encore.','今天我很忙：睡觉，然后再睡觉。'],
+ ['Cette chaise est à toi ? Maintenant, elle est à moi.','这把椅子是你的？现在是我的了。'],
+ ['Je ne suis pas paresseux. J’économise mon énergie.','我不是懒。我在节约能量。'],
+ ['Tu travailles ? Très bien. Je vais dormir sur ton clavier.','你在工作？很好。我去你的键盘上睡。'],
+ ['La boîte est petite, mais mon ambition est grande.','盒子很小，但我的志向很大。'],
+ ['J’ai faim. Oui, je sais : je viens de manger.','我饿了。对，我知道：我刚吃过。'],
+ ['Il pleut dehors. Heureusement, je suis responsable du canapé.','外面下雨了。幸好我的职责是看管沙发。'],
+ ['Tu peux me caresser. Trois fois. Après, on verra.','你可以摸摸我。三下。之后再说。'],
+ ['J’ai regardé un oiseau pendant une heure. Quelle journée !','我看了一个小时的鸟。多么充实的一天！'],
+ ['Je ne fais rien. Et je le fais très bien.','我什么也没做。而且做得很好。'],
+ ['Le soleil a bougé. Je dois changer de place. Encore du travail !','太阳挪位置了。我得换个地方。又有活儿干了！'],
+ ['Miaou. Traduction : ouvre la porte. Non, l’autre porte.','喵。翻译：开门。不，是另一扇门。']
+];
+export const shop=[
+ {id:'bread',name:'une baguette',zh:'一根法棍',fr:'La boulangère garde une baguette pour son voisin. Il arrive toujours cinq minutes avant la fermeture.',story:'面包师给邻居留了一根法棍。他总是在关门前五分钟赶来。'},
+ {id:'coffee',name:'un café',zh:'一杯咖啡',fr:'Cette tasse est pour toi. Le serveur a dessiné un petit cœur dans la mousse.',story:'这杯是给你的。服务员在奶泡里画了一颗小小的心。'},
+ {id:'menu',name:'la carte',zh:'菜单',fr:'Sur la carte, il y a un gâteau mystérieux. Le serveur sourit : « Le mystère, c’est qu’il n’en reste plus ! »',story:'菜单上有一款神秘蛋糕。服务员笑了：“神秘之处在于——已经卖光啦！”'},
+ {id:'plant',name:'une plante',zh:'一盆植物',fr:'Cette plante s’appelle Oscar. Personne ne sait pourquoi. Mais tout le monde lui dit bonjour.',story:'这盆植物叫 Oscar。没人知道为什么，但每个人都会跟它打招呼。'},
+ {id:'book',name:'un livre',zh:'一本书',fr:'Quelqu’un a laissé un livre sur la table. Entre deux pages, il y a un message : « Bonne journée ! »',story:'有人把一本书留在桌上。书页间夹着一张纸条：“祝你今天愉快！”'},
+ {id:'cat',name:'un chat',zh:'一只猫',fr:'Le chat dort près de la fenêtre. Il ne paie jamais son café. Il ne boit pas de café non plus.',story:'猫在窗边睡觉。它从来不付咖啡钱。当然，它也从来不喝咖啡。'},
+];

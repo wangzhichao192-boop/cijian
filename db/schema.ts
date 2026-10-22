@@ -10,3 +10,8 @@ export const favorites = sqliteTable("favorites", {
 export const mastery = sqliteTable("mastery", {
  userId:text("user_id").notNull(), wordId:text("word_id").notNull(), saved:integer("saved").notNull(), changedAt:text("changed_at").notNull(), operationId:text("operation_id").notNull()
 }, t=>[uniqueIndex("mastery_user_word").on(t.userId,t.wordId)]);
+
+// Leisure preferences are separate from learning evidence.
+export const leisure = sqliteTable("leisure", {
+ userId:text("user_id").notNull(), itemKey:text("item_key").notNull(), value:text("value").notNull(), changedAt:text("changed_at").notNull(), operationId:text("operation_id").notNull()
+}, t=>[uniqueIndex("leisure_user_item").on(t.userId,t.itemKey)]);

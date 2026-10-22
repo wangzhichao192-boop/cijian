@@ -53,7 +53,7 @@ const phraseRules=[
  ['ne…plus',/\bne\b[^.!?;]*?\bplus\b|\bn['’][^.!?;]*?\bplus\b/giu,'不再……'],
  ['ne…pas',/\bne\b[^.!?;]*?\bpas\b|\bn['’][^.!?;]*?\bpas\b/giu,'不……'],
 ];
-export function makeContextEngine(data,glossary={},lexicon={}){
+export function makeContextEngine(data,glossary={},lexicon={},curated={}){
  const byId=new Map(data.words.map(w=>[w.id,w])),byLemma=new Map();
  for(const w of data.words){const key=bare(w.word);if(!byLemma.has(key))byLemma.set(key,[]);byLemma.get(key).push(w);}
  const find=(lemma,pos)=>{const list=byLemma.get(bare(lemma))||[],filters={'动词':/动|verbe|^v\b/i,'名词':/名|^n\b/i,'代词':/代|pron/i,'介词':/介|prép/i,'形容词':/形容|adj/i,'副词':/副|adv/i,'限定词':/形容|限定|冠/i,'冠词':/冠|article/i,'连接词':/连|conj/i};return filters[pos]?list.find(w=>filters[pos].test(w.pos)):list[0];};
@@ -117,11 +117,11 @@ export function makeContextEngine(data,glossary={},lexicon={}){
    reason=postal?'这里是阴性 la poste，指邮政或邮局。':'这里是阳性 poste，指职位或岗位。';
   }
   if(!lemma){const g=glossary[surface]||glossary[raw];const explicit=g?.meaning?.includes('｜')?g.meaning.split('｜')[0]:null;
-   lemma=(formMap.get(surface)||[])[0]||explicit||surface;const word=g?.wordId?byId.get(g.wordId):find(lemma);
+   lemma=g?.lemma||(formMap.get(surface)||[])[0]||explicit||surface;const word=g?.wordId?byId.get(g.wordId):find(lemma);
    if(explicit&&explicit.includes('：'))lemma=surface;
    if(word&&!formMap.has(surface)&&!explicit)lemma=bare(word.word);
    meaning=g?.meaning?.split('｜').slice(1).join('｜')||g?.meaning||word?.meaning;
-   pos=word?.pos;
+   pos=word?.pos||g?.pos;
   }
   // Authored quiz definitions identify the target sense, never a user's score.
   let cardWordId=null;
@@ -150,6 +150,7 @@ export function makeContextEngine(data,glossary={},lexicon={}){
   const options=(byLemma.get(bare(lemma))||[]).map(w=>({id:w.id,word:w.word,pos:w.pos,meaning:w.meaning}));
   const ambiguous=!reason&&!sense&&options.length>1;
   const morph=surface!==bare(lemma)&&!phrase?'句中形式 '+original+' → '+lemma:'';
+  const override=curated[sentence]?.[start];if(override){lemma=override.lemma;meaning=override.meaning;pos=override.pos;reason=override.reason;phrase=null;word=find(lemma,pos);sense='curated:'+lemma;}
   return {token:original,lemma,meaning:meaning||'这个形式还没有可靠释义。',pos:pos||knowledge?.pos||word?.pos||'',wordId:word?.id||null,sense:sense||null,precise:!!sense,reason:reason||morph,phrase,elision:elision?elision[1]+"’ 是省音形式":null,ambiguous,options,known:!!meaning};
  }
  return {resolve,find,byId,byLemma,aliases(lemma){return [...formMap].filter(([,list])=>list.some(x=>bare(x)===bare(lemma))).map(([form])=>form).join(' ');}};

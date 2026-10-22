@@ -1,63 +1,69 @@
-import {escapeHtml as esc,shuffle} from './core.js';
-export const notes=[
- ['joke','Mon réveil et moi, on n’est pas d’accord sur l’heure du matin.','我的闹钟和我，对早晨该几点开始意见不一。'],
- ['joke','J’ai acheté un livre sur le rangement. Maintenant, je ne le trouve plus.','我买了一本整理收纳的书。现在找不到它了。'],
- ['joke','Je fais du sport : je cours après le bus.','我有运动：追公交车。'],
- ['joke','Mon café est froid. J’ai passé trop de temps à le prendre en photo.','我的咖啡凉了。我给它拍照拍了太久。'],
- ['joke','Je parle à mes plantes. Elles ne répondent pas, mais elles restent.','我跟植物说话。它们不回答，但也没走。'],
- ['joke','Je voulais faire une petite sieste. Mon lit avait un autre programme.','我本来只想小睡一下。我的床另有安排。'],
- ['dialogue','— Tu veux un café ?\n— Oui, et cinq minutes sans rien faire.','——喝杯咖啡吗？\n——好，还要五分钟什么都不做的时间。'],
- ['dialogue','— Tu cherches quoi ?\n— Mes lunettes.\n— Elles sont sur ta tête.','——你在找什么？\n——我的眼镜。\n——就在你头上。'],
- ['dialogue','— On sort ?\n— Il pleut.\n— Alors, on regarde la pluie.','——出去吗？\n——下雨了。\n——那我们看雨吧。'],
- ['dialogue','— Tu as un programme pour dimanche ?\n— Oui : ne pas avoir de programme.','——周日有什么安排？\n——有：不做安排。'],
- ['dialogue','— Tu veux la dernière part ?\n— Je pensais que tu ne demanderais jamais !','——最后一块你要吗？\n——我还以为你永远不会问呢！'],
- ['dialogue','— Pourquoi tu souris ?\n— Le pain est encore chaud.','——你为什么笑？\n——面包还是热的。'],
- ['gentle','Tu peux prendre ton temps. Le café aussi doit refroidir.','你可以慢慢来。咖啡也需要时间放凉。'],
- ['gentle','Aujourd’hui, une petite chose suffit.','今天，做一件小事就够了。'],
- ['gentle','Tu n’as pas besoin de tout finir ce soir.','你不需要今晚就把所有事做完。'],
- ['gentle','Ouvre la fenêtre. Écoute un instant.','打开窗，静静听一会儿。'],
- ['gentle','Il reste peut-être un peu de soleil au coin de la rue.','街角也许还留着一点阳光。'],
- ['gentle','Un jour calme peut être un très beau jour.','平静的一天，也可以是很好的一天。'],
-];
-export const cats=[
- ['Aujourd’hui, je suis très occupé : dormir, puis dormir encore.','今天我很忙：睡觉，然后再睡觉。'],
- ['Cette chaise est à toi ? Maintenant, elle est à moi.','这把椅子是你的？现在是我的了。'],
- ['Je ne suis pas paresseux. J’économise mon énergie.','我不是懒。我在节约能量。'],
- ['Tu travailles ? Très bien. Je vais dormir sur ton clavier.','你在工作？很好。我去你的键盘上睡。'],
- ['La boîte est petite, mais mon ambition est grande.','盒子很小，但我的志向很大。'],
- ['J’ai faim. Oui, je sais : je viens de manger.','我饿了。对，我知道：我刚吃过。'],
- ['Il pleut dehors. Heureusement, je suis responsable du canapé.','外面下雨了。幸好我的职责是看管沙发。'],
- ['Tu peux me caresser. Trois fois. Après, on verra.','你可以摸摸我。三下。之后再说。'],
- ['J’ai regardé un oiseau pendant une heure. Quelle journée !','我看了一个小时的鸟。多么充实的一天！'],
- ['Je ne fais rien. Et je le fais très bien.','我什么也没做。而且做得很好。'],
- ['Le soleil a bougé. Je dois changer de place. Encore du travail !','太阳挪位置了。我得换个地方。又有活儿干了！'],
- ['Miaou. Traduction : ouvre la porte. Non, l’autre porte.','喵。翻译：开门。不，是另一扇门。']
-];
-export const shop=[
- {id:'bread',name:'une baguette',zh:'一根法棍',fr:'La boulangère garde une baguette pour son voisin. Il arrive toujours cinq minutes avant la fermeture.',story:'面包师给邻居留了一根法棍。他总是在关门前五分钟赶来。'},
- {id:'coffee',name:'un café',zh:'一杯咖啡',fr:'Cette tasse est pour toi. Le serveur a dessiné un petit cœur dans la mousse.',story:'这杯是给你的。服务员在奶泡里画了一颗小小的心。'},
- {id:'menu',name:'la carte',zh:'菜单',fr:'Sur la carte, il y a un gâteau mystérieux. Le serveur sourit : « Le mystère, c’est qu’il n’en reste plus ! »',story:'菜单上有一款神秘蛋糕。服务员笑了：“神秘之处在于——已经卖光啦！”'},
- {id:'plant',name:'une plante',zh:'一盆植物',fr:'Cette plante s’appelle Oscar. Personne ne sait pourquoi. Mais tout le monde lui dit bonjour.',story:'这盆植物叫 Oscar。没人知道为什么，但每个人都会跟它打招呼。'},
- {id:'book',name:'un livre',zh:'一本书',fr:'Quelqu’un a laissé un livre sur la table. Entre deux pages, il y a un message : « Bonne journée ! »',story:'有人把一本书留在桌上。书页间夹着一张纸条：“祝你今天愉快！”'},
- {id:'cat',name:'un chat',zh:'一只猫',fr:'Le chat dort près de la fenêtre. Il ne paie jamais son café. Il ne boit pas de café non plus.',story:'猫在窗边睡觉。它从来不付咖啡钱。当然，它也从来不喝咖啡。'},
-];
-const catArt=`<svg viewBox="0 0 200 150" aria-hidden="true"><path d="M145 113q65 25 35-27" fill="none" stroke="#ba8663" stroke-width="17" stroke-linecap="round"/><ellipse cx="102" cy="111" rx="56" ry="29" fill="#d0a07b"/><path d="M52 85 48 27 78 48Q103 38 126 49L151 29 148 90Q100 122 52 85" fill="#d0a07b"/><path d="m55 40 3 27 15-14m68-10-3 26-14-15" fill="#e6bba7"/><path d="M70 76q9 10 17 0m26 0q9 10 17 0" fill="none" stroke="#4a4638" stroke-width="3" stroke-linecap="round"/><path d="m95 85 7 6 7-6" fill="#9e6660"/><path d="M102 91v5m0 0q-8 7-13 0m13 0q8 7 13 0" fill="none" stroke="#4a4638" stroke-width="2"/><path d="m63 88-26-4m26 12-27 5m102-14 27-4m-27 13 28 4" stroke="#795e4b" stroke-width="2"/><path d="m89 47 3 12m13-13v12m12-10-3 12" stroke="#ba8663" stroke-width="6" stroke-linecap="round"/><ellipse cx="80" cy="128" rx="16" ry="8" fill="#e4b895"/></svg>`;
-const art={
- bread:'<svg viewBox="0 0 150 90" aria-hidden="true"><ellipse cx="75" cy="73" rx="65" ry="9" fill="#bd9b72" opacity=".3"/><g transform="rotate(-20 75 45)"><rect x="12" y="24" width="128" height="39" rx="20" fill="#d6a256"/><path d="m40 28-12 23m38-23-12 23m38-23-12 23m38-23-12 23" stroke="#f8d99a" stroke-width="7" stroke-linecap="round"/></g></svg>',
- coffee:'<svg viewBox="0 0 110 100" aria-hidden="true"><ellipse cx="52" cy="84" rx="42" ry="10" fill="#ded6c1"/><path d="M77 39h11q21 28-14 27" fill="none" stroke="#fcfaf1" stroke-width="9"/><path d="M20 36h60v25q0 24-30 24T20 61Z" fill="#fffdf6"/><ellipse cx="50" cy="37" rx="30" ry="8" fill="#956b4b"/><path d="M46 35q-10-9-13 0 1 5 13 8 14-8 10-12-5-5-10 4" fill="#e9d5ac"/><path d="M38 23q-8-9 0-17m21 17q8-9 0-17" stroke="#fffdf6" stroke-width="3" fill="none" opacity=".8"/></svg>',
- menu:'<svg viewBox="0 0 100 120" aria-hidden="true"><rect x="15" y="8" width="70" height="100" rx="5" fill="#405f51" stroke="#bd9b72" stroke-width="5"/><text x="50" y="38" text-anchor="middle" fill="#fff9e8" font-family="Georgia" font-size="14">MENU</text><path d="M30 54h40M30 67h30M30 80h35" stroke="#c9d6bd" stroke-width="2"/></svg>',
- plant:'<svg viewBox="0 0 110 130" aria-hidden="true"><path d="M54 90V34m0 34L30 51m24 2 23-20" stroke="#59735b" stroke-width="4"/><ellipse cx="30" cy="47" rx="12" ry="23" transform="rotate(-40 30 47)" fill="#829575"/><ellipse cx="75" cy="31" rx="12" ry="23" transform="rotate(35 75 31)" fill="#66825f"/><ellipse cx="55" cy="24" rx="10" ry="22" fill="#96a980"/><path d="M28 85h54l-8 38H36Z" fill="#c98668"/><path d="M25 84h60v9H25Z" fill="#d59a7b"/></svg>',
- book:'<svg viewBox="0 0 120 90" aria-hidden="true"><path d="m12 22 47 9 47-9v51L59 83 12 73Z" fill="#d09072"/><path d="m18 15 41 10 41-10v51L59 76 18 66Z" fill="#fff9e8"/><path d="M59 25v51m-33-45 24 5m-24 5 24 5m18-10 24-5m-24 15 24-5" stroke="#c8b99b" stroke-width="2"/></svg>',cat:catArt};
-export function initRelax(){
- const host=document.querySelector('#relax-content');let category='all',bags={},catBag=[],note=null,cat=null;
- const labels={joke:'一点小幽默',dialogue:'迷你对话',gentle:'温柔一句'};
- const draw=(name,items)=>{if(!bags[name]?.length)bags[name]=shuffle(items);return bags[name].pop();};
- function speech(fr){return `<button class="text-btn relax-audio" data-speak="${esc(fr)}">♫ 听法语</button>`;}
- function bilingual(fr,zh){return `<p class="relax-french" lang="fr">${esc(fr)}</p>${speech(fr)}<details class="relax-translation"><summary>翻开中文</summary><p>${esc(zh)}</p></details>`;}
- host.innerHTML=`<div class="pause-tabs" aria-label="轻松玩法"><button data-pause="paper" class="selected">随手抽一张</button><button data-pause="shop">逛一家小店</button><button data-pause="cat">小猫碎碎念</button></div><section id="pause-paper" class="pause-pane"><div class="paper-controls"><label for="paper-kind">今天想抽什么</label><select id="paper-kind"><option value="all">随缘，都可以</option><option value="joke">一点小幽默</option><option value="dialogue">迷你对话</option><option value="gentle">温柔一句</option></select></div><article class="little-paper" id="little-paper" aria-live="polite"></article><button class="primary draw-paper" id="draw-paper">再拆一张小纸条 ↗</button><p class="pause-caption">原创小句 · 想停就停，随时再来。</p></section><section id="pause-shop" class="pause-pane" hidden><div class="shop-scene" aria-label="可以点一点的咖啡小店"><div class="shop-sign">LE PETIT REPOS<small>一间可以慢下来的小店</small></div><div class="shop-window"><i class="window-sun"></i><i class="window-hill"></i></div><div class="shop-shelf"></div><div class="shop-counter"></div>${shop.map(s=>`<button class="shop-object shop-${s.id}" data-shop="${s.id}" aria-label="看看${s.zh}">${art[s.id]}<span>${s.zh}</span></button>`).join('')}</div><p class="pause-caption">点点面包、菜单，或者窗边的小猫。</p><article id="shop-story" class="shop-story" aria-live="polite"><p class="eyebrow">BIENVENUE</p><h2>随便坐，今天不赶时间。</h2><p>店里的每件小东西，都有一句话想告诉你。</p></article></section><section id="pause-cat" class="pause-pane" hidden><div class="cat-corner"><p class="eyebrow">LE CHAT A QUELQUE CHOSE À DIRE</p><button id="chatty-cat" class="chatty-cat" aria-label="点小猫，听它说一句">${catArt}</button><span class="cat-name">Moka · 本店休息主管</span><article id="cat-speech" class="cat-speech" aria-live="polite"></article><p class="pause-caption">再点一下小猫，听听它还想说什么。</p></div></section>`;
- function paper(){note=draw(category,notes.filter(n=>category==='all'||n[0]===category));document.querySelector('#little-paper').innerHTML=`<span class="paper-tape" aria-hidden="true"></span><p class="eyebrow">UN PETIT BILLET · ${labels[note[0]]}</p>${bilingual(note[1],note[2])}<span class="paper-signature">pour toi ♡</span>`;}
- function meow(){if(!catBag.length)catBag=shuffle(cats);cat=catBag.pop();document.querySelector('#cat-speech').innerHTML=bilingual(...cat);const b=document.querySelector('#chatty-cat');b.classList.remove('cat-bounce');void b.offsetWidth;b.classList.add('cat-bounce');}
- function select(name){for(const p of ['paper','shop','cat'])document.querySelector('#pause-'+p).hidden=name!==p;host.querySelectorAll('[data-pause]').forEach(b=>{b.classList.toggle('selected',b.dataset.pause===name);b.setAttribute('aria-pressed',String(b.dataset.pause===name));});}
- host.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;if(b.dataset.pause)select(b.dataset.pause);if(b.id==='draw-paper')paper();if(b.id==='chatty-cat')meow();if(b.dataset.shop){const s=shop.find(s=>s.id===b.dataset.shop);host.querySelectorAll('[data-shop]').forEach(x=>x.setAttribute('aria-pressed',String(x===b)));document.querySelector('#shop-story').innerHTML=`<p class="eyebrow">DANS NOTRE PETIT CAFÉ</p><h2 lang="fr">${esc(s.name)} <small>${esc(s.zh)}</small></h2>${bilingual(s.fr,s.story)}${s.id==='cat'?'<button class="secondary" data-pause="cat">听小猫继续碎碎念 →</button>':''}`;document.querySelector('#shop-story').scrollIntoView({block:'nearest',behavior:'smooth'});}});
- document.querySelector('#paper-kind').onchange=e=>{category=e.target.value;paper();};paper();meow();select('paper');
+import {escapeHtml as esc} from './core.js';
+import {notes,cats,shop} from './relax-legacy.js';
+import {catArt,art} from './relax-art.js';
+import {shopEpisodes,catEpisodes,originalLines} from './relax-content.js';
+import {literaryCards} from './relax-literature.js';
+import {RELAX_KEY,todayKey,dayIndex,dailyContent,valuesOf,choosePaper,storyState} from './relax-state.js';
+import {createRelaxStore} from './relax-sync.js';
+import {recordingFor,stopAudio} from './audio.js';
+export {notes,cats,shop};
+export const paperCards=[...notes.map((n,i)=>({id:'original-'+String(i+1).padStart(2,'0'),kind:n[0],fr:n[1],zh:n[2],provenance:'original',author:'词间',work:'原创小纸条'})),...literaryCards];
+export const relaxLines=()=>[...originalLines(),...literaryCards.flatMap(c=>[{fr:c.fr,zh:c.zh},...(c.easyFr?[{fr:c.easyFr,zh:c.easyZh}]:[])])];
+const labels={joke:'一点小幽默',dialogue:'迷你对话',gentle:'温柔一句',poem:'诗的一角',book:'书里的一句话',maxim:'格言与思考'};
+export function initRelax({qa=false,announce=()=>{}}={}){
+ const host=document.querySelector('#relax-content');if(!host)return;
+ let pane='paper',category='all',paper=null,savedOnly=false,catId=null,storyId=null,store,ready=false,currentDate=todayKey(),rendering=false,paintAgain=false,meta={status:'正在连接…',ready:false,ops:[]};
+ const V=()=>valuesOf(store?.get()||meta.ops);
+ const set=(key,value)=>store.set(key,value);
+ const saved=id=>V()['paper:saved:'+id]===true;
+ const speech=fr=>recordingFor(fr)?`<button class="text-btn relax-audio" data-speak="${esc(fr)}">♫ 听法语</button>`:'<span class="audio-pending">配音待补充</span>';
+ function bilingual(fr,zh){return `<div class="relax-passage"><p class="relax-french" lang="fr">${esc(fr)}</p><div class="relax-tools">${speech(fr)}<button class="translation-toggle" data-relax-translate aria-expanded="false">译</button></div><p class="relax-zh" hidden>${esc(zh)}</p></div>`;}
+ host.innerHTML=`<div class="pause-tabs" aria-label="轻松玩法">${[['paper','随手抽一张'],['shop','逛一家小店'],['cat','小猫碎碎念']].map(([id,t])=>`<button data-pause="${id}" aria-pressed="${id==='paper'}" class="${id==='paper'?'selected':''}">${t}</button>`).join('')}</div><div class="pause-status"><span>LE PETIT REPOS</span><button id="relax-sync-status" class="text-btn">正在连接…</button></div><section id="pause-paper" class="pause-pane"><div class="paper-controls"><label class="paper-kind-label">挑一种<select id="paper-kind"><option value="all">随缘，都可以</option>${Object.entries(labels).map(([id,t])=>`<option value="${id}">${t}</option>`).join('')}</select></label><button class="text-btn" id="paper-shelf" aria-pressed="false">♡ 我的纸条</button></div><div id="paper-saved-list" hidden></div><article class="little-paper" id="little-paper" aria-live="polite"></article><button class="primary draw-paper" id="draw-paper">再拆一张 ↗</button><p class="pause-caption">喜欢就留一张，想走就走。</p></section><section id="pause-shop" class="pause-pane" hidden><div class="relax-day-heading"><div><span class="section-kicker" id="shop-day-label"></span><h2 id="shop-title"></h2></div><label class="archive-label">换个故事<select id="shop-archive" aria-label="选择小店故事">${shopEpisodes.map(s=>`<option value="${s.id}">${s.title}</option>`).join('')}</select></label></div><div id="shop-scene" class="shop-scene" role="group"></div><article id="shop-story" class="shop-story" aria-live="polite"></article></section><section id="pause-cat" class="pause-pane" hidden><div class="relax-day-heading"><span id="cat-day-label" class="section-kicker"></span><label class="archive-label">往日碎碎念<select id="cat-archive" aria-label="选择小猫话题"></select></label></div><div class="cat-corner"><button id="chatty-cat" class="chatty-cat" aria-label="轻轻摸摸 Moka">${catArt}</button><span class="cat-name">Moka · 本店休息主管</span><p id="cat-touch" class="cat-touch" aria-live="polite">点一下，跟主管打个招呼。</p><article id="cat-speech" class="cat-speech" aria-live="polite"></article></div></section>`;
+ function canSee(){return !document.querySelector('#relax-view')?.hidden&&!document.hidden;}
+ function rememberPaper(){if(ready&&pane==='paper'&&paper&&canSee())set('paper:seen:'+paper.id,new Date().toISOString());}
+ function draw(){if(!ready)return;const all=paperCards.filter(c=>(category==='all'||c.kind===category)&&(!savedOnly||saved(c.id)));paper=choosePaper(all,store?.get()||meta.ops,paper?.id);renderPaper();rememberPaper();}
+ function renderPaper(){const el=host.querySelector('#little-paper');const shelfNode=host.querySelector('#paper-saved-list');shelfNode.hidden=!savedOnly;shelfNode.innerHTML=savedOnly?`<p class="shelf-label">${paperCards.filter(c=>saved(c.id)).length} 张留给以后的纸条</p><div class="saved-paper-list">${paperCards.filter(c=>saved(c.id)).map(c=>`<button data-open-paper="${c.id}">${esc(c.fr.slice(0,58))}${c.fr.length>58?'…':''}</button>`).join('')}</div>`:'';if(!paper){el.innerHTML=`<p class="eyebrow">POUR PLUS TARD</p><p class="relax-empty">${!ready?'正在取出小纸条…':savedOnly?'还没有收藏这种纸条。喜欢的句子，可以点一下「留住」。':'这里暂时没有纸条。'}</p>`;return;}const n=paper;el.innerHTML=`<span class="paper-tape" aria-hidden="true"></span><div class="paper-topline"><p class="eyebrow">${labels[n.kind]}</p><button class="paper-save" data-paper-save="${n.id}" aria-pressed="${saved(n.id)}">${saved(n.id)?'♥ 已留下':'♡ 留住'}</button></div>${bilingual(n.fr,n.zh)}<p class="paper-credit">${esc(n.author)}<span>${esc(n.work)}${n.provenance==='quote'?' · 原文节选':''}</span></p>${n.note?`<details class="paper-context"><summary>读懂这一句</summary><p>${esc(n.note)}</p>${n.easyFr?`<p class="section-kicker">换成简单法语 · 本站改写</p>${bilingual(n.easyFr,n.easyZh)}`:''}<p class="paper-source">中文为本站译文 · <a href="${esc(n.source)}" target="_blank" rel="noopener noreferrer">核对原文 ↗</a></p></details>`:''}`;
+ }
+ function currentStory(){return shopEpisodes.find(s=>s.id===storyId)||dailyContent(currentDate).shop;}
+ function renderShop(){const s=currentStory(),v=V(),path=v['shop:'+s.id]?.path||[],decor=Object.fromEntries(Object.entries(v).filter(([k])=>k.startsWith('decor:')).map(([k,val])=>[k.slice(6),val])),state=storyState(s,path,{...decor,window:'open',book:'default',letter:'hidden',cup:'here',sign:'open',night:'no',cat:s.id==='chair'?'chair':decor.cat||'chair',message:'',drawing:'',seat:''}),step=path.length,choice=step?(step===1?s.choices:s.second.choices).find(c=>c.id===path[step-1]):null;
+ host.querySelector('#shop-title').textContent=s.title;host.querySelector('#shop-day-label').textContent=s.id===dailyContent(currentDate).shop.id?(dailyContent(currentDate).shopReplay?'往日小事 · 换一种走法':'今天的小事'):'小店故事';host.querySelector('#shop-archive').value=s.id;
+ const scene=host.querySelector('#shop-scene');scene.className='shop-scene'+(s.theme==='rain'?' scene-rain':'')+(state.night==='yes'?' scene-night':'')+(state.cloth==='green'?' scene-green':'');scene.dataset.cat=state.cat||'chair';scene.dataset.window=state.window||'open';scene.setAttribute('aria-label',`${s.title}。${state.window==='closed'?'窗户已关闭。':''}${state.cat==='box'?'小猫在纸箱里。':''}${state.lamp==='on'?'小灯亮着。':''}${state.night==='yes'?'夜幕降临。':''}`);
+ scene.innerHTML=`<div class="shop-sign">LE PETIT REPOS<small>${state.sign==='closed'?'FERMÉ · 明天见':'随便坐，今天不赶时间'}</small></div><div class="shop-window ${state.window==='closed'?'is-closed':''}"><i class="window-sun"></i><i class="window-hill"></i>${s.theme==='rain'?'<i class="window-rain"></i>':''}</div><div class="shop-shelf"></div><div class="shop-counter"></div><div class="scene-lamp ${state.lamp==='on'?'is-on':''}" aria-hidden="true">◒</div>${state.box==='visible'?'<div class="scene-box" aria-hidden="true"></div>':''}${Object.entries(art).map(([id,svg])=>`<button class="shop-object shop-${id} ${id==='book'?'book-'+(state.book||'default'):''} ${id==='plant'?'plant-'+(state.plant||'default'):''} ${id==='coffee'&&state.cup==='away'?'cup-away':''}" data-inspect="${id}" aria-label="看看${shop.find(o=>o.id===id)?.zh}">${id==='coffee'&&state.drink==='tea'?svg.replace('#956b4b','#b79b55').replace('#e9d5ac','#b79b55'):svg}<span>${id==='coffee'&&state.drink==='tea'?'一杯茶':shop.find(o=>o.id===id)?.zh}</span></button>`).join('')}${state.letter&&state.letter!=='hidden'?'<div class="scene-letter" aria-hidden="true">♡</div>':''}${state.message?`<div class="scene-message"><span>${state.message==='welcome'?'欢迎，邻居':state.message==='window'?'推荐窗边':state.message==='tomorrow'?'也许明天见':''}</span>${state.drawing==='flower'?'✿':state.drawing==='cat'?'=^.^=':''}</div>`:''}<span class="scene-seat ${state.seat||''}"></span>`;
+ let body=step===0?bilingual(s.intro.fr,s.intro.zh):bilingual(choice.fr,choice.zh);if(step===1)body+=`<div class="story-next">${bilingual(s.second.intro.fr,s.second.intro.zh)}</div>`;
+ const choices=step===0?s.choices:step===1?s.second.choices:[];
+ host.querySelector('#shop-story').innerHTML=`<p class="section-kicker">${step===2?'今天的小事就到这里':'随你的心情选'}</p>${body}${choices.length?`<div class="relax-choices">${choices.map(c=>`<button class="secondary" data-shop-choice="${c.id}">${esc(c.label)} <span>↗</span></button>`).join('')}</div>`:`<div class="relax-ending"><span>留在这里，也很好。</span><button class="text-btn" data-shop-reset>试试另一种选择 ↺</button></div>`}<div id="shop-inspection" hidden></div>`;
+ }
+ function renderCat(){const daily=dailyContent(currentDate),c=catEpisodes.find(c=>c.id===catId)||daily.cat,reply=c.replies.find(r=>r.id===V()['cat:'+c.id]);
+ const count=Math.min(dayIndex(currentDate)+1,catEpisodes.length);host.querySelector('#cat-archive').innerHTML=catEpisodes.slice(0,count).map((c,i)=>`<option value="${c.id}">第 ${i+1} 则 · ${c.zh.slice(0,14)}…</option>`).reverse().join('');host.querySelector('#cat-archive').value=c.id;
+ host.querySelector('#cat-day-label').textContent=c.id===daily.cat.id?(daily.catExhausted?'往日碎碎念 · 随时再听':'今天，主管想说'):'往日碎碎念';
+ const continuity=V()['decor:cat']==='box'?'<p class="cat-continuity">Moka 正待在你放好的纸箱里。</p>':'';
+ host.querySelector('#cat-speech').innerHTML=`${continuity}${bilingual(c.fr,c.zh)}${reply?`<p class="your-reply">你：${esc(reply.label)}</p><div class="cat-answer">${bilingual(reply.fr,reply.zh)}</div><button class="text-btn" data-cat-reset>换一句回应 ↺</button>`:`<div class="relax-choices">${c.replies.map(r=>`<button class="secondary" data-cat-reply="${r.id}">${esc(r.label)}</button>`).join('')}</div>`}`;
+ }
+ function repaint(){if(rendering){paintAgain=true;return;}rendering=true;renderPaper();renderShop();renderCat();rendering=false;if(paintAgain){paintAgain=false;repaint();}}
+ function select(name){stopAudio();pane=name;for(const p of ['paper','shop','cat'])host.querySelector('#pause-'+p).hidden=p!==name;host.querySelectorAll('[data-pause]').forEach(b=>{b.classList.toggle('selected',b.dataset.pause===name);b.setAttribute('aria-pressed',String(b.dataset.pause===name));});if(!paper&&ready)draw();else rememberPaper();}
+ host.addEventListener('click',e=>{const b=e.target.closest('button');if(!b||b.matches('[data-lookup]'))return;
+ if(b.dataset.pause)select(b.dataset.pause);
+ else if(b.id==='relax-sync-status')store.run();
+ else if(b.id==='draw-paper'){stopAudio();draw();}
+ else if(b.hasAttribute('data-relax-translate')){const p=b.closest('.relax-passage').querySelector('.relax-zh');p.hidden=!p.hidden;b.textContent=p.hidden?'译':'收起';b.setAttribute('aria-expanded',String(!p.hidden));}
+ else if(b.dataset.paperSave){set('paper:saved:'+b.dataset.paperSave,!saved(b.dataset.paperSave));if(savedOnly&&!saved(b.dataset.paperSave))draw();}
+ else if(b.id==='paper-shelf'){savedOnly=!savedOnly;b.setAttribute('aria-pressed',String(savedOnly));b.textContent=savedOnly?'← 所有纸条':'♡ 我的纸条';draw();}
+ else if(b.dataset.openPaper){stopAudio();paper=paperCards.find(c=>c.id===b.dataset.openPaper);renderPaper();rememberPaper();}
+ else if(b.dataset.shopChoice){stopAudio();const s=currentStory(),path=V()['shop:'+s.id]?.path||[];if(path.length>=2)return;const c=(path.length===0?s.choices:s.second.choices).find(c=>c.id===b.dataset.shopChoice);if(!c)return;const next=[...path,c.id];set('shop:'+s.id,{path:next});for(const [k,v]of Object.entries(c.effect))set('decor:'+k,v);host.querySelector('#shop-story').focus?.({preventScroll:true});}
+ else if(b.hasAttribute('data-shop-reset')){stopAudio();set('shop:'+currentStory().id,{path:[]});}
+ else if(b.dataset.inspect){const s=shop.find(s=>s.id===b.dataset.inspect),panel=host.querySelector('#shop-inspection');panel.hidden=false;panel.innerHTML=`<div class="inspection-head"><h3 lang="fr">${esc(s.name)}</h3><button class="text-btn" data-inspect-close>收起</button></div>${bilingual(s.fr,s.story)}`;}
+ else if(b.hasAttribute('data-inspect-close'))host.querySelector('#shop-inspection').hidden=true;
+ else if(b.dataset.catReply){stopAudio();const c=catEpisodes.find(c=>c.id===catId)||dailyContent(currentDate).cat;set('cat:'+c.id,b.dataset.catReply);}
+ else if(b.hasAttribute('data-cat-reset')){stopAudio();const c=catEpisodes.find(c=>c.id===catId)||dailyContent(currentDate).cat;const reply=c.replies.find(r=>r.id===V()['cat:'+c.id]);host.querySelector('#cat-speech').innerHTML=`${bilingual(c.fr,c.zh)}<div class="relax-choices">${c.replies.map(r=>`<button class="secondary" data-cat-reply="${r.id}" ${r===reply?'aria-pressed="true"':''}>${esc(r.label)}</button>`).join('')}</div>`;}
+ else if(b.id==='chatty-cat'){b.classList.remove('cat-bounce');void b.offsetWidth;b.classList.add('cat-bounce');host.querySelector('#cat-touch').textContent=['Moka 眯了眯眼睛。','尾巴轻轻摇了一下。','主管允许你再坐一会儿。'][Math.floor(Math.random()*3)];}
+ });
+ host.querySelector('#paper-kind').onchange=e=>{category=e.target.value;stopAudio();draw();};
+ host.querySelector('#shop-archive').onchange=e=>{storyId=e.target.value;stopAudio();renderShop();};host.querySelector('#cat-archive').onchange=e=>{catId=e.target.value;stopAudio();renderCat();};
+ store=createRelaxStore({key:RELAX_KEY+(qa?'.qa':''),enabled:!qa,onChange:s=>{const before=valuesOf(meta.ops),after=valuesOf(s.ops),changed=s.ops.filter(o=>JSON.stringify(before[o.key])!==JSON.stringify(after[o.key])).map(o=>o.key);meta=s;host.querySelector('#relax-sync-status').textContent=s.status;const first=!ready&&s.ready;ready=s.ready;if(first)repaint();else{if(changed.some(k=>k.startsWith('paper:saved:')))renderPaper();if(changed.some(k=>k.startsWith('shop:')||k.startsWith('decor:')))renderShop();if(changed.some(k=>k.startsWith('cat:')||k==='decor:cat'))renderCat();}if(first&&canSee()&&!paper)draw();}});
+ repaint();
+ function enter(){if(currentDate!==todayKey()){currentDate=todayKey();catId=null;storyId=null;renderCat();renderShop();}if(ready&&!paper)draw();else if(ready)rememberPaper();}
+ window.addEventListener('hashchange',()=>{if(location.hash==='#relax')enter();});document.addEventListener('visibilitychange',()=>{if(canSee())enter();});
+ const viewObserver=new MutationObserver(()=>{if(canSee())enter();});viewObserver.observe(document.querySelector('#relax-view'),{attributes:true,attributeFilter:['hidden']});
+ setInterval(()=>{if(canSee()&&todayKey()!==currentDate)enter();},30000);
+ return {enter};
 }
