@@ -571,5 +571,305 @@
     "pos": "形容词",
     "meaning": "脏的；复数形式",
     "wordId": "V1236"
+  },
+  "amina": {
+    "lemma": "Amina",
+    "pos": "专名",
+    "meaning": "Amina，本文指导修车的学生姓名"
+  },
+  "samir": {
+    "lemma": "Samir",
+    "pos": "专名",
+    "meaning": "Samir，本文参与筹备摄影展的学生姓名"
+  },
+  "facultatif": {
+    "lemma": "facultatif",
+    "pos": "形容词",
+    "meaning": "可选的、非必做的；这里标明复述题可以自愿完成"
+  },
+  "atelier": {
+    "lemma": "atelier",
+    "pos": "名词·阳性",
+    "meaning": "工作坊；本文指在指导下动手学习修理自行车的活动"
+  },
+  "l'atelier": {
+    "lemma": "atelier",
+    "pos": "名词·阳性",
+    "meaning": "这个工作坊；l’是省音定冠词，本文指自行车维修工作坊"
+  },
+  "a-t-il": {
+    "lemma": "avoir",
+    "pos": "动词",
+    "meaning": "a与主语il的疑问倒装；t只用于连接发音；与y合用构成y a-t-il／n’y a-t-il，表示有没有／为什么没有"
+  },
+  "accrochent": {
+    "lemma": "accrocher",
+    "pos": "动词",
+    "meaning": "挂上、挂起；直陈式现在时第三人称复数，本文指把照片挂到墙上"
+  },
+  "affiché": {
+    "lemma": "afficher",
+    "pos": "动词",
+    "meaning": "张贴；过去分词，与a组成复合过去时a affiché，表示已经贴出通知"
+  },
+  "aiment": {
+    "lemma": "aimer",
+    "pos": "动词",
+    "meaning": "喜欢；直陈式现在时第三人称复数，本文指学生喜欢在某处待着"
+  },
+  "apprend": {
+    "lemma": "apprendre",
+    "pos": "动词",
+    "meaning": "学习、学会；直陈式现在时第三人称单数，本文指学习给轮胎打气"
+  },
+  "apprend-il": {
+    "lemma": "apprendre",
+    "pos": "动词",
+    "meaning": "得知、了解到；apprend与il的疑问倒装，本文问Paul怎样得知停水消息"
+  },
+  "cartes": {
+    "lemma": "carte",
+    "pos": "名词·阴性",
+    "meaning": "纸牌；carte的复数，本文jouer aux cartes表示打牌"
+  },
+  "comprend": {
+    "lemma": "comprendre",
+    "pos": "动词",
+    "meaning": "理解、明白；直陈式现在时第三人称单数"
+  },
+  "connaissaient": {
+    "lemma": "connaître",
+    "pos": "动词",
+    "meaning": "认识、熟悉；未完成过去时第三人称复数，本文说此前学生不认识照片上的地点"
+  },
+  "continuent": {
+    "lemma": "continuer",
+    "pos": "动词",
+    "meaning": "继续；直陈式现在时第三人称复数，本文指继续工作"
+  },
+  "couleurs": {
+    "lemma": "couleur",
+    "pos": "名词·阴性",
+    "meaning": "颜色；couleur的复数，本文指照片画面中的色彩"
+  },
+  "coupure": {
+    "lemma": "coupure",
+    "pos": "名词·阴性",
+    "meaning": "中断；本文une coupure d’eau指停水、供水中断"
+  },
+  "différence": {
+    "lemma": "différence",
+    "pos": "名词·阴性",
+    "meaning": "差别、不同；本文比较原本打算做的事和实际做的事"
+  },
+  "décide": {
+    "lemma": "décider",
+    "pos": "动词",
+    "meaning": "决定；直陈式现在时第三人称单数；décider de＋不定式表示决定做某事"
+  },
+  "décide-t-elle": {
+    "lemma": "décider",
+    "pos": "动词",
+    "meaning": "决定；décide与elle的疑问倒装，t只用于连接发音"
+  },
+  "décident-ils": {
+    "lemma": "décider",
+    "pos": "动词",
+    "meaning": "决定；décident与ils的疑问倒装，本文问他们为什么决定不用那张照片"
+  },
+  "endroits": {
+    "lemma": "endroit",
+    "pos": "名词·阳性",
+    "meaning": "地方、地点；endroit的复数，本文指大学里的地点"
+  },
+  "examens": {
+    "lemma": "examen",
+    "pos": "名词·阳性",
+    "meaning": "考试；examen的复数；préparer leurs examens表示准备他们的考试"
+  },
+  "fait-il": {
+    "lemma": "faire",
+    "pos": "动词",
+    "meaning": "做；fait与il的疑问倒装，本文问Paul接下来做什么"
+  },
+  "floue": {
+    "lemma": "flou",
+    "pos": "形容词",
+    "meaning": "模糊的、不清晰的；阴性单数，本文修饰image这张照片"
+  },
+  "freins": {
+    "lemma": "frein",
+    "pos": "名词·阳性",
+    "meaning": "刹车；frein的复数，本文指自行车的刹车"
+  },
+  "fuite": {
+    "lemma": "fuite",
+    "pos": "名词·阴性",
+    "meaning": "漏水、泄漏；本文指楼房内需要修理的漏水处"
+  },
+  "gardienne": {
+    "lemma": "gardien",
+    "pos": "名词·阴性",
+    "meaning": "女管理员；gardien的阴性形式，本文指负责公寓楼日常事务的人"
+  },
+  "gonfler": {
+    "lemma": "gonfler",
+    "pos": "动词",
+    "meaning": "给……充气；本文gonfler les pneus指给轮胎打气"
+  },
+  "grands": {
+    "lemma": "grand",
+    "pos": "形容词",
+    "meaning": "大的、大幅的；阳性复数，本文修饰tirages，表示大幅照片"
+  },
+  "image": {
+    "lemma": "image",
+    "pos": "名词·阴性",
+    "meaning": "图像、照片；本文指一张花园照片"
+  },
+  "images": {
+    "lemma": "image",
+    "pos": "名词·阴性",
+    "meaning": "图像、照片；image的复数，本文指展出的摄影画面"
+  },
+  "lieux": {
+    "lemma": "lieu",
+    "pos": "名词·阳性",
+    "meaning": "地方、地点；lieu的复数，本文指照片上的地点，不是avoir lieu固定表达中的lieu"
+  },
+  "légende": {
+    "lemma": "légende",
+    "pos": "名词·阴性",
+    "meaning": "图片说明、图注；本文指写在照片下方的简短说明"
+  },
+  "messages": {
+    "lemma": "message",
+    "pos": "名词·阳性",
+    "meaning": "消息；message的复数，本文指手机收到的群消息"
+  },
+  "noms": {
+    "lemma": "nom",
+    "pos": "名词·阳性",
+    "meaning": "名称、名字；nom的复数，本文les noms des lieux指地点名称"
+  },
+  "note": {
+    "lemma": "noter",
+    "pos": "动词",
+    "meaning": "记下、记录；直陈式现在时第三人称单数，本文指在手机上记下做过的事"
+  },
+  "outils": {
+    "lemma": "outil",
+    "pos": "名词·阳性",
+    "meaning": "工具；outil的复数，本文指修理自行车的工具"
+  },
+  "passe-t-il": {
+    "lemma": "se passer",
+    "pos": "动词·代词式",
+    "meaning": "发生；se passe-t-il是se passer的现在时疑问倒装，t只用于连接发音"
+  },
+  "pensait": {
+    "lemma": "penser",
+    "pos": "动词",
+    "meaning": "想、原本以为；未完成过去时第三人称单数，本文交代Inès参加工作坊之前的想法"
+  },
+  "plaisent": {
+    "lemma": "plaire",
+    "pos": "动词",
+    "meaning": "使人喜欢、受人喜欢；现在时第三人称复数，本文qui plaisent le plus表示最受喜欢的照片"
+  },
+  "plombier": {
+    "lemma": "plombier",
+    "pos": "名词·阳性",
+    "meaning": "水管工、管道维修工"
+  },
+  "pneus": {
+    "lemma": "pneu",
+    "pos": "名词·阳性",
+    "meaning": "轮胎；pneu的复数，本文指自行车轮胎"
+  },
+  "préparation": {
+    "lemma": "préparation",
+    "pos": "名词·阴性",
+    "meaning": "准备、筹备；本文指摄影展的准备过程"
+  },
+  "préparent": {
+    "lemma": "préparer",
+    "pos": "动词",
+    "meaning": "准备、筹备；直陈式现在时第三人称复数，本文指准备照片或投票箱"
+  },
+  "prévenir": {
+    "lemma": "prévenir",
+    "pos": "动词",
+    "meaning": "通知、提前告知；prévenir quelqu’un直接接被通知的人"
+  },
+  "prévient-elle": {
+    "lemma": "prévenir",
+    "pos": "动词",
+    "meaning": "通知、告知；prévient与elle的疑问倒装，本文问Léa怎样把情况告诉Paul"
+  },
+  "rentre": {
+    "lemma": "rentrer",
+    "pos": "动词",
+    "meaning": "回到家、回去；直陈式现在时第三人称单数，本文指Léa回家"
+  },
+  "rentré": {
+    "lemma": "rentrer",
+    "pos": "动词",
+    "meaning": "回到家；阳性单数过去分词，与est组成复合过去时est rentré"
+  },
+  "revenue": {
+    "lemma": "revenir",
+    "pos": "动词",
+    "meaning": "恢复、重新回来；阴性单数过去分词，本文l’eau courante est revenue表示自来水供应恢复了"
+  },
+  "robinet": {
+    "lemma": "robinet",
+    "pos": "名词·阳性",
+    "meaning": "水龙头；本文是厨房的水龙头"
+  },
+  "réparer": {
+    "lemma": "réparer",
+    "pos": "动词",
+    "meaning": "修理、修复；本文用于修理自行车或修复漏水处"
+  },
+  "réparée": {
+    "lemma": "réparer",
+    "pos": "动词",
+    "meaning": "修好的、修复了的；阴性单数过去分词，与la fuite配合，est réparée表示漏水处已修好"
+  },
+  "réussit": {
+    "lemma": "réussir",
+    "pos": "动词",
+    "meaning": "成功、成功做到；现在时第三人称单数；本文réussit à régler les freins指成功调好刹车，不是通过考试"
+  },
+  "tirages": {
+    "lemma": "tirage",
+    "pos": "名词·阳性",
+    "meaning": "冲印或打印出来的照片；tirage的复数，本文指用于展出的六张大幅照片"
+  },
+  "vont-ils": {
+    "lemma": "aller",
+    "pos": "动词",
+    "meaning": "vont与ils的疑问倒装；本文后接choisir，构成最近将来时，询问他们将怎样选择"
+  },
+  "vote": {
+    "lemma": "vote",
+    "pos": "名词·阳性",
+    "meaning": "投票；本文指学生写下最喜欢的照片名称的选择活动"
+  },
+  "écrivent": {
+    "lemma": "écrire",
+    "pos": "动词",
+    "meaning": "写；直陈式现在时第三人称复数，本文指给每张照片写图注"
+  },
+  "m'aides": {
+    "lemma": "aider",
+    "pos": "动词",
+    "meaning": "帮助我；aides是aider的现在时第二人称单数，m’是直接宾语；本文tu ne m’aides pas表示你没有帮我"
+  },
+  "simples": {
+    "lemma": "simple",
+    "pos": "形容词",
+    "meaning": "简单的；复数形式，本文phrases simples指简单句子"
   }
 }

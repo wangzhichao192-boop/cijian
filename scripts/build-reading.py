@@ -20,7 +20,7 @@ overview={}
 for line in record.split('## 学习事件总览',1)[1].split('<a id=',1)[0].splitlines():
  cells=[x.strip() for x in line.split('|')[1:-1]]
  if len(cells)==5:overview[cells[0]]=cells
-article_events={'01':'S001','02':'R002','03':'W001','04':'R004','05':'R005'}
+article_events={'01':'S001','02':'R002','03':'W001','04':'R004','05':'R005','08':'R008','09':'R009','10':'R010'}
 def completed(eid):
  cells=overview.get(eid,[])
  return bool(cells and ('全文已完成' in cells[3] or '已完成阅读' in cells[3]))
@@ -35,10 +35,12 @@ for file in sorted((workspace/'阅读文本').glob('*.md')):
  if not body.strip():continue
  questions=next((v for k,v in sections.items() if k.startswith('Questions')),'')
  translation=next((v for k,v in sections.items() if '译文' in k),'')
- notes=[clean(l[2:]) for k,v in sections.items() if any(x in k for x in ['词汇','表达','新词']) for l in v.splitlines() if l.startswith('- ')]
- article={'id':'r'+num,'number':num,'title':title,'level':'A2','kind':'趣味拓展' if int(num)>=6 else '我的阅读','status':'已完成阅读' if completed(article_events.get(num)) else '已提交写作' if num=='03' else '待学习','paragraphs':[clean(x) for x in body.strip().split('\n\n') if x.strip()], 'questions':[clean(x) for x in re.findall(r'^\d\. (.+)$',questions,re.M)],'translation':[clean(x) for x in translation.strip().split('\n\n') if x.strip()], 'notes':notes}
+ notes=[clean(l[2:]) for k,v in sections.items() if any(x in k for x in (['词汇','表达','新词','复现'] if int(num)>=8 else ['词汇','表达','新词'])) for l in v.splitlines() if l.startswith('- ')]
+ article={'id':'r'+num,'number':num,'title':title,'level':'A2','kind':'趣味拓展' if num in ('06','07') else '我的阅读','status':'已完成阅读' if completed(article_events.get(num)) else '已提交写作' if num=='03' else '待学习','paragraphs':[clean(x) for x in body.strip().split('\n\n') if x.strip()], 'questions':[clean(x) for x in re.findall(r'^\d\. (.+)$',questions,re.M)],'translation':[clean(x) for x in translation.strip().split('\n\n') if x.strip()], 'notes':notes}
  article['wordCount']=len(re.findall(r"[A-Za-zÀ-ÿŒœ]+",body))
  articles.append(article)
+# Keep earlier example selections stable; use verified sentence boundaries and translations for new readings.
+reading_help=json.loads((root/'scripts/reading-help.json').read_text())
 # Attach real reading sentences as contextual examples, without fabricating learning.
 for w in words:
  if len(w['examples'])>=3:continue
@@ -47,9 +49,12 @@ for w in words:
  pattern=re.compile(r'(?<![A-Za-zÀ-ÿ])'+re.escape(term)+r'(?![A-Za-zÀ-ÿ])',re.I)
  for a in articles:
   for paragraph in a['paragraphs']:
-   for sentence in re.split(r'(?<=[.!?])\s+',paragraph):
+   curated=next((p for p in reading_help.get(a['id'],[]) if p['text']==paragraph),None) if int(a['number'])>=8 else None
+   sentence_rows=curated['sentences'] if curated else [{'fr':sentence,'zh':'阅读语境 · '+a['title']} for sentence in re.split(r'(?<=[.!?])\s+',paragraph)]
+   for row in sentence_rows:
+    sentence=row['fr']
     if pattern.search(sentence) and len(w['examples'])<3 and not any(x['fr']==sentence for x in w['examples']):
-     w['examples'].append({'fr':sentence,'zh':'阅读语境 · '+a['title']})
+     w['examples'].append({'fr':sentence,'zh':row['zh']})
 data['articles']=articles
 record=(workspace/'学习记录.md').read_text(); events=[]
 for line in record.split('## 学习事件总览',1)[1].split('<a id=',1)[0].splitlines():

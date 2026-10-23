@@ -2,6 +2,8 @@ import fs from 'node:fs';
 import crypto from 'node:crypto';
 import lexicon from './lexicon-source.mjs';
 import {relaxContexts} from './relax-contexts.mjs';
+import {readingContexts} from './reading-contexts.mjs';
+const curatedContexts={...relaxContexts,...readingContexts};
 import {notes,cats,shop,relaxLines} from '../public/relax.js';
 import {makeContextEngine,tokens,sentences,bare,normalizeForm} from '../public/context.js';
 const data=JSON.parse(fs.readFileSync('public/data.json','utf8'));
@@ -22,7 +24,7 @@ for(const c of data.cards)add(c.example,c.translation);
 for(const w of data.words){add(w.word);for(const e of w.examples||[])add(e.fr,e.zh.startsWith('阅读语境')?'':e.zh);}
 for(const n of notes)add(n[1],n[2]);for(const c of cats)add(c[0],c[1]);for(const s of shop){add(s.fr,s.story);add(s.name,s.zh);}
 for(const line of relaxLines())add(line.fr,line.zh);
-const engine=makeContextEngine(data,glossary,lexicon,relaxContexts),contexts={},missing=new Set();
+const engine=makeContextEngine(data,glossary,lexicon,curatedContexts),contexts={},missing=new Set();
 for(const text of corpus){contexts[text]=tokens(text).map(t=>{const r=engine.resolve(text,t.text,t.start);if(!r.known)missing.add(t.text);return{...r,start:t.start,end:t.end};});}
 const recordings=JSON.parse(fs.readFileSync('public/audio-index.json','utf8')).recordings;
 for(const [lemma,k] of Object.entries(lexicon)){
@@ -40,7 +42,7 @@ for(const [lemma,k] of Object.entries(lexicon)){
 }
 const extraTranslations=JSON.parse(fs.readFileSync('scripts/extra-translations.json','utf8'));
 for(const [fr,zh] of Object.entries(extraTranslations)){if(!corpus.has(fr))throw Error('Stale supplemental sentence translation: '+fr);translations[fr]=zh;}
-const result={version:2,curated:relaxContexts,reviewed:'2026-10-20',lexicon,glossary,articles,translations,notes:specific,contexts,sourceHash:crypto.createHash('sha256').update(JSON.stringify([...corpus])).digest('hex'),coverage:{detailedEntries:Object.keys(lexicon).length,contextTexts:corpus.size,occurrences:Object.values(contexts).reduce((n,a)=>n+a.length,0),unresolvedForms:missing.size}};
+const result={version:2,curated:curatedContexts,reviewed:'2026-10-23',lexicon,glossary,articles,translations,notes:specific,contexts,sourceHash:crypto.createHash('sha256').update(JSON.stringify([...corpus])).digest('hex'),coverage:{detailedEntries:Object.keys(lexicon).length,contextTexts:corpus.size,occurrences:Object.values(contexts).reduce((n,a)=>n+a.length,0),unresolvedForms:missing.size}};
 fs.writeFileSync('public/reader-data.json',JSON.stringify(result));
 fs.mkdirSync('work',{recursive:true});fs.writeFileSync('work/lookup-unresolved.txt',[...missing].sort().join('\n'));
 const exampleTexts=new Set(Object.values(lexicon).flatMap(k=>k.examples.map(e=>e.fr)));

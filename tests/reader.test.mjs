@@ -67,3 +67,15 @@ test('reading completion follows the learning event and merged questions do not 
  assert.ok(!data.learningEvents.some(e=>e.id==='D005'));
  assert.equal(data.articles.find(a=>a.id==='r04').status,'待学习');
 });
+
+
+test('new readings distinguish contextual senses without inventing learning',()=>{
+ const checked=makeContextEngine(data,reader.glossary,reader.lexicon,reader.curated);
+ const lookup=(fr,token)=>{const t=tokens(fr).find(t=>t.text===token);return checked.resolve(fr,token,t.start);};
+ const fr='Une photo de la cour leur plaît à tous les deux : on y voit trois étudiants qui jouent aux cartes après les cours.';
+ assert.equal(lookup(fr,'leur').pos,'代词');assert.equal(lookup(fr,'leur').wordId,'V0461');assert.match(lookup(fr,'cartes').meaning,/纸牌/);
+ assert.match(lookup('Amina lui montre d’abord comment régler les freins.','régler').meaning,/调节/);
+ assert.equal(lookup('Ses freins ont un problème et elle ne sait pas les réparer.','les').pos,'代词');
+ assert.match(lookup('Ensuite, elle prend une pompe et apprend à gonfler les pneus.','pompe').meaning,/打气筒/);
+ for(const id of ['r08','r09','r10']){const a=data.articles.find(a=>a.id===id);assert.equal(a.status,'待学习');assert.equal(a.kind,'我的阅读');assert.equal(a.questions.length,4);}
+});

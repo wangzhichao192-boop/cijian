@@ -652,5 +652,343 @@
         }
       ]
     }
+  ],
+  "r08": [
+    {
+      "text": "Depuis une semaine, Inès ne va plus à l’université à vélo. Ses freins ont un problème et elle ne sait pas les réparer. Elle prend le bus, mais le trajet est long. Jeudi, elle lit sur son téléphone qu’un atelier gratuit pour apprendre à réparer son vélo va avoir lieu samedi matin. Elle décide d’aller à cet atelier.",
+      "sentences": [
+        {
+          "fr": "Depuis une semaine, Inès ne va plus à l’université à vélo.",
+          "zh": "一周以来，Inès 不再骑自行车去大学。"
+        },
+        {
+          "fr": "Ses freins ont un problème et elle ne sait pas les réparer.",
+          "zh": "她的刹车出了问题，而她不知道怎么修。"
+        },
+        {
+          "fr": "Elle prend le bus, mais le trajet est long.",
+          "zh": "她坐公交车，但路上要花很长时间。"
+        },
+        {
+          "fr": "Jeudi, elle lit sur son téléphone qu’un atelier gratuit pour apprendre à réparer son vélo va avoir lieu samedi matin.",
+          "zh": "周四，她在手机上看到，周六上午将举办一个教人修自行车的免费工作坊。"
+        },
+        {
+          "fr": "Elle décide d’aller à cet atelier.",
+          "zh": "她决定去参加这个工作坊。"
+        }
+      ]
+    },
+    {
+      "text": "L’atelier a lieu dans une salle près de la bibliothèque. Deux étudiants sont là pour aider les autres. « Nous disposons de deux heures, explique Amina. Les outils sont à votre disposition, mais nous allons travailler ensemble. » Inès pensait simplement donner son vélo aux étudiants et revenir plus tard. Elle comprend qu’elle va faire le travail avec eux.",
+      "sentences": [
+        {
+          "fr": "L’atelier a lieu dans une salle près de la bibliothèque.",
+          "zh": "工作坊在图书馆附近的一个房间里举行。"
+        },
+        {
+          "fr": "Deux étudiants sont là pour aider les autres.",
+          "zh": "两名学生在那里帮助其他人。"
+        },
+        {
+          "fr": "« Nous disposons de deux heures, explique Amina.",
+          "zh": "“我们有两个小时可以用，” Amina 解释道。"
+        },
+        {
+          "fr": "Les outils sont à votre disposition, mais nous allons travailler ensemble. »",
+          "zh": "“这些工具可供你们使用，但我们要一起动手。”"
+        },
+        {
+          "fr": "Inès pensait simplement donner son vélo aux étudiants et revenir plus tard.",
+          "zh": "Inès 本来只想着把自行车交给这些学生，过一会儿再回来。"
+        },
+        {
+          "fr": "Elle comprend qu’elle va faire le travail avec eux.",
+          "zh": "她明白了，她要和他们一起动手做。"
+        }
+      ]
+    },
+    {
+      "text": "Amina lui montre d’abord comment régler les freins. Inès regarde, puis essaie. Elle ne réussit pas tout de suite. Amina explique encore une fois, mais laisse Inès essayer. Cette fois, Inès réussit à régler les freins. Ensuite, elle prend une pompe et apprend à gonfler les pneus. Avant de partir, elle essaie son vélo dans la cour, avec Amina. Elle peut enfin rentrer chez elle à vélo.",
+      "sentences": [
+        {
+          "fr": "Amina lui montre d’abord comment régler les freins.",
+          "zh": "Amina 先向她展示怎样调节刹车。"
+        },
+        {
+          "fr": "Inès regarde, puis essaie.",
+          "zh": "Inès 先看，然后自己尝试。"
+        },
+        {
+          "fr": "Elle ne réussit pas tout de suite.",
+          "zh": "她没有马上成功。"
+        },
+        {
+          "fr": "Amina explique encore une fois, mais laisse Inès essayer.",
+          "zh": "Amina 又解释了一遍，仍让 Inès 自己尝试。"
+        },
+        {
+          "fr": "Cette fois, Inès réussit à régler les freins.",
+          "zh": "这一次，Inès 成功调好了刹车。"
+        },
+        {
+          "fr": "Ensuite, elle prend une pompe et apprend à gonfler les pneus.",
+          "zh": "接着，她拿起打气筒，学习给轮胎打气。"
+        },
+        {
+          "fr": "Avant de partir, elle essaie son vélo dans la cour, avec Amina.",
+          "zh": "离开之前，她和 Amina 一起在院子里试骑自行车。"
+        },
+        {
+          "fr": "Elle peut enfin rentrer chez elle à vélo.",
+          "zh": "她终于可以骑自行车回家了。"
+        }
+      ]
+    },
+    {
+      "text": "Le prochain atelier aura lieu dans un mois. Inès veut revenir pour apprendre d’autres choses. Pour le moment, elle note sur son téléphone ce qu’elle a fait aujourd’hui. Le lundi suivant, elle prend son vélo pour aller en cours. Elle arrive à l’heure, sans attendre le bus.",
+      "sentences": [
+        {
+          "fr": "Le prochain atelier aura lieu dans un mois.",
+          "zh": "下一次工作坊将在一个月后举行。"
+        },
+        {
+          "fr": "Inès veut revenir pour apprendre d’autres choses.",
+          "zh": "Inès 想再来学习其他东西。"
+        },
+        {
+          "fr": "Pour le moment, elle note sur son téléphone ce qu’elle a fait aujourd’hui.",
+          "zh": "眼下，她先在手机里记下今天做过的事。"
+        },
+        {
+          "fr": "Le lundi suivant, elle prend son vélo pour aller en cours.",
+          "zh": "接下来的周一，她骑自行车去上课。"
+        },
+        {
+          "fr": "Elle arrive à l’heure, sans attendre le bus.",
+          "zh": "她不用等公交车，准时到了。"
+        }
+      ]
+    }
+  ],
+  "r09": [
+    {
+      "text": "Lundi soir, Léa rentre chez elle et voit un nouvel avis à l’entrée de son immeuble. La gardienne a affiché ce document : il va y avoir une coupure d’eau. « Demain, il n’y aura pas d’eau courante entre neuf heures et midi. Le plombier doit réparer une fuite dans l’immeuble. Merci de prévenir les voisins qui ne peuvent pas lire cet avis. » Léa prend une photo du document avec son téléphone.",
+      "sentences": [
+        {
+          "fr": "Lundi soir, Léa rentre chez elle et voit un nouvel avis à l’entrée de son immeuble.",
+          "zh": "周一晚上，Léa 回到家，在自己住的公寓楼入口看到一张新通知。"
+        },
+        {
+          "fr": "La gardienne a affiché ce document : il va y avoir une coupure d’eau.",
+          "zh": "管理员贴出了这份文件：楼里将要停水。"
+        },
+        {
+          "fr": "« Demain, il n’y aura pas d’eau courante entre neuf heures et midi.",
+          "zh": "“明天九点到十二点将没有自来水供应。"
+        },
+        {
+          "fr": "Le plombier doit réparer une fuite dans l’immeuble.",
+          "zh": "水管工需要修理楼里一处漏水的地方。"
+        },
+        {
+          "fr": "Merci de prévenir les voisins qui ne peuvent pas lire cet avis. »",
+          "zh": "请转告没法看到这张通知的邻居。”"
+        },
+        {
+          "fr": "Léa prend une photo du document avec son téléphone.",
+          "zh": "Léa 用手机给这份文件拍了一张照片。"
+        }
+      ]
+    },
+    {
+      "text": "Mardi matin, elle invite son voisin Paul à prendre un café avant neuf heures. Elle dispose deux chaises près de la fenêtre et prépare le petit déjeuner. Paul n’a pas vu l’avis : lundi soir, il est rentré très tard. Léa lui montre donc la photo. Paul comprend le problème. Après le café, il va travailler à la bibliothèque avec elle. Ils peuvent continuer à préparer leurs examens pendant la coupure.",
+      "sentences": [
+        {
+          "fr": "Mardi matin, elle invite son voisin Paul à prendre un café avant neuf heures.",
+          "zh": "周二早上，她邀请邻居 Paul 在九点前来喝杯咖啡。"
+        },
+        {
+          "fr": "Elle dispose deux chaises près de la fenêtre et prépare le petit déjeuner.",
+          "zh": "她在窗边摆好两把椅子，准备早餐。"
+        },
+        {
+          "fr": "Paul n’a pas vu l’avis : lundi soir, il est rentré très tard.",
+          "zh": "Paul 没有看到通知：周一晚上，他很晚才回家。"
+        },
+        {
+          "fr": "Léa lui montre donc la photo.",
+          "zh": "于是 Léa 给他看了照片。"
+        },
+        {
+          "fr": "Paul comprend le problème.",
+          "zh": "Paul 明白了情况。"
+        },
+        {
+          "fr": "Après le café, il va travailler à la bibliothèque avec elle.",
+          "zh": "喝完咖啡后，他和她一起去图书馆学习。"
+        },
+        {
+          "fr": "Ils peuvent continuer à préparer leurs examens pendant la coupure.",
+          "zh": "停水期间，他们仍能继续备考。"
+        }
+      ]
+    },
+    {
+      "text": "À midi, Léa rentre et ouvre le robinet de la cuisine. Il n’y a toujours pas d’eau. Dans l’entrée, la gardienne lui explique que le plombier travaille encore. Il faut attendre un peu. Léa téléphone à Paul pour le prévenir. Il choisit de manger au restaurant universitaire avant de rentrer. À une heure, la fuite est réparée et l’eau courante est revenue. La gardienne affiche un nouvel avis. Cette fois, Paul lit l’avis avant de rentrer chez lui.",
+      "sentences": [
+        {
+          "fr": "À midi, Léa rentre et ouvre le robinet de la cuisine.",
+          "zh": "十二点，Léa 回到家，打开厨房的水龙头。"
+        },
+        {
+          "fr": "Il n’y a toujours pas d’eau.",
+          "zh": "还是没有水。"
+        },
+        {
+          "fr": "Dans l’entrée, la gardienne lui explique que le plombier travaille encore.",
+          "zh": "在楼房入口处，管理员向她解释说，水管工还在工作。"
+        },
+        {
+          "fr": "Il faut attendre un peu.",
+          "zh": "还得稍等一会儿。"
+        },
+        {
+          "fr": "Léa téléphone à Paul pour le prévenir.",
+          "zh": "Léa 打电话告诉 Paul 这件事。"
+        },
+        {
+          "fr": "Il choisit de manger au restaurant universitaire avant de rentrer.",
+          "zh": "他决定先在大学食堂吃饭，再回家。"
+        },
+        {
+          "fr": "À une heure, la fuite est réparée et l’eau courante est revenue.",
+          "zh": "一点钟，漏水处修好了，自来水供应也恢复了。"
+        },
+        {
+          "fr": "La gardienne affiche un nouvel avis.",
+          "zh": "管理员又贴出了一张新通知。"
+        },
+        {
+          "fr": "Cette fois, Paul lit l’avis avant de rentrer chez lui.",
+          "zh": "这一次，Paul 回家前读了通知。"
+        }
+      ]
+    }
+  ],
+  "r10": [
+    {
+      "text": "La semaine dernière, Léa et Samir ont proposé une petite exposition de photos à l’université. Leur idée est simple : montrer les endroits de l’université où les étudiants aiment passer du temps. L’exposition ouvre lundi prochain. Actuellement, ils préparent les photos dans une salle de la bibliothèque.",
+      "sentences": [
+        {
+          "fr": "La semaine dernière, Léa et Samir ont proposé une petite exposition de photos à l’université.",
+          "zh": "上周，Léa 和 Samir 提议在大学里办一个小型摄影展。"
+        },
+        {
+          "fr": "Leur idée est simple : montrer les endroits de l’université où les étudiants aiment passer du temps.",
+          "zh": "他们的想法很简单：展示学生们喜欢待着的大学里的地点。"
+        },
+        {
+          "fr": "L’exposition ouvre lundi prochain.",
+          "zh": "展览下周一开幕。"
+        },
+        {
+          "fr": "Actuellement, ils préparent les photos dans une salle de la bibliothèque.",
+          "zh": "目前，他们正在图书馆的一间房里准备照片。"
+        }
+      ]
+    },
+    {
+      "text": "Ils ont douze photos, mais il y a seulement de la place pour six grands tirages. Samir préfère les images avec beaucoup de couleurs. Léa aime surtout les photos de la vie quotidienne. Une photo de la cour leur plaît à tous les deux : on y voit trois étudiants qui jouent aux cartes après les cours.",
+      "sentences": [
+        {
+          "fr": "Ils ont douze photos, mais il y a seulement de la place pour six grands tirages.",
+          "zh": "他们有十二张照片，但空间只够放六张大幅照片。"
+        },
+        {
+          "fr": "Samir préfère les images avec beaucoup de couleurs.",
+          "zh": "Samir 更喜欢色彩丰富的画面。"
+        },
+        {
+          "fr": "Léa aime surtout les photos de la vie quotidienne.",
+          "zh": "Léa 尤其喜欢日常生活的照片。"
+        },
+        {
+          "fr": "Une photo de la cour leur plaît à tous les deux : on y voit trois étudiants qui jouent aux cartes après les cours.",
+          "zh": "他们两人都喜欢一张庭院照片：上面有三个学生在课后打牌。"
+        }
+      ]
+    },
+    {
+      "text": "Ils regardent ensuite une image du jardin. Elle est un peu floue, alors ils décident de ne pas la garder. Samir regarde souvent son téléphone. « Ça m’agace, tu ne m’aides pas à choisir les photos », dit Léa. Samir met le téléphone dans son sac et ils continuent leur travail.",
+      "sentences": [
+        {
+          "fr": "Ils regardent ensuite une image du jardin.",
+          "zh": "接着，他们看了一张花园照片。"
+        },
+        {
+          "fr": "Elle est un peu floue, alors ils décident de ne pas la garder.",
+          "zh": "它有点模糊，于是他们决定不用它。"
+        },
+        {
+          "fr": "Samir regarde souvent son téléphone.",
+          "zh": "Samir 经常看手机。"
+        },
+        {
+          "fr": "« Ça m’agace, tu ne m’aides pas à choisir les photos », dit Léa.",
+          "zh": "“这让我心烦，你都没帮我选照片。”Léa 说。"
+        },
+        {
+          "fr": "Samir met le téléphone dans son sac et ils continuent leur travail.",
+          "zh": "Samir 把手机放进包里，两人继续工作。"
+        }
+      ]
+    },
+    {
+      "text": "Pour chaque photo, ils écrivent une légende avec le nom du lieu. La dernière fois, beaucoup d’étudiants ne connaissaient pas les lieux sur les images. Cette fois, les noms des lieux seront juste sous les photos. Il y aura aussi le nom de la personne qui a pris chaque photo.",
+      "sentences": [
+        {
+          "fr": "Pour chaque photo, ils écrivent une légende avec le nom du lieu.",
+          "zh": "他们为每张照片写一条图注，标明地点名称。"
+        },
+        {
+          "fr": "La dernière fois, beaucoup d’étudiants ne connaissaient pas les lieux sur les images.",
+          "zh": "上一次，许多学生不认识照片上的地点。"
+        },
+        {
+          "fr": "Cette fois, les noms des lieux seront juste sous les photos.",
+          "zh": "这次，地点名称会直接放在照片下方。"
+        },
+        {
+          "fr": "Il y aura aussi le nom de la personne qui a pris chaque photo.",
+          "zh": "每张照片的拍摄者姓名也会列出来。"
+        }
+      ]
+    },
+    {
+      "text": "Vendredi, ils accrochent les six tirages au mur. La dernière photo montre la bibliothèque le soir. À l’entrée, ils préparent une boîte pour un vote. Chaque étudiant peut écrire le nom de sa photo préférée sur un papier et le mettre dans la boîte. Les deux amis vont préparer la prochaine exposition avec les images qui plaisent le plus.",
+      "sentences": [
+        {
+          "fr": "Vendredi, ils accrochent les six tirages au mur.",
+          "zh": "星期五，他们把六张大幅照片挂到墙上。"
+        },
+        {
+          "fr": "La dernière photo montre la bibliothèque le soir.",
+          "zh": "最后一张展示的是夜晚的图书馆。"
+        },
+        {
+          "fr": "À l’entrée, ils préparent une boîte pour un vote.",
+          "zh": "他们在入口处准备了一个投票箱。"
+        },
+        {
+          "fr": "Chaque étudiant peut écrire le nom de sa photo préférée sur un papier et le mettre dans la boîte.",
+          "zh": "每个学生都可以把自己最喜欢的照片名称写在纸上，再把纸放进箱子。"
+        },
+        {
+          "fr": "Les deux amis vont préparer la prochaine exposition avec les images qui plaisent le plus.",
+          "zh": "两位朋友将用最受喜欢的照片来筹备下一次展览。"
+        }
+      ]
+    }
   ]
 }
