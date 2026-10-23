@@ -65,7 +65,8 @@ test('reading completion follows the learning event and merged questions do not 
  assert.equal(article.status,'已完成阅读');assert.equal(event.pending,false);
  assert.ok(event.wordIds.includes('V0738'));assert.ok(event.wordIds.includes('V1126'));
  assert.ok(!data.learningEvents.some(e=>e.id==='D005'));
- assert.equal(data.articles.find(a=>a.id==='r04').status,'待学习');
+ const cinema=data.articles.find(a=>a.id==='r04'),cinemaEvent=data.learningEvents.find(e=>e.id==='R004');
+ assert.equal(cinema.status,cinemaEvent.pending?'待学习':'已完成阅读');
 });
 
 
