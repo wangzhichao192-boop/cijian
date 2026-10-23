@@ -1,9 +1,10 @@
 import {loadRecordings,playRecording,stopAudio,recordingFor as recordingForText} from './audio.js';
 import {STORAGE_KEY,normalize,dayKey,escapeHtml as esc,shuffle,emptyState,mistakeIds,firstToday,makeRound,validateBackup,mergeBackup,mergeFavoriteOps,validateFavoriteOps,masteredIds,reviewQueue,reviewSchedule} from './core.js';
 import {installInlineLookup} from './inline-lookup.js';
-import {initRelax} from './relax.js';
-import {createReading} from './reading.js';
-import {connectSync} from './sync.js';
+import {initRelax} from './relax.js?v=20261023-visual';
+import {showSyncStatus} from './ui.js?v=20261023-visual';
+import {createReading} from './reading.js?v=20261023-visual';
+import {connectSync} from './sync.js?v=20261023-visual';
 let sync,reading,cardHistory=[];
 const $=s=>document.querySelector(s);
 const qaMode=['127.0.0.1','localhost'].includes(location.hostname)&&new URLSearchParams(location.search).has('qa');
@@ -61,11 +62,11 @@ function renderStats(){
 }
 
 function setView(next){
-  if(!['review','reading','library','relax','journal'].includes(next))next='review';if(next!==view){reading?.leave();stopAudio();}view=next;
+  if(!['review','reading','library','relax','journal'].includes(next))next='review';const changed=next!==view;if(changed){reading?.leave();stopAudio();}view=next;
   for(const name of ['review','reading','library','relax','journal'])$(`#${name}-view`).hidden=name!==next;
   document.querySelectorAll('[data-view]').forEach(b=>{b.classList.toggle('active',b.dataset.view===next);if(b.dataset.view===next)b.setAttribute('aria-current','page');else b.removeAttribute('aria-current');});
   if(next==='reading')reading?.render();if(next==='library')renderLibrary();if(next==='journal')renderJournal();if(next==='review')renderCard();
-  history.replaceState(null,'','#'+next);
+  history.replaceState(null,'','#'+next);if(changed)window.scrollTo({top:0,behavior:'instant'});
 }
 function startRound(mode='daily',ids=null){
   const topic=$('#topic').value;
@@ -130,11 +131,11 @@ async function init(){
   wordMap=new Map(data.words.map(w=>[w.id,w]));cardMap=new Map(data.cards.map(c=>[c.id,c]));
   try{const stored=localStorage.getItem(storageKey);if(stored){const parsed=JSON.parse(stored);const checked=validateBackup(parsed,data.cards,data.words,cardHistory);state={...emptyState(),...checked,delayed:!!parsed.delayed};state.favoriteOps=parsed.favoriteOps?validateFavoriteOps(parsed.favoriteOps,data.words):state.favorites.map(wordId=>({wordId,saved:true,changedAt:'2000-01-01T00:00:00.000Z',operationId:'legacy:'+wordId}));state.active=restoreActive(parsed.active);}}catch{loadError=true;memoryOnly=true;$('#storage-warning').hidden=false;$('#storage-warning').textContent='现有记录暂时无法读取，原始数据已保留。这次可以继续练习，离开前请导出新记录。';}
   state.favoriteOps??=[];
-  $('#load-state').hidden=true;if(qaMode){const note=document.createElement('p');note.className='notice';note.textContent='界面测试模式：测试作答与个人学习进度分开保存。';$('#main').prepend(note);}$('#date-label').textContent=new Intl.DateTimeFormat('fr-FR',{timeZone:'Asia/Shanghai',day:'numeric',month:'long',year:'numeric'}).format(new Date());
+  $('#load-state').hidden=true;if(qaMode){const note=document.createElement('p');note.className='notice qa-notice';note.textContent='界面测试模式：测试作答与个人学习进度分开保存。';$('#main').prepend(note);}$('#date-label').textContent=new Intl.DateTimeFormat('fr-FR',{timeZone:'Asia/Shanghai',day:'numeric',month:'long',year:'numeric'}).format(new Date());
   if(state.active){$('#topic').value=['all','生活日常','表达辨析','出行通知','分类环保'].includes(state.active.topic)?state.active.topic:'all';}else startRound();
   await loadRecordings();
   reading=createReading({data,setView,getState:()=>state,starButton,masteryButton,audioButton,announce,onLookup:()=>{if(state.active&&!state.active.answers[state.active.index]){state.active.lookupUsed=true;persist();}}});await reading.ready;
-  initRelax({qa:qaMode,announce});renderStats();setView(initialView||'review');installInlineLookup(reading);
+  showSyncStatus($('#sync-status'),qaMode?'本机预览':'正在连接云端');initRelax({qa:qaMode,announce});renderStats();setView(initialView||'review');installInlineLookup(reading);
   sync=connectSync({key:storageKey,data,history:cardHistory,enabled:!qaMode&&!loadError,getState:()=>state,apply:merged=>{state=merged;persist(true);renderStats();reading?.refreshMarks();if(view==='journal')renderJournal();if(view==='library')renderLibrary();if(view==='review')renderCard();},onReady:()=>{syncReady=true;if(state.active?.mode==='daily'&&!state.active?.answers.some(Boolean)){const previousView=view;startRound('daily');if(previousView!=='review')setView(previousView);}else{reconcileRound();renderCard();}}});
   document.addEventListener('click',event=>{
     const b=event.target.closest('button,a');if(!b)return;

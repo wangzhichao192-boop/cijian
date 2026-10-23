@@ -1,10 +1,11 @@
+import {showSyncStatus} from './ui.js?v=20261023-visual';
 import {validateBackup,validateFavoriteOps,mergeBackup,mergeFavoriteOps} from './core.js';
 export function connectSync({key,data,history,getState,apply,enabled=true,onReady=()=>{}}) {
  let notified=false;const readyOnce=()=>{if(!notified){notified=true;onReady();}};
  let busy=false,dirty=false,timer,meta={account:null,cursor:0,accepted:[]},message='正在连接云端…';
  try{const m=JSON.parse(localStorage.getItem(key+'.cloud')||'null');if(m&&Array.isArray(m.accepted)&&Number.isSafeInteger(m.cursor))meta=m;}catch{}
  const accepted=new Set(meta.accepted);
- const status=(text,bad=false)=>{message=text;const el=document.querySelector('#sync-status');if(el){el.textContent=text;el.dataset.error=String(bad);}};
+ const status=(text,bad=false)=>{message=text;const el=document.querySelector('#sync-status');if(el){showSyncStatus(el,text,bad);}};
  const keepMeta=()=>{meta.accepted=[...accepted];try{localStorage.setItem(key+'.cloud',JSON.stringify(meta));}catch{}};
  async function request(path,options){const r=await fetch(path,{...options,cache:'no-store',signal:AbortSignal.timeout(20000)});const body=await r.json().catch(()=>({error:r.status===401?'请登录后同步。':'云端暂时无法连接。'}));if(r.status===401)document.querySelector('#sync-login').hidden=false;if(!r.ok)throw Error(body.error||'同步暂不可用。');document.querySelector('#sync-login').hidden=true;return body;}
  async function run(){
