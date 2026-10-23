@@ -20,7 +20,7 @@ overview={}
 for line in record.split('## 学习事件总览',1)[1].split('<a id=',1)[0].splitlines():
  cells=[x.strip() for x in line.split('|')[1:-1]]
  if len(cells)==5:overview[cells[0]]=cells
-article_events={'01':'S001','02':'R002','03':'W001','04':'R004','05':'R005','08':'R008','09':'R009','10':'R010'}
+article_events={'01':'S001','02':'R002','03':'W001','04':'R004','05':'R005','06':'R006','08':'R008','09':'R009','10':'R010'}
 def completed(eid):
  cells=overview.get(eid,[])
  return bool(cells and ('全文已完成' in cells[3] or '已完成阅读' in cells[3]))
@@ -59,7 +59,7 @@ data['articles']=articles
 record=(workspace/'学习记录.md').read_text(); events=[]
 for line in record.split('## 学习事件总览',1)[1].split('<a id=',1)[0].splitlines():
  cells=[x.strip() for x in line.split('|')[1:-1]]
- if len(cells)!=5 or not re.fullmatch(r'(?:[HSMRDWL]\d{3}|WWEB)',cells[0]) or cells[0]=='M001':continue
+ if len(cells)!=5 or not re.fullmatch(r'(?:[HSMRDWL]\d{3}|WWEB)',cells[0]) or cells[0].startswith('M'):continue
  eid,date,title,status,_=cells
  section=re.search(r'^## '+eid+r'\b.*?(?=^## |\Z)',record,re.M|re.S)
  if eid=='WWEB':section=re.search(r'<!-- cijian-reviews:start -->.*?<!-- cijian-reviews:end -->',record,re.S)
