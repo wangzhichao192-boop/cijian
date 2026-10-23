@@ -1,6 +1,6 @@
 import {escapeHtml as esc} from './core.js';
 import {bare,tokens} from './context.js';
-import {recordingFor,pauseForHelp,leaveHelp,stopAudio} from './audio.js';
+import {recordingFor,pauseForHelp,leaveHelp,stopAudio} from './audio.js?v=20261024-player-1';
 import {renderEncounters} from './encounters.js';
 export function createWordHelp({data,bundle,engine,text,getState,onLookup,starButton,masteryButton,audioButton,announce}){
  const dialog=document.querySelector('#word-dialog'),host=document.querySelector('#word-detail');let stack=[],pageY=0,opener=null,restoreOnClose=true,openingHash='';
