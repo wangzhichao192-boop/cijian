@@ -1,5 +1,5 @@
 import {loadRecordings,playRecording,stopAudio,recordingFor as recordingForText} from './audio.js';
-import {STORAGE_KEY,normalize,dayKey,escapeHtml as esc,shuffle,emptyState,mistakeIds,firstToday,makeRound,validateBackup,mergeBackup,mergeFavoriteOps,validateFavoriteOps,masteredIds,reviewQueue,reviewSchedule} from './core.js';
+import {STORAGE_KEY,normalize,dayKey,escapeHtml as esc,shuffle,emptyState,mistakeIds,firstToday,makeRound,validateBackup,mergeBackup,mergeFavoriteOps,validateFavoriteOps,masteredIds,reviewQueue,reviewSchedule} from './core.js?v=20261023-free-review-1';
 import {installInlineLookup} from './inline-lookup.js';
 import {initRelax} from './relax.js?v=20261023-visual';
 import {showSyncStatus} from './ui.js?v=20261023-visual';
@@ -82,8 +82,10 @@ function renderCard(){
   document.querySelectorAll('[data-mode]').forEach(b=>b.classList.toggle('selected',b.dataset.mode===round.mode));
   $('#favorite-mode').style.color=round.mode==='favorites'?'var(--green)':'';
   $('#toggle-delayed').setAttribute('aria-pressed',state.delayed);$('#toggle-delayed').textContent=state.delayed?'已开启「先想再选」':'开启「先想再选」';
-  if(!round.ids.length){const daily=round.mode==='daily',text=daily?'这会儿，没有待复习的题。':round.mode==='mistakes'?'这里没有需要重练的词。':'这里没有可练习的收藏词。';$('#quiz-card').innerHTML=`<div class="empty"><p class="eyebrow">ON PREND SON TEMPS</p><h2>${text}</h2><p>${daily?'今天做过和已标记学会的词不会重复推送。到期未做的词会继续保留。':'已学会的词已排除。你也可以从词条里手动选择一个用法练习。'}</p><div class="button-row"><button class="primary" data-go="reading">去读一个故事 →</button><button class="secondary" data-action="all">查看全部主题</button></div></div>`;return;}
-  if(round.index>=round.ids.length){const answers=round.answers.filter(Boolean),correct=answers.filter(e=>e.correct).length;$('#quiz-card').innerHTML=`<div class="round-end"><p class="eyebrow">BIEN JOUÉ !</p><h2>这次练了 ${answers.length} 个词。</h2><div class="round-score">${correct}<small> / ${answers.length}</small></div><p>${correct===answers.length?'这次很顺利。可以休息，也可以去读个故事。':'还不熟的词会在明天优先安排；也可以现在主动再练。'}</p><div class="button-row"><button class="primary" data-go="reading">去阅读 →</button><button class="secondary" data-mode="daily">查看今日待复习</button>${correct<answers.length?'<button class="secondary" data-action="retry">重练这次错词</button>':''}</div><p class="fine">${memoryOnly?'请到足迹导出当前进度。':'作答已保存，上传状态见页面上方。'}</p></div>`;return;}
+  $('#queue-intro').textContent=round.mode==='free'?'任意复习 · 今天练过的词也可以再遇见。':'先看最该复习的词，做到哪里都可以停。';
+  if(!round.ids.length){const daily=round.mode==='daily',free=round.mode==='free',text=daily?'这会儿，没有待复习的题。':free?'这里暂时没有可练习的词。':round.mode==='mistakes'?'这里没有需要重练的词。':'这里没有可练习的收藏词。';$('#quiz-card').innerHTML=`<div class="empty"><p class="eyebrow">ON PREND SON TEMPS</p><h2>${text}</h2><p>${daily?'可以继续任意复习，或去读一个故事。':free?'可以换个主题，或到词库选一个词。':'已学会的词已排除。你也可以从词条里手动选择一个用法练习。'}</p><div class="button-row">${daily?'<button class="primary" data-mode="free">继续任意复习 →</button>':''}<button class="${daily?'secondary':'primary'}" data-go="reading">去读一个故事 →</button><button class="secondary" data-action="all">查看全部主题</button></div></div>`;return;}
+  if(round.index>=round.ids.length){const answers=round.answers.filter(Boolean),correct=answers.filter(e=>e.correct).length;$('#quiz-card').innerHTML=`<div class="round-end"><p class="eyebrow">BIEN JOUÉ !</p><h2>这次练了 ${answers.length} 个词。</h2><div class="round-score">${correct}<small> / ${answers.length}</small></div><p>${correct===answers.length?'这次很顺利。想再练一会儿，也可以继续。':'还不熟的词会在明天优先安排；也可以现在主动再练。'}</p><div class="button-row"><button class="primary" data-mode="free">${round.mode==='free'?'再来一轮任意复习':'继续任意复习'} →</button><button class="secondary" data-go="reading">去阅读 →</button><button class="secondary" data-mode="daily">查看今日待复习</button>${correct<answers.length?'<button class="secondary" data-action="retry">重练这次错词</button>':''}</div><p class="fine">${memoryOnly?'请到足迹导出当前进度。':'作答已保存。'}</p></div>`;return;}
+
   const card=cardMap.get(round.ids[round.index]),word=wordMap.get(card.wordId),answer=round.answers[round.index];
   const reveal=!state.delayed||round.revealed||answer;
   $('#quiz-card').innerHTML=`<div class="card-meta"><span class="badge">${esc(card.group)}</span><span class="counter"><span class="progress-dots" aria-hidden="true">${round.ids.length<=12?round.ids.map((_,i)=>`<i class="${i<round.index?'done':i===round.index?'now':''}"></i>`).join(''):''}</span>${String(round.index+1).padStart(2,'0')} / ${String(round.ids.length).padStart(2,'0')}</span></div>
@@ -119,7 +121,7 @@ function renderJournal(){
 }
 function exportProgress(){const content={version:1,app:'词间',exportedAt:new Date().toISOString(),snapshotDate:data.snapshotDate,taskType:'contextual-meaning-choice',events:state.events,favorites:state.favorites,favoriteOps:state.favoriteOps,masteredOps:state.masteredOps};const url=URL.createObjectURL(new Blob([JSON.stringify(content,null,2)],{type:'application/json'}));const anchor=document.createElement('a');anchor.href=url;anchor.download=`词间-学习备份-${dayKey()}.json`;document.body.append(anchor);anchor.click();anchor.remove();setTimeout(()=>URL.revokeObjectURL(url),30000);announce('已生成备份，请保存下载的文件。');}
 function restoreActive(value){
-  if(!value||!Array.isArray(value.ids)||!value.ids.length||value.ids.length>data.cards.length||new Set(value.ids).size!==value.ids.length||value.ids.some(id=>!cardMap.has(id))||!Number.isInteger(value.index)||value.index<0||value.index>value.ids.length||typeof value.sessionId!=='string'||!Array.isArray(value.orders)||value.orders.length!==value.ids.length||!['daily','mistakes','favorites','single','retry'].includes(value.mode)||value.scheduleVersion!==2||(value.mode==='daily'&&value.date!==dayKey()))return null;
+  if(!value||!Array.isArray(value.ids)||!value.ids.length||value.ids.length>data.cards.length||new Set(value.ids).size!==value.ids.length||value.ids.some(id=>!cardMap.has(id))||!Number.isInteger(value.index)||value.index<0||value.index>value.ids.length||typeof value.sessionId!=='string'||!Array.isArray(value.orders)||value.orders.length!==value.ids.length||!['daily','mistakes','favorites','single','retry','free'].includes(value.mode)||value.scheduleVersion!==2||(value.mode==='daily'&&value.date!==dayKey()))return null;
   if(value.orders.some((order,i)=>!Array.isArray(order)||order.length!==4||new Set(order).size!==4||order.some(x=>![cardMap.get(value.ids[i]).answer,...cardMap.get(value.ids[i]).distractors].includes(x))))return null;
   const answers=value.ids.map((id,i)=>state.events.find(e=>e.id===value.sessionId+':'+i&&e.cardId===id));
   if(answers.slice(0,value.index).some(e=>!e))return null;
@@ -156,11 +158,11 @@ async function init(){
     else if(b.dataset.action==='unknown')answerQuestion('__unknown__');
     else if(b.dataset.action==='reveal'){state.active.revealed=true;persist();renderCard();}
     else if(b.dataset.action==='next'){state.active.index++;state.active.revealed=false;state.active.lookupUsed=false;persist();renderCard();$('#quiz-card').scrollIntoView({block:'nearest',behavior:'smooth'});}
-    else if(b.dataset.action==='all'){$('#topic').value='all';startRound();}
+    else if(b.dataset.action==='all'){$('#topic').value='all';startRound(state.active?.mode==='free'?'free':'daily');}
     else if(b.dataset.action==='retry')startRound('retry',state.active.answers.filter(e=>e&&!e.correct).map(e=>e.cardId));
   });
   $('#favorite-mode').onclick=()=>startRound('favorites');$('#new-round').onclick=()=>{persist();setView('reading');announce('这次进度已保留，回来可以接着练。');};
-  $('#topic').onchange=()=>startRound(['daily','mistakes','favorites'].includes(state.active?.mode)?state.active.mode:'daily');
+  $('#topic').onchange=()=>startRound(['daily','mistakes','favorites','free'].includes(state.active?.mode)?state.active.mode:'daily');
   $('#toggle-delayed').onclick=()=>{state.delayed=!state.delayed;state.active.revealed=false;persist();renderCard();};
   for(const selector of ['#search','#only-favorites','#only-quizzes','#mastery-filter'])$(selector).addEventListener(selector==='#search'?'input':'change',()=>{visibleWords=40;renderLibrary();});
   $('#load-more').onclick=()=>{visibleWords+=40;renderLibrary();};$('#close-dialog').onclick=()=>$('#word-dialog').close();

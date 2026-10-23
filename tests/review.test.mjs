@@ -46,3 +46,14 @@ test('mastery cancellation wins over an offline device and old backup cannot res
  assert.throws(()=>checked({masteredOps:[op(true,'2026-10-19','V9999')]}));
  assert.throws(()=>checked({masteredOps:[op(true,'2999-01-01')]}));
 });
+
+
+test('optional free review includes today and future-due words while respecting topic and learned preferences',()=>{
+ const cards=[{id:'a',wordId:'V0001',group:'生活日常',revision:1},{id:'b',wordId:'V0002',group:'生活日常',revision:1},{id:'c',wordId:'V0003',group:'生活日常',revision:1},{id:'d',wordId:'V0004',group:'出行通知',revision:1}];
+ const words=cards.map(c=>({id:c.wordId,review:{suggestedDate:'2099-01-01'}}));
+ const events=[{id:'today',cardId:'a',wordId:'V0001',at:new Date().toISOString(),correct:true,revision:1}];
+ const masteredOps=[{wordId:'V0003',saved:true}];
+ assert.deepEqual(makeRound(cards,{words,events,masteredOps,topic:'生活日常'}),[]);
+ const free=makeRound(cards,{mode:'free',words,events,masteredOps,topic:'生活日常'});
+ assert.deepEqual(new Set(free),new Set(['a','b']));assert.equal(free.length,2);
+});

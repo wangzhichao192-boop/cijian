@@ -45,7 +45,7 @@ export function makeRound(cards, {mode='daily', topic='all', favorites=[], event
   else if(mode==='favorites') pool=pool.filter(c=>favorites.includes(c.wordId));
   if(!ids){const learned=masteredIds({masteredOps});pool=pool.filter(c=>!learned.has(c.wordId));}
   // Explicit practice is finite and never silently starts the same pool again.
-  const seen=new Set();return pool.filter(c=>{if(seen.has(c.wordId))return false;seen.add(c.wordId);return true;}).map(c=>c.id);
+  const seen=new Set(),queue=pool.filter(c=>{if(seen.has(c.wordId))return false;seen.add(c.wordId);return true;}).map(c=>c.id);return mode==='free'?shuffle(queue):queue;
 }
 export function validateBackup(value, cards, words, history=[]) {
   if(!value||value.version!==1||!Array.isArray(value.events)||!Array.isArray(value.favorites))throw Error('这不是词间的有效备份文件。');
