@@ -20,7 +20,7 @@ for(const a of data.articles){const paragraphs=articles[a.id];if(!paragraphs||pa
  a.paragraphs.forEach((p,i)=>{const curated=paragraphs[i];if(curated.text!==p)throw Error('Changed article: review translations and annotations before publishing '+a.id+':'+i);const parsed=sentences(p);if(parsed.length!==curated.sentences.length||parsed.some((s,j)=>s.text!==curated.sentences[j].fr))throw Error('Sentence boundaries changed '+a.id);curated.sentences.forEach(s=>add(s.fr,s.zh));add(p,a.translation[i]);});
  a.questions.forEach(q=>add(q));add(a.title);
 }
-for(const c of data.cards)add(c.example,c.translation);
+for(const c of data.cards)if(c.kind!=='word')add(c.example,c.translation);
 for(const w of data.words){add(w.word);for(const e of w.examples||[])add(e.fr,e.zh.startsWith('阅读语境')?'':e.zh);}
 for(const n of notes)add(n[1],n[2]);for(const c of cats)add(c[0],c[1]);for(const s of shop){add(s.fr,s.story);add(s.name,s.zh);}
 for(const line of relaxLines())add(line.fr,line.zh);

@@ -2,12 +2,12 @@ import {escapeHtml as esc} from './core.js';
 import {bare,tokens} from './context.js';
 import {recordingFor,pauseForHelp,leaveHelp,stopAudio} from './audio.js?v=20261024-player-1';
 import {renderEncounters} from './encounters.js';
-export function createWordHelp({data,bundle,engine,text,getState,onLookup,starButton,masteryButton,audioButton,announce}){
+export function createWordHelp({data,bundle,engine,text,getState,onLookup,starButton,masteryButton,audioButton,announce,onForgotten}){
  const dialog=document.querySelector('#word-dialog'),host=document.querySelector('#word-detail');let stack=[],pageY=0,opener=null,restoreOnClose=true,openingHash='';
  const head=dialog.querySelector('.dialog-head');head.innerHTML='<button class="help-back text-btn" data-help-back aria-label="返回上一个解释">← 返回</button><span class="help-location">随手查词</span><button id="close-dialog" class="icon-btn" aria-label="关闭词条">×</button>';
  dialog.classList.add('help-sheet');
  const audio=(fr,label='听这句')=>recordingFor(fr)?audioButton(fr,label):'';
- function title(w,k){const name=w?.word||k?.lemma||'';return `<div class="lexicon-heading"><div>${k?'':'<p class="section-kicker">基础词条</p>'}<h2 id="detail-title" lang="fr">${esc(name)}</h2><p class="lexicon-meta">${esc(k?.pos||w?.pos||'')}${k?.ipa?' <span class="ipa">/'+esc(k.ipa)+'/</span>':''}</p></div><div class="lexicon-tools">${audio(name,'听单词')}${w?.id?starButton(w.id)+masteryButton(w.id):''}</div></div>`;}
+ function title(w,k){const name=w?.word||k?.lemma||'';return `<div class="lexicon-heading"><div>${k?'':'<p class="section-kicker">基础词条</p>'}<h2 id="detail-title" lang="fr">${esc(name)}</h2><p class="lexicon-meta">${esc(k?.pos||w?.pos||'')}${k?.ipa?' <span class="ipa">/'+esc(k.ipa)+'/</span>':''}</p></div><div class="lexicon-tools">${audio(name,'听单词')}${w?.id?starButton(w.id)+masteryButton(w.id):''}</div></div>${w?.id?`<div class="word-feedback"><button class="text-btn forgotten-btn" data-forgotten="${w.id}" ${stack.at(-1)?.feedbackId?'disabled':''}>${stack.at(-1)?.feedbackId?'已记下 · 这次没记住':'这次没记住'}</button></div>`:''}`;}
  function open(item,push=true){
   if(!dialog.open){stack=[];pageY=window.scrollY;opener=document.activeElement;restoreOnClose=true;openingHash=location.hash;pauseForHelp();document.documentElement.classList.add('help-is-open');}
   if(push&&stack.length)stack.at(-1).scroll=dialog.scrollTop;
@@ -22,7 +22,7 @@ export function createWordHelp({data,bundle,engine,text,getState,onLookup,starBu
  function renderFull(item){const w=engine.byId.get(item.id)||engine.find(item.lemma),lemma=item.lemma||bare(w?.word||''),k=bundle.lexicon[bare(lemma)]||bundle.lexicon[bare(w?.word||'')];
   if(!w&&!k){host.innerHTML=`${title({word:lemma,pos:item.r?.pos||''})}<p class="lexicon-summary">${esc(bundle.glossary[bare(lemma)]?.meaning||'这个词的详细讲解还未整理。')}</p><p class="fine">这里保留词语本身的资料，更多用法可继续补充。</p>`;return;}
   const examples=[],cards=data.cards.filter(c=>c.wordId===w?.id);
-  for(const e of [...(k?.examples||[]),...(w?.examples||[]),...cards.map(c=>({fr:c.example,zh:c.translation}))])if(!examples.some(x=>x.fr===e.fr))examples.push(e);
+  for(const e of [...(k?.examples||[]),...(w?.examples||[]),...cards.filter(c=>c.kind!=='word').map(c=>({fr:c.example,zh:c.translation}))])if(!examples.some(x=>x.fr===e.fr))examples.push(e);
   const forms=[...new Set([...(k?.forms||[]),...(w?.forms||[]),...(w?.usage||[])])];
   host.innerHTML=`${title(w,k)}<p class="lexicon-summary">${esc(k?.summary||w.meaning)}</p><nav class="lexicon-index" aria-label="词条内导航">${k?.uses?.length?'<a href="#lexicon-uses" data-help-anchor="lexicon-uses">用法</a>':''}${examples.length?'<a href="#lexicon-examples" data-help-anchor="lexicon-examples">例句</a>':''}${forms.length?'<a href="#lexicon-forms" data-help-anchor="lexicon-forms">形式</a>':''}${k?.memory?'<a href="#lexicon-memory" data-help-anchor="lexicon-memory">理解与联想</a>':''}<a href="#lexicon-origin" data-help-anchor="lexicon-origin">词源与出处</a></nav>
   ${k?.uses?.length?`<section class="lexicon-section" id="lexicon-uses"><h3>怎么用</h3>${k.uses.map((u,i)=>`<article class="usage-block"><span class="usage-number">${String(i+1).padStart(2,'0')}</span><div><h4>${esc(u.title)}</h4><p class="usage-pattern" lang="fr">${text(u.pattern,false)}</p><p>${esc(u.explain)}</p></div></article>`).join('')}</section>`:''}
@@ -44,6 +44,7 @@ export function createWordHelp({data,bundle,engine,text,getState,onLookup,starBu
  dialog.addEventListener('close',()=>{document.documentElement.classList.remove('help-is-open');if(restoreOnClose&&location.hash===openingHash){window.scrollTo({top:pageY,behavior:'instant'});opener?.focus?.({preventScroll:true});}leaveHelp();});
  dialog.addEventListener('click',async e=>{const b=e.target.closest('button,a');if(!b)return;
   const current=stack.at(-1);if(b.matches('[data-source-article],[data-source-event],[data-practice]')){restoreOnClose=false;stopAudio();}
+  if(b.dataset.forgotten){const id=onForgotten?.(b.dataset.forgotten,{context:current.type==='quick'?current.sentence:'',meaning:current.type==='quick'?current.r.meaning:(engine.byId.get(b.dataset.forgotten)?.meaning||'')});if(id){current.feedbackId=id;const scroll=dialog.scrollTop;render(current);dialog.scrollTop=scroll;}return;}
   if(b.id==='close-dialog')close();
   if(b.hasAttribute('data-help-back')&&stack.length>1){stack.pop();const previous=stack.at(-1);render(previous);dialog.scrollTop=previous.scroll||0;}
   if(b.hasAttribute('data-help-full'))open({type:'full',id:current.r.wordId,lemma:current.r.lemma,fromQuiz:current.fromQuiz});

@@ -13,14 +13,14 @@ for block in re.split(r'(?=^### .+ · V\d+)',(workspace/'单词库.md').read_tex
  w['usage']=[clean(m) for m in re.findall(r'^- (?:本次义项|搭配|用法)：(.+)$',block,re.M)]
  state=re.search(r'^- 理解：(.+)$',block,re.M)
  w['needsPractice']=bool(state and re.search('不太好|需巩固|需要巩固',state[1]))
- w['examples']=[{'fr':c['example'],'zh':c['translation']} for c in data['cards'] if c['wordId']==wid]
+ w['examples']=[{'fr':c['example'],'zh':c['translation']} for c in data['cards'] if c['wordId']==wid and c.get('kind')!='word']
  if w['example'] and not w['examples']:w['examples']=[{'fr':w['example'],'zh':''}]
 record=(workspace/'学习记录.md').read_text()
 overview={}
 for line in record.split('## 学习事件总览',1)[1].split('<a id=',1)[0].splitlines():
  cells=[x.strip() for x in line.split('|')[1:-1]]
  if len(cells)==5:overview[cells[0]]=cells
-article_events={'01':'S001','02':'R002','03':'W001','04':'R004','05':'R005','08':'R008','09':'R009','10':'R010'}
+article_events={'01':'S001','02':'R002','03':'W001','04':'R004','05':'R005','06':'R006','08':'R008','09':'R009','10':'R010'}
 def completed(eid):
  cells=overview.get(eid,[])
  return bool(cells and ('全文已完成' in cells[3] or '已完成阅读' in cells[3]))
@@ -59,7 +59,7 @@ data['articles']=articles
 record=(workspace/'学习记录.md').read_text(); events=[]
 for line in record.split('## 学习事件总览',1)[1].split('<a id=',1)[0].splitlines():
  cells=[x.strip() for x in line.split('|')[1:-1]]
- if len(cells)!=5 or not re.fullmatch(r'(?:[HSMRDWL]\d{3}|WWEB)',cells[0]) or cells[0]=='M001':continue
+ if len(cells)!=5 or not re.fullmatch(r'(?:[HSMRDWL]\d{3}|WWEB)',cells[0]) or cells[0].startswith('M'):continue
  eid,date,title,status,_=cells
  section=re.search(r'^## '+eid+r'\b.*?(?=^## |\Z)',record,re.M|re.S)
  if eid=='WWEB':section=re.search(r'<!-- cijian-reviews:start -->.*?<!-- cijian-reviews:end -->',record,re.S)

@@ -17,10 +17,10 @@ export async function list(user:string,cursor=0,pending=false,limit=500){
  const rows=await db().prepare(`SELECT seq, body FROM attempts WHERE user_id=? AND seq>? ${pending?'AND imported_at IS NULL':''} ORDER BY seq LIMIT ?`).bind(user,cursor,limit+1).all<{seq:number,body:string}>();
  const page=rows.results.slice(0,limit);
  const favorites=await db().prepare('SELECT word_id, saved, changed_at, operation_id FROM favorites WHERE user_id=?').bind(user).all<any>();
- return {version:1,taskType:'contextual-meaning-choice',events:page.map(r=>JSON.parse(r.body)),favoriteOps:favorites.results.map(r=>({wordId:r.word_id,saved:!!r.saved,changedAt:r.changed_at,operationId:r.operation_id})),...await reviewPreferences(user),cursor:page.at(-1)?.seq??cursor,hasMore:rows.results.length>limit};
+ return {version:1,taskType:'meaning-choice',events:page.map(r=>JSON.parse(r.body)),favoriteOps:favorites.results.map(r=>({wordId:r.word_id,saved:!!r.saved,changedAt:r.changed_at,operationId:r.operation_id})),...await reviewPreferences(user),cursor:page.at(-1)?.seq??cursor,hasMore:rows.results.length>limit};
 }
 export async function save(user:string,input:any){
- if(!input||!Array.isArray(input.events)||input.events.length>250)throw Error('一次最多同步250条作答。');
+ if(!input||!Array.isArray(input.events)||input.events.length>250)throw Error('一次最多同步250条记录。');
  const checked=validateBackup({version:1,events:input.events,favorites:[]},data.cards,data.words,history);
  const ops=validateFavoriteOps(input.favoriteOps??[],data.words);
  const mastered=validateMasteredOps(input.masteredOps??[],data.words);

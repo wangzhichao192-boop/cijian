@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import {reviewSchedule,reviewQueue,makeRound,validateBackup,mergeBackup,emptyState,masteredIds} from '../public/core.js';
+import {reviewSchedule,reviewQueue,makeRound,validateBackup,mergeBackup,emptyState,masteredIds,firstToday,mistakeIds} from '../public/core.js';
 const a={id:'V0001-01',wordId:'V0001',revision:1,group:'生活日常',answer:'有',distractors:['无','去','来'],example:'Il a un livre.'};
 const b={...a,id:'V0002-01',wordId:'V0002'};
 const c={...a,id:'V0003-01',wordId:'V0003'};
@@ -56,4 +56,35 @@ test('optional free review includes today and future-due words while respecting 
  assert.deepEqual(makeRound(cards,{words,events,masteredOps,topic:'生活日常'}),[]);
  const free=makeRound(cards,{mode:'free',words,events,masteredOps,topic:'生活日常'});
  assert.deepEqual(new Set(free),new Set(['a','b']));assert.equal(free.length,2);
+});
+
+test('a renewing due pile cannot starve undated baseline words',()=>{
+ const cards=Array.from({length:9},(_,i)=>({...a,id:'card'+i,wordId:'word'+i}));
+ const words=cards.map((c,i)=>({id:c.wordId,review:{suggestedDate:i<8?'2026-10-01':null}}));
+ const queue=reviewQueue(cards,{words,today:'2026-10-24'});
+ assert.equal(queue[3].card.id,'card8');assert.equal(queue.length,9);
+ assert.deepEqual(queue,reviewQueue(cards,{words,today:'2026-10-24'}));
+});
+test('free review starts with unseen words and leaves the most recently practised last',()=>{
+ const cards=[a,b,c],events=[attempt('2026-10-21',true,false,a),attempt('2026-10-23',true,false,b)];
+ assert.deepEqual(makeRound(cards,{mode:'free',events}),[c.id,a.id,b.id]);
+});
+test('standalone choice evidence survives backup and cannot masquerade as sentence evidence',()=>{
+ const card={...a,kind:'word',example:'avoir'},e={...attempt('2026-10-20'),type:'word-meaning-choice'};
+ const result=validateBackup({version:1,events:[e],favorites:[]},[card],words);
+ assert.equal(result.events[0].type,'word-meaning-choice');
+ assert.throws(()=>validateBackup({version:1,events:[{...e,type:'contextual-meaning-choice'}],favorites:[]},[card],words));
+});
+test('reported forgetting survives devices, schedules tomorrow and never changes a quiz result',()=>{
+ const original=attempt('2026-10-18'),report={id:'forgot:1',sessionId:'feedback:1',wordId:a.wordId,at:'2026-10-23T03:00:00.000Z',type:'self-reported-forgot',context:'Un mot.',meaning:'所见词义'};
+ const checked=validateBackup({version:1,events:[original,report],favorites:[]},[a],words);
+ const merged=mergeBackup(mergeBackup(emptyState(),checked),checked);
+ assert.equal(merged.events.length,2);assert.equal(merged.events[0].correct,true);
+ assert.equal(firstToday(merged.events,'2026-10-23').length,0);
+ assert.equal(mistakeIds(merged.events).size,0);
+ assert.equal(reviewSchedule(a,words[0],merged.events).due,'2026-10-24');
+ assert.deepEqual(makeRound([a],{mode:'mistakes',events:merged.events}),[a.id]);
+ assert.throws(()=>validateBackup({version:1,events:[{...report,correct:false}],favorites:[]},[a],words));
+ assert.throws(()=>mergeBackup(merged,{events:[{...report,meaning:'不同含义'}],favorites:[]}));
+ assert.throws(()=>validateBackup({version:1,events:[{...report,wordId:'V9999'}],favorites:[]},[a],words));
 });

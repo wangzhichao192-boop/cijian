@@ -5,7 +5,7 @@ root=Path(__file__).resolve().parents[1]; workspace=root.parent.parent
 path=root/'public/data.json';data=json.loads(path.read_text());record=(workspace/'学习记录.md').read_text()
 def norm(s):return s.casefold().replace('’',"'")
 def clean(s):return re.sub(r'\[([^\]]+)\]\([^)]*\)',r'\1',s).replace('**','').strip()
-article_event={'r01':'S001','r02':'R002','r03':'W001','r04':'R004','r05':'R005'}
+article_event={'r01':'S001','r02':'R002','r03':'W001','r04':'R004','r05':'R005','r06':'R006'}
 sections={e['id']:(re.search(r'^## '+e['id']+r'\b.*?(?=^## |\Z)',record,re.M|re.S) or [''])[0] for e in data['learningEvents']}
 # Keep explicit paragraph references from vocabulary/event tables authoritative.
 positions={}; mentions={}
