@@ -1,10 +1,10 @@
 import {migrateQuestionOrders} from './quiz-round.js';
-import {loadRecordings,playRecording,stopAudio,recordingFor as recordingForText} from './audio.js?v=20261024-player-1';
+import {loadRecordings,playRecording,stopAudio,recordingFor as recordingForText} from './audio.js?v=20261025-paragraph-2';
 import {STORAGE_KEY,normalize,dayKey,escapeHtml as esc,shuffle,emptyState,mistakeIds,firstToday,makeRound,validateBackup,mergeBackup,mergeFavoriteOps,validateFavoriteOps,masteredIds,reviewQueue,reviewSchedule,choiceType,isForgotten,forgottenWordIds,isQuiz,isReading,isPlan,reviewEvents,readingAssignments,dailyReviewPlan,senseKey} from './core.js?v=20261024-load-100';
 import {installInlineLookup} from './inline-lookup.js';
-import {initRelax} from './relax.js?v=20261024-player-1';
+import {initRelax} from './relax.js?v=20261025-paragraph-2';
 import {showSyncStatus} from './ui.js?v=20261023-visual';
-import {createReading} from './reading.js?v=20261024-load-100';
+import {createReading} from './reading.js?v=20261025-paragraph-2';
 import {connectSync} from './sync.js?v=20261024-unified-1';
 let sync,reading,cardHistory=[];
 const $=s=>document.querySelector(s);

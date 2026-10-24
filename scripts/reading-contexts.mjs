@@ -175,3 +175,13 @@ for(const question of ['Comment la situation change-t-elle à la fin de l’hist
  lemma:'changer',pos:'动词',meaning:'变化；这里问故事结尾时情况发生了什么变化',
  reason:'change 是 changer 的现在时第三人称单数；change-t-elle 为主谓倒装，t 只用于连接发音，elle 指 la situation。'
 });
+
+// Reviewed distinctions in completed reading05, 2026-10-25.
+add("Il reste encore plusieurs livres, mais ce ne sont plus tous les mêmes.","ce",{"lemma": "ce", "pos": "代词", "meaning": "这些／那些，指前面提到的书", "reason": "ce是中性指示代词，作主语，本身不变；ce ne sont plus tous les mêmes意为已经不全是原来的那些书了。"});
+add("Nora affiche une annonce : « Ces livres sont gratuits.","Ces",{"lemma": "ce", "pos": "限定词", "meaning": "这些，修饰复数livres", "reason": "ces是ce的复数限定词形式；与ce sont中的中性代词分开。"});
+add("Nora affiche une annonce : « Ces livres sont gratuits.","gratuits",{"lemma": "gratuit", "pos": "形容词", "meaning": "免费的", "reason": "gratuit阳性复数gratuits与livres配合；阴性gratuite，阳性词尾t不读。"});
+add("Nora affiche une annonce : « Ces livres sont gratuits.","annonce",{"lemma": "annonce", "pos": "名词", "meaning": "通知、告示", "reason": "une annonce是名词；afficher une annonce张贴告示。"});
+add("Ils décident de laisser la boîte sur la table et de regarder chaque samedi si tout est en bon état.","état",{"lemma": "état", "wordId": "V1284", "pos": "名词", "meaning": "状态、状况", "reason": "en bon état状况良好；不是État国家义。"});
+add("Elle demande à Nora si elle peut aussi laisser des livres en anglais.","en",{"lemma": "en", "pos": "介词", "meaning": "用英语，指书的语言", "reason": "en anglais是介词短语，不是代指数量的en。"});
+add("Elle se rend compte que ce livre n’est pas à elle.","elle",{"lemma": "elle", "pos": "代词", "meaning": "她（介词à后的重读形式）", "reason": "elle的重读形式仍是elle；à elle表示属于她，阴性主语和重读形式同形。"});
+add("Nora lui répond : « Oui, s’ils sont propres. »","lui",{"lemma": "lui", "pos": "代词", "meaning": "对她，指问问题的女邻居", "reason": "répondre à quelqu’un；lui是动词前间接宾语，既可指他也可指她，不是重读形式。"});

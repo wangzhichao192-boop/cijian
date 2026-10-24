@@ -18,13 +18,13 @@ def run(t):
  if meta.exists() and file.exists():return
  if stop.is_set():return
  body={'text':t['text'],'model_id':'eleven_multilingual_v2','voice_settings':{'stability':0.4 if t['voice']=='male' else 0.65,'similarity_boost':0.75,'style':0.15,'use_speaker_boost':True,'speed':0.92 if t['voice']=='male' else 0.90}}
- suffix='/with-timestamps' if t['kind']=='words' else ''
+ suffix='/with-timestamps' if t['kind'] in ('words','article') else ''
  req=urllib.request.Request('https://api.elevenlabs.io/v1/text-to-speech/'+voices[t['voice']]+suffix+'?output_format=mp3_44100_128',data=json.dumps(body).encode(),headers={'xi-api-key':key,'Content-Type':'application/json'},method='POST')
  try:
   with urllib.request.urlopen(req,context=ctx,timeout=120) as r:
    raw=r.read();cost=r.headers.get('character-cost');ctype=r.headers.get('Content-Type','')
   result={'id':t['id'],'characters':len(t['text']),'cost':cost,'kind':t['kind']}
-  if t['kind']=='words':
+  if t['kind'] in ('words','article'):
    data=json.loads(raw);raw=base64.b64decode(data['audio_base64']);result['alignment']=data['alignment']
   elif not ctype.startswith('audio/'):raise ValueError('Unexpected content type')
   if len(raw)<1000:raise ValueError('Audio too short')
@@ -53,7 +53,14 @@ for t in plan:
    end=a['character_end_times_seconds'][last]+.08
    manifest.setdefault(word,{'src':src,'start':round(start,3),'end':round(end,3)})
    offset+=len(word)+3
- else:manifest[t['text']]={'src':src}
+ else:
+  manifest[t['text']]={'src':src,'voice':t['voice']}
+  if t['kind']=='article' and r.get('alignment'):
+   a=r['alignment'];assert ''.join(a['characters'])==t['text']
+   starts=[];offset=0
+   for paragraph in t['text'].split('\n\n'):
+    starts.append(max(0,a['character_start_times_seconds'][offset]-.08));offset+=len(paragraph)+2
+   manifest[t['text']]['paragraphStarts']=starts
 # Split only overlapping silence padding; keep the spoken word intact.
 groups={}
 for r in manifest.values():

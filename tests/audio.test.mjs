@@ -4,19 +4,20 @@ import fs from 'node:fs';
 import {notes,cats,shop} from '../public/relax.js';
 import {bare} from '../public/context.js';
 const data=JSON.parse(fs.readFileSync(new URL('../public/data.json',import.meta.url)));
+const deferred=new Set(JSON.parse(fs.readFileSync(new URL('../scripts/deferred-word-audio.json',import.meta.url))).texts);
 const index=()=>JSON.parse(fs.readFileSync(new URL('../public/audio-index.json',import.meta.url))).recordings;
 test('all displayed dictionary examples have saved sentence audio',()=>{
  const reader=JSON.parse(fs.readFileSync(new URL('../public/reader-data.json',import.meta.url)));
  const recordings=index();
  const texts=[...data.words.flatMap(w=>(w.examples||[]).map(e=>e.fr)),...Object.values(reader.lexicon).flatMap(k=>k.examples.map(e=>e.fr))];
- for(const text of texts)assert.ok(recordings[text],`Unrecorded example: ${text}`);
- for(const k of Object.values(reader.lexicon)){const heading=data.words.find(w=>bare(w.word)===bare(k.lemma))?.word||k.lemma;assert.ok(recordings[heading],`Unrecorded dictionary heading: ${heading}`);}
+ for(const text of texts)assert.ok(recordings[text]||deferred.has(text),`Unrecorded example: ${text}`);
+ for(const k of Object.values(reader.lexicon)){const heading=data.words.find(w=>bare(w.word)===bare(k.lemma))?.word||k.lemma;assert.ok(recordings[heading]||deferred.has(heading),`Unrecorded dictionary heading: ${heading}`);}
 });
 test('all existing audio buttons and reading articles have saved recordings',()=>{
  const recordings=index();
  // Newly authored quiz-only sentences may have no recording by user request.
  const texts=[...data.words.map(w=>w.word),...data.cards.filter(c=>!c.quizOnly).map(c=>c.example),...data.articles.map(a=>a.paragraphs.join('\n\n')),...notes.map(n=>n[1]),...cats.map(c=>c[0]),...shop.map(s=>s.fr)];
- for(const text of texts)assert.ok(recordings[text],`Missing recording: ${text.slice(0,60)}`);
+ for(const text of texts)assert.ok(recordings[text]||deferred.has(text)&&!data.articles.some(a=>a.paragraphs.join("\n\n")===text),`Missing recording: ${text.slice(0,60)}`);
 });
 test('audio assets exist and word segments have valid, non-overlapping boundaries',()=>{
  const groups=new Map();

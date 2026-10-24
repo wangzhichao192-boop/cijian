@@ -5,7 +5,7 @@ import {shopEpisodes,catEpisodes,originalLines} from './relax-content.js';
 import {literaryCards} from './relax-literature.js';
 import {RELAX_KEY,todayKey,dayIndex,dailyContent,valuesOf,choosePaper,storyState} from './relax-state.js';
 import {createRelaxStore} from './relax-sync.js';
-import {recordingFor,playRecording,stopAudio} from './audio.js?v=20261024-player-1';
+import {recordingFor,playRecording,stopAudio} from './audio.js?v=20261025-paragraph-2';
 import {translateIcon,audioIcon,showSyncStatus} from './ui.js?v=20261023-visual';
 export {notes,cats,shop};
 export const paperCards=[...notes.map((n,i)=>({id:'original-'+String(i+1).padStart(2,'0'),kind:n[0],fr:n[1],zh:n[2],provenance:'original',author:'词间',work:'原创小纸条'})),...literaryCards];

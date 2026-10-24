@@ -24,6 +24,7 @@ article_events={'01':'S001','02':'R002','03':'W001','04':'R004','05':'R005','06'
 def completed(eid):
  cells=overview.get(eid,[])
  return bool(cells and ('全文已完成' in cells[3] or '已完成阅读' in cells[3]))
+answer_source=json.loads((root/'scripts/reading-answers.json').read_text())
 articles=[]
 for file in sorted((workspace/'阅读文本').glob('*.md')):
  raw=file.read_text(); num=file.name[:2]; title=raw.splitlines()[0].lstrip('# ')
@@ -37,6 +38,11 @@ for file in sorted((workspace/'阅读文本').glob('*.md')):
  translation=next((v for k,v in sections.items() if '译文' in k),'')
  notes=[clean(l[2:]) for k,v in sections.items() if any(x in k for x in (['词汇','表达','新词','复现'] if int(num)>=8 else ['词汇','表达','新词'])) for l in v.splitlines() if l.startswith('- ')]
  article={'id':'r'+num,'number':num,'title':title,'level':'A2','kind':'趣味拓展' if num in ('06','07') else '我的阅读','status':'已完成阅读' if completed(article_events.get(num)) else '已提交写作' if num=='03' else '待学习','paragraphs':[clean(x) for x in body.strip().split('\n\n') if x.strip()], 'questions':[clean(x) for x in re.findall(r'^\d\. (.+)$',questions,re.M)],'translation':[clean(x) for x in translation.strip().split('\n\n') if x.strip()], 'notes':notes}
+ if article['questions']:
+  reference=answer_source[article['id']]
+  assert reference['paragraphs']==article['paragraphs'] and reference['questions']==article['questions'], 'Recheck answers after article edits: '+article['id']
+  assert len(reference['answers'])==len(article['questions']) and all(x['fr'] and x['zh'] for x in reference['answers'])
+  article['answers']=reference['answers']
  article['eventId']=article_events.get(num)
  dates=re.findall(r'\d{4}-\d{2}-\d{2}',overview.get(article_events.get(num),['',''])[1])
  article['completedDate']=dates[0] if completed(article_events.get(num)) and dates else None

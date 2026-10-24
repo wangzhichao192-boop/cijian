@@ -1,6 +1,6 @@
 import {createSleepTimer} from './sleep-timer.js';
 let recordings={},active=null,sequence=0,stopTimer,frame,reader=null,helpOpen=false,resumeAfterHelp=false,player;
-export async function loadRecordings(){try{const r=await fetch('audio-index.json');if(r.ok)recordings=(await r.json()).recordings||{};}catch{}}
+export async function loadRecordings(){try{const r=await fetch('audio-index.json',{cache:'no-store'});if(r.ok)recordings=(await r.json()).recordings||{};}catch{}}
 export const recordingFor=text=>recordings[text];
 function stopInline(){sequence++;clearTimeout(stopTimer);cancelAnimationFrame(frame);if(active){active.pause();active.remove();active=null;}if('speechSynthesis'in window)speechSynthesis.cancel();}
 let playIntent=0;
@@ -23,6 +23,12 @@ export async function playRecording(text,onError){
  }catch{if(sequence===ticket){finish();onError?.();}}return true;
 }
 const clock=t=>Number.isFinite(t)?`${Math.floor(t/60)}:${String(Math.floor(t%60)).padStart(2,'0')}`:'0:00';
+export function paragraphStart(article,index){
+ const record=recordingFor(article?.paragraphs?.join('\n\n'));
+ if(!record||!Number.isInteger(index)||index<0||index>=article.paragraphs.length)return null;
+ const at=record.paragraphStarts?.[index];
+ return Number.isFinite(at)&&at>=0?at:index===0?0:null;
+}
 export function createReaderPlayer(announce){
  if(player)return player;
  const container=document.createElement('div');container.id='reader-player';container.hidden=true;
@@ -90,7 +96,13 @@ export function createReaderPlayer(announce){
  document.addEventListener('visibilitychange',()=>{if(!document.hidden){sleep.check();update();}});
  window.addEventListener('pageshow',()=>{sleep.check();update();});
  window.addEventListener('pagehide',()=>{save();stopAudio();clearSleep();});
- player={play,closePanel,show(article){
+ player={play,closePanel,seekParagraph(article,index){
+  const at=paragraphStart(article,index);if(at===null){announce('本段时间还未整理。',true);return;}
+  this.show(article);playIntent++;stopInline();resumeAfterHelp=false;
+  if(reader.readyState>=1){pendingSeek=0;reader.currentTime=Math.min(at,Math.max(0,reader.duration-.1));}
+  else pendingSeek=at;
+  save();update();play();
+ },show(article){
   const recording=recordingFor(article.paragraphs.join('\n\n'));if(!recording){this.hide();return;}
   container.hidden=false;document.body.classList.add('has-reader-player');if(current?.id===article.id){update();return;}
   save();stopAudio();pendingSeek=positions[article.id]?.at||0;current=article;reader.src=recording.src;rate=[.8,.9].includes(positions[article.id]?.rate)?positions[article.id].rate:.9;reader.defaultPlaybackRate=rate;reader.playbackRate=rate;reader.preservesPitch=true;

@@ -161,7 +161,7 @@ export function makeContextEngine(data,glossary={},lexicon={},curated={}){
   const options=(byLemma.get(bare(lemma))||[]).map(w=>({id:w.id,word:w.word,pos:w.pos,meaning:w.meaning}));
   const ambiguous=!reason&&!sense&&options.length>1;
   const morph=surface!==bare(lemma)&&!phrase?'句中形式 '+original+' → '+lemma:'';
-  const override=curated[sentence]?.[start];if(override){lemma=override.lemma;meaning=override.meaning;pos=override.pos;reason=override.reason;phrase=null;word=find(lemma,pos);sense='curated:'+lemma;}
+  const override=curated[sentence]?.[start];if(override){lemma=override.lemma;meaning=override.meaning;pos=override.pos;reason=override.reason;phrase=null;word=override.wordId?byId.get(override.wordId):find(lemma,pos);sense='curated:'+lemma;}
   return {token:original,lemma,meaning:meaning||'这个形式还没有可靠释义。',pos:pos||knowledge?.pos||word?.pos||'',wordId:word?.id||null,sense:sense||null,precise:!!sense,reason:reason||morph,phrase,elision:elision?elision[1]+"’ 是省音形式":null,ambiguous,options,known:!!meaning};
  }
  return {resolve,find,byId,byLemma,aliases(lemma){return [...formMap].filter(([,list])=>list.some(x=>bare(x)===bare(lemma))).map(([form])=>form).join(' ');}};

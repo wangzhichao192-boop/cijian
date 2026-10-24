@@ -25,7 +25,7 @@ const corpus=new Set(),translations={};
 function add(text,zh=''){if(!text)return;corpus.add(text);if(zh)translations[text]=zh;for(const s of sentences(text))corpus.add(s.text);}
 for(const a of data.articles){const paragraphs=articles[a.id];if(!paragraphs||paragraphs.length!==a.paragraphs.length)throw Error('Missing reading help '+a.id);
  a.paragraphs.forEach((p,i)=>{const curated=paragraphs[i];if(curated.text!==p)throw Error('Changed article: review translations and annotations before publishing '+a.id+':'+i);const parsed=sentences(p);if(parsed.length!==curated.sentences.length||parsed.some((s,j)=>s.text!==curated.sentences[j].fr))throw Error('Sentence boundaries changed '+a.id);curated.sentences.forEach(s=>add(s.fr,s.zh));add(p,a.translation[i]);});
- a.questions.forEach(q=>add(q));add(a.title);
+ a.questions.forEach(q=>add(q));for(const answer of a.answers||[])add(answer.fr,answer.zh);add(a.title);
 }
 for(const c of data.cards)if(c.kind!=='word')add(c.example,c.translation);
 for(const w of data.words){add(w.word);for(const e of w.examples||[])add(e.fr,e.zh.startsWith('阅读语境')?'':e.zh);}

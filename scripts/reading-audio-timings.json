@@ -1,0 +1,172 @@
+{
+  "r01": {
+    "src": "audio/ae95d6dc0394f1839183.mp3",
+    "paragraphs": [
+      "Samedi matin, Lucas s’est réveillé plus tard que d’habitude. Il n’avait aucun programme précis, mais il ne voulait pas rester toute la journée dans son appartement. Après avoir pris son petit déjeuner, il a décidé de faire une promenade dans son quartier.",
+      "Il faisait doux et les rues étaient déjà pleines de monde. En passant devant une boulangerie, Lucas a senti l’odeur du pain chaud. Il est entré pour acheter une baguette et deux croissants. Comme il n’était pas pressé, il a discuté quelques minutes avec la boulangère. Elle lui a conseillé d’aller au marché qui se trouvait près de la gare.",
+      "Lucas ne connaissait pas encore ce marché. Il a donc suivi son conseil. Sur place, il a découvert des fruits de saison, des légumes frais et plusieurs produits locaux. Un commerçant lui a proposé de goûter un morceau de fromage. Au début, Lucas hésitait, car l’odeur était assez forte. Finalement, il l’a goûté et l’a trouvé délicieux.",
+      "À midi, il avait déjà beaucoup marché. Il s’est assis à la terrasse d’un petit restaurant et a choisi la formule du jour. Le repas était simple mais très agréable. À la table voisine, deux touristes cherchaient leur chemin sur une carte. Lucas leur a expliqué comment aller au musée situé au centre-ville.",
+      "En rentrant chez lui, il s’est rendu compte qu’une journée sans programme pouvait être pleine de surprises. Il n’avait rien organisé, mais il avait découvert un nouveau marché, goûté un fromage inconnu et aidé deux personnes. Depuis ce jour-là, il essaie de laisser parfois un peu de place à l’imprévu."
+    ],
+    "paragraphStarts": [
+      0,
+      15.2,
+      37.16,
+      62.98,
+      85.26
+    ],
+    "method": "Whisper base local word timestamps; matched paragraph opening words against actual recording",
+    "duration": 106.2080625
+  },
+  "r02": {
+    "src": "audio/292cefa607f1667ed682.mp3",
+    "paragraphs": [
+      "Vendredi soir, Emma reçoit un message de son ami Sami : « Tu es libre dimanche ? On pourrait passer la journée au bord du lac. » Elle trouve l’idée agréable, mais elle regarde d’abord la météo. Il va faire frais le matin, puis le soleil va revenir.",
+      "Ils discutent de leur départ. Sami veut partir à huit heures, mais Emma préfère prendre le train suivant. « D’habitude, je me réveille tôt, mais dimanche, j’aimerais dormir un peu plus longtemps », explique-t-elle. Ils choisissent donc un train à neuf heures. Avant d’acheter les billets, ils tiennent compte du prix : avec leur carte de réduction, le voyage coûte moins cher.",
+      "Dimanche matin, Emma prépare son sac. Elle y met une bouteille d’eau, une veste et les sandwichs qu’elle a préparés. Au moment de sortir, elle cherche ses clés. Elle les trouve enfin sous un livre, puis part sans prendre son parapluie.",
+      "À la gare, Sami l’attend devant l’entrée. Pendant le trajet, ils regardent le paysage et essaient de reconnaître les villages. Une heure plus tard, ils arrivent dans une petite ville qu’ils ne connaissent pas encore. Une dame leur conseille de suivre le chemin qui passe derrière l’église.",
+      "Au bord du lac, ils découvrent un endroit calme pour déjeuner. Ils s’assoient sous un arbre et laissent leurs sacs à côté d’eux. Mais après quelques minutes, Emma sent une goutte sur sa main. Il commence à pleuvoir ! Ils rangent vite leurs affaires et courent jusqu’à un café.",
+      "« On n’a pas eu de chance avec la météo », dit Sami en riant. Emma commande un chocolat chaud. Par la fenêtre, elle voit la pluie tomber sur le lac. Finalement, elle trouve ce moment très agréable. Ils restent au café pour discuter et attendent la fin de la pluie avant de rentrer."
+    ],
+    "paragraphStarts": [
+      0,
+      15.46,
+      42.24,
+      60.24,
+      81.0,
+      102.58
+    ],
+    "method": "Whisper base local word timestamps; matched paragraph opening words against actual recording",
+    "duration": 125.0626875
+  },
+  "r03": {
+    "src": "audio/12f2c15b03b872232c5b.mp3",
+    "paragraphs": [
+      "Salut ! Tu n’es pas venu au travail ce matin. Comment vas-tu ? Tu es malade ? Je suis inquiet. Je ne t’ai pas appelé pour ne pas te déranger. Est-ce que je peux te parler maintenant ?"
+    ],
+    "paragraphStarts": [
+      0
+    ],
+    "method": "Whisper base local word timestamps; matched paragraph opening words against actual recording",
+    "duration": 12.6316875
+  },
+  "r04": {
+    "src": "audio/786c305a0d23e0ad6a2e.mp3",
+    "paragraphs": [
+      "Lina et Karim organisent une soirée cinéma à l’université vendredi. Ils disposent d’une salle de trente places. Ils choisissent un film français et invitent les étudiants de leur classe. La séance doit commencer à dix-neuf heures. Après le film, tout le monde peut rester pour discuter.",
+      "Mardi, ils regardent le début du film dans la salle. Après une minute, le projecteur tombe en panne et l’écran reste noir. Lina appelle la bibliothèque. « Nous pouvons vous prêter un projecteur jusqu’à lundi, mais il faut venir le chercher vendredi avant dix-sept heures », explique une employée.",
+      "Lina a cours vendredi après-midi, mais Karim est disponible. Il propose d’emprunter le projecteur et de le rendre lundi matin. Lina lui demande d’arriver assez tôt vendredi pour préparer la salle.",
+      "Mercredi, quarante étudiants disent qu’ils veulent venir. La salle est trop petite pour tout le monde. Lina tient compte des places disponibles et propose deux séances, à dix-neuf heures et à vingt et une heures. Les étudiants doivent s’inscrire par message et choisir une séance.",
+      "Vendredi, Karim arrive avec le projecteur, et le film commence à l’heure. Lors de la deuxième séance, quelques places restent libres. Deux étudiants viennent sans inscription. Lina les invite à s’asseoir avec les autres. Après le film, ils restent un moment pour discuter en français."
+    ],
+    "paragraphStarts": [
+      0,
+      19.54,
+      39.62,
+      53.58,
+      72.42
+    ],
+    "method": "Whisper base local word timestamps; matched paragraph opening words against actual recording",
+    "duration": 94.8303125
+  },
+  "r05": {
+    "src": "audio/e9360be87632af7a008a.mp3",
+    "paragraphs": [
+      "Samedi matin, Nora veut faire de la place dans sa chambre. Elle a beaucoup de livres qu’elle ne lit plus, mais elle ne veut pas les jeter. Elle propose à son voisin Paul de préparer une boîte de livres pour les voisins de leur immeuble. Paul est disponible et vient l’aider.",
+      "Ils commencent par trier les livres sur la table. Ils choisissent des livres pour enfants et des livres de cuisine. Dans un autre livre, Nora trouve le nom de son amie Léa. Elle se rend compte que ce livre n’est pas à elle. Elle le garde pour le rendre à Léa lundi.",
+      "Ensuite, ils cherchent une place pour la boîte. Dans l’entrée de l’immeuble, il y a une petite table près de la porte. Ils y mettent la boîte. Nora affiche une annonce : « Ces livres sont gratuits. Vous pouvez prendre un livre ou en laisser un. »",
+      "L’après-midi, un voisin choisit un livre de cuisine. Une autre voisine laisse trois livres pour enfants. Elle demande à Nora si elle peut aussi laisser des livres en anglais. Nora lui répond : « Oui, s’ils sont propres. »",
+      "Le soir, Nora regarde la boîte avec Paul. Il reste encore plusieurs livres, mais ce ne sont plus tous les mêmes. Ils décident de laisser la boîte sur la table et de regarder chaque samedi si tout est en bon état."
+    ],
+    "paragraphStarts": [
+      0,
+      17.2,
+      37.22,
+      56.86,
+      74.16
+    ],
+    "method": "Whisper base local word timestamps; matched paragraph opening words against actual recording",
+    "duration": 89.6755
+  },
+  "r06": {
+    "src": "audio/0e4b9355aa9de311fc67.mp3",
+    "paragraphs": [
+      "Dans un petit café, Alice trouve une boîte près de la porte. Sur la boîte, il y a une phrase : « Vous avez oublié quelque chose ? Regardez ici ! » À l’intérieur, elle voit un livre, trois clés et une petite cuillère.",
+      "Alice demande au serveur pourquoi il garde cette cuillère. Il répond : « Une cliente l’a apportée de chez elle. Elle dit que le café est meilleur avec sa cuillère préférée ! » Alice trouve cette idée amusante.",
+      "Quelques minutes plus tard, une vieille dame entre. Elle cherche sa cuillère, mais elle découvre aussi son livre. « J’oublie beaucoup de choses, dit-elle, mais jamais l’heure du café ! » Tout le monde sourit. Avant de partir, Alice vérifie son sac. Son téléphone est encore sur la table."
+    ],
+    "paragraphStarts": [
+      0,
+      16.22,
+      30.3
+    ],
+    "method": "Whisper base local word timestamps; matched paragraph opening words against actual recording",
+    "duration": 54.9384375
+  },
+  "r07": {
+    "src": "audio/3bceae27aab973aa63b7.mp3",
+    "paragraphs": [
+      "Vendredi soir, Hugo invite deux amis à dîner. Il veut préparer une soupe et un gâteau au chocolat. Mais il lit trop vite sa liste : il achète beaucoup de chocolat et oublie les légumes.",
+      "Quand ses amis arrivent, le gâteau est prêt, mais la soupe n’existe pas. Hugo est un peu gêné. « On peut commencer par le dessert », propose Inès. Les trois amis mangent donc une petite part de gâteau avant de sortir ensemble.",
+      "Au marché du quartier, ils choisissent des carottes et des pommes de terre. De retour chez Hugo, chacun prépare quelque chose. La soupe est enfin prête à neuf heures. « C’est un dîner à l’envers, dit Hugo. Mais c’est plus amusant de cuisiner ensemble ! » Cette fois, personne n’a besoin de dessert."
+    ],
+    "paragraphStarts": [
+      0,
+      11.96,
+      28.5
+    ],
+    "method": "Whisper base local word timestamps; matched paragraph opening words against actual recording",
+    "duration": 52.38425
+  },
+  "r08": {
+    "src": "audio/da36134c268ba4d72101.mp3",
+    "paragraphs": [
+      "Depuis une semaine, Inès ne va plus à l’université à vélo. Ses freins ont un problème et elle ne sait pas les réparer. Elle prend le bus, mais le trajet est long. Jeudi, elle lit sur son téléphone qu’un atelier gratuit pour apprendre à réparer son vélo va avoir lieu samedi matin. Elle décide d’aller à cet atelier.",
+      "L’atelier a lieu dans une salle près de la bibliothèque. Deux étudiants sont là pour aider les autres. « Nous disposons de deux heures, explique Amina. Les outils sont à votre disposition, mais nous allons travailler ensemble. » Inès pensait simplement donner son vélo aux étudiants et revenir plus tard. Elle comprend qu’elle va faire le travail avec eux.",
+      "Amina lui montre d’abord comment régler les freins. Inès regarde, puis essaie. Elle ne réussit pas tout de suite. Amina explique encore une fois, mais laisse Inès essayer. Cette fois, Inès réussit à régler les freins. Ensuite, elle prend une pompe et apprend à gonfler les pneus. Avant de partir, elle essaie son vélo dans la cour, avec Amina. Elle peut enfin rentrer chez elle à vélo.",
+      "Le prochain atelier aura lieu dans un mois. Inès veut revenir pour apprendre d’autres choses. Pour le moment, elle note sur son téléphone ce qu’elle a fait aujourd’hui. Le lundi suivant, elle prend son vélo pour aller en cours. Elle arrive à l’heure, sans attendre le bus."
+    ],
+    "paragraphStarts": [
+      0,
+      20.44,
+      43.88,
+      73.48
+    ],
+    "method": "Whisper base local word timestamps; matched paragraph opening words against actual recording",
+    "duration": 91.208
+  },
+  "r09": {
+    "src": "audio/6d235e1c2def6fc57c38.mp3",
+    "paragraphs": [
+      "Lundi soir, Léa rentre chez elle et voit un nouvel avis à l’entrée de son immeuble. La gardienne a affiché ce document : il va y avoir une coupure d’eau. « Demain, il n’y aura pas d’eau courante entre neuf heures et midi. Le plombier doit réparer une fuite dans l’immeuble. Merci de prévenir les voisins qui ne peuvent pas lire cet avis. » Léa prend une photo du document avec son téléphone.",
+      "Mardi matin, elle invite son voisin Paul à prendre un café avant neuf heures. Elle dispose deux chaises près de la fenêtre et prépare le petit déjeuner. Paul n’a pas vu l’avis : lundi soir, il est rentré très tard. Léa lui montre donc la photo. Paul comprend le problème. Après le café, il va travailler à la bibliothèque avec elle. Ils peuvent continuer à préparer leurs examens pendant la coupure.",
+      "À midi, Léa rentre et ouvre le robinet de la cuisine. Il n’y a toujours pas d’eau. Dans l’entrée, la gardienne lui explique que le plombier travaille encore. Il faut attendre un peu. Léa téléphone à Paul pour le prévenir. Il choisit de manger au restaurant universitaire avant de rentrer. À une heure, la fuite est réparée et l’eau courante est revenue. La gardienne affiche un nouvel avis. Cette fois, Paul lit l’avis avant de rentrer chez lui."
+    ],
+    "paragraphStarts": [
+      0,
+      27.08,
+      57.94
+    ],
+    "method": "Whisper base local word timestamps; matched paragraph opening words against actual recording",
+    "duration": 89.164625
+  },
+  "r10": {
+    "src": "audio/dd0e96dda64c064bb7de.mp3",
+    "paragraphs": [
+      "La semaine dernière, Léa et Samir ont proposé une petite exposition de photos à l’université. Leur idée est simple : montrer les endroits de l’université où les étudiants aiment passer du temps. L’exposition ouvre lundi prochain. Actuellement, ils préparent les photos dans une salle de la bibliothèque.",
+      "Ils ont douze photos, mais il y a seulement de la place pour six grands tirages. Samir préfère les images avec beaucoup de couleurs. Léa aime surtout les photos de la vie quotidienne. Une photo de la cour leur plaît à tous les deux : on y voit trois étudiants qui jouent aux cartes après les cours.",
+      "Ils regardent ensuite une image du jardin. Elle est un peu floue, alors ils décident de ne pas la garder. Samir regarde souvent son téléphone. « Ça m’agace, tu ne m’aides pas à choisir les photos », dit Léa. Samir met le téléphone dans son sac et ils continuent leur travail.",
+      "Pour chaque photo, ils écrivent une légende avec le nom du lieu. La dernière fois, beaucoup d’étudiants ne connaissaient pas les lieux sur les images. Cette fois, les noms des lieux seront juste sous les photos. Il y aura aussi le nom de la personne qui a pris chaque photo.",
+      "Vendredi, ils accrochent les six tirages au mur. La dernière photo montre la bibliothèque le soir. À l’entrée, ils préparent une boîte pour un vote. Chaque étudiant peut écrire le nom de sa photo préférée sur un papier et le mettre dans la boîte. Les deux amis vont préparer la prochaine exposition avec les images qui plaisent le plus."
+    ],
+    "paragraphStarts": [
+      0,
+      20.72,
+      41.64,
+      62.56,
+      81.3
+    ],
+    "method": "Whisper base local word timestamps; matched paragraph opening words against actual recording",
+    "duration": 106.5331875
+  }
+}
