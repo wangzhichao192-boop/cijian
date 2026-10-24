@@ -83,3 +83,16 @@ public/audio-index.json 将完整原文映射到保存的 MP3；短词按音频�
 ### 2026-10-24：每题有新例句
 
 全部1285道现行题均有自然语境。1199道原无句题沿用题号，revision=2使用不同于阅读原文的新例句；旧revision=1留在card-history.json，历史word-meaning-choice成绩保留。新题按contextual-meaning-choice记录。新增句子暂不配音，不复用阅读配音或调用生成接口，无匹配录音则不显示播放按钮。quizOnly句子不替换详细词典固定例句。
+
+
+## Shared due queue (2026-10-24)
+
+Reading and choices share one schedule per learned sense (senseId defaults to the stable question ID). The first successful review schedules 3 days; thereafter two separate on-time successes advance through 3,7,14,30,60 days. Forgetting, wrong answers and help reset to tomorrow. Early/same-day successes preserve the interval. Evidence types stay separate; reading and plans never enter quiz accuracy.
+
+The daily view recommends existing articles whose actual contextual meaning matches due senses. Picking one creates reversible reading-plan assignments (up to eight targets); the remaining senses stay in choices. Assignment alone is not completion. Cancel returns them to choices; unfinished assignments expire at the Shanghai day boundary. The reader's explicit completion button creates reading-review records, respects forgetting during the reading and satisfies only the matched senses. GPT maintenance still audits every existing body unit and merges into the original session without extra rounds.
+
+MCP: get_review_queue returns current unified due senses and preferences; record_reading_plan assigns/releases; record_reading_review saves actual completed reading evidence after local event maintenance. get_pending_reviews/acknowledge_reviews retain the event-first receipt contract. API, backup and importer validate immutable new event types without synthetic choices.
+
+scripts/review-source.json holds verified reading evidence (not raw conversations) and optional explicit same-sense aliases. Use node scripts/record-reading-review.mjs <verified JSON> to merge actual reading evidence or a plan by original event ID, then rebuild and publish in the same learning task. build-review.mjs supplies data.reviewEvents and strict per-article reviewUnits; it does not infer completion from generated text. The old vocabulary field 下次阅读 is only an initial due baseline; new 下次复习 is accepted. Future scheduling uses actual shared evidence, never a stale static date.
+
+Workspace instructions are in ../../法语阅读学习工作流指导.md and ../统一复习维护.md. This feature release itself imports no personal attempts, fabricates no reading and uses no new paid audio.

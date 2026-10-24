@@ -2,7 +2,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import {targetStart,makeContextEngine,tokens,sentences} from '../public/context.js';
-import {validateBackup} from '../public/core.js';
+import {validateBackup,reviewSchedule} from '../public/core.js';
 import {migrateQuestionOrders} from '../public/quiz-round.js';
 const read=name=>JSON.parse(fs.readFileSync(new URL('../public/'+name,import.meta.url)));
 const data=read('data.json'),reader=read('reader-data.json'),history=read('card-history.json');
@@ -45,4 +45,12 @@ test('an in-progress round keeps completed history and upgrades only pending cho
  assert.equal(pending[0][1],current.answer);
  assert.deepEqual(new Set(pending[0]),new Set([current.answer,...current.distractors]));
  assert.equal(migrateQuestionOrders([old.id],[['fake',...old.distractors]],[],data.cards,history),null);
+});
+test('explicit compatible revisions retain due progress without regrading old answers',()=>{
+ const old=history.find(c=>c.kind==='word'),current=data.cards.find(c=>c.id===old.id);
+ const event={id:'prior',cardId:old.id,wordId:old.wordId,revision:1,type:'word-meaning-choice',
+  at:'2026-10-24T01:00:00.000Z',choice:old.answer,correct:true};
+ assert.equal(reviewSchedule(current,{},[event]).due,'2026-10-27');
+ assert.equal(event.choice,old.answer);
+ assert.equal(reviewSchedule({...current,id:'another-sense'}, {},[event]).last,null);
 });

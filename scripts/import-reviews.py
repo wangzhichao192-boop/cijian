@@ -35,11 +35,22 @@ def run(workspace,payload,cards):
             if not isinstance(raw.get(k),str) or not re.fullmatch(r'[A-Za-z0-9:._-]{1,120}',raw[k]):raise ValueError('无效记录编号')
         when=iso(raw['at'])
         if when.timestamp()>datetime.now().timestamp()+300:raise ValueError('未来作答时间')
-        if raw.get('type')=='self-reported-forgot':
+        if raw.get('type') in ['reading-review','reading-plan']:
+            if raw.get('wordId') not in ids or any(k in raw for k in ['cardId','choice','correct']):raise ValueError('阅读记录不是选择题')
+            if not any(c['wordId']==raw['wordId'] and c.get('senseId',c['id'])==raw.get('senseId') for c in cards):raise ValueError('未知阅读义项')
+            if not re.fullmatch(r'r[0-9]{2,4}',raw.get('articleId','')):raise ValueError('未知阅读文章')
+            if not isinstance(raw.get('context'),str) or len(raw['context'])>2500 or not isinstance(raw.get('meaning'),str) or len(raw['meaning'])>1000:raise ValueError('无效阅读语境')
+            field='outcome' if raw['type']=='reading-review' else 'action'
+            if raw.get(field) not in (['understood','forgot','assisted'] if field=='outcome' else ['assign','release']):raise ValueError('无效阅读状态')
+            e={k:raw[k] for k in ['id','sessionId','wordId','senseId','articleId','type','context','meaning',field]};e['at']=when.isoformat()
+        elif raw.get('type')=='self-reported-forgot':
             if raw.get('wordId') not in ids or any(k in raw for k in ['cardId','choice','correct']):raise ValueError('自报不是题目作答')
             if not isinstance(raw.get('context'),str) or len(raw['context'])>2500 or not isinstance(raw.get('meaning'),str) or len(raw['meaning'])>1000:raise ValueError('无效自报语境')
             e={k:raw[k] for k in ['id','sessionId','wordId','type','context','meaning']}
             e['at']=when.isoformat()
+            if raw.get('senseId') is not None:
+                if not any(c['wordId']==raw['wordId'] and c.get('senseId',c['id'])==raw['senseId'] for c in cards):raise ValueError('未知遗忘义项')
+                e['senseId']=raw['senseId']
         else:
             c=definitions.get((raw.get('cardId'),raw.get('revision',1)))
             if not c or c['wordId'] not in ids or raw.get('wordId')!=c['wordId']:raise ValueError('未知题目／词条，先核对题目历史')
@@ -49,13 +60,18 @@ def run(workspace,payload,cards):
             if not isinstance(raw.get('correct'),bool) or raw['correct']!=(raw['choice']==c['answer']):raise ValueError('正误不符')
             e={k:raw[k] for k in ['id','sessionId','cardId','wordId','choice','correct']}
             if raw.get('lookupUsed') is not None and not isinstance(raw.get('lookupUsed'),bool):raise ValueError('无效查词标记')
+            if raw.get('senseId') is not None:
+                if raw['senseId']!=c.get('senseId',c['id']):raise ValueError('作答义项不符')
+                e['senseId']=raw['senseId']
             e.update(lookupUsed=raw.get('lookupUsed',False),at=when.isoformat(),revision=c.get('revision',1),answer=c['answer'],example=c['example'],type=kind)
         if e['id'] in known and known[e['id']]!=e:raise ValueError('同一作答编号的内容冲突')
         if e['id'] not in known:known[e['id']]=e;added.append(e['id'])
     if not added:return {'added':0,'eventIds':[e['id'] for e in incoming]}
     events=sorted(known.values(),key=lambda e:(e['at'],e['id']))
     tz=ZoneInfo('Asia/Shanghai')
-    quizzes=[e for e in events if e.get('type')!='self-reported-forgot']
+    quizzes=[e for e in events if e.get('type') not in ['self-reported-forgot','reading-review','reading-plan']]
+    readings=[e for e in events if e.get('type')=='reading-review']
+    plans=[e for e in events if e.get('type')=='reading-plan']
     reports=[e for e in events if e.get('type')=='self-reported-forgot']
     rows=['## 网站词义识别 · WWEB','', '来源：词间网站真实作答；包括词义选择和例句选择，均提供选项。按作答编号去重，按北京时间保留日期。只记录所考义项的识别，不据此确认阅读完成、主动使用、发音或拼写。','', '| 日期时间 | 会话 | 词条／题目 | 所考词义 | 本人选择 | 结果 | 作答编号 | 题型 |','|---|---|---|---|---|---|---|---|']
     for e in quizzes:
@@ -63,8 +79,14 @@ def run(workspace,payload,cards):
     if reports:
         rows+=['','### 本人报告没记住（不计选择题作答）','','| 日期时间 | 词条 | 所见含义／语境 | 事件编号 |','|---|---|---|---|']
         for e in reports:rows.append('| '+' | '.join(map(clean,[iso(e['at']).astimezone(tz).strftime('%Y-%m-%d %H:%M:%S'),e['wordId'],e['meaning']+'；'+e['context'],e['id']]))+' |')
+    if readings:
+        rows+=['','### 网站确认的阅读理解（不计选择题或自由回忆）','','| 日期时间 | 文章／会话 | 词条／义项 | 本次表现 | 事件编号 |','|---|---|---|---|---|']
+        for e in readings:rows.append('| '+' | '.join(map(clean,[iso(e['at']).astimezone(tz).strftime('%Y-%m-%d %H:%M:%S'),e['articleId']+' / '+e['sessionId'],e['wordId']+' / '+e['senseId']+'：'+e['meaning'],{'understood':'阅读理解好（按用户约定）','forgot':'本次没记住','assisted':'需要帮助'}[e['outcome']],e['id']]))+' |')
+    if plans:
+        rows+=['','### 阅读分配记录（只计安排，不计学习）','']
+        for e in plans:rows.append('- '+clean(e['id'])+'：'+clean(e['articleId'])+' / '+clean(e['senseId'])+' '+('安排阅读' if e['action']=='assign' else '转回选择题')+'；'+iso(e['at']).astimezone(tz).strftime('%Y-%m-%d %H:%M'))
     learning=replace_block(learning,'<!-- cijian-reviews:start -->','<!-- cijian-reviews:end -->','\n'.join(rows))
-    overview='| WWEB | '+iso(events[0]['at']).astimezone(tz).strftime('%Y-%m-%d')+' 起 | 网站词义／例句选择；详见文内 WWEB | 已导入 '+str(len(quizzes))+' 次真实作答；'+str(len(reports))+' 次本人报告没记住 | 单独统计词义识别；不冒充主动回忆 |'
+    overview='| WWEB | '+iso(events[0]['at']).astimezone(tz).strftime('%Y-%m-%d')+' 起 | 网站词义／例句选择；详见文内 WWEB | 已导入 '+str(len(quizzes))+' 次真实作答；'+str(len(reports))+' 次本人报告没记住；'+str(len(readings))+' 条阅读义项反馈；'+str(len(plans))+' 条安排 | 单独统计词义识别；不冒充主动回忆 |'
     if re.search(r'^\| WWEB \|',learning,re.M):learning=re.sub(r'^\| WWEB \|.*$',lambda _:overview,learning,flags=re.M)
     else:
         pos=learning.index('\n\n',learning.index('| 编号 |'))
@@ -74,6 +96,11 @@ def run(workspace,payload,cards):
         m=re.match(r'### .+ · (V\d+)',block)
         if not m:continue
         ev=[e for e in quizzes if e['wordId']==m[1]]
+        reading=[e for e in readings if e['wordId']==m[1]]
+        if reading:
+            last=reading[-1]
+            block=replace_block(block,'<!-- cijian-reading:start -->','<!-- cijian-reading:end -->','- 网站阅读反馈：'+str(len({e['sessionId'] for e in reading}))+'次确认读完；最近 '+iso(last['at']).astimezone(tz).strftime('%Y-%m-%d %H:%M')+'；'+clean(last['meaning'])+'：'+{'understood':'阅读理解好（按用户约定）','forgot':'没记住，需巩固','assisted':'需要帮助，需巩固'}[last['outcome']]+'。按原会话核对全文后维护阅读／复习统计，不另加一轮；不计选择题或主动回忆。依据WWEB。')
+            blocks[i]=block
         feedback=[e for e in reports if e['wordId']==m[1]]
         if feedback:
             latest=feedback[-1]
@@ -88,8 +115,20 @@ def run(workspace,payload,cards):
             lines.append('- 网站用法 '+cid+'（题目版本'+str(revision)+'）：'+clean(latest['answer'])+'；'+('词义选择' if latest.get('type')=='word-meaning-choice' else '例句选择')+'；最近 '+iso(latest['at']).astimezone(tz).strftime('%Y-%m-%d %H:%M')+' '+('查词后：' if latest.get('lookupUsed') else '')+('词义识别正确' if latest['correct'] else '词义识别需巩固')+'；'+str(sum(e['correct'] for e in part))+'/'+str(len(part))+'次识别正确。依据：学习记录 WWEB。')
         blocks[i]=replace_block(block,'<!-- cijian-evidence:start -->','<!-- cijian-evidence:end -->','\n'.join(lines))
     vocabulary=''.join(blocks)
-    # Event first, vocabulary second; ledger last. Generated blocks make retry safe.
+    # Keep browser-confirmed reading IDs in the shared scheduling source. GPT
+    # still audits all body units in the original session before updating counters.
+    source_path=workspace/'网站/french-revision/scripts/review-source.json'
+    if readings:
+        source_path.parent.mkdir(parents=True,exist_ok=True)
+        source=json.loads(source_path.read_text()) if source_path.exists() else {'version':1,'senseAliases':{},'events':[]}
+        mapped={e['id']:e for e in source['events']}
+        for e in readings:
+            if e['id'] in mapped and {**mapped[e['id']],'at':iso(mapped[e['id']]['at']).isoformat()}!=e:raise ValueError('统一阅读事件编号冲突')
+            mapped[e['id']]=e
+        source['events']=list(mapped.values())
+    # Event first, vocabulary second; source and ledger last. Retrying is idempotent.
     write_atomic(lp,learning);write_atomic(vp,vocabulary)
+    if readings:write_atomic(source_path,json.dumps(source,ensure_ascii=False,indent=2)+'\n')
     ledger.parent.mkdir(exist_ok=True);write_atomic(ledger,json.dumps({'version':1,'events':events},ensure_ascii=False,indent=2)+'\n')
     return {'added':len(added),'eventIds':[e['id'] for e in incoming],'next':'acknowledge_reviews，然后重新生成网站词库、检查并发布；发布失败登记待同步'}
 

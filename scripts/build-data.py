@@ -15,7 +15,7 @@ for block in re.split(r'(?=^### .+ · V\d+)', raw, flags=re.M)[1:]:
         raise ValueError('Unparsed entry: ' + block[:100])
     example = re.search(r'^- 例句：(.*)$', block, re.M)
     words.append(dict(id=heading[2], word=heading[1], pos=definition[1], meaning=definition[2], example=example[1] if example else ''))
-    planned = re.findall(r'^- 下次阅读：(.*)$', block, re.M)
+    planned = re.findall(r'^- (?:下次复习|下次阅读)：(.*)$', block, re.M)
     due = re.match(r'(\d{4}-\d{2}-\d{2})', planned[-1]) if planned else None
     seen = re.findall(r'(?:上次学习|最近学习／本篇阅读)：?\s*(\d{4}-\d{2}-\d{2})', block)
     words[-1]['review'] = dict(suggestedDate=due[1] if due else None, lastSeen=max(seen) if seen else None, source='reading-plan')
@@ -47,7 +47,7 @@ if word_cards_path.exists():
         assert all(item.get(k, '').strip() for k in ['target','example','translation']), wid
         assert item['target'].lower() in item['example'].lower(), wid
         cards.append(dict(id=wid+'-meaning-01', revision=item['revision'], wordId=wid,
-            group='新语境', kind='context', quizOnly=True, target=item['target'], example=item['example'],
+            group='新语境', kind='context', quizOnly=True, scheduleRevisions=[1,2], target=item['target'], example=item['example'],
             translation=item['translation'], answer=item['answer'], distractors=item['distractors']))
     missing = set(by_id)-{c['wordId'] for c in cards}
     if missing: raise ValueError('Learned entries missing quiz cards: '+', '.join(sorted(missing)))
@@ -79,3 +79,5 @@ runpy.run_path(str(root/"scripts/build-encounters.py"))
 # Curated knowledge and contextual help must survive every vocabulary rebuild.
 import subprocess
 subprocess.run(["node",str(root/"scripts/build-reader.mjs")],cwd=root,check=True)
+
+subprocess.run(["node",str(root/"scripts/build-review.mjs")],cwd=root,check=True)

@@ -1,5 +1,5 @@
 import {showSyncStatus} from './ui.js?v=20261023-visual';
-import {validateBackup,validateFavoriteOps,mergeBackup,mergeFavoriteOps} from './core.js?v=20261024-all-words';
+import {validateBackup,validateFavoriteOps,mergeBackup,mergeFavoriteOps} from './core.js?v=20261024-unified-1';
 export function connectSync({key,data,history,getState,apply,enabled=true,onReady=()=>{}}) {
  let notified=false;const readyOnce=()=>{if(!notified){notified=true;onReady();}};
  let busy=false,dirty=false,timer,meta={account:null,cursor:0,accepted:[]},message='正在连接云端…';
