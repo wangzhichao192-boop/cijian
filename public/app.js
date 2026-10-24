@@ -1,10 +1,10 @@
 import {migrateQuestionOrders} from './quiz-round.js';
 import {loadRecordings,playRecording,stopAudio,recordingFor as recordingForText} from './audio.js?v=20261024-player-1';
-import {STORAGE_KEY,normalize,dayKey,escapeHtml as esc,shuffle,emptyState,mistakeIds,firstToday,makeRound,validateBackup,mergeBackup,mergeFavoriteOps,validateFavoriteOps,masteredIds,reviewQueue,reviewSchedule,choiceType,isForgotten,forgottenWordIds,isQuiz,isReading,isPlan,reviewEvents,readingAssignments,completedSenses,senseKey} from './core.js?v=20261024-unified-1';
+import {STORAGE_KEY,normalize,dayKey,escapeHtml as esc,shuffle,emptyState,mistakeIds,firstToday,makeRound,validateBackup,mergeBackup,mergeFavoriteOps,validateFavoriteOps,masteredIds,reviewQueue,reviewSchedule,choiceType,isForgotten,forgottenWordIds,isQuiz,isReading,isPlan,reviewEvents,readingAssignments,dailyReviewPlan,senseKey} from './core.js?v=20261024-load-100';
 import {installInlineLookup} from './inline-lookup.js';
 import {initRelax} from './relax.js?v=20261024-player-1';
 import {showSyncStatus} from './ui.js?v=20261023-visual';
-import {createReading} from './reading.js?v=20261024-sentences-2';
+import {createReading} from './reading.js?v=20261024-load-100';
 import {connectSync} from './sync.js?v=20261024-unified-1';
 let sync,reading,cardHistory=[];
 const $=s=>document.querySelector(s);
@@ -43,11 +43,11 @@ function reconcileRound(){
   const boundary=r.index+(r.answers[r.index]?1:0),prefix=r.ids.slice(0,boundary),prior=new Set(prefix.map(id=>senseKey(cardMap.get(id))));
   const available=makeRound(data.cards,{mode:'daily',topic:r.topic,words:data.words,events:allEvents(),masteredOps:state.masteredOps}).filter(id=>!prior.has(senseKey(cardMap.get(id))));
   const remaining=r.ids.slice(boundary).filter(id=>available.includes(id)),old=new Set(remaining),pending=[...remaining,...available.filter(id=>!old.has(id))],orders=new Map(r.ids.map((id,i)=>[id,r.orders[i]])),current=r.ids[r.index];
-  r.ids=[...prefix,...pending];r.orders=r.ids.map(id=>orders.get(id)||shuffle([cardMap.get(id).answer,...cardMap.get(id).distractors]));r.answers=[...r.answers.slice(0,boundary),...pending.map(()=>undefined)];r.scheduleVersion=3;r.bankSize=data.cards.length;
+  r.ids=[...prefix,...pending];r.orders=r.ids.map(id=>orders.get(id)||shuffle([cardMap.get(id).answer,...cardMap.get(id).distractors]));r.answers=[...r.answers.slice(0,boundary),...pending.map(()=>undefined)];r.scheduleVersion=4;r.bankSize=data.cards.length;
   if(r.ids[r.index]!==current){r.revealed=false;r.lookupUsed=false;}return;
  }
 
- if(['daily','free'].includes(r.mode)&&(r.bankSize!==data.cards.length||r.scheduleVersion!==3)){
+ if(['daily','free'].includes(r.mode)&&(r.bankSize!==data.cards.length||r.scheduleVersion!==4||r.date!==dayKey())){
   // Extend the unattempted part when the bank grows; immutable attempts and the
   // current card keep their positions, session IDs and original choice order.
   const boundary=r.index+(r.answers[r.index]?1:0),prefix=r.ids.slice(0,boundary);
@@ -55,7 +55,7 @@ function reconcileRound(){
   let pending=makeRound(data.cards,{mode:r.mode,topic:r.topic,words:data.words,events:allEvents(),masteredOps:state.masteredOps}).filter(id=>!priorWords.has(senseKey(cardMap.get(id))));
   const current=r.ids[r.index];if(!r.answers[r.index]&&pending.includes(current))pending=[current,...pending.filter(id=>id!==current)];
   const oldOrders=new Map(r.ids.map((id,i)=>[id,r.orders[i]]));
-  r.ids=[...prefix,...pending];r.orders=r.ids.map(id=>oldOrders.get(id)||shuffle([cardMap.get(id).answer,...cardMap.get(id).distractors]));r.answers=[...r.answers.slice(0,boundary),...pending.map(()=>undefined)];r.bankSize=data.cards.length;r.scheduleVersion=3;
+  r.ids=[...prefix,...pending];r.orders=r.ids.map(id=>oldOrders.get(id)||shuffle([cardMap.get(id).answer,...cardMap.get(id).distractors]));r.answers=[...r.answers.slice(0,boundary),...pending.map(()=>undefined)];r.bankSize=data.cards.length;r.scheduleVersion=4;r.date=dayKey();
  }
  const available=r.mode==='daily'?new Set(reviewQueue(data.cards,{words:data.words,events:allEvents(),masteredOps:state.masteredOps,topic:r.topic}).map(x=>x.card.id)):null;
  const currentId=r.ids[r.index],kept=[];r.ids.forEach((id,i)=>{if(i<r.index||r.answers[i]||(!learned(cardMap.get(id).wordId)&&(!available||available.has(id))))kept.push(i);});
@@ -84,10 +84,14 @@ function readingTargets(article,existingQueue=null){
  const queue=existingQueue||reviewQueue(data.cards,{words:data.words,events:allEvents(),masteredOps:state.masteredOps,includeAssigned:true});
  const candidates=new Map((article.reviewUnits||[]).map(u=>[u.senseId,u]));
  if(article.completedDate===dayKey()||allEvents().some(e=>isReading(e)&&e.articleId===article.id&&dayKey(new Date(e.at))===dayKey()))return [];
- return queue.filter(r=>r.due&&candidates.has(senseKey(r.card))).sort((a,b)=>Number(!(isForgotten(a.last||{})||a.last?.correct===false||a.last?.lookupUsed))-Number(!(isForgotten(b.last||{})||b.last?.correct===false||b.last?.lookupUsed))||a.interval-b.interval||a.due.localeCompare(b.due)).slice(0,8).map(r=>candidates.get(senseKey(r.card)));
+ return queue.filter(r=>candidates.has(senseKey(r.card))).sort((a,b)=>Number(!(isForgotten(a.last||{})||a.last?.correct===false||a.last?.lookupUsed))-Number(!(isForgotten(b.last||{})||b.last?.correct===false||b.last?.lookupUsed))||a.interval-b.interval||(a.due||'9999').localeCompare(b.due||'9999')).slice(0,8).map(r=>candidates.get(senseKey(r.card)));
 }
 function planReading(article,units,action='assign'){
  if(!syncReady||loadError){announce('先等待进度同步；原记录会保留。',true);return;}
+ if(action==='assign'){
+  const active=new Set(dailyReviewPlan(data.cards,{words:data.words,events:allEvents(),masteredOps:state.masteredOps}).items.map(r=>senseKey(r.card)));
+  units=units.filter(u=>active.has(u.senseId));if(!units.length){announce('这些词已完成或仍在排队，请从今日队列选择。');return;}
+ }
  const at=new Date().toISOString(),sessionId='plan:'+uid();
  for(const u of units)state.events.push({id:uid(),sessionId,wordId:u.wordId,senseId:u.senseId,articleId:article.id,at,type:'reading-plan',context:u.context,meaning:u.meaning,action});
  persist();reconcileRound();renderStats();if(view==='review')renderCard();if(view==='reading')reading.render();
@@ -106,20 +110,21 @@ function completeReading(article,startedAt){
 function renderReadingSuggestions(){
  let host=$('#reading-suggestions');if(!host){host=document.createElement('div');host.id='reading-suggestions';$('#quiz-card').before(host);}
  if(!syncReady){host.innerHTML='';return;}
- const assigned=readingAssignments(allEvents()),byArticle=new Map();for(const p of assigned.values()){if(!byArticle.has(p.articleId))byArticle.set(p.articleId,[]);byArticle.get(p.articleId).push(p);}
- const assignedHTML=[...byArticle].map(([id,units])=>{const a=data.articles.find(a=>a.id===id);return `<div class="review-reading-plan"><strong>待阅读 · ${esc(a.title)}</strong><p>${units.length} 个到期义项；读完才算完成。</p><div class="button-row"><button class="secondary" data-review-article="${id}">继续阅读</button><button class="text-btn" data-release-reading="${id}">改做选择题</button></div></div>`;}).join('');
  const candidateQueue=reviewQueue(data.cards,{words:data.words,events:allEvents(),masteredOps:state.masteredOps,includeAssigned:true});
+ const active=new Set(candidateQueue.map(r=>senseKey(r.card))),assigned=readingAssignments(allEvents()),byArticle=new Map();for(const p of assigned.values()){if(!active.has(p.senseId))continue;if(!byArticle.has(p.articleId))byArticle.set(p.articleId,[]);byArticle.get(p.articleId).push(p);}
+ const assignedHTML=[...byArticle].map(([id,units])=>{const a=data.articles.find(a=>a.id===id);return `<div class="review-reading-plan"><strong>待阅读 · ${esc(a.title)}</strong><p>今日队列中的 ${units.length} 个义项；读完才算完成。</p><div class="button-row"><button class="secondary" data-review-article="${id}">继续阅读</button><button class="text-btn" data-release-reading="${id}">改做选择题</button></div></div>`;}).join('');
  const suggestions=data.articles.map(a=>({a,units:readingTargets(a,candidateQueue)})).filter(r=>r.units.length&&!byArticle.has(r.a.id)).sort((a,b)=>b.units.length-a.units.length).slice(0,3);
- host.innerHTML=assignedHTML+`<details class="reader-extra"><summary>用阅读完成一部分复习</summary><p class="fine">按主题选一篇，优先复习其中较薄弱的到期词；其余继续选择题。安排不计学习。</p>${suggestions.map(({a,units})=>`<p><button class="text-btn" data-assign-reading="${a.id}">${esc(a.title)} · ${units.length} 个到期义项 →</button></p>`).join('')||'<p class="fine">现有文章暂没有适合的到期义项；可以在 GPT 请求新的主题阅读。</p>'}</details>`;
+ host.innerHTML=assignedHTML+`<details class="reader-extra"><summary>用阅读完成一部分复习</summary><p class="fine">只从今日100个以内的队列挑选，优先主题适合的薄弱词；其余继续选择题。安排不计学习。</p>${suggestions.map(({a,units})=>`<p><button class="text-btn" data-assign-reading="${a.id}">${esc(a.title)} · ${units.length} 个今日义项 →</button></p>`).join('')||'<p class="fine">今日队列暂没有适合现有文章的义项；可以在 GPT 请求新的主题阅读。</p>'}</details>`;
 }
 function renderStats(){
-  const today=firstToday(state.events),completed=completedSenses(allEvents()).size,assignments=readingAssignments(allEvents()),correct=today.filter(e=>e.correct).length,days=new Set(state.events.filter(isQuiz).map(e=>dayKey(new Date(e.at))));
-  const queue=reviewQueue(data.cards,{words:data.words,events:allEvents(),masteredOps:state.masteredOps}),left=queue.length,total=completed+left+assignments.size;
+  const today=firstToday(state.events),events=allEvents(),plan=dailyReviewPlan(data.cards,{words:data.words,events,masteredOps:state.masteredOps}),completed=plan.completedCount,active=new Set(plan.items.map(r=>senseKey(r.card))),assignments=new Map([...readingAssignments(events)].filter(([id])=>active.has(id))),correct=today.filter(e=>e.correct).length,days=new Set(state.events.filter(isQuiz).map(e=>dayKey(new Date(e.at))));
+  const left=plan.items.length-assignments.size,total=completed+plan.items.length;
   $('#today-count').textContent=completed;$('#today-total').textContent=`已复习 · ${left} 个待选择 · ${assignments.size} 个待阅读`;$('#today-meter').style.width=(total?completed/total*100:0)+'%';
   $('#today-correct').textContent=today.length?`${correct} / ${today.length}`:'—';$('#days-count').textContent=days.size;
   const wrong=mistakeIds(state.events),forgotten=forgottenWordIds(state.events);
   $('#mistake-badge').textContent=new Set(data.cards.filter(c=>(wrong.has(c.id)||forgotten.has(c.wordId))&&!learned(c.wordId)).map(c=>c.wordId)).size;
-  $('#today-message').textContent=assignments.size?`阅读待完成 ${assignments.size} 个，选择题待完成 ${left} 个；可随时改用选择题。`:left?`还有 ${left} 个待复习义项，随时可以休息，进度会留下。`:completed?'今天待复习的词已经完成，可以安心歇一会儿。':'暂时没有到期的题目，可以去读一篇短文。';
+  $('#today-message').textContent=assignments.size?`今日还剩 ${assignments.size} 个待阅读、${left} 个待选择，共用100个上限。`:left?`今日还剩 ${left} 个，共用100个上限。其余已排队，今天不用做。`:completed?'今天的复习已完成，可以安心休息；想继续时再随心练。':'今天暂没有待完成的任务，可以读一篇短文。';
+  $('#waiting-note').textContent=plan.overflow.length?`另有 ${plan.overflow.length} 个义项在候补池，后续日期再安排；今天不需要完成。随心练先处理今日队列，再自选复习排队到期项。`:'当前没有排队项。随心练会先处理今日队列里尚未完成的义项。';
   $('#word-count').textContent=data.words.length;$('#card-count').textContent=data.cards.length;
   const quizIds=new Set(data.cards.map(c=>c.wordId));
   const unquizzed=data.words.filter(w=>!quizIds.has(w.id)&&!learned(w.id)&&w.review?.suggestedDate&&w.review.suggestedDate<=dayKey()).length;
@@ -136,7 +141,7 @@ function setView(next){
 function startRound(mode='daily',ids=null){
   const topic=$('#topic').value;
   const queue=makeRound(data.cards,{mode,topic:ids?'all':topic,favorites:state.favorites,events:allEvents(),ids,words:data.words,masteredOps:state.masteredOps});
-  state.active={scheduleVersion:3,bankSize:data.cards.length,date:dayKey(),sessionId:uid(),ids:queue,index:0,answers:[],mode,topic,orders:queue.map(id=>shuffle([cardMap.get(id).answer,...cardMap.get(id).distractors])),revealed:false};
+  state.active={scheduleVersion:4,bankSize:data.cards.length,date:dayKey(),sessionId:uid(),ids:queue,index:0,answers:[],mode,topic,orders:queue.map(id=>shuffle([cardMap.get(id).answer,...cardMap.get(id).distractors])),revealed:false};
   persist();setView('review');renderStats();
 }
 function highlight(card){return reading?reading.text(card.example,false,{target:card.target}):esc(card.example);}
@@ -147,7 +152,7 @@ function renderCard(){
   document.querySelectorAll('[data-mode]').forEach(b=>b.classList.toggle('selected',b.dataset.mode===round.mode));
   $('#favorite-mode').style.color=round.mode==='favorites'?'var(--green)':'';
   $('#toggle-delayed').setAttribute('aria-pressed',state.delayed);$('#toggle-delayed').textContent=state.delayed?'已开启「先想再选」':'开启「先想再选」';
-  $('#queue-intro').textContent=round.mode==='free'?'任意复习 · 优先没练过或较久没练的词。':'先看最该复习的词，做到哪里都可以停。';
+  $('#queue-intro').textContent=round.mode==='free'?'随心练 · 优先今日队列里未完成的词，再自选排队到期项。':'今日阅读与选择题共用最多100个义项，做到哪里都可以停。';
   if(!round.ids.length){const daily=round.mode==='daily',free=round.mode==='free',text=daily?'这会儿，没有待复习的题。':free?'这里暂时没有可练习的词。':round.mode==='mistakes'?'这里没有需要重练的词。':'这里没有可练习的收藏词。';$('#quiz-card').innerHTML=`<div class="empty"><p class="eyebrow">ON PREND SON TEMPS</p><h2>${text}</h2><p>${daily?'可以继续任意复习，或去读一个故事。':free?'可以换个主题，或到词库选一个词。':'已学会的词已排除。你也可以从词条里手动选择一个用法练习。'}</p><div class="button-row">${daily?'<button class="primary" data-mode="free">继续任意复习 →</button>':''}<button class="${daily?'secondary':'primary'}" data-go="reading">去读一个故事 →</button><button class="secondary" data-action="all">查看全部主题</button></div></div>`;return;}
   if(round.index>=round.ids.length){const answers=round.answers.filter(Boolean),correct=answers.filter(e=>e.correct).length;$('#quiz-card').innerHTML=`<div class="round-end"><p class="eyebrow">BIEN JOUÉ !</p><h2>这次练了 ${answers.length} 个词。</h2><div class="round-score">${correct}<small> / ${answers.length}</small></div><p>${correct===answers.length?'这次很顺利。想再练一会儿，也可以继续。':'还不熟的词会在明天优先安排；也可以现在主动再练。'}</p><div class="button-row"><button class="primary" data-mode="free">${round.mode==='free'?'再来一轮任意复习':'继续任意复习'} →</button><button class="secondary" data-go="reading">去阅读 →</button><button class="secondary" data-mode="daily">查看今日待复习</button>${correct<answers.length?'<button class="secondary" data-action="retry">重练这次错词</button>':''}</div><p class="fine">${memoryOnly?'请到足迹导出当前进度。':'作答已保存。'}</p></div>`;return;}
 
@@ -188,7 +193,7 @@ function renderJournal(){
 }
 function exportProgress(){const content={version:1,app:'词间',exportedAt:new Date().toISOString(),snapshotDate:data.snapshotDate,taskType:'meaning-choice',events:state.events,favorites:state.favorites,favoriteOps:state.favoriteOps,masteredOps:state.masteredOps};const url=URL.createObjectURL(new Blob([JSON.stringify(content,null,2)],{type:'application/json'}));const anchor=document.createElement('a');anchor.href=url;anchor.download=`词间-学习备份-${dayKey()}.json`;document.body.append(anchor);anchor.click();anchor.remove();setTimeout(()=>URL.revokeObjectURL(url),30000);announce('已生成备份，请保存下载的文件。');}
 function restoreActive(value){
-  if(!value||!Array.isArray(value.ids)||!value.ids.length||value.ids.length>data.cards.length||new Set(value.ids).size!==value.ids.length||value.ids.some(id=>!cardMap.has(id))||!Number.isInteger(value.index)||value.index<0||value.index>value.ids.length||typeof value.sessionId!=='string'||!Array.isArray(value.orders)||value.orders.length!==value.ids.length||!['daily','mistakes','favorites','single','retry','free'].includes(value.mode)||![2,3].includes(value.scheduleVersion)||(value.mode==='daily'&&value.date!==dayKey()))return null;
+  if(!value||!Array.isArray(value.ids)||!value.ids.length||value.ids.length>data.cards.length||new Set(value.ids).size!==value.ids.length||value.ids.some(id=>!cardMap.has(id))||!Number.isInteger(value.index)||value.index<0||value.index>value.ids.length||typeof value.sessionId!=='string'||!Array.isArray(value.orders)||value.orders.length!==value.ids.length||!['daily','mistakes','favorites','single','retry','free'].includes(value.mode)||![2,3,4].includes(value.scheduleVersion)||(value.mode==='daily'&&value.date!==dayKey()))return null;
   const answers=value.ids.map((id,i)=>state.events.find(e=>e.id===value.sessionId+':'+i&&e.cardId===id));
   if(answers.slice(0,value.index).some(e=>!e))return null;
   const orders=migrateQuestionOrders(value.ids,value.orders,answers,data.cards,cardHistory);if(!orders)return null;

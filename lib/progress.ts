@@ -1,7 +1,7 @@
 import { env } from 'cloudflare:workers';
 import data from '../public/data.json';
 import history from '../public/card-history.json';
-import { validateBackup,validateFavoriteOps,validateMasteredOps,reviewQueue,reviewEvents,readingAssignments,senseKey } from '../public/core.js';
+import { validateBackup,validateFavoriteOps,validateMasteredOps,dailyReviewPlan,reviewEvents,readingAssignments,senseKey,dayKey } from '../public/core.js';
 export function identity(request:Request) {
  const user=request.headers.get('oai-authenticated-user-id');
  if(!user)throw new Error('AUTH');
@@ -49,12 +49,15 @@ export async function receipt(user:string,ids:string[]){
 export function failure(error:unknown){const m=error instanceof Error?error.message:'';return Response.json({error:m==='AUTH'?'请先登录，再同步学习记录。':m==='STORE'?'云端存储暂不可用，记录仍留在设备上。':m.includes('D1')?'同步暂不可用，请稍后重试。':m||'同步失败，请稍后重试。'},{status:m==='AUTH'?401:400,headers:{'Cache-Control':'no-store'}});}
 
 // Read-only shared queue: no import receipts or fabricated scores.
-export async function sharedReviewQueue(user:string,cursor=0){
+async function reviewState(user:string){
  let eventCursor=0,events:any[]=[];for(;;){const page=await list(user,eventCursor,false,500);events.push(...page.events);eventCursor=page.cursor;if(!page.hasMore)break;}
- events=reviewEvents(data.reviewEvents||[],events);const preferences=await reviewPreferences(user),assigned=readingAssignments(events);
- const queue=reviewQueue(data.cards,{words:data.words,events,...preferences,includeAssigned:true});
- const rows=queue.map(r=>({wordId:r.card.wordId,senseId:senseKey(r.card),meaning:r.card.answer,due:r.due,interval:r.interval,successes:r.successes,reason:r.reason,assignedArticle:assigned.get(senseKey(r.card))?.articleId||null}));
- return {scheduleVersion:3,...preferences,items:rows.slice(cursor,cursor+200),cursor:Math.min(cursor+200,rows.length),hasMore:cursor+200<rows.length,total:rows.length,rule:'共用到期义项清单；合适主题优先选薄弱词进阅读，其余选择题；生成或安排不算完成。首次成功3天，此后两次到期成功升一级；失败或提示后次日。'};
+ return {events:reviewEvents(data.reviewEvents||[],events),preferences:await reviewPreferences(user)};
+}
+export async function sharedReviewQueue(user:string,cursor=0){
+ const {events,preferences}=await reviewState(user),assigned=readingAssignments(events);
+ const plan=dailyReviewPlan(data.cards,{words:data.words,events,...preferences});
+ const rows=plan.items.map(r=>({wordId:r.card.wordId,senseId:senseKey(r.card),meaning:r.card.answer,due:r.due,interval:r.interval,successes:r.successes,reason:r.reason,assignedArticle:assigned.get(senseKey(r.card))?.articleId||null}));
+ return {scheduleVersion:4,...preferences,items:rows.slice(cursor,cursor+200),cursor:Math.min(cursor+200,rows.length),hasMore:cursor+200<rows.length,total:rows.length,dailyLimit:plan.limit,completedToday:plan.completedCount,waitingCount:plan.overflow.length,rule:'当日阅读与选择题共用最多100个不同义项，已完成占额度、不从候补自动补位；阅读只从items选，其余选择题。waitingCount为排队项，今天不用做。随心练先未完成队列，再自选排队到期项。生成或安排不算完成。'};
 }
 export async function saveReadingReviews(user:string,events:any[]){
  if(!Array.isArray(events)||!events.length||events.some(e=>e.type!=='reading-review'))throw Error('仅接受实际完成阅读的逐义项证据。');
@@ -62,5 +65,8 @@ export async function saveReadingReviews(user:string,events:any[]){
 }
 export async function saveReadingPlans(user:string,events:any[]){
  if(!Array.isArray(events)||!events.length||events.some(e=>e.type!=='reading-plan'))throw Error('仅接受阅读分配，不是学习成绩。');
+ const current=await reviewState(user),known=new Set(current.events.map(e=>e.id));
+ const active=new Set(dailyReviewPlan(data.cards,{words:data.words,events:current.events,...current.preferences}).items.map(r=>senseKey(r.card)));
+ if(events.some(e=>e.action==='assign'&&dayKey(new Date(e.at))===dayKey()&&!known.has(e.id)&&!active.has(e.senseId)))throw Error('请从今日100个以内的队列选阅读目标；其他义项仍在排队。');
  return save(user,{events});
 }

@@ -12,7 +12,7 @@
   <link rel="stylesheet" href="reader.css?v=20261024-unified-1">
   <link rel="stylesheet" href="refinements.css">
   <link rel="stylesheet" href="visual.css?v=20261023-visual">
-  <script type="module" src="app.js?v=20261024-sentences-2"></script>
+  <script type="module" src="app.js?v=20261024-load-100"></script>
 </head>
 <body>
   <header class="site-header">
@@ -24,7 +24,7 @@
     <div id="load-state" role="status">正在打开你的法语词库…</div>
     <div id="storage-warning" class="notice" hidden>当前浏览器无法保存进度。可以继续练习；离开前请到“足迹”导出记录。</div>
     <section id="review-view" hidden aria-labelledby="review-title">
-      <div class="intro"><div><p class="eyebrow">UN PETIT MOMENT DE FRANÇAIS</p><h1 id="review-title">让熟悉的词，<em>再见一面。</em></h1><p class="subtitle">读一篇短文，或做几道选择题，共同完成今天的复习。</p></div><span class="date-label" id="date-label"></span></div>
+      <div class="intro"><div><p class="eyebrow">UN PETIT MOMENT DE FRANÇAIS</p><h1 id="review-title">让熟悉的词，<em>再见一面。</em></h1><p class="subtitle">每天最多100个复习义项，读一篇短文，再做剩下的选择题。</p></div><span class="date-label" id="date-label"></span></div>
       <div class="workspace">
         <div class="practice-column">
           <div class="toolbar"><div class="mode-tabs" aria-label="复习方式"><button data-mode="daily" class="selected">每日复习</button><button data-mode="mistakes">错词重练 <span id="mistake-badge">0</span></button></div><button id="favorite-mode" class="text-btn">☆ 收藏复习</button></div>
@@ -35,7 +35,7 @@
         <aside class="sidebar">
           <section class="daily-panel"><p class="eyebrow">PETIT À PETIT</p><h2>今天的小进步</h2><div class="daily-number"><strong id="today-count">0</strong><span id="today-total">已练</span><span class="leaf" aria-hidden="true">❧</span></div><div class="meter"><span id="today-meter"></span></div><p id="today-message">从一个词开始，就很好。</p><div class="mini-stats"><div><strong id="today-correct">—</strong><span>今日首次答对</span></div><div><strong id="days-count">0</strong><span>有练习的日子</span></div></div></section>
           <section class="note-panel"><span class="note-number">01 / LE CARNET</span><h2>你的词库，<br>有了一个小花园。</h2><p><strong id="word-count">—</strong> 个原有词条可随时查找。<br><strong id="card-count">—</strong> 道选择题，覆盖词义与例句。</p><button data-go="library" class="arrow-link">去词库逛逛 <span>↗</span></button></section>
-          <details class="schedule-explainer"><summary>今天的词是怎么选的？</summary><p>阅读和选择题共用一份到期清单。主题适合的到期词可分给阅读，其余做选择题；逾期未完成的继续保留。同一含义当天不重复强制安排。</p><p>忘记、答错或需要帮助，次日再遇见；第一次成功3天后复习，此后每两次到期成功，间隔升到7、14、30、60天。提前遇到和同日重练不升级，具体间隔可调整。</p><p>已学会的词不再主动安排，收藏仍可保留。不同词义分别记录与安排。文章安排不算完成，确认读完后才抵扣对应选择题；也可随时改做选择题。</p><p id="coverage-note"></p></details>
+          <details class="schedule-explainer"><summary>今天的词是怎么选的？</summary><p>阅读和选择题共享每天最多100个不同义项，今日已完成的也占额度。阅读先从这批词里选，其余做选择题；超出的在候补池等待后续日期，不因完成一题就自动补进一题。同一含义当天不重复强制安排。</p><p>忘记、答错或需要帮助，次日再遇见；第一次成功3天后复习，此后每两次到期成功，间隔升到7、14、30、60天。提前遇到和同日重练不升级，具体间隔可调整。</p><p>已学会的词不再主动安排，收藏仍可保留。不同词义分别记录与安排。文章安排不算完成，确认读完后才抵扣对应选择题；也可随时改做选择题。</p><p id="waiting-note"></p><p id="coverage-note"></p></details>
         </aside>
       </div>
     </section>

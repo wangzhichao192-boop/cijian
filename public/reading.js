@@ -1,6 +1,6 @@
 import {createReaderPlayer} from './audio.js?v=20261024-player-1';
 import {translateIcon} from './ui.js?v=20261023-visual';
-import {escapeHtml as esc,normalize,isReading,isPlan,readingAssignments,dayKey} from './core.js?v=20261024-unified-1';
+import {escapeHtml as esc,normalize,isReading,isPlan,readingAssignments,dailyReviewPlan,senseKey,dayKey} from './core.js?v=20261024-load-100';
 import {makeContextEngine,tokens,sentences,bare,targetStart} from './context.js';
 import {createWordHelp} from './word-help.js?v=20261024-sentences-2';
 export function createReading({data,setView,getState,announce,onLookup,starButton,masteryButton,audioButton,onForgotten,onComplete,onPlan,allEvents=()=>getState().events,canRecord=()=>true}){
@@ -28,8 +28,9 @@ export function createReading({data,setView,getState,announce,onLookup,starButto
  }
  function renderProgress(a){
   const host=document.querySelector('#reading-completion');if(!host)return;
-  const assigned=[...readingAssignments(allEvents()).values()].filter(p=>p.articleId===a.id),done=a.completedDate===dayKey()||allEvents().some(e=>isReading(e)&&e.articleId===a.id&&dayKey(new Date(e.at))===dayKey());
-  host.innerHTML=`<p><strong>${done?'今天的阅读已记录':assigned.length?`本篇安排了 ${assigned.length} 个到期义项`:'读完后记录这次阅读'}</strong></p><p class="fine">没记住的词请点词后选择“这次没记住”；其余按约定记本次读懂。只有确认读完才会更新复习。全文词项由下次 GPT 维护核对。</p><div class="button-row"><button class="primary" data-reading-complete ${done||!canRecord()?'disabled':''}>${done?'今天已记录':'我已读完本篇'}</button>${assigned.length?'<button class="text-btn" data-reading-release>改做选择题</button>':''}</div>`;
+  const active=new Set(dailyReviewPlan(data.cards,{words:data.words,events:allEvents(),masteredOps:getState().masteredOps}).items.map(r=>senseKey(r.card)));
+  const assigned=[...readingAssignments(allEvents()).values()].filter(p=>p.articleId===a.id&&active.has(p.senseId)),done=a.completedDate===dayKey()||allEvents().some(e=>isReading(e)&&e.articleId===a.id&&dayKey(new Date(e.at))===dayKey());
+  host.innerHTML=`<p><strong>${done?'今天的阅读已记录':assigned.length?`本篇安排了 ${assigned.length} 个今日队列义项`:'读完后记录这次阅读'}</strong></p><p class="fine">没记住的词请点词后选择“这次没记住”；其余按约定记本次读懂。只有确认读完才会更新复习。全文词项由下次 GPT 维护核对。</p><div class="button-row"><button class="primary" data-reading-complete ${done||!canRecord()?'disabled':''}>${done?'今天已记录':'我已读完本篇'}</button>${assigned.length?'<button class="text-btn" data-reading-release>改做选择题</button>':''}</div>`;
  }
  function journal(){document.querySelector('#learning-timeline').innerHTML=[...data.learningEvents].sort((a,b)=>Number(a.pending)-Number(b.pending)||Number(a.id==='H001')-Number(b.id==='H001')||b.date.localeCompare(a.date)).map(e=>`<details class="learning-event" id="event-${e.id}"><summary><span class="event-date">${esc(e.date)} · ${e.id}</span><strong>${esc(e.title)}</strong><span class="muted">${esc(e.status)} · ${e.wordIds.length} 个涉及词项</span></summary><p class="fine">${e.pending?'以下是安排复现的词，不计作已经学习。':'本次涉及的词项，含初学、复习和解释拓展；不表示每个词均已掌握。'}</p><div class="word-chips">${e.wordIds.map(id=>`<button data-word="${id}">${esc(byId.get(id).word)}</button>`).join('')}</div></details>`).join('');}
  document.addEventListener('click',async e=>{const b=e.target.closest('button');if(!b)return;

@@ -10,7 +10,10 @@ export function readingAssignments(events,today=dayKey()){
  const map=new Map();for(const e of reviewEvents(events))if(isPlan(e)&&dayKey(new Date(e.at))===today)map.set(e.senseId,e);
  return new Map([...map].filter(([,p])=>p.action==='assign'&&!events.some(e=>!isPlan(e)&&e.wordId===p.wordId&&(e.senseId===p.senseId||(!e.senseId&&e.cardId===p.senseId))&&e.at>=p.at)));
 }
-export function completedSenses(events,today=dayKey()) {return new Set(events.filter(e=>!isPlan(e)&&e.type!=='self-reported-forgot'&&dayKey(new Date(e.at))===today).map(e=>e.senseId||e.cardId));}
+export function completedSenses(events,today=dayKey(),cards=[]) {
+ const aliases=new Map(cards.map(c=>[c.id,senseKey(c)]));
+ return new Set(events.filter(e=>!isPlan(e)&&e.type!=='self-reported-forgot'&&dayKey(new Date(e.at))===today).map(e=>e.senseId||aliases.get(e.cardId)||e.cardId).filter(Boolean));
+}
 
 export function forgottenWordIds(events){const latest=new Map();for(const e of [...events].filter(e=>!isPlan(e)).sort((a,b)=>a.at.localeCompare(b.at)||a.id.localeCompare(b.id)))latest.set(e.wordId,e);return new Set([...latest.values()].filter(isForgotten).map(e=>e.wordId));}
 export const STORAGE_KEY = 'cijian.progress.v1';
@@ -44,13 +47,32 @@ export function reviewSchedule(card,word={},events=[]) {
  }
  return {due,interval,successes,last,reason:last?(isForgotten(last)?'上次还没记住':last.lookupUsed?'上次需要帮助':isReading(last)?'阅读复习':'词义识别复习'):due?'统一复习计划':'待建复习基线'};
 }
-export function reviewQueue(cards,{words=[],events=[],masteredOps=[],topic='all',today=dayKey(),includeAssigned=false}={}){
- const byId=new Map(words.map(w=>[w.id,w])),learned=masteredIds({masteredOps}),done=completedSenses(events,today),assigned=readingAssignments(events,today);
- const items=cards.filter(c=>(topic==='all'||c.group===topic)&&!learned.has(c.wordId)&&!done.has(senseKey(c))&&(includeAssigned||!assigned.has(senseKey(c)))).map(card=>({card,...reviewSchedule(card,byId.get(card.wordId),events)})).filter(r=>!r.due||r.due<=today);
- items.sort((a,b)=>Number(!a.due)-Number(!b.due)||(a.due||'').localeCompare(b.due||'')||Number(!!a.last&&!isForgotten(a.last))-Number(!!b.last&&!isForgotten(b.last))||a.card.id.localeCompare(b.card.id));
+export const DAILY_REVIEW_LIMIT=100;
+// Complete waiting pool, used to admit a bounded daily cohort and voluntary practice.
+function dueReviewQueue(cards,{words=[],events=[],masteredOps=[],today=dayKey()}={}){
+ const byId=new Map(words.map(w=>[w.id,w])),learned=masteredIds({masteredOps}),done=completedSenses(events,today,cards);
+ const items=cards.filter(c=>!learned.has(c.wordId)&&!done.has(senseKey(c))).map(card=>({card,...reviewSchedule(card,byId.get(card.wordId),events)})).filter(r=>!r.due||r.due<=today);
+ const difficulty=r=>!!r.last&&(isForgotten(r.last)||r.last.correct===false||r.last.lookupUsed);
+ items.sort((a,b)=>Number(!a.due)-Number(!b.due)||Number(difficulty(b))-Number(difficulty(a))||(a.due||'').localeCompare(b.due||'')||a.card.id.localeCompare(b.card.id));
  const seen=new Set(),unique=items.filter(r=>{const k=senseKey(r.card);if(seen.has(k))return false;seen.add(k);return true;});
- const dated=unique.filter(r=>r.due),baseline=unique.filter(r=>!r.due),random=randomSeed(today),tie=new Map(baseline.map(r=>[r.card.id,random()]));baseline.sort((a,b)=>tie.get(a.card.id)-tie.get(b.card.id));
+ const dated=unique.filter(r=>r.due),baseline=unique.filter(r=>!r.due),rank=r=>randomSeed(today+':'+senseKey(r.card))();baseline.sort((a,b)=>rank(a)-rank(b)||a.card.id.localeCompare(b.card.id));
  const queue=[];let i=0,j=0;while(i<dated.length||j<baseline.length){for(let k=0;k<3&&i<dated.length;k++)queue.push(dated[i++]);if(j<baseline.length)queue.push(baseline[j++]);}return queue;
+}
+export function dailyReviewPlan(cards,{words=[],events=[],masteredOps=[],today=dayKey()}={}){
+ const options={words,masteredOps,today},done=completedSenses(events,today,cards);
+ // Reconstruct the day's admission order from evidence before Shanghai midnight.
+ // Completed/assigned slots never pull replacement tasks in from the waiting pool.
+ const before=events.filter(e=>dayKey(new Date(e.at))<today);
+ const cohort=dueReviewQueue(cards,{...options,events:before}).slice(0,DAILY_REVIEW_LIMIT);
+ const admitted=new Set(cohort.map(r=>senseKey(r.card))),remainingLimit=Math.max(0,DAILY_REVIEW_LIMIT-done.size);
+ const candidates=dueReviewQueue(cards,{...options,events});
+ const items=candidates.filter(r=>admitted.has(senseKey(r.card))).slice(0,remainingLimit);
+ const active=new Set(items.map(r=>senseKey(r.card))),overflow=candidates.filter(r=>!active.has(senseKey(r.card)));
+ return {limit:DAILY_REVIEW_LIMIT,completedCount:done.size,remainingLimit,items,overflow};
+}
+export function reviewQueue(cards,{topic='all',includeAssigned=false,...options}={}){
+ const assigned=readingAssignments(options.events||[],options.today||dayKey());
+ return dailyReviewPlan(cards,options).items.filter(r=>(topic==='all'||r.card.group===topic)&&(includeAssigned||!assigned.has(senseKey(r.card))));
 }
 export function makeRound(cards, {mode='daily', topic='all', favorites=[], events=[], seed=dayKey(), ids=null,words=[],masteredOps=[]}={}) {
   if(mode==='daily'&&!ids)return reviewQueue(cards,{words,events,masteredOps,topic,today:seed}).map(r=>r.card.id);
@@ -63,8 +85,11 @@ export function makeRound(cards, {mode='daily', topic='all', favorites=[], event
   if(mode==='free'){
     const latestWord=new Map(),latestCard=new Map();
     for(const e of events.filter(isQuiz)){if(!latestWord.has(e.wordId)||e.at>latestWord.get(e.wordId))latestWord.set(e.wordId,e.at);if(!latestCard.has(e.cardId)||e.at>latestCard.get(e.cardId))latestCard.set(e.cardId,e.at);}
-    // Never-practised words first, then least-recently-practised; randomize ties.
-    pool=shuffle(pool).sort((a,b)=>(latestWord.get(a.wordId)||'').localeCompare(latestWord.get(b.wordId)||'')||(latestCard.get(a.id)||'').localeCompare(latestCard.get(b.id)||''));
+    const plan=dailyReviewPlan(cards,{words,events,masteredOps,today:seed});
+    const active=new Set(plan.items.map(r=>senseKey(r.card))),waiting=new Set(plan.overflow.filter(r=>r.due).map(r=>senseKey(r.card)));
+    const priority=c=>active.has(senseKey(c))?0:waiting.has(senseKey(c))?1:2;
+    // Finish the current shared queue first, then optional due overflow, then LRU.
+    pool=shuffle(pool).sort((a,b)=>priority(a)-priority(b)||(latestWord.get(a.wordId)||'').localeCompare(latestWord.get(b.wordId)||'')||(latestCard.get(a.id)||'').localeCompare(latestCard.get(b.id)||''));
   }
   const seen=new Set();return pool.filter(c=>{if(seen.has(c.wordId))return false;seen.add(c.wordId);return true;}).map(c=>c.id);
 }

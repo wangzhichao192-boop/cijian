@@ -1,8 +1,16 @@
 # 词间 · 法语复习
 
+## 每日100项共享队列（2026-10-24最新规则）
+
+阅读与选择题每天共用最多100个不同已学义项；超过的候选保留排队，后续日期逐步入队。用户已取消此前选择题60道单独上限。100是用户的负担偏好，不是科学最优值，也不要求每天做满。
+
+先确定今日队列，再只从其中按实际语境含义匹配阅读目标，其余留选择题。阅读分配占同一名额；今日不同义项的真实作答／阅读完成也占当日名额，错误或需帮助不冒充成功、仍算已做负担，同义项重练不重复占额。已有今日活动计入，达到100或更多则不追加必做；完成后不自动补新义项。原到期日和真实证据保留，排队不伪称今日未做。
+
+今日选择题练完后的随心练／任意复习，先处理当前队列尚未完成的义项（包括未完成阅读分配），再优先排队的到期项，最后沿用从未练过、较久未练过的顺序。它是用户主动加练，不自动扩充今日必做。主题筛选、已学会排除、稳定编号、历史版本、私人访问和云端／备份兼容保持。
+
 ## 2026-10-20 复习与阅读更新
 
-每日复习按 `core.js` 的透明日期规则安排，取消随心练与固定10题上限。同日不自动重复同一词条，已学会标记可撤销并随账号同步；标记不生成作答事件。词库日期由 `scripts/build-data.py` 导出，原学习数据与网站识别成绩保持区分。`get_review_preferences` 向后续学习助手提供只读安排偏好，`get_pending_reviews` 同时返回该快照。
+当时每日复习按 `core.js` 的透明日期规则安排，取消随心练与固定10题上限；后续恢复任意复习，当前数量与优先级以上述每日100项规则为准。同日不自动重复同一词条，已学会标记可撤销并随账号同步；标记不生成作答事件。词库日期由 `scripts/build-data.py` 导出，原学习数据与网站识别成绩保持区分。`get_review_preferences` 向后续学习助手提供只读安排偏好，`get_pending_reviews` 同时返回该快照。
 
 首次点词显示本句，完整词条为固定独立知识；段末译文开关位置固定。字体资产在 `public/fonts/`（保留OFL许可），400/600字重覆盖当前显示语料。新增字符时运行 `python3 scripts/build-fonts.py`，先在忽略目录 `work/font-source/` 放入官方 NotoSerif.ttf、NotoSerifSC.ttf 和 NotoSansSC.ttf；Python需要 FontTools 与 Brotli。生成字体不调用配音服务。
 
@@ -76,7 +84,7 @@ public/audio-index.json 将完整原文映射到保存的 MP3；短词按音频�
 
 `cards.tsv`保存原有例句题，`word-cards.json`保存逐条核对的词义题。词义题明确显示题型，播放词语自身，不把词语当例句，不进入词典例句数据。构建与测试检查全词库ID覆盖；新增学习词或义项必须同批配题并发布，补题录音按用户要求暂缓、优先复用。既有题目及其历史版本不改写。生成题目不等于用户已经复习。
 
-`word-meaning-choice`和原有`contextual-meaning-choice`分别保留至浏览器、云端、备份和学习记录；均只计词义识别。每日队列以3个有日期项穿插1个无日期基线项；任意复习按从未练过、较久没练过优先，同条件随机。更新题库时保留原会话已答内容及当前题，将新增题目加入尚未作答的部分。
+`word-meaning-choice`和原有`contextual-meaning-choice`分别保留至浏览器、云端、备份和学习记录；均只计词义识别。每日队列在100项额度内以3个有日期项穿插1个无日期基线项；随心练先当前队列未完成项，再到期排队项，之后从未练过、较久没练过，同条件随机。更新题库时保留原会话已答内容及当前题，新增题目不能绕过每日额度自动扩大必做范围。
 
 “这次没记住”位于全站共用的词条弹窗，仅个人词库词条显示。记录为`self-reported-forgot`独立事件，保留时间、词条ID及可用语境；不制造选择题错误、不计作答／阅读／主动回忆次数。它进入云端现有不可变事件存储、备份和本地导入；次日优先，错词重练可立即练。若已标学会，同次用户操作取消该偏好。
 
@@ -89,7 +97,9 @@ public/audio-index.json 将完整原文映射到保存的 MP3；短词按音频�
 
 Reading and choices share one schedule per learned sense (senseId defaults to the stable question ID). The first successful review schedules 3 days; thereafter two separate on-time successes advance through 3,7,14,30,60 days. Forgetting, wrong answers and help reset to tomorrow. Early/same-day successes preserve the interval. Evidence types stay separate; reading and plans never enter quiz accuracy.
 
-The daily view recommends existing articles whose actual contextual meaning matches due senses. Picking one creates reversible reading-plan assignments (up to eight targets); the remaining senses stay in choices. Assignment alone is not completion. Cancel returns them to choices; unfinished assignments expire at the Shanghai day boundary. The reader's explicit completion button creates reading-review records, respects forgetting during the reading and satisfies only the matched senses. GPT maintenance still audits every existing body unit and merges into the original session without extra rounds.
+The daily shared queue admits at most 100 distinct learned senses across reading and choices; overflow waits for later days. Today’s distinct completed quiz/reading senses consume that budget, including wrong/helped attempts without treating them as successful evidence. Existing activity counts; if already at or above 100, no further required work is added. Finished slots are not continually refilled. There is no separate 60-choice limit.
+
+The daily view recommends existing articles whose actual contextual meaning matches only senses in that current queue. Picking one creates reversible reading-plan assignments (up to eight targets) inside the same budget; the remaining senses stay in choices. Assignment alone is not completion. Cancel returns them to choices; unfinished assignments expire at the Shanghai day boundary and become candidates under the next day’s cap. The reader's explicit completion button creates reading-review records, respects forgetting during the reading and satisfies only the matched senses. GPT maintenance still audits every existing body unit and merges into the original session without extra rounds. Voluntary free practice first covers unfinished current-queue senses, then due overflow, then the existing unpracticed/least-recently-practiced order.
 
 MCP: get_review_queue returns current unified due senses and preferences; record_reading_plan assigns/releases; record_reading_review saves actual completed reading evidence after local event maintenance. get_pending_reviews/acknowledge_reviews retain the event-first receipt contract. API, backup and importer validate immutable new event types without synthetic choices.
 
