@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "senseAliases": {},
+  "events": [],
+  "readingUnits": {
+    "r06": [
+      {
+        "wordId": "V1145",
+        "senseId": "V1145-meaning-01",
+        "meaning": "内部、里面",
+        "context": "À l’intérieur, elle voit un livre, trois clés et une petite cuillère."
+      }
+    ]
+  }
+}

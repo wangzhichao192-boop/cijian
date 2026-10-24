@@ -37,6 +37,9 @@ for file in sorted((workspace/'阅读文本').glob('*.md')):
  translation=next((v for k,v in sections.items() if '译文' in k),'')
  notes=[clean(l[2:]) for k,v in sections.items() if any(x in k for x in (['词汇','表达','新词','复现'] if int(num)>=8 else ['词汇','表达','新词'])) for l in v.splitlines() if l.startswith('- ')]
  article={'id':'r'+num,'number':num,'title':title,'level':'A2','kind':'趣味拓展' if num in ('06','07') else '我的阅读','status':'已完成阅读' if completed(article_events.get(num)) else '已提交写作' if num=='03' else '待学习','paragraphs':[clean(x) for x in body.strip().split('\n\n') if x.strip()], 'questions':[clean(x) for x in re.findall(r'^\d\. (.+)$',questions,re.M)],'translation':[clean(x) for x in translation.strip().split('\n\n') if x.strip()], 'notes':notes}
+ article['eventId']=article_events.get(num)
+ dates=re.findall(r'\d{4}-\d{2}-\d{2}',overview.get(article_events.get(num),['',''])[1])
+ article['completedDate']=dates[0] if completed(article_events.get(num)) and dates else None
  article['wordCount']=len(re.findall(r"[A-Za-zÀ-ÿŒœ]+",body))
  articles.append(article)
 # Keep earlier example selections stable; use verified sentence boundaries and translations for new readings.

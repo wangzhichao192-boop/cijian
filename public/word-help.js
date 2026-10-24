@@ -1,4 +1,4 @@
-import {escapeHtml as esc} from './core.js';
+import {escapeHtml as esc} from './core.js?v=20261024-unified-1';
 import {bare,tokens} from './context.js';
 import {recordingFor,pauseForHelp,leaveHelp,stopAudio} from './audio.js?v=20261024-player-1';
 import {renderEncounters} from './encounters.js';
