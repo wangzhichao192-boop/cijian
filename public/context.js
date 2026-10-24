@@ -1,6 +1,12 @@
 // Shared by the publishing checks and the browser. Offsets always refer to exact source text.
 export const normalizeForm=s=>s.normalize('NFC').toLocaleLowerCase('fr').replaceAll('’',"'");
 export const bare=s=>normalizeForm(s).replace(/^(?:un |une |le |la |les |l')/,'').trim();
+export function targetStart(text,target){
+ const source=normalizeForm(text),needle=normalizeForm(target);if(!needle)return -1;
+ for(let at=source.indexOf(needle);at>=0;at=source.indexOf(needle,at+1)){
+  if(!/\p{L}/u.test(source[at-1]||'')&&!/\p{L}/u.test(source[at+needle.length]||''))return at;
+ }return -1;
+}
 export function tokens(text){return [...text.matchAll(/[A-Za-zÀ-ÖØ-öø-ÿŒœ]+(?:[-’'][A-Za-zÀ-ÖØ-öø-ÿŒœ]+)*(?:\((?:e|s|es)\))*/gu)].map(m=>({text:m[0],start:m.index,end:m.index+m[0].length}));}
 export function sentences(text){
  const out=[];let start=0;
@@ -58,7 +64,12 @@ export function makeContextEngine(data,glossary={},lexicon={},curated={}){
  for(const w of data.words){const key=bare(w.word);if(!byLemma.has(key))byLemma.set(key,[]);byLemma.get(key).push(w);}
  const find=(lemma,pos)=>{const list=byLemma.get(bare(lemma))||[],filters={'动词':/动|verbe|^v\b/i,'名词':/名|^n\b/i,'代词':/代|pron/i,'介词':/介|prép/i,'形容词':/形容|adj/i,'副词':/副|adv/i,'限定词':/形容|限定|冠/i,'冠词':/冠|article/i,'连接词':/连|conj/i};return filters[pos]?list.find(w=>filters[pos].test(w.pos)):list[0];};
  const formMap=new Map();for(const [lemma,list] of Object.entries(forms))for(const f of list){if(!formMap.has(f))formMap.set(f,[]);formMap.get(f).push(lemma);}
- const cardContexts=new Map();for(const c of data.cards){if(!cardContexts.has(c.example))cardContexts.set(c.example,[]);cardContexts.get(c.example).push(c);}
+ const cardContexts=new Map();for(const c of data.cards){
+  const at=targetStart(c.example,c.target);
+  for(const text of new Set([c.example,...sentences(c.example).filter(s=>at>=s.start&&at<s.end).map(s=>s.text)])){
+   if(!cardContexts.has(text))cardContexts.set(text,[]);cardContexts.get(text).push(c);
+  }
+ }
  const fixed=data.words.filter(w=>(bare(w.word).includes(' ')||bare(w.word).includes("'"))&&!/[+.…]/.test(w.word)).map(w=>({word:w,text:bare(w.word)})).sort((a,b)=>b.text.length-a.text.length);
  function resolve(sentence,token,start=sentence.indexOf(token),settings={}){
   const original=token,raw=normalizeForm(token),before=normalizeForm(sentence.slice(0,start)),after=normalizeForm(sentence.slice(start+token.length));
@@ -125,7 +136,7 @@ export function makeContextEngine(data,glossary={},lexicon={},curated={}){
   }
   // Authored quiz definitions identify the target sense, never a user's score.
   let cardWordId=null;
-  for(const c of cardContexts.get(sentence)||[]){const at=normalizeForm(sentence).indexOf(normalizeForm(c.target));if(at>=0&&start>=at&&start+token.length<=at+c.target.length){const w=byId.get(c.wordId);cardWordId=w.id;lemma=bare(w.word);pos=w.pos;meaning=c.answer;sense='card:'+c.id;reason=reason||'这里采用这条例句明确对应的用法。';break;}}
+  for(const c of cardContexts.get(sentence)||[]){const at=targetStart(sentence,c.target);if(at>=0&&start<at+c.target.length&&start+token.length>at){const w=byId.get(c.wordId);cardWordId=w.id;lemma=bare(w.word);pos=w.pos;meaning=c.answer;sense='card:'+c.id;reason='这里采用这条例句明确对应的用法。';break;}}
   if(!phrase&&!cardWordId){
    let exact;
    if(lemma==='mettre')exact=/^\s+(?:une?|la|le|mon|ma|son|sa)\s+(?:veste|manteau|pull|robe|chemise|chaussures?)/.test(after)?'穿上；戴上':/\b(?:se|me|te)\s*$/.test(before)&&/^\s+à\b/.test(after)?'开始做……':'放；放入／放在';

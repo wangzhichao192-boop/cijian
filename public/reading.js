@@ -1,7 +1,7 @@
 import {createReaderPlayer} from './audio.js?v=20261024-player-1';
 import {translateIcon} from './ui.js?v=20261023-visual';
 import {escapeHtml as esc,normalize} from './core.js';
-import {makeContextEngine,tokens,sentences,bare} from './context.js';
+import {makeContextEngine,tokens,sentences,bare,targetStart} from './context.js';
 import {createWordHelp} from './word-help.js?v=20261024-all-words';
 export function createReading({data,setView,getState,announce,onLookup,starButton,masteryButton,audioButton,onForgotten}){
  let selected=null,marks=true,sourceWord=null,sourceParagraph=null,rendered=null,bundle,engine,help;
@@ -11,7 +11,7 @@ export function createReading({data,setView,getState,announce,onLookup,starButto
  function weak(r,fr){if(!marks||!r?.wordId||r.ambiguous||getState().masteredOps?.some(o=>o.wordId===r.wordId&&o.saved))return false;const events=getState().events.filter(e=>e.wordId===r.wordId&&(e.type==='self-reported-forgot'||e.example===fr)).sort((a,b)=>a.at.localeCompare(b.at));return events.length?!events.at(-1).correct:!!byId.get(r.wordId)?.needsPractice&&!bundle.lexicon[r.lemma]?.uses?.length;}
  function text(fr,markWeak=true,options={}){
   if(!engine)return esc(fr);
-  let html='',cursor=0;const units=sentences(fr);const wanted=options.target?fr.toLocaleLowerCase('fr').indexOf(options.target.toLocaleLowerCase('fr')):-1;
+  let html='',cursor=0;const units=sentences(fr);const wanted=options.target?targetStart(fr,options.target):-1;
   for(const t of tokens(fr)){const unit=units.find(u=>t.start>=u.start&&t.end<=u.end),context=unit?.text||fr,local={text:t.text,start:t.start-(unit?.start||0)};const r=resolution(context,local),target=wanted>=0&&t.start<wanted+options.target.length&&t.end>wanted;
    html+=esc(fr.slice(cursor,t.start))+`<button class="lexeme ${markWeak&&weak(r,context)?'unfamiliar':''} ${target?'target-lexeme':''}" data-lookup="${esc(t.text)}" data-sentence="${esc(context)}" data-token-start="${local.start}" aria-label="查词 ${esc(t.text)}">${esc(t.text)}</button>`;cursor=t.end;
   }

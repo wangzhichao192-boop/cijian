@@ -11,6 +11,13 @@ const glossary=JSON.parse(fs.readFileSync('public/glossary.json','utf8'));
 const extraPath='scripts/lookup-supplement.json';
 if(fs.existsSync(extraPath))for(const [form,entry]of Object.entries(JSON.parse(fs.readFileSync(extraPath,'utf8'))))glossary[normalizeForm(form)]=typeof entry==='string'?{meaning:entry}:entry;
 for(const row of fs.readFileSync('scripts/relax-glossary.tsv','utf8').split('\n')){if(!row.trim())continue;const [form,lemma,meaning]=row.split('\t');glossary[normalizeForm(form.trim())]={lemma,meaning,pos:'辅助词典'};}
+for(const row of fs.readFileSync('scripts/quiz-glossary.tsv','utf8').split('\n')){
+ if(!row.trim()||row.startsWith('#'))continue;
+ const [forms,lemma,meaning]=row.split('|');
+ for(const form of forms.split(',')){
+  const key=normalizeForm(form.trim());if(!glossary[key])glossary[key]={lemma,meaning,pos:'例句辅助词典'};
+ }
+}
 const articles=JSON.parse(fs.readFileSync('scripts/reading-help.json','utf8'));
 const specific=JSON.parse(fs.readFileSync('scripts/sentence-notes.json','utf8'));
 const exampleRefs=JSON.parse(fs.readFileSync('scripts/lexicon-example-refs.json','utf8'));

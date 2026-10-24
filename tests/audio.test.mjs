@@ -14,7 +14,8 @@ test('all displayed dictionary examples have saved sentence audio',()=>{
 });
 test('all existing audio buttons and reading articles have saved recordings',()=>{
  const recordings=index();
- const texts=[...data.words.map(w=>w.word),...data.cards.map(c=>c.example),...data.articles.map(a=>a.paragraphs.join('\n\n')),...notes.map(n=>n[1]),...cats.map(c=>c[0]),...shop.map(s=>s.fr)];
+ // Newly authored quiz-only sentences may have no recording by user request.
+ const texts=[...data.words.map(w=>w.word),...data.cards.filter(c=>!c.quizOnly).map(c=>c.example),...data.articles.map(a=>a.paragraphs.join('\n\n')),...notes.map(n=>n[1]),...cats.map(c=>c[0]),...shop.map(s=>s.fr)];
  for(const text of texts)assert.ok(recordings[text],`Missing recording: ${text.slice(0,60)}`);
 });
 test('audio assets exist and word segments have valid, non-overlapping boundaries',()=>{
