@@ -57,3 +57,21 @@ test('optional free review includes today and future-due words while respecting 
  const free=makeRound(cards,{mode:'free',words,events,masteredOps,topic:'生活日常'});
  assert.deepEqual(new Set(free),new Set(['a','b']));assert.equal(free.length,2);
 });
+
+test('a renewing due pile cannot starve undated baseline words',()=>{
+ const cards=Array.from({length:9},(_,i)=>({...a,id:'card'+i,wordId:'word'+i}));
+ const words=cards.map((c,i)=>({id:c.wordId,review:{suggestedDate:i<8?'2026-10-01':null}}));
+ const queue=reviewQueue(cards,{words,today:'2026-10-24'});
+ assert.equal(queue[3].card.id,'card8');assert.equal(queue.length,9);
+ assert.deepEqual(queue,reviewQueue(cards,{words,today:'2026-10-24'}));
+});
+test('free review starts with unseen words and leaves the most recently practised last',()=>{
+ const cards=[a,b,c],events=[attempt('2026-10-21',true,false,a),attempt('2026-10-23',true,false,b)];
+ assert.deepEqual(makeRound(cards,{mode:'free',events}),[c.id,a.id,b.id]);
+});
+test('standalone choice evidence survives backup and cannot masquerade as sentence evidence',()=>{
+ const card={...a,kind:'word',example:'avoir'},e={...attempt('2026-10-20'),type:'word-meaning-choice'};
+ const result=validateBackup({version:1,events:[e],favorites:[]},[card],words);
+ assert.equal(result.events[0].type,'word-meaning-choice');
+ assert.throws(()=>validateBackup({version:1,events:[{...e,type:'contextual-meaning-choice'}],favorites:[]},[card],words));
+});

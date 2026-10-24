@@ -1,7 +1,7 @@
 import {identity,list,receipt,reviewPreferences} from '../../lib/progress';
 const tools=[
  {name:'get_review_preferences',description:'读取当前用户自报的已学会标记及取消记录。安排网站练习、阅读重点复现或其他主动复习时先排除masteredWordIds；允许高频词自然出现。标记不等同逐义项测试成绩，不改写历史学习记录。返回完整当前快照，无需导入回执。',inputSchema:{type:'object',properties:{},additionalProperties:false},annotations:{readOnlyHint:true}},
- {name:'get_pending_reviews',description:'读取当前用户尚未导入电脑学习记录的真实网站作答，按序分页。结果是有例句和选项的词义识别，不能记为自由回忆或主动使用。cursor起始为0，hasMore为true时继续。',inputSchema:{type:'object',properties:{cursor:{type:'integer',minimum:0}},additionalProperties:false},annotations:{readOnlyHint:true}},
+ {name:'get_pending_reviews',description:'读取当前用户尚未导入电脑学习记录的真实网站作答，按序分页。结果包括词义选择与例句选择，type区分题型；均为词义识别，不能记为自由回忆或主动使用。cursor起始为0，hasMore为true时继续。',inputSchema:{type:'object',properties:{cursor:{type:'integer',minimum:0}},additionalProperties:false},annotations:{readOnlyHint:true}},
  {name:'acknowledge_reviews',description:'仅在助手已成功保存学习事件和词库后，标记对应作答已导入。不能提前确认。不会删除作答；网站发布失败须另记待同步。',inputSchema:{type:'object',properties:{eventIds:{type:'array',items:{type:'string'},maxItems:250}},required:['eventIds'],additionalProperties:false},annotations:{readOnlyHint:false,destructiveHint:false,idempotentHint:true}}
 ];
 export async function POST(request:Request){

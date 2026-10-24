@@ -13,7 +13,7 @@ for block in re.split(r'(?=^### .+ · V\d+)',(workspace/'单词库.md').read_tex
  w['usage']=[clean(m) for m in re.findall(r'^- (?:本次义项|搭配|用法)：(.+)$',block,re.M)]
  state=re.search(r'^- 理解：(.+)$',block,re.M)
  w['needsPractice']=bool(state and re.search('不太好|需巩固|需要巩固',state[1]))
- w['examples']=[{'fr':c['example'],'zh':c['translation']} for c in data['cards'] if c['wordId']==wid]
+ w['examples']=[{'fr':c['example'],'zh':c['translation']} for c in data['cards'] if c['wordId']==wid and c.get('kind')!='word']
  if w['example'] and not w['examples']:w['examples']=[{'fr':w['example'],'zh':''}]
 record=(workspace/'学习记录.md').read_text()
 overview={}

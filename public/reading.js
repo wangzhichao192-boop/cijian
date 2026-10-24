@@ -2,7 +2,7 @@ import {createReaderPlayer} from './audio.js?v=20261024-player-1';
 import {translateIcon} from './ui.js?v=20261023-visual';
 import {escapeHtml as esc,normalize} from './core.js';
 import {makeContextEngine,tokens,sentences,bare} from './context.js';
-import {createWordHelp} from './word-help.js?v=20261024-player-1';
+import {createWordHelp} from './word-help.js?v=20261024-all-words';
 export function createReading({data,setView,getState,announce,onLookup,starButton,masteryButton,audioButton}){
  let selected=null,marks=true,sourceWord=null,sourceParagraph=null,rendered=null,bundle,engine,help;
  const byId=new Map(data.words.map(w=>[w.id,w])),player=createReaderPlayer(announce),expanded=new Set();

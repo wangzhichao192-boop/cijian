@@ -33,6 +33,22 @@ for line in (root / 'scripts/cards.tsv').read_text().splitlines():
     assert len({correct, a, b, c}) == 4, wid
     cards.append(dict(id=cid, revision=int(fields[9]) if len(fields)==10 else 1, wordId=wid, group=group, target=target, example=example, translation=translation, answer=correct, distractors=[a,b,c]))
 assert len({c['id'] for c in cards}) == len(cards)
+# Explicitly authored word-meaning questions complement the contextual sentence bank.
+# A missing card is a failed release, never silently a searchable-only new word.
+word_cards_path = root/'scripts/word-cards.json'
+if word_cards_path.exists():
+    for item in json.loads(word_cards_path.read_text()):
+        wid = item['id']
+        assert wid in by_id, wid
+        w = by_id[wid]
+        assert len(item['distractors']) == 3 and len({item['answer'], *item['distractors']}) == 4, wid
+        assert all(isinstance(s,str) and s.strip() for s in [item['answer'], *item['distractors']]), wid
+        cards.append(dict(id=wid+'-meaning-01', revision=item.get('revision',1), wordId=wid,
+            group='词义辨认', kind='word', target=w['word'], example=w['word'],
+            translation=item['answer'], answer=item['answer'], distractors=item['distractors']))
+    missing = set(by_id)-{c['wordId'] for c in cards}
+    if missing: raise ValueError('Learned entries missing quiz cards: '+', '.join(sorted(missing)))
+    assert len({c['id'] for c in cards}) == len(cards)
 archive_path = root/'public/card-history.json'
 archive = json.loads(archive_path.read_text()) if archive_path.exists() else []
 known = {(c['id'], c.get('revision', 1)): c for c in archive}
