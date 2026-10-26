@@ -18,7 +18,8 @@ export function completedSenses(events,today=dayKey(),cards=[]) {
 export function forgottenWordIds(events){const latest=new Map();for(const e of [...events].filter(e=>!isPlan(e)).sort((a,b)=>a.at.localeCompare(b.at)||a.id.localeCompare(b.id)))latest.set(e.wordId,e);return new Set([...latest.values()].filter(isForgotten).map(e=>e.wordId));}
 export const STORAGE_KEY = 'cijian.progress.v1';
 export const normalize = text => text.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/œ/g,'oe').replace(/[’‘]/g,"'");
-export const dayKey = (date = new Date()) => new Intl.DateTimeFormat('en-CA',{timeZone:'Asia/Shanghai',year:'numeric',month:'2-digit',day:'2-digit'}).format(date);
+const shanghaiDate = new Intl.DateTimeFormat('en-CA',{timeZone:'Asia/Shanghai',year:'numeric',month:'2-digit',day:'2-digit'});
+export const dayKey = (date = new Date()) => shanghaiDate.format(date);
 export const escapeHtml = text => String(text).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 export function randomSeed(seed) { let value=2166136261; for(const c of seed) value=Math.imul(value^c.charCodeAt(0),16777619); return () => {value += 0x6D2B79F5; let t=value; t=Math.imul(t^t>>>15,t|1); t^=t+Math.imul(t^t>>>7,t|61); return ((t^t>>>14)>>>0)/4294967296;}; }
 export function shuffle(array, random=Math.random) { const out=[...array]; for(let i=out.length-1;i>0;i--){const j=Math.floor(random()*(i+1));[out[i],out[j]]=[out[j],out[i]];} return out; }
@@ -32,9 +33,12 @@ const intervals=[1,3,7,14,30,60];
 // One due date per learned sense; evidence types remain distinct. Success is
 // first 3 days, then two on-time successes per interval step. Replay is immutable.
 export function reviewSchedule(card,word={},events=[]) {
+ return scheduleFromOrderedEvents(card,word,reviewEvents(events));
+}
+function scheduleFromOrderedEvents(card,word={},events=[]) {
  let due=word.review?.suggestedDate||null,interval=1,last=null,lastDay=null,successes=0;
  const key=senseKey(card);
- const attempts=reviewEvents(events).filter(e=>!isPlan(e)&&e.wordId===card.wordId&&(e.senseId?e.senseId===key:e.type==='self-reported-forgot'||(e.cardId===card.id&&((e.revision||1)===(card.revision||1)||card.scheduleRevisions?.includes(e.revision||1)))));
+ const attempts=events.filter(e=>!isPlan(e)&&e.wordId===card.wordId&&(e.senseId?e.senseId===key:e.type==='self-reported-forgot'||(e.cardId===card.id&&((e.revision||1)===(card.revision||1)||card.scheduleRevisions?.includes(e.revision||1)))));
  for(const e of attempts){
   const day=dayKey(new Date(e.at)),failed=isForgotten(e)||(isQuiz(e)&&(!e.correct||e.lookupUsed));
   if(failed){interval=1;successes=0;due=addDays(day,1);}
@@ -51,7 +55,10 @@ export const DAILY_REVIEW_LIMIT=100;
 // Complete waiting pool, used to admit a bounded daily cohort and voluntary practice.
 function dueReviewQueue(cards,{words=[],events=[],masteredOps=[],today=dayKey()}={}){
  const byId=new Map(words.map(w=>[w.id,w])),learned=masteredIds({masteredOps}),done=completedSenses(events,today,cards);
- const items=cards.filter(c=>!learned.has(c.wordId)&&!done.has(senseKey(c))).map(card=>({card,...reviewSchedule(card,byId.get(card.wordId),events)})).filter(r=>!r.due||r.due<=today);
+ // Deduplicate and order history once, then inspect only this word's events.
+ // The same sense/revision rules are used by the single-card schedule above.
+ const byWord=new Map();for(const event of reviewEvents(events)){if(!byWord.has(event.wordId))byWord.set(event.wordId,[]);byWord.get(event.wordId).push(event);}
+ const items=cards.filter(c=>!learned.has(c.wordId)&&!done.has(senseKey(c))).map(card=>({card,...scheduleFromOrderedEvents(card,byId.get(card.wordId),byWord.get(card.wordId))})).filter(r=>!r.due||r.due<=today);
  const difficulty=r=>!!r.last&&(isForgotten(r.last)||r.last.correct===false||r.last.lookupUsed);
  items.sort((a,b)=>Number(!a.due)-Number(!b.due)||Number(difficulty(b))-Number(difficulty(a))||(a.due||'').localeCompare(b.due||'')||a.card.id.localeCompare(b.card.id));
  const seen=new Set(),unique=items.filter(r=>{const k=senseKey(r.card);if(seen.has(k))return false;seen.add(k);return true;});

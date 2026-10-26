@@ -1,5 +1,17 @@
 import {showSyncStatus} from './ui.js?v=20261023-visual';
-import {validateBackup,validateFavoriteOps,mergeBackup,mergeFavoriteOps} from './core.js?v=20261024-unified-1';
+import {validateBackup,validateFavoriteOps,mergeBackup,mergeFavoriteOps} from './core.js?v=20261026-performance-1';
+// mergeBackup has already checked immutable event IDs for conflicts. Equal
+// event counts therefore mean no new evidence; compare preference tombstones too.
+export function progressChanged(previous,merged){
+ if(previous.events.length!==merged.events.length)return true;
+ for(const key of ['favoriteOps','masteredOps']){
+  const left=previous[key]||[],right=merged[key]||[];
+  if(left.length!==right.length)return true;
+  const byWord=new Map(left.map(o=>[o.wordId,o]));
+  if(right.some(o=>{const old=byWord.get(o.wordId);return !old||['saved','changedAt','operationId'].some(k=>old[k]!==o[k]);}))return true;
+ }
+ return false;
+}
 export function connectSync({key,data,history,getState,apply,enabled=true,onReady=()=>{}}) {
  let notified=false;const readyOnce=()=>{if(!notified){notified=true;onReady();}};
  let busy=false,dirty=false,timer,meta={account:null,cursor:0,accepted:[]},message='正在连接云端…';
@@ -22,7 +34,7 @@ export function connectSync({key,data,history,getState,apply,enabled=true,onRead
     const incoming=validateBackup({...page,favorites:[]},data.cards,data.words,history);
     const ops=validateFavoriteOps(page.favoriteOps,data.words);
     const merged=mergeBackup(getState(),incoming);merged.favoriteOps=mergeFavoriteOps(getState().favoriteOps,ops);merged.favorites=merged.favoriteOps.filter(o=>o.saved).map(o=>o.wordId);
-    apply(merged);for(const e of incoming.events)accepted.add(e.id);
+    if(progressChanged(getState(),merged))apply(merged);for(const e of incoming.events)accepted.add(e.id);
     cursor=page.cursor;meta.cursor=cursor;keepMeta();
     if(!page.hasMore)break;
    }while(true);
