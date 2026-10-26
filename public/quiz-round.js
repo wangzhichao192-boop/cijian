@@ -1,3 +1,14 @@
+// Today's shared allowance is independent of the currently open quiz session.
+// Free practice has no displayed target; its finite pool can be practised again.
+export function roundCounter(round,plan){
+ if(round.mode==='daily')return `今日已做 ${Math.min(plan.completedCount,plan.limit)} / ${plan.limit}`;
+ if(round.mode==='free')return `随心练 · 第 ${round.index+1} 题`;
+ return `${String(round.index+1).padStart(2,'0')} / ${String(round.ids.length).padStart(2,'0')}`;
+}
+export function resumeReviewRound(round,today){
+ return !!round&&(!['daily','free'].includes(round.mode)||round.date===today);
+}
+
 // Revise only pending questions; completed answers keep their archived definition.
 export function migrateQuestionOrders(ids,orders,answers,cards,history){
  const current=new Map(cards.map(c=>[c.id,c]));
