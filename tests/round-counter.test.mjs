@@ -16,30 +16,64 @@ const quiz = (card, index, extras = {}) => ({
   cardId: card.id, wordId: card.wordId, senseId: senseKey(card), revision: 1,
   choice: card.answer, correct: true, ...extras,
 });
-
-test('daily counter shows completed shared work out of 100, independent of a restored round size or index', () => {
-  const plan = {limit: 100, completedCount: 27};
-  const oldRound = {mode: 'daily', ids: Array(1262).fill('old'), index: 27, answers: []};
-  assert.equal(roundCounter(oldRound, plan), '今日已做 27 / 100');
-  assert.equal(roundCounter({...oldRound, index: 0, ids: ['remaining']}, plan), '今日已做 27 / 100');
-  assert.equal(roundCounter({...oldRound, index: 27, answers: Array(28).fill({correct: true})}, {limit: 100, completedCount: 28}), '今日已做 28 / 100');
-  assert.equal(roundCounter(oldRound, {limit: 100, completedCount: 0}), '今日已做 0 / 100');
-  assert.equal(roundCounter(oldRound, {limit: 100, completedCount: 101}), '今日已做 100 / 100');
+const assignReading = card => ({
+  id: `plan:${card.id}`, sessionId: 'reading-plan', at: `${today}T01:00:00.000Z`,
+  type: 'reading-plan', wordId: card.wordId, senseId: senseKey(card),
+  articleId: 'r008', action: 'assign', context: card.example, meaning: card.answer,
 });
 
-test('daily counter credits reading and wrong answers once per sense without crediting a reservation or report', () => {
-  const {cards, words} = fixture(130);
-  const events = [
-    quiz(cards[0], 0, {correct: false, choice: '__unknown__'}),
-    quiz(cards[0], 1),
-    {id: 'reading', sessionId: 'reading', at: `${today}T03:00:00.000Z`, type: 'reading-review', wordId: cards[1].wordId, senseId: senseKey(cards[1]), articleId: 'r008', context: cards[1].example, meaning: cards[1].answer, outcome: 'understood'},
-    {id: 'plan', sessionId: 'plan', at: `${today}T04:00:00.000Z`, type: 'reading-plan', wordId: cards[2].wordId, senseId: senseKey(cards[2]), articleId: 'r008', action: 'assign', context: cards[2].example, meaning: cards[2].answer},
-    {id: 'report', sessionId: 'report', at: `${today}T05:00:00.000Z`, type: 'self-reported-forgot', wordId: cards[3].wordId, senseId: senseKey(cards[3]), context: cards[3].example, meaning: cards[3].answer},
-  ];
-  const plan = dailyReviewPlan(cards, {words, events, today});
-  assert.equal(plan.completedCount, 2);
-  assert.equal(plan.remainingLimit, 98);
-  assert.equal(roundCounter({mode: 'daily', ids: [], index: 0}, plan), '今日已做 2 / 100');
+test('daily counter uses the actual allocated question group instead of a fixed shared allowance', () => {
+  assert.equal(roundCounter({mode: 'daily', ids: Array(80).fill('card'), index: 27, answers: []}), '今日 28 / 80');
+  assert.equal(roundCounter({mode: 'daily', ids: Array(94).fill('card'), index: 0, answers: []}), '今日 01 / 94');
+  assert.equal(roundCounter({mode: 'daily', ids: Array(8).fill('card'), index: 2, answers: []}), '今日 03 / 08');
+  assert.equal(roundCounter({mode: 'daily', ids: ['remaining'], index: 0, answers: []}), '今日 01 / 01');
+});
+
+test('reading reservations reduce the choice allocation to its actual 80 or 94 questions', () => {
+  const {cards, words} = fixture(160);
+  const original = dailyReviewPlan(cards, {words, today});
+  for (const readingCount of [20, 6]) {
+    const events = original.items.slice(0, readingCount).map(({card}) => assignReading(card));
+    const ids = makeRound(cards, {mode: 'daily', words, events, seed: today});
+    assert.equal(ids.length, 100 - readingCount);
+    assert.equal(roundCounter({mode: 'daily', ids, index: 0}), `今日 01 / ${100 - readingCount}`);
+    assert.ok(events.every(event => !ids.includes(event.senseId)));
+    assert.ok(original.overflow.every(({card}) => !ids.includes(card.id)));
+  }
+});
+
+test('answered question prefixes keep their actual allocation while completion never refills from the waiting pool', () => {
+  const {cards, words} = fixture(160);
+  const original = dailyReviewPlan(cards, {words, today});
+  const reservations = original.items.slice(0, 6).map(({card}) => assignReading(card));
+  const initial = makeRound(cards, {mode: 'daily', words, events: reservations, seed: today});
+  const byId = new Map(cards.map(card => [card.id, card]));
+  const prefix = initial.slice(0, 10);
+  const answers = prefix.map((id, index) => quiz(byId.get(id), index, index === 0 ? {correct: false, choice: '__unknown__'} : {}));
+  const events = [...reservations, ...answers];
+  const pending = makeRound(cards, {mode: 'daily', words, events, seed: today});
+  assert.deepEqual(pending, initial.slice(10));
+  const round = {mode: 'daily', ids: [...prefix, ...pending], index: 10, answers};
+  assert.equal(round.ids.length, 94);
+  assert.equal(roundCounter(round), '今日 11 / 94');
+  assert.ok(original.overflow.every(({card}) => !round.ids.includes(card.id)));
+  const finishedEvents = [...reservations, ...initial.map((id, index) => quiz(byId.get(id), index))];
+  assert.deepEqual(makeRound(cards, {mode: 'daily', words, events: finishedEvents, seed: today}), []);
+  assert.equal(dailyReviewPlan(cards, {words, events: finishedEvents, today}).items.length, 6);
+  assert.equal(dailyReviewPlan(cards, {words, events: finishedEvents, today}).overflow.length, 60);
+});
+
+test('a newly opened or synchronized remaining group shows its own actual count without counting reading as quiz answers', () => {
+  const {cards, words} = fixture(160);
+  const original = dailyReviewPlan(cards, {words, today});
+  const events = original.items.slice(0, 20).map(({card}, index) => index < 10
+    ? quiz(card, index)
+    : {id: `reading:${card.id}`, sessionId: 'reading', at: `${today}T03:00:00.000Z`, type: 'reading-review', wordId: card.wordId, senseId: senseKey(card), articleId: 'r008', context: card.example, meaning: card.answer, outcome: 'understood'});
+  const saved = structuredClone(events);
+  const remaining = makeRound(cards, {mode: 'daily', words, events, seed: today});
+  assert.equal(remaining.length, 80);
+  assert.equal(roundCounter({mode: 'daily', ids: remaining, index: 0, answers: []}), '今日 01 / 80');
+  assert.deepEqual(events, saved);
 });
 
 test('voluntary practice has a question number without any pool-size denominator and remains uncapped', () => {

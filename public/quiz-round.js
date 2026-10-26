@@ -1,7 +1,7 @@
-// Today's shared allowance is independent of the currently open quiz session.
+// Daily progress follows the actual choice allocation after reading reservations.
 // Free practice has no displayed target; its finite pool can be practised again.
-export function roundCounter(round,plan){
- if(round.mode==='daily')return `今日已做 ${Math.min(plan.completedCount,plan.limit)} / ${plan.limit}`;
+export function roundCounter(round){
+ if(round.mode==='daily')return `今日 ${String(round.index+1).padStart(2,'0')} / ${String(round.ids.length).padStart(2,'0')}`;
  if(round.mode==='free')return `随心练 · 第 ${round.index+1} 题`;
  return `${String(round.index+1).padStart(2,'0')} / ${String(round.ids.length).padStart(2,'0')}`;
 }
