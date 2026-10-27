@@ -20,6 +20,7 @@ aides
 aiment
 aimes
 aimons
+air
 ajoute
 ajouter
 ajoutons
@@ -288,9 +289,6 @@ fenêtres
 fer
 fera
 ferme
-fermer
-fermé
-fermée
 ferrée
 feuilles
 fille
@@ -358,7 +356,6 @@ immense
 impact
 important
 importante
-inclus
 inconnue
 indique
 infirmière
@@ -396,7 +393,6 @@ lille
 limonade
 lis
 littérature
-livraison
 locale
 logement
 logiciel
@@ -483,7 +479,6 @@ organise
 organisons
 outils
 ouverte
-ouvertes
 ouvrant
 panier
 panneau
