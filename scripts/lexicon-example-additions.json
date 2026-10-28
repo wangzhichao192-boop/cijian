@@ -1,0 +1,17 @@
+{
+ "porter":[{"fr":"Elle porte un manteau bleu.","zh":"她穿着一件蓝色大衣。"}],
+ "mal":[{"fr":"J’ai mal au dos.","zh":"我背疼。"},{"fr":"Il se sent mal depuis ce matin.","zh":"他从今天早上起就感觉不舒服。"}],
+ "temps":[{"fr":"Je n’ai pas le temps de cuisiner ce soir.","zh":"我今晚没有时间做饭。"}],
+ "gratuit":[{"fr":"L’entrée du musée est gratuite le dimanche.","zh":"星期天进入博物馆免费。"}],
+ "manquer":[{"fr":"Il manque deux chaises dans la salle.","zh":"房间里还缺两把椅子。"},{"fr":"Tu me manques.","zh":"我想你。"}],
+ "réveiller":[{"fr":"Le bruit réveille le bébé.","zh":"噪声把宝宝吵醒了。"}],
+ "dont":[{"fr":"Voici le livre dont je t’ai parlé.","zh":"这就是我向你提过的那本书。"}],
+ "passer":[{"fr":"On pourrait passer la journée au bord du lac.","zh":"我们可以在湖边待上一天。"}],
+ "laisser":[{"fr":"Vous pouvez prendre un livre ou en laisser un.","zh":"您可以拿走一本书，也可以留下一本。"}],
+ "fois":[{"fr":"Cette fois, personne n’a besoin de dessert.","zh":"这一次，谁都不需要甜点。"}],
+ "personne":[{"fr":"Cette fois, personne n’a besoin de dessert.","zh":"这一次，谁都不需要甜点。"}],
+ "garder":[{"fr":"Vous devez garder le lit.","zh":"您需要卧床休息。"}],
+ "sortir":[{"fr":"Elle est sortie de bonne heure.","zh":"她一大早就出门了。"}],
+ "besoin":[{"fr":"Cette fois, personne n’a besoin de dessert.","zh":"这一次，谁都不需要甜点。"}],
+ "avant":[{"fr":"Prenez-les avant le repas.","zh":"请在饭前服用这些药。"}]
+}

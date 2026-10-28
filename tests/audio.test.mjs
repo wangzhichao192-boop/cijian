@@ -9,7 +9,7 @@ const index=()=>JSON.parse(fs.readFileSync(new URL('../public/audio-index.json',
 test('all displayed dictionary examples have saved sentence audio',()=>{
  const reader=JSON.parse(fs.readFileSync(new URL('../public/reader-data.json',import.meta.url)));
  const recordings=index();
- const texts=[...data.words.flatMap(w=>(w.examples||[]).map(e=>e.fr)),...Object.values(reader.lexicon).flatMap(k=>k.examples.map(e=>e.fr))];
+ const texts=[...data.words.flatMap(w=>(w.examples||[]).map(e=>e.fr)),...[...Object.values(reader.lexicon),...Object.values(reader.wordLexicon||{})].flatMap(k=>k.examples.map(e=>e.fr))];
  for(const text of texts)assert.ok(recordings[text]||deferred.has(text),`Unrecorded example: ${text}`);
  for(const k of Object.values(reader.lexicon)){const heading=data.words.find(w=>bare(w.word)===bare(k.lemma))?.word||k.lemma;assert.ok(recordings[heading]||deferred.has(heading),`Unrecorded dictionary heading: ${heading}`);}
 });
