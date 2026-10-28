@@ -12322,5 +12322,342 @@
     "wordIds": [
       "V1292"
     ]
+  },
+  "V1293": {
+    "lemma": "appareil",
+    "pos": "名词·阳性",
+    "summary": "设备、器械、装置",
+    "uses": [
+      {
+        "title": "常用结构",
+        "pattern": "un appareil photo / auditif / dentaire",
+        "explain": "appareil /a.pa.ʁɛj/；原拼写appariel需订正；不是只指电子机器。"
+      }
+    ],
+    "forms": [
+      "un appareil"
+    ],
+    "memory": "appareil /a.pa.ʁɛj/；原拼写appariel需订正；不是只指电子机器。",
+    "examples": [
+      {
+        "fr": "Cet appareil mesure la température de la pièce.",
+        "zh": "这台设备测量房间的温度。"
+      }
+    ]
+  },
+  "V1294": {
+    "lemma": "appareiller",
+    "pos": "动词",
+    "summary": "整备船只；船启航；装配辅助器械；配合、配齐",
+    "uses": [
+      {
+        "title": "常用结构",
+        "pattern": "appareiller un navire / Le navire appareille / appareiller un patient / appareiller des pierres",
+        "explain": "及物整备与不及物启航分开；不以现代前缀直拆代替历史词源。"
+      }
+    ],
+    "forms": [
+      "appareiller"
+    ],
+    "memory": "及物整备与不及物启航分开；不以现代前缀直拆代替历史词源。",
+    "examples": [
+      {
+        "fr": "Les marins doivent appareiller le navire avant le départ.",
+        "zh": "水手们必须在出发前整备船只。"
+      }
+    ]
+  },
+  "V1295": {
+    "lemma": "permettre",
+    "pos": "动词",
+    "summary": "允许；使……成为可能",
+    "uses": [
+      {
+        "title": "常用结构",
+        "pattern": "permettre à quelqu’un de faire / permettre de faire",
+        "explain": "je permets；nous permettons；ils permettent；过去分词permis。中文助记放行不是严格逐字词源。"
+      }
+    ],
+    "forms": [
+      "permettre"
+    ],
+    "memory": "je permets；nous permettons；ils permettent；过去分词permis。中文助记放行不是严格逐字词源。",
+    "examples": [
+      {
+        "fr": "Le règlement permet aux visiteurs de prendre des photos.",
+        "zh": "规定允许参观者拍照。"
+      }
+    ]
+  },
+  "V1296": {
+    "lemma": "entourer",
+    "pos": "动词",
+    "summary": "围绕、包围；圈出",
+    "uses": [
+      {
+        "title": "常用结构",
+        "pattern": "entourer quelque chose / être entouré de",
+        "explain": "与tour、autour相关；entourer un mot指画圈标出，不是删除。"
+      }
+    ],
+    "forms": [
+      "entourer"
+    ],
+    "memory": "与tour、autour相关；entourer un mot指画圈标出，不是删除。",
+    "examples": [
+      {
+        "fr": "Une haie entoure le jardin.",
+        "zh": "一道树篱围着花园。"
+      }
+    ]
+  },
+  "V1297": {
+    "lemma": "fer",
+    "pos": "名词·阳性",
+    "summary": "铁",
+    "uses": [
+      {
+        "title": "常用结构",
+        "pattern": "en fer / chemin de fer / fer à repasser",
+        "explain": "/fɛʁ/；与faire标准读音相同。拉丁ferrum；fer à repasser整组指熨斗。"
+      }
+    ],
+    "forms": [
+      "le fer"
+    ],
+    "memory": "/fɛʁ/；与faire标准读音相同。拉丁ferrum；fer à repasser整组指熨斗。",
+    "examples": [
+      {
+        "fr": "Cette grille est en fer.",
+        "zh": "这个栅栏是铁制的。"
+      }
+    ]
+  },
+  "V1298": {
+    "lemma": "bois",
+    "pos": "名词·阳性",
+    "summary": "木头、木材；树林",
+    "uses": [
+      {
+        "title": "常用结构",
+        "pattern": "en bois / bois de chauffage / un bois",
+        "explain": "/bwa/，s不发音；材料常用du bois，树林可数un bois。"
+      }
+    ],
+    "forms": [
+      "le bois（木材）",
+      "un bois（树林）"
+    ],
+    "memory": "/bwa/，s不发音；材料常用du bois，树林可数un bois。",
+    "examples": [
+      {
+        "fr": "L’artisan fabrique des jouets en bois.",
+        "zh": "工匠制作木制玩具。"
+      }
+    ]
+  },
+  "V1299": {
+    "lemma": "pelouse",
+    "pos": "名词·阴性",
+    "summary": "草坪、低矮草地",
+    "uses": [
+      {
+        "title": "常用结构",
+        "pattern": "sur la pelouse / tondre la pelouse",
+        "explain": "与herbe草区分；日常多指草坪，不把人工维护当成所有用法的必要条件。"
+      }
+    ],
+    "forms": [
+      "une pelouse"
+    ],
+    "memory": "与herbe草区分；日常多指草坪，不把人工维护当成所有用法的必要条件。",
+    "examples": [
+      {
+        "fr": "Les enfants jouent sur la pelouse derrière la maison.",
+        "zh": "孩子们在房子后面的草坪上玩。"
+      }
+    ]
+  },
+  "V1300": {
+    "lemma": "nombreux",
+    "pos": "形容词",
+    "summary": "许多的、众多的",
+    "uses": [
+      {
+        "title": "常用结构",
+        "pattern": "de nombreux + 阳性复数名词 / de nombreuses + 阴性复数名词",
+        "explain": "nombreux、nombreuse、nombreux、nombreuses；前置复数形容词前des通常变de，不是nombreux支配de。"
+      }
+    ],
+    "forms": [
+      "nombreux",
+      "nombreuse",
+      "nombreuses"
+    ],
+    "memory": "nombreux、nombreuse、nombreux、nombreuses；前置复数形容词前des通常变de，不是nombreux支配de。",
+    "examples": [
+      {
+        "fr": "De nombreux visiteurs attendent devant le musée.",
+        "zh": "许多参观者在博物馆前等候。"
+      }
+    ]
+  },
+  "V1301": {
+    "lemma": "agent",
+    "pos": "名词",
+    "summary": "执行职务的人员；代理人",
+    "uses": [
+      {
+        "title": "常用结构",
+        "pattern": "agent de sécurité / agent immobilier / agent administratif",
+        "explain": "意义随职务补语变化；女性也可称une agente，保留un agent传统形式。"
+      }
+    ],
+    "forms": [
+      "un agent / une agente"
+    ],
+    "memory": "意义随职务补语变化；女性也可称une agente，保留un agent传统形式。",
+    "examples": [
+      {
+        "fr": "Un agent de sécurité vérifie les billets à l’entrée.",
+        "zh": "一名安保人员在入口查票。"
+      }
+    ]
+  },
+  "V1302": {
+    "lemma": "agent de police",
+    "pos": "名词短语",
+    "summary": "警察、警务人员",
+    "uses": [
+      {
+        "title": "常用结构",
+        "pattern": "un agent de police / un policier / une policière",
+        "explain": "de police说明警务职务；女性可称une agente de police。"
+      }
+    ],
+    "forms": [
+      "un agent de police"
+    ],
+    "memory": "de police说明警务职务；女性可称une agente de police。",
+    "examples": [
+      {
+        "fr": "Un agent de police règle la circulation au carrefour.",
+        "zh": "一名警察在十字路口指挥交通。"
+      }
+    ]
+  },
+  "V1303": {
+    "lemma": "pont",
+    "pos": "名词·阳性",
+    "summary": "桥",
+    "uses": [
+      {
+        "title": "常用结构",
+        "pattern": "traverser un pont / un pont sur une rivière",
+        "explain": "阳性un pont；faire le pont连休和pont aérien空运通道仅作原答知识拓展。"
+      }
+    ],
+    "forms": [
+      "un pont"
+    ],
+    "memory": "阳性un pont；faire le pont连休和pont aérien空运通道仅作原答知识拓展。",
+    "examples": [
+      {
+        "fr": "Un nouveau pont relie les deux villages.",
+        "zh": "一座新桥连接着这两个村庄。"
+      }
+    ]
+  },
+  "V1304": {
+    "lemma": "pire",
+    "pos": "形容词／比较表达",
+    "summary": "更坏的、更糟的；最坏的",
+    "uses": [
+      {
+        "title": "常用结构",
+        "pattern": "pire que / le pire / une situation pire",
+        "explain": "对应mauvais；一般不用plus pire。le pire也可指最坏的情况。"
+      }
+    ],
+    "forms": [
+      "pire"
+    ],
+    "memory": "对应mauvais；一般不用plus pire。le pire也可指最坏的情况。",
+    "examples": [
+      {
+        "fr": "La situation est pire que la semaine dernière.",
+        "zh": "情况比上星期更糟。"
+      }
+    ]
+  },
+  "V1305": {
+    "lemma": "moindre",
+    "pos": "形容词",
+    "summary": "更小的、更少的、更轻微的；哪怕最小的",
+    "uses": [
+      {
+        "title": "常用结构",
+        "pattern": "un moindre coût / sans le moindre doute / au moindre bruit",
+        "explain": "比较程度或重要性；尺寸通常用plus petit。le moindre常强调哪怕一点。"
+      }
+    ],
+    "forms": [
+      "moindre"
+    ],
+    "memory": "比较程度或重要性；尺寸通常用plus petit。le moindre常强调哪怕一点。",
+    "examples": [
+      {
+        "fr": "Cette solution présente un moindre risque.",
+        "zh": "这个方案风险更小。"
+      }
+    ]
+  },
+  "V1306": {
+    "lemma": "cheveu",
+    "pos": "名词·阳性",
+    "summary": "一根头发；头发整体",
+    "uses": [
+      {
+        "title": "常用结构",
+        "pattern": "avoir les cheveux longs / se laver les cheveux",
+        "explain": "cheveu→cheveux，单复数均/ʃə.vø/；这类身体部位结构常用定冠词，并非所有场合都禁用mes cheveux。"
+      }
+    ],
+    "forms": [
+      "un cheveu",
+      "les cheveux"
+    ],
+    "memory": "cheveu→cheveux，单复数均/ʃə.vø/；这类身体部位结构常用定冠词，并非所有场合都禁用mes cheveux。",
+    "examples": [
+      {
+        "fr": "Elle attache ses cheveux avant de cuisiner.",
+        "zh": "她做饭前把头发扎起来。"
+      }
+    ]
+  },
+  "V1307": {
+    "lemma": "élevé",
+    "pos": "形容词／过去分词",
+    "summary": "高的；被抚养、培养的；有／没教养的（bien／mal élevé）",
+    "uses": [
+      {
+        "title": "常用结构",
+        "pattern": "un prix élevé / être élevé par / bien élevé",
+        "explain": "élevé /el.ve/与élève /e.lɛv/不同；性数élevé、élevée、élevés、élevées；动词原形élever仅关联，不据此验证变位。"
+      }
+    ],
+    "forms": [
+      "élevé",
+      "élevée",
+      "élevés",
+      "élevées"
+    ],
+    "memory": "élevé /el.ve/与élève /e.lɛv/不同；性数élevé、élevée、élevés、élevées；动词原形élever仅关联，不据此验证变位。",
+    "examples": [
+      {
+        "fr": "Le coût des réparations est élevé.",
+        "zh": "修理费用很高。"
+      }
+    ]
   }
 }

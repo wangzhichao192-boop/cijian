@@ -15585,5 +15585,200 @@
     "example": "Il faut vérifier l'adresse avant d'envoyer le colis.",
     "translation": "寄包裹前必须核对地址。",
     "revision": 2
+  },
+  {
+    "id": "V1293",
+    "answer": "设备",
+    "distractors": [
+      "桥梁",
+      "奖项",
+      "草坪"
+    ],
+    "target": "appareil",
+    "example": "Cet appareil mesure la température de la pièce.",
+    "translation": "这台设备测量房间的温度。",
+    "revision": 2
+  },
+  {
+    "id": "V1294",
+    "answer": "整备、装备",
+    "distractors": [
+      "拆毁",
+      "出售",
+      "清洗"
+    ],
+    "target": "appareiller",
+    "example": "Les marins doivent appareiller le navire avant le départ.",
+    "translation": "水手们必须在出发前整备船只。",
+    "revision": 2
+  },
+  {
+    "id": "V1295",
+    "answer": "允许",
+    "distractors": [
+      "禁止",
+      "忘记",
+      "怀疑"
+    ],
+    "target": "permet",
+    "example": "Le règlement permet aux visiteurs de prendre des photos.",
+    "translation": "规定允许参观者拍照。",
+    "revision": 2
+  },
+  {
+    "id": "V1296",
+    "answer": "围绕",
+    "distractors": [
+      "照亮",
+      "穿过",
+      "出售"
+    ],
+    "target": "entoure",
+    "example": "Une haie entoure le jardin.",
+    "translation": "一道树篱围着花园。",
+    "revision": 2
+  },
+  {
+    "id": "V1297",
+    "answer": "铁",
+    "distractors": [
+      "木材",
+      "玻璃",
+      "棉花"
+    ],
+    "target": "fer",
+    "example": "Cette grille est en fer.",
+    "translation": "这个栅栏是铁制的。",
+    "revision": 2
+  },
+  {
+    "id": "V1298",
+    "answer": "木材",
+    "distractors": [
+      "铁",
+      "纸张",
+      "石头"
+    ],
+    "target": "bois",
+    "example": "L’artisan fabrique des jouets en bois.",
+    "translation": "工匠制作木制玩具。",
+    "revision": 2
+  },
+  {
+    "id": "V1299",
+    "answer": "草坪",
+    "distractors": [
+      "屋顶",
+      "桥梁",
+      "车道"
+    ],
+    "target": "pelouse",
+    "example": "Les enfants jouent sur la pelouse derrière la maison.",
+    "translation": "孩子们在房子后面的草坪上玩。",
+    "revision": 2
+  },
+  {
+    "id": "V1300",
+    "answer": "许多的",
+    "distractors": [
+      "疲倦的",
+      "昂贵的",
+      "空着的"
+    ],
+    "target": "nombreux",
+    "example": "De nombreux visiteurs attendent devant le musée.",
+    "translation": "许多参观者在博物馆前等候。",
+    "revision": 2
+  },
+  {
+    "id": "V1301",
+    "answer": "安保人员",
+    "distractors": [
+      "房产中介",
+      "游客",
+      "路人"
+    ],
+    "target": "agent de sécurité",
+    "example": "Un agent de sécurité vérifie les billets à l’entrée.",
+    "translation": "一名安保人员在入口查票。",
+    "revision": 2
+  },
+  {
+    "id": "V1302",
+    "answer": "警察、警务人员",
+    "distractors": [
+      "医务人员",
+      "售票员",
+      "邮递员"
+    ],
+    "target": "agent de police",
+    "example": "Un agent de police règle la circulation au carrefour.",
+    "translation": "一名警察在十字路口指挥交通。",
+    "revision": 2
+  },
+  {
+    "id": "V1303",
+    "answer": "桥",
+    "distractors": [
+      "隧道",
+      "花园",
+      "车站"
+    ],
+    "target": "pont",
+    "example": "Un nouveau pont relie les deux villages.",
+    "translation": "一座新桥连接着这两个村庄。",
+    "revision": 2
+  },
+  {
+    "id": "V1304",
+    "answer": "更糟的",
+    "distractors": [
+      "更小的",
+      "同样的",
+      "更早的"
+    ],
+    "target": "pire",
+    "example": "La situation est pire que la semaine dernière.",
+    "translation": "情况比上星期更糟。",
+    "revision": 2
+  },
+  {
+    "id": "V1305",
+    "answer": "更小的、更低的",
+    "distractors": [
+      "更高的",
+      "相同的",
+      "无法衡量的"
+    ],
+    "target": "moindre",
+    "example": "Cette solution présente un moindre risque.",
+    "translation": "这个方案风险更小。",
+    "revision": 2
+  },
+  {
+    "id": "V1306",
+    "answer": "头发",
+    "distractors": [
+      "鞋带",
+      "衣袖",
+      "手指"
+    ],
+    "target": "cheveux",
+    "example": "Elle attache ses cheveux avant de cuisiner.",
+    "translation": "她做饭前把头发扎起来。",
+    "revision": 2
+  },
+  {
+    "id": "V1307",
+    "answer": "高的",
+    "distractors": [
+      "固定不变的",
+      "免费的",
+      "未知的"
+    ],
+    "target": "élevé",
+    "example": "Le coût des réparations est élevé.",
+    "translation": "修理费用很高。",
+    "revision": 2
   }
 ]

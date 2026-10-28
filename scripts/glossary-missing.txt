@@ -16,6 +16,7 @@ activités
 adopte
 affiché
 afrique
+agent
 aides
 aiment
 aimes
@@ -40,7 +41,6 @@ années
 apercevons
 aperçu
 apparaissent
-appareil
 appartient
 appelle-moi
 apprend
@@ -55,11 +55,13 @@ arrivée
 arrêt
 arrêter
 arrêtons
+artisan
 artiste
 artistique
 as-tu
 assiettes
 atelier
+attache
 attendons
 attendrons
 attends
@@ -83,7 +85,6 @@ blanche
 blessure
 blessée
 bloqué
-bois
 boisson
 bordeaux
 bouger
@@ -182,6 +183,7 @@ cousin
 cousine
 cousins
 couvert
+coût
 crayons
 crue
 créée
@@ -257,7 +259,6 @@ enfance
 enrichit
 enseignante
 enseigne
-entoure
 entouré
 entrant
 entreprise
@@ -277,6 +278,7 @@ expliques
 expose
 exposée
 expression
+fabrique
 fabriqué
 faciles
 facilite
@@ -286,7 +288,6 @@ fatigués
 faut-il
 fauteuil
 fenêtres
-fer
 fera
 ferme
 ferrée
@@ -301,6 +302,7 @@ fonctionne
 fond
 fondé
 fontaine
+forme
 forment
 formulaire
 fortes
@@ -332,6 +334,7 @@ grands
 gratinées
 gratuite
 gratuites
+grille
 grosse
 groupes
 guichet
@@ -343,6 +346,7 @@ habitez
 habitions
 habituel
 habituer
+haie
 horaires
 horloge
 humide
@@ -373,6 +377,7 @@ jardins
 jeu
 jouent
 jouer
+jouets
 jouons
 journalistes
 journaux
@@ -424,10 +429,13 @@ marche
 marchent
 marchons
 marie
+marins
 marseille
 matières
 matériel
+maçon
 menu
+mesure
 meubles
 miel
 miroir
@@ -452,13 +460,13 @@ naissance
 nantes
 natation
 nature
+navire
 nettoie
 neufs
 nicolas
 niveau
 noirs
 nombre
-nombreux
 noms
 nord
 note
@@ -510,7 +518,6 @@ peindre
 pensait
 perceuse
 perdu
-permet
 permis
 petits
 peur
@@ -522,6 +529,7 @@ photographie
 photos
 piano
 pieds
+pierres
 pile
 pique-nique
 piscine
@@ -539,7 +547,7 @@ plutôt
 pneus
 poche
 poissons
-pont
+police
 port
 portefeuille
 porter
@@ -595,6 +603,7 @@ question
 questions
 quitté
 quotidienne
+raccourci
 raconte
 radio
 ralentissent
@@ -648,10 +657,12 @@ robes
 robinet
 rochers
 roman
+romancière
 romans
 rome
 rose
 roue
+règlement
 réchauffer
 récit
 réduis
@@ -662,6 +673,7 @@ régionales
 régulièrement
 rénové
 réparation
+réparations
 répare
 réparer
 réparé
@@ -705,6 +717,7 @@ seul
 seule
 signer
 silencieux
+situation
 soi
 soin
 soixante
@@ -730,7 +743,9 @@ sucre
 sucrées
 suit
 surpris
+sécurité
 séjour
+sépare
 tabac
 tableau
 tables
@@ -816,7 +831,6 @@ week-end
 écrivons
 élargit
 électricité
-élevé
 élèves
 époque
 époque-là
