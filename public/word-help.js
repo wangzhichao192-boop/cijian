@@ -1,7 +1,7 @@
-import {escapeHtml as esc} from './core.js?v=20261105-easy-1';
+import {escapeHtml as esc} from './core.js?v=20261105-daily-order-1';
 import {bare,tokens} from './context.js';
 import {recordingFor,pauseForHelp,leaveHelp,stopAudio} from './audio.js?v=20261025-paragraph-2';
-import {renderEncounters} from './encounters.js?v=20261105-easy-1';
+import {renderEncounters} from './encounters.js?v=20261105-daily-order-1';
 export function createWordHelp({data,bundle,engine,text,getState,onLookup,starButton,masteryButton,audioButton,announce,onForgotten}){
  const dialog=document.querySelector('#word-dialog'),host=document.querySelector('#word-detail');let stack=[],pageY=0,opener=null,restoreOnClose=true,openingHash='';
  const head=dialog.querySelector('.dialog-head');head.innerHTML='<button class="help-back text-btn" data-help-back aria-label="返回上一个解释">← 返回</button><span class="help-location">随手查词</span><button id="close-dialog" class="icon-btn" aria-label="关闭词条">×</button>';

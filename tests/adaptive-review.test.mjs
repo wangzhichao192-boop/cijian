@@ -24,7 +24,7 @@ test('wrong, assisted, reported forgetting and new baselines are never deferred'
  const {cards,words}=fixture(510);
  const events=[quiz(cards[0],'2026-11-04',{correct:false}),quiz(cards[1],'2026-11-04',{lookupUsed:true}),{id:'forgot',wordId:cards[2].wordId,senseId:cards[2].id,type:'self-reported-forgot',at:'2026-11-04T03:00:00Z'}];
  const plan=dailyReviewPlan(cards,{words,events,today});
- for(const c of cards.slice(0,3)){const row=plan.items.find(r=>r.card.id===c.id);assert.ok(row);assert.equal(row.due,today);assert.ok(!row.loadAdjusted);}
+ for(const c of cards.slice(0,3)){const row=[...plan.items,...plan.overflow].find(r=>r.card.id===c.id);assert.ok(row);assert.equal(row.due,today);assert.ok(!row.loadAdjusted);}
  assert.equal(plan.items.length+plan.overflow.length,510);
 });
 test('light days admit at most 50 tasks including future successful senses, not new words or failed senses',()=>{

@@ -1,5 +1,5 @@
 import {showSyncStatus} from './ui.js?v=20261023-visual';
-import {validateBackup,validateFavoriteOps,mergeBackup,mergeFavoriteOps} from './core.js?v=20261105-easy-1';
+import {validateBackup,validateFavoriteOps,mergeBackup,mergeFavoriteOps} from './core.js?v=20261105-daily-order-1';
 // mergeBackup has already checked immutable event IDs for conflicts. Equal
 // event counts therefore mean no new evidence; compare preference tombstones too.
 export function progressChanged(previous,merged){

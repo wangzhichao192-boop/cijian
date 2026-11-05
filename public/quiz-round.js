@@ -2,12 +2,11 @@
 // Free practice has no displayed target; its finite pool can be practised again.
 export function roundCounter(round){
  if(round.mode==='daily')return `今日 ${String(round.index+1).padStart(2,'0')} / ${String(round.ids.length).padStart(2,'0')}`;
- if(round.mode==='easy')return `清简单词 ${String(round.index+1).padStart(2,'0')} / ${round.ids.length}`;
  if(round.mode==='free')return `随心练 · 第 ${round.index+1} 题`;
  return `${String(round.index+1).padStart(2,'0')} / ${String(round.ids.length).padStart(2,'0')}`;
 }
 export function resumeReviewRound(round,today){
- return !!round&&(!['daily','free','easy'].includes(round.mode)||round.date===today);
+ return !!round&&(!['daily','free'].includes(round.mode)||round.date===today);
 }
 
 // Revise only pending questions; completed answers keep their archived definition.
