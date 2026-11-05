@@ -43,8 +43,9 @@ class Element extends EventTarget {
 }
 
 class FakeAudio extends Element {
-  constructor() {
+  constructor(src) {
     super('audio');
+    this.src = src;
     this.paused = true;
     this.currentTime = 0;
     this.duration = 120;
@@ -79,11 +80,12 @@ async function setup(t) {
   document.createElement = tag => new Element(tag);
   document.querySelectorAll = selector => selector === '[data-reader-audio]' ? [legacyAudio] : [];
   const replacements = {
+    Audio: FakeAudio,
     document,
     window: new EventTarget(),
     location: {hostname: 'example.test', search: ''},
     localStorage: {getItem: key => values.get(key) ?? null, setItem: (key, value) => values.set(key, value)},
-    fetch: async () => ({ok: true, json: async () => ({recordings: {'Le texte.': {src: 'audio/test.mp3'}}})}),
+    fetch: async () => ({ok: true, json: async () => ({recordings: {'Le texte.': {src: 'audio/test.mp3'}, 'La suite.': {src: 'audio/next.mp3'}}})}),
     setTimeout: (callback, delay) => { const id = nextId++; pending.set(id, {callback, due: time + delay}); return id; },
     clearTimeout: id => pending.delete(id),
     cancelAnimationFrame: () => {},
@@ -119,6 +121,24 @@ async function setup(t) {
 }
 
 const flushPlayback = async () => { await Promise.resolve(); await Promise.resolve(); };
+
+test('a choice plays its response then the next prompt, and leaving cancels the rest', async t => {
+  const state = await setup(t);
+  await state.playRecordings(['Le texte.', 'La suite.', 'Le texte.']);
+  const inline = () => state.document.body.children.filter(e => e.id === 'inline-recording');
+  assert.equal(inline().length, 1);
+  const first = inline()[0];
+  assert.equal(first.paused, false);
+  first.finish();
+  await flushPlayback();
+  assert.equal(inline().length, 2);
+  assert.equal(inline()[1].src, 'audio/next.mp3');
+  assert.equal(inline()[1].paused, false);
+  state.stopAudio();
+  inline()[1].finish();
+  await flushPlayback();
+  assert.equal(inline().length, 2, 'late ended events cannot restart a cancelled conversation');
+});
 
 test('reader loop control persists its setting and replays on ended only while enabled', async t => {
   const state = await setup(t);

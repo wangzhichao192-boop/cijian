@@ -40,3 +40,33 @@ for(const c of literaryCards)for(const s of sentences(c.fr)){
   const {before,...entry}=rule;(relaxContexts[s.text]??={})[t.start]=entry;
  }
 }
+
+// Authored Moka dialogues: resolve forms and expressions in their actual sentence.
+const dialogueRules=[
+ ['Entre deux siestes, je suis très demandé.',{demandé:['demandé','形容词','很抢手的；很受欢迎的']}],
+ ['Enfin, je vais passer du coussin de jour au coussin du soir.',{Enfin:['enfin','话语标记','嗯；确切地说（幽默补充）'],passer:['passer','动词','从一个坐垫换到另一个坐垫（passer de…à…）']}],
+ ['Je mène l’enquête.',{mène:['mener','动词','进行；开展（mener l’enquête 展开调查）']}],
+ ['Elle se tient sur le canapé.',{tient:['se tenir','代词式动词','举行；在某处进行（指和你的这场会议）']}],
+ ['Au fait, un gâteau a disparu.',{Au:['au fait','话语表达','对了；说起来'],fait:['au fait','话语表达','对了；说起来'],a:['avoir','助动词','与disparu构成复合过去时：消失了']}],
+ ['Tu m’aides ?',{'m’aides':['aider','动词','你帮我一下吗（m’为宾语“我”）']}],
+ ['Quelqu’un a même léché la crème.',{a:['avoir','助动词','与léché构成复合过去时：舔过'],même:['même','副词','甚至；居然连奶油也舔了']}],
+ ['Mais restons concentrés sur l’enquête.',{restons:['rester','动词','让我们保持（命令式nous形式）']}],
+ ['Toi, tu cuisines ; moi, je surveille le beurre.',{cuisines:['cuisiner','动词','你做饭；你负责烹饪（tu的现在时）']}],
+ ['Notre histoire ne tient pas.',{histoire:['histoire','名词','编出来的说法；故事'],tient:['tenir','动词','站得住脚；说得通（此处被否定）']}],
+ ['J’ai reçu une plainte : je prends trop de place.',{'J’ai':['avoir','助动词','与reçu构成复合过去时：我收到了'],prends:['prendre de la place','动词表达','占用空间'],place:['place','名词','空间；地方（不是动词placer）']}],
+ ['J’ai donc créé un comité des chaises.',{'J’ai':['avoir','助动词','与créé构成复合过去时：我成立了']}],
+ ['Remplis ce formulaire : nom, prénom, nombre de coussins.',{Remplis:['remplir','动词','填写（表格）；tu命令式']}],
+ ['Je retire une patte.',{retire:['retirer','动词','收回；把爪子挪开']}],
+ ['Voilà ton bureau.',{bureau:['bureau','名词','办公桌；这里幽默地指留给你的这一点空间']}],
+ ['Mais si tu te lèves, ton poste sera immédiatement repris.',{repris:['reprendre','过去分词','被收回；岗位会重新被占走']}],
+ ['Je déménage dans mon nouveau siège social.',{siège:['siège social','名词短语','总部；公司的注册地址（小猫把纸箱称为总部）'],social:['siège social','名词短语','与siège合起来表示总部']}],
+ ['J’ai plié un bateau en papier.',{'J’ai':['avoir','助动词','与plié构成复合过去时：我折了']}],
+ ['Bienvenue à bord !',{bord:['à bord','介词表达','登船；在船上（Bienvenue à bord 欢迎登船）']}],
+ ['Attention, la cuillère forme un récif dangereux.',{forme:['former','动词','构成；形成（不是名词“形状”）']}],
+ ['Le voyage risque de finir avant le départ.',{risque:['risquer de','动词表达','有可能；恐怕会（接不希望发生的事）']}],
+ ['Première expédition réussie : personne n’est mouillé.',{personne:['personne','否定代词','没有人（与ne连用）'],"n’est":['être','动词','与personne构成否定：没有谁是湿的']}]
+];
+for(const [text,items]of dialogueRules)for(const t of tokens(text)){
+ const match=Object.entries(items).find(([form])=>normalizeForm(form)===normalizeForm(t.text));if(!match)continue;
+ const [lemma,pos,meaning]=match[1];(relaxContexts[text]??={})[t.start]={lemma,pos,meaning,reason:'按这句小猫对白的具体语境解释。'};
+}
