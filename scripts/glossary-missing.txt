@@ -115,7 +115,6 @@ carnet
 carrefour
 cartes
 case
-casserole
 cassée
 celui
 censé
@@ -134,6 +133,7 @@ chapitre
 chats
 chaude
 chauffage
+chauffe
 chaussure
 chaussures
 chef
@@ -151,7 +151,6 @@ clients
 club
 coiffure
 colis
-collier
 colline
 collège
 collègue

@@ -12659,5 +12659,51 @@
         "zh": "修理费用很高。"
       }
     ]
+  },
+  "V1308": {
+    "lemma": "casserole",
+    "pos": "名词·阴性",
+    "summary": "锅；通常指有长柄、用于煮食的锅",
+    "uses": [
+      {
+        "title": "常用结构",
+        "pattern": "faire chauffer de l’eau dans une casserole",
+        "explain": "用来盛着食物在炉上煮的锅；与 une poêle（煎锅）和 une assiette（盘子）区分。"
+      }
+    ],
+    "forms": [
+      "casserole",
+      "casseroles"
+    ],
+    "memory": "用来盛着食物在炉上煮的锅；与 une poêle（煎锅）和 une assiette（盘子）区分。",
+    "examples": [
+      {
+        "fr": "Il chauffe de l’eau dans une casserole.",
+        "zh": "他用一口锅烧水。"
+      }
+    ]
+  },
+  "V1309": {
+    "lemma": "collier",
+    "pos": "名词·阳性",
+    "summary": "项圈；也可指项链，本次学习猫的项圈义",
+    "uses": [
+      {
+        "title": "常用结构",
+        "pattern": "porter un collier",
+        "explain": "围在脖子上的东西：动物戴的是项圈，人佩戴的饰品可指项链；本次只对项圈义留学习依据。"
+      }
+    ],
+    "forms": [
+      "collier",
+      "colliers"
+    ],
+    "memory": "围在脖子上的东西：动物戴的是项圈，人佩戴的饰品可指项链；本次只对项圈义留学习依据。",
+    "examples": [
+      {
+        "fr": "Le chien porte un collier vert.",
+        "zh": "这只狗戴着一个绿色项圈。"
+      }
+    ]
   }
 }

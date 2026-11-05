@@ -16,3 +16,7 @@ test('rejected Charlie recordings are not offered as finished book audio',()=>{
 test('ready book sentence clips reuse the chapter recording and exact source alignment',()=>{
  for(const a of d.articles.filter(a=>a.bookId&&a.audioStatus==='ready')){const whole=recordings[a.paragraphs.join('\n\n')];for(const p of r.articles[a.id])for(const s of p.sentences){const clip=recordings[s.fr];assert.equal(clip.src,whole.src);assert.equal(clip.clipKind,'book-sentence');assert.ok(clip.end>clip.start&&clip.start>=0);assert.equal(clip.voiceName,'Roger');}}
 });
+test('reported book nouns resolve to personal entries, have new-context cards and next-day feedback',async()=>{
+ const {makeContextEngine}=await import('../public/context.js');const {reviewSchedule}=await import('../public/core.js');const engine=makeContextEngine(d,r.glossary,r.lexicon,r.curated);
+ for(const [token,id,fr]of [['casserole','V1308','Le chat mange, puis regarde la casserole avec beaucoup d’intérêt.'],['collier','V1309','Sous son cou, Nora remarque un petit collier rouge.']]){assert.equal(engine.resolve(fr,token,fr.indexOf(token)).wordId,id);const word=d.words.find(w=>w.id===id),card=d.cards.find(c=>c.wordId===id),feedback=d.reviewEvents.find(e=>e.id==='D008-20261105:'+id);assert.ok(word&&card&&feedback);assert.notEqual(card.example,fr);assert.equal(feedback.type,'self-reported-forgot');assert.equal(reviewSchedule(card,word,[feedback]).due,'2026-11-06');assert.equal(feedback.correct,undefined);}
+});

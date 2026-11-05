@@ -1016,5 +1016,10 @@
     "lemma": "nourrir",
     "meaning": "喂养；给食物",
     "pos": "动词"
+  },
+  "chauffe": {
+    "lemma": "chauffer",
+    "meaning": "加热；这里指烧水",
+    "pos": "动词"
   }
 }

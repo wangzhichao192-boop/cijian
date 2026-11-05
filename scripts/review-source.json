@@ -1045,6 +1045,26 @@
       "type": "self-reported-forgot",
       "context": "La porte est fermée.",
       "meaning": "关着的"
+    },
+    {
+      "id": "D008-20261105:V1308",
+      "sessionId": "D008-20261105",
+      "type": "self-reported-forgot",
+      "wordId": "V1308",
+      "senseId": "V1308-meaning-01",
+      "at": "2026-11-05T11:19:54Z",
+      "context": "Le chat mange, puis regarde la casserole avec beaucoup d’intérêt.",
+      "meaning": "锅"
+    },
+    {
+      "id": "D008-20261105:V1309",
+      "sessionId": "D008-20261105",
+      "type": "self-reported-forgot",
+      "wordId": "V1309",
+      "senseId": "V1309-meaning-01",
+      "at": "2026-11-05T11:19:54Z",
+      "context": "Sous son cou, Nora remarque un petit collier rouge.",
+      "meaning": "项圈"
     }
   ],
   "readingUnits": {

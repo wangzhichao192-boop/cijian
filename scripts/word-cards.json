@@ -15780,5 +15780,31 @@
     "example": "Le coût des réparations est élevé.",
     "translation": "修理费用很高。",
     "revision": 2
+  },
+  {
+    "id": "V1308",
+    "answer": "锅",
+    "distractors": [
+      "盘子",
+      "烤箱",
+      "勺子"
+    ],
+    "target": "casserole",
+    "example": "Il chauffe de l’eau dans une casserole.",
+    "translation": "他用一口锅烧水。",
+    "revision": 2
+  },
+  {
+    "id": "V1309",
+    "answer": "项圈",
+    "distractors": [
+      "皮带",
+      "手套",
+      "帽子"
+    ],
+    "target": "collier",
+    "example": "Le chien porte un collier vert.",
+    "translation": "这只狗戴着一个绿色项圈。",
+    "revision": 2
   }
 ]
