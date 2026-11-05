@@ -1,4 +1,4 @@
-import {validateRelaxOps,mergeRelaxOps} from './relax-state.js';
+import {validateRelaxOps,mergeRelaxOps} from './relax-state.js?v=20261105-books-roger-3';
 export function createRelaxStore({key,enabled=true,onChange=()=>{}}){
  let ops=[],dirty=false,busy=false,timer,account=null,ready=false,storageBroken=false,status='正在连接…';
  try{const saved=JSON.parse(localStorage.getItem(key)||'null');if(saved){ops=validateRelaxOps(saved.ops||[]);account=saved.account||null;}}catch{storageBroken=true;status='本机记录暂不可读，原数据已保留';}
