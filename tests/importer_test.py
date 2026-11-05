@@ -3,6 +3,21 @@ from pathlib import Path
 base=Path(__file__).resolve().parents[1]
 spec=importlib.util.spec_from_file_location('importer',base/'scripts/import-reviews.py');module=importlib.util.module_from_spec(spec);spec.loader.exec_module(module)
 class ImportTests(unittest.TestCase):
+ def test_current_summary_keeps_quiz_and_mastery_visible_without_changing_history(self):
+  with tempfile.TemporaryDirectory() as td:
+   root=Path(td);(root/'网站').mkdir()
+   pref=root/'网站/网站复习偏好.json';op={'wordId':'V0011','saved':True,'changedAt':'2026-11-05T05:28:41.766Z'};pref.write_text(json.dumps({'masteredOps':[op]}))
+   text='### un achat · V0011\n\n- 复习：第0次（可核实）；阅读0轮；回忆0轮。上次复习 未记录。\n'
+   e={'id':'quiz','wordId':'V0011','at':'2026-11-05T05:28:40.562Z','type':'contextual-meaning-choice','correct':True}
+   result=module.refresh_summary(root,text,[e]);self.assertIn('2026-11-05 13:28:40',result);self.assertIn('网站复习：1次真实作答',result);self.assertIn('已学会：是',result);self.assertIn('历史阅读／对话复习（不含网站选择题）：第0次',result)
+   self.assertEqual(module.refresh_summary(root,result,[e]),result)
+   pref.write_text(json.dumps({'masteredOps':[{**op,'saved':False}]}));changed=module.refresh_summary(root,result,[e]);self.assertNotIn('已学会：是',changed);self.assertIn('已学会：未标记',changed);self.assertIn('网站复习：1次真实作答',changed)
+ def test_empty_import_refreshes_complete_mastery_snapshot_including_removal(self):
+  with tempfile.TemporaryDirectory() as td:
+   root=Path(td);vp=root/'单词库.md';vp.write_text('### achat · V0011\n- 复习：第0次。\n');(root/'学习记录.md').write_text('# 学习\n')
+   op={'wordId':'V0011','saved':True,'changedAt':'2026-11-05T05:28:41Z'}
+   self.assertEqual(module.run(root,{'version':1,'events':[],'masteredOps':[op]},[])['added'],0);self.assertIn('已学会：是',vp.read_text())
+   module.run(root,{'version':1,'events':[],'masteredOps':[{**op,'saved':False}]},[]);self.assertNotIn('已学会：是',vp.read_text());self.assertIn('已学会：未标记',vp.read_text());self.assertFalse((root/'网站/网站作答导入索引.json').exists())
  def test_reference_is_promoted_only_after_valid_actual_feedback(self):
   with tempfile.TemporaryDirectory() as td:
    root=Path(td);vp=root/'单词库.md';vp.write_text('### ancien · V0001\n- 原有记录。\n');(root/'学习记录.md').write_text('# 学习\n\n| 编号 | 日期 |\n|---|---|\n| H001 | 未知 |\n\n历史。\n')

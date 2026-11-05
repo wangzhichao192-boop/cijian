@@ -23,6 +23,40 @@ def replace_block(text,start,end,body):
 def write_atomic(path,text):
     temp=path.with_name(path.name+'.pending');temp.write_text(text);os.replace(temp,path)
 
+def refresh_summary(workspace,vocabulary,events):
+    """Derived local display only: never invent events, scores or mastery."""
+    pref=workspace/'网站/网站复习偏好.json'
+    preferences=json.loads(pref.read_text()) if pref.exists() else {}
+    ops={o['wordId']:o for o in preferences.get('masteredOps',[])}
+    blocks=re.split(r'(?=^### .+ · V\d+)',vocabulary,flags=re.M)
+    for i,block in enumerate(blocks):
+        match=re.match(r'### .+ · (V\d+)',block)
+        if not match:continue
+        wid=match[1]; actual=sorted([e for e in events if e['wordId']==wid and e.get('type')!='reading-plan'],key=lambda e:(e['at'],e['id']))
+        lines=[]
+        if actual:
+            e=actual[-1];when=iso(e['at']).astimezone(ZoneInfo('Asia/Shanghai')).strftime('%Y-%m-%d %H:%M:%S')
+            kind=e.get('type','contextual-meaning-choice')
+            if kind=='self-reported-forgot':label='本人报告没记住（不计题目作答）'
+            elif kind=='reading-review':label='阅读理解：'+{'understood':'好（按约定）','forgot':'没记住','assisted':'需要帮助'}[e['outcome']]
+            else:label=('词义选择' if kind=='word-meaning-choice' else '例句选择')+'；'+('查词后，' if e.get('lookupUsed') else '')+('识别正确' if e['correct'] else '需巩固')
+            lines.append('- 最近网站记录：'+when+'；'+label+'。')
+            quizzes=[e for e in actual if e.get('type') not in ['reading-review','self-reported-forgot']]
+            if quizzes:lines.append('- 网站复习：'+str(len(quizzes))+'次真实作答；'+str(sum(e['correct'] for e in quizzes))+'次识别正确。属于选择题识别，不计自由回忆／主动使用；与下方历史阅读统计分列。')
+        if preferences:
+            op=ops.get(wid)
+            lines.append('- 已学会：'+('是（本人标记；停止主动安排）' if op and op['saved'] else '未标记（仍可安排复习）')+'。'+('标记更新 '+iso(op['changedAt']).astimezone(ZoneInfo('Asia/Shanghai')).strftime('%Y-%m-%d %H:%M:%S')+'。' if op else '')+'这是安排偏好，不是测试成绩。')
+        if not lines:continue
+        start='<!-- cijian-current:start -->';end='<!-- cijian-current:end -->'
+        if start in block:
+            a=block.index(start);b=block.index(end,a)+len(end);block=block[:a]+block[b:]
+        heading,rest=block.split('\n',1)
+        block=heading+'\n\n'+start+'\n'+'\n'.join(lines)+'\n'+end+'\n'+rest.lstrip('\n')
+        # Qualify the old counter without rewriting any recorded value/date.
+        block=re.sub(r'^- 复习：', '- 历史阅读／对话复习（不含网站选择题）：',block,flags=re.M)
+        blocks[i]=block
+    return ''.join(blocks)
+
 def run(workspace,payload,cards):
     vp=workspace/'单词库.md'; lp=workspace/'学习记录.md'; ledger=workspace/'网站/网站作答导入索引.json'
     vocabulary=vp.read_text(); learning=lp.read_text(); ids=set(re.findall(r'^### .+ · (V\d+)',vocabulary,re.M))
@@ -73,7 +107,18 @@ def run(workspace,payload,cards):
             e.update(lookupUsed=raw.get('lookupUsed',False),at=when.isoformat(),revision=c.get('revision',1),answer=c['answer'],example=c['example'],type=kind)
         if e['id'] in known and known[e['id']]!=e:raise ValueError('同一作答编号的内容冲突')
         if e['id'] not in known:known[e['id']]=e;added.append(e['id'])
-    if not added:return {'added':0,'eventIds':[e['id'] for e in incoming]}
+    if 'masteredOps' in payload:
+        operations=payload['masteredOps']
+        if not isinstance(operations,list):raise ValueError('无效已学会快照')
+        for op in operations:
+            if op.get('wordId') not in ids|set(refs) or not isinstance(op.get('saved'),bool):raise ValueError('无效已学会标记')
+            iso(op['changedAt'])
+        pref=workspace/'网站/网站复习偏好.json';pref.parent.mkdir(exist_ok=True)
+        write_atomic(pref,json.dumps({'readAt':datetime.now(ZoneInfo('Asia/Shanghai')).isoformat(),'masteredOps':operations,'masteredWordIds':[o['wordId'] for o in operations if o['saved']]},ensure_ascii=False,indent=2)+'\n')
+    if not added:
+        updated=refresh_summary(workspace,vocabulary,list(known.values()))
+        if updated!=vocabulary:write_atomic(vp,updated)
+        return {'added':0,'eventIds':[e['id'] for e in incoming]}
     for wid in sorted(promoted):
         entry=refs[wid]
         last=max((e for e in known.values() if e['wordId']==wid and e.get('type')!='reading-plan'),key=lambda e:e['at'])
@@ -140,7 +185,7 @@ def run(workspace,payload,cards):
             mapped[e['id']]=e
         source['events']=list(mapped.values())
     # Event first, vocabulary second; source and ledger last. Retrying is idempotent.
-    write_atomic(lp,learning);write_atomic(vp,vocabulary)
+    write_atomic(lp,learning);write_atomic(vp,refresh_summary(workspace,vocabulary,events))
     if readings:write_atomic(source_path,json.dumps(source,ensure_ascii=False,indent=2)+'\n')
     ledger.parent.mkdir(exist_ok=True);write_atomic(ledger,json.dumps({'version':1,'events':events},ensure_ascii=False,indent=2)+'\n')
     return {'added':len(added),'eventIds':[e['id'] for e in incoming],'next':'acknowledge_reviews，然后重新生成网站词库、检查并发布；发布失败登记待同步'}
