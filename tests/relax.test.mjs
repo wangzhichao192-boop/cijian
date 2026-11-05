@@ -1,14 +1,34 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import {RELEASE_DATE,shopEpisodes,catEpisodes} from '../public/relax-content.js';
-import {dailyContent,todayKey,choosePaper,mergeRelaxOps,validateRelaxOps,storyState} from '../public/relax-state.js';
+import {dailyContent,todayKey,choosePaper,chooseEpisode,catPath,mergeRelaxOps,validateRelaxOps,storyState} from '../public/relax-state.js';
 const op=(key,value,at='2026-10-01T00:00:00.000Z',id='a')=>({key,value,changedAt:at,operationId:id});
-test('Beijing daily topics stay stable, change at midnight, and stop claiming new content after the pack ends',()=>{
+test('unused stories wait through calendar gaps, while actual unfinished visits resume',()=>{
  assert.equal(todayKey(new Date('2026-10-21T16:00:00Z')),RELEASE_DATE);
  assert.equal(dailyContent('2026-10-22').cat.id,'cat-01');
- assert.equal(dailyContent('2026-10-23').cat.id,'cat-02');
- assert.equal(dailyContent('2026-11-21').catExhausted,true);
- assert.equal(dailyContent('2026-10-29').shopReplay,true);
+ assert.equal(dailyContent('2027-01-23').cat.id,'cat-01');
+ assert.equal(dailyContent('2027-01-23').shop.id,'rain');
+ const ops=[op('cat:cat-04','a'),op('shop:drink',{path:['tea']})];
+ assert.equal(dailyContent('2027-01-23',ops).cat.id,'cat-04');
+ assert.equal(dailyContent('2027-01-23',ops).shop.id,'drink');
+ assert.deepEqual(catPath(catEpisodes[3],ops),['a']);
+ assert.equal(chooseEpisode('cat',ops,'cat-04').id,'cat-01');
+});
+test('completed visits stay stable today, untouched stock wins tomorrow, and exhaustion reuses old stock',()=>{
+ const ops=[op('catpath:cat-01',{path:['a','b','a']}),op('current:cat',{id:'cat-01',date:'2026-11-05'})];
+ assert.equal(dailyContent('2026-11-05',ops).cat.id,'cat-01');
+ assert.equal(dailyContent('2026-11-06',ops).cat.id,'cat-02');
+ const all=catEpisodes.flatMap((e,i)=>[op('catpath:'+e.id,{path:['a','b','a']}),op('seen:cat:'+e.id,`2026-10-${String(i+1).padStart(2,'0')}T00:00:00.000Z`)]);
+ assert.equal(dailyContent('2026-12-31',all).catExhausted,true);
+ assert.equal(chooseEpisode('cat',all,'cat-01').id,'cat-02');
+});
+test('new conversation progress syncs with old replies and rejects invalid paths',()=>{
+ const ops=[op('cat:cat-01','b'),op('catpath:cat-01',{path:['b','a']}),op('done:shop:rain','2026-10-01T00:00:00.000Z'),op('current:cat',{id:'cat-01',date:'2026-11-05'})];
+ assert.deepEqual(validateRelaxOps(JSON.parse(JSON.stringify(ops))),ops);
+ assert.deepEqual(catPath(catEpisodes[0],ops),['b','a']);
+ assert.deepEqual(catPath(catEpisodes[0],[...ops,op('catpath:cat-01',{path:[]})]),[]);
+ assert.throws(()=>validateRelaxOps([op('catpath:cat-01',{path:['a','b','a','b']})]));
+ assert.throws(()=>validateRelaxOps([op('seen:cat:missing','2026-10-01')]));
 });
 test('all seven stories have two valid branches with visible state changes at both steps',()=>{
  assert.equal(shopEpisodes.length,7);assert.equal(catEpisodes.length,30);
@@ -49,4 +69,14 @@ test('every new leisure sentence is recorded or explicitly tracked as pending wi
  const {relaxLines}=await import('../public/relax.js');const recordings=JSON.parse(fs.readFileSync(new URL('../public/audio-index.json',import.meta.url))).recordings;const pending=JSON.parse(fs.readFileSync(new URL('../public/relax-audio-pending.json',import.meta.url))).texts;
  for(const line of relaxLines())assert.ok(recordings[line.fr]||pending.includes(line.fr),line.fr);
  for(const text of pending)assert.ok(!recordings[text]);
+});
+
+import {catContext,catAdventure,catDialogueLines} from '../public/relax-dialogue.js';
+test('Moka uses actual Shanghai time and every old topic can continue through two more branching turns',()=>{
+ assert.equal(catContext(new Date('2026-11-05T00:00:00Z')).key,'morning');
+ assert.equal(catContext(new Date('2026-11-05T11:00:00Z')).key,'evening');
+ assert.equal(catContext(new Date('2026-11-04T18:00:00Z')).key,'night');
+ assert.equal(catContext(new Date('2026-11-07T05:00:00Z')).key,'weekend');
+ for(const cat of catEpisodes){const a=catAdventure(cat);assert.ok(a.intro.fr&&a.question.zh);assert.equal(a.replies.length,2);assert.equal(a.endings.length,2);}
+ for(const line of catDialogueLines()){assert.ok(line.fr.length>40&&line.zh.length>10);}
 });

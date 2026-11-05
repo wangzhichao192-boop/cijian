@@ -1,10 +1,10 @@
 import {migrateQuestionOrders,roundCounter,resumeReviewRound} from './quiz-round.js?v=20261105-stock-once-1';
-import {loadRecordings,playRecording,stopAudio,recordingFor as recordingForText} from './audio.js?v=20261025-paragraph-2';
+import {loadRecordings,playRecording,stopAudio,recordingFor as recordingForText} from './audio.js?v=20261105-books-roger-2';
 import {STORAGE_KEY,normalize,dayKey,escapeHtml as esc,shuffle,emptyState,mistakeIds,firstToday,makeRound,validateBackup,mergeBackup,mergeFavoriteOps,validateFavoriteOps,masteredIds,reviewQueue,reviewSchedule,choiceType,isForgotten,forgottenWordIds,isQuiz,isReading,isPlan,reviewEvents,readingAssignments,dailyReviewPlan,senseKey} from './core.js?v=20261105-stock-once-1';
 import {installInlineLookup} from './inline-lookup.js';
-import {initRelax} from './relax.js?v=20261025-paragraph-2';
+import {initRelax} from './relax.js?v=20261105-books-roger-2';
 import {showSyncStatus} from './ui.js?v=20261023-visual';
-import {createReading} from './reading.js?v=20261105-books-1';
+import {createReading} from './reading.js?v=20261105-books-roger-2';
 import {connectSync} from './sync.js?v=20261105-stock-once-1';
 let sync,reading,cardHistory=[];
 const $=s=>document.querySelector(s);

@@ -1,6 +1,6 @@
 import {escapeHtml as esc} from './core.js?v=20261105-stock-once-1';
 import {bare,tokens} from './context.js';
-import {recordingFor,pauseForHelp,leaveHelp,stopAudio} from './audio.js?v=20261025-paragraph-2';
+import {recordingFor,pauseForHelp,leaveHelp,stopAudio} from './audio.js?v=20261105-books-roger-2';
 import {renderEncounters} from './encounters.js?v=20261105-stock-once-1';
 export function createWordHelp({data,bundle,engine,text,getState,onLookup,starButton,masteryButton,audioButton,announce,onForgotten}){
  const dialog=document.querySelector('#word-dialog'),host=document.querySelector('#word-detail');let stack=[],pageY=0,opener=null,restoreOnClose=true,openingHash='';

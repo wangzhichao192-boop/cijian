@@ -7,20 +7,27 @@ let playIntent=0;
 export function stopAudio(){playIntent++;stopInline();resumeAfterHelp=false;reader?.pause();document.querySelectorAll('[data-reader-audio]').forEach(a=>a.pause());}
 export function pauseForHelp(){if(helpOpen)return;helpOpen=true;resumeAfterHelp=!!reader&&!reader.paused;playIntent++;reader?.pause();player?.closePanel();}
 export function leaveHelp(){if(!helpOpen)return;helpOpen=false;if(resumeAfterHelp){resumeAfterHelp=false;player?.play({automatic:true});}}
-export async function playRecording(text,onError){
+export async function playRecording(text,onError,onEnded){
  const record=recordingFor(text);if(!record)return false;
  const resume=!!reader&&!reader.paused;playIntent++;reader?.pause();stopInline();const ticket=sequence;
  const audio=new Audio(record.src);audio.id='inline-recording';audio.hidden=true;audio.setAttribute('aria-hidden','true');document.body.append(audio);active=audio;audio.preservesPitch=true;
- const finish=()=>{if(sequence!==ticket)return;audio.pause();clearTimeout(stopTimer);cancelAnimationFrame(frame);if(resume&&!helpOpen)player?.play({automatic:true});};
+ let finished=false;
+ const finish=(success=false)=>{if(sequence!==ticket||finished)return;finished=true;audio.pause();clearTimeout(stopTimer);cancelAnimationFrame(frame);if(success&&onEnded)onEnded();else if(resume&&!helpOpen)player?.play({automatic:true});};
  try{
   if(record.start)audio.addEventListener('loadedmetadata',()=>{if(sequence===ticket)audio.currentTime=record.start;},{once:true});
-  audio.addEventListener('ended',finish,{once:true});
+  audio.addEventListener('ended',()=>finish(true),{once:true});
   audio.addEventListener('error',()=>{if(sequence===ticket){finish();onError?.();}},{once:true});
   await audio.play();if(sequence!==ticket){audio.pause();return true;}
-  if(record.end){const check=()=>{if(sequence!==ticket)return;if(audio.currentTime>=record.end){finish();return;}frame=requestAnimationFrame(check);};
-   const arm=()=>{clearTimeout(stopTimer);stopTimer=setTimeout(()=>{if(sequence===ticket&&audio.currentTime>=record.end-.02)finish();},Math.max(10,(record.end-audio.currentTime)*1000));};
+  if(record.end){const check=()=>{if(sequence!==ticket)return;if(audio.currentTime>=record.end){finish(true);return;}frame=requestAnimationFrame(check);};
+   const arm=()=>{clearTimeout(stopTimer);stopTimer=setTimeout(()=>{if(sequence===ticket&&audio.currentTime>=record.end-.02)finish(true);},Math.max(10,(record.end-audio.currentTime)*1000));};
    audio.addEventListener('timeupdate',arm);audio.addEventListener('playing',arm);arm();check();}
  }catch{if(sequence===ticket){finish();onError?.();}}return true;
+}
+export function playRecordings(texts,onError){
+ const lines=texts.filter(Boolean);if(!lines.length)return;
+ if(lines.some(text=>!recordingFor(text))){onError?.();return;}
+ const next=index=>playRecording(lines[index],onError,index+1<lines.length?()=>next(index+1):undefined);
+ return next(0);
 }
 const clock=t=>Number.isFinite(t)?`${Math.floor(t/60)}:${String(Math.floor(t%60)).padStart(2,'0')}`:'0:00';
 export function paragraphStart(article,index){
