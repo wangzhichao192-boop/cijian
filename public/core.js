@@ -1,3 +1,4 @@
+import {REVIEW_CLEANUP} from './review-cleanup.js';
 // Sentence and standalone meaning choices remain recognition, not free recall.
 export const choiceType = card => card.kind==='word'?'word-meaning-choice':'contextual-meaning-choice';
 export const isReading = event => event.type==='reading-review';
@@ -93,7 +94,10 @@ export function dailyReviewPlan(cards,{words=[],events=[],masteredOps=[],today=d
   return extra?{...row,baseDue:row.due,due:addDays(row.due,extra),loadAdjusted:true,reason:row.reason+' · 积压期间放宽间隔'}:row;
  };
  const openingPool=opening.map(adjust);
- const openingDue=enabled?orderReviewsByEase(dueReviewQueue(openingPool,today),words):dueReviewQueue(openingPool,today);
+ const cleanup=cleanupBatchSenses(cards,{words,events,masteredOps,today});
+ const originalDue=dueReviewQueue(openingPool,today);
+ const cleanupRows=orderReviewsByEase(originalDue.filter(r=>cleanup.has(senseKey(r.card))),words);
+ const openingDue=[...cleanupRows,...originalDue.filter(r=>!cleanup.has(senseKey(r.card)))];
  const cohort=openingDue.slice(0,DAILY_REVIEW_LIMIT);
  if(enabled&&cohort.length<ADAPTIVE_REVIEW.fillTarget){
   const upcoming=openingPool.filter(r=>!r.loadAdjusted&&r.due>today&&r.due<=addDays(today,ADAPTIVE_REVIEW.advanceDays)&&successful(r)).sort((a,b)=>a.due.localeCompare(b.due)||a.card.id.localeCompare(b.card.id));
@@ -110,11 +114,24 @@ export function dailyReviewPlan(cards,{words=[],events=[],masteredOps=[],today=d
  }).slice(0,remainingLimit);
  const active=new Set(items.map(r=>senseKey(r.card))),overflow=candidates.filter(r=>!active.has(senseKey(r.card)));
  return {limit:DAILY_REVIEW_LIMIT,completedCount:done.size,remainingLimit,items,overflow,
+  cleanup:{remainingAtDayStart:cleanup.size,startedAt:REVIEW_CLEANUP.startedAt},
   adaptive:{enabled,factor,backlog,postponedCount:opening.filter(r=>r.due&&r.due<=today&&adjust(r).due>today).length,advancedCount:cohort.filter(r=>r.advanced).length,fillTarget:ADAPTIVE_REVIEW.fillTarget,advanceDays:ADAPTIVE_REVIEW.advanceDays}};
 }
 export function reviewQueue(cards,{topic='all',includeAssigned=false,...options}={}){
  const assigned=readingAssignments(options.events||[],options.today||dayKey());
  return dailyReviewPlan(cards,options).items.filter(r=>(topic==='all'||r.card.group===topic)&&(includeAssigned||!assigned.has(senseKey(r.card))));
+}
+// Snapshot membership is reconstructed from immutable evidence at a fixed instant.
+// No new meanings or later arrivals join; a real attempt (even wrong/assisted)
+// ends that sense's one-time priority. Midnight reconstruction prevents refills.
+export function cleanupBatchSenses(cards,{words=[],events=[],masteredOps=[],today=dayKey(),batch=REVIEW_CLEANUP}={}){
+ const startDay=dayKey(new Date(batch.startedAt));
+ if(today<startDay)return new Set();
+ const enrolled=new Set(batch.senseIds),initial=reviewPool(cards,{words,events:events.filter(e=>e.at<batch.startedAt),masteredOps:masteredOps.filter(o=>!o.changedAt||o.changedAt<batch.startedAt),today:startDay});
+ const aliases=new Map(cards.map(c=>[c.id,senseKey(c)]));
+ const processed=new Set(events.filter(e=>e.at>=batch.startedAt&&dayKey(new Date(e.at))<today&&!isPlan(e)&&e.type!=='self-reported-forgot').map(e=>e.senseId||aliases.get(e.cardId)||e.cardId));
+ const learned=masteredIds({masteredOps});
+ return new Set(initial.filter(r=>enrolled.has(senseKey(r.card))&&(!r.due||r.due<=startDay)&&!processed.has(senseKey(r.card))&&!learned.has(r.card.wordId)).map(r=>senseKey(r.card)));
 }
 // A practical ease estimate, not a tested CEFR level or a mastery judgement.
 const basicCleanupWords=new Set(normalize("bonjour|bonsoir|salut|merci|oui|non|au revoir|pardon|s'il vous plaît|un|deux|trois|quatre|cinq|six|sept|huit|neuf|dix|onze|douze|treize|quatorze|quinze|seize|vingt|trente|zéro|lundi|mardi|mercredi|jeudi|vendredi|samedi|dimanche|janvier|février|mars|avril|mai|juin|juillet|août|septembre|octobre|novembre|décembre|père|mère|frère|sœur|famille|ami|amie|enfant|fils|fille|homme|femme|maison|chambre|table|chaise|livre|stylo|école|université|étudiant|professeur|français|anglais|chinois|chat|chien|eau|pain|lait|café|thé|riz|pomme|orange|banane|repas|matin|midi|soir|nuit|jour|semaine|mois|année|an|heure|minute|aujourd'hui|demain|hier|maintenant|ici|là|avec|sans|dans|sur|sous|et|mais|ou|je|tu|il|elle|nous|vous|ils|elles|moi|toi|mon|ma|mes|ton|ta|tes|son|sa|ses|grand|petit|bon|mauvais|beau|joli|chaud|froid|rouge|bleu|blanc|noir|vert|jaune|être|avoir|aller|venir|manger|boire|dormir|habiter|aimer|parler|écouter|regarder|lire|écrire|travailler|étudier|marcher|jouer|acheter|voiture|vélo|bus|train|rue|ville|pays|photo|cinéma|musique|football|sport|vacances|heureux|content|triste|fatigué").split('|'));

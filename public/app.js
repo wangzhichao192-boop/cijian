@@ -1,11 +1,11 @@
-import {migrateQuestionOrders,roundCounter,resumeReviewRound} from './quiz-round.js?v=20261105-daily-order-1';
+import {migrateQuestionOrders,roundCounter,resumeReviewRound} from './quiz-round.js?v=20261105-stock-once-1';
 import {loadRecordings,playRecording,stopAudio,recordingFor as recordingForText} from './audio.js?v=20261025-paragraph-2';
-import {STORAGE_KEY,normalize,dayKey,escapeHtml as esc,shuffle,emptyState,mistakeIds,firstToday,makeRound,validateBackup,mergeBackup,mergeFavoriteOps,validateFavoriteOps,masteredIds,reviewQueue,reviewSchedule,choiceType,isForgotten,forgottenWordIds,isQuiz,isReading,isPlan,reviewEvents,readingAssignments,dailyReviewPlan,senseKey} from './core.js?v=20261105-daily-order-1';
+import {STORAGE_KEY,normalize,dayKey,escapeHtml as esc,shuffle,emptyState,mistakeIds,firstToday,makeRound,validateBackup,mergeBackup,mergeFavoriteOps,validateFavoriteOps,masteredIds,reviewQueue,reviewSchedule,choiceType,isForgotten,forgottenWordIds,isQuiz,isReading,isPlan,reviewEvents,readingAssignments,dailyReviewPlan,senseKey} from './core.js?v=20261105-stock-once-1';
 import {installInlineLookup} from './inline-lookup.js';
 import {initRelax} from './relax.js?v=20261025-paragraph-2';
 import {showSyncStatus} from './ui.js?v=20261023-visual';
-import {createReading} from './reading.js?v=20261105-daily-order-1';
-import {connectSync} from './sync.js?v=20261105-daily-order-1';
+import {createReading} from './reading.js?v=20261105-stock-once-1';
+import {connectSync} from './sync.js?v=20261105-stock-once-1';
 let sync,reading,cardHistory=[];
 const $=s=>document.querySelector(s);
 const qaMode=['127.0.0.1','localhost'].includes(location.hostname)&&new URLSearchParams(location.search).has('qa');
@@ -44,11 +44,11 @@ function reconcileRound(){
   const boundary=r.index+(r.answers[r.index]?1:0),prefix=r.ids.slice(0,boundary),prior=new Set(prefix.map(id=>senseKey(cardMap.get(id))));
   const available=makeRound(data.cards,{mode:'daily',topic:r.topic,words:data.words,events:allEvents(),masteredOps:state.masteredOps}).filter(id=>!prior.has(senseKey(cardMap.get(id))));
   const pending=available,orders=new Map(r.ids.map((id,i)=>[id,r.orders[i]])),current=r.ids[r.index];
-  r.ids=[...prefix,...pending];r.orders=r.ids.map(id=>orders.get(id)||shuffle([cardMap.get(id).answer,...cardMap.get(id).distractors]));r.answers=[...r.answers.slice(0,boundary),...pending.map(()=>undefined)];r.scheduleVersion=6;r.bankSize=data.cards.length;
+  r.ids=[...prefix,...pending];r.orders=r.ids.map(id=>orders.get(id)||shuffle([cardMap.get(id).answer,...cardMap.get(id).distractors]));r.answers=[...r.answers.slice(0,boundary),...pending.map(()=>undefined)];r.scheduleVersion=7;r.bankSize=data.cards.length;
   if(r.ids[r.index]!==current){r.revealed=false;r.lookupUsed=false;}return;
  }
 
- if(['daily','free'].includes(r.mode)&&(r.bankSize!==data.cards.length||r.scheduleVersion!==6||r.date!==dayKey())){
+ if(['daily','free'].includes(r.mode)&&(r.bankSize!==data.cards.length||r.scheduleVersion!==7||r.date!==dayKey())){
   // Extend the unattempted part when the bank grows; immutable attempts and the
   // current card keep their positions, session IDs and original choice order.
   const boundary=r.index+(r.answers[r.index]?1:0),prefix=r.ids.slice(0,boundary);
@@ -56,7 +56,7 @@ function reconcileRound(){
   let pending=makeRound(data.cards,{mode:r.mode,topic:r.topic,words:data.words,events:allEvents(),masteredOps:state.masteredOps}).filter(id=>!priorWords.has(senseKey(cardMap.get(id))));
   const current=r.ids[r.index];if(!r.answers[r.index]&&pending.includes(current))pending=[current,...pending.filter(id=>id!==current)];
   const oldOrders=new Map(r.ids.map((id,i)=>[id,r.orders[i]]));
-  r.ids=[...prefix,...pending];r.orders=r.ids.map(id=>oldOrders.get(id)||shuffle([cardMap.get(id).answer,...cardMap.get(id).distractors]));r.answers=[...r.answers.slice(0,boundary),...pending.map(()=>undefined)];r.bankSize=data.cards.length;r.scheduleVersion=6;r.date=dayKey();
+  r.ids=[...prefix,...pending];r.orders=r.ids.map(id=>oldOrders.get(id)||shuffle([cardMap.get(id).answer,...cardMap.get(id).distractors]));r.answers=[...r.answers.slice(0,boundary),...pending.map(()=>undefined)];r.bankSize=data.cards.length;r.scheduleVersion=7;r.date=dayKey();
  }
  const available=r.mode==='daily'?new Set(reviewQueue(data.cards,{words:data.words,events:allEvents(),masteredOps:state.masteredOps,topic:r.topic}).map(x=>x.card.id)):null;
  const currentId=r.ids[r.index],kept=[];r.ids.forEach((id,i)=>{if(i<r.index||r.answers[i]||(!learned(cardMap.get(id).wordId)&&(!available||available.has(id))))kept.push(i);});
@@ -142,7 +142,7 @@ function setView(next){
 function startRound(mode='daily',ids=null){
   const topic=$('#topic').value;
   const queue=makeRound(data.cards,{mode,topic:ids?'all':topic,favorites:state.favorites,events:allEvents(),ids,words:data.words,masteredOps:state.masteredOps});
-  state.active={scheduleVersion:6,bankSize:data.cards.length,date:dayKey(),sessionId:uid(),ids:queue,index:0,answers:[],mode,topic,orders:queue.map(id=>shuffle([cardMap.get(id).answer,...cardMap.get(id).distractors])),revealed:false};
+  state.active={scheduleVersion:7,bankSize:data.cards.length,date:dayKey(),sessionId:uid(),ids:queue,index:0,answers:[],mode,topic,orders:queue.map(id=>shuffle([cardMap.get(id).answer,...cardMap.get(id).distractors])),revealed:false};
   persist();setView('review');renderStats();
 }
 function highlight(card){return reading?reading.text(card.example,false,{target:card.target}):esc(card.example);}
@@ -154,7 +154,7 @@ function renderCard(){
   document.querySelectorAll('[data-mode]').forEach(b=>b.classList.toggle('selected',b.dataset.mode===round.mode));
   $('#favorite-mode').style.color=round.mode==='favorites'?'var(--green)':'';
   $('#toggle-delayed').setAttribute('aria-pressed',state.delayed);$('#toggle-delayed').textContent=state.delayed?'已开启「先想再选」':'开启「先想再选」';
-  $('#queue-intro').textContent=round.mode==='free'?'随心练 · 不设每日上限，想停就停；优先今日队列未完成项，再自选加练。':'每日复习已按简单词优先排序，阅读与选择题共用最多100个义项。';
+  $('#queue-intro').textContent=round.mode==='free'?'随心练 · 不设每日上限，想停就停；优先今日队列未完成项，再自选加练。':'本轮存货暂按简单词优先，清过一次后恢复原顺序；每日最多100个义项。';
   if(!round.ids.length){const daily=round.mode==='daily',free=round.mode==='free',text=daily?'这会儿，没有待复习的题。':free?'这里暂时没有可练习的词。':round.mode==='mistakes'?'这里没有需要重练的词。':'这里没有可练习的收藏词。';$('#quiz-card').innerHTML=`<div class="empty"><p class="eyebrow">ON PREND SON TEMPS</p><h2>${text}</h2><p>${daily?'可以继续任意复习，或去读一个故事。':free?'可以换个主题，或到词库选一个词。':'已学会的词已排除。你也可以从词条里手动选择一个用法练习。'}</p><div class="button-row">${daily?'<button class="primary" data-mode="free">继续任意复习 →</button>':''}<button class="${daily?'secondary':'primary'}" data-go="reading">去读一个故事 →</button><button class="secondary" data-action="all">查看全部主题</button></div></div>`;return;}
   if(round.index>=round.ids.length){const answers=round.answers.filter(Boolean),correct=answers.filter(e=>e.correct).length;$('#quiz-card').innerHTML=`<div class="round-end"><p class="eyebrow">BIEN JOUÉ !</p><h2>这次练了 ${answers.length} 个词。</h2><div class="round-score">${correct}<small> / ${answers.length}</small></div><p>${correct===answers.length?'这次很顺利。想再练一会儿，也可以继续。':'还不熟的词会在明天优先安排；也可以现在主动再练。'}</p><div class="button-row"><button class="primary" data-mode="free">${round.mode==='free'?'再来一轮任意复习':'继续任意复习'} →</button><button class="secondary" data-go="reading">去阅读 →</button><button class="secondary" data-mode="daily">查看今日待复习</button>${correct<answers.length?'<button class="secondary" data-action="retry">重练这次错词</button>':''}</div><p class="fine">${memoryOnly?'请到足迹导出当前进度。':'作答已保存。'}</p></div>`;return;}
 
@@ -199,7 +199,7 @@ function restoreActive(value){
   // Retire the accidental separate mode; actual answers and session IDs stay intact.
   if(value?.mode==='easy')value={...value,mode:'daily'};
   if(!resumeReviewRound(value,dayKey()))return null;
-  if(!value||!Array.isArray(value.ids)||!value.ids.length||value.ids.length>data.cards.length||new Set(value.ids).size!==value.ids.length||value.ids.some(id=>!cardMap.has(id))||!Number.isInteger(value.index)||value.index<0||value.index>value.ids.length||typeof value.sessionId!=='string'||!Array.isArray(value.orders)||value.orders.length!==value.ids.length||!['daily','mistakes','favorites','single','retry','free'].includes(value.mode)||![2,3,4,5,6].includes(value.scheduleVersion)||(value.mode==='daily'&&value.date!==dayKey()))return null;
+  if(!value||!Array.isArray(value.ids)||!value.ids.length||value.ids.length>data.cards.length||new Set(value.ids).size!==value.ids.length||value.ids.some(id=>!cardMap.has(id))||!Number.isInteger(value.index)||value.index<0||value.index>value.ids.length||typeof value.sessionId!=='string'||!Array.isArray(value.orders)||value.orders.length!==value.ids.length||!['daily','mistakes','favorites','single','retry','free'].includes(value.mode)||![2,3,4,5,6,7].includes(value.scheduleVersion)||(value.mode==='daily'&&value.date!==dayKey()))return null;
   const answers=value.ids.map((id,i)=>state.events.find(e=>e.id===value.sessionId+':'+i&&e.cardId===id));
   if(answers.slice(0,value.index).some(e=>!e))return null;
   const orders=migrateQuestionOrders(value.ids,value.orders,answers,data.cards,cardHistory);if(!orders)return null;

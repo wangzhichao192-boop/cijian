@@ -1,6 +1,6 @@
 import {createReaderPlayer,paragraphStart} from './audio.js?v=20261025-paragraph-2';
 import {translateIcon} from './ui.js?v=20261023-visual';
-import {escapeHtml as esc,normalize,isReading,isPlan,readingAssignments,dailyReviewPlan,senseKey,dayKey} from './core.js?v=20261105-daily-order-1';
+import {escapeHtml as esc,normalize,isReading,isPlan,readingAssignments,dailyReviewPlan,senseKey,dayKey} from './core.js?v=20261105-stock-once-1';
 import {makeContextEngine,tokens,sentences,bare,targetStart} from './context.js';
 import {createWordHelp} from './word-help.js?v=20261028-usage-1';
 export function createReading({data,setView,getState,announce,onLookup,starButton,masteryButton,audioButton,onForgotten,onComplete,onPlan,allEvents=()=>getState().events,canRecord=()=>true}){

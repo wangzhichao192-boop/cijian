@@ -57,7 +57,7 @@ export async function sharedReviewQueue(user:string,cursor=0){
  const {events,preferences}=await reviewState(user),assigned=readingAssignments(events);
  const plan=dailyReviewPlan(data.cards,{words:data.words,events,...preferences});
  const rows=plan.items.map(r=>({wordId:r.card.wordId,senseId:senseKey(r.card),meaning:r.card.answer,due:r.due,baseDue:r.baseDue||r.due,advanced:!!r.advanced,loadAdjusted:!!r.loadAdjusted,interval:r.interval,successes:r.successes,reason:r.reason,assignedArticle:assigned.get(senseKey(r.card))?.articleId||null}));
- return {scheduleVersion:6,...preferences,items:rows.slice(cursor,cursor+200),cursor:Math.min(cursor+200,rows.length),hasMore:cursor+200<rows.length,total:rows.length,dailyLimit:plan.limit,adaptive:plan.adaptive,completedToday:plan.completedCount,waitingCount:plan.overflow.length,rule:'每日按简单词优先选取并排序；阅读与选择题共用最多100个不同义项，已完成占额度、不从候补自动补位；阅读只从items选，其余选择题。waitingCount为排队项，今天不用做。防积压：待处理池超过200/500项时成功词间隔放宽1.5/2倍，最多60天；困难词不延后。少于50项时提前未来3天内成功词，提前成功不升级。随心练先未完成队列，再自选排队到期项。生成或安排不算完成。'};
+ return {scheduleVersion:7,...preferences,items:rows.slice(cursor,cursor+200),cursor:Math.min(cursor+200,rows.length),hasMore:cursor+200<rows.length,total:rows.length,dailyLimit:plan.limit,adaptive:plan.adaptive,cleanup:plan.cleanup,completedToday:plan.completedCount,waitingCount:plan.overflow.length,rule:'仅2026-11-05这批原有存货临时按简单词优先，真实处理一次即退出临时优先；以后到期和后加入词恢复原顺序；阅读与选择题共用最多100个不同义项，已完成占额度、不从候补自动补位；阅读只从items选，其余选择题。waitingCount为排队项，今天不用做。防积压：待处理池超过200/500项时成功词间隔放宽1.5/2倍，最多60天；困难词不延后。少于50项时提前未来3天内成功词，提前成功不升级。随心练先未完成队列，再自选排队到期项。生成或安排不算完成。'};
 }
 export async function saveReadingReviews(user:string,events:any[]){
  if(!Array.isArray(events)||!events.length||events.some(e=>e.type!=='reading-review'))throw Error('仅接受实际完成阅读的逐义项证据。');

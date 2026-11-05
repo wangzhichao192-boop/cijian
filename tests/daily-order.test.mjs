@@ -1,10 +1,11 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import {dailyReviewPlan,reviewQueue,makeRound,orderReviewsByEase} from '../public/core.js';
+import {REVIEW_CLEANUP} from '../public/review-cleanup.js';
 const today='2026-11-05';
-const cards=Array.from({length:150},(_,i)=>({id:'c'+String(i).padStart(3,'0'),wordId:'w'+i,revision:1,group:'生活日常'}));
+const cards=Array.from({length:150},(_,i)=>({id:'c'+String(i).padStart(3,'0'),wordId:'w'+i,senseId:REVIEW_CLEANUP.senseIds[i],revision:1,group:'生活日常'}));
 const words=cards.map((c,i)=>({id:c.wordId,word:i===149?'bonjour':'un désaccord',sources:['Leçon 9'],review:{suggestedDate:'2026-10-01'}}));
-const event=(c,extra={})=>({id:c.id,wordId:c.wordId,cardId:c.id,revision:1,sessionId:'q',correct:true,at:today+'T02:00:00Z',...extra});
+const event=(c,extra={})=>({id:c.id,wordId:c.wordId,cardId:c.id,revision:1,sessionId:'q',correct:true,at:today+'T08:00:00Z',...extra});
 test('daily admission chooses simple waiting words first and keeps the shared hundred',()=>{
  const plan=dailyReviewPlan(cards,{words,today});
  assert.equal(plan.items.length,100);assert.equal(plan.items[0].card.id,cards[149].id);assert.equal(plan.overflow.length,50);
