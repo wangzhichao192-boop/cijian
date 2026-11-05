@@ -3,6 +3,20 @@ from pathlib import Path
 base=Path(__file__).resolve().parents[1]
 spec=importlib.util.spec_from_file_location('importer',base/'scripts/import-reviews.py');module=importlib.util.module_from_spec(spec);spec.loader.exec_module(module)
 class ImportTests(unittest.TestCase):
+ def test_reference_is_promoted_only_after_valid_actual_feedback(self):
+  with tempfile.TemporaryDirectory() as td:
+   root=Path(td);vp=root/'单词库.md';vp.write_text('### ancien · V0001\n- 原有记录。\n');(root/'学习记录.md').write_text('# 学习\n\n| 编号 | 日期 |\n|---|---|\n| H001 | 未知 |\n\n历史。\n')
+   dest=root/'网站/french-revision/scripts';dest.mkdir(parents=True)
+   refs=json.loads((base/'scripts/book-reference-source.json').read_text());(dest/'book-reference-source.json').write_text(json.dumps(refs))
+   ref=refs[0];c={'id':ref['id']+'-reference-01','wordId':ref['id'],'answer':ref['card']['answer'],'example':ref['example'],'distractors':ref['card']['distractors']}
+   before=vp.read_text();self.assertEqual(module.run(root,{'version':1,'events':[]},[c])['added'],0);self.assertEqual(vp.read_text(),before)
+   e={'id':'ref:0','sessionId':'ref','wordId':ref['id'],'senseId':c['id'],'articleId':'b01-c01','at':'2026-11-05T01:00:00Z','type':'reading-plan','action':'assign','context':'Un chat.','meaning':'猫'}
+   with self.assertRaises(ValueError):module.run(root,{'version':1,'events':[e]},[c])
+   self.assertEqual(vp.read_text(),before)
+   e={k:v for k,v in e.items() if k not in ['action','articleId']};e['type']='self-reported-forgot'
+   self.assertEqual(module.run(root,{'version':1,'events':[e]},[c])['added'],1)
+   text=vp.read_text();self.assertIn('### un chat · '+ref['id'],text);self.assertNotIn(refs[1]['id'],text);self.assertIn('下次复习：2026-11-06',text);self.assertNotIn('网站词义识别：1次',text)
+   self.assertEqual(module.run(root,{'version':1,'events':[e]},[c])['added'],0);self.assertEqual(vp.read_text(),text)
  def test_report_does_not_increment_quiz_or_reading_counts(self):
   with tempfile.TemporaryDirectory() as td:
    root=Path(td);(root/'单词库.md').write_text('### mot · V0001\n\n- 阅读0轮；主动回忆0轮。\n');(root/'学习记录.md').write_text('# 学习\n\n| 编号 | 日期 |\n|---|---|\n| H001 | 未知 |\n\n历史。\n')

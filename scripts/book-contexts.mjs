@@ -19,3 +19,5 @@ const rules=[
  ['mange maintenant beaucoup trop','trop',{lemma:'trop',pos:'副词',meaning:'过多；这里指吃得太多',reason:'beaucoup trop 比单用 trop 更强调过量。'}],
 ];
 for(const [match,form,entry]of rules)for(const row of rows.filter(s=>s.fr.includes(match)))for(const token of tokens(row.fr).filter(t=>normalizeForm(t.text)===normalizeForm(form)))(bookContexts[row.fr]??={})[token.start]=entry;
+
+for(const [fr,entries]of Object.entries(JSON.parse(fs.readFileSync(new URL('./book-reference-contexts.json',import.meta.url)))))for(const [start,entry]of Object.entries(entries)){const specific=bookContexts[fr]?.[start];(bookContexts[fr]??={})[start]={...entry,...specific,wordId:entry.wordId};}

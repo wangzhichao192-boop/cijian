@@ -1,13 +1,14 @@
-import {escapeHtml as esc} from './core.js?v=20261105-stock-once-1';
+import {escapeHtml as esc,studiedWordIds} from './core.js?v=20261105-books-reference-4';
 import {bare,tokens} from './context.js';
-import {recordingFor,pauseForHelp,leaveHelp,stopAudio} from './audio.js?v=20261105-books-roger-3';
-import {renderEncounters} from './encounters.js?v=20261105-stock-once-1';
+import {recordingFor,pauseForHelp,leaveHelp,stopAudio} from './audio.js?v=20261105-books-reference-4';
+import {renderEncounters} from './encounters.js?v=20261105-books-reference-4';
 export function createWordHelp({data,bundle,engine,text,getState,onLookup,starButton,masteryButton,audioButton,announce,onForgotten}){
  const dialog=document.querySelector('#word-dialog'),host=document.querySelector('#word-detail');let stack=[],pageY=0,opener=null,restoreOnClose=true,openingHash='';
  const head=dialog.querySelector('.dialog-head');head.innerHTML='<button class="help-back text-btn" data-help-back aria-label="返回上一个解释">← 返回</button><span class="help-location">随手查词</span><button id="close-dialog" class="icon-btn" aria-label="关闭词条">×</button>';
  dialog.classList.add('help-sheet');
  const audio=(fr,label='听这句')=>recordingFor(fr)?audioButton(fr,label):'';
- function title(w,k){const name=w?.word||k?.lemma||'';return `<div class="lexicon-heading"><div>${k?'':'<p class="section-kicker">基础词条</p>'}<h2 id="detail-title" lang="fr">${esc(name)}</h2><p class="lexicon-meta">${esc(k?.pos||w?.pos||'')}${k?.ipa?' <span class="ipa">/'+esc(k.ipa)+'/</span>':''}</p></div><div class="lexicon-tools">${audio(name,'听单词')}${w?.id?starButton(w.id)+masteryButton(w.id):''}</div></div>${w?.id?`<div class="word-feedback"><button class="text-btn forgotten-btn" data-forgotten="${w.id}" ${stack.at(-1)?.feedbackId?'disabled':''}>${stack.at(-1)?.feedbackId?'已记下 · 这次没记住':'这次没记住'}</button></div>`:''}`;}
+ function pending(w){return w?.referenceOnly&&!studiedWordIds(data.words,[...(data.reviewEvents||[]),...getState().events]).has(w.id);}
+ function title(w,k){const name=w?.word||k?.lemma||'';return `<div class="lexicon-heading"><div>${k?'':'<p class="section-kicker">基础词条</p>'}<h2 id="detail-title" lang="fr">${esc(name)}</h2><p class="lexicon-meta">${esc(k?.pos||w?.pos||'')}${k?.ipa?' <span class="ipa">/'+esc(k.ipa)+'/</span>':''}</p></div><div class="lexicon-tools">${audio(name,'听单词')}${w?.id&&!pending(w)?starButton(w.id)+masteryButton(w.id):''}</div></div>${pending(w)?'<p class="help-footnote">未学习 · 资料已备好。查词不会加入复习；标记没记住、实际作答或确认读完后才记录。</p>':''}${w?.id?`<div class="word-feedback"><button class="text-btn forgotten-btn" data-forgotten="${w.id}" ${stack.at(-1)?.feedbackId?'disabled':''}>${stack.at(-1)?.feedbackId?'已记下 · 这次没记住':'这次没记住'}</button></div>`:''}`;}
  function open(item,push=true){
   if(!dialog.open){stack=[];pageY=window.scrollY;opener=document.activeElement;restoreOnClose=true;openingHash=location.hash;pauseForHelp();document.documentElement.classList.add('help-is-open');}
   if(push&&stack.length)stack.at(-1).scroll=dialog.scrollTop;

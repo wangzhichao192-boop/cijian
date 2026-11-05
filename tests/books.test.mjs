@@ -8,13 +8,12 @@ test('book has a stable six-chapter hierarchy with short, uncompleted chapters',
 test('every book body word has a lookup and every sentence has a reviewed translation and note',()=>{
  for(const a of d.articles.filter(a=>a.bookId))for(const p of r.articles[a.id])for(const s of p.sentences){assert.ok(s.zh);assert.ok(r.notes[s.fr]?.length,s.fr);for(const token of r.contexts[s.fr])assert.ok(token.known,`${a.id}: ${token.token}`);}
 });
-test('rejected Charlie recordings are not offered as finished book audio',()=>{
- const b=d.books.find(b=>b.id==='b01');assert.equal(b.audioStatus,'partial');for(const a of d.articles.filter(a=>a.bookId)){const recording=recordings[a.paragraphs.join('\n\n')];if(a.audioStatus==='pending')assert.equal(recording,undefined);else assert.equal(recording.voiceName,'Roger');}
- for(const x of Object.values(recordings))assert.notEqual(x.voiceName,'Charlie');
+test('all six chapters use the user-approved cached voices',()=>{
+ const b=d.books.find(b=>b.id==='b01');assert.equal(b.audioStatus,'ready');for(const a of d.articles.filter(a=>a.bookId)){const recording=recordings[a.paragraphs.join('\n\n')];assert.equal(a.audioStatus,'ready');assert.equal(recording.voiceName,a.chapter===1?'Roger':'Charlie');}
 });
 
 test('ready book sentence clips reuse the chapter recording and exact source alignment',()=>{
- for(const a of d.articles.filter(a=>a.bookId&&a.audioStatus==='ready')){const whole=recordings[a.paragraphs.join('\n\n')];for(const p of r.articles[a.id])for(const s of p.sentences){const clip=recordings[s.fr];assert.equal(clip.src,whole.src);assert.equal(clip.clipKind,'book-sentence');assert.ok(clip.end>clip.start&&clip.start>=0);assert.equal(clip.voiceName,'Roger');}}
+ for(const a of d.articles.filter(a=>a.bookId&&a.audioStatus==='ready')){const whole=recordings[a.paragraphs.join('\n\n')];for(const p of r.articles[a.id])for(const s of p.sentences){const clip=recordings[s.fr];assert.equal(clip.src,whole.src);assert.equal(clip.clipKind,'book-sentence');assert.ok(clip.end>clip.start&&clip.start>=0);assert.equal(clip.voiceName,a.chapter===1?'Roger':'Charlie');}}
 });
 test('reported book nouns resolve to personal entries, have new-context cards and next-day feedback',async()=>{
  const {makeContextEngine}=await import('../public/context.js');const {reviewSchedule}=await import('../public/core.js');const engine=makeContextEngine(d,r.glossary,r.lexicon,r.curated);

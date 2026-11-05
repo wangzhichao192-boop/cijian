@@ -669,10 +669,15 @@
         ]
       }
     ],
-    "audioStatus": "partial",
+    "audioStatus": "ready",
     "audioReadyChapterIds": [
-      "b01-c01"
+      "b01-c01",
+      "b01-c02",
+      "b01-c03",
+      "b01-c04",
+      "b01-c05",
+      "b01-c06"
     ],
-    "voiceName": "Roger"
+    "voiceName": "Roger / Charlie"
   }
 ]

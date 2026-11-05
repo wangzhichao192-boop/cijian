@@ -1,11 +1,11 @@
-import {migrateQuestionOrders,roundCounter,resumeReviewRound} from './quiz-round.js?v=20261105-stock-once-1';
-import {loadRecordings,playRecording,stopAudio,recordingFor as recordingForText} from './audio.js?v=20261105-books-roger-3';
-import {STORAGE_KEY,normalize,dayKey,escapeHtml as esc,shuffle,emptyState,mistakeIds,firstToday,makeRound,validateBackup,mergeBackup,mergeFavoriteOps,validateFavoriteOps,masteredIds,reviewQueue,reviewSchedule,choiceType,isForgotten,forgottenWordIds,isQuiz,isReading,isPlan,reviewEvents,readingAssignments,dailyReviewPlan,senseKey} from './core.js?v=20261105-stock-once-1';
+import {migrateQuestionOrders,roundCounter,resumeReviewRound} from './quiz-round.js?v=20261105-books-reference-4';
+import {loadRecordings,playRecording,stopAudio,recordingFor as recordingForText} from './audio.js?v=20261105-books-reference-4';
+import {STORAGE_KEY,normalize,dayKey,escapeHtml as esc,shuffle,emptyState,mistakeIds,firstToday,makeRound,validateBackup,mergeBackup,mergeFavoriteOps,validateFavoriteOps,masteredIds,reviewQueue,reviewSchedule,choiceType,isForgotten,forgottenWordIds,isQuiz,isReading,isPlan,reviewEvents,readingAssignments,dailyReviewPlan,senseKey,studiedWordIds} from './core.js?v=20261105-books-reference-4';
 import {installInlineLookup} from './inline-lookup.js';
-import {initRelax} from './relax.js?v=20261105-books-roger-3';
+import {initRelax} from './relax.js?v=20261105-books-reference-4';
 import {showSyncStatus} from './ui.js?v=20261023-visual';
-import {createReading} from './reading.js?v=20261105-books-roger-3';
-import {connectSync} from './sync.js?v=20261105-stock-once-1';
+import {createReading} from './reading.js?v=20261105-books-reference-4';
+import {connectSync} from './sync.js?v=20261105-books-reference-4';
 let sync,reading,cardHistory=[];
 const $=s=>document.querySelector(s);
 const qaMode=['127.0.0.1','localhost'].includes(location.hostname)&&new URLSearchParams(location.search).has('qa');
@@ -126,10 +126,11 @@ function renderStats(){
   $('#mistake-badge').textContent=new Set(data.cards.filter(c=>(wrong.has(c.id)||forgotten.has(c.wordId))&&!learned(c.wordId)).map(c=>c.wordId)).size;
   $('#today-message').textContent=assignments.size?`今日还剩 ${assignments.size} 个待阅读、${left} 个待选择，共用100个上限。`:left?`今日还剩 ${left} 个，共用100个上限。其余已排队，今天不用做。`:completed?'今天的复习已完成，可以安心休息；想继续时再随心练。':'今天暂没有待完成的任务，可以读一篇短文。';
   $('#waiting-note').textContent=(plan.adaptive.enabled?`防积压已开启：当前间隔倍率 ${plan.adaptive.factor}，低负担日从未来3天补至最多50项。${plan.adaptive.postponedCount?`今天有 ${plan.adaptive.postponedCount} 项成功复习词适当后移。`:''}${plan.adaptive.advancedCount?`今日安排了 ${plan.adaptive.advancedCount} 项提前复习。`:''} `:'')+(plan.overflow.length?`另有 ${plan.overflow.length} 个义项在候补池，后续日期再安排；今天不需要完成。随心练先处理今日队列，再自选复习排队到期项。`:'当前没有排队项。随心练会先处理今日队列里尚未完成的义项。');
-  $('#word-count').textContent=data.words.length;$('#card-count').textContent=data.cards.length;
+  const studied=studiedWordIds(data.words,events);
+  $('#word-count').textContent=studied.size;$('#card-count').textContent=data.cards.filter(c=>studied.has(c.wordId)).length;
   const quizIds=new Set(data.cards.map(c=>c.wordId));
   const unquizzed=data.words.filter(w=>!quizIds.has(w.id)&&!learned(w.id)&&w.review?.suggestedDate&&w.review.suggestedDate<=dayKey()).length;
-  $('#coverage-note').textContent=`当前 ${quizIds.size} / ${data.words.length} 个词可练习。${unquizzed?`另有 ${unquizzed} 个到期词待补题。`:''}`;
+  $('#coverage-note').textContent=`当前 ${[...quizIds].filter(id=>studied.has(id)).length} / ${studied.size} 个已学习词可练习。另备有 ${data.words.filter(w=>!studied.has(w.id)).length} 个未学习词的资料，查词不加入复习。${unquizzed?`另有 ${unquizzed} 个到期词待补题。`:''}`;
 }
 
 function setView(next){
@@ -176,17 +177,18 @@ function answerQuestion(choice){
 }
 function renderLibrary(){
   const filter=$('#mastery-filter').value;const query=normalize($('#search').value.trim()),fav=$('#only-favorites').checked,only=$('#only-quizzes').checked,quizWords=new Set(data.cards.map(c=>c.wordId));
-  const result=data.words.filter(w=>(filter==='all'||(filter==='learned'?learned(w.id):!learned(w.id)))&&(!fav||favorite(w.id))&&(!only||quizWords.has(w.id))&&(!query||normalize(w.word+' '+w.meaning+' '+w.id+' '+(reading?.searchText(w)||'')).includes(query)));
+  const studied=studiedWordIds(data.words,allEvents());
+  const result=data.words.filter(w=>(studied.has(w.id)||!!query)&&(filter==='all'||(filter==='learned'?learned(w.id):!learned(w.id)))&&(!fav||favorite(w.id))&&(!only||quizWords.has(w.id))&&(!query||normalize(w.word+' '+w.meaning+' '+w.id+' '+(reading?.searchText(w)||'')).includes(query)));
   const extras=query&&!fav&&!only&&filter==='all'?(reading?.searchExtras(query)||[]):[];
   $('#search-count').textContent=`找到 ${result.length+extras.length} 个词条${fav?' · 我的收藏':''}`;$('#snapshot-date').textContent=data.snapshotDate;
-  $('#word-list').innerHTML=result.length?result.slice(0,visibleWords).map(w=>`<article class="word-item"><button class="word-open" data-word="${w.id}" aria-label="查看 ${esc(w.word)}"><strong lang="fr">${esc(w.word)}</strong><small>${esc(w.pos)}${quizWords.has(w.id)?' · 可练习':''}</small><p>${esc(w.meaning.length>70?w.meaning.slice(0,70)+'…':w.meaning)}</p></button><div class="library-word-actions">${starButton(w.id)}${masteryButton(w.id)}</div></article>`).join(''):extras.length?'':'<div class="empty"><h2>还没有找到这个词</h2><p>试试中文意思、法语原形，或取消筛选。</p></div>';
+  $('#word-list').innerHTML=result.length?result.slice(0,visibleWords).map(w=>`<article class="word-item"><button class="word-open" data-word="${w.id}" aria-label="查看 ${esc(w.word)}"><strong lang="fr">${esc(w.word)}</strong><small>${esc(w.pos)}${!studied.has(w.id)?' · 未学习 · 资料已备好':quizWords.has(w.id)?' · 可练习':''}</small><p>${esc(w.meaning.length>70?w.meaning.slice(0,70)+'…':w.meaning)}</p></button><div class="library-word-actions">${studied.has(w.id)?starButton(w.id)+masteryButton(w.id):''}</div></article>`).join(''):extras.length?'':'<div class="empty"><h2>还没有找到这个词</h2><p>试试中文意思、法语原形，或取消筛选。</p></div>';
   if(extras.length)$('#word-list').insertAdjacentHTML('beforeend',extras.map(k=>`<article class="word-item"><button class="word-open" data-lexicon="${esc(k.lemma)}"><strong lang="fr">${esc(k.lemma)}</strong><small>${esc(k.pos)} · 拓展词典</small><p>${esc(k.summary)}</p></button></article>`).join(''));
   $('#load-more').hidden=result.length<=visibleWords;
 }
 function openWord(id){reading?.openWord(id);}
 function renderJournal(){
   reading?.journal();
-  $('#learning-snapshot').textContent=`词库更新于 ${data.snapshotDate} · ${data.words.length} 个词条 · ${(data.learningEvents||[]).length} 项学习记录`;
+  $('#learning-snapshot').textContent=`词库更新于 ${data.snapshotDate} · ${studiedWordIds(data.words,allEvents()).size} 个已学习词条 · ${(data.learningEvents||[]).length} 项学习记录`;
   const quizEvents=state.events.filter(isQuiz),words=new Set(quizEvents.map(e=>e.wordId)),days=new Set(state.events.filter(isQuiz).map(e=>dayKey(new Date(e.at))));
   const wrong=mistakeIds(state.events),forgotten=forgottenWordIds(state.events);
   const pendingMistakes=new Set(data.cards.filter(c=>(wrong.has(c.id)||forgotten.has(c.wordId))&&!learned(c.wordId)).map(c=>c.wordId));

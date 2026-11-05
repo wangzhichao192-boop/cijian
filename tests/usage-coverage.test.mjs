@@ -7,7 +7,7 @@ const vocabulary=fs.readFileSync(new URL('../../../单词库.md',import.meta.url
 
 test('every personal word has an authored construction and a translated fixed example',()=>{
  const ids=[...vocabulary.matchAll(/^### .+ · (V\d+)/gm)].map(m=>m[1]);
- assert.deepEqual(Object.keys(reader.wordLexicon).sort(),ids.sort());
+ assert.deepEqual(Object.keys(reader.wordLexicon).filter(id=>!data.words.find(w=>w.id===id)?.referenceOnly).sort(),ids.sort());
  assert.equal(reader.coverage.personalEntries,ids.length);
  for(const w of data.words) {
   const k=reader.wordLexicon[w.id];

@@ -19,6 +19,10 @@ for block in re.split(r'(?=^### .+ · V\d+)', raw, flags=re.M)[1:]:
     due = re.match(r'(\d{4}-\d{2}-\d{2})', planned[-1]) if planned else None
     seen = re.findall(r'(?:上次学习|最近学习／本篇阅读)：?\s*(\d{4}-\d{2}-\d{2})', block)
     words[-1]['review'] = dict(suggestedDate=due[1] if due else None, lastSeen=max(seen) if seen else None, source='reading-plan')
+references=json.loads((root/'scripts/book-reference-source.json').read_text())
+for entry in references:
+    if not any(w['id']==entry['id'] for w in words):
+        words.append({k:entry[k] for k in ['id','word','pos','meaning','example','forms']} | dict(referenceOnly=True, sources=['读书预备资料'], examples=entry['usage']['examples'], usage=[], review={}))
 by_id = {w['id']: w for w in words}
 cards = []
 for line in (root / 'scripts/cards.tsv').read_text().splitlines():
@@ -49,9 +53,14 @@ if word_cards_path.exists():
         cards.append(dict(id=wid+'-meaning-01', revision=item['revision'], wordId=wid,
             group='新语境', kind='context', quizOnly=True, scheduleRevisions=[1,2], target=item['target'], example=item['example'],
             translation=item['translation'], answer=item['answer'], distractors=item['distractors']))
-    missing = set(by_id)-{c['wordId'] for c in cards}
+    missing = {w['id'] for w in words if not w.get('referenceOnly') and w['id'] not in {e['id'] for e in references}}-{c['wordId'] for c in cards}
     if missing: raise ValueError('Learned entries missing quiz cards: '+', '.join(sorted(missing)))
     assert len({c['id'] for c in cards}) == len(cards)
+for entry in references:
+    c=entry['card']
+    assert c['target'].lower().replace('’',"'") in c['example'].lower().replace('’',"'"),entry['id']
+    assert len(set([c['answer'],*c['distractors']]))==4,entry['id']
+    cards.append(dict(id=entry['id']+'-reference-01', revision=1, wordId=entry['id'], group='读书词汇', kind='context', quizOnly=True, **c))
 for card in cards:
     if not re.search(r'[.!?…]$', card['example']) or card['example'] == by_id[card['wordId']]['word']:
         raise ValueError('Quiz requires a sentence: '+card['id'])

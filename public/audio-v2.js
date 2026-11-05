@@ -10,7 +10,7 @@ export function leaveHelp(){if(!helpOpen)return;helpOpen=false;if(resumeAfterHel
 export async function playRecording(text,onError,onEnded){
  const record=recordingFor(text);if(!record)return false;
  const resume=!!reader&&!reader.paused;playIntent++;reader?.pause();stopInline();const ticket=sequence;
- const audio=new Audio(record.src);audio.id='inline-recording';audio.hidden=true;audio.setAttribute('aria-hidden','true');document.body.append(audio);active=audio;audio.preservesPitch=true;
+ const audio=new Audio(record.src);audio.id='inline-recording';audio.hidden=true;audio.setAttribute('aria-hidden','true');document.body.append(audio);active=audio;audio.preservesPitch=true;if(record.clipKind==='book-sentence')audio.playbackRate=[.8,.9].includes(reader?.playbackRate)?reader.playbackRate:.9;
  let finished=false;
  const finish=(success=false)=>{if(sequence!==ticket||finished)return;finished=true;audio.pause();clearTimeout(stopTimer);cancelAnimationFrame(frame);if(success&&onEnded)onEnded();else if(resume&&!helpOpen)player?.play({automatic:true});};
  try{
@@ -19,7 +19,7 @@ export async function playRecording(text,onError,onEnded){
   audio.addEventListener('error',()=>{if(sequence===ticket){finish();onError?.();}},{once:true});
   await audio.play();if(sequence!==ticket){audio.pause();return true;}
   if(record.end){const check=()=>{if(sequence!==ticket)return;if(audio.currentTime>=record.end){finish(true);return;}frame=requestAnimationFrame(check);};
-   const arm=()=>{clearTimeout(stopTimer);stopTimer=setTimeout(()=>{if(sequence===ticket&&audio.currentTime>=record.end-.02)finish(true);},Math.max(10,(record.end-audio.currentTime)*1000));};
+   const arm=()=>{clearTimeout(stopTimer);stopTimer=setTimeout(()=>{if(sequence===ticket&&audio.currentTime>=record.end-.02)finish(true);},Math.max(10,(record.end-audio.currentTime)/audio.playbackRate*1000));};
    audio.addEventListener('timeupdate',arm);audio.addEventListener('playing',arm);arm();check();}
  }catch{if(sequence===ticket){finish();onError?.();}}return true;
 }

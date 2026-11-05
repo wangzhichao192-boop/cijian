@@ -17,6 +17,7 @@ export function completedSenses(events,today=dayKey(),cards=[]) {
 }
 
 export function forgottenWordIds(events){const latest=new Map();for(const e of [...events].filter(e=>!isPlan(e)).sort((a,b)=>a.at.localeCompare(b.at)||a.id.localeCompare(b.id)))latest.set(e.wordId,e);return new Set([...latest.values()].filter(isForgotten).map(e=>e.wordId));}
+export function studiedWordIds(words=[],events=[]){return new Set([...words.filter(w=>!w.referenceOnly).map(w=>w.id),...events.filter(e=>!isPlan(e)).map(e=>e.wordId)]);}
 export const STORAGE_KEY = 'cijian.progress.v1';
 export const normalize = text => text.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/œ/g,'oe').replace(/[’‘]/g,"'");
 const shanghaiDate = new Intl.DateTimeFormat('en-CA',{timeZone:'Asia/Shanghai',year:'numeric',month:'2-digit',day:'2-digit'});
@@ -66,7 +67,8 @@ function reviewPool(cards,{words=[],events=[],masteredOps=[],today=dayKey()}={})
  // Deduplicate and order history once, then inspect only this word's events.
  // The same sense/revision rules are used by the single-card schedule above.
  const byWord=new Map();for(const event of reviewEvents(events)){if(!byWord.has(event.wordId))byWord.set(event.wordId,[]);byWord.get(event.wordId).push(event);}
- const items=cards.filter(c=>!learned.has(c.wordId)&&!done.has(senseKey(c))).map(card=>({card,...scheduleFromOrderedEvents(card,byId.get(card.wordId),byWord.get(card.wordId))}));
+ const studied=studiedWordIds(words,events);
+ const items=cards.filter(c=>(!byId.get(c.wordId)?.referenceOnly||studied.has(c.wordId))&&!learned.has(c.wordId)&&!done.has(senseKey(c))).map(card=>({card,...scheduleFromOrderedEvents(card,byId.get(card.wordId),byWord.get(card.wordId))}));
  const difficulty=needsHelp;
  items.sort((a,b)=>Number(!a.due)-Number(!b.due)||Number(difficulty(b))-Number(difficulty(a))||(a.due||'').localeCompare(b.due||'')||a.card.id.localeCompare(b.card.id));
  const seen=new Set(),unique=items.filter(r=>{const k=senseKey(r.card);if(seen.has(k))return false;seen.add(k);return true;});
@@ -154,7 +156,7 @@ export function makeRound(cards, {mode='daily', topic='all', favorites=[], event
   if(ids) pool=pool.filter(c=>ids.includes(c.id));
   else if(mode==='mistakes'){const forgotten=forgottenWordIds(events);pool=pool.filter(c=>wrong.has(c.id)||forgotten.has(c.wordId));}
   else if(mode==='favorites') pool=pool.filter(c=>favorites.includes(c.wordId));
-  if(!ids){const learned=masteredIds({masteredOps});pool=pool.filter(c=>!learned.has(c.wordId));}
+  if(!ids){const learned=masteredIds({masteredOps}),studied=studiedWordIds(words,events),pending=new Set(words.filter(w=>w.referenceOnly&&!studied.has(w.id)).map(w=>w.id));pool=pool.filter(c=>!learned.has(c.wordId)&&!pending.has(c.wordId));}
   // Explicit practice is finite and never silently starts the same pool again.
   if(mode==='free'){
     const latestWord=new Map(),latestCard=new Map();
@@ -174,7 +176,7 @@ export function validateBackup(value, cards, words, history=[]) {
   const events=value.events.map(event=>{
     if(isReading(event)||isPlan(event)){
       const card=cards.find(c=>c.wordId===event.wordId&&senseKey(c)===event.senseId);
-      if(!card||typeof event.id!=='string'||!event.id||event.id.length>120||typeof event.sessionId!=='string'||!event.sessionId||event.sessionId.length>120||typeof event.at!=='string'||event.at.length>40||!Number.isFinite(Date.parse(event.at))||!/^r[0-9]{2,4}$/.test(event.articleId)||typeof event.context!=='string'||event.context.length>2500||typeof event.meaning!=='string'||event.meaning.length>1000||event.correct!==undefined||event.choice!==undefined||event.cardId!==undefined)throw Error('无效的阅读复习记录。');
+      if(!card||typeof event.id!=='string'||!event.id||event.id.length>120||typeof event.sessionId!=='string'||!event.sessionId||event.sessionId.length>120||typeof event.at!=='string'||event.at.length>40||!Number.isFinite(Date.parse(event.at))||!/^(?:r[0-9]{2,4}|b[0-9]{2,4}-c[0-9]{2,4})$/.test(event.articleId)||typeof event.context!=='string'||event.context.length>2500||typeof event.meaning!=='string'||event.meaning.length>1000||event.correct!==undefined||event.choice!==undefined||event.cardId!==undefined)throw Error('无效的阅读复习记录。');
       const base={id:event.id,sessionId:event.sessionId,wordId:event.wordId,senseId:event.senseId,articleId:event.articleId,at:new Date(event.at).toISOString(),type:event.type,context:event.context,meaning:event.meaning};
       if(isPlan(event)){if(!['assign','release'].includes(event.action))throw Error('无效的阅读安排。');return {...base,action:event.action};}
       if(!['understood','forgot','assisted'].includes(event.outcome))throw Error('无效的阅读反馈。');return {...base,outcome:event.outcome};

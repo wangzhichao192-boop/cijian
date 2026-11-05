@@ -1,0 +1,1812 @@
+[
+  {
+    "id": "V1310",
+    "lemma": "chat",
+    "word": "un chat",
+    "pos": "名词",
+    "meaning": "猫",
+    "example": "Le chat dort près du radiateur.",
+    "forms": [
+      "chat"
+    ],
+    "usage": {
+      "summary": "猫。",
+      "forms": [
+        "chat"
+      ],
+      "uses": [
+        {
+          "title": "常见搭配",
+          "pattern": "un chat / des chats",
+          "explain": "chat 是阳性名词；复数加 s。"
+        }
+      ],
+      "memory": "把这个名词连同冠词一起记。",
+      "examples": [
+        {
+          "fr": "Le chat dort près du radiateur.",
+          "zh": "猫睡在暖气旁。"
+        }
+      ]
+    },
+    "card": {
+      "target": "chat",
+      "example": "Le chat dort près du radiateur.",
+      "translation": "猫睡在暖气旁。",
+      "answer": "猫",
+      "distractors": [
+        "狗",
+        "兔子",
+        "马"
+      ]
+    },
+    "source": "b01"
+  },
+  {
+    "id": "V1311",
+    "lemma": "seul",
+    "word": "seul / seule",
+    "pos": "形容词",
+    "meaning": "唯一的；独自的",
+    "example": "C’est la seule clé de la maison.",
+    "forms": [
+      "seul",
+      "seule"
+    ],
+    "usage": {
+      "summary": "唯一的；独自的。",
+      "forms": [
+        "seul",
+        "seule"
+      ],
+      "uses": [
+        {
+          "title": "常见搭配",
+          "pattern": "la seule clé / être seul",
+          "explain": "名词前常表示唯一的；être seul 表示独自一人。阴性为 seule。"
+        }
+      ],
+      "memory": "形容词可能随所修饰名词的性数变化。",
+      "examples": [
+        {
+          "fr": "C’est la seule clé de la maison.",
+          "zh": "这是房子唯一的钥匙。"
+        }
+      ]
+    },
+    "card": {
+      "target": "seule",
+      "example": "C’est la seule clé de la maison.",
+      "translation": "这是房子唯一的钥匙。",
+      "answer": "唯一的",
+      "distractors": [
+        "新的",
+        "昂贵的",
+        "脏的"
+      ]
+    },
+    "source": "b01"
+  },
+  {
+    "id": "V1312",
+    "lemma": "assiette",
+    "word": "une assiette",
+    "pos": "名词",
+    "meaning": "盘子",
+    "example": "Je pose une assiette sur la table.",
+    "forms": [
+      "assiette"
+    ],
+    "usage": {
+      "summary": "盘子。",
+      "forms": [
+        "assiette"
+      ],
+      "uses": [
+        {
+          "title": "常见搭配",
+          "pattern": "une assiette de soupe",
+          "explain": "表示盘子，也可用 une assiette de + 食物表达一盘食物。"
+        }
+      ],
+      "memory": "把这个名词连同冠词一起记。",
+      "examples": [
+        {
+          "fr": "Je pose une assiette sur la table.",
+          "zh": "我把一个盘子放在桌上。"
+        }
+      ]
+    },
+    "card": {
+      "target": "assiette",
+      "example": "Je pose une assiette sur la table.",
+      "translation": "我把一个盘子放在桌上。",
+      "answer": "盘子",
+      "distractors": [
+        "杯子",
+        "勺子",
+        "锅"
+      ]
+    },
+    "source": "b01"
+  },
+  {
+    "id": "V1313",
+    "lemma": "rire",
+    "word": "rire",
+    "pos": "动词",
+    "meaning": "笑",
+    "example": "Cette photo fait rire ma sœur.",
+    "forms": [
+      "rire",
+      "rit"
+    ],
+    "usage": {
+      "summary": "笑。",
+      "forms": [
+        "rire",
+        "rit"
+      ],
+      "uses": [
+        {
+          "title": "常见搭配",
+          "pattern": "faire rire quelqu’un / il rit",
+          "explain": "rire 表示笑；faire rire quelqu’un 表示逗某人笑。il rit 是现在时变位。"
+        }
+      ],
+      "memory": "先记这个动作在句子里的意思；变位形式可以回到不定式查。",
+      "examples": [
+        {
+          "fr": "Cette photo fait rire ma sœur.",
+          "zh": "这张照片逗得我姐姐笑起来。"
+        }
+      ]
+    },
+    "card": {
+      "target": "rire",
+      "example": "Cette photo fait rire ma sœur.",
+      "translation": "这张照片逗得我姐姐笑起来。",
+      "answer": "笑",
+      "distractors": [
+        "哭",
+        "跑",
+        "睡"
+      ]
+    },
+    "source": "b01"
+  },
+  {
+    "id": "V1314",
+    "lemma": "déçu",
+    "word": "déçu / déçue",
+    "pos": "形容词",
+    "meaning": "失望的",
+    "example": "Il est déçu : le magasin est fermé.",
+    "forms": [
+      "déçu"
+    ],
+    "usage": {
+      "summary": "失望的。",
+      "forms": [
+        "déçu"
+      ],
+      "uses": [
+        {
+          "title": "常见搭配",
+          "pattern": "être déçu / être déçue",
+          "explain": "表示对结果感到失望；阴性增加 e。"
+        }
+      ],
+      "memory": "形容词可能随所修饰名词的性数变化。",
+      "examples": [
+        {
+          "fr": "Il est déçu : le magasin est fermé.",
+          "zh": "他很失望：商店关门了。"
+        }
+      ]
+    },
+    "card": {
+      "target": "déçu",
+      "example": "Il est déçu : le magasin est fermé.",
+      "translation": "他很失望：商店关门了。",
+      "answer": "失望的",
+      "distractors": [
+        "骄傲的",
+        "饥饿的",
+        "着急的"
+      ]
+    },
+    "source": "b01"
+  },
+  {
+    "id": "V1315",
+    "lemma": "remarquer",
+    "word": "remarquer",
+    "pos": "动词",
+    "meaning": "注意到",
+    "example": "Elle remarque une erreur dans le menu.",
+    "forms": [
+      "remarque"
+    ],
+    "usage": {
+      "summary": "注意到。",
+      "forms": [
+        "remarque"
+      ],
+      "uses": [
+        {
+          "title": "常见搭配",
+          "pattern": "remarquer quelque chose",
+          "explain": "直接接注意到的事物，不需要 à。"
+        }
+      ],
+      "memory": "先记这个动作在句子里的意思；变位形式可以回到不定式查。",
+      "examples": [
+        {
+          "fr": "Elle remarque une erreur dans le menu.",
+          "zh": "她注意到菜单里有一个错误。"
+        }
+      ]
+    },
+    "card": {
+      "target": "remarque",
+      "example": "Elle remarque une erreur dans le menu.",
+      "translation": "她注意到菜单里有一个错误。",
+      "answer": "注意到",
+      "distractors": [
+        "忘记",
+        "制造",
+        "修理"
+      ]
+    },
+    "source": "b01"
+  },
+  {
+    "id": "V1316",
+    "lemma": "sauter",
+    "word": "sauter",
+    "pos": "动词",
+    "meaning": "跳",
+    "example": "Le chien saute dans l’eau.",
+    "forms": [
+      "saute"
+    ],
+    "usage": {
+      "summary": "跳。",
+      "forms": [
+        "saute"
+      ],
+      "uses": [
+        {
+          "title": "常见搭配",
+          "pattern": "sauter par la fenêtre",
+          "explain": "sauter 表示跳；par la fenêtre 说明经过窗户。"
+        }
+      ],
+      "memory": "先记这个动作在句子里的意思；变位形式可以回到不定式查。",
+      "examples": [
+        {
+          "fr": "Le chien saute dans l’eau.",
+          "zh": "狗跳进水里。"
+        }
+      ]
+    },
+    "card": {
+      "target": "saute",
+      "example": "Le chien saute dans l’eau.",
+      "translation": "狗跳进水里。",
+      "answer": "跳",
+      "distractors": [
+        "躺下",
+        "唱歌",
+        "等待"
+      ]
+    },
+    "source": "b01"
+  },
+  {
+    "id": "V1317",
+    "lemma": "pourtant",
+    "word": "pourtant",
+    "pos": "副词",
+    "meaning": "然而",
+    "example": "Il pleut, pourtant nous sortons.",
+    "forms": [
+      "pourtant"
+    ],
+    "usage": {
+      "summary": "然而。",
+      "forms": [
+        "pourtant"
+      ],
+      "uses": [
+        {
+          "title": "常见搭配",
+          "pattern": "Il pleut, pourtant nous sortons.",
+          "explain": "连接两件看似矛盾的事：尽管前面如此，后面仍然如此。"
+        }
+      ],
+      "memory": "先理解它在原句中连接或指代的内容。",
+      "examples": [
+        {
+          "fr": "Il pleut, pourtant nous sortons.",
+          "zh": "下雨了，然而我们还是出门。"
+        }
+      ]
+    },
+    "card": {
+      "target": "pourtant",
+      "example": "Il pleut, pourtant nous sortons.",
+      "translation": "下雨了，然而我们还是出门。",
+      "answer": "然而",
+      "distractors": [
+        "所以",
+        "终于",
+        "另外"
+      ]
+    },
+    "source": "b01"
+  },
+  {
+    "id": "V1318",
+    "lemma": "lendemain",
+    "word": "le lendemain",
+    "pos": "名词",
+    "meaning": "第二天",
+    "example": "Le lendemain, nous visitons le musée.",
+    "forms": [
+      "lendemain"
+    ],
+    "usage": {
+      "summary": "第二天。",
+      "forms": [
+        "lendemain"
+      ],
+      "uses": [
+        {
+          "title": "常见搭配",
+          "pattern": "le lendemain matin",
+          "explain": "相对于故事里前一天的第二天，不一定是说话时的明天。"
+        }
+      ],
+      "memory": "把这个名词连同冠词一起记。",
+      "examples": [
+        {
+          "fr": "Le lendemain, nous visitons le musée.",
+          "zh": "第二天我们参观博物馆。"
+        }
+      ]
+    },
+    "card": {
+      "target": "lendemain",
+      "example": "Le lendemain, nous visitons le musée.",
+      "translation": "第二天我们参观博物馆。",
+      "answer": "第二天",
+      "distractors": [
+        "前一天",
+        "今晚",
+        "上周"
+      ]
+    },
+    "source": "b01"
+  },
+  {
+    "id": "V1319",
+    "lemma": "vide",
+    "word": "vide",
+    "pos": "形容词",
+    "meaning": "空的",
+    "example": "Le verre est vide.",
+    "forms": [
+      "vide"
+    ],
+    "usage": {
+      "summary": "空的。",
+      "forms": [
+        "vide"
+      ],
+      "uses": [
+        {
+          "title": "常见搭配",
+          "pattern": "une assiette vide",
+          "explain": "放在名词后表示容器里没有东西；vide 的阴阳性形式相同。"
+        }
+      ],
+      "memory": "形容词可能随所修饰名词的性数变化。",
+      "examples": [
+        {
+          "fr": "Le verre est vide.",
+          "zh": "杯子是空的。"
+        }
+      ]
+    },
+    "card": {
+      "target": "vide",
+      "example": "Le verre est vide.",
+      "translation": "杯子是空的。",
+      "answer": "空的",
+      "distractors": [
+        "满的",
+        "热的",
+        "重的"
+      ]
+    },
+    "source": "b01"
+  },
+  {
+    "id": "V1320",
+    "lemma": "nez",
+    "word": "un nez",
+    "pos": "名词",
+    "meaning": "鼻子",
+    "example": "J’ai le nez froid.",
+    "forms": [
+      "nez"
+    ],
+    "usage": {
+      "summary": "鼻子。",
+      "forms": [
+        "nez"
+      ],
+      "uses": [
+        {
+          "title": "常见搭配",
+          "pattern": "mettre son nez dans…",
+          "explain": "本义是鼻子；把鼻子伸进……常表示凑近查看。nez 单复数形式相同。"
+        }
+      ],
+      "memory": "把这个名词连同冠词一起记。",
+      "examples": [
+        {
+          "fr": "J’ai le nez froid.",
+          "zh": "我的鼻子冰凉。"
+        }
+      ]
+    },
+    "card": {
+      "target": "nez",
+      "example": "J’ai le nez froid.",
+      "translation": "我的鼻子冰凉。",
+      "answer": "鼻子",
+      "distractors": [
+        "眼睛",
+        "耳朵",
+        "手指"
+      ]
+    },
+    "source": "b01"
+  },
+  {
+    "id": "V1321",
+    "lemma": "montrer",
+    "word": "montrer",
+    "pos": "动词",
+    "meaning": "展示",
+    "example": "Tu peux me montrer ta photo ?",
+    "forms": [
+      "montre"
+    ],
+    "usage": {
+      "summary": "展示。",
+      "forms": [
+        "montre"
+      ],
+      "uses": [
+        {
+          "title": "常见搭配",
+          "pattern": "montrer quelque chose à quelqu’un",
+          "explain": "把某样东西给某人看；给谁看用 à。"
+        }
+      ],
+      "memory": "先记这个动作在句子里的意思；变位形式可以回到不定式查。",
+      "examples": [
+        {
+          "fr": "Tu peux me montrer ta photo ?",
+          "zh": "你能给我看看你的照片吗？"
+        }
+      ]
+    },
+    "card": {
+      "target": "montrer",
+      "example": "Tu peux me montrer ta photo ?",
+      "translation": "你能给我看看你的照片吗？",
+      "answer": "展示",
+      "distractors": [
+        "隐藏",
+        "洗",
+        "卖"
+      ]
+    },
+    "source": "b01"
+  },
+  {
+    "id": "V1322",
+    "lemma": "farine",
+    "word": "la farine",
+    "pos": "名词",
+    "meaning": "面粉",
+    "example": "Pour ce gâteau, il faut de la farine.",
+    "forms": [
+      "farine"
+    ],
+    "usage": {
+      "summary": "面粉。",
+      "forms": [
+        "farine"
+      ],
+      "uses": [
+        {
+          "title": "常见搭配",
+          "pattern": "de la farine / un sac de farine",
+          "explain": "不可数食材常用部分冠词 de la；un sac de farine 是一袋面粉。"
+        }
+      ],
+      "memory": "把这个名词连同冠词一起记。",
+      "examples": [
+        {
+          "fr": "Pour ce gâteau, il faut de la farine.",
+          "zh": "做这个蛋糕需要面粉。"
+        }
+      ]
+    },
+    "card": {
+      "target": "farine",
+      "example": "Pour ce gâteau, il faut de la farine.",
+      "translation": "做这个蛋糕需要面粉。",
+      "answer": "面粉",
+      "distractors": [
+        "盐",
+        "奶油",
+        "糖"
+      ]
+    },
+    "source": "b01"
+  },
+  {
+    "id": "V1323",
+    "lemma": "dessus",
+    "word": "dessus",
+    "pos": "副词",
+    "meaning": "在上面",
+    "example": "Voici une boîte. Pose ton livre dessus.",
+    "forms": [
+      "dessus"
+    ],
+    "usage": {
+      "summary": "在上面。",
+      "forms": [
+        "dessus"
+      ],
+      "uses": [
+        {
+          "title": "常见搭配",
+          "pattern": "poser quelque chose dessus",
+          "explain": "副词 dessus 不再接名词，回指前面已经提过的支撑物。"
+        }
+      ],
+      "memory": "先理解它在原句中连接或指代的内容。",
+      "examples": [
+        {
+          "fr": "Voici une boîte. Pose ton livre dessus.",
+          "zh": "这儿有一个盒子，把书放在上面。"
+        }
+      ]
+    },
+    "card": {
+      "target": "dessus",
+      "example": "Voici une boîte. Pose ton livre dessus.",
+      "translation": "这儿有一个盒子，把书放在上面。",
+      "answer": "在上面",
+      "distractors": [
+        "在里面",
+        "在外面",
+        "在下面"
+      ]
+    },
+    "source": "b01"
+  },
+  {
+    "id": "V1324",
+    "lemma": "capitaine",
+    "word": "un capitaine",
+    "pos": "名词",
+    "meaning": "船长",
+    "example": "Le capitaine reste sur son bateau.",
+    "forms": [
+      "Capitaine"
+    ],
+    "usage": {
+      "summary": "船长。",
+      "forms": [
+        "Capitaine"
+      ],
+      "uses": [
+        {
+          "title": "常见搭配",
+          "pattern": "le capitaine du bateau",
+          "explain": "本义是船长；本书把它用作猫的称呼，带有郑重其事的趣味。"
+        }
+      ],
+      "memory": "把这个名词连同冠词一起记。",
+      "examples": [
+        {
+          "fr": "Le capitaine reste sur son bateau.",
+          "zh": "船长留在自己的船上。"
+        }
+      ]
+    },
+    "card": {
+      "target": "Capitaine",
+      "example": "Le capitaine reste sur son bateau.",
+      "translation": "船长留在自己的船上。",
+      "answer": "船长",
+      "distractors": [
+        "乘客",
+        "渔网",
+        "码头"
+      ]
+    },
+    "source": "b01"
+  },
+  {
+    "id": "V1325",
+    "lemma": "retrouver",
+    "word": "retrouver",
+    "pos": "动词",
+    "meaning": "重新找到",
+    "example": "Je retrouve mes lunettes sous le lit.",
+    "forms": [
+      "retrouve"
+    ],
+    "usage": {
+      "summary": "重新找到。",
+      "forms": [
+        "retrouve"
+      ],
+      "uses": [
+        {
+          "title": "常见搭配",
+          "pattern": "retrouver un objet / retrouver quelqu’un",
+          "explain": "可以指重新找到物品，也可以指与某人再次见面。"
+        }
+      ],
+      "memory": "先记这个动作在句子里的意思；变位形式可以回到不定式查。",
+      "examples": [
+        {
+          "fr": "Je retrouve mes lunettes sous le lit.",
+          "zh": "我在床底下重新找到了眼镜。"
+        }
+      ]
+    },
+    "card": {
+      "target": "retrouve",
+      "example": "Je retrouve mes lunettes sous le lit.",
+      "translation": "我在床底下重新找到了眼镜。",
+      "answer": "重新找到",
+      "distractors": [
+        "弄坏",
+        "购买",
+        "借出"
+      ]
+    },
+    "source": "b01"
+  },
+  {
+    "id": "V1326",
+    "lemma": "monter",
+    "word": "monter",
+    "pos": "动词",
+    "meaning": "上去",
+    "example": "Nous montons au troisième étage.",
+    "forms": [
+      "monte"
+    ],
+    "usage": {
+      "summary": "上去。",
+      "forms": [
+        "monte"
+      ],
+      "uses": [
+        {
+          "title": "常见搭配",
+          "pattern": "monter l’escalier / monter au troisième étage",
+          "explain": "表示向上移动；monter l’escalier 是上楼梯。"
+        }
+      ],
+      "memory": "先记这个动作在句子里的意思；变位形式可以回到不定式查。",
+      "examples": [
+        {
+          "fr": "Nous montons au troisième étage.",
+          "zh": "我们上到四楼。"
+        }
+      ]
+    },
+    "card": {
+      "target": "montons",
+      "example": "Nous montons au troisième étage.",
+      "translation": "我们上到四楼。",
+      "answer": "上去",
+      "distractors": [
+        "下来",
+        "离开",
+        "停下"
+      ]
+    },
+    "source": "b01"
+  },
+  {
+    "id": "V1327",
+    "lemma": "escalier",
+    "word": "un escalier",
+    "pos": "名词",
+    "meaning": "楼梯",
+    "example": "L’escalier est à gauche de l’ascenseur.",
+    "forms": [
+      "l’escalier"
+    ],
+    "usage": {
+      "summary": "楼梯。",
+      "forms": [
+        "l’escalier"
+      ],
+      "uses": [
+        {
+          "title": "常见搭配",
+          "pattern": "monter / descendre l’escalier",
+          "explain": "escalier 是楼梯，阳性名词；l’ 是元音前的省音。"
+        }
+      ],
+      "memory": "把这个名词连同冠词一起记。",
+      "examples": [
+        {
+          "fr": "L’escalier est à gauche de l’ascenseur.",
+          "zh": "楼梯在电梯左边。"
+        }
+      ]
+    },
+    "card": {
+      "target": "l’escalier",
+      "example": "L’escalier est à gauche de l’ascenseur.",
+      "translation": "楼梯在电梯左边。",
+      "answer": "楼梯",
+      "distractors": [
+        "屋顶",
+        "走廊",
+        "阳台"
+      ]
+    },
+    "source": "b01"
+  },
+  {
+    "id": "V1328",
+    "lemma": "eux",
+    "word": "eux",
+    "pos": "代词",
+    "meaning": "他们",
+    "example": "Je déjeune avec eux demain.",
+    "forms": [
+      "eux"
+    ],
+    "usage": {
+      "summary": "他们。",
+      "forms": [
+        "eux"
+      ],
+      "uses": [
+        {
+          "title": "常见搭配",
+          "pattern": "avec eux / chez eux",
+          "explain": "重读代词，常放在介词后；主语位置用 ils。"
+        }
+      ],
+      "memory": "先理解它在原句中连接或指代的内容。",
+      "examples": [
+        {
+          "fr": "Je déjeune avec eux demain.",
+          "zh": "明天我和他们一起吃午饭。"
+        }
+      ]
+    },
+    "card": {
+      "target": "eux",
+      "example": "Je déjeune avec eux demain.",
+      "translation": "明天我和他们一起吃午饭。",
+      "answer": "他们",
+      "distractors": [
+        "我们",
+        "你们",
+        "她"
+      ]
+    },
+    "source": "b01"
+  },
+  {
+    "id": "V1329",
+    "lemma": "dedans",
+    "word": "dedans",
+    "pos": "副词",
+    "meaning": "在里面",
+    "example": "Ouvre ce sac : il y a un cadeau dedans.",
+    "forms": [
+      "dedans"
+    ],
+    "usage": {
+      "summary": "在里面。",
+      "forms": [
+        "dedans"
+      ],
+      "uses": [
+        {
+          "title": "常见搭配",
+          "pattern": "mettre quelque chose dedans",
+          "explain": "副词，容器已经提过时直接用 dedans；后面接容器名词通常用 dans。"
+        }
+      ],
+      "memory": "先理解它在原句中连接或指代的内容。",
+      "examples": [
+        {
+          "fr": "Ouvre ce sac : il y a un cadeau dedans.",
+          "zh": "打开这个包：里面有一份礼物。"
+        }
+      ]
+    },
+    "card": {
+      "target": "dedans",
+      "example": "Ouvre ce sac : il y a un cadeau dedans.",
+      "translation": "打开这个包：里面有一份礼物。",
+      "answer": "在里面",
+      "distractors": [
+        "在下面",
+        "在旁边",
+        "在远处"
+      ]
+    },
+    "source": "b01"
+  },
+  {
+    "id": "V1330",
+    "lemma": "fauteuil",
+    "word": "un fauteuil",
+    "pos": "名词",
+    "meaning": "扶手椅",
+    "example": "Grand-père lit dans son fauteuil.",
+    "forms": [
+      "fauteuil"
+    ],
+    "usage": {
+      "summary": "扶手椅。",
+      "forms": [
+        "fauteuil"
+      ],
+      "uses": [
+        {
+          "title": "常见搭配",
+          "pattern": "s’asseoir dans un fauteuil",
+          "explain": "通常指有扶手、较舒适的椅子；一般椅子是 chaise。"
+        }
+      ],
+      "memory": "把这个名词连同冠词一起记。",
+      "examples": [
+        {
+          "fr": "Grand-père lit dans son fauteuil.",
+          "zh": "爷爷坐在扶手椅里看书。"
+        }
+      ]
+    },
+    "card": {
+      "target": "fauteuil",
+      "example": "Grand-père lit dans son fauteuil.",
+      "translation": "爷爷坐在扶手椅里看书。",
+      "answer": "扶手椅",
+      "distractors": [
+        "书桌",
+        "衣柜",
+        "地毯"
+      ]
+    },
+    "source": "b01"
+  },
+  {
+    "id": "V1331",
+    "lemma": "raconter",
+    "word": "raconter",
+    "pos": "动词",
+    "meaning": "讲述",
+    "example": "Tu racontes une histoire aux enfants.",
+    "forms": [
+      "raconte"
+    ],
+    "usage": {
+      "summary": "讲述。",
+      "forms": [
+        "raconte"
+      ],
+      "uses": [
+        {
+          "title": "常见搭配",
+          "pattern": "raconter une histoire à quelqu’un",
+          "explain": "讲述故事或事情；听故事的人用 à 引出。"
+        }
+      ],
+      "memory": "先记这个动作在句子里的意思；变位形式可以回到不定式查。",
+      "examples": [
+        {
+          "fr": "Tu racontes une histoire aux enfants.",
+          "zh": "你给孩子们讲一个故事。"
+        }
+      ]
+    },
+    "card": {
+      "target": "racontes",
+      "example": "Tu racontes une histoire aux enfants.",
+      "translation": "你给孩子们讲一个故事。",
+      "answer": "讲述",
+      "distractors": [
+        "忘记",
+        "打断",
+        "画画"
+      ]
+    },
+    "source": "b01"
+  },
+  {
+    "id": "V1332",
+    "lemma": "répéter",
+    "word": "répéter",
+    "pos": "动词",
+    "meaning": "重复",
+    "example": "Pouvez-vous répéter votre adresse ?",
+    "forms": [
+      "répète"
+    ],
+    "usage": {
+      "summary": "重复。",
+      "forms": [
+        "répète"
+      ],
+      "uses": [
+        {
+          "title": "常见搭配",
+          "pattern": "répéter une phrase / il répète",
+          "explain": "重复某句话；现在时 il répète 的词干重音符号变化。"
+        }
+      ],
+      "memory": "先记这个动作在句子里的意思；变位形式可以回到不定式查。",
+      "examples": [
+        {
+          "fr": "Pouvez-vous répéter votre adresse ?",
+          "zh": "您能重复一下您的地址吗？"
+        }
+      ]
+    },
+    "card": {
+      "target": "répéter",
+      "example": "Pouvez-vous répéter votre adresse ?",
+      "translation": "您能重复一下您的地址吗？",
+      "answer": "重复",
+      "distractors": [
+        "擦掉",
+        "选择",
+        "寄出"
+      ]
+    },
+    "source": "b01"
+  },
+  {
+    "id": "V1333",
+    "lemma": "tranquillement",
+    "word": "tranquillement",
+    "pos": "副词",
+    "meaning": "平静地",
+    "example": "Nous discutons tranquillement dans le jardin.",
+    "forms": [
+      "tranquillement"
+    ],
+    "usage": {
+      "summary": "平静地。",
+      "forms": [
+        "tranquillement"
+      ],
+      "uses": [
+        {
+          "title": "常见搭配",
+          "pattern": "manger tranquillement",
+          "explain": "副词，说明动作平静、不慌忙地进行；由 tranquille 构成。"
+        }
+      ],
+      "memory": "先理解它在原句中连接或指代的内容。",
+      "examples": [
+        {
+          "fr": "Nous discutons tranquillement dans le jardin.",
+          "zh": "我们在花园里平静地交谈。"
+        }
+      ]
+    },
+    "card": {
+      "target": "tranquillement",
+      "example": "Nous discutons tranquillement dans le jardin.",
+      "translation": "我们在花园里平静地交谈。",
+      "answer": "平静地",
+      "distractors": [
+        "匆忙地",
+        "生气地",
+        "大声地"
+      ]
+    },
+    "source": "b01"
+  },
+  {
+    "id": "V1334",
+    "lemma": "descendre",
+    "word": "descendre",
+    "pos": "动词",
+    "meaning": "下来",
+    "example": "Elle descend au rez-de-chaussée.",
+    "forms": [
+      "descend"
+    ],
+    "usage": {
+      "summary": "下来。",
+      "forms": [
+        "descend"
+      ],
+      "uses": [
+        {
+          "title": "常见搭配",
+          "pattern": "descendre l’escalier",
+          "explain": "在这里表示从高处走下来，不是下飞机的特定搭配。"
+        }
+      ],
+      "memory": "先记这个动作在句子里的意思；变位形式可以回到不定式查。",
+      "examples": [
+        {
+          "fr": "Elle descend au rez-de-chaussée.",
+          "zh": "她下到一楼。"
+        }
+      ]
+    },
+    "card": {
+      "target": "descend",
+      "example": "Elle descend au rez-de-chaussée.",
+      "translation": "她下到一楼。",
+      "answer": "下来",
+      "distractors": [
+        "上去",
+        "进去",
+        "回来"
+      ]
+    },
+    "source": "b01"
+  },
+  {
+    "id": "V1335",
+    "lemma": "inquiet",
+    "word": "inquiet / inquiète",
+    "pos": "形容词",
+    "meaning": "担心的",
+    "example": "Je suis inquiet pour mon frère malade.",
+    "forms": [
+      "inquiet"
+    ],
+    "usage": {
+      "summary": "担心的。",
+      "forms": [
+        "inquiet"
+      ],
+      "uses": [
+        {
+          "title": "常见搭配",
+          "pattern": "être inquiet pour quelqu’un",
+          "explain": "担心某人用 pour；阴性形式是 inquiète。"
+        }
+      ],
+      "memory": "形容词可能随所修饰名词的性数变化。",
+      "examples": [
+        {
+          "fr": "Je suis inquiet pour mon frère malade.",
+          "zh": "我担心生病的弟弟。"
+        }
+      ]
+    },
+    "card": {
+      "target": "inquiet",
+      "example": "Je suis inquiet pour mon frère malade.",
+      "translation": "我担心生病的弟弟。",
+      "answer": "担心的",
+      "distractors": [
+        "开心的",
+        "生气的",
+        "自豪的"
+      ]
+    },
+    "source": "b01"
+  },
+  {
+    "id": "V1336",
+    "lemma": "discret",
+    "word": "discret / discrète",
+    "pos": "形容词",
+    "meaning": "不引人注意的",
+    "example": "Il fait un signe discret à son ami.",
+    "forms": [
+      "discrètes"
+    ],
+    "usage": {
+      "summary": "不引人注意的。",
+      "forms": [
+        "discrètes"
+      ],
+      "uses": [
+        {
+          "title": "常见搭配",
+          "pattern": "des questions discrètes",
+          "explain": "表示谨慎、不张扬的；阴性 discrète，复数再加 s。"
+        }
+      ],
+      "memory": "形容词可能随所修饰名词的性数变化。",
+      "examples": [
+        {
+          "fr": "Il fait un signe discret à son ami.",
+          "zh": "他向朋友做了个不引人注意的手势。"
+        }
+      ]
+    },
+    "card": {
+      "target": "discret",
+      "example": "Il fait un signe discret à son ami.",
+      "translation": "他向朋友做了个不引人注意的手势。",
+      "answer": "不引人注意的",
+      "distractors": [
+        "粗鲁的",
+        "夸张的",
+        "危险的"
+      ]
+    },
+    "source": "b01"
+  },
+  {
+    "id": "V1337",
+    "lemma": "bout",
+    "word": "un bout",
+    "pos": "名词",
+    "meaning": "尽头",
+    "example": "La poste est au bout de la rue.",
+    "forms": [
+      "bout"
+    ],
+    "usage": {
+      "summary": "尽头。",
+      "forms": [
+        "bout"
+      ],
+      "uses": [
+        {
+          "title": "常见搭配",
+          "pattern": "au bout de la rue",
+          "explain": "表示某个空间的尽头；au = à + le。"
+        }
+      ],
+      "memory": "把这个名词连同冠词一起记。",
+      "examples": [
+        {
+          "fr": "La poste est au bout de la rue.",
+          "zh": "邮局在街的尽头。"
+        }
+      ]
+    },
+    "card": {
+      "target": "bout",
+      "example": "La poste est au bout de la rue.",
+      "translation": "邮局在街的尽头。",
+      "answer": "尽头",
+      "distractors": [
+        "入口",
+        "中间",
+        "外面"
+      ]
+    },
+    "source": "b01"
+  },
+  {
+    "id": "V1338",
+    "lemma": "trace",
+    "word": "une trace",
+    "pos": "名词",
+    "meaning": "痕迹",
+    "example": "Je vois une trace de chocolat sur ton pull.",
+    "forms": [
+      "trace"
+    ],
+    "usage": {
+      "summary": "痕迹。",
+      "forms": [
+        "trace"
+      ],
+      "uses": [
+        {
+          "title": "常见搭配",
+          "pattern": "une trace de farine",
+          "explain": "表示某种东西留下的痕迹，后面用 de 说明是什么的痕迹。"
+        }
+      ],
+      "memory": "把这个名词连同冠词一起记。",
+      "examples": [
+        {
+          "fr": "Je vois une trace de chocolat sur ton pull.",
+          "zh": "我看到你的毛衣上有一处巧克力痕迹。"
+        }
+      ]
+    },
+    "card": {
+      "target": "trace",
+      "example": "Je vois une trace de chocolat sur ton pull.",
+      "translation": "我看到你的毛衣上有一处巧克力痕迹。",
+      "answer": "痕迹",
+      "distractors": [
+        "纽扣",
+        "口袋",
+        "标签"
+      ]
+    },
+    "source": "b01"
+  },
+  {
+    "id": "V1339",
+    "lemma": "vitre",
+    "word": "une vitre",
+    "pos": "名词",
+    "meaning": "窗玻璃",
+    "example": "La pluie frappe la vitre.",
+    "forms": [
+      "vitre"
+    ],
+    "usage": {
+      "summary": "窗玻璃。",
+      "forms": [
+        "vitre"
+      ],
+      "uses": [
+        {
+          "title": "常见搭配",
+          "pattern": "contre la vitre",
+          "explain": "vitre 指玻璃部分；fenêtre 指整扇窗。"
+        }
+      ],
+      "memory": "把这个名词连同冠词一起记。",
+      "examples": [
+        {
+          "fr": "La pluie frappe la vitre.",
+          "zh": "雨打在窗玻璃上。"
+        }
+      ]
+    },
+    "card": {
+      "target": "vitre",
+      "example": "La pluie frappe la vitre.",
+      "translation": "雨打在窗玻璃上。",
+      "answer": "窗玻璃",
+      "distractors": [
+        "墙壁",
+        "窗帘",
+        "屋顶"
+      ]
+    },
+    "source": "b01"
+  },
+  {
+    "id": "V1340",
+    "lemma": "annoncer",
+    "word": "annoncer",
+    "pos": "动词",
+    "meaning": "宣布",
+    "example": "La directrice annonce une bonne nouvelle.",
+    "forms": [
+      "annonce"
+    ],
+    "usage": {
+      "summary": "宣布。",
+      "forms": [
+        "annonce"
+      ],
+      "uses": [
+        {
+          "title": "常见搭配",
+          "pattern": "annoncer que + phrase",
+          "explain": "告知一件事时可接 que 从句；告示也可以作主语。"
+        }
+      ],
+      "memory": "先记这个动作在句子里的意思；变位形式可以回到不定式查。",
+      "examples": [
+        {
+          "fr": "La directrice annonce une bonne nouvelle.",
+          "zh": "女校长宣布了一个好消息。"
+        }
+      ]
+    },
+    "card": {
+      "target": "annonce",
+      "example": "La directrice annonce une bonne nouvelle.",
+      "translation": "女校长宣布了一个好消息。",
+      "answer": "宣布",
+      "distractors": [
+        "隐瞒",
+        "否认",
+        "猜测"
+      ]
+    },
+    "source": "b01"
+  },
+  {
+    "id": "V1341",
+    "lemma": "pousser",
+    "word": "pousser",
+    "pos": "动词",
+    "meaning": "推",
+    "example": "Il pousse doucement la porte.",
+    "forms": [
+      "pousse"
+    ],
+    "usage": {
+      "summary": "推。",
+      "forms": [
+        "pousse"
+      ],
+      "uses": [
+        {
+          "title": "常见搭配",
+          "pattern": "pousser la porte",
+          "explain": "用力使物体朝远离自己的方向移动；相反动作 tirer 是拉。"
+        }
+      ],
+      "memory": "先记这个动作在句子里的意思；变位形式可以回到不定式查。",
+      "examples": [
+        {
+          "fr": "Il pousse doucement la porte.",
+          "zh": "他轻轻地推门。"
+        }
+      ]
+    },
+    "card": {
+      "target": "pousse",
+      "example": "Il pousse doucement la porte.",
+      "translation": "他轻轻地推门。",
+      "answer": "推",
+      "distractors": [
+        "拉",
+        "关",
+        "画"
+      ]
+    },
+    "source": "b01"
+  },
+  {
+    "id": "V1342",
+    "lemma": "meilleur",
+    "word": "meilleur / meilleure",
+    "pos": "形容词",
+    "meaning": "更好的；最好的",
+    "example": "C’est la meilleure soupe du restaurant.",
+    "forms": [
+      "meilleure"
+    ],
+    "usage": {
+      "summary": "更好的；最好的。",
+      "forms": [
+        "meilleure"
+      ],
+      "uses": [
+        {
+          "title": "常见搭配",
+          "pattern": "la meilleure place",
+          "explain": "bon 的比较级／最高级形式；阴性 meilleure，修饰阴性名词 place。"
+        }
+      ],
+      "memory": "形容词可能随所修饰名词的性数变化。",
+      "examples": [
+        {
+          "fr": "C’est la meilleure soupe du restaurant.",
+          "zh": "这是餐馆里最好喝的汤。"
+        }
+      ]
+    },
+    "card": {
+      "target": "meilleure",
+      "example": "C’est la meilleure soupe du restaurant.",
+      "translation": "这是餐馆里最好喝的汤。",
+      "answer": "更好的",
+      "distractors": [
+        "最冷的",
+        "最贵的",
+        "最咸的"
+      ]
+    },
+    "source": "b01"
+  },
+  {
+    "id": "V1343",
+    "lemma": "placer",
+    "word": "placer",
+    "pos": "动词",
+    "meaning": "摆放",
+    "example": "Nous plaçons le canapé près du mur.",
+    "forms": [
+      "place"
+    ],
+    "usage": {
+      "summary": "摆放。",
+      "forms": [
+        "place"
+      ],
+      "uses": [
+        {
+          "title": "常见搭配",
+          "pattern": "placer quelque chose près de…",
+          "explain": "把东西放到某个位置；nous plaçons 中用 ç 保留 /s/ 音。"
+        }
+      ],
+      "memory": "先记这个动作在句子里的意思；变位形式可以回到不定式查。",
+      "examples": [
+        {
+          "fr": "Nous plaçons le canapé près du mur.",
+          "zh": "我们把沙发摆在墙边。"
+        }
+      ]
+    },
+    "card": {
+      "target": "plaçons",
+      "example": "Nous plaçons le canapé près du mur.",
+      "translation": "我们把沙发摆在墙边。",
+      "answer": "摆放",
+      "distractors": [
+        "清洗",
+        "扔掉",
+        "搬走"
+      ]
+    },
+    "source": "b01"
+  },
+  {
+    "id": "V1344",
+    "lemma": "porter",
+    "word": "porter",
+    "pos": "动词",
+    "meaning": "带有；写有",
+    "example": "Ce sac porte le nom de son propriétaire.",
+    "forms": [
+      "porte"
+    ],
+    "usage": {
+      "summary": "带有；写有。",
+      "forms": [
+        "porte"
+      ],
+      "uses": [
+        {
+          "title": "常见搭配",
+          "pattern": "porter un nom",
+          "explain": "表示带有或写有名字；这里不是穿戴，也不是 porter sur 涉及某个主题。"
+        }
+      ],
+      "memory": "先记这个动作在句子里的意思；变位形式可以回到不定式查。",
+      "examples": [
+        {
+          "fr": "Ce sac porte le nom de son propriétaire.",
+          "zh": "这个包上写着主人的名字。"
+        }
+      ]
+    },
+    "card": {
+      "target": "porte",
+      "example": "Ce sac porte le nom de son propriétaire.",
+      "translation": "这个包上写着主人的名字。",
+      "answer": "带有",
+      "distractors": [
+        "擦掉",
+        "念出",
+        "忘记"
+      ]
+    },
+    "source": "b01"
+  },
+  {
+    "id": "V1345",
+    "lemma": "milieu",
+    "word": "un milieu",
+    "pos": "名词",
+    "meaning": "中间",
+    "example": "Le vase est au milieu de la table.",
+    "forms": [
+      "milieu"
+    ],
+    "usage": {
+      "summary": "中间。",
+      "forms": [
+        "milieu"
+      ],
+      "uses": [
+        {
+          "title": "常见搭配",
+          "pattern": "au milieu de la table",
+          "explain": "au milieu de + 名词，表示在……中间。"
+        }
+      ],
+      "memory": "把这个名词连同冠词一起记。",
+      "examples": [
+        {
+          "fr": "Le vase est au milieu de la table.",
+          "zh": "花瓶在桌子中间。"
+        }
+      ]
+    },
+    "card": {
+      "target": "milieu",
+      "example": "Le vase est au milieu de la table.",
+      "translation": "花瓶在桌子中间。",
+      "answer": "中间",
+      "distractors": [
+        "下面",
+        "边缘",
+        "尽头"
+      ]
+    },
+    "source": "b01"
+  },
+  {
+    "id": "V1346",
+    "lemma": "caresse",
+    "word": "une caresse",
+    "pos": "名词",
+    "meaning": "抚摸",
+    "example": "Elle donne une caresse au chien.",
+    "forms": [
+      "caresses"
+    ],
+    "usage": {
+      "summary": "抚摸。",
+      "forms": [
+        "caresses"
+      ],
+      "uses": [
+        {
+          "title": "常见搭配",
+          "pattern": "faire / donner une caresse à un animal",
+          "explain": "表示温柔的抚摸；多次抚摸用 caresses。"
+        }
+      ],
+      "memory": "把这个名词连同冠词一起记。",
+      "examples": [
+        {
+          "fr": "Elle donne une caresse au chien.",
+          "zh": "她抚摸了一下狗。"
+        }
+      ]
+    },
+    "card": {
+      "target": "caresse",
+      "example": "Elle donne une caresse au chien.",
+      "translation": "她抚摸了一下狗。",
+      "answer": "抚摸",
+      "distractors": [
+        "礼物",
+        "命令",
+        "食物"
+      ]
+    },
+    "source": "b01"
+  },
+  {
+    "id": "V1347",
+    "lemma": "installer",
+    "word": "s’installer",
+    "pos": "代词式动词",
+    "meaning": "安顿下来",
+    "example": "Nous nous installons près de la fenêtre.",
+    "forms": [
+      "s’installer"
+    ],
+    "usage": {
+      "summary": "安顿下来。",
+      "forms": [
+        "s’installer"
+      ],
+      "uses": [
+        {
+          "title": "常见搭配",
+          "pattern": "s’installer dans un fauteuil",
+          "explain": "代词式动词，表示自己安顿、坐好；installer quelque chose 表示安置某物。"
+        }
+      ],
+      "memory": "先理解它在原句中连接或指代的内容。",
+      "examples": [
+        {
+          "fr": "Nous nous installons près de la fenêtre.",
+          "zh": "我们在窗边安顿下来。"
+        }
+      ]
+    },
+    "card": {
+      "target": "installons",
+      "example": "Nous nous installons près de la fenêtre.",
+      "translation": "我们在窗边安顿下来。",
+      "answer": "安顿下来",
+      "distractors": [
+        "离开",
+        "争吵",
+        "起床"
+      ]
+    },
+    "source": "b01"
+  },
+  {
+    "id": "V1348",
+    "lemma": "bruit",
+    "word": "un bruit",
+    "pos": "名词",
+    "meaning": "噪声",
+    "example": "Le bruit de la rue me réveille.",
+    "forms": [
+      "bruit"
+    ],
+    "usage": {
+      "summary": "噪声。",
+      "forms": [
+        "bruit"
+      ],
+      "uses": [
+        {
+          "title": "常见搭配",
+          "pattern": "faire du bruit",
+          "explain": "bruit 为阳性名词；faire du bruit 表示发出噪声。"
+        }
+      ],
+      "memory": "把这个名词连同冠词一起记。",
+      "examples": [
+        {
+          "fr": "Le bruit de la rue me réveille.",
+          "zh": "街上的噪声把我吵醒了。"
+        }
+      ]
+    },
+    "card": {
+      "target": "bruit",
+      "example": "Le bruit de la rue me réveille.",
+      "translation": "街上的噪声把我吵醒了。",
+      "answer": "噪声",
+      "distractors": [
+        "气味",
+        "灯光",
+        "温度"
+      ]
+    },
+    "source": "b01"
+  },
+  {
+    "id": "V1349",
+    "lemma": "cinquième",
+    "word": "cinquième",
+    "pos": "序数词",
+    "meaning": "第五",
+    "example": "C’est mon cinquième voyage en France.",
+    "forms": [
+      "cinquième"
+    ],
+    "usage": {
+      "summary": "第五。",
+      "forms": [
+        "cinquième"
+      ],
+      "uses": [
+        {
+          "title": "常见搭配",
+          "pattern": "le cinquième repas",
+          "explain": "表示顺序第五；与表示数量五的 cinq 区分。"
+        }
+      ],
+      "memory": "先理解它在原句中连接或指代的内容。",
+      "examples": [
+        {
+          "fr": "C’est mon cinquième voyage en France.",
+          "zh": "这是我第五次去法国旅行。"
+        }
+      ]
+    },
+    "card": {
+      "target": "cinquième",
+      "example": "C’est mon cinquième voyage en France.",
+      "translation": "这是我第五次去法国旅行。",
+      "answer": "第五",
+      "distractors": [
+        "第四",
+        "第六",
+        "第十"
+      ]
+    },
+    "source": "b01"
+  },
+  {
+    "id": "V1350",
+    "lemma": "du",
+    "word": "du",
+    "pos": "冠词／缩合形式",
+    "meaning": "部分冠词；de + le 的缩合",
+    "example": "Je bois du lait.",
+    "forms": [
+      "du"
+    ],
+    "usage": {
+      "summary": "部分冠词；de + le 的缩合。",
+      "forms": [
+        "du"
+      ],
+      "uses": [
+        {
+          "title": "看它和后面的词",
+          "pattern": "Je bois du lait.",
+          "explain": "部分冠词；de + le 的缩合。"
+        }
+      ],
+      "memory": "先结合原句理解。",
+      "examples": [
+        {
+          "fr": "Je bois du lait.",
+          "zh": "我喝牛奶。"
+        }
+      ]
+    },
+    "card": {
+      "target": "du",
+      "example": "Je bois du lait.",
+      "translation": "我喝牛奶。",
+      "answer": "部分冠词",
+      "distractors": [
+        "给他",
+        "在哪里",
+        "在什么时候"
+      ]
+    },
+    "source": "b01"
+  },
+  {
+    "id": "V1351",
+    "lemma": "ils",
+    "word": "ils",
+    "pos": "主语代词",
+    "meaning": "他们",
+    "example": "Ils arrivent demain.",
+    "forms": [
+      "ils"
+    ],
+    "usage": {
+      "summary": "他们。",
+      "forms": [
+        "ils"
+      ],
+      "uses": [
+        {
+          "title": "看它和后面的词",
+          "pattern": "Ils arrivent demain.",
+          "explain": "他们。"
+        }
+      ],
+      "memory": "先结合原句理解。",
+      "examples": [
+        {
+          "fr": "Ils arrivent demain.",
+          "zh": "他们明天到。"
+        }
+      ]
+    },
+    "card": {
+      "target": "Ils",
+      "example": "Ils arrivent demain.",
+      "translation": "他们明天到。",
+      "answer": "他们",
+      "distractors": [
+        "我们",
+        "你们",
+        "她"
+      ]
+    },
+    "source": "b01"
+  }
+]

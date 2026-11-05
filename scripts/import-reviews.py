@@ -5,7 +5,7 @@ No free-recall, reading-completion or ordinary review counters are inferred.
 """
 import argparse, json, re, os
 from pathlib import Path
-from datetime import datetime
+from datetime import datetime, timedelta
 from zoneinfo import ZoneInfo
 
 def iso(value):
@@ -29,6 +29,13 @@ def run(workspace,payload,cards):
     old=json.loads(ledger.read_text()) if ledger.exists() else {'version':1,'events':[]}
     known={e['id']:e for e in old['events']}; definitions={(c['id'],c.get('revision',1)):c for c in cards}
     incoming=payload.get('events');assert payload.get('version')==1 and isinstance(incoming,list),'无效的词间数据'
+    refpath=workspace/'网站/french-revision/scripts/book-reference-source.json'
+    refs={e['id']:e for e in json.loads(refpath.read_text())} if refpath.exists() else {}
+    promoted=set()
+    for raw in incoming:
+        wid=raw.get('wordId')
+        if wid in refs and wid not in ids and raw.get('type')!='reading-plan':
+            ids.add(wid);promoted.add(wid)
     added=[]
     for raw in incoming:
         for k in ['id','sessionId']:
@@ -38,7 +45,7 @@ def run(workspace,payload,cards):
         if raw.get('type') in ['reading-review','reading-plan']:
             if raw.get('wordId') not in ids or any(k in raw for k in ['cardId','choice','correct']):raise ValueError('阅读记录不是选择题')
             if not any(c['wordId']==raw['wordId'] and c.get('senseId',c['id'])==raw.get('senseId') for c in cards):raise ValueError('未知阅读义项')
-            if not re.fullmatch(r'r[0-9]{2,4}',raw.get('articleId','')):raise ValueError('未知阅读文章')
+            if not re.fullmatch(r'(?:r[0-9]{2,4}|b[0-9]{2,4}-c[0-9]{2,4})',raw.get('articleId','')):raise ValueError('未知阅读文章')
             if not isinstance(raw.get('context'),str) or len(raw['context'])>2500 or not isinstance(raw.get('meaning'),str) or len(raw['meaning'])>1000:raise ValueError('无效阅读语境')
             field='outcome' if raw['type']=='reading-review' else 'action'
             if raw.get(field) not in (['understood','forgot','assisted'] if field=='outcome' else ['assign','release']):raise ValueError('无效阅读状态')
@@ -67,6 +74,12 @@ def run(workspace,payload,cards):
         if e['id'] in known and known[e['id']]!=e:raise ValueError('同一作答编号的内容冲突')
         if e['id'] not in known:known[e['id']]=e;added.append(e['id'])
     if not added:return {'added':0,'eventIds':[e['id'] for e in incoming]}
+    for wid in sorted(promoted):
+        entry=refs[wid]
+        last=max((e for e in known.values() if e['wordId']==wid and e.get('type')!='reading-plan'),key=lambda e:e['at'])
+        failed=last.get('type')=='self-reported-forgot' or last.get('outcome') in ['forgot','assisted'] or last.get('correct') is False or last.get('lookupUsed')
+        due=(iso(last['at']).astimezone(ZoneInfo('Asia/Shanghai'))+timedelta(days=1 if failed else 3)).date().isoformat()
+        vocabulary+='\n\n### '+entry['word']+' · '+wid+'\n- 词性：'+entry['pos']+'。含义／用法：'+entry['meaning']+'\n- 例句：'+entry['example']+'\n- 来源：读书预备资料；本次由真实网站反馈转入个人词库，日期以WWEB事件为准。\n- 下次复习：'+due+'\n- 理解：依据本人的实际反馈，详见下方网站事件。\n<!-- cijian-usage:start -->\n- 词语用法：'+entry['usage']['summary']+'\n<!-- cijian-usage:end -->\n'
     events=sorted(known.values(),key=lambda e:(e['at'],e['id']))
     tz=ZoneInfo('Asia/Shanghai')
     quizzes=[e for e in events if e.get('type') not in ['self-reported-forgot','reading-review','reading-plan']]

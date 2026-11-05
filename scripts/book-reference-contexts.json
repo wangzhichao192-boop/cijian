@@ -1,0 +1,1408 @@
+{
+  "Nora habite depuis trois jours dans un petit appartement.": {
+    "36": {
+      "wordId": "V0830",
+      "lemma": "un",
+      "pos": "冠词",
+      "meaning": "一个；这里用于引入尚未特指的事物",
+      "reason": "和后面的名词连起来理解，不必每次都强调数量“一”。"
+    }
+  },
+  "Elle connaît deux voisins et le nom de la boulangerie.": {
+    "39": {
+      "wordId": "V0453",
+      "lemma": "la",
+      "pos": "冠词",
+      "meaning": "定冠词：指明所说的是哪个人或事物",
+      "reason": "这里与后面的名词组成名词短语。"
+    }
+  },
+  "Ce soir, elle prépare une soupe, puis elle ouvre la fenêtre.": {
+    "22": {
+      "wordId": "V0830",
+      "lemma": "une",
+      "pos": "冠词",
+      "meaning": "一个；这里用于引入尚未特指的事物",
+      "reason": "和后面的名词连起来理解，不必每次都强调数量“一”。"
+    },
+    "49": {
+      "wordId": "V0453",
+      "lemma": "la",
+      "pos": "冠词",
+      "meaning": "定冠词：指明所说的是哪个人或事物",
+      "reason": "这里与后面的名词组成名词短语。"
+    }
+  },
+  "Un chat gris entre et s’assoit sur sa seule chaise.": {
+    "0": {
+      "wordId": "V0830",
+      "lemma": "un",
+      "pos": "冠词",
+      "meaning": "一个；这里用于引入尚未特指的事物",
+      "reason": "和后面的名词连起来理解，不必每次都强调数量“一”。"
+    },
+    "3": {
+      "wordId": "V1310",
+      "lemma": "chat",
+      "pos": "名词",
+      "meaning": "猫",
+      "reason": "按本书原句核对的形式。"
+    },
+    "35": {
+      "wordId": "V0760",
+      "lemma": "sa",
+      "pos": "",
+      "meaning": "他／她的（sa 阴性单数；ses 复数）",
+      "reason": "按本书原句核对的形式。"
+    },
+    "38": {
+      "wordId": "V1311",
+      "lemma": "seul",
+      "pos": "形容词",
+      "meaning": "仅有的；单独的（阴性）",
+      "reason": "句中形式 seule → seul"
+    }
+  },
+  "Nora pose un petit morceau de poulet dans une assiette.": {
+    "10": {
+      "wordId": "V0830",
+      "lemma": "un",
+      "pos": "冠词",
+      "meaning": "一个；这里用于引入尚未特指的事物",
+      "reason": "和后面的名词连起来理解，不必每次都强调数量“一”。"
+    },
+    "42": {
+      "wordId": "V0830",
+      "lemma": "une",
+      "pos": "冠词",
+      "meaning": "一个；这里用于引入尚未特指的事物",
+      "reason": "和后面的名词连起来理解，不必每次都强调数量“一”。"
+    },
+    "46": {
+      "wordId": "V1312",
+      "lemma": "assiette",
+      "pos": "名词",
+      "meaning": "盘子",
+      "reason": "按本书原句核对的形式。"
+    }
+  },
+  "Le chat mange, puis regarde la casserole avec beaucoup d’intérêt.": {
+    "3": {
+      "wordId": "V1310",
+      "lemma": "chat",
+      "pos": "名词",
+      "meaning": "猫",
+      "reason": "按本书原句核对的形式。"
+    },
+    "28": {
+      "wordId": "V0453",
+      "lemma": "la",
+      "pos": "冠词",
+      "meaning": "定冠词：指明所说的是哪个人或事物",
+      "reason": "这里与后面的名词组成名词短语。"
+    }
+  },
+  "Nora rit et lui explique que la soupe est pour elle.": {
+    "5": {
+      "wordId": "V1313",
+      "lemma": "rire",
+      "pos": "动词",
+      "meaning": "笑；rire 的第三人称单数现在时",
+      "reason": "句中形式 rit → rire"
+    },
+    "29": {
+      "wordId": "V0453",
+      "lemma": "la",
+      "pos": "冠词",
+      "meaning": "定冠词：指明所说的是哪个人或事物",
+      "reason": "这里与后面的名词组成名词短语。"
+    }
+  },
+  "Le chat ferme les yeux, comme un client très déçu.": {
+    "3": {
+      "wordId": "V1310",
+      "lemma": "chat",
+      "pos": "名词",
+      "meaning": "猫",
+      "reason": "按本书原句核对的形式。"
+    },
+    "14": {
+      "wordId": "V0453",
+      "lemma": "les",
+      "pos": "冠词",
+      "meaning": "定冠词：指明所说的是哪个人或事物",
+      "reason": "这里与后面的名词组成名词短语。"
+    },
+    "30": {
+      "wordId": "V0830",
+      "lemma": "un",
+      "pos": "冠词",
+      "meaning": "一个；这里用于引入尚未特指的事物",
+      "reason": "和后面的名词连起来理解，不必每次都强调数量“一”。"
+    },
+    "45": {
+      "wordId": "V1314",
+      "lemma": "déçu",
+      "pos": "形容词",
+      "meaning": "失望的；这里修饰阳性名词 client",
+      "reason": "按本书原句核对的形式。"
+    }
+  },
+  "Sous son cou, Nora remarque un petit collier rouge.": {
+    "19": {
+      "wordId": "V1315",
+      "lemma": "remarquer",
+      "pos": "动词",
+      "meaning": "注意到",
+      "reason": "句中形式 remarque → remarquer"
+    },
+    "28": {
+      "wordId": "V0830",
+      "lemma": "un",
+      "pos": "冠词",
+      "meaning": "一个；这里用于引入尚未特指的事物",
+      "reason": "和后面的名词连起来理解，不必每次都强调数量“一”。"
+    }
+  },
+  "Sur le collier, elle lit un seul mot : Minuit.": {
+    "25": {
+      "wordId": "V0830",
+      "lemma": "un",
+      "pos": "冠词",
+      "meaning": "一个；这里用于引入尚未特指的事物",
+      "reason": "和后面的名词连起来理解，不必每次都强调数量“一”。"
+    },
+    "28": {
+      "wordId": "V1311",
+      "lemma": "seul",
+      "pos": "形容词",
+      "meaning": "独自；唯一",
+      "reason": "按本书原句核对的形式。"
+    }
+  },
+  "À huit heures, Minuit saute par la fenêtre et traverse la rue.": {
+    "7": {
+      "wordId": "V0405",
+      "lemma": "heures",
+      "pos": "",
+      "meaning": "小时；点钟",
+      "reason": "按本书原句核对的形式。"
+    },
+    "22": {
+      "wordId": "V1316",
+      "lemma": "sauter",
+      "pos": "动词",
+      "meaning": "跳；这里说猫从窗户跳出去",
+      "reason": "句中形式 saute → sauter"
+    },
+    "32": {
+      "wordId": "V0453",
+      "lemma": "la",
+      "pos": "冠词",
+      "meaning": "定冠词：指明所说的是哪个人或事物",
+      "reason": "这里与后面的名词组成名词短语。"
+    },
+    "55": {
+      "wordId": "V0453",
+      "lemma": "la",
+      "pos": "冠词",
+      "meaning": "定冠词：指明所说的是哪个人或事物",
+      "reason": "这里与后面的名词组成名词短语。"
+    }
+  },
+  "Il entre dans la boulangerie, qui est pourtant déjà fermée.": {
+    "14": {
+      "wordId": "V0453",
+      "lemma": "la",
+      "pos": "冠词",
+      "meaning": "定冠词：指明所说的是哪个人或事物",
+      "reason": "这里与后面的名词组成名词短语。"
+    },
+    "38": {
+      "wordId": "V1317",
+      "lemma": "pourtant",
+      "pos": "副词",
+      "meaning": "可是；然而",
+      "reason": "按本书原句核对的形式。"
+    }
+  },
+  "Le lendemain matin, Nora entre dans la boulangerie pour acheter du pain.": {
+    "3": {
+      "wordId": "V1318",
+      "lemma": "lendemain",
+      "pos": "名词",
+      "meaning": "第二天、次日",
+      "reason": "按本书原句核对的形式。"
+    },
+    "36": {
+      "wordId": "V0453",
+      "lemma": "la",
+      "pos": "冠词",
+      "meaning": "定冠词：指明所说的是哪个人或事物",
+      "reason": "这里与后面的名词组成名词短语。"
+    },
+    "64": {
+      "wordId": "V1350",
+      "lemma": "du",
+      "pos": "冠词／缩合形式",
+      "meaning": "de + le 的缩合；也可为部分冠词",
+      "reason": "本书原句中的语法形式。"
+    }
+  },
+  "Derrière la caisse, Minuit dort dans une grande boîte vide.": {
+    "9": {
+      "wordId": "V0453",
+      "lemma": "la",
+      "pos": "冠词",
+      "meaning": "定冠词：指明所说的是哪个人或事物",
+      "reason": "这里与后面的名词组成名词短语。"
+    },
+    "37": {
+      "wordId": "V0830",
+      "lemma": "une",
+      "pos": "冠词",
+      "meaning": "一个；这里用于引入尚未特指的事物",
+      "reason": "和后面的名词连起来理解，不必每次都强调数量“一”。"
+    },
+    "41": {
+      "wordId": "V0389",
+      "lemma": "grande",
+      "pos": "",
+      "meaning": "grand 的阴性形式：大的",
+      "reason": "按本书原句核对的形式。"
+    },
+    "54": {
+      "wordId": "V1319",
+      "lemma": "vide",
+      "pos": "形容词",
+      "meaning": "空的",
+      "reason": "按本书原句核对的形式。"
+    }
+  },
+  "Son nez est blanc, et Nora montre son propre nez au boulanger.": {
+    "4": {
+      "wordId": "V1320",
+      "lemma": "nez",
+      "pos": "名词",
+      "meaning": "鼻子（阳性）",
+      "reason": "按本书原句核对的形式。"
+    },
+    "27": {
+      "wordId": "V1321",
+      "lemma": "montrer",
+      "pos": "动词",
+      "meaning": "展示、表现（动词现在时）；la montre为手表",
+      "reason": "句中形式 montre → montrer"
+    },
+    "45": {
+      "wordId": "V1320",
+      "lemma": "nez",
+      "pos": "名词",
+      "meaning": "鼻子（阳性）",
+      "reason": "按本书原句核对的形式。"
+    },
+    "49": {
+      "wordId": "V0001",
+      "lemma": "au",
+      "pos": "",
+      "meaning": "à + le 的缩合；在／到",
+      "reason": "按本书原句核对的形式。"
+    }
+  },
+  "Le boulanger regarde le chat et commence à rire.": {
+    "24": {
+      "wordId": "V1310",
+      "lemma": "chat",
+      "pos": "名词",
+      "meaning": "猫",
+      "reason": "按本书原句核对的形式。"
+    },
+    "43": {
+      "wordId": "V1313",
+      "lemma": "rire",
+      "pos": "动词",
+      "meaning": "笑；发笑",
+      "reason": "按本书原句核对的形式。"
+    }
+  },
+  "Il explique que Minuit aime dormir près des sacs de farine.": {
+    "44": {
+      "wordId": "V1002",
+      "lemma": "sacs",
+      "pos": "",
+      "meaning": "包（复数）",
+      "reason": "按本书原句核对的形式。"
+    },
+    "52": {
+      "wordId": "V1322",
+      "lemma": "farine",
+      "pos": "名词",
+      "meaning": "面粉",
+      "reason": "按本书原句核对的形式。"
+    }
+  },
+  "Nora demande si le chat habite ici depuis longtemps.": {
+    "19": {
+      "wordId": "V1310",
+      "lemma": "chat",
+      "pos": "名词",
+      "meaning": "猫",
+      "reason": "按本书原句核对的形式。"
+    }
+  },
+  "Le boulanger répond que le chat vient chaque matin depuis un mois.": {
+    "13": {
+      "wordId": "V0687",
+      "lemma": "répondre",
+      "pos": "",
+      "meaning": "回答",
+      "reason": "句中形式 répond → répondre"
+    },
+    "27": {
+      "wordId": "V1310",
+      "lemma": "chat",
+      "pos": "名词",
+      "meaning": "猫",
+      "reason": "按本书原句核对的形式。"
+    },
+    "58": {
+      "wordId": "V0830",
+      "lemma": "un",
+      "pos": "冠词",
+      "meaning": "一个；这里用于引入尚未特指的事物",
+      "reason": "和后面的名词连起来理解，不必每次都强调数量“一”。"
+    }
+  },
+  "Il lui donne un peu à manger et une boîte pour dormir.": {
+    "13": {
+      "wordId": "V0830",
+      "lemma": "un",
+      "pos": "冠词",
+      "meaning": "一个；这里用于引入尚未特指的事物",
+      "reason": "和后面的名词连起来理解，不必每次都强调数量“一”。"
+    },
+    "32": {
+      "wordId": "V0830",
+      "lemma": "une",
+      "pos": "冠词",
+      "meaning": "一个；这里用于引入尚未特指的事物",
+      "reason": "和后面的名词连起来理解，不必每次都强调数量“一”。"
+    }
+  },
+  "Il ne connaît pas son nom, alors il l’appelle Croissant.": {
+    "3": {
+      "wordId": "V0530",
+      "lemma": "ne…pas",
+      "pos": "",
+      "meaning": "不……",
+      "reason": "这里使用整个表达 ne…pas，不是逐词相加的意思。"
+    },
+    "14": {
+      "wordId": "V0530",
+      "lemma": "ne…pas",
+      "pos": "",
+      "meaning": "不……",
+      "reason": "这里使用整个表达 ne…pas，不是逐词相加的意思。"
+    }
+  },
+  "Nora regarde le collier rouge : Minuit est toujours écrit dessus.": {
+    "58": {
+      "wordId": "V1323",
+      "lemma": "dessus",
+      "pos": "副词",
+      "meaning": "在上面；这里指项圈上",
+      "reason": "按本书原句核对的形式。"
+    }
+  },
+  "À ce moment, un homme passe devant la porte et appelle le chat.": {
+    "13": {
+      "wordId": "V0830",
+      "lemma": "un",
+      "pos": "冠词",
+      "meaning": "一个；这里用于引入尚未特指的事物",
+      "reason": "和后面的名词连起来理解，不必每次都强调数量“一”。"
+    },
+    "35": {
+      "wordId": "V0453",
+      "lemma": "la",
+      "pos": "冠词",
+      "meaning": "定冠词：指明所说的是哪个人或事物",
+      "reason": "这里与后面的名词组成名词短语。"
+    },
+    "58": {
+      "wordId": "V1310",
+      "lemma": "chat",
+      "pos": "名词",
+      "meaning": "猫",
+      "reason": "按本书原句核对的形式。"
+    }
+  },
+  "Il lui dit bonjour et l’appelle Capitaine.": {
+    "32": {
+      "wordId": "V1324",
+      "lemma": "capitaine",
+      "pos": "名词",
+      "meaning": "船长",
+      "reason": "按本书原句核对的形式。"
+    }
+  },
+  "L’après-midi, Nora retrouve Paul devant son immeuble.": {
+    "19": {
+      "wordId": "V1325",
+      "lemma": "retrouver",
+      "pos": "动词",
+      "meaning": "重新找到；重逢",
+      "reason": "句中形式 retrouve → retrouver"
+    }
+  },
+  "Il l’invite à prendre un café chez lui.": {
+    "22": {
+      "wordId": "V0830",
+      "lemma": "un",
+      "pos": "冠词",
+      "meaning": "一个；这里用于引入尚未特指的事物",
+      "reason": "和后面的名词连起来理解，不必每次都强调数量“一”。"
+    }
+  },
+  "Le chat les suit et monte l’escalier avant eux.": {
+    "3": {
+      "wordId": "V1310",
+      "lemma": "chat",
+      "pos": "名词",
+      "meaning": "猫",
+      "reason": "按本书原句核对的形式。"
+    },
+    "8": {
+      "wordId": "V0453",
+      "lemma": "les",
+      "pos": "冠词",
+      "meaning": "定冠词：指明所说的是哪个人或事物",
+      "reason": "这里与后面的名词组成名词短语。"
+    },
+    "20": {
+      "wordId": "V1326",
+      "lemma": "monter",
+      "pos": "动词",
+      "meaning": "升起；上升",
+      "reason": "句中形式 monte → monter"
+    },
+    "26": {
+      "wordId": "V1327",
+      "lemma": "escalier",
+      "pos": "名词",
+      "meaning": "楼梯",
+      "reason": "按本书原句核对的形式。"
+    },
+    "43": {
+      "wordId": "V1328",
+      "lemma": "eux",
+      "pos": "代词",
+      "meaning": "他们（重读代词）",
+      "reason": "按本书原句核对的形式。"
+    }
+  },
+  "Dans le salon, une assiette attend déjà sous la table.": {
+    "15": {
+      "wordId": "V0830",
+      "lemma": "une",
+      "pos": "冠词",
+      "meaning": "一个；这里用于引入尚未特指的事物",
+      "reason": "和后面的名词连起来理解，不必每次都强调数量“一”。"
+    },
+    "19": {
+      "wordId": "V1312",
+      "lemma": "assiette",
+      "pos": "名词",
+      "meaning": "盘子",
+      "reason": "按本书原句核对的形式。"
+    },
+    "45": {
+      "wordId": "V0453",
+      "lemma": "la",
+      "pos": "冠词",
+      "meaning": "定冠词：指明所说的是哪个人或事物",
+      "reason": "这里与后面的名词组成名词短语。"
+    }
+  },
+  "Paul pose du poisson dedans, et Minuit mange sans hésiter.": {
+    "21": {
+      "wordId": "V1329",
+      "lemma": "dedans",
+      "pos": "副词",
+      "meaning": "在里面；指放进盘子里",
+      "reason": "从前一句的 assiette 找到 dedans 所指的容器。"
+    },
+    "10": {
+      "wordId": "V1350",
+      "lemma": "du",
+      "pos": "冠词／缩合形式",
+      "meaning": "de + le 的缩合；也可为部分冠词",
+      "reason": "本书原句中的语法形式。"
+    }
+  },
+  "Nora regarde le grand fauteuil bleu près de la fenêtre.": {
+    "22": {
+      "wordId": "V1330",
+      "lemma": "fauteuil",
+      "pos": "名词",
+      "meaning": "扶手椅",
+      "reason": "按本书原句核对的形式。"
+    },
+    "44": {
+      "wordId": "V0453",
+      "lemma": "la",
+      "pos": "冠词",
+      "meaning": "定冠词：指明所说的是哪个人或事物",
+      "reason": "这里与后面的名词组成名词短语。"
+    }
+  },
+  "« C’est sa place », dit Paul.": {
+    "8": {
+      "wordId": "V0760",
+      "lemma": "sa",
+      "pos": "",
+      "meaning": "他／她的（sa 阴性单数；ses 复数）",
+      "reason": "按本书原句核对的形式。"
+    }
+  },
+  "Nora demande : « Il vient ici tous les jours ? »": {
+    "35": {
+      "wordId": "V0453",
+      "lemma": "les",
+      "pos": "冠词",
+      "meaning": "定冠词：指明所说的是哪个人或事物",
+      "reason": "这里与后面的名词组成名词短语。"
+    }
+  },
+  "Nora appelle le boulanger et lui raconte la visite.": {
+    "33": {
+      "wordId": "V1331",
+      "lemma": "raconter",
+      "pos": "动词",
+      "meaning": "讲述",
+      "reason": "句中形式 raconte → raconter"
+    },
+    "41": {
+      "wordId": "V0453",
+      "lemma": "la",
+      "pos": "冠词",
+      "meaning": "定冠词：指明所说的是哪个人或事物",
+      "reason": "这里与后面的名词组成名词短语。"
+    }
+  },
+  "Le boulanger répète : « L’après-midi ? »": {
+    "13": {
+      "wordId": "V1332",
+      "lemma": "répéter",
+      "pos": "动词",
+      "meaning": "重复；第三人称单数现在时",
+      "reason": "句中形式 répète → répéter"
+    }
+  },
+  "Nora pense au poulet du soir et regarde Paul.": {
+    "11": {
+      "wordId": "V0001",
+      "lemma": "au",
+      "pos": "",
+      "meaning": "à + le 的缩合；在／到",
+      "reason": "按本书原句核对的形式。"
+    },
+    "21": {
+      "wordId": "V1350",
+      "lemma": "du",
+      "pos": "冠词／缩合形式",
+      "meaning": "de + le 的缩合；也可为部分冠词",
+      "reason": "本书原句中的语法形式。"
+    }
+  },
+  "Tous les deux regardent le chat.": {
+    "5": {
+      "wordId": "V0453",
+      "lemma": "les",
+      "pos": "冠词",
+      "meaning": "定冠词：指明所说的是哪个人或事物",
+      "reason": "这里与后面的名词组成名词短语。"
+    },
+    "27": {
+      "wordId": "V1310",
+      "lemma": "chat",
+      "pos": "名词",
+      "meaning": "猫",
+      "reason": "按本书原句核对的形式。"
+    }
+  },
+  "Minuit commence tranquillement à se laver.": {
+    "16": {
+      "wordId": "V1333",
+      "lemma": "tranquillement",
+      "pos": "副词",
+      "meaning": "安静地；平静地",
+      "reason": "按本书原句核对的形式。"
+    }
+  },
+  "Dimanche matin, la chaise de Nora reste vide.": {
+    "16": {
+      "wordId": "V0453",
+      "lemma": "la",
+      "pos": "冠词",
+      "meaning": "定冠词：指明所说的是哪个人或事物",
+      "reason": "这里与后面的名词组成名词短语。"
+    },
+    "40": {
+      "wordId": "V1319",
+      "lemma": "vide",
+      "pos": "形容词",
+      "meaning": "空的",
+      "reason": "按本书原句核对的形式。"
+    }
+  },
+  "À midi, Paul descend avec une assiette de poisson encore pleine.": {
+    "13": {
+      "wordId": "V1334",
+      "lemma": "descendre",
+      "pos": "动词",
+      "meaning": "下来；走下（第三人称单数）",
+      "reason": "句中形式 descend → descendre"
+    },
+    "26": {
+      "wordId": "V0830",
+      "lemma": "une",
+      "pos": "冠词",
+      "meaning": "一个；这里用于引入尚未特指的事物",
+      "reason": "和后面的名词连起来理解，不必每次都强调数量“一”。"
+    },
+    "30": {
+      "wordId": "V1312",
+      "lemma": "assiette",
+      "pos": "名词",
+      "meaning": "盘子",
+      "reason": "按本书原句核对的形式。"
+    },
+    "57": {
+      "wordId": "V0609",
+      "lemma": "pleine",
+      "pos": "",
+      "meaning": "满的；充满的（阴性）",
+      "reason": "按本书原句核对的形式。"
+    }
+  },
+  "Devant la boulangerie, le boulanger les attend, un peu inquiet.": {
+    "7": {
+      "wordId": "V0453",
+      "lemma": "la",
+      "pos": "冠词",
+      "meaning": "定冠词：指明所说的是哪个人或事物",
+      "reason": "这里与后面的名词组成名词短语。"
+    },
+    "36": {
+      "wordId": "V0453",
+      "lemma": "les",
+      "pos": "冠词",
+      "meaning": "定冠词：指明所说的是哪个人或事物",
+      "reason": "这里与后面的名词组成名词短语。"
+    },
+    "48": {
+      "wordId": "V0830",
+      "lemma": "un",
+      "pos": "冠词",
+      "meaning": "一个；这里用于引入尚未特指的事物",
+      "reason": "和后面的名词连起来理解，不必每次都强调数量“一”。"
+    },
+    "55": {
+      "wordId": "V1335",
+      "lemma": "inquiet",
+      "pos": "形容词",
+      "meaning": "担心的",
+      "reason": "按本书原句核对的形式。"
+    }
+  },
+  "Ils cherchent ensemble dans la rue, mais personne ne voit le chat.": {
+    "28": {
+      "wordId": "V0453",
+      "lemma": "la",
+      "pos": "冠词",
+      "meaning": "定冠词：指明所说的是哪个人或事物",
+      "reason": "这里与后面的名词组成名词短语。"
+    },
+    "50": {
+      "wordId": "V0530",
+      "lemma": "ne",
+      "pos": "",
+      "meaning": "ne…pas：不（否定结构）",
+      "reason": "按本书原句核对的形式。"
+    },
+    "61": {
+      "wordId": "V1310",
+      "lemma": "chat",
+      "pos": "名词",
+      "meaning": "猫",
+      "reason": "按本书原句核对的形式。"
+    },
+    "0": {
+      "wordId": "V1351",
+      "lemma": "ils",
+      "pos": "主语代词",
+      "meaning": "他们（主语）",
+      "reason": "本书原句中的语法形式。"
+    }
+  },
+  "Paul appelle Capitaine et regarde sous les voitures.": {
+    "13": {
+      "wordId": "V1324",
+      "lemma": "capitaine",
+      "pos": "名词",
+      "meaning": "船长",
+      "reason": "按本书原句核对的形式。"
+    },
+    "39": {
+      "wordId": "V0453",
+      "lemma": "les",
+      "pos": "冠词",
+      "meaning": "定冠词：指明所说的是哪个人或事物",
+      "reason": "这里与后面的名词组成名词短语。"
+    }
+  },
+  "Le boulanger appelle Croissant et ouvre son sac de farine.": {
+    "34": {
+      "wordId": "V0569",
+      "lemma": "ouvre",
+      "pos": "",
+      "meaning": "ouvrir 的变位：打开",
+      "reason": "按本书原句核对的形式。"
+    },
+    "51": {
+      "wordId": "V1322",
+      "lemma": "farine",
+      "pos": "名词",
+      "meaning": "面粉",
+      "reason": "按本书原句核对的形式。"
+    }
+  },
+  "Nora préfère regarder les fenêtres, car Minuit aime les entrées discrètes.": {
+    "22": {
+      "wordId": "V0453",
+      "lemma": "les",
+      "pos": "冠词",
+      "meaning": "定冠词：指明所说的是哪个人或事物",
+      "reason": "这里与后面的名词组成名词短语。"
+    },
+    "52": {
+      "wordId": "V0453",
+      "lemma": "les",
+      "pos": "冠词",
+      "meaning": "定冠词：指明所说的是哪个人或事物",
+      "reason": "这里与后面的名词组成名词短语。"
+    },
+    "64": {
+      "wordId": "V1336",
+      "lemma": "discret",
+      "pos": "形容词",
+      "meaning": "不引人注意的、悄悄的；阴性复数",
+      "reason": "句中形式 discrètes → discret"
+    }
+  },
+  "Au bout de la rue, elle remarque une trace blanche sur une porte.": {
+    "0": {
+      "wordId": "V0001",
+      "lemma": "au",
+      "pos": "",
+      "meaning": "à + le 的缩合；在／到",
+      "reason": "按本书原句核对的形式。"
+    },
+    "3": {
+      "wordId": "V1337",
+      "lemma": "bout",
+      "pos": "名词",
+      "meaning": "尽头",
+      "reason": "按本书原句核对的形式。"
+    },
+    "11": {
+      "wordId": "V0453",
+      "lemma": "la",
+      "pos": "冠词",
+      "meaning": "定冠词：指明所说的是哪个人或事物",
+      "reason": "这里与后面的名词组成名词短语。"
+    },
+    "24": {
+      "wordId": "V1315",
+      "lemma": "remarquer",
+      "pos": "动词",
+      "meaning": "注意到",
+      "reason": "句中形式 remarque → remarquer"
+    },
+    "33": {
+      "wordId": "V0830",
+      "lemma": "une",
+      "pos": "冠词",
+      "meaning": "一个；这里用于引入尚未特指的事物",
+      "reason": "和后面的名词连起来理解，不必每次都强调数量“一”。"
+    },
+    "37": {
+      "wordId": "V1338",
+      "lemma": "trace",
+      "pos": "名词",
+      "meaning": "痕迹（阴性）",
+      "reason": "按本书原句核对的形式。"
+    },
+    "55": {
+      "wordId": "V0830",
+      "lemma": "une",
+      "pos": "冠词",
+      "meaning": "一个；这里用于引入尚未特指的事物",
+      "reason": "和后面的名词连起来理解，不必每次都强调数量“一”。"
+    }
+  },
+  "C’est la porte de la petite bibliothèque du quartier.": {
+    "6": {
+      "wordId": "V0453",
+      "lemma": "la",
+      "pos": "冠词",
+      "meaning": "定冠词：指明所说的是哪个人或事物",
+      "reason": "这里与后面的名词组成名词短语。"
+    },
+    "18": {
+      "wordId": "V0453",
+      "lemma": "la",
+      "pos": "冠词",
+      "meaning": "定冠词：指明所说的是哪个人或事物",
+      "reason": "这里与后面的名词组成名词短语。"
+    },
+    "21": {
+      "wordId": "V0596",
+      "lemma": "petite",
+      "pos": "",
+      "meaning": "小的（阴性）",
+      "reason": "按本书原句核对的形式。"
+    },
+    "41": {
+      "wordId": "V1350",
+      "lemma": "du",
+      "pos": "冠词／缩合形式",
+      "meaning": "de + le 的缩合；也可为部分冠词",
+      "reason": "本书原句中的语法形式。"
+    }
+  },
+  "Sur la vitre, une affiche annonce que la bibliothèque ouvre le dimanche.": {
+    "4": {
+      "wordId": "V0453",
+      "lemma": "la",
+      "pos": "冠词",
+      "meaning": "定冠词：指明所说的是哪个人或事物",
+      "reason": "这里与后面的名词组成名词短语。"
+    },
+    "7": {
+      "wordId": "V1339",
+      "lemma": "vitre",
+      "pos": "名词",
+      "meaning": "窗玻璃（阴性）",
+      "reason": "按本书原句核对的形式。"
+    },
+    "14": {
+      "wordId": "V0830",
+      "lemma": "une",
+      "pos": "冠词",
+      "meaning": "一个；这里用于引入尚未特指的事物",
+      "reason": "和后面的名词连起来理解，不必每次都强调数量“一”。"
+    },
+    "26": {
+      "wordId": "V1340",
+      "lemma": "annoncer",
+      "pos": "动词",
+      "meaning": "告知、宣布；告示写明开放时间",
+      "reason": "主语是 affiche，annonce 后面用 que 引出告知内容。"
+    },
+    "38": {
+      "wordId": "V0453",
+      "lemma": "la",
+      "pos": "冠词",
+      "meaning": "定冠词：指明所说的是哪个人或事物",
+      "reason": "这里与后面的名词组成名词短语。"
+    },
+    "54": {
+      "wordId": "V0569",
+      "lemma": "ouvre",
+      "pos": "",
+      "meaning": "ouvrir 的变位：打开",
+      "reason": "按本书原句核对的形式。"
+    }
+  },
+  "Nora pousse la porte et entend une femme parler doucement.": {
+    "5": {
+      "wordId": "V1341",
+      "lemma": "pousser",
+      "pos": "动词",
+      "meaning": "推动；促使",
+      "reason": "句中形式 pousse → pousser"
+    },
+    "12": {
+      "wordId": "V0453",
+      "lemma": "la",
+      "pos": "冠词",
+      "meaning": "定冠词：指明所说的是哪个人或事物",
+      "reason": "这里与后面的名词组成名词短语。"
+    },
+    "31": {
+      "wordId": "V0830",
+      "lemma": "une",
+      "pos": "冠词",
+      "meaning": "一个；这里用于引入尚未特指的事物",
+      "reason": "和后面的名词连起来理解，不必每次都强调数量“一”。"
+    }
+  },
+  "Elle demande à quelqu’un de laisser sa place aux lecteurs.": {
+    "36": {
+      "wordId": "V0760",
+      "lemma": "sa",
+      "pos": "",
+      "meaning": "他／她的（sa 阴性单数；ses 复数）",
+      "reason": "按本书原句核对的形式。"
+    },
+    "45": {
+      "wordId": "V0001",
+      "lemma": "aux",
+      "pos": "",
+      "meaning": "à + les 的缩合；在／到",
+      "reason": "按本书原句核对的形式。"
+    }
+  },
+  "Minuit est là, sur une chaise, devant un livre ouvert.": {
+    "19": {
+      "wordId": "V0830",
+      "lemma": "une",
+      "pos": "冠词",
+      "meaning": "一个；这里用于引入尚未特指的事物",
+      "reason": "和后面的名词连起来理解，不必每次都强调数量“一”。"
+    },
+    "38": {
+      "wordId": "V0830",
+      "lemma": "un",
+      "pos": "冠词",
+      "meaning": "一个；这里用于引入尚未特指的事物",
+      "reason": "和后面的名词连起来理解，不必每次都强调数量“一”。"
+    }
+  },
+  "La femme se présente : elle s’appelle Lucie et travaille ici.": {
+    "0": {
+      "wordId": "V0453",
+      "lemma": "la",
+      "pos": "冠词",
+      "meaning": "定冠词：指明所说的是哪个人或事物",
+      "reason": "这里与后面的名词组成名词短语。"
+    }
+  },
+  "Elle explique que le Professeur occupe souvent la meilleure place.": {
+    "47": {
+      "wordId": "V0453",
+      "lemma": "la",
+      "pos": "冠词",
+      "meaning": "定冠词：指明所说的是哪个人或事物",
+      "reason": "这里与后面的名词组成名词短语。"
+    },
+    "50": {
+      "wordId": "V1342",
+      "lemma": "meilleur",
+      "pos": "形容词",
+      "meaning": "更好的；最好的（阴性）",
+      "reason": "句中形式 meilleure → meilleur"
+    },
+    "60": {
+      "wordId": "V1343",
+      "lemma": "placer",
+      "pos": "动词",
+      "meaning": "摆放；安置",
+      "reason": "这里是 placer 的动词形式。"
+    }
+  },
+  "Nora regarde Paul, puis le boulanger : encore un autre nom.": {
+    "46": {
+      "wordId": "V0830",
+      "lemma": "un",
+      "pos": "冠词",
+      "meaning": "一个；这里用于引入尚未特指的事物",
+      "reason": "和后面的名词连起来理解，不必每次都强调数量“一”。"
+    }
+  },
+  "Lucie connaît bien le chat, car il habite chez elle.": {
+    "22": {
+      "wordId": "V1310",
+      "lemma": "chat",
+      "pos": "名词",
+      "meaning": "猫",
+      "reason": "按本书原句核对的形式。"
+    }
+  },
+  "Son vrai nom est Minuit, et son collier porte son nom.": {
+    "40": {
+      "wordId": "V1344",
+      "lemma": "porter",
+      "pos": "动词",
+      "meaning": "带有、写有；项圈上写着它的名字",
+      "reason": "porte 是 porter 的变位，不是门这个名词。"
+    }
+  },
+  "Elle habite derrière la bibliothèque et laisse sa fenêtre ouverte.": {
+    "21": {
+      "wordId": "V0453",
+      "lemma": "la",
+      "pos": "冠词",
+      "meaning": "定冠词：指明所说的是哪个人或事物",
+      "reason": "这里与后面的名词组成名词短语。"
+    },
+    "47": {
+      "wordId": "V0760",
+      "lemma": "sa",
+      "pos": "",
+      "meaning": "他／她的（sa 阴性单数；ses 复数）",
+      "reason": "按本书原句核对的形式。"
+    }
+  },
+  "Le dimanche, Minuit vient écouter les histoires pour les enfants.": {
+    "34": {
+      "wordId": "V0453",
+      "lemma": "les",
+      "pos": "冠词",
+      "meaning": "定冠词：指明所说的是哪个人或事物",
+      "reason": "这里与后面的名词组成名词短语。"
+    },
+    "53": {
+      "wordId": "V0453",
+      "lemma": "les",
+      "pos": "冠词",
+      "meaning": "定冠词：指明所说的是哪个人或事物",
+      "reason": "这里与后面的名词组成名词短语。"
+    },
+    "57": {
+      "wordId": "V0286",
+      "lemma": "enfants",
+      "pos": "",
+      "meaning": "孩子们",
+      "reason": "按本书原句核对的形式。"
+    }
+  },
+  "Enfin, il vient surtout dormir au milieu des enfants.": {
+    "31": {
+      "wordId": "V0001",
+      "lemma": "au",
+      "pos": "",
+      "meaning": "à + le 的缩合；在／到",
+      "reason": "按本书原句核对的形式。"
+    },
+    "34": {
+      "wordId": "V1345",
+      "lemma": "milieu",
+      "pos": "名词",
+      "meaning": "中间；au milieu 在中间",
+      "reason": "按本书原句核对的形式。"
+    },
+    "45": {
+      "wordId": "V0286",
+      "lemma": "enfants",
+      "pos": "",
+      "meaning": "孩子们",
+      "reason": "按本书原句核对的形式。"
+    }
+  },
+  "Paul montre la photo du fauteuil, et le boulanger parle de sa boîte.": {
+    "5": {
+      "wordId": "V1321",
+      "lemma": "montrer",
+      "pos": "动词",
+      "meaning": "展示、表现（动词现在时）；la montre为手表",
+      "reason": "句中形式 montre → montrer"
+    },
+    "12": {
+      "wordId": "V0453",
+      "lemma": "la",
+      "pos": "冠词",
+      "meaning": "定冠词：指明所说的是哪个人或事物",
+      "reason": "这里与后面的名词组成名词短语。"
+    },
+    "24": {
+      "wordId": "V1330",
+      "lemma": "fauteuil",
+      "pos": "名词",
+      "meaning": "扶手椅",
+      "reason": "按本书原句核对的形式。"
+    },
+    "59": {
+      "wordId": "V0760",
+      "lemma": "sa",
+      "pos": "",
+      "meaning": "他／她的（sa 阴性单数；ses 复数）",
+      "reason": "按本书原句核对的形式。"
+    },
+    "21": {
+      "wordId": "V1350",
+      "lemma": "du",
+      "pos": "冠词／缩合形式",
+      "meaning": "de + le 的缩合；也可为部分冠词",
+      "reason": "本书原句中的语法形式。"
+    }
+  },
+  "Lucie rit et dit que Minuit aime beaucoup ses voisins.": {
+    "6": {
+      "wordId": "V1313",
+      "lemma": "rire",
+      "pos": "动词",
+      "meaning": "笑；rire 的第三人称单数现在时",
+      "reason": "句中形式 rit → rire"
+    },
+    "42": {
+      "wordId": "V0760",
+      "lemma": "ses",
+      "pos": "",
+      "meaning": "他／她的（sa 阴性单数；ses 复数）",
+      "reason": "按本书原句核对的形式。"
+    }
+  },
+  "Nora précise que Minuit aime aussi beaucoup leurs cuisines.": {
+    "44": {
+      "wordId": "V0462",
+      "lemma": "leurs",
+      "pos": "",
+      "meaning": "他们的；她们的（复数名词前）",
+      "reason": "按本书原句核对的形式。"
+    }
+  },
+  "Le soir, Nora invite ses trois voisins à manger chez elle.": {
+    "21": {
+      "wordId": "V0760",
+      "lemma": "ses",
+      "pos": "",
+      "meaning": "他／她的（sa 阴性单数；ses 复数）",
+      "reason": "按本书原句核对的形式。"
+    }
+  },
+  "Paul apporte deux chaises, et Lucie en apporte une autre.": {
+    "18": {
+      "wordId": "V1241",
+      "lemma": "chaises",
+      "pos": "",
+      "meaning": "椅子",
+      "reason": "按本书原句核对的形式。"
+    },
+    "47": {
+      "wordId": "V0830",
+      "lemma": "une",
+      "pos": "冠词",
+      "meaning": "一个；这里用于引入尚未特指的事物",
+      "reason": "和后面的名词连起来理解，不必每次都强调数量“一”。"
+    }
+  },
+  "Le boulanger arrive avec du pain et un gâteau au chocolat.": {
+    "36": {
+      "wordId": "V0830",
+      "lemma": "un",
+      "pos": "冠词",
+      "meaning": "一个；这里用于引入尚未特指的事物",
+      "reason": "和后面的名词连起来理解，不必每次都强调数量“一”。"
+    },
+    "46": {
+      "wordId": "V0001",
+      "lemma": "au",
+      "pos": "",
+      "meaning": "à + le 的缩合；在／到",
+      "reason": "按本书原句核对的形式。"
+    },
+    "25": {
+      "wordId": "V1350",
+      "lemma": "du",
+      "pos": "冠词／缩合形式",
+      "meaning": "de + le 的缩合；也可为部分冠词",
+      "reason": "本书原句中的语法形式。"
+    }
+  },
+  "Cette fois, il y a quatre personnes et quatre chaises.": {
+    "0": {
+      "wordId": "V0118",
+      "lemma": "cette",
+      "pos": "",
+      "meaning": "这些／这个（指示形容词）",
+      "reason": "按本书原句核对的形式。"
+    },
+    "26": {
+      "wordId": "V0594",
+      "lemma": "personnes",
+      "pos": "",
+      "meaning": "人（复数）",
+      "reason": "按本书原句核对的形式。"
+    },
+    "46": {
+      "wordId": "V1241",
+      "lemma": "chaises",
+      "pos": "",
+      "meaning": "椅子",
+      "reason": "按本书原句核对的形式。"
+    }
+  },
+  "Nora prépare sa soupe, et tout le monde parle du chat.": {
+    "13": {
+      "wordId": "V0760",
+      "lemma": "sa",
+      "pos": "",
+      "meaning": "他／她的（sa 阴性单数；ses 复数）",
+      "reason": "按本书原句核对的形式。"
+    },
+    "49": {
+      "wordId": "V1310",
+      "lemma": "chat",
+      "pos": "名词",
+      "meaning": "猫",
+      "reason": "按本书原句核对的形式。"
+    },
+    "46": {
+      "wordId": "V1350",
+      "lemma": "du",
+      "pos": "冠词／缩合形式",
+      "meaning": "de + le 的缩合；也可为部分冠词",
+      "reason": "本书原句中的语法形式。"
+    }
+  },
+  "Lucie remercie ses voisins, mais propose de ne plus lui donner à manger.": {
+    "15": {
+      "wordId": "V0760",
+      "lemma": "ses",
+      "pos": "",
+      "meaning": "他／她的（sa 阴性单数；ses 复数）",
+      "reason": "按本书原句核对的形式。"
+    },
+    "44": {
+      "wordId": "V1118",
+      "lemma": "ne…plus",
+      "pos": "",
+      "meaning": "不再……",
+      "reason": "这里使用整个表达 ne…plus，不是逐词相加的意思。"
+    },
+    "47": {
+      "wordId": "V1118",
+      "lemma": "ne…plus",
+      "pos": "否定结构",
+      "meaning": "不再；这里是别再给猫喂吃的",
+      "reason": "ne plus 放在不定式 donner 前，表示停止继续做这件事。"
+    }
+  },
+  "Minuit a déjà ses repas chez elle et mange maintenant beaucoup trop.": {
+    "14": {
+      "wordId": "V0760",
+      "lemma": "ses",
+      "pos": "",
+      "meaning": "他／她的（sa 阴性单数；ses 复数）",
+      "reason": "按本书原句核对的形式。"
+    }
+  },
+  "Ils peuvent toujours lui offrir une place pour dormir et des caresses.": {
+    "32": {
+      "wordId": "V0830",
+      "lemma": "une",
+      "pos": "冠词",
+      "meaning": "一个；这里用于引入尚未特指的事物",
+      "reason": "和后面的名词连起来理解，不必每次都强调数量“一”。"
+    },
+    "61": {
+      "wordId": "V1346",
+      "lemma": "caresse",
+      "pos": "名词",
+      "meaning": "抚摸、爱抚；复数形式",
+      "reason": "句中形式 caresses → caresse"
+    },
+    "0": {
+      "wordId": "V1351",
+      "lemma": "ils",
+      "pos": "主语代词",
+      "meaning": "他们（主语）",
+      "reason": "本书原句中的语法形式。"
+    }
+  },
+  "Nora regarde sa chaise et demande où le chat va s’installer.": {
+    "13": {
+      "wordId": "V0760",
+      "lemma": "sa",
+      "pos": "",
+      "meaning": "他／她的（sa 阴性单数；ses 复数）",
+      "reason": "按本书原句核对的形式。"
+    },
+    "40": {
+      "wordId": "V1310",
+      "lemma": "chat",
+      "pos": "名词",
+      "meaning": "猫",
+      "reason": "按本书原句核对的形式。"
+    },
+    "48": {
+      "wordId": "V1347",
+      "lemma": "installer",
+      "pos": "代词式动词",
+      "meaning": "安顿；s’installer 表示坐好、安顿下来",
+      "reason": "按本书原句核对的形式。"
+    }
+  },
+  "Personne ne répond, car un bruit vient de la cuisine.": {
+    "9": {
+      "wordId": "V0530",
+      "lemma": "ne",
+      "pos": "",
+      "meaning": "ne…pas：不（否定结构）",
+      "reason": "按本书原句核对的形式。"
+    },
+    "12": {
+      "wordId": "V0687",
+      "lemma": "répondre",
+      "pos": "",
+      "meaning": "回答",
+      "reason": "句中形式 répond → répondre"
+    },
+    "24": {
+      "wordId": "V0830",
+      "lemma": "un",
+      "pos": "冠词",
+      "meaning": "一个；这里用于引入尚未特指的事物",
+      "reason": "和后面的名词连起来理解，不必每次都强调数量“一”。"
+    },
+    "27": {
+      "wordId": "V1348",
+      "lemma": "bruit",
+      "pos": "名词",
+      "meaning": "噪声；声响（阳性）",
+      "reason": "按本书原句核对的形式。"
+    },
+    "42": {
+      "wordId": "V0453",
+      "lemma": "la",
+      "pos": "冠词",
+      "meaning": "定冠词：指明所说的是哪个人或事物",
+      "reason": "这里与后面的名词组成名词短语。"
+    }
+  },
+  "Minuit dort déjà dans la boîte vide du gâteau.": {
+    "22": {
+      "wordId": "V0453",
+      "lemma": "la",
+      "pos": "冠词",
+      "meaning": "定冠词：指明所说的是哪个人或事物",
+      "reason": "这里与后面的名词组成名词短语。"
+    },
+    "31": {
+      "wordId": "V1319",
+      "lemma": "vide",
+      "pos": "形容词",
+      "meaning": "空的",
+      "reason": "按本书原句核对的形式。"
+    },
+    "36": {
+      "wordId": "V1350",
+      "lemma": "du",
+      "pos": "冠词／缩合形式",
+      "meaning": "de + le 的缩合；也可为部分冠词",
+      "reason": "本书原句中的语法形式。"
+    }
+  },
+  "Devant lui, sur le carton, Nora écrit son cinquième nom : Monsieur le Directeur.": {
+    "42": {
+      "wordId": "V1349",
+      "lemma": "cinquième",
+      "pos": "序数词",
+      "meaning": "第五个、第五的",
+      "reason": "按本书原句核对的形式。"
+    }
+  }
+}

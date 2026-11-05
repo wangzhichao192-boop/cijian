@@ -64,7 +64,7 @@ for(const [lemma,k] of Object.entries(lexicon)){
 const extraTranslations=JSON.parse(fs.readFileSync('scripts/extra-translations.json','utf8'));
 for(const [fr,zh] of Object.entries(extraTranslations)){if(!corpus.has(fr))throw Error('Stale supplemental sentence translation: '+fr);translations[fr]=zh;}
 for(const w of data.words)if(!wordLexicon[w.id].examples?.length)wordLexicon[w.id].examples=lexicon[bare(w.word)]?.examples||[];
-const result={version:2,curated:curatedContexts,reviewed:'2026-10-28',lexicon,wordLexicon,glossary,articles,translations,notes:specific,contexts,sourceHash:crypto.createHash('sha256').update(JSON.stringify([...corpus])).digest('hex'),coverage:{detailedEntries:Object.keys(lexicon).length,personalEntries:Object.keys(wordLexicon).length,contextTexts:corpus.size,occurrences:Object.values(contexts).reduce((n,a)=>n+a.length,0),unresolvedForms:missing.size}};
+const result={version:2,curated:curatedContexts,reviewed:'2026-10-28',lexicon,wordLexicon,glossary,articles,translations,notes:specific,contexts,sourceHash:crypto.createHash('sha256').update(JSON.stringify([...corpus])).digest('hex'),coverage:{detailedEntries:Object.keys(lexicon).length,personalEntries:data.words.filter(w=>!w.referenceOnly).length,referenceEntries:data.words.filter(w=>w.referenceOnly).length,contextTexts:corpus.size,occurrences:Object.values(contexts).reduce((n,a)=>n+a.length,0),unresolvedForms:missing.size}};
 fs.writeFileSync('public/reader-data.json',JSON.stringify(result));
 fs.mkdirSync('work',{recursive:true});fs.writeFileSync('work/lookup-unresolved.txt',[...missing].sort().join('\n'));
 const exampleTexts=new Set([...Object.values(lexicon),...Object.values(wordLexicon)].flatMap(k=>k.examples.map(e=>e.fr)));

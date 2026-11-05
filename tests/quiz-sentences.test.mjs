@@ -14,7 +14,7 @@ test('all live questions have sentences and new contexts differ from reading tex
   const at=targetStart(c.example,c.target);assert.ok(at>=0,c.id);
   assert.ok(c.translation&&new Set([c.answer,...c.distractors]).size===4,c.id);
   if(!c.quizOnly)continue;
-  assert.ok(!readings.has(c.example),c.id);assert.ok(c.revision>=2,c.id);
+  assert.ok(!readings.has(c.example),c.id);assert.ok(c.revision>=(c.id.includes('-reference-')?1:2),c.id);
   const unit=sentences(c.example).find(s=>at>=s.start&&at<s.end);
   const t=tokens(unit.text).find(t=>t.start<at-unit.start+c.target.length&&t.end>at-unit.start);
   const r=engine.resolve(unit.text,t.text,t.start);

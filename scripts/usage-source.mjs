@@ -11,6 +11,7 @@ export function loadWordUsage(words, curated) {
    authored[id]=k;
   }
  }
+ for(const entry of JSON.parse(fs.readFileSync(new URL('book-reference-source.json',import.meta.url),'utf8')))authored[entry.id]=entry.usage;
  const known=new Set(words.map(w=>w.id)),result={};
  for(const id of Object.keys(authored))if(!known.has(id))throw Error('Unknown dictionary ID: '+id);
  for(const w of words) {

@@ -1021,5 +1021,40 @@
     "lemma": "chauffer",
     "meaning": "加热；这里指烧水",
     "pos": "动词"
+  },
+  "radiateur": {
+    "lemma": "radiateur",
+    "meaning": "暖气；散热器",
+    "pos": "例句辅助词典"
+  },
+  "pull": {
+    "lemma": "pull",
+    "meaning": "毛衣",
+    "pos": "例句辅助词典"
+  },
+  "propriétaire": {
+    "lemma": "propriétaire",
+    "meaning": "主人；所有者",
+    "pos": "例句辅助词典"
+  },
+  "rez-de-chaussée": {
+    "lemma": "rez-de-chaussée",
+    "meaning": "底层；一楼",
+    "pos": "例句辅助词典"
+  },
+  "signe": {
+    "lemma": "signe",
+    "meaning": "手势；标志",
+    "pos": "例句辅助词典"
+  },
+  "troisième": {
+    "lemma": "troisième",
+    "meaning": "第三",
+    "pos": "例句辅助词典"
+  },
+  "vase": {
+    "lemma": "vase",
+    "meaning": "花瓶",
+    "pos": "例句辅助词典"
   }
 }
