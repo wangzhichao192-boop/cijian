@@ -116,7 +116,23 @@ export function reviewQueue(cards,{topic='all',includeAssigned=false,...options}
  const assigned=readingAssignments(options.events||[],options.today||dayKey());
  return dailyReviewPlan(cards,options).items.filter(r=>(topic==='all'||r.card.group===topic)&&(includeAssigned||!assigned.has(senseKey(r.card))));
 }
+// A practical ease estimate, not a tested CEFR level or a mastery judgement.
+const basicCleanupWords=new Set(normalize("bonjour|bonsoir|salut|merci|oui|non|au revoir|pardon|s'il vous plaît|un|deux|trois|quatre|cinq|six|sept|huit|neuf|dix|onze|douze|treize|quatorze|quinze|seize|vingt|trente|zéro|lundi|mardi|mercredi|jeudi|vendredi|samedi|dimanche|janvier|février|mars|avril|mai|juin|juillet|août|septembre|octobre|novembre|décembre|père|mère|frère|sœur|famille|ami|amie|enfant|fils|fille|homme|femme|maison|chambre|table|chaise|livre|stylo|école|université|étudiant|professeur|français|anglais|chinois|chat|chien|eau|pain|lait|café|thé|riz|pomme|orange|banane|repas|matin|midi|soir|nuit|jour|semaine|mois|année|an|heure|minute|aujourd'hui|demain|hier|maintenant|ici|là|avec|sans|dans|sur|sous|et|mais|ou|je|tu|il|elle|nous|vous|ils|elles|moi|toi|mon|ma|mes|ton|ta|tes|son|sa|ses|grand|petit|bon|mauvais|beau|joli|chaud|froid|rouge|bleu|blanc|noir|vert|jaune|être|avoir|aller|venir|manger|boire|dormir|habiter|aimer|parler|écouter|regarder|lire|écrire|travailler|étudier|marcher|jouer|acheter|voiture|vélo|bus|train|rue|ville|pays|photo|cinéma|musique|football|sport|vacances|heureux|content|triste|fatigué").split('|'));
+export function easyReviewQueue(cards,{words=[],events=[],masteredOps=[],today=dayKey(),topic='all'}={}){
+ const plan=dailyReviewPlan(cards,{words,events,masteredOps,today}),byWord=new Map(words.map(w=>[w.id,w]));
+ const lexicalTier=row=>{
+  const w=byWord.get(row.card.wordId)||{},head=normalize(w.word||'').replace(/^(?:un \/ une|le \/ la|un|une|les|le|la) /,'');
+  // Additional senses get their own evidence; they don't inherit a basic headword's ease.
+  if(/-(?:meaning-)?0[2-9]$/.test(row.card.id)&&!successful(row))return 2;
+  if(basicCleanupWords.has(head))return 0;
+  if((w.sources||[]).some(source=>/^Leçon [1-5]$/.test(source)))return 1;
+  return 2;
+ };
+ const difficulty=row=>needsHelp(row)||(!successful(row)&&byWord.get(row.card.wordId)?.needsPractice)?1:0;
+ return [...plan.items,...plan.overflow].filter(row=>!row.advanced&&(topic==='all'||row.card.group===topic)).sort((a,b)=>difficulty(a)-difficulty(b)||lexicalTier(a)-lexicalTier(b)||Number(successful(b))-Number(successful(a))||(a.due||'9999').localeCompare(b.due||'9999')||a.card.id.localeCompare(b.card.id));
+}
 export function makeRound(cards, {mode='daily', topic='all', favorites=[], events=[], seed=dayKey(), ids=null,words=[],masteredOps=[]}={}) {
+  if(mode==='easy'&&!ids)return easyReviewQueue(cards,{words,events,masteredOps,topic,today:seed}).slice(0,50).map(r=>r.card.id);
   if(mode==='daily'&&!ids)return reviewQueue(cards,{words,events,masteredOps,topic,today:seed}).map(r=>r.card.id);
   let pool=cards.filter(c=>topic==='all'||c.group===topic); const wrong=mistakeIds(events);
   if(ids) pool=pool.filter(c=>ids.includes(c.id));

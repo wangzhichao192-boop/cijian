@@ -1,4 +1,4 @@
-import {escapeHtml as esc,isReading,isPlan} from './core.js?v=20261105-adaptive-1';
+import {escapeHtml as esc,isReading,isPlan} from './core.js?v=20261105-easy-1';
 export function renderEncounters(word,data,events){
  const articles=new Map(data.articles.map(a=>[a.id,a]));const learning=new Map(data.learningEvents.map(e=>[e.id,e]));
  const locations=word.encounters||[],mentions=word.eventMentions||[],attempts=events.filter(e=>e.wordId===word.id).sort((a,b)=>b.at.localeCompare(a.at)).slice(0,5);
