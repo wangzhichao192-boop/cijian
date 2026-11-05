@@ -112,3 +112,14 @@ MCP: get_review_queue returns current unified due senses and preferences; record
 scripts/review-source.json holds verified reading evidence (not raw conversations) and optional explicit same-sense aliases. Use node scripts/record-reading-review.mjs <verified JSON> to merge actual reading evidence or a plan by original event ID, then rebuild and publish in the same learning task. build-review.mjs supplies data.reviewEvents and strict per-article reviewUnits; it does not infer completion from generated text. The old vocabulary field 下次阅读 is only an initial due baseline; new 下次复习 is accepted. Future scheduling uses actual shared evidence, never a stale static date.
 
 Workspace instructions are in ../../法语阅读学习工作流指导.md and ../统一复习维护.md. This feature release itself imports no personal attempts, fabricates no reading and uses no new paid audio.
+
+## 2026-11-05 防积压与低负担日提前复习（用户最新要求）
+
+- 在原统一排期上增加负担调节，2026-11-05起生效。先按上海日期午夜前的真实证据和当前已学会排除，计算当天基础待处理池（到期项＋待建基线，含今日名额）；不把无日期旧词称为逾期。
+- 池中超过200个义项，已有成功证据、基础间隔至少3天且最近未失败／求助的词，安排间隔放宽到约1.5倍；超过500项则2倍，向上取整，最多60天。200／500／50／3天及倍率是本次实现采用的可调默认，不是科学最优值。
+- 延后日期＝基础到期日＋本级间隔的额外天数；从固定证据日期计算，不能每天以“今天＋间隔”无限后推。原始事件、成绩、基础间隔、升级累计与baseDue保留；这是负担调节，不是增加成功次数。负担下降可恢复基础安排。
+- 错误、明确遗忘、查词／需帮助仍次日到期、优先巩固；未建立成功基线的词不凭空延长。积压非常大时，仍需要逐步建立旧词基线，不承诺一键消除全部存量。
+- 当天原队列不足50项时，从未来3天内最近有成功证据的义项按到期日先后补到最多50项；不提前失败／需帮助项、不拉入没有成功证据的新项，也不把本次为减负后移的词又提前拉回。候选不足不强行凑满。
+- 提前正确／读懂后：按实际完成日＋当前基础间隔安排下次，不增加到期成功累计、不升级基础间隔；提前失败仍次日。此例外覆盖旧“提前只留证据、日期完全不变”，2026-11-05以前证据沿用原解释。
+- 每日100项仍是上限，50不是最低打卡要求；队列在日初证据上选定，完成占额且不自动补位。阅读、选择题、网站get_review_queue共用调节后的队列，assigned仍只表示安排；advanced标提前，loadAdjusted/baseDue说明放宽来源，adaptive给出负担与数量。
+- 本轮是规则及功能维护，不自动导入作答、不修改单词库或学习历史，不生成配音。

@@ -1,11 +1,11 @@
 import {migrateQuestionOrders,roundCounter,resumeReviewRound} from './quiz-round.js?v=20261026-counter-2';
 import {loadRecordings,playRecording,stopAudio,recordingFor as recordingForText} from './audio.js?v=20261025-paragraph-2';
-import {STORAGE_KEY,normalize,dayKey,escapeHtml as esc,shuffle,emptyState,mistakeIds,firstToday,makeRound,validateBackup,mergeBackup,mergeFavoriteOps,validateFavoriteOps,masteredIds,reviewQueue,reviewSchedule,choiceType,isForgotten,forgottenWordIds,isQuiz,isReading,isPlan,reviewEvents,readingAssignments,dailyReviewPlan,senseKey} from './core.js?v=20261026-performance-1';
+import {STORAGE_KEY,normalize,dayKey,escapeHtml as esc,shuffle,emptyState,mistakeIds,firstToday,makeRound,validateBackup,mergeBackup,mergeFavoriteOps,validateFavoriteOps,masteredIds,reviewQueue,reviewSchedule,choiceType,isForgotten,forgottenWordIds,isQuiz,isReading,isPlan,reviewEvents,readingAssignments,dailyReviewPlan,senseKey} from './core.js?v=20261105-adaptive-1';
 import {installInlineLookup} from './inline-lookup.js';
 import {initRelax} from './relax.js?v=20261025-paragraph-2';
 import {showSyncStatus} from './ui.js?v=20261023-visual';
-import {createReading} from './reading.js?v=20261028-usage-1';
-import {connectSync} from './sync.js?v=20261026-performance-1';
+import {createReading} from './reading.js?v=20261105-adaptive-1';
+import {connectSync} from './sync.js?v=20261105-adaptive-1';
 let sync,reading,cardHistory=[];
 const $=s=>document.querySelector(s);
 const qaMode=['127.0.0.1','localhost'].includes(location.hostname)&&new URLSearchParams(location.search).has('qa');
@@ -44,11 +44,11 @@ function reconcileRound(){
   const boundary=r.index+(r.answers[r.index]?1:0),prefix=r.ids.slice(0,boundary),prior=new Set(prefix.map(id=>senseKey(cardMap.get(id))));
   const available=makeRound(data.cards,{mode:'daily',topic:r.topic,words:data.words,events:allEvents(),masteredOps:state.masteredOps}).filter(id=>!prior.has(senseKey(cardMap.get(id))));
   const remaining=r.ids.slice(boundary).filter(id=>available.includes(id)),old=new Set(remaining),pending=[...remaining,...available.filter(id=>!old.has(id))],orders=new Map(r.ids.map((id,i)=>[id,r.orders[i]])),current=r.ids[r.index];
-  r.ids=[...prefix,...pending];r.orders=r.ids.map(id=>orders.get(id)||shuffle([cardMap.get(id).answer,...cardMap.get(id).distractors]));r.answers=[...r.answers.slice(0,boundary),...pending.map(()=>undefined)];r.scheduleVersion=4;r.bankSize=data.cards.length;
+  r.ids=[...prefix,...pending];r.orders=r.ids.map(id=>orders.get(id)||shuffle([cardMap.get(id).answer,...cardMap.get(id).distractors]));r.answers=[...r.answers.slice(0,boundary),...pending.map(()=>undefined)];r.scheduleVersion=5;r.bankSize=data.cards.length;
   if(r.ids[r.index]!==current){r.revealed=false;r.lookupUsed=false;}return;
  }
 
- if(['daily','free'].includes(r.mode)&&(r.bankSize!==data.cards.length||r.scheduleVersion!==4||r.date!==dayKey())){
+ if(['daily','free'].includes(r.mode)&&(r.bankSize!==data.cards.length||r.scheduleVersion!==5||r.date!==dayKey())){
   // Extend the unattempted part when the bank grows; immutable attempts and the
   // current card keep their positions, session IDs and original choice order.
   const boundary=r.index+(r.answers[r.index]?1:0),prefix=r.ids.slice(0,boundary);
@@ -56,7 +56,7 @@ function reconcileRound(){
   let pending=makeRound(data.cards,{mode:r.mode,topic:r.topic,words:data.words,events:allEvents(),masteredOps:state.masteredOps}).filter(id=>!priorWords.has(senseKey(cardMap.get(id))));
   const current=r.ids[r.index];if(!r.answers[r.index]&&pending.includes(current))pending=[current,...pending.filter(id=>id!==current)];
   const oldOrders=new Map(r.ids.map((id,i)=>[id,r.orders[i]]));
-  r.ids=[...prefix,...pending];r.orders=r.ids.map(id=>oldOrders.get(id)||shuffle([cardMap.get(id).answer,...cardMap.get(id).distractors]));r.answers=[...r.answers.slice(0,boundary),...pending.map(()=>undefined)];r.bankSize=data.cards.length;r.scheduleVersion=4;r.date=dayKey();
+  r.ids=[...prefix,...pending];r.orders=r.ids.map(id=>oldOrders.get(id)||shuffle([cardMap.get(id).answer,...cardMap.get(id).distractors]));r.answers=[...r.answers.slice(0,boundary),...pending.map(()=>undefined)];r.bankSize=data.cards.length;r.scheduleVersion=5;r.date=dayKey();
  }
  const available=r.mode==='daily'?new Set(reviewQueue(data.cards,{words:data.words,events:allEvents(),masteredOps:state.masteredOps,topic:r.topic}).map(x=>x.card.id)):null;
  const currentId=r.ids[r.index],kept=[];r.ids.forEach((id,i)=>{if(i<r.index||r.answers[i]||(!learned(cardMap.get(id).wordId)&&(!available||available.has(id))))kept.push(i);});
@@ -125,7 +125,7 @@ function renderStats(){
   const wrong=mistakeIds(state.events),forgotten=forgottenWordIds(state.events);
   $('#mistake-badge').textContent=new Set(data.cards.filter(c=>(wrong.has(c.id)||forgotten.has(c.wordId))&&!learned(c.wordId)).map(c=>c.wordId)).size;
   $('#today-message').textContent=assignments.size?`今日还剩 ${assignments.size} 个待阅读、${left} 个待选择，共用100个上限。`:left?`今日还剩 ${left} 个，共用100个上限。其余已排队，今天不用做。`:completed?'今天的复习已完成，可以安心休息；想继续时再随心练。':'今天暂没有待完成的任务，可以读一篇短文。';
-  $('#waiting-note').textContent=plan.overflow.length?`另有 ${plan.overflow.length} 个义项在候补池，后续日期再安排；今天不需要完成。随心练先处理今日队列，再自选复习排队到期项。`:'当前没有排队项。随心练会先处理今日队列里尚未完成的义项。';
+  $('#waiting-note').textContent=(plan.adaptive.enabled?`防积压已开启：当前间隔倍率 ${plan.adaptive.factor}，低负担日从未来3天补至最多50项。${plan.adaptive.postponedCount?`今天有 ${plan.adaptive.postponedCount} 项成功复习词适当后移。`:''}${plan.adaptive.advancedCount?`今日安排了 ${plan.adaptive.advancedCount} 项提前复习。`:''} `:'')+(plan.overflow.length?`另有 ${plan.overflow.length} 个义项在候补池，后续日期再安排；今天不需要完成。随心练先处理今日队列，再自选复习排队到期项。`:'当前没有排队项。随心练会先处理今日队列里尚未完成的义项。');
   $('#word-count').textContent=data.words.length;$('#card-count').textContent=data.cards.length;
   const quizIds=new Set(data.cards.map(c=>c.wordId));
   const unquizzed=data.words.filter(w=>!quizIds.has(w.id)&&!learned(w.id)&&w.review?.suggestedDate&&w.review.suggestedDate<=dayKey()).length;
@@ -142,7 +142,7 @@ function setView(next){
 function startRound(mode='daily',ids=null){
   const topic=$('#topic').value;
   const queue=makeRound(data.cards,{mode,topic:ids?'all':topic,favorites:state.favorites,events:allEvents(),ids,words:data.words,masteredOps:state.masteredOps});
-  state.active={scheduleVersion:4,bankSize:data.cards.length,date:dayKey(),sessionId:uid(),ids:queue,index:0,answers:[],mode,topic,orders:queue.map(id=>shuffle([cardMap.get(id).answer,...cardMap.get(id).distractors])),revealed:false};
+  state.active={scheduleVersion:5,bankSize:data.cards.length,date:dayKey(),sessionId:uid(),ids:queue,index:0,answers:[],mode,topic,orders:queue.map(id=>shuffle([cardMap.get(id).answer,...cardMap.get(id).distractors])),revealed:false};
   persist();setView('review');renderStats();
 }
 function highlight(card){return reading?reading.text(card.example,false,{target:card.target}):esc(card.example);}
@@ -163,7 +163,7 @@ function renderCard(){
   const reveal=!state.delayed||round.revealed||answer,wordOnly=card.kind==='word';
   const counter=roundCounter(round);
   $('#quiz-card').innerHTML=`<div class="card-meta"><span class="badge">${wordOnly?'历史词义题 · 已作答':esc(card.group)+' · 例句'}</span><span class="counter"><span class="progress-dots" aria-hidden="true">${!['daily','free'].includes(round.mode)&&round.ids.length<=12?round.ids.map((_,i)=>`<i class="${i<round.index?'done':i===round.index?'now':''}"></i>`).join(''):''}</span>${esc(counter)}</span></div>
-  <div class="word-area"><div class="word-line"><h2 class="word-title ${word.word.length>20?'long':''}" lang="fr">${esc(word.word)}</h2><div class="word-actions">${recordingForText(card.example)?audioButton(card.example,wordOnly?'朗读词语':'朗读例句'):''}${starButton(word.id)}${masteryButton(word.id)}</div></div><p class="word-pos">${esc(word.pos)} <span aria-hidden="true">·</span> ${round.mode==='daily'?esc(reviewSchedule(card,word,allEvents()).reason):'自主选择练习'}</p>${wordOnly?'':`<p class="example" lang="fr">${highlight(card)}</p><button class="text-btn quiz-sentence-help" data-explain-text="${esc(card.example)}">看整句 · 会显示译文 ↗</button>`}<p class="question">${wordOnly?(reveal?'这个词或表达，是什么意思？':'先在心里想一想，这个词或表达是什么意思？'):(reveal?'这个词在这句话里，是什么意思？':'先在心里想一想，这个词在句中是什么意思？')}</p></div>
+  <div class="word-area"><div class="word-line"><h2 class="word-title ${word.word.length>20?'long':''}" lang="fr">${esc(word.word)}</h2><div class="word-actions">${recordingForText(card.example)?audioButton(card.example,wordOnly?'朗读词语':'朗读例句'):''}${starButton(word.id)}${masteryButton(word.id)}</div></div><p class="word-pos">${esc(word.pos)} <span aria-hidden="true">·</span> ${round.mode==='daily'?esc(dailyReviewPlan(data.cards,{words:data.words,events:allEvents(),masteredOps:state.masteredOps}).items.find(r=>senseKey(r.card)===senseKey(card))?.reason||reviewSchedule(card,word,allEvents()).reason):'自主选择练习'}</p>${wordOnly?'':`<p class="example" lang="fr">${highlight(card)}</p><button class="text-btn quiz-sentence-help" data-explain-text="${esc(card.example)}">看整句 · 会显示译文 ↗</button>`}<p class="question">${wordOnly?(reveal?'这个词或表达，是什么意思？':'先在心里想一想，这个词或表达是什么意思？'):(reveal?'这个词在这句话里，是什么意思？':'先在心里想一想，这个词在句中是什么意思？')}</p></div>
   ${reveal?`<div class="options">${round.orders[round.index].map((choice,i)=>`<button class="option ${answer?(choice===card.answer?'correct':choice===answer.choice?'wrong':'dim'):''}" data-choice="${i}" ${answer?'disabled':''}><span class="option-letter">${answer&&choice===card.answer?'✓':answer&&choice===answer.choice?'×':String.fromCharCode(65+i)}</span><span>${esc(choice)}</span></button>`).join('')}</div>`:'<div class="reveal-wrap"><button class="secondary" data-action="reveal">想好了，看看选项</button></div>'}
   ${answer?`<div class="feedback ${answer.correct?'':'incorrect'}" role="status"><div class="feedback-head">${answer.correct?'✓ 选对了。':answer.choice==='__unknown__'?'先记住这个意思，再遇见它。':'差一点，'+(wordOnly?'这个词或表达的意思是：':'这句话里是：')+esc(card.answer)}</div>${wordOnly?'':`<p>${esc(card.translation)}</p>`}<p>${wordOnly?'词义':'本句词义'}：${esc(card.answer)}${card.target!==word.word?' · 句中形式：<span lang="fr">'+esc(card.target)+'</span>':''}</p><button class="primary" data-action="next"><span>${round.index+1===round.ids.length?'看看本轮结果':'下一个词'}</span><span>→</span></button></div>`:'<div style="padding:0 32px 18px;text-align:center"><button class="text-btn" data-action="unknown">还想不起来，看看意思</button></div>'}`;
 }
@@ -197,7 +197,7 @@ function renderJournal(){
 function exportProgress(){const content={version:1,app:'词间',exportedAt:new Date().toISOString(),snapshotDate:data.snapshotDate,taskType:'meaning-choice',events:state.events,favorites:state.favorites,favoriteOps:state.favoriteOps,masteredOps:state.masteredOps};const url=URL.createObjectURL(new Blob([JSON.stringify(content,null,2)],{type:'application/json'}));const anchor=document.createElement('a');anchor.href=url;anchor.download=`词间-学习备份-${dayKey()}.json`;document.body.append(anchor);anchor.click();anchor.remove();setTimeout(()=>URL.revokeObjectURL(url),30000);announce('已生成备份，请保存下载的文件。');}
 function restoreActive(value){
   if(!resumeReviewRound(value,dayKey()))return null;
-  if(!value||!Array.isArray(value.ids)||!value.ids.length||value.ids.length>data.cards.length||new Set(value.ids).size!==value.ids.length||value.ids.some(id=>!cardMap.has(id))||!Number.isInteger(value.index)||value.index<0||value.index>value.ids.length||typeof value.sessionId!=='string'||!Array.isArray(value.orders)||value.orders.length!==value.ids.length||!['daily','mistakes','favorites','single','retry','free'].includes(value.mode)||![2,3,4].includes(value.scheduleVersion)||(value.mode==='daily'&&value.date!==dayKey()))return null;
+  if(!value||!Array.isArray(value.ids)||!value.ids.length||value.ids.length>data.cards.length||new Set(value.ids).size!==value.ids.length||value.ids.some(id=>!cardMap.has(id))||!Number.isInteger(value.index)||value.index<0||value.index>value.ids.length||typeof value.sessionId!=='string'||!Array.isArray(value.orders)||value.orders.length!==value.ids.length||!['daily','mistakes','favorites','single','retry','free'].includes(value.mode)||![2,3,4,5].includes(value.scheduleVersion)||(value.mode==='daily'&&value.date!==dayKey()))return null;
   const answers=value.ids.map((id,i)=>state.events.find(e=>e.id===value.sessionId+':'+i&&e.cardId===id));
   if(answers.slice(0,value.index).some(e=>!e))return null;
   const orders=migrateQuestionOrders(value.ids,value.orders,answers,data.cards,cardHistory);if(!orders)return null;

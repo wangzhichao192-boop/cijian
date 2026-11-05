@@ -30,6 +30,9 @@ export function firstToday(events, today=dayKey()) {const map=new Map(); for(con
 export const masteredIds = state => new Set((state.masteredOps||[]).filter(o=>o.saved).map(o=>o.wordId));
 const addDays=(day,n)=>dayKey(new Date(Date.parse(day+'T12:00:00+08:00')+n*86400000));
 const intervals=[1,3,7,14,30,60];
+export const ADAPTIVE_REVIEW={since:'2026-11-05',moderateBacklog:200,highBacklog:500,fillTarget:50,advanceDays:3,maxInterval:60};
+const needsHelp=r=>!!r.last&&(isForgotten(r.last)||r.last.correct===false||r.last.lookupUsed);
+const successful=r=>!!r.last&&!needsHelp(r)&&r.interval>1;
 // One due date per learned sense; evidence types remain distinct. Success is
 // first 3 days, then two on-time successes per interval step. Replay is immutable.
 export function reviewSchedule(card,word={},events=[]) {
@@ -47,21 +50,29 @@ function scheduleFromOrderedEvents(card,word={},events=[]) {
    else if(++successes>=2){interval=intervals[Math.min(intervals.indexOf(interval)+1,intervals.length-1)];successes=0;}
    due=addDays(day,interval);
   }
+  // Early practice moves the next date at the same level; it earns no due-success credit.
+  else if(day>=ADAPTIVE_REVIEW.since&&day!==lastDay&&interval>1&&due&&day>=addDays(due,-ADAPTIVE_REVIEW.advanceDays)&&last&&!isForgotten(last)&&!last.lookupUsed&&last.correct!==false){
+   due=addDays(day,interval);
+  }
   lastDay=day;last=e;
  }
  return {due,interval,successes,last,reason:last?(isForgotten(last)?'上次还没记住':last.lookupUsed?'上次需要帮助':isReading(last)?'阅读复习':'词义识别复习'):due?'统一复习计划':'待建复习基线'};
 }
 export const DAILY_REVIEW_LIMIT=100;
 // Complete waiting pool, used to admit a bounded daily cohort and voluntary practice.
-function dueReviewQueue(cards,{words=[],events=[],masteredOps=[],today=dayKey()}={}){
+function reviewPool(cards,{words=[],events=[],masteredOps=[],today=dayKey()}={}){
  const byId=new Map(words.map(w=>[w.id,w])),learned=masteredIds({masteredOps}),done=completedSenses(events,today,cards);
  // Deduplicate and order history once, then inspect only this word's events.
  // The same sense/revision rules are used by the single-card schedule above.
  const byWord=new Map();for(const event of reviewEvents(events)){if(!byWord.has(event.wordId))byWord.set(event.wordId,[]);byWord.get(event.wordId).push(event);}
- const items=cards.filter(c=>!learned.has(c.wordId)&&!done.has(senseKey(c))).map(card=>({card,...scheduleFromOrderedEvents(card,byId.get(card.wordId),byWord.get(card.wordId))})).filter(r=>!r.due||r.due<=today);
- const difficulty=r=>!!r.last&&(isForgotten(r.last)||r.last.correct===false||r.last.lookupUsed);
+ const items=cards.filter(c=>!learned.has(c.wordId)&&!done.has(senseKey(c))).map(card=>({card,...scheduleFromOrderedEvents(card,byId.get(card.wordId),byWord.get(card.wordId))}));
+ const difficulty=needsHelp;
  items.sort((a,b)=>Number(!a.due)-Number(!b.due)||Number(difficulty(b))-Number(difficulty(a))||(a.due||'').localeCompare(b.due||'')||a.card.id.localeCompare(b.card.id));
  const seen=new Set(),unique=items.filter(r=>{const k=senseKey(r.card);if(seen.has(k))return false;seen.add(k);return true;});
+ return unique;
+}
+function dueReviewQueue(pool,today){
+ const unique=pool.filter(r=>!r.due||r.due<=today);
  const dated=unique.filter(r=>r.due),baseline=unique.filter(r=>!r.due),rank=r=>randomSeed(today+':'+senseKey(r.card))();baseline.sort((a,b)=>rank(a)-rank(b)||a.card.id.localeCompare(b.card.id));
  const queue=[];let i=0,j=0;while(i<dated.length||j<baseline.length){for(let k=0;k<3&&i<dated.length;k++)queue.push(dated[i++]);if(j<baseline.length)queue.push(baseline[j++]);}return queue;
 }
@@ -70,12 +81,36 @@ export function dailyReviewPlan(cards,{words=[],events=[],masteredOps=[],today=d
  // Reconstruct the day's admission order from evidence before Shanghai midnight.
  // Completed/assigned slots never pull replacement tasks in from the waiting pool.
  const before=events.filter(e=>dayKey(new Date(e.at))<today);
- const cohort=dueReviewQueue(cards,{...options,events:before}).slice(0,DAILY_REVIEW_LIMIT);
- const admitted=new Set(cohort.map(r=>senseKey(r.card))),remainingLimit=Math.max(0,DAILY_REVIEW_LIMIT-done.size);
- const candidates=dueReviewQueue(cards,{...options,events});
- const items=candidates.filter(r=>admitted.has(senseKey(r.card))).slice(0,remainingLimit);
+ const opening=reviewPool(cards,{...options,events:before});
+ const enabled=today>=ADAPTIVE_REVIEW.since;
+ const backlog=opening.filter(r=>!r.due||r.due<=today).length;
+ const factor=!enabled?1:backlog>ADAPTIVE_REVIEW.highBacklog?2:backlog>ADAPTIVE_REVIEW.moderateBacklog?1.5:1;
+ // A bounded offset from the evidence-derived date, never today + N: overdue
+ // items cannot be postponed indefinitely. Difficulty and unknown baselines stay.
+ const adjust=row=>{
+  if(factor===1||!successful(row)||!row.due)return row;
+  const extra=Math.max(0,Math.min(ADAPTIVE_REVIEW.maxInterval-row.interval,Math.ceil(row.interval*(factor-1))));
+  return extra?{...row,baseDue:row.due,due:addDays(row.due,extra),loadAdjusted:true,reason:row.reason+' · 积压期间放宽间隔'}:row;
+ };
+ const openingPool=opening.map(adjust);
+ const openingDue=dueReviewQueue(openingPool,today);
+ const cohort=openingDue.slice(0,DAILY_REVIEW_LIMIT);
+ if(enabled&&cohort.length<ADAPTIVE_REVIEW.fillTarget){
+  const upcoming=openingPool.filter(r=>!r.loadAdjusted&&r.due>today&&r.due<=addDays(today,ADAPTIVE_REVIEW.advanceDays)&&successful(r)).sort((a,b)=>a.due.localeCompare(b.due)||a.card.id.localeCompare(b.card.id));
+  cohort.push(...upcoming.slice(0,ADAPTIVE_REVIEW.fillTarget-cohort.length).map(r=>({...r,advanced:true,reason:r.reason+' · 提前复习'})));
+ }
+ const remainingLimit=Math.max(0,DAILY_REVIEW_LIMIT-done.size);
+ const pool=reviewPool(cards,{...options,events}).map(adjust);
+ const candidates=dueReviewQueue(pool,today);
+ const current=new Map(pool.map(r=>[senseKey(r.card),r]));
+ const items=cohort.flatMap(r=>{
+  const row=current.get(senseKey(r.card));
+  if(!row||(!r.advanced&&row.due&&row.due>today))return [];
+  return [{...row,...(r.advanced?{advanced:true,reason:row.reason+' · 提前复习'}:{})}];
+ }).slice(0,remainingLimit);
  const active=new Set(items.map(r=>senseKey(r.card))),overflow=candidates.filter(r=>!active.has(senseKey(r.card)));
- return {limit:DAILY_REVIEW_LIMIT,completedCount:done.size,remainingLimit,items,overflow};
+ return {limit:DAILY_REVIEW_LIMIT,completedCount:done.size,remainingLimit,items,overflow,
+  adaptive:{enabled,factor,backlog,postponedCount:opening.filter(r=>r.due&&r.due<=today&&adjust(r).due>today).length,advancedCount:cohort.filter(r=>r.advanced).length,fillTarget:ADAPTIVE_REVIEW.fillTarget,advanceDays:ADAPTIVE_REVIEW.advanceDays}};
 }
 export function reviewQueue(cards,{topic='all',includeAssigned=false,...options}={}){
  const assigned=readingAssignments(options.events||[],options.today||dayKey());
