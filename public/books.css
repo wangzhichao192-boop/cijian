@@ -5,3 +5,4 @@
 .reader-recall .recall-question-zh{font-size:15px;line-height:1.7;color:#77816f;margin:0 0 12px}
 @media(max-width:700px){.book-cover strong{font-size:14px;line-height:1.15}.book-cover svg{min-height:42px;max-height:48px;flex-shrink:0}.book-cover>span{font-size:5px;letter-spacing:.3px}.book-cover small{font-size:6px}.book-overview .book-cover{align-self:start}}
 @media(max-width:350px){.book-cover{padding:12px 8px}.book-cover strong{font-size:11px}.book-cover svg{min-height:29px;max-height:34px}.book-cover small{display:none}}
+@media(max-width:700px){.book-overview h2{font-size:22px;line-height:1.4}}
