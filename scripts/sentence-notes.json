@@ -1,28 +1,361 @@
 {
- "Ils disposent d’une salle de trente places.":["disposent 是 disposer 的现在时复数形式，主语是 ils。这里使用 disposer de：有资源可供使用。","d’une 是 de une 的省音；de trente places 则补充说明房间的座位数量。这两处 de 的作用不同。"],
- "Elle les trouve enfin sous un livre, puis part sans prendre son parapluie.":["les 指上句的钥匙 ses clés，不是定冠词。","part 来自 partir：她出发了。sans prendre 表示没有带上；sans 后直接接不定式。"],
- "Les trois amis mangent donc une petite part de gâteau avant de sortir ensemble.":["une petite part 是一小份，part 在这里是阴性名词。","avant de sortir 表示出去之前：avant de + 不定式。"],
- "À midi, il avait déjà beaucoup marché.":["avait + marché 构成愈过去时：到中午这个过去参照点，他此前已经走了不少路。","marché 在这里是 marcher 的过去分词，不是名词“市场”。"],
- "Après avoir pris son petit déjeuner, il a décidé de faire une promenade dans son quartier.":["après avoir pris 是过去不定式，表示吃过早饭之后；pris 来自 prendre。","décider de + 不定式：决定做。faire une promenade：散步。"],
- "En rentrant chez lui, il s’est rendu compte qu’une journée sans programme pouvait être pleine de surprises.":["en rentrant 表示回家时；chez lui 指他自己家。","se rendre compte que + 句子：意识到一个事实。pouvait 是 pouvoir 的未完成过去时。"],
- "Comme il n’était pas pressé, il a discuté quelques minutes avec la boulangère.":["句首 comme 在这里引出原因：因为他不赶时间。","quelques minutes 表示聊了几分钟；avec 引出交谈对象。"],
- "Il va faire frais le matin, puis le soleil va revenir.":["va + 不定式 表示最近将来；这里两次分别是 va faire 和 va revenir。","il fait frais 是天气表达：天气凉爽。这里 il 不指一个具体的人。"],
- "Elle y met une bouteille d’eau, une veste et les sandwichs qu’elle a préparés.":["y 指前一句的包 son sac：她把东西放进包里。","qu’ 指 les sandwichs，是 préparer 的前置直接宾语，所以过去分词 préparés 有相应配合。"],
- "Avant d’acheter les billets, ils tiennent compte du prix : avec leur carte de réduction, le voyage coûte moins cher.":["avant de + 不定式：买票之前。","tenir compte de：考虑到；du prix 是 de + le prix。moins cher 表示更便宜。"],
- "Je ne t’ai pas appelé pour ne pas te déranger.":["ne … pas 包围 ai，否定“给你打电话”这件事；t’ 是被打电话的人。","pour ne pas te déranger：为了不打扰你。不定式的否定一般把 ne pas 放在它前面。"],
- "Il propose d’emprunter le projecteur et de le rendre lundi matin.":["proposer de + 不定式：提议去做。两个动作借入 emprunter 和归还 rendre 并列。","le 指前面说的投影仪，放在不定式 rendre 前。"],
- "Lina lui demande d’arriver assez tôt vendredi pour préparer la salle.":["demander à quelqu’un de faire：请某人做。lui 替代 à Karim。","assez tôt 表示足够早；pour préparer 说明早到的目的。"],
- "Lina tient compte des places disponibles et propose deux séances, à dix-neuf heures et à vingt et une heures.":["tenir compte de：把可用座位纳入考虑。des 是 de + les，不是在这里新引入一些座位的冠词。","disponibles 修饰复数 places，所以带 s；两个时间分别对应两场放映。"],
- "Lors de la deuxième séance, quelques places restent libres.":["lors de + 事件：在第二场放映时。","rester + 形容词 表示继续保持某种状态；libres 表示座位空着，不是免费。"],
- "Elle a beaucoup de livres qu’elle ne lit plus, mais elle ne veut pas les jeter.":["qu’ 指前面的 livres，是 lire 的宾语。ne … plus 表示不再读。","les 仍指这些书；ne veut pas les jeter 表示不想把它们扔掉。"],
- "Elle propose à son voisin Paul de préparer une boîte de livres pour les voisins de leur immeuble.":["proposer à quelqu’un de faire：向某人提议做。à son voisin Paul 是提议的接受者。","une boîte de livres 表示一箱书；pour 引出这箱书服务的对象。"],
- "Elle se rend compte que ce livre n’est pas à elle.":["se rendre compte que：意识到某个事实。","être à quelqu’un 可以表示属于某人：这本书不是她的。"],
- "Elle le garde pour le rendre à Léa lundi.":["两次 le 都指上句那本书：先把它留下，再把它还给 Léa。","rendre quelque chose à quelqu’un：把某物还给某人。"],
- "Vous pouvez prendre un livre ou en laisser un. »":["en 代替前面提到的书，un 保留要留下的数量。","prendre 和 laisser 在这里形成拿走与留下的对照。"],
- "Nora lui répond : « Oui, s’ils sont propres. »":["lui 指向 Nora 提问的那位女邻居。","s’ils 是 si ils 的省音：只要／如果那些书是干净的；propres 在这里不是“自己的”。"],
- "Il reste encore plusieurs livres, mais ce ne sont plus tous les mêmes.":["il reste 是“还剩下”的结构；plusieurs livres 是剩下的东西。","ne … plus 表示不再；tous les mêmes 指不再全是原来的那些书。"],
- "Ils décident de laisser la boîte sur la table et de regarder chaque samedi si tout est en bon état.":["décider de 后面并列两个动作：laisser 和 regarder。","si 在这里引出检查的内容，可理解为“是否”；en bon état 表示状态良好。"],
- "Elle dit que le café est meilleur avec sa cuillère préférée ! »":["que 后是她所说的内容。meilleur 是 bon 的比较级：更好。","avec 引出她自己的小勺子；préférée 与阴性 cuillère 配合。"],
- "Quand ses amis arrivent, le gâteau est prêt, mais la soupe n’existe pas.":["quand 引出朋友到来的时间。","prêt 表示准备好了；汤 n’existe pas 是幽默说法：根本没做出汤。"],
- "Cette fois, personne n’a besoin de dessert.":["personne 与 ne 配合表示没有人；这里不是 une personne（一个人）。","avoir besoin de 表示需要，整句是这次谁都不需要甜点。"]
+  "Ils disposent d’une salle de trente places.": [
+    "disposent 是 disposer 的现在时复数形式，主语是 ils。这里使用 disposer de：有资源可供使用。",
+    "d’une 是 de une 的省音；de trente places 则补充说明房间的座位数量。这两处 de 的作用不同。"
+  ],
+  "Elle les trouve enfin sous un livre, puis part sans prendre son parapluie.": [
+    "les 指上句的钥匙 ses clés，不是定冠词。",
+    "part 来自 partir：她出发了。sans prendre 表示没有带上；sans 后直接接不定式。"
+  ],
+  "Les trois amis mangent donc une petite part de gâteau avant de sortir ensemble.": [
+    "une petite part 是一小份，part 在这里是阴性名词。",
+    "avant de sortir 表示出去之前：avant de + 不定式。"
+  ],
+  "À midi, il avait déjà beaucoup marché.": [
+    "avait + marché 构成愈过去时：到中午这个过去参照点，他此前已经走了不少路。",
+    "marché 在这里是 marcher 的过去分词，不是名词“市场”。"
+  ],
+  "Après avoir pris son petit déjeuner, il a décidé de faire une promenade dans son quartier.": [
+    "après avoir pris 是过去不定式，表示吃过早饭之后；pris 来自 prendre。",
+    "décider de + 不定式：决定做。faire une promenade：散步。"
+  ],
+  "En rentrant chez lui, il s’est rendu compte qu’une journée sans programme pouvait être pleine de surprises.": [
+    "en rentrant 表示回家时；chez lui 指他自己家。",
+    "se rendre compte que + 句子：意识到一个事实。pouvait 是 pouvoir 的未完成过去时。"
+  ],
+  "Comme il n’était pas pressé, il a discuté quelques minutes avec la boulangère.": [
+    "句首 comme 在这里引出原因：因为他不赶时间。",
+    "quelques minutes 表示聊了几分钟；avec 引出交谈对象。"
+  ],
+  "Il va faire frais le matin, puis le soleil va revenir.": [
+    "va + 不定式 表示最近将来；这里两次分别是 va faire 和 va revenir。",
+    "il fait frais 是天气表达：天气凉爽。这里 il 不指一个具体的人。"
+  ],
+  "Elle y met une bouteille d’eau, une veste et les sandwichs qu’elle a préparés.": [
+    "y 指前一句的包 son sac：她把东西放进包里。",
+    "qu’ 指 les sandwichs，是 préparer 的前置直接宾语，所以过去分词 préparés 有相应配合。"
+  ],
+  "Avant d’acheter les billets, ils tiennent compte du prix : avec leur carte de réduction, le voyage coûte moins cher.": [
+    "avant de + 不定式：买票之前。",
+    "tenir compte de：考虑到；du prix 是 de + le prix。moins cher 表示更便宜。"
+  ],
+  "Je ne t’ai pas appelé pour ne pas te déranger.": [
+    "ne … pas 包围 ai，否定“给你打电话”这件事；t’ 是被打电话的人。",
+    "pour ne pas te déranger：为了不打扰你。不定式的否定一般把 ne pas 放在它前面。"
+  ],
+  "Il propose d’emprunter le projecteur et de le rendre lundi matin.": [
+    "proposer de + 不定式：提议去做。两个动作借入 emprunter 和归还 rendre 并列。",
+    "le 指前面说的投影仪，放在不定式 rendre 前。"
+  ],
+  "Lina lui demande d’arriver assez tôt vendredi pour préparer la salle.": [
+    "demander à quelqu’un de faire：请某人做。lui 替代 à Karim。",
+    "assez tôt 表示足够早；pour préparer 说明早到的目的。"
+  ],
+  "Lina tient compte des places disponibles et propose deux séances, à dix-neuf heures et à vingt et une heures.": [
+    "tenir compte de：把可用座位纳入考虑。des 是 de + les，不是在这里新引入一些座位的冠词。",
+    "disponibles 修饰复数 places，所以带 s；两个时间分别对应两场放映。"
+  ],
+  "Lors de la deuxième séance, quelques places restent libres.": [
+    "lors de + 事件：在第二场放映时。",
+    "rester + 形容词 表示继续保持某种状态；libres 表示座位空着，不是免费。"
+  ],
+  "Elle a beaucoup de livres qu’elle ne lit plus, mais elle ne veut pas les jeter.": [
+    "qu’ 指前面的 livres，是 lire 的宾语。ne … plus 表示不再读。",
+    "les 仍指这些书；ne veut pas les jeter 表示不想把它们扔掉。"
+  ],
+  "Elle propose à son voisin Paul de préparer une boîte de livres pour les voisins de leur immeuble.": [
+    "proposer à quelqu’un de faire：向某人提议做。à son voisin Paul 是提议的接受者。",
+    "une boîte de livres 表示一箱书；pour 引出这箱书服务的对象。"
+  ],
+  "Elle se rend compte que ce livre n’est pas à elle.": [
+    "se rendre compte que：意识到某个事实。",
+    "être à quelqu’un 可以表示属于某人：这本书不是她的。"
+  ],
+  "Elle le garde pour le rendre à Léa lundi.": [
+    "两次 le 都指上句那本书：先把它留下，再把它还给 Léa。",
+    "rendre quelque chose à quelqu’un：把某物还给某人。"
+  ],
+  "Vous pouvez prendre un livre ou en laisser un. »": [
+    "en 代替前面提到的书，un 保留要留下的数量。",
+    "prendre 和 laisser 在这里形成拿走与留下的对照。"
+  ],
+  "Nora lui répond : « Oui, s’ils sont propres. »": [
+    "lui 指向 Nora 提问的那位女邻居。",
+    "s’ils 是 si ils 的省音：只要／如果那些书是干净的；propres 在这里不是“自己的”。"
+  ],
+  "Il reste encore plusieurs livres, mais ce ne sont plus tous les mêmes.": [
+    "il reste 是“还剩下”的结构；plusieurs livres 是剩下的东西。",
+    "ne … plus 表示不再；tous les mêmes 指不再全是原来的那些书。"
+  ],
+  "Ils décident de laisser la boîte sur la table et de regarder chaque samedi si tout est en bon état.": [
+    "décider de 后面并列两个动作：laisser 和 regarder。",
+    "si 在这里引出检查的内容，可理解为“是否”；en bon état 表示状态良好。"
+  ],
+  "Elle dit que le café est meilleur avec sa cuillère préférée ! »": [
+    "que 后是她所说的内容。meilleur 是 bon 的比较级：更好。",
+    "avec 引出她自己的小勺子；préférée 与阴性 cuillère 配合。"
+  ],
+  "Quand ses amis arrivent, le gâteau est prêt, mais la soupe n’existe pas.": [
+    "quand 引出朋友到来的时间。",
+    "prêt 表示准备好了；汤 n’existe pas 是幽默说法：根本没做出汤。"
+  ],
+  "Cette fois, personne n’a besoin de dessert.": [
+    "personne 与 ne 配合表示没有人；这里不是 une personne（一个人）。",
+    "avoir besoin de 表示需要，整句是这次谁都不需要甜点。"
+  ],
+  "Nora habite depuis trois jours dans un petit appartement.": [
+    "depuis trois jours 表示从三天前持续到现在，动词用现在时。"
+  ],
+  "Elle connaît deux voisins et le nom de la boulangerie.": [
+    "connaît 来自 connaître；两个宾语由 et 连接。"
+  ],
+  "Ce soir, elle prépare une soupe, puis elle ouvre la fenêtre.": [
+    "puis 连接先后的两个动作。"
+  ],
+  "Un chat gris entre et s’assoit sur sa seule chaise.": [
+    "s’assoit 是 s’asseoir 的变位，表示自己坐下。"
+  ],
+  "Nora pose un petit morceau de poulet dans une assiette.": [
+    "un morceau de 后面接食物，表示一块。"
+  ],
+  "Le chat mange, puis regarde la casserole avec beaucoup d’intérêt.": [
+    "regarde 的主语仍是 le chat；avec intérêt 表示感兴趣地。"
+  ],
+  "Nora rit et lui explique que la soupe est pour elle.": [
+    "lui 指给猫解释；elle 指 Nora，pour elle 是给她自己。"
+  ],
+  "Le chat ferme les yeux, comme un client très déçu.": [
+    "comme 在这里表示像……一样。"
+  ],
+  "Sous son cou, Nora remarque un petit collier rouge.": [
+    "remarque 在这里是动词 remarquer，表示注意到。"
+  ],
+  "Sur le collier, elle lit un seul mot : Minuit.": [
+    "Minuit 本来表示午夜，在故事里是猫的名字。"
+  ],
+  "À huit heures, Minuit saute par la fenêtre et traverse la rue.": [
+    "par la fenêtre 表示经过窗户这个出口。"
+  ],
+  "Il entre dans la boulangerie, qui est pourtant déjà fermée.": [
+    "qui 指面包店；pourtant 表示然而、可是。"
+  ],
+  "Le lendemain matin, Nora entre dans la boulangerie pour acheter du pain.": [
+    "pour acheter 表示目的：为了买。"
+  ],
+  "Derrière la caisse, Minuit dort dans une grande boîte vide.": [
+    "dort 来自 dormir，表示睡觉。"
+  ],
+  "Son nez est blanc, et Nora montre son propre nez au boulanger.": [
+    "son propre nez 中 propre 放在名词前表示自己的。"
+  ],
+  "Le boulanger regarde le chat et commence à rire.": [
+    "commencer à faire 表示开始做某事。"
+  ],
+  "Il explique que Minuit aime dormir près des sacs de farine.": [
+    "que 引出解释的内容；près de 表示在……附近。"
+  ],
+  "Nora demande si le chat habite ici depuis longtemps.": [
+    "demander si 表示询问是否；depuis longtemps 表示很久以来。"
+  ],
+  "Le boulanger répond que le chat vient chaque matin depuis un mois.": [
+    "vient 来自 venir；chaque matin 表示每天早上。"
+  ],
+  "Il lui donne un peu à manger et une boîte pour dormir.": [
+    "lui 指给猫；à manger 和 pour dormir 分别说明吃的东西、睡觉用途。"
+  ],
+  "Il ne connaît pas son nom, alors il l’appelle Croissant.": [
+    "l’appelle 中 l’ 指猫；appeler quelqu’un… 表示称某人为……。"
+  ],
+  "Nora regarde le collier rouge : Minuit est toujours écrit dessus.": [
+    "dessus 指在项圈上；écrit 是 écrire 的过去分词。"
+  ],
+  "À ce moment, un homme passe devant la porte et appelle le chat.": [
+    "à ce moment 表示就在这时。"
+  ],
+  "Il lui dit bonjour et l’appelle Capitaine.": [
+    "Capitaine 本来是船长或队长，这里也是昵称。"
+  ],
+  "L’homme s’appelle Paul et habite juste au-dessus de chez Nora.": [
+    "au-dessus de 表示在……上方；chez Nora 指 Nora 的住处。"
+  ],
+  "Il invite Nora à prendre un café chez lui.": [
+    "inviter quelqu’un à faire 表示邀请某人做某事。"
+  ],
+  "Le chat les suit et monte l’escalier avant eux.": [
+    "les 指他们两人；eux 是介词 avant 后的重读形式。"
+  ],
+  "Dans le salon, une petite assiette attend déjà sous la table.": [
+    "attend 在这里把盘子拟人化，好像它正等着猫。"
+  ],
+  "Paul pose du poisson dedans, et Minuit mange sans hésiter.": [
+    "dedans 指盘子里面；sans hésiter 表示毫不犹豫。"
+  ],
+  "Nora pense au poulet du soir et au repas de la boulangerie.": [
+    "penser à 表示想到；au 是 à + le。"
+  ],
+  "Ce chat a vraiment une vie difficile, pense-t-elle en souriant.": [
+    "这里的 difficile 是幽默反话；en souriant 表示一边笑着。"
+  ],
+  "Paul lui montre une photo du chat sur son téléphone.": [
+    "lui 指 Nora；du chat 表示猫的。"
+  ],
+  "Sur la photo, Minuit dort sur un grand fauteuil bleu.": [
+    "sur la photo 表示在照片中；fauteuil 是有扶手的椅子。"
+  ],
+  "Nora a une seule chaise, mais son invité possède déjà un fauteuil.": [
+    "mais 连接两人的不同待遇，构成小笑点。"
+  ],
+  "Quand elle rentre, le chat la suit jusque dans sa cuisine.": [
+    "la 指 Nora；jusque dans 强调一直到……里面。"
+  ],
+  "Il regarde la casserole, puis Nora, et attend tranquillement.": [
+    "三个动作的主语都是 il，指猫。"
+  ],
+  "Dimanche matin, la chaise de Nora reste vide.": [
+    "reste 后接形容词，表示保持某种状态。"
+  ],
+  "À midi, Paul descend avec une assiette de poisson encore pleine.": [
+    "descend 来自 descendre；pleine 修饰阴性名词 assiette。"
+  ],
+  "Devant la boulangerie, le boulanger les attend, un peu inquiet.": [
+    "les 指 Nora 和 Paul；un peu 修饰 inquiet。"
+  ],
+  "Ils cherchent ensemble dans la rue, mais personne ne voit le chat.": [
+    "personne ne… 表示没有人……，不再加 pas。"
+  ],
+  "Paul appelle Capitaine et regarde sous les voitures.": [
+    "sous 表示在……下面；les voitures 是复数。"
+  ],
+  "Le boulanger appelle Croissant et ouvre son sac de farine.": [
+    "这里呼应第二章：他想到猫喜欢面粉袋。"
+  ],
+  "Nora préfère regarder les fenêtres, car Minuit aime les entrées discrètes.": [
+    "car 解释原因；discrètes 指不引人注意的。"
+  ],
+  "Au bout de la rue, elle remarque une trace blanche sur une porte.": [
+    "au bout de 表示在……尽头；une trace 是痕迹。"
+  ],
+  "C’est la porte de la petite bibliothèque du quartier.": [
+    "du quartier 表示这个街区的。"
+  ],
+  "Sur la vitre, une affiche annonce que la bibliothèque ouvre le dimanche.": [
+    "annonce 是动词 annoncer，表示告知，并非名词告示。"
+  ],
+  "Nora pousse la porte et entend une femme parler doucement.": [
+    "entendre quelqu’un faire 表示听见某人做某事。"
+  ],
+  "Elle demande à quelqu’un de laisser sa place aux lecteurs.": [
+    "demander à quelqu’un de faire 表示请某人做某事。"
+  ],
+  "Minuit est là, sur une chaise, devant un livre ouvert.": [
+    "là 表示在那里；ouvert 修饰 livre，表示打开的。"
+  ],
+  "La femme se présente : elle s’appelle Lucie et travaille ici.": [
+    "se présenter 是介绍自己，和 présenter quelqu’un 区分。"
+  ],
+  "Elle explique que le Professeur occupe souvent la meilleure place.": [
+    "le Professeur 是她对猫的昵称；meilleure 是 bonne 的比较级。"
+  ],
+  "Nora regarde Paul, puis le boulanger : encore un autre nom.": [
+    "encore un autre… 表示又多了一个……。"
+  ],
+  "Lucie connaît bien le chat, car il habite chez elle.": [
+    "habiter chez quelqu’un 表示住在某人家里。"
+  ],
+  "Son vrai nom est Minuit, et son collier porte son nom.": [
+    "porte 在这里是 porter 的变位，表示带有、写有。"
+  ],
+  "Elle habite derrière la bibliothèque et laisse sa fenêtre ouverte.": [
+    "laisser + 宾语 + 形容词：让某物保持某种状态。"
+  ],
+  "Le dimanche, Minuit vient écouter les histoires pour les enfants.": [
+    "le dimanche 泛指每个星期天；pour les enfants 表示面向孩子。"
+  ],
+  "Enfin, il vient surtout dormir au milieu des enfants.": [
+    "enfin 在这里是说话人补充、修正前一句的语气。"
+  ],
+  "Paul montre la photo du fauteuil, et le boulanger parle de sa boîte.": [
+    "parler de 表示谈到……；sa 指面包师的。"
+  ],
+  "Lucie rit et dit que Minuit aime beaucoup ses voisins.": [
+    "ses voisins 的 ses 指猫的，不指 Lucie 的所有物。"
+  ],
+  "Nora précise que Minuit aime aussi beaucoup leurs cuisines.": [
+    "leurs 与复数 cuisines 配合，表示这些人的厨房。"
+  ],
+  "Le soir, Nora invite ses trois voisins à manger chez elle.": [
+    "inviter quelqu’un à manger 表示请某人来吃饭。"
+  ],
+  "Paul apporte deux chaises, et Lucie en apporte une autre.": [
+    "en 代替 chaises，后面保留数量 une autre。"
+  ],
+  "Le boulanger arrive avec du pain et un gâteau au chocolat.": [
+    "avec 引出带来的东西；au chocolat 表示巧克力口味。"
+  ],
+  "Cette fois, il y a quatre personnes et quatre chaises.": [
+    "il y a 表示有；cette fois 表示这一次。"
+  ],
+  "Nora prépare sa soupe, et tout le monde parle du chat.": [
+    "tout le monde 后面用第三人称单数 parle。"
+  ],
+  "Lucie remercie ses voisins, mais propose de ne plus lui donner à manger.": [
+    "ne plus 放在不定式 donner 前，表示不再；lui 指猫。"
+  ],
+  "Minuit a déjà ses repas chez elle et mange maintenant beaucoup trop.": [
+    "beaucoup trop 表示太多了，语气比 trop 更强。"
+  ],
+  "Ils peuvent toujours lui offrir une place pour dormir et des caresses.": [
+    "toujours 在这里表示仍然；lui 指猫。"
+  ],
+  "Nora regarde sa chaise et demande où le chat va s’installer.": [
+    "va s’installer 是 aller + 不定式，表示接下来要安顿下来。"
+  ],
+  "Personne ne répond, car un bruit vient de la cuisine.": [
+    "un bruit vient de… 表示声音来自……。"
+  ],
+  "Minuit dort déjà dans la boîte vide du gâteau.": [
+    "du gâteau 表示装蛋糕用的盒子，这里蛋糕已取出。"
+  ],
+  "Devant lui, sur le carton, Nora écrit son cinquième nom : Monsieur le Directeur.": [
+    "son cinquième nom 指第五个名字；Monsieur le Directeur 是玩笑式尊称。"
+  ],
+  "L’après-midi, Nora retrouve Paul devant son immeuble.": [
+    "retrouver 在这里表示再次见到，不是寻找丢失物品。"
+  ],
+  "Il l’invite à prendre un café chez lui.": [
+    "l’ 指 Nora；inviter quelqu’un à faire 表示邀请做某事。"
+  ],
+  "Dans le salon, une assiette attend déjà sous la table.": [
+    "attend 把盘子拟人化，好像它正等着猫。"
+  ],
+  "Nora regarde le grand fauteuil bleu près de la fenêtre.": [
+    "près de 表示在……附近；fauteuil 是扶手椅。"
+  ],
+  "« C’est sa place », dit Paul.": [
+    "sa 指猫的；place 在这里是坐卧的位子。"
+  ],
+  "Nora demande : « Il vient ici tous les jours ? »": [
+    "tous les jours 表示每天，和 chaque jour 意思相近。"
+  ],
+  "« Oui, l’après-midi. »": [
+    "l’après-midi 在这里泛指下午。"
+  ],
+  "Nora appelle le boulanger et lui raconte la visite.": [
+    "lui 指面包师；raconter quelque chose à quelqu’un 表示向某人讲述。"
+  ],
+  "Le boulanger répète : « L’après-midi ? »": [
+    "répète 来自 répéter，意思是重复。"
+  ],
+  "« Alors, tout va bien : le matin, il dort chez moi. »": [
+    "tout va bien 表示一切都好；le matin 泛指早上。"
+  ],
+  "Nora pense au poulet du soir et regarde Paul.": [
+    "penser à 表示想到；au 是 à + le。"
+  ],
+  "Tous les deux regardent le chat.": [
+    "tous les deux 作为整体表示两人都。"
+  ],
+  "Minuit commence tranquillement à se laver.": [
+    "se laver 表示清洗自己；这里指猫舔毛清洁。"
+  ]
 }

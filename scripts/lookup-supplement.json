@@ -871,5 +871,150 @@
     "lemma": "simple",
     "pos": "形容词",
     "meaning": "简单的；复数形式，本文phrases simples指简单句子"
+  },
+  "assiette": {
+    "lemma": "assiette",
+    "meaning": "盘子",
+    "pos": "名词·阴性"
+  },
+  "rit": {
+    "lemma": "rire",
+    "meaning": "笑；rire 的第三人称单数现在时",
+    "pos": "动词"
+  },
+  "déçu": {
+    "lemma": "déçu",
+    "meaning": "失望的；这里修饰阳性名词 client",
+    "pos": "形容词"
+  },
+  "collier": {
+    "lemma": "collier",
+    "meaning": "项圈；颈链",
+    "pos": "名词·阳性"
+  },
+  "minuit": {
+    "lemma": "Minuit",
+    "meaning": "故事中猫的名字；普通名词 minuit 表示午夜",
+    "pos": "专名"
+  },
+  "saute": {
+    "lemma": "sauter",
+    "meaning": "跳；这里说猫从窗户跳出去",
+    "pos": "动词"
+  },
+  "lendemain": {
+    "lemma": "lendemain",
+    "meaning": "第二天、次日",
+    "pos": "名词·阳性"
+  },
+  "farine": {
+    "lemma": "farine",
+    "meaning": "面粉",
+    "pos": "名词·阴性"
+  },
+  "dessus": {
+    "lemma": "dessus",
+    "meaning": "在上面；这里指项圈上",
+    "pos": "副词"
+  },
+  "capitaine": {
+    "lemma": "capitaine",
+    "meaning": "船长、队长；这里是猫的昵称",
+    "pos": "名词·阳性"
+  },
+  "escalier": {
+    "lemma": "escalier",
+    "meaning": "楼梯",
+    "pos": "名词·阳性"
+  },
+  "répète": {
+    "lemma": "répéter",
+    "meaning": "重复；第三人称单数现在时",
+    "pos": "动词"
+  },
+  "discrètes": {
+    "lemma": "discret",
+    "meaning": "不引人注意的、悄悄的；阴性复数",
+    "pos": "形容词"
+  },
+  "lucie": {
+    "lemma": "Lucie",
+    "meaning": "Lucie，故事中的女图书管理员",
+    "pos": "专名"
+  },
+  "histoires": {
+    "lemma": "histoire",
+    "meaning": "故事；复数形式",
+    "pos": "名词·阴性"
+  },
+  "caresses": {
+    "lemma": "caresse",
+    "meaning": "抚摸、爱抚；复数形式",
+    "pos": "名词·阴性"
+  },
+  "installer": {
+    "lemma": "installer",
+    "meaning": "安顿；s’installer 表示坐好、安顿下来",
+    "pos": "动词"
+  },
+  "cinquième": {
+    "lemma": "cinquième",
+    "meaning": "第五个、第五的",
+    "pos": "序数词"
+  },
+  "mène": {
+    "lemma": "mener",
+    "meaning": "过着、经营；mener une double vie 表示过双重生活",
+    "pos": "动词"
+  },
+  "invité": {
+    "lemma": "invité",
+    "meaning": "客人、受邀的人；这里是猫",
+    "pos": "名词"
+  },
+  "entre-t-il": {
+    "lemma": "entrer",
+    "meaning": "它是怎样进入的？entrer 的倒装疑问形式，t 用于连音",
+    "pos": "动词"
+  },
+  "donne-t-il": {
+    "lemma": "donner",
+    "meaning": "他给……什么？donner 的倒装疑问形式",
+    "pos": "动词"
+  },
+  "appelle-t-il": {
+    "lemma": "appeler",
+    "meaning": "他如何称呼……？appeler 的倒装疑问形式",
+    "pos": "动词"
+  },
+  "cherchent-ils": {
+    "lemma": "chercher",
+    "meaning": "他们为什么寻找？chercher 的倒装疑问形式",
+    "pos": "动词"
+  },
+  "voit-elle": {
+    "lemma": "voir",
+    "meaning": "她看见什么？voir 的倒装疑问形式",
+    "pos": "动词"
+  },
+  "entre-t-elle": {
+    "lemma": "entrer",
+    "meaning": "她走进哪里？entrer 的倒装疑问形式",
+    "pos": "动词"
+  },
+  "habite-t-il": {
+    "lemma": "habiter",
+    "meaning": "它住在谁家？habiter 的倒装疑问形式",
+    "pos": "动词"
+  },
+  "trouve-t-elle": {
+    "lemma": "trouver",
+    "meaning": "她如何找到……？trouver 的倒装疑问形式",
+    "pos": "动词"
+  },
+  "nourrir": {
+    "lemma": "nourrir",
+    "meaning": "喂养；给食物",
+    "pos": "动词"
   }
 }

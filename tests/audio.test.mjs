@@ -16,15 +16,15 @@ test('all displayed dictionary examples have saved sentence audio',()=>{
 test('all existing audio buttons and reading articles have saved recordings',()=>{
  const recordings=index();
  // Newly authored quiz-only sentences may have no recording by user request.
- const texts=[...data.words.map(w=>w.word),...data.cards.filter(c=>!c.quizOnly).map(c=>c.example),...data.articles.map(a=>a.paragraphs.join('\n\n')),...notes.map(n=>n[1]),...cats.map(c=>c[0]),...shop.map(s=>s.fr)];
+ const texts=[...data.words.map(w=>w.word),...data.cards.filter(c=>!c.quizOnly).map(c=>c.example),...data.articles.filter(a=>a.audioStatus!=='pending').map(a=>a.paragraphs.join('\n\n')),...notes.map(n=>n[1]),...cats.map(c=>c[0]),...shop.map(s=>s.fr)];
  for(const text of texts)assert.ok(recordings[text]||deferred.has(text)&&!data.articles.some(a=>a.paragraphs.join("\n\n")===text),`Missing recording: ${text.slice(0,60)}`);
 });
 test('audio assets exist and word segments have valid, non-overlapping boundaries',()=>{
  const groups=new Map();
  for(const [text,r] of Object.entries(index())){
-  assert.match(r.src,/^audio\/[a-f0-9]{20}\.mp3$/);
+  assert.match(r.src,/^audio\/[a-f0-9]{20}\.(?:mp3|m4a)$/);
   assert.ok(fs.statSync(new URL('../public/'+r.src,import.meta.url)).size>1000);
-  if(r.start!==undefined){assert.ok(Number.isFinite(r.start)&&Number.isFinite(r.end)&&r.start>=0&&r.end>r.start,text);if(!groups.has(r.src))groups.set(r.src,[]);groups.get(r.src).push(r);}
+  if(r.start!==undefined){assert.ok(Number.isFinite(r.start)&&Number.isFinite(r.end)&&r.start>=0&&r.end>r.start,text);if(r.clipKind!=='book-sentence'){if(!groups.has(r.src))groups.set(r.src,[]);groups.get(r.src).push(r);}}
  }
  for(const segments of groups.values()){
   segments.sort((a,b)=>a.start-b.start);

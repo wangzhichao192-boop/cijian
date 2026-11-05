@@ -4,7 +4,7 @@ import {STORAGE_KEY,normalize,dayKey,escapeHtml as esc,shuffle,emptyState,mistak
 import {installInlineLookup} from './inline-lookup.js';
 import {initRelax} from './relax.js?v=20261025-paragraph-2';
 import {showSyncStatus} from './ui.js?v=20261023-visual';
-import {createReading} from './reading.js?v=20261105-stock-once-1';
+import {createReading} from './reading.js?v=20261105-books-1';
 import {connectSync} from './sync.js?v=20261105-stock-once-1';
 let sync,reading,cardHistory=[];
 const $=s=>document.querySelector(s);

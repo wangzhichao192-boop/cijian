@@ -168,5 +168,101 @@
     ],
     "method": "Whisper base local word timestamps; matched paragraph opening words against actual recording",
     "duration": 106.5331875
+  },
+  "b01-c01": {
+    "paragraphs": [
+      "Nora habite depuis trois jours dans un petit appartement. Elle connaît deux voisins et le nom de la boulangerie. Ce soir, elle prépare une soupe, puis elle ouvre la fenêtre. Un chat gris entre et s’assoit sur sa seule chaise.",
+      "Nora pose un petit morceau de poulet dans une assiette. Le chat mange, puis regarde la casserole avec beaucoup d’intérêt. Nora rit et lui explique que la soupe est pour elle. Le chat ferme les yeux, comme un client très déçu.",
+      "Sous son cou, Nora remarque un petit collier rouge. Sur le collier, elle lit un seul mot : Minuit. À huit heures, Minuit saute par la fenêtre et traverse la rue. Il entre dans la boulangerie, qui est pourtant déjà fermée."
+    ],
+    "src": "audio/f27c45965e5f9026e329.m4a",
+    "paragraphStarts": [
+      0,
+      13.256510204081634,
+      27.141510204081634
+    ],
+    "duration": 41.06448979591837,
+    "method": "Exact ElevenLabs timestamps; cached preview joined at a measured PCM boundary",
+    "voiceId": "CwhRBWXzGAHq8TQ4Fs17"
+  },
+  "b01-c02": {
+    "paragraphs": [
+      "Le lendemain matin, Nora entre dans la boulangerie pour acheter du pain. Derrière la caisse, Minuit dort dans une grande boîte vide. Son nez est blanc, et Nora montre son propre nez au boulanger.",
+      "Le boulanger regarde le chat et commence à rire. Il explique que Minuit aime dormir près des sacs de farine. Nora demande si le chat habite ici depuis longtemps. Le boulanger répond que le chat vient chaque matin depuis un mois.",
+      "Il lui donne un peu à manger et une boîte pour dormir. Il ne connaît pas son nom, alors il l’appelle Croissant. Nora regarde le collier rouge : Minuit est toujours écrit dessus. À ce moment, un homme passe devant la porte et appelle le chat. Il lui dit bonjour et l’appelle Capitaine."
+    ],
+    "src": "audio/fc51aa66d17f6758540c.mp3",
+    "paragraphStarts": [
+      0,
+      12.525,
+      26.387
+    ],
+    "duration": 45.882,
+    "method": "ElevenLabs exact character timestamps",
+    "voiceId": "IKne3meq5aSn9XLyUdCD"
+  },
+  "b01-c03": {
+    "paragraphs": [
+      "L’après-midi, Nora retrouve Paul devant son immeuble. Il l’invite à prendre un café chez lui. Le chat les suit et monte l’escalier avant eux. Dans le salon, une assiette attend déjà sous la table.",
+      "Paul pose du poisson dedans, et Minuit mange sans hésiter. Nora regarde le grand fauteuil bleu près de la fenêtre. « C’est sa place », dit Paul. Nora demande : « Il vient ici tous les jours ? » « Oui, l’après-midi. »",
+      "Nora appelle le boulanger et lui raconte la visite. Le boulanger répète : « L’après-midi ? » « Alors, tout va bien : le matin, il dort chez moi. » Nora pense au poulet du soir et regarde Paul. Tous les deux regardent le chat. Minuit commence tranquillement à se laver."
+    ],
+    "src": "audio/0884d7a7e89f0f598535.mp3",
+    "paragraphStarts": [
+      0,
+      12.932,
+      28.071
+    ],
+    "duration": 45.326,
+    "method": "ElevenLabs exact character timestamps",
+    "voiceId": "IKne3meq5aSn9XLyUdCD"
+  },
+  "b01-c04": {
+    "paragraphs": [
+      "Dimanche matin, la chaise de Nora reste vide. À midi, Paul descend avec une assiette de poisson encore pleine. Devant la boulangerie, le boulanger les attend, un peu inquiet.",
+      "Ils cherchent ensemble dans la rue, mais personne ne voit le chat. Paul appelle Capitaine et regarde sous les voitures. Le boulanger appelle Croissant et ouvre son sac de farine. Nora préfère regarder les fenêtres, car Minuit aime les entrées discrètes.",
+      "Au bout de la rue, elle remarque une trace blanche sur une porte. C’est la porte de la petite bibliothèque du quartier. Sur la vitre, une affiche annonce que la bibliothèque ouvre le dimanche. Nora pousse la porte et entend une femme parler doucement. Elle demande à quelqu’un de laisser sa place aux lecteurs."
+    ],
+    "src": "audio/34e9d9fde1101b8cdddf.mp3",
+    "paragraphStarts": [
+      0,
+      11.898,
+      27.688000000000002
+    ],
+    "duration": 46.765,
+    "method": "ElevenLabs exact character timestamps",
+    "voiceId": "IKne3meq5aSn9XLyUdCD"
+  },
+  "b01-c05": {
+    "paragraphs": [
+      "Minuit est là, sur une chaise, devant un livre ouvert. La femme se présente : elle s’appelle Lucie et travaille ici. Elle explique que le Professeur occupe souvent la meilleure place.",
+      "Nora regarde Paul, puis le boulanger : encore un autre nom. Lucie connaît bien le chat, car il habite chez elle. Son vrai nom est Minuit, et son collier porte son nom. Elle habite derrière la bibliothèque et laisse sa fenêtre ouverte.",
+      "Le dimanche, Minuit vient écouter les histoires pour les enfants. Enfin, il vient surtout dormir au milieu des enfants. Paul montre la photo du fauteuil, et le boulanger parle de sa boîte. Lucie rit et dit que Minuit aime beaucoup ses voisins. Nora précise que Minuit aime aussi beaucoup leurs cuisines."
+    ],
+    "src": "audio/c7e7397ea9445d52512d.mp3",
+    "paragraphStarts": [
+      0,
+      12.955,
+      30.080000000000002
+    ],
+    "duration": 49.087,
+    "method": "ElevenLabs exact character timestamps",
+    "voiceId": "IKne3meq5aSn9XLyUdCD"
+  },
+  "b01-c06": {
+    "paragraphs": [
+      "Le soir, Nora invite ses trois voisins à manger chez elle. Paul apporte deux chaises, et Lucie en apporte une autre. Le boulanger arrive avec du pain et un gâteau au chocolat.",
+      "Cette fois, il y a quatre personnes et quatre chaises. Nora prépare sa soupe, et tout le monde parle du chat. Lucie remercie ses voisins, mais propose de ne plus lui donner à manger. Minuit a déjà ses repas chez elle et mange maintenant beaucoup trop.",
+      "Ils peuvent toujours lui offrir une place pour dormir et des caresses. Nora regarde sa chaise et demande où le chat va s’installer. Personne ne répond, car un bruit vient de la cuisine. Minuit dort déjà dans la boîte vide du gâteau. Devant lui, sur le carton, Nora écrit son cinquième nom : Monsieur le Directeur."
+    ],
+    "src": "audio/08b90e6e9c053eae12ce.mp3",
+    "paragraphStarts": [
+      0,
+      12.222999999999999,
+      28.512
+    ],
+    "duration": 49.783,
+    "method": "ElevenLabs exact character timestamps",
+    "voiceId": "IKne3meq5aSn9XLyUdCD"
   }
 }

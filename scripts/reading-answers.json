@@ -289,5 +289,191 @@
         "zh": "两人选六张照片、去掉模糊照片，配地点和摄影者姓名，并让学生投票。"
       }
     ]
+  },
+  "b01-c01": {
+    "paragraphs": [
+      "Nora habite depuis trois jours dans un petit appartement. Elle connaît deux voisins et le nom de la boulangerie. Ce soir, elle prépare une soupe, puis elle ouvre la fenêtre. Un chat gris entre et s’assoit sur sa seule chaise.",
+      "Nora pose un petit morceau de poulet dans une assiette. Le chat mange, puis regarde la casserole avec beaucoup d’intérêt. Nora rit et lui explique que la soupe est pour elle. Le chat ferme les yeux, comme un client très déçu.",
+      "Sous son cou, Nora remarque un petit collier rouge. Sur le collier, elle lit un seul mot : Minuit. À huit heures, Minuit saute par la fenêtre et traverse la rue. Il entre dans la boulangerie, qui est pourtant déjà fermée."
+    ],
+    "questions": [
+      "Comment le chat entre-t-il chez Nora ?",
+      "Que donne Nora au chat ?",
+      "Où va Minuit à la fin ?",
+      "Raconte cette visite en trois phrases."
+    ],
+    "answers": [
+      {
+        "fr": "Il entre par la fenêtre.",
+        "zh": "它从窗户进来。"
+      },
+      {
+        "fr": "Elle lui donne un petit morceau de poulet.",
+        "zh": "她给它一小块鸡肉。"
+      },
+      {
+        "fr": "Il va dans la boulangerie fermée.",
+        "zh": "它进了已经关门的面包店。"
+      },
+      {
+        "fr": "Un chat gris entre chez Nora. Elle lui donne du poulet. Puis le chat va dans la boulangerie.",
+        "zh": "示例：灰猫来访，吃了鸡肉，随后去了面包店。"
+      }
+    ]
+  },
+  "b01-c02": {
+    "paragraphs": [
+      "Le lendemain matin, Nora entre dans la boulangerie pour acheter du pain. Derrière la caisse, Minuit dort dans une grande boîte vide. Son nez est blanc, et Nora montre son propre nez au boulanger.",
+      "Le boulanger regarde le chat et commence à rire. Il explique que Minuit aime dormir près des sacs de farine. Nora demande si le chat habite ici depuis longtemps. Le boulanger répond que le chat vient chaque matin depuis un mois.",
+      "Il lui donne un peu à manger et une boîte pour dormir. Il ne connaît pas son nom, alors il l’appelle Croissant. Nora regarde le collier rouge : Minuit est toujours écrit dessus. À ce moment, un homme passe devant la porte et appelle le chat. Il lui dit bonjour et l’appelle Capitaine."
+    ],
+    "questions": [
+      "Pourquoi le nez du chat est-il blanc ?",
+      "Quel nom le boulanger donne-t-il au chat ?",
+      "Comment l’homme appelle-t-il le chat ?",
+      "Raconte la découverte de Nora en trois phrases."
+    ],
+    "answers": [
+      {
+        "fr": "Il dort près des sacs de farine.",
+        "zh": "它睡在面粉袋附近，鼻子沾了面粉。"
+      },
+      {
+        "fr": "Il l’appelle Croissant.",
+        "zh": "他叫它 Croissant。"
+      },
+      {
+        "fr": "Il l’appelle Capitaine.",
+        "zh": "那个男人叫它 Capitaine。"
+      },
+      {
+        "fr": "Nora retrouve Minuit à la boulangerie. Le boulanger l’appelle Croissant. Un autre homme l’appelle Capitaine.",
+        "zh": "示例：同一只猫，竟有三个名字。"
+      }
+    ]
+  },
+  "b01-c03": {
+    "paragraphs": [
+      "L’après-midi, Nora retrouve Paul devant son immeuble. Il l’invite à prendre un café chez lui. Le chat les suit et monte l’escalier avant eux. Dans le salon, une assiette attend déjà sous la table.",
+      "Paul pose du poisson dedans, et Minuit mange sans hésiter. Nora regarde le grand fauteuil bleu près de la fenêtre. « C’est sa place », dit Paul. Nora demande : « Il vient ici tous les jours ? » « Oui, l’après-midi. »",
+      "Nora appelle le boulanger et lui raconte la visite. Le boulanger répète : « L’après-midi ? » « Alors, tout va bien : le matin, il dort chez moi. » Nora pense au poulet du soir et regarde Paul. Tous les deux regardent le chat. Minuit commence tranquillement à se laver."
+    ],
+    "questions": [
+      "Quand le chat vient-il chez Paul ?",
+      "Que mange le chat chez Paul ?",
+      "Que découvrent Nora et Paul sur la journée du chat ?",
+      "Raconte leur découverte en trois phrases."
+    ],
+    "answers": [
+      {
+        "fr": "Il vient l’après-midi.",
+        "zh": "它下午来。"
+      },
+      {
+        "fr": "Il mange du poisson.",
+        "zh": "它吃鱼。"
+      },
+      {
+        "fr": "Il dort chez le boulanger le matin, chez Paul l’après-midi, et mange chez Nora le soir.",
+        "zh": "上午面包店、下午 Paul 家、晚上 Nora 家：大家原来在轮流招待同一只猫。"
+      },
+      {
+        "fr": "Paul donne du poisson au chat. Nora appelle le boulanger. Ils découvrent que Minuit passe sa journée chez plusieurs voisins.",
+        "zh": "示例：Paul 喂鱼，Nora 打电话，邻居们拼出了猫一天的行程。"
+      }
+    ]
+  },
+  "b01-c04": {
+    "paragraphs": [
+      "Dimanche matin, la chaise de Nora reste vide. À midi, Paul descend avec une assiette de poisson encore pleine. Devant la boulangerie, le boulanger les attend, un peu inquiet.",
+      "Ils cherchent ensemble dans la rue, mais personne ne voit le chat. Paul appelle Capitaine et regarde sous les voitures. Le boulanger appelle Croissant et ouvre son sac de farine. Nora préfère regarder les fenêtres, car Minuit aime les entrées discrètes.",
+      "Au bout de la rue, elle remarque une trace blanche sur une porte. C’est la porte de la petite bibliothèque du quartier. Sur la vitre, une affiche annonce que la bibliothèque ouvre le dimanche. Nora pousse la porte et entend une femme parler doucement. Elle demande à quelqu’un de laisser sa place aux lecteurs."
+    ],
+    "questions": [
+      "Pourquoi les voisins cherchent-ils le chat ?",
+      "Quelle trace Nora voit-elle ?",
+      "Où Nora entre-t-elle ?",
+      "Raconte la recherche en trois phrases."
+    ],
+    "answers": [
+      {
+        "fr": "Le chat ne vient pas comme d’habitude.",
+        "zh": "猫没有像平时那样来。"
+      },
+      {
+        "fr": "Elle voit une trace blanche sur la porte.",
+        "zh": "她在门上看到一个白印。"
+      },
+      {
+        "fr": "Elle entre dans la bibliothèque du quartier.",
+        "zh": "她进入街区图书馆。"
+      },
+      {
+        "fr": "Les voisins cherchent le chat. Nora remarque une trace blanche. Elle entre dans la bibliothèque.",
+        "zh": "示例：邻居找猫，Nora 顺着白印找到图书馆。"
+      }
+    ]
+  },
+  "b01-c05": {
+    "paragraphs": [
+      "Minuit est là, sur une chaise, devant un livre ouvert. La femme se présente : elle s’appelle Lucie et travaille ici. Elle explique que le Professeur occupe souvent la meilleure place.",
+      "Nora regarde Paul, puis le boulanger : encore un autre nom. Lucie connaît bien le chat, car il habite chez elle. Son vrai nom est Minuit, et son collier porte son nom. Elle habite derrière la bibliothèque et laisse sa fenêtre ouverte.",
+      "Le dimanche, Minuit vient écouter les histoires pour les enfants. Enfin, il vient surtout dormir au milieu des enfants. Paul montre la photo du fauteuil, et le boulanger parle de sa boîte. Lucie rit et dit que Minuit aime beaucoup ses voisins. Nora précise que Minuit aime aussi beaucoup leurs cuisines."
+    ],
+    "questions": [
+      "Chez qui Minuit habite-t-il ?",
+      "Pourquoi vient-il à la bibliothèque le dimanche ?",
+      "Que dit Nora sur les goûts du chat ?",
+      "Explique les différents noms du chat en trois phrases."
+    ],
+    "answers": [
+      {
+        "fr": "Il habite chez Lucie.",
+        "zh": "它住在 Lucie 家。"
+      },
+      {
+        "fr": "Il vient pendant les histoires pour les enfants, surtout pour dormir.",
+        "zh": "它在儿童故事时间过来，主要是睡觉。"
+      },
+      {
+        "fr": "Elle dit qu’il aime les cuisines de ses voisins.",
+        "zh": "她说猫很喜欢邻居们的厨房。"
+      },
+      {
+        "fr": "Son vrai nom est Minuit. Paul l’appelle Capitaine et le boulanger l’appelle Croissant. À la bibliothèque, c’est le Professeur.",
+        "zh": "示例：一个真名，外加邻居们起的不同昵称。"
+      }
+    ]
+  },
+  "b01-c06": {
+    "paragraphs": [
+      "Le soir, Nora invite ses trois voisins à manger chez elle. Paul apporte deux chaises, et Lucie en apporte une autre. Le boulanger arrive avec du pain et un gâteau au chocolat.",
+      "Cette fois, il y a quatre personnes et quatre chaises. Nora prépare sa soupe, et tout le monde parle du chat. Lucie remercie ses voisins, mais propose de ne plus lui donner à manger. Minuit a déjà ses repas chez elle et mange maintenant beaucoup trop.",
+      "Ils peuvent toujours lui offrir une place pour dormir et des caresses. Nora regarde sa chaise et demande où le chat va s’installer. Personne ne répond, car un bruit vient de la cuisine. Minuit dort déjà dans la boîte vide du gâteau. Devant lui, sur le carton, Nora écrit son cinquième nom : Monsieur le Directeur."
+    ],
+    "questions": [
+      "Comment Nora trouve-t-elle assez de chaises ?",
+      "Que demande Lucie aux voisins ?",
+      "Où dort Minuit à la fin ?",
+      "Raconte la fin de l’histoire en trois phrases."
+    ],
+    "answers": [
+      {
+        "fr": "Paul apporte deux chaises et Lucie en apporte une.",
+        "zh": "Paul 带来两把，Lucie 带来一把，加上 Nora 原有的一把正好四把。"
+      },
+      {
+        "fr": "Elle leur propose de ne plus donner à manger à Minuit.",
+        "zh": "她提议邻居们别再喂猫，因为它在家已有饭吃。"
+      },
+      {
+        "fr": "Il dort dans la boîte vide du gâteau.",
+        "zh": "它睡在空蛋糕盒里。"
+      },
+      {
+        "fr": "Les voisins mangent ensemble chez Nora. Ils décident de ne plus nourrir Minuit. Le chat préfère dormir dans la boîte du gâteau.",
+        "zh": "示例：邻居们聚餐，猫选择了蛋糕盒当床。"
+      }
+    ]
   }
 }

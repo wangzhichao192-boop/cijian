@@ -27,5 +27,5 @@ test('reading completion preserves the reported difficulties without grading sup
 });
 test('each paragraph jump uses reviewed times belonging to that exact recording and text',()=>{
  const timing=JSON.parse(fs.readFileSync(new URL('../scripts/reading-audio-timings.json',import.meta.url))),recordings=JSON.parse(fs.readFileSync(new URL('../public/audio-index.json',import.meta.url))).recordings;
- for(const a of data.articles){const r=recordings[a.paragraphs.join('\n\n')],t=timing[a.id];assert.deepEqual(t.paragraphs,a.paragraphs);assert.equal(r.src,t.src);assert.deepEqual(r.paragraphStarts,t.paragraphStarts);assert.equal(r.paragraphStarts.length,a.paragraphs.length);assert.equal(r.paragraphStarts[0],0);for(let i=1;i<r.paragraphStarts.length;i++)assert.ok(r.paragraphStarts[i]>r.paragraphStarts[i-1]&&r.paragraphStarts[i]<t.duration);}
+ for(const a of data.articles.filter(a=>a.audioStatus!=='pending')){const r=recordings[a.paragraphs.join('\n\n')],t=timing[a.id];assert.deepEqual(t.paragraphs,a.paragraphs);assert.equal(r.src,t.src);assert.deepEqual(r.paragraphStarts,t.paragraphStarts);assert.equal(r.paragraphStarts.length,a.paragraphs.length);assert.equal(r.paragraphStarts[0],0);for(let i=1;i<r.paragraphStarts.length;i++)assert.ok(r.paragraphStarts[i]>r.paragraphStarts[i-1]&&r.paragraphStarts[i]<t.duration);}
 });

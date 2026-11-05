@@ -48,6 +48,21 @@ for file in sorted((workspace/'阅读文本').glob('*.md')):
  article['completedDate']=dates[0] if completed(article_events.get(num)) and dates else None
  article['wordCount']=len(re.findall(r"[A-Za-zÀ-ÿŒœ]+",body))
  articles.append(article)
+# Books share the existing reader and completion flow, with their own hierarchy.
+books=json.loads((root/'scripts/books-source.json').read_text()) if (root/'scripts/books-source.json').exists() else []
+data['books']=[]
+for book in books:
+    chapter_ids=[]
+    for c in book['chapters']:
+        paragraphs=[' '.join(s['fr'] for s in p) for p in c['paragraphs']]
+        reference=answer_source[c['id']]
+        assert reference['paragraphs']==paragraphs and reference['questions']==c['questions']
+        count=len(re.findall(r"[A-Za-zÀ-ÿŒœ]+",' '.join(paragraphs)))
+        assert 0<count<=400
+        articles.append({'id':c['id'],'number':str(c['number']).zfill(2),'title':c['title'],'titleZh':c['titleZh'],'level':book['level'],'kind':'读书','status':'待阅读','bookId':book['id'],'chapter':c['number'],'audioStatus':'ready' if c['id'] in book.get('audioReadyChapterIds',[]) else 'pending','paragraphs':paragraphs,'translation':[' '.join(s['zh'] for s in p) for p in c['paragraphs']],'questions':c['questions'],'questionsZh':c['questionsZh'],'answers':c['answers'],'notes':c['notes'],'eventId':None,'completedDate':None,'wordCount':count})
+        chapter_ids.append(c['id'])
+    data['books'].append({k:v for k,v in book.items() if k!='chapters'}|{'chapterIds':chapter_ids})
+
 # Keep earlier example selections stable; use verified sentence boundaries and translations for new readings.
 reading_help=json.loads((root/'scripts/reading-help.json').read_text())
 # Attach real reading sentences as contextual examples, without fabricating learning.
@@ -56,7 +71,7 @@ for w in words:
  term=re.sub(r"^(?:un |une |le |la |les |l['’])",'',w['word']).strip()
  if len(term)<3:continue
  pattern=re.compile(r'(?<![A-Za-zÀ-ÿ])'+re.escape(term)+r'(?![A-Za-zÀ-ÿ])',re.I)
- for a in articles:
+ for a in (x for x in articles if not x.get('bookId')):
   for paragraph in a['paragraphs']:
    curated=next((p for p in reading_help.get(a['id'],[]) if p['text']==paragraph),None) if int(a['number'])>=8 else None
    sentence_rows=curated['sentences'] if curated else [{'fr':sentence,'zh':'阅读语境 · '+a['title']} for sentence in re.split(r'(?<=[.!?])\s+',paragraph)]

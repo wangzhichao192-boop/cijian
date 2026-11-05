@@ -1,0 +1,678 @@
+[
+  {
+    "id": "b01",
+    "title": "Minuit mène une double vie",
+    "titleZh": "Minuit 的秘密生活",
+    "level": "A2",
+    "author": "原创简易法语故事 · Codex",
+    "description": "一只灰猫，一条街，几个互不相识的邻居。它每天究竟有多少顿晚饭？",
+    "tone": "轻松日常 · 小谜团 · 完整六章",
+    "chapters": [
+      {
+        "id": "b01-c01",
+        "number": 1,
+        "title": "Un invité sans invitation",
+        "titleZh": "不请自来的客人",
+        "paragraphs": [
+          [
+            {
+              "fr": "Nora habite depuis trois jours dans un petit appartement.",
+              "zh": "Nora 搬进这间小公寓才三天。",
+              "note": "depuis trois jours 表示从三天前持续到现在，动词用现在时。"
+            },
+            {
+              "fr": "Elle connaît deux voisins et le nom de la boulangerie.",
+              "zh": "她认识两位邻居，也知道面包店的名字。",
+              "note": "connaît 来自 connaître；两个宾语由 et 连接。"
+            },
+            {
+              "fr": "Ce soir, elle prépare une soupe, puis elle ouvre la fenêtre.",
+              "zh": "今晚，她做了一锅汤，然后打开窗户。",
+              "note": "puis 连接先后的两个动作。"
+            },
+            {
+              "fr": "Un chat gris entre et s’assoit sur sa seule chaise.",
+              "zh": "一只灰猫进来，坐在她唯一的椅子上。",
+              "note": "s’assoit 是 s’asseoir 的变位，表示自己坐下。"
+            }
+          ],
+          [
+            {
+              "fr": "Nora pose un petit morceau de poulet dans une assiette.",
+              "zh": "Nora 在盘子里放了一小块鸡肉。",
+              "note": "un morceau de 后面接食物，表示一块。"
+            },
+            {
+              "fr": "Le chat mange, puis regarde la casserole avec beaucoup d’intérêt.",
+              "zh": "猫吃完后，很感兴趣地盯着锅。",
+              "note": "regarde 的主语仍是 le chat；avec intérêt 表示感兴趣地。"
+            },
+            {
+              "fr": "Nora rit et lui explique que la soupe est pour elle.",
+              "zh": "Nora 笑着向它解释，汤是给她自己喝的。",
+              "note": "lui 指给猫解释；elle 指 Nora，pour elle 是给她自己。"
+            },
+            {
+              "fr": "Le chat ferme les yeux, comme un client très déçu.",
+              "zh": "猫闭上眼，像一位非常失望的顾客。",
+              "note": "comme 在这里表示像……一样。"
+            }
+          ],
+          [
+            {
+              "fr": "Sous son cou, Nora remarque un petit collier rouge.",
+              "zh": "Nora 注意到它脖子下面有一条小红项圈。",
+              "note": "remarque 在这里是动词 remarquer，表示注意到。"
+            },
+            {
+              "fr": "Sur le collier, elle lit un seul mot : Minuit.",
+              "zh": "她在项圈上只读到一个词：Minuit。",
+              "note": "Minuit 本来表示午夜，在故事里是猫的名字。"
+            },
+            {
+              "fr": "À huit heures, Minuit saute par la fenêtre et traverse la rue.",
+              "zh": "八点时，Minuit 从窗户跳出去，穿过街道。",
+              "note": "par la fenêtre 表示经过窗户这个出口。"
+            },
+            {
+              "fr": "Il entre dans la boulangerie, qui est pourtant déjà fermée.",
+              "zh": "它进了面包店，可那里明明已经关门了。",
+              "note": "qui 指面包店；pourtant 表示然而、可是。"
+            }
+          ]
+        ],
+        "questions": [
+          "Comment le chat entre-t-il chez Nora ?",
+          "Que donne Nora au chat ?",
+          "Où va Minuit à la fin ?",
+          "Raconte cette visite en trois phrases."
+        ],
+        "answers": [
+          {
+            "fr": "Il entre par la fenêtre.",
+            "zh": "它从窗户进来。"
+          },
+          {
+            "fr": "Elle lui donne un petit morceau de poulet.",
+            "zh": "她给它一小块鸡肉。"
+          },
+          {
+            "fr": "Il va dans la boulangerie fermée.",
+            "zh": "它进了已经关门的面包店。"
+          },
+          {
+            "fr": "Un chat gris entre chez Nora. Elle lui donne du poulet. Puis le chat va dans la boulangerie.",
+            "zh": "示例：灰猫来访，吃了鸡肉，随后去了面包店。"
+          }
+        ],
+        "notes": [
+          "un collier：项圈；un morceau de poulet：一块鸡肉。",
+          "Minuit 是这只猫项圈上的名字。"
+        ],
+        "questionsZh": [
+          "猫怎样进入 Nora 家？",
+          "Nora 给猫吃了什么？",
+          "Minuit 最后去了哪里？",
+          "用三句法语讲讲这次来访。（可选）"
+        ]
+      },
+      {
+        "id": "b01-c02",
+        "number": 2,
+        "title": "Le chat du boulanger",
+        "titleZh": "面包师的猫",
+        "paragraphs": [
+          [
+            {
+              "fr": "Le lendemain matin, Nora entre dans la boulangerie pour acheter du pain.",
+              "zh": "第二天早上，Nora 走进面包店买面包。",
+              "note": "pour acheter 表示目的：为了买。"
+            },
+            {
+              "fr": "Derrière la caisse, Minuit dort dans une grande boîte vide.",
+              "zh": "收银台后面，Minuit 正在一个大空盒子里睡觉。",
+              "note": "dort 来自 dormir，表示睡觉。"
+            },
+            {
+              "fr": "Son nez est blanc, et Nora montre son propre nez au boulanger.",
+              "zh": "它的鼻子是白的，Nora 指着自己的鼻子给面包师看。",
+              "note": "son propre nez 中 propre 放在名词前表示自己的。"
+            }
+          ],
+          [
+            {
+              "fr": "Le boulanger regarde le chat et commence à rire.",
+              "zh": "面包师看看猫，笑了起来。",
+              "note": "commencer à faire 表示开始做某事。"
+            },
+            {
+              "fr": "Il explique que Minuit aime dormir près des sacs de farine.",
+              "zh": "他解释说，Minuit 喜欢睡在面粉袋旁边。",
+              "note": "que 引出解释的内容；près de 表示在……附近。"
+            },
+            {
+              "fr": "Nora demande si le chat habite ici depuis longtemps.",
+              "zh": "Nora 问，这只猫是不是在这里住很久了。",
+              "note": "demander si 表示询问是否；depuis longtemps 表示很久以来。"
+            },
+            {
+              "fr": "Le boulanger répond que le chat vient chaque matin depuis un mois.",
+              "zh": "面包师说，猫一个月来每天早上都会来。",
+              "note": "vient 来自 venir；chaque matin 表示每天早上。"
+            }
+          ],
+          [
+            {
+              "fr": "Il lui donne un peu à manger et une boîte pour dormir.",
+              "zh": "他给它一点吃的，还有一个睡觉的盒子。",
+              "note": "lui 指给猫；à manger 和 pour dormir 分别说明吃的东西、睡觉用途。"
+            },
+            {
+              "fr": "Il ne connaît pas son nom, alors il l’appelle Croissant.",
+              "zh": "他不知道猫叫什么，所以叫它 Croissant。",
+              "note": "l’appelle 中 l’ 指猫；appeler quelqu’un… 表示称某人为……。"
+            },
+            {
+              "fr": "Nora regarde le collier rouge : Minuit est toujours écrit dessus.",
+              "zh": "Nora 看看红项圈：上面仍然写着 Minuit。",
+              "note": "dessus 指在项圈上；écrit 是 écrire 的过去分词。"
+            },
+            {
+              "fr": "À ce moment, un homme passe devant la porte et appelle le chat.",
+              "zh": "这时，一个男人从门前经过，招呼这只猫。",
+              "note": "à ce moment 表示就在这时。"
+            },
+            {
+              "fr": "Il lui dit bonjour et l’appelle Capitaine.",
+              "zh": "他向猫问好，叫它 Capitaine。",
+              "note": "Capitaine 本来是船长或队长，这里也是昵称。"
+            }
+          ]
+        ],
+        "questions": [
+          "Pourquoi le nez du chat est-il blanc ?",
+          "Quel nom le boulanger donne-t-il au chat ?",
+          "Comment l’homme appelle-t-il le chat ?",
+          "Raconte la découverte de Nora en trois phrases."
+        ],
+        "answers": [
+          {
+            "fr": "Il dort près des sacs de farine.",
+            "zh": "它睡在面粉袋附近，鼻子沾了面粉。"
+          },
+          {
+            "fr": "Il l’appelle Croissant.",
+            "zh": "他叫它 Croissant。"
+          },
+          {
+            "fr": "Il l’appelle Capitaine.",
+            "zh": "那个男人叫它 Capitaine。"
+          },
+          {
+            "fr": "Nora retrouve Minuit à la boulangerie. Le boulanger l’appelle Croissant. Un autre homme l’appelle Capitaine.",
+            "zh": "示例：同一只猫，竟有三个名字。"
+          }
+        ],
+        "notes": [
+          "une caisse：这里是收银台；la farine：面粉。",
+          "Croissant 和 Capitaine 都是邻居给猫起的昵称。"
+        ],
+        "questionsZh": [
+          "猫的鼻子为什么白了？",
+          "面包师给猫起了什么名字？",
+          "那个男人怎样称呼猫？",
+          "用三句法语讲讲 Nora 的发现。（可选）"
+        ]
+      },
+      {
+        "id": "b01-c03",
+        "number": 3,
+        "title": "Une journée très chargée",
+        "titleZh": "忙碌的一天",
+        "paragraphs": [
+          [
+            {
+              "fr": "L’après-midi, Nora retrouve Paul devant son immeuble.",
+              "zh": "下午，Nora 在公寓楼前又见到了 Paul。",
+              "note": "retrouver 在这里表示再次见到，不是寻找丢失物品。"
+            },
+            {
+              "fr": "Il l’invite à prendre un café chez lui.",
+              "zh": "他邀请她去自己家喝咖啡。",
+              "note": "l’ 指 Nora；inviter quelqu’un à faire 表示邀请做某事。"
+            },
+            {
+              "fr": "Le chat les suit et monte l’escalier avant eux.",
+              "zh": "猫跟着他们，比他们先走上楼梯。",
+              "note": "les 指他们两人；eux 是介词 avant 后的重读形式。"
+            },
+            {
+              "fr": "Dans le salon, une assiette attend déjà sous la table.",
+              "zh": "客厅里，桌下已经摆着一个盘子。",
+              "note": "attend 把盘子拟人化，好像它正等着猫。"
+            }
+          ],
+          [
+            {
+              "fr": "Paul pose du poisson dedans, et Minuit mange sans hésiter.",
+              "zh": "Paul 往里面放了一些鱼，Minuit 毫不犹豫地吃起来。",
+              "note": "dedans 指盘子里面；sans hésiter 表示毫不犹豫。"
+            },
+            {
+              "fr": "Nora regarde le grand fauteuil bleu près de la fenêtre.",
+              "zh": "Nora 看着窗边那张蓝色的大扶手椅。",
+              "note": "près de 表示在……附近；fauteuil 是扶手椅。"
+            },
+            {
+              "fr": "« C’est sa place », dit Paul.",
+              "zh": "“那是它的位子。”Paul 说。",
+              "note": "sa 指猫的；place 在这里是坐卧的位子。"
+            },
+            {
+              "fr": "Nora demande : « Il vient ici tous les jours ? »",
+              "zh": "Nora 问：“它每天都来这里吗？”",
+              "note": "tous les jours 表示每天，和 chaque jour 意思相近。"
+            },
+            {
+              "fr": "« Oui, l’après-midi. »",
+              "zh": "“对，每天下午。”",
+              "note": "l’après-midi 在这里泛指下午。"
+            }
+          ],
+          [
+            {
+              "fr": "Nora appelle le boulanger et lui raconte la visite.",
+              "zh": "Nora 给面包师打电话，告诉他猫来访的事。",
+              "note": "lui 指面包师；raconter quelque chose à quelqu’un 表示向某人讲述。"
+            },
+            {
+              "fr": "Le boulanger répète : « L’après-midi ? »",
+              "zh": "面包师重复道：“下午？”",
+              "note": "répète 来自 répéter，意思是重复。"
+            },
+            {
+              "fr": "« Alors, tout va bien : le matin, il dort chez moi. »",
+              "zh": "“那就没问题了：上午它在我家睡。”",
+              "note": "tout va bien 表示一切都好；le matin 泛指早上。"
+            },
+            {
+              "fr": "Nora pense au poulet du soir et regarde Paul.",
+              "zh": "Nora 想起了晚上的鸡肉，看看 Paul。",
+              "note": "penser à 表示想到；au 是 à + le。"
+            },
+            {
+              "fr": "Tous les deux regardent le chat.",
+              "zh": "他们俩一起看向猫。",
+              "note": "tous les deux 作为整体表示两人都。"
+            },
+            {
+              "fr": "Minuit commence tranquillement à se laver.",
+              "zh": "Minuit 悠然自得地开始洗脸理毛。",
+              "note": "se laver 表示清洗自己；这里指猫舔毛清洁。"
+            }
+          ]
+        ],
+        "questions": [
+          "Quand le chat vient-il chez Paul ?",
+          "Que mange le chat chez Paul ?",
+          "Que découvrent Nora et Paul sur la journée du chat ?",
+          "Raconte leur découverte en trois phrases."
+        ],
+        "answers": [
+          {
+            "fr": "Il vient l’après-midi.",
+            "zh": "它下午来。"
+          },
+          {
+            "fr": "Il mange du poisson.",
+            "zh": "它吃鱼。"
+          },
+          {
+            "fr": "Il dort chez le boulanger le matin, chez Paul l’après-midi, et mange chez Nora le soir.",
+            "zh": "上午面包店、下午 Paul 家、晚上 Nora 家：大家原来在轮流招待同一只猫。"
+          },
+          {
+            "fr": "Paul donne du poisson au chat. Nora appelle le boulanger. Ils découvrent que Minuit passe sa journée chez plusieurs voisins.",
+            "zh": "示例：Paul 喂鱼，Nora 打电话，邻居们拼出了猫一天的行程。"
+          }
+        ],
+        "notes": [
+          "un fauteuil：扶手椅；sans hésiter：毫不犹豫。",
+          "les jours、le matin、l’après-midi：这里都在说习惯性的日常。"
+        ],
+        "questionsZh": [
+          "猫什么时候去 Paul 家？",
+          "猫在 Paul 家吃什么？",
+          "Nora 和 Paul 发现猫的一天是怎样过的？",
+          "用三句法语讲讲他们的发现。（可选）"
+        ]
+      },
+      {
+        "id": "b01-c04",
+        "number": 4,
+        "title": "Le dimanche sans chat",
+        "titleZh": "没有猫的星期天",
+        "paragraphs": [
+          [
+            {
+              "fr": "Dimanche matin, la chaise de Nora reste vide.",
+              "zh": "星期天早上，Nora 的椅子一直空着。",
+              "note": "reste 后接形容词，表示保持某种状态。"
+            },
+            {
+              "fr": "À midi, Paul descend avec une assiette de poisson encore pleine.",
+              "zh": "中午，Paul 端着一盘还没动过的鱼下楼。",
+              "note": "descend 来自 descendre；pleine 修饰阴性名词 assiette。"
+            },
+            {
+              "fr": "Devant la boulangerie, le boulanger les attend, un peu inquiet.",
+              "zh": "面包店前，面包师在等他们，有一点担心。",
+              "note": "les 指 Nora 和 Paul；un peu 修饰 inquiet。"
+            }
+          ],
+          [
+            {
+              "fr": "Ils cherchent ensemble dans la rue, mais personne ne voit le chat.",
+              "zh": "他们一起沿街寻找，却没有人看见猫。",
+              "note": "personne ne… 表示没有人……，不再加 pas。"
+            },
+            {
+              "fr": "Paul appelle Capitaine et regarde sous les voitures.",
+              "zh": "Paul 喊着 Capitaine，往汽车下面看。",
+              "note": "sous 表示在……下面；les voitures 是复数。"
+            },
+            {
+              "fr": "Le boulanger appelle Croissant et ouvre son sac de farine.",
+              "zh": "面包师喊着 Croissant，打开自己的面粉袋。",
+              "note": "这里呼应第二章：他想到猫喜欢面粉袋。"
+            },
+            {
+              "fr": "Nora préfère regarder les fenêtres, car Minuit aime les entrées discrètes.",
+              "zh": "Nora 更想看看窗户，因为 Minuit 喜欢悄悄进门。",
+              "note": "car 解释原因；discrètes 指不引人注意的。"
+            }
+          ],
+          [
+            {
+              "fr": "Au bout de la rue, elle remarque une trace blanche sur une porte.",
+              "zh": "街道尽头，她注意到一扇门上有个白印。",
+              "note": "au bout de 表示在……尽头；une trace 是痕迹。"
+            },
+            {
+              "fr": "C’est la porte de la petite bibliothèque du quartier.",
+              "zh": "那是街区小图书馆的门。",
+              "note": "du quartier 表示这个街区的。"
+            },
+            {
+              "fr": "Sur la vitre, une affiche annonce que la bibliothèque ouvre le dimanche.",
+              "zh": "玻璃上，一张告示写着图书馆星期天开放。",
+              "note": "annonce 是动词 annoncer，表示告知，并非名词告示。"
+            },
+            {
+              "fr": "Nora pousse la porte et entend une femme parler doucement.",
+              "zh": "Nora 推开门，听见一个女人轻声说话。",
+              "note": "entendre quelqu’un faire 表示听见某人做某事。"
+            },
+            {
+              "fr": "Elle demande à quelqu’un de laisser sa place aux lecteurs.",
+              "zh": "她正请某个人把位子让给读者。",
+              "note": "demander à quelqu’un de faire 表示请某人做某事。"
+            }
+          ]
+        ],
+        "questions": [
+          "Pourquoi les voisins cherchent-ils le chat ?",
+          "Quelle trace Nora voit-elle ?",
+          "Où Nora entre-t-elle ?",
+          "Raconte la recherche en trois phrases."
+        ],
+        "answers": [
+          {
+            "fr": "Le chat ne vient pas comme d’habitude.",
+            "zh": "猫没有像平时那样来。"
+          },
+          {
+            "fr": "Elle voit une trace blanche sur la porte.",
+            "zh": "她在门上看到一个白印。"
+          },
+          {
+            "fr": "Elle entre dans la bibliothèque du quartier.",
+            "zh": "她进入街区图书馆。"
+          },
+          {
+            "fr": "Les voisins cherchent le chat. Nora remarque une trace blanche. Elle entre dans la bibliothèque.",
+            "zh": "示例：邻居找猫，Nora 顺着白印找到图书馆。"
+          }
+        ],
+        "notes": [
+          "une trace：痕迹；une vitre：窗玻璃。"
+        ],
+        "questionsZh": [
+          "邻居们为什么寻找猫？",
+          "Nora 发现什么痕迹？",
+          "Nora 走进了哪里？",
+          "用三句法语讲讲寻找过程。（可选）"
+        ]
+      },
+      {
+        "id": "b01-c05",
+        "number": 5,
+        "title": "Le professeur dort",
+        "titleZh": "教授睡着了",
+        "paragraphs": [
+          [
+            {
+              "fr": "Minuit est là, sur une chaise, devant un livre ouvert.",
+              "zh": "Minuit 就在那里，坐在一把椅子上，面前摊着一本书。",
+              "note": "là 表示在那里；ouvert 修饰 livre，表示打开的。"
+            },
+            {
+              "fr": "La femme se présente : elle s’appelle Lucie et travaille ici.",
+              "zh": "那个女人自我介绍：她叫 Lucie，在这里工作。",
+              "note": "se présenter 是介绍自己，和 présenter quelqu’un 区分。"
+            },
+            {
+              "fr": "Elle explique que le Professeur occupe souvent la meilleure place.",
+              "zh": "她解释说，教授经常占着最好的位子。",
+              "note": "le Professeur 是她对猫的昵称；meilleure 是 bonne 的比较级。"
+            }
+          ],
+          [
+            {
+              "fr": "Nora regarde Paul, puis le boulanger : encore un autre nom.",
+              "zh": "Nora 看看 Paul，又看看面包师：又一个名字。",
+              "note": "encore un autre… 表示又多了一个……。"
+            },
+            {
+              "fr": "Lucie connaît bien le chat, car il habite chez elle.",
+              "zh": "Lucie 很了解这只猫，因为它就住在她家。",
+              "note": "habiter chez quelqu’un 表示住在某人家里。"
+            },
+            {
+              "fr": "Son vrai nom est Minuit, et son collier porte son nom.",
+              "zh": "它真正的名字是 Minuit，项圈上写的也是这个名字。",
+              "note": "porte 在这里是 porter 的变位，表示带有、写有。"
+            },
+            {
+              "fr": "Elle habite derrière la bibliothèque et laisse sa fenêtre ouverte.",
+              "zh": "她住在图书馆后面，窗户一直开着。",
+              "note": "laisser + 宾语 + 形容词：让某物保持某种状态。"
+            }
+          ],
+          [
+            {
+              "fr": "Le dimanche, Minuit vient écouter les histoires pour les enfants.",
+              "zh": "每到星期天，Minuit 就来听给孩子讲的故事。",
+              "note": "le dimanche 泛指每个星期天；pour les enfants 表示面向孩子。"
+            },
+            {
+              "fr": "Enfin, il vient surtout dormir au milieu des enfants.",
+              "zh": "嗯，主要还是来睡在孩子们中间。",
+              "note": "enfin 在这里是说话人补充、修正前一句的语气。"
+            },
+            {
+              "fr": "Paul montre la photo du fauteuil, et le boulanger parle de sa boîte.",
+              "zh": "Paul 展示扶手椅的照片，面包师则讲起自己的盒子。",
+              "note": "parler de 表示谈到……；sa 指面包师的。"
+            },
+            {
+              "fr": "Lucie rit et dit que Minuit aime beaucoup ses voisins.",
+              "zh": "Lucie 笑着说，Minuit 很喜欢它的邻居们。",
+              "note": "ses voisins 的 ses 指猫的，不指 Lucie 的所有物。"
+            },
+            {
+              "fr": "Nora précise que Minuit aime aussi beaucoup leurs cuisines.",
+              "zh": "Nora 补充说，Minuit 也非常喜欢他们的厨房。",
+              "note": "leurs 与复数 cuisines 配合，表示这些人的厨房。"
+            }
+          ]
+        ],
+        "questions": [
+          "Chez qui Minuit habite-t-il ?",
+          "Pourquoi vient-il à la bibliothèque le dimanche ?",
+          "Que dit Nora sur les goûts du chat ?",
+          "Explique les différents noms du chat en trois phrases."
+        ],
+        "answers": [
+          {
+            "fr": "Il habite chez Lucie.",
+            "zh": "它住在 Lucie 家。"
+          },
+          {
+            "fr": "Il vient pendant les histoires pour les enfants, surtout pour dormir.",
+            "zh": "它在儿童故事时间过来，主要是睡觉。"
+          },
+          {
+            "fr": "Elle dit qu’il aime les cuisines de ses voisins.",
+            "zh": "她说猫很喜欢邻居们的厨房。"
+          },
+          {
+            "fr": "Son vrai nom est Minuit. Paul l’appelle Capitaine et le boulanger l’appelle Croissant. À la bibliothèque, c’est le Professeur.",
+            "zh": "示例：一个真名，外加邻居们起的不同昵称。"
+          }
+        ],
+        "notes": [
+          "le Professeur：教授，这里是昵称；au milieu de：在……中间。"
+        ],
+        "questionsZh": [
+          "Minuit 住在谁家？",
+          "它星期天为什么来图书馆？",
+          "Nora 怎样形容猫的喜好？",
+          "用三句法语介绍猫的几个名字。（可选）"
+        ]
+      },
+      {
+        "id": "b01-c06",
+        "number": 6,
+        "title": "Une chaise pour tout le monde",
+        "titleZh": "大家都有椅子",
+        "paragraphs": [
+          [
+            {
+              "fr": "Le soir, Nora invite ses trois voisins à manger chez elle.",
+              "zh": "晚上，Nora 请三位邻居来她家吃饭。",
+              "note": "inviter quelqu’un à manger 表示请某人来吃饭。"
+            },
+            {
+              "fr": "Paul apporte deux chaises, et Lucie en apporte une autre.",
+              "zh": "Paul 带来两把椅子，Lucie 又带来一把。",
+              "note": "en 代替 chaises，后面保留数量 une autre。"
+            },
+            {
+              "fr": "Le boulanger arrive avec du pain et un gâteau au chocolat.",
+              "zh": "面包师带着面包和一个巧克力蛋糕来了。",
+              "note": "avec 引出带来的东西；au chocolat 表示巧克力口味。"
+            }
+          ],
+          [
+            {
+              "fr": "Cette fois, il y a quatre personnes et quatre chaises.",
+              "zh": "这一次，有四个人，也有四把椅子。",
+              "note": "il y a 表示有；cette fois 表示这一次。"
+            },
+            {
+              "fr": "Nora prépare sa soupe, et tout le monde parle du chat.",
+              "zh": "Nora 做着汤，大家都在聊猫。",
+              "note": "tout le monde 后面用第三人称单数 parle。"
+            },
+            {
+              "fr": "Lucie remercie ses voisins, mais propose de ne plus lui donner à manger.",
+              "zh": "Lucie 向邻居们道谢，但提议别再给它喂吃的了。",
+              "note": "ne plus 放在不定式 donner 前，表示不再；lui 指猫。"
+            },
+            {
+              "fr": "Minuit a déjà ses repas chez elle et mange maintenant beaucoup trop.",
+              "zh": "Minuit 在她家已经有饭吃，现在吃得实在太多。",
+              "note": "beaucoup trop 表示太多了，语气比 trop 更强。"
+            }
+          ],
+          [
+            {
+              "fr": "Ils peuvent toujours lui offrir une place pour dormir et des caresses.",
+              "zh": "他们仍然可以给它一个睡觉的地方，再摸摸它。",
+              "note": "toujours 在这里表示仍然；lui 指猫。"
+            },
+            {
+              "fr": "Nora regarde sa chaise et demande où le chat va s’installer.",
+              "zh": "Nora 看看自己的椅子，问猫会坐到哪里去。",
+              "note": "va s’installer 是 aller + 不定式，表示接下来要安顿下来。"
+            },
+            {
+              "fr": "Personne ne répond, car un bruit vient de la cuisine.",
+              "zh": "没有人回答，因为厨房里传来了声音。",
+              "note": "un bruit vient de… 表示声音来自……。"
+            },
+            {
+              "fr": "Minuit dort déjà dans la boîte vide du gâteau.",
+              "zh": "Minuit 已经在空蛋糕盒里睡着了。",
+              "note": "du gâteau 表示装蛋糕用的盒子，这里蛋糕已取出。"
+            },
+            {
+              "fr": "Devant lui, sur le carton, Nora écrit son cinquième nom : Monsieur le Directeur.",
+              "zh": "在它面前的纸盒上，Nora 写下了它的第五个名字：经理先生。",
+              "note": "son cinquième nom 指第五个名字；Monsieur le Directeur 是玩笑式尊称。"
+            }
+          ]
+        ],
+        "questions": [
+          "Comment Nora trouve-t-elle assez de chaises ?",
+          "Que demande Lucie aux voisins ?",
+          "Où dort Minuit à la fin ?",
+          "Raconte la fin de l’histoire en trois phrases."
+        ],
+        "answers": [
+          {
+            "fr": "Paul apporte deux chaises et Lucie en apporte une.",
+            "zh": "Paul 带来两把，Lucie 带来一把，加上 Nora 原有的一把正好四把。"
+          },
+          {
+            "fr": "Elle leur propose de ne plus donner à manger à Minuit.",
+            "zh": "她提议邻居们别再喂猫，因为它在家已有饭吃。"
+          },
+          {
+            "fr": "Il dort dans la boîte vide du gâteau.",
+            "zh": "它睡在空蛋糕盒里。"
+          },
+          {
+            "fr": "Les voisins mangent ensemble chez Nora. Ils décident de ne plus nourrir Minuit. Le chat préfère dormir dans la boîte du gâteau.",
+            "zh": "示例：邻居们聚餐，猫选择了蛋糕盒当床。"
+          }
+        ],
+        "notes": [
+          "une caresse：抚摸；s’installer：坐好、安顿下来。"
+        ],
+        "questionsZh": [
+          "Nora 怎样凑齐足够的椅子？",
+          "Lucie 向邻居们提出什么请求？",
+          "Minuit 最后在哪里睡着了？",
+          "用三句法语讲讲故事结尾。（可选）"
+        ]
+      }
+    ],
+    "audioStatus": "partial",
+    "audioReadyChapterIds": [
+      "b01-c01"
+    ],
+    "voiceName": "Roger"
+  }
+]

@@ -990,5 +990,407 @@
         }
       ]
     }
+  ],
+  "b01-c01": [
+    {
+      "text": "Nora habite depuis trois jours dans un petit appartement. Elle connaît deux voisins et le nom de la boulangerie. Ce soir, elle prépare une soupe, puis elle ouvre la fenêtre. Un chat gris entre et s’assoit sur sa seule chaise.",
+      "sentences": [
+        {
+          "fr": "Nora habite depuis trois jours dans un petit appartement.",
+          "zh": "Nora 搬进这间小公寓才三天。"
+        },
+        {
+          "fr": "Elle connaît deux voisins et le nom de la boulangerie.",
+          "zh": "她认识两位邻居，也知道面包店的名字。"
+        },
+        {
+          "fr": "Ce soir, elle prépare une soupe, puis elle ouvre la fenêtre.",
+          "zh": "今晚，她做了一锅汤，然后打开窗户。"
+        },
+        {
+          "fr": "Un chat gris entre et s’assoit sur sa seule chaise.",
+          "zh": "一只灰猫进来，坐在她唯一的椅子上。"
+        }
+      ]
+    },
+    {
+      "text": "Nora pose un petit morceau de poulet dans une assiette. Le chat mange, puis regarde la casserole avec beaucoup d’intérêt. Nora rit et lui explique que la soupe est pour elle. Le chat ferme les yeux, comme un client très déçu.",
+      "sentences": [
+        {
+          "fr": "Nora pose un petit morceau de poulet dans une assiette.",
+          "zh": "Nora 在盘子里放了一小块鸡肉。"
+        },
+        {
+          "fr": "Le chat mange, puis regarde la casserole avec beaucoup d’intérêt.",
+          "zh": "猫吃完后，很感兴趣地盯着锅。"
+        },
+        {
+          "fr": "Nora rit et lui explique que la soupe est pour elle.",
+          "zh": "Nora 笑着向它解释，汤是给她自己喝的。"
+        },
+        {
+          "fr": "Le chat ferme les yeux, comme un client très déçu.",
+          "zh": "猫闭上眼，像一位非常失望的顾客。"
+        }
+      ]
+    },
+    {
+      "text": "Sous son cou, Nora remarque un petit collier rouge. Sur le collier, elle lit un seul mot : Minuit. À huit heures, Minuit saute par la fenêtre et traverse la rue. Il entre dans la boulangerie, qui est pourtant déjà fermée.",
+      "sentences": [
+        {
+          "fr": "Sous son cou, Nora remarque un petit collier rouge.",
+          "zh": "Nora 注意到它脖子下面有一条小红项圈。"
+        },
+        {
+          "fr": "Sur le collier, elle lit un seul mot : Minuit.",
+          "zh": "她在项圈上只读到一个词：Minuit。"
+        },
+        {
+          "fr": "À huit heures, Minuit saute par la fenêtre et traverse la rue.",
+          "zh": "八点时，Minuit 从窗户跳出去，穿过街道。"
+        },
+        {
+          "fr": "Il entre dans la boulangerie, qui est pourtant déjà fermée.",
+          "zh": "它进了面包店，可那里明明已经关门了。"
+        }
+      ]
+    }
+  ],
+  "b01-c02": [
+    {
+      "text": "Le lendemain matin, Nora entre dans la boulangerie pour acheter du pain. Derrière la caisse, Minuit dort dans une grande boîte vide. Son nez est blanc, et Nora montre son propre nez au boulanger.",
+      "sentences": [
+        {
+          "fr": "Le lendemain matin, Nora entre dans la boulangerie pour acheter du pain.",
+          "zh": "第二天早上，Nora 走进面包店买面包。"
+        },
+        {
+          "fr": "Derrière la caisse, Minuit dort dans une grande boîte vide.",
+          "zh": "收银台后面，Minuit 正在一个大空盒子里睡觉。"
+        },
+        {
+          "fr": "Son nez est blanc, et Nora montre son propre nez au boulanger.",
+          "zh": "它的鼻子是白的，Nora 指着自己的鼻子给面包师看。"
+        }
+      ]
+    },
+    {
+      "text": "Le boulanger regarde le chat et commence à rire. Il explique que Minuit aime dormir près des sacs de farine. Nora demande si le chat habite ici depuis longtemps. Le boulanger répond que le chat vient chaque matin depuis un mois.",
+      "sentences": [
+        {
+          "fr": "Le boulanger regarde le chat et commence à rire.",
+          "zh": "面包师看看猫，笑了起来。"
+        },
+        {
+          "fr": "Il explique que Minuit aime dormir près des sacs de farine.",
+          "zh": "他解释说，Minuit 喜欢睡在面粉袋旁边。"
+        },
+        {
+          "fr": "Nora demande si le chat habite ici depuis longtemps.",
+          "zh": "Nora 问，这只猫是不是在这里住很久了。"
+        },
+        {
+          "fr": "Le boulanger répond que le chat vient chaque matin depuis un mois.",
+          "zh": "面包师说，猫一个月来每天早上都会来。"
+        }
+      ]
+    },
+    {
+      "text": "Il lui donne un peu à manger et une boîte pour dormir. Il ne connaît pas son nom, alors il l’appelle Croissant. Nora regarde le collier rouge : Minuit est toujours écrit dessus. À ce moment, un homme passe devant la porte et appelle le chat. Il lui dit bonjour et l’appelle Capitaine.",
+      "sentences": [
+        {
+          "fr": "Il lui donne un peu à manger et une boîte pour dormir.",
+          "zh": "他给它一点吃的，还有一个睡觉的盒子。"
+        },
+        {
+          "fr": "Il ne connaît pas son nom, alors il l’appelle Croissant.",
+          "zh": "他不知道猫叫什么，所以叫它 Croissant。"
+        },
+        {
+          "fr": "Nora regarde le collier rouge : Minuit est toujours écrit dessus.",
+          "zh": "Nora 看看红项圈：上面仍然写着 Minuit。"
+        },
+        {
+          "fr": "À ce moment, un homme passe devant la porte et appelle le chat.",
+          "zh": "这时，一个男人从门前经过，招呼这只猫。"
+        },
+        {
+          "fr": "Il lui dit bonjour et l’appelle Capitaine.",
+          "zh": "他向猫问好，叫它 Capitaine。"
+        }
+      ]
+    }
+  ],
+  "b01-c03": [
+    {
+      "text": "L’après-midi, Nora retrouve Paul devant son immeuble. Il l’invite à prendre un café chez lui. Le chat les suit et monte l’escalier avant eux. Dans le salon, une assiette attend déjà sous la table.",
+      "sentences": [
+        {
+          "fr": "L’après-midi, Nora retrouve Paul devant son immeuble.",
+          "zh": "下午，Nora 在公寓楼前又见到了 Paul。"
+        },
+        {
+          "fr": "Il l’invite à prendre un café chez lui.",
+          "zh": "他邀请她去自己家喝咖啡。"
+        },
+        {
+          "fr": "Le chat les suit et monte l’escalier avant eux.",
+          "zh": "猫跟着他们，比他们先走上楼梯。"
+        },
+        {
+          "fr": "Dans le salon, une assiette attend déjà sous la table.",
+          "zh": "客厅里，桌下已经摆着一个盘子。"
+        }
+      ]
+    },
+    {
+      "text": "Paul pose du poisson dedans, et Minuit mange sans hésiter. Nora regarde le grand fauteuil bleu près de la fenêtre. « C’est sa place », dit Paul. Nora demande : « Il vient ici tous les jours ? » « Oui, l’après-midi. »",
+      "sentences": [
+        {
+          "fr": "Paul pose du poisson dedans, et Minuit mange sans hésiter.",
+          "zh": "Paul 往里面放了一些鱼，Minuit 毫不犹豫地吃起来。"
+        },
+        {
+          "fr": "Nora regarde le grand fauteuil bleu près de la fenêtre.",
+          "zh": "Nora 看着窗边那张蓝色的大扶手椅。"
+        },
+        {
+          "fr": "« C’est sa place », dit Paul.",
+          "zh": "“那是它的位子。”Paul 说。"
+        },
+        {
+          "fr": "Nora demande : « Il vient ici tous les jours ? »",
+          "zh": "Nora 问：“它每天都来这里吗？”"
+        },
+        {
+          "fr": "« Oui, l’après-midi. »",
+          "zh": "“对，每天下午。”"
+        }
+      ]
+    },
+    {
+      "text": "Nora appelle le boulanger et lui raconte la visite. Le boulanger répète : « L’après-midi ? » « Alors, tout va bien : le matin, il dort chez moi. » Nora pense au poulet du soir et regarde Paul. Tous les deux regardent le chat. Minuit commence tranquillement à se laver.",
+      "sentences": [
+        {
+          "fr": "Nora appelle le boulanger et lui raconte la visite.",
+          "zh": "Nora 给面包师打电话，告诉他猫来访的事。"
+        },
+        {
+          "fr": "Le boulanger répète : « L’après-midi ? »",
+          "zh": "面包师重复道：“下午？”"
+        },
+        {
+          "fr": "« Alors, tout va bien : le matin, il dort chez moi. »",
+          "zh": "“那就没问题了：上午它在我家睡。”"
+        },
+        {
+          "fr": "Nora pense au poulet du soir et regarde Paul.",
+          "zh": "Nora 想起了晚上的鸡肉，看看 Paul。"
+        },
+        {
+          "fr": "Tous les deux regardent le chat.",
+          "zh": "他们俩一起看向猫。"
+        },
+        {
+          "fr": "Minuit commence tranquillement à se laver.",
+          "zh": "Minuit 悠然自得地开始洗脸理毛。"
+        }
+      ]
+    }
+  ],
+  "b01-c04": [
+    {
+      "text": "Dimanche matin, la chaise de Nora reste vide. À midi, Paul descend avec une assiette de poisson encore pleine. Devant la boulangerie, le boulanger les attend, un peu inquiet.",
+      "sentences": [
+        {
+          "fr": "Dimanche matin, la chaise de Nora reste vide.",
+          "zh": "星期天早上，Nora 的椅子一直空着。"
+        },
+        {
+          "fr": "À midi, Paul descend avec une assiette de poisson encore pleine.",
+          "zh": "中午，Paul 端着一盘还没动过的鱼下楼。"
+        },
+        {
+          "fr": "Devant la boulangerie, le boulanger les attend, un peu inquiet.",
+          "zh": "面包店前，面包师在等他们，有一点担心。"
+        }
+      ]
+    },
+    {
+      "text": "Ils cherchent ensemble dans la rue, mais personne ne voit le chat. Paul appelle Capitaine et regarde sous les voitures. Le boulanger appelle Croissant et ouvre son sac de farine. Nora préfère regarder les fenêtres, car Minuit aime les entrées discrètes.",
+      "sentences": [
+        {
+          "fr": "Ils cherchent ensemble dans la rue, mais personne ne voit le chat.",
+          "zh": "他们一起沿街寻找，却没有人看见猫。"
+        },
+        {
+          "fr": "Paul appelle Capitaine et regarde sous les voitures.",
+          "zh": "Paul 喊着 Capitaine，往汽车下面看。"
+        },
+        {
+          "fr": "Le boulanger appelle Croissant et ouvre son sac de farine.",
+          "zh": "面包师喊着 Croissant，打开自己的面粉袋。"
+        },
+        {
+          "fr": "Nora préfère regarder les fenêtres, car Minuit aime les entrées discrètes.",
+          "zh": "Nora 更想看看窗户，因为 Minuit 喜欢悄悄进门。"
+        }
+      ]
+    },
+    {
+      "text": "Au bout de la rue, elle remarque une trace blanche sur une porte. C’est la porte de la petite bibliothèque du quartier. Sur la vitre, une affiche annonce que la bibliothèque ouvre le dimanche. Nora pousse la porte et entend une femme parler doucement. Elle demande à quelqu’un de laisser sa place aux lecteurs.",
+      "sentences": [
+        {
+          "fr": "Au bout de la rue, elle remarque une trace blanche sur une porte.",
+          "zh": "街道尽头，她注意到一扇门上有个白印。"
+        },
+        {
+          "fr": "C’est la porte de la petite bibliothèque du quartier.",
+          "zh": "那是街区小图书馆的门。"
+        },
+        {
+          "fr": "Sur la vitre, une affiche annonce que la bibliothèque ouvre le dimanche.",
+          "zh": "玻璃上，一张告示写着图书馆星期天开放。"
+        },
+        {
+          "fr": "Nora pousse la porte et entend une femme parler doucement.",
+          "zh": "Nora 推开门，听见一个女人轻声说话。"
+        },
+        {
+          "fr": "Elle demande à quelqu’un de laisser sa place aux lecteurs.",
+          "zh": "她正请某个人把位子让给读者。"
+        }
+      ]
+    }
+  ],
+  "b01-c05": [
+    {
+      "text": "Minuit est là, sur une chaise, devant un livre ouvert. La femme se présente : elle s’appelle Lucie et travaille ici. Elle explique que le Professeur occupe souvent la meilleure place.",
+      "sentences": [
+        {
+          "fr": "Minuit est là, sur une chaise, devant un livre ouvert.",
+          "zh": "Minuit 就在那里，坐在一把椅子上，面前摊着一本书。"
+        },
+        {
+          "fr": "La femme se présente : elle s’appelle Lucie et travaille ici.",
+          "zh": "那个女人自我介绍：她叫 Lucie，在这里工作。"
+        },
+        {
+          "fr": "Elle explique que le Professeur occupe souvent la meilleure place.",
+          "zh": "她解释说，教授经常占着最好的位子。"
+        }
+      ]
+    },
+    {
+      "text": "Nora regarde Paul, puis le boulanger : encore un autre nom. Lucie connaît bien le chat, car il habite chez elle. Son vrai nom est Minuit, et son collier porte son nom. Elle habite derrière la bibliothèque et laisse sa fenêtre ouverte.",
+      "sentences": [
+        {
+          "fr": "Nora regarde Paul, puis le boulanger : encore un autre nom.",
+          "zh": "Nora 看看 Paul，又看看面包师：又一个名字。"
+        },
+        {
+          "fr": "Lucie connaît bien le chat, car il habite chez elle.",
+          "zh": "Lucie 很了解这只猫，因为它就住在她家。"
+        },
+        {
+          "fr": "Son vrai nom est Minuit, et son collier porte son nom.",
+          "zh": "它真正的名字是 Minuit，项圈上写的也是这个名字。"
+        },
+        {
+          "fr": "Elle habite derrière la bibliothèque et laisse sa fenêtre ouverte.",
+          "zh": "她住在图书馆后面，窗户一直开着。"
+        }
+      ]
+    },
+    {
+      "text": "Le dimanche, Minuit vient écouter les histoires pour les enfants. Enfin, il vient surtout dormir au milieu des enfants. Paul montre la photo du fauteuil, et le boulanger parle de sa boîte. Lucie rit et dit que Minuit aime beaucoup ses voisins. Nora précise que Minuit aime aussi beaucoup leurs cuisines.",
+      "sentences": [
+        {
+          "fr": "Le dimanche, Minuit vient écouter les histoires pour les enfants.",
+          "zh": "每到星期天，Minuit 就来听给孩子讲的故事。"
+        },
+        {
+          "fr": "Enfin, il vient surtout dormir au milieu des enfants.",
+          "zh": "嗯，主要还是来睡在孩子们中间。"
+        },
+        {
+          "fr": "Paul montre la photo du fauteuil, et le boulanger parle de sa boîte.",
+          "zh": "Paul 展示扶手椅的照片，面包师则讲起自己的盒子。"
+        },
+        {
+          "fr": "Lucie rit et dit que Minuit aime beaucoup ses voisins.",
+          "zh": "Lucie 笑着说，Minuit 很喜欢它的邻居们。"
+        },
+        {
+          "fr": "Nora précise que Minuit aime aussi beaucoup leurs cuisines.",
+          "zh": "Nora 补充说，Minuit 也非常喜欢他们的厨房。"
+        }
+      ]
+    }
+  ],
+  "b01-c06": [
+    {
+      "text": "Le soir, Nora invite ses trois voisins à manger chez elle. Paul apporte deux chaises, et Lucie en apporte une autre. Le boulanger arrive avec du pain et un gâteau au chocolat.",
+      "sentences": [
+        {
+          "fr": "Le soir, Nora invite ses trois voisins à manger chez elle.",
+          "zh": "晚上，Nora 请三位邻居来她家吃饭。"
+        },
+        {
+          "fr": "Paul apporte deux chaises, et Lucie en apporte une autre.",
+          "zh": "Paul 带来两把椅子，Lucie 又带来一把。"
+        },
+        {
+          "fr": "Le boulanger arrive avec du pain et un gâteau au chocolat.",
+          "zh": "面包师带着面包和一个巧克力蛋糕来了。"
+        }
+      ]
+    },
+    {
+      "text": "Cette fois, il y a quatre personnes et quatre chaises. Nora prépare sa soupe, et tout le monde parle du chat. Lucie remercie ses voisins, mais propose de ne plus lui donner à manger. Minuit a déjà ses repas chez elle et mange maintenant beaucoup trop.",
+      "sentences": [
+        {
+          "fr": "Cette fois, il y a quatre personnes et quatre chaises.",
+          "zh": "这一次，有四个人，也有四把椅子。"
+        },
+        {
+          "fr": "Nora prépare sa soupe, et tout le monde parle du chat.",
+          "zh": "Nora 做着汤，大家都在聊猫。"
+        },
+        {
+          "fr": "Lucie remercie ses voisins, mais propose de ne plus lui donner à manger.",
+          "zh": "Lucie 向邻居们道谢，但提议别再给它喂吃的了。"
+        },
+        {
+          "fr": "Minuit a déjà ses repas chez elle et mange maintenant beaucoup trop.",
+          "zh": "Minuit 在她家已经有饭吃，现在吃得实在太多。"
+        }
+      ]
+    },
+    {
+      "text": "Ils peuvent toujours lui offrir une place pour dormir et des caresses. Nora regarde sa chaise et demande où le chat va s’installer. Personne ne répond, car un bruit vient de la cuisine. Minuit dort déjà dans la boîte vide du gâteau. Devant lui, sur le carton, Nora écrit son cinquième nom : Monsieur le Directeur.",
+      "sentences": [
+        {
+          "fr": "Ils peuvent toujours lui offrir une place pour dormir et des caresses.",
+          "zh": "他们仍然可以给它一个睡觉的地方，再摸摸它。"
+        },
+        {
+          "fr": "Nora regarde sa chaise et demande où le chat va s’installer.",
+          "zh": "Nora 看看自己的椅子，问猫会坐到哪里去。"
+        },
+        {
+          "fr": "Personne ne répond, car un bruit vient de la cuisine.",
+          "zh": "没有人回答，因为厨房里传来了声音。"
+        },
+        {
+          "fr": "Minuit dort déjà dans la boîte vide du gâteau.",
+          "zh": "Minuit 已经在空蛋糕盒里睡着了。"
+        },
+        {
+          "fr": "Devant lui, sur le carton, Nora écrit son cinquième nom : Monsieur le Directeur.",
+          "zh": "在它面前的纸盒上，Nora 写下了它的第五个名字：经理先生。"
+        }
+      ]
+    }
   ]
 }
