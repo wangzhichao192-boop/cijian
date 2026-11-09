@@ -91,8 +91,12 @@ export function dailyReviewPlan(cards,{words=[],events=[],masteredOps=[],today=d
  // A bounded offset from the evidence-derived date, never today + N: overdue
  // items cannot be postponed indefinitely. Difficulty and unknown baselines stay.
  const adjust=row=>{
-  if(factor===1||!successful(row)||!row.due)return row;
-  const extra=Math.max(0,Math.min(ADAPTIVE_REVIEW.maxInterval-row.interval,Math.ceil(row.interval*(factor-1))));
+  if(factor===1||!row.due)return row;
+  const revised=today>='2026-11-09';
+  const wrong=revised&&row.last&&isQuiz(row.last)&&row.last.correct===false;
+  if(!wrong&&!successful(row))return row;
+  const target=wrong?(factor===2?6:3):revised&&row.interval===3&&row.successes===0?(factor===2?8:5):Math.min(ADAPTIVE_REVIEW.maxInterval,Math.ceil(row.interval*factor));
+  const extra=Math.max(0,target-row.interval);
   return extra?{...row,baseDue:row.due,due:addDays(row.due,extra),loadAdjusted:true,reason:row.reason+' · 积压期间放宽间隔'}:row;
  };
  const openingPool=opening.map(adjust);

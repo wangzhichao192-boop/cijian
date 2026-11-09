@@ -71,3 +71,13 @@ test('future reading occupies the same cohort and completion consumes a single s
  const after=dailyReviewPlan(cards,{words,events:[...events,reading],today});
  assert.equal(after.completedCount,1);assert.deepEqual(ids(after),ids(start).slice(1));
 });
+test('November 9 pressure rules use 1/3/6 days for wrong and 3/5/8 for first success',()=>{
+ for(const [n,wrongDays,successDays] of [[200,1,3],[201,3,5],[500,3,5],[501,6,8]]){
+  for(const [correct,days] of [[false,wrongDays],[true,successDays]]){
+   const {cards,words}=fixture(n),events=[quiz(cards[0],'2026-11-01',{correct})];
+   const plan=dailyReviewPlan(cards,{words,events,today:'2026-11-09'});
+   const row=[...plan.items,...plan.overflow].find(r=>r.card.id===cards[0].id);
+   assert.equal(row.due,'2026-11-'+String(1+days).padStart(2,'0'));
+  }
+ }
+});
