@@ -9,7 +9,7 @@ test('unused stories wait through calendar gaps, while actual unfinished visits 
  assert.equal(dailyContent('2027-01-23').cat.id,'cat-01');
  assert.equal(dailyContent('2027-01-23').shop.id,'rain');
  const ops=[op('cat:cat-04','a'),op('shop:drink',{path:['tea']})];
- assert.equal(dailyContent('2027-01-23',ops).cat.id,'cat-04');
+ assert.equal(dailyContent('2027-01-23',ops).cat.id,'cat-01');
  assert.equal(dailyContent('2027-01-23',ops).shop.id,'drink');
  assert.deepEqual(catPath(catEpisodes[3],ops),['a']);
  assert.equal(chooseEpisode('cat',ops,'cat-04').id,'cat-01');
@@ -79,4 +79,13 @@ test('Moka uses actual Shanghai time and every old topic can continue through tw
  assert.equal(catContext(new Date('2026-11-07T05:00:00Z')).key,'weekend');
  for(const cat of catEpisodes){const a=catAdventure(cat);assert.ok(a.intro.fr&&a.question.zh);assert.equal(a.replies.length,2);assert.equal(a.endings.length,2);}
  for(const line of catDialogueLines()){assert.ok(line.fr.length>40&&line.zh.length>10);}
+});
+
+test('cats advance after a read across Shanghai days without requiring replies, but unread topics wait',()=>{
+ const current=op('current:cat',{id:'cat-01',date:'2026-11-08'});
+ const seen=op('seen:cat:cat-01','2026-11-08T12:00:00.000Z');
+ assert.equal(dailyContent('2026-11-08',[current,seen]).cat.id,'cat-01');
+ assert.equal(dailyContent('2026-11-09',[current,seen]).cat.id,'cat-02');
+ assert.equal(dailyContent('2026-11-12',[current]).cat.id,'cat-01');
+ assert.equal(dailyContent('2026-11-09',[current,seen,op('catpath:cat-01',{path:['a']})]).cat.id,'cat-02');
 });

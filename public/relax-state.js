@@ -11,10 +11,11 @@ export function chooseEpisode(kind,ops=[],lastId=null){
  // Resume a real unfinished visit, then use untouched stock; calendar days consume nothing.
  const unfinished=eligible.filter(e=>!done(e)&&episodeProgress(kind,e,ops).length>0).sort((a,b)=>seen(b).localeCompare(seen(a)));
  const unused=eligible.filter(e=>!seen(e)&&!done(e));
+ if(kind==='cat')return unused[0]||[...eligible].sort((a,b)=>seen(a).localeCompare(seen(b)))[0];
  return unfinished[0]||unused[0]||eligible.filter(e=>!done(e)).sort((a,b)=>seen(a).localeCompare(seen(b)))[0]||[...eligible].sort((a,b)=>seen(a).localeCompare(seen(b)))[0];
 }
 export function dailyContent(date=todayKey(),ops=[]){
- const v=valuesOf(ops),pick=kind=>{const episodes=kind==='cat'?catEpisodes:shopEpisodes,current=v['current:'+kind];return current?.date===date&&episodes.find(e=>e.id===current.id)||chooseEpisode(kind,ops);};
+ const v=valuesOf(ops),pick=kind=>{const episodes=kind==='cat'?catEpisodes:shopEpisodes,current=v['current:'+kind];const held=episodes.find(e=>e.id===current?.id);if(held&&(current.date===date||(kind==='cat'&&!v['seen:cat:'+held.id]&&!episodeProgress(kind,held,ops).length&&!v['done:cat:'+held.id])))return held;return chooseEpisode(kind,ops,kind==='cat'?held?.id:null);};
  const cat=pick('cat'),shop=pick('shop');return {cat,shop,catExhausted:catEpisodes.every(e=>!!v['done:cat:'+e.id]||catPath(e,ops).length===3),shopReplay:!!v['done:shop:'+shop.id]||episodeProgress('shop',shop,ops).length===2};
 }
 export function validateRelaxOps(ops){

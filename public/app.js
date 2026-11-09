@@ -1,11 +1,11 @@
-import {migrateQuestionOrders,roundCounter,resumeReviewRound} from './quiz-round.js?v=20261105-books-reference-4';
-import {loadRecordings,playRecording,stopAudio,recordingFor as recordingForText} from './audio.js?v=20261105-books-reference-4';
-import {STORAGE_KEY,normalize,dayKey,escapeHtml as esc,shuffle,emptyState,mistakeIds,firstToday,makeRound,validateBackup,mergeBackup,mergeFavoriteOps,validateFavoriteOps,masteredIds,reviewQueue,reviewSchedule,choiceType,isForgotten,forgottenWordIds,isQuiz,isReading,isPlan,reviewEvents,readingAssignments,dailyReviewPlan,senseKey,studiedWordIds} from './core.js?v=20261105-books-reference-4';
+import {migrateQuestionOrders,roundCounter,resumeReviewRound} from './quiz-round.js?v=20261109-cat-daily-1';
+import {loadRecordings,playRecording,stopAudio,recordingFor as recordingForText} from './audio.js?v=20261109-cat-daily-1';
+import {STORAGE_KEY,normalize,dayKey,escapeHtml as esc,shuffle,emptyState,mistakeIds,firstToday,makeRound,validateBackup,mergeBackup,mergeFavoriteOps,validateFavoriteOps,masteredIds,reviewQueue,reviewSchedule,choiceType,isForgotten,forgottenWordIds,isQuiz,isReading,isPlan,reviewEvents,readingAssignments,dailyReviewPlan,senseKey,studiedWordIds} from './core.js?v=20261109-cat-daily-1';
 import {installInlineLookup} from './inline-lookup.js';
-import {initRelax} from './relax.js?v=20261105-books-reference-4';
+import {initRelax} from './relax.js?v=20261109-cat-daily-1';
 import {showSyncStatus} from './ui.js?v=20261023-visual';
-import {createReading} from './reading.js?v=20261105-books-reference-4';
-import {connectSync} from './sync.js?v=20261105-books-reference-4';
+import {createReading} from './reading.js?v=20261109-cat-daily-1';
+import {connectSync} from './sync.js?v=20261109-cat-daily-1';
 let sync,reading,cardHistory=[];
 const $=s=>document.querySelector(s);
 const qaMode=['127.0.0.1','localhost'].includes(location.hostname)&&new URLSearchParams(location.search).has('qa');
