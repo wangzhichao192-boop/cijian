@@ -5,11 +5,11 @@ const base=(id,day)=>({id,sessionId:'reading:one',wordId:c.wordId,senseId:c.id,a
 const reading=(id,day,outcome='understood')=>({...base(id,day),type:'reading-review',outcome});
 const plan=(id,day,action='assign')=>({...base(id,day),type:'reading-plan',action});
 const quiz=(id,day)=>({id,sessionId:'quiz',wordId:c.wordId,cardId:c.id,revision:1,at:day+'T03:00:00.000Z',correct:true,choice:c.answer});
-test('one shared date advances after two spaced due successes across reading and choices',()=>{
+test('one shared date advances after each spaced due success across reading and choices',()=>{
  const events=[reading('r','2026-10-20'),quiz('q','2026-10-23')];
- assert.equal(reviewSchedule(c,words[0],events).due,'2026-10-26');
- assert.equal(reviewSchedule(c,words[0],[...events,reading('r2','2026-10-26')]).due,'2026-11-02');
- assert.equal(reviewSchedule(c,words[0],[...events,reading('early','2026-10-24')]).due,'2026-10-26');
+ assert.equal(reviewSchedule(c,words[0],events).due,'2026-10-30');
+ assert.equal(reviewSchedule(c,words[0],[...events,reading('r2','2026-10-30')]).due,'2026-11-13');
+ assert.equal(reviewSchedule(c,words[0],[...events,reading('early','2026-10-24')]).due,'2026-10-30');
  assert.equal(reviewSchedule(c,words[0],[...events,reading('forgot','2026-10-24','forgot')]).due,'2026-10-25');
 });
 test('an assignment is reversible, creates no learning and expires next day',()=>{

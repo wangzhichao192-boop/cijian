@@ -1,7 +1,7 @@
 import { env } from 'cloudflare:workers';
 import data from '../public/data.json';
 import history from '../public/card-history.json';
-import { validateBackup,validateFavoriteOps,validateMasteredOps,dailyReviewPlan,reviewEvents,readingAssignments,senseKey,dayKey } from '../public/core.js';
+import { validateBackup,validateFavoriteOps,validateMasteredOps,dailyReviewPlan,reviewEvents,readingAssignments,senseKey,dayKey,SCHEDULE_VERSION } from '../public/core.js';
 export function identity(request:Request) {
  const user=request.headers.get('oai-authenticated-user-id');
  if(!user)throw new Error('AUTH');
@@ -56,8 +56,8 @@ async function reviewState(user:string){
 export async function sharedReviewQueue(user:string,cursor=0){
  const {events,preferences}=await reviewState(user),assigned=readingAssignments(events);
  const plan=dailyReviewPlan(data.cards,{words:data.words,events,...preferences});
- const rows=plan.items.map(r=>({wordId:r.card.wordId,senseId:senseKey(r.card),meaning:r.card.answer,due:r.due,baseDue:r.baseDue||r.due,advanced:!!r.advanced,loadAdjusted:!!r.loadAdjusted,interval:r.interval,successes:r.successes,reason:r.reason,assignedArticle:assigned.get(senseKey(r.card))?.articleId||null}));
- return {scheduleVersion:7,...preferences,items:rows.slice(cursor,cursor+200),cursor:Math.min(cursor+200,rows.length),hasMore:cursor+200<rows.length,total:rows.length,dailyLimit:plan.limit,adaptive:plan.adaptive,cleanup:plan.cleanup,completedToday:plan.completedCount,waitingCount:plan.overflow.length,rule:'仅2026-11-05这批原有存货临时按简单词优先，真实处理一次即退出临时优先；以后到期和后加入词恢复原顺序；阅读与选择题共用最多100个不同义项，已完成占额度、不从候补自动补位；阅读只从items选，其余选择题。waitingCount为排队项，今天不用做。防积压：待处理池超过200/500项时成功词间隔放宽1.5/2倍，最多60天；困难词不延后。少于50项时提前未来3天内成功词，提前成功不升级。随心练先未完成队列，再自选排队到期项。生成或安排不算完成。'};
+ const rows=plan.items.map(r=>({wordId:r.card.wordId,senseId:senseKey(r.card),meaning:r.card.answer,due:r.due,baseDue:r.baseDue||r.due,advanced:!!r.advanced,loadAdjusted:!!r.loadAdjusted,interval:r.interval,successes:r.successes,stage:r.stage,finalRound:r.finalRound,completed:r.completed,reason:r.reason,assignedArticle:assigned.get(senseKey(r.card))?.articleId||null}));
+ return {scheduleVersion:SCHEDULE_VERSION,...preferences,items:rows.slice(cursor,cursor+200),cursor:Math.min(cursor+200,rows.length),hasMore:cursor+200<rows.length,total:rows.length,dailyLimit:plan.limit,adaptive:plan.adaptive,cleanup:plan.cleanup,completedToday:plan.completedCount,waitingCount:plan.overflow.length,rule:'成功后的等待间隔为3→7→14→14→30→30→60→60天，每次不同日期的到期成功前进一格；第二个60天等待后的成功结束本义项自动复习，finalRound标最后一轮。阅读与选择题共用每日最多100义项，完成占额、不补位；不提前未来任务凑数。waitingCount仅为排队项。基础待处理池超过200/500项：首次成功5/8天，其余成功间隔1.5/2倍、最长120天；选择题答错3/6天，自报遗忘与需帮助次日。日期从实际证据计算。仅11月5日原有存货临时简单优先，处理一次退出；随心练先今日未完成，再到期排队项。完成定期复习的义项不自动加入每日或随心练，仍可手动选词练习；再次失败或遗忘恢复巩固。安排和生成不计学习。'};
 }
 export async function saveReadingReviews(user:string,events:any[]){
  if(!Array.isArray(events)||!events.length||events.some(e=>e.type!=='reading-review'))throw Error('仅接受实际完成阅读的逐义项证据。');

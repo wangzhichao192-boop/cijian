@@ -27,18 +27,15 @@ test('wrong, assisted, reported forgetting and new baselines are never deferred'
  for(const c of cards.slice(0,3)){const row=[...plan.items,...plan.overflow].find(r=>r.card.id===c.id);assert.ok(row);assert.equal(row.due,today);assert.ok(!row.loadAdjusted);}
  assert.equal(plan.items.length+plan.overflow.length,510);
 });
-test('light days admit at most 50 tasks including future successful senses, not new words or failed senses',()=>{
- const {cards,words}=fixture(80);
- const events=cards.map(c=>quiz(c,'2026-11-04'));
- words.push({id:'never',review:{suggestedDate:'2026-11-06'}});cards.push({id:'never',wordId:'never'});
- events.push(quiz(cards[80],'2026-11-05',{correct:false}));
- const plan=dailyReviewPlan(cards,{words,events,today});
- assert.equal(plan.adaptive.advancedCount,50);assert.equal(plan.items.length,50);
- assert.ok(plan.items.every(r=>r.advanced&&r.due==='2026-11-07'));
- const complete=plan.items.slice(0,10).map(r=>quiz(r.card,today));
- const after=dailyReviewPlan(cards,{words,events:[...events,...complete],today});
- assert.deepEqual(ids(after),ids(plan).slice(10));
- assert.equal(dailyReviewPlan(cards,{words,events:[...events,...plan.items.map(r=>quiz(r.card,today))],today}).items.length,0);
+test('light days never pull future tasks forward to fill a quota',()=>{
+ const {cards,words}=fixture(80),events=cards.map(c=>quiz(c,'2026-11-10'));
+ for(const count of [0,1,12,49]){
+  const dueCards=Array.from({length:count},(_,i)=>({id:'due'+i,wordId:'due'+i}));
+  const plan=dailyReviewPlan([...cards,...dueCards],{words:[...words,...dueCards.map(c=>({id:c.wordId}))],events,today:'2026-11-11'});
+  assert.equal(plan.items.length,count);assert.equal(plan.adaptive.advancedCount,0);
+  assert.equal(plan.adaptive.fillTarget,0);assert.equal(plan.adaptive.advanceDays,0);
+  assert.ok(plan.items.every(r=>!r.advanced));
+ }
 });
 test('future window excludes far dates, never-successful and not-yet-due difficulties; mastery is respected',()=>{
  const {cards,words}=fixture(5);
@@ -48,12 +45,12 @@ test('future window excludes far dates, never-successful and not-yet-due difficu
  const plan=dailyReviewPlan(cards,{words,events,masteredOps,today});
  assert.deepEqual(ids(plan),[cards[4].id]);
 });
-test('early success reschedules at the same level, no promotion and no duplicate on the old due date',()=>{
+test('early success leaves the original due date and stage unchanged',()=>{
  const {cards,words}=fixture(1),c=cards[0];
  const events=[quiz(c,'2026-11-04'),quiz(c,today)];
  const schedule=reviewSchedule(c,words[0],events);
- assert.equal(schedule.interval,3);assert.equal(schedule.successes,0);assert.equal(schedule.due,'2026-11-08');
- assert.equal(reviewSchedule(c,words[0],[...events,quiz(c,today,{id:'retry',at:'2026-11-05T04:00:00Z'})]).due,'2026-11-08');
+ assert.equal(schedule.interval,3);assert.equal(schedule.successes,1);assert.equal(schedule.due,'2026-11-07');
+ assert.equal(reviewSchedule(c,words[0],[...events,quiz(c,today,{id:'retry',at:'2026-11-05T04:00:00Z'})]).due,'2026-11-07');
  assert.equal(reviewSchedule(c,words[0],[...events,quiz(c,'2026-11-06',{correct:false})]).due,'2026-11-07');
 });
 test('pressure stays fixed within a Shanghai day, completions shrink rather than refill the cohort',()=>{
@@ -64,8 +61,8 @@ test('pressure stays fixed within a Shanghai day, completions shrink rather than
  assert.equal(after.adaptive.factor,2);assert.deepEqual(ids(after),ids(start).slice(30));
  assert.equal(after.completedCount,30);assert.equal(after.overflow.length,start.overflow.length);
 });
-test('future reading occupies the same cohort and completion consumes a single slot',()=>{
- const {cards,words}=fixture(70),events=cards.map(c=>quiz(c,'2026-11-04'));
+test('due reading occupies the same cohort and completion consumes a single slot',()=>{
+ const {cards,words}=fixture(70),events=cards.map(c=>quiz(c,'2026-11-02'));
  const start=dailyReviewPlan(cards,{words,events,today}),c=start.items[0].card;
  const reading={id:'reading',type:'reading-review',wordId:c.wordId,senseId:c.id,articleId:'r01',sessionId:'r',at:today+'T04:00:00Z',outcome:'understood'};
  const after=dailyReviewPlan(cards,{words,events:[...events,reading],today});
@@ -80,4 +77,11 @@ test('November 9 pressure rules use 1/3/6 days for wrong and 3/5/8 for first suc
    assert.equal(row.due,'2026-11-'+String(1+days).padStart(2,'0'));
   }
  }
+});
+
+test('looked-up wrong answers remain help, not delayed errors, under current pressure rules',()=>{
+ const {cards,words}=fixture(510),events=[quiz(cards[0],'2026-11-10',{correct:false,lookupUsed:true})];
+ const plan=dailyReviewPlan(cards,{words,events,today:'2026-11-11'});
+ const row=[...plan.items,...plan.overflow].find(r=>r.card.id===cards[0].id);
+ assert.equal(row.due,'2026-11-11');assert.ok(!row.loadAdjusted);
 });

@@ -1,10 +1,10 @@
 import {migrateQuestionOrders,roundCounter,resumeReviewRound} from './quiz-round.js?v=20261109-cat-daily-1';
 import {loadRecordings,playRecording,stopAudio,recordingFor as recordingForText} from './audio.js?v=20261109-cat-daily-1';
-import {STORAGE_KEY,normalize,dayKey,escapeHtml as esc,shuffle,emptyState,mistakeIds,firstToday,makeRound,validateBackup,mergeBackup,mergeFavoriteOps,validateFavoriteOps,masteredIds,reviewQueue,reviewSchedule,choiceType,isForgotten,forgottenWordIds,isQuiz,isReading,isPlan,reviewEvents,readingAssignments,dailyReviewPlan,senseKey,studiedWordIds} from './core.js?v=20261109-cat-daily-1';
+import {STORAGE_KEY,normalize,dayKey,escapeHtml as esc,shuffle,emptyState,mistakeIds,firstToday,makeRound,validateBackup,mergeBackup,mergeFavoriteOps,validateFavoriteOps,masteredIds,reviewQueue,reviewSchedule,choiceType,isForgotten,forgottenWordIds,isQuiz,isReading,isPlan,reviewEvents,readingAssignments,dailyReviewPlan,senseKey,studiedWordIds,reviewStageLabel,SCHEDULE_VERSION} from './core.js?v=20261111-review-8';
 import {installInlineLookup} from './inline-lookup.js';
 import {initRelax} from './relax.js?v=20261109-cat-daily-1';
 import {showSyncStatus} from './ui.js?v=20261023-visual';
-import {createReading} from './reading.js?v=20261109-cat-daily-1';
+import {createReading} from './reading.js?v=20261111-review-8';
 import {connectSync} from './sync.js?v=20261109-cat-daily-1';
 let sync,reading,cardHistory=[];
 const $=s=>document.querySelector(s);
@@ -44,11 +44,11 @@ function reconcileRound(){
   const boundary=r.index+(r.answers[r.index]?1:0),prefix=r.ids.slice(0,boundary),prior=new Set(prefix.map(id=>senseKey(cardMap.get(id))));
   const available=makeRound(data.cards,{mode:'daily',topic:r.topic,words:data.words,events:allEvents(),masteredOps:state.masteredOps}).filter(id=>!prior.has(senseKey(cardMap.get(id))));
   const pending=available,orders=new Map(r.ids.map((id,i)=>[id,r.orders[i]])),current=r.ids[r.index];
-  r.ids=[...prefix,...pending];r.orders=r.ids.map(id=>orders.get(id)||shuffle([cardMap.get(id).answer,...cardMap.get(id).distractors]));r.answers=[...r.answers.slice(0,boundary),...pending.map(()=>undefined)];r.scheduleVersion=7;r.bankSize=data.cards.length;
+  r.ids=[...prefix,...pending];r.orders=r.ids.map(id=>orders.get(id)||shuffle([cardMap.get(id).answer,...cardMap.get(id).distractors]));r.answers=[...r.answers.slice(0,boundary),...pending.map(()=>undefined)];r.scheduleVersion=SCHEDULE_VERSION;r.bankSize=data.cards.length;
   if(r.ids[r.index]!==current){r.revealed=false;r.lookupUsed=false;}return;
  }
 
- if(['daily','free'].includes(r.mode)&&(r.bankSize!==data.cards.length||r.scheduleVersion!==7||r.date!==dayKey())){
+ if(['daily','free'].includes(r.mode)&&(r.bankSize!==data.cards.length||r.scheduleVersion!==SCHEDULE_VERSION||r.date!==dayKey())){
   // Extend the unattempted part when the bank grows; immutable attempts and the
   // current card keep their positions, session IDs and original choice order.
   const boundary=r.index+(r.answers[r.index]?1:0),prefix=r.ids.slice(0,boundary);
@@ -56,7 +56,7 @@ function reconcileRound(){
   let pending=makeRound(data.cards,{mode:r.mode,topic:r.topic,words:data.words,events:allEvents(),masteredOps:state.masteredOps}).filter(id=>!priorWords.has(senseKey(cardMap.get(id))));
   const current=r.ids[r.index];if(!r.answers[r.index]&&pending.includes(current))pending=[current,...pending.filter(id=>id!==current)];
   const oldOrders=new Map(r.ids.map((id,i)=>[id,r.orders[i]]));
-  r.ids=[...prefix,...pending];r.orders=r.ids.map(id=>oldOrders.get(id)||shuffle([cardMap.get(id).answer,...cardMap.get(id).distractors]));r.answers=[...r.answers.slice(0,boundary),...pending.map(()=>undefined)];r.bankSize=data.cards.length;r.scheduleVersion=7;r.date=dayKey();
+  r.ids=[...prefix,...pending];r.orders=r.ids.map(id=>oldOrders.get(id)||shuffle([cardMap.get(id).answer,...cardMap.get(id).distractors]));r.answers=[...r.answers.slice(0,boundary),...pending.map(()=>undefined)];r.bankSize=data.cards.length;r.scheduleVersion=SCHEDULE_VERSION;r.date=dayKey();
  }
  const available=r.mode==='daily'?new Set(reviewQueue(data.cards,{words:data.words,events:allEvents(),masteredOps:state.masteredOps,topic:r.topic}).map(x=>x.card.id)):null;
  const currentId=r.ids[r.index],kept=[];r.ids.forEach((id,i)=>{if(i<r.index||r.answers[i]||(!learned(cardMap.get(id).wordId)&&(!available||available.has(id))))kept.push(i);});
@@ -125,7 +125,7 @@ function renderStats(){
   const wrong=mistakeIds(state.events),forgotten=forgottenWordIds(state.events);
   $('#mistake-badge').textContent=new Set(data.cards.filter(c=>(wrong.has(c.id)||forgotten.has(c.wordId))&&!learned(c.wordId)).map(c=>c.wordId)).size;
   $('#today-message').textContent=assignments.size?`今日还剩 ${assignments.size} 个待阅读、${left} 个待选择，共用100个上限。`:left?`今日还剩 ${left} 个，共用100个上限。其余已排队，今天不用做。`:completed?'今天的复习已完成，可以安心休息；想继续时再随心练。':'今天暂没有待完成的任务，可以读一篇短文。';
-  $('#waiting-note').textContent=(plan.adaptive.enabled?`防积压已开启：当前间隔倍率 ${plan.adaptive.factor}，低负担日从未来3天补至最多50项。${plan.adaptive.postponedCount?`今天有 ${plan.adaptive.postponedCount} 项成功复习词适当后移。`:''}${plan.adaptive.advancedCount?`今日安排了 ${plan.adaptive.advancedCount} 项提前复习。`:''} `:'')+(plan.overflow.length?`另有 ${plan.overflow.length} 个义项在候补池，后续日期再安排；今天不需要完成。随心练先处理今日队列，再自选复习排队到期项。`:'当前没有排队项。随心练会先处理今日队列里尚未完成的义项。');
+  $('#waiting-note').textContent=(plan.adaptive.enabled?`积压时适当放宽间隔，最长120天；今日只安排已到期项，不提前凑数。${plan.adaptive.postponedCount?`今天有 ${plan.adaptive.postponedCount} 项适当后移。`:''} `:'')+(plan.overflow.length?`另有 ${plan.overflow.length} 个义项在候补池，后续日期再安排；今天不需要完成。随心练先处理今日队列，再自选复习排队到期项。`:'当前没有排队项。随心练会先处理今日队列里尚未完成的义项。');
   const studied=studiedWordIds(data.words,events);
   $('#word-count').textContent=studied.size;$('#card-count').textContent=data.cards.filter(c=>studied.has(c.wordId)).length;
   const quizIds=new Set(data.cards.map(c=>c.wordId));
@@ -143,7 +143,7 @@ function setView(next){
 function startRound(mode='daily',ids=null){
   const topic=$('#topic').value;
   const queue=makeRound(data.cards,{mode,topic:ids?'all':topic,favorites:state.favorites,events:allEvents(),ids,words:data.words,masteredOps:state.masteredOps});
-  state.active={scheduleVersion:7,bankSize:data.cards.length,date:dayKey(),sessionId:uid(),ids:queue,index:0,answers:[],mode,topic,orders:queue.map(id=>shuffle([cardMap.get(id).answer,...cardMap.get(id).distractors])),revealed:false};
+  state.active={scheduleVersion:SCHEDULE_VERSION,bankSize:data.cards.length,date:dayKey(),sessionId:uid(),ids:queue,index:0,answers:[],mode,topic,orders:queue.map(id=>shuffle([cardMap.get(id).answer,...cardMap.get(id).distractors])),revealed:false};
   persist();setView('review');renderStats();
 }
 function highlight(card){return reading?reading.text(card.example,false,{target:card.target}):esc(card.example);}
@@ -157,14 +157,14 @@ function renderCard(){
   $('#toggle-delayed').setAttribute('aria-pressed',state.delayed);$('#toggle-delayed').textContent=state.delayed?'已开启「先想再选」':'开启「先想再选」';
   $('#queue-intro').textContent=round.mode==='free'?'随心练 · 不设每日上限，想停就停；优先今日队列未完成项，再自选加练。':dailyReviewPlan(data.cards,{words:data.words,events:allEvents(),masteredOps:state.masteredOps}).cleanup.remainingAtDayStart?'本轮存货暂按简单词优先，清过一次后恢复原顺序；每日最多100个义项。':'今日阅读与选择题共用最多100个义项，按原复习顺序安排。';
   if(!round.ids.length){const daily=round.mode==='daily',free=round.mode==='free',text=daily?'这会儿，没有待复习的题。':free?'这里暂时没有可练习的词。':round.mode==='mistakes'?'这里没有需要重练的词。':'这里没有可练习的收藏词。';$('#quiz-card').innerHTML=`<div class="empty"><p class="eyebrow">ON PREND SON TEMPS</p><h2>${text}</h2><p>${daily?'可以继续任意复习，或去读一个故事。':free?'可以换个主题，或到词库选一个词。':'已学会的词已排除。你也可以从词条里手动选择一个用法练习。'}</p><div class="button-row">${daily?'<button class="primary" data-mode="free">继续任意复习 →</button>':''}<button class="${daily?'secondary':'primary'}" data-go="reading">去读一个故事 →</button><button class="secondary" data-action="all">查看全部主题</button></div></div>`;return;}
-  if(round.index>=round.ids.length){const answers=round.answers.filter(Boolean),correct=answers.filter(e=>e.correct).length;$('#quiz-card').innerHTML=`<div class="round-end"><p class="eyebrow">BIEN JOUÉ !</p><h2>这次练了 ${answers.length} 个词。</h2><div class="round-score">${correct}<small> / ${answers.length}</small></div><p>${correct===answers.length?'这次很顺利。想再练一会儿，也可以继续。':'还不熟的词会在明天优先安排；也可以现在主动再练。'}</p><div class="button-row"><button class="primary" data-mode="free">${round.mode==='free'?'再来一轮任意复习':'继续任意复习'} →</button><button class="secondary" data-go="reading">去阅读 →</button><button class="secondary" data-mode="daily">查看今日待复习</button>${correct<answers.length?'<button class="secondary" data-action="retry">重练这次错词</button>':''}</div><p class="fine">${memoryOnly?'请到足迹导出当前进度。':'作答已保存。'}</p></div>`;return;}
+  if(round.index>=round.ids.length){const answers=round.answers.filter(Boolean),correct=answers.filter(e=>e.correct).length;$('#quiz-card').innerHTML=`<div class="round-end"><p class="eyebrow">BIEN JOUÉ !</p><h2>这次练了 ${answers.length} 个词。</h2><div class="round-score">${correct}<small> / ${answers.length}</small></div><p>${correct===answers.length?'这次很顺利。想再练一会儿，也可以继续。':'还不熟的词会按复习间隔继续安排；也可以现在主动再练。'}</p><div class="button-row"><button class="primary" data-mode="free">${round.mode==='free'?'再来一轮任意复习':'继续任意复习'} →</button><button class="secondary" data-go="reading">去阅读 →</button><button class="secondary" data-mode="daily">查看今日待复习</button>${correct<answers.length?'<button class="secondary" data-action="retry">重练这次错词</button>':''}</div><p class="fine">${memoryOnly?'请到足迹导出当前进度。':'作答已保存。'}</p></div>`;return;}
 
   const answer=round.answers[round.index],current=cardMap.get(round.ids[round.index]);
   const card=answer?(cardHistory.find(c=>c.id===current.id&&(c.revision||1)===(answer.revision||1))||current):current,word=wordMap.get(card.wordId);
   const reveal=!state.delayed||round.revealed||answer,wordOnly=card.kind==='word';
-  const counter=roundCounter(round);
+  const counter=roundCounter(round),schedule=reviewSchedule(current,word,allEvents()),stageLabel=reviewStageLabel(schedule);
   $('#quiz-card').innerHTML=`<div class="card-meta"><span class="badge">${wordOnly?'历史词义题 · 已作答':esc(card.group)+' · 例句'}</span><span class="counter"><span class="progress-dots" aria-hidden="true">${!['daily','free'].includes(round.mode)&&round.ids.length<=12?round.ids.map((_,i)=>`<i class="${i<round.index?'done':i===round.index?'now':''}"></i>`).join(''):''}</span>${esc(counter)}</span></div>
-  <div class="word-area"><div class="word-line"><h2 class="word-title ${word.word.length>20?'long':''}" lang="fr">${esc(word.word)}</h2><div class="word-actions">${recordingForText(card.example)?audioButton(card.example,wordOnly?'朗读词语':'朗读例句'):''}${starButton(word.id)}${masteryButton(word.id)}</div></div><p class="word-pos">${esc(word.pos)} <span aria-hidden="true">·</span> ${round.mode==='daily'?esc(dailyReviewPlan(data.cards,{words:data.words,events:allEvents(),masteredOps:state.masteredOps}).items.find(r=>senseKey(r.card)===senseKey(card))?.reason||reviewSchedule(card,word,allEvents()).reason):'自主选择练习'}</p>${wordOnly?'':`<p class="example" lang="fr">${highlight(card)}</p><button class="text-btn quiz-sentence-help" data-explain-text="${esc(card.example)}">看整句 · 会显示译文 ↗</button>`}<p class="question">${wordOnly?(reveal?'这个词或表达，是什么意思？':'先在心里想一想，这个词或表达是什么意思？'):(reveal?'这个词在这句话里，是什么意思？':'先在心里想一想，这个词在句中是什么意思？')}</p></div>
+  <div class="word-area"><div class="word-line"><h2 class="word-title ${word.word.length>20?'long':''}" lang="fr">${esc(word.word)}</h2><div class="word-actions">${recordingForText(card.example)?audioButton(card.example,wordOnly?'朗读词语':'朗读例句'):''}${starButton(word.id)}${masteryButton(word.id)}</div></div><p class="word-pos">${esc(word.pos)} <span aria-hidden="true">·</span> ${round.mode==='daily'?esc(dailyReviewPlan(data.cards,{words:data.words,events:allEvents(),masteredOps:state.masteredOps}).items.find(r=>senseKey(r.card)===senseKey(card))?.reason||reviewSchedule(card,word,allEvents()).reason):'自主选择练习'}</p>${stageLabel?`<p class="review-milestone" role="status">${esc(stageLabel)}</p>`:''}${wordOnly?'':`<p class="example" lang="fr">${highlight(card)}</p><button class="text-btn quiz-sentence-help" data-explain-text="${esc(card.example)}">看整句 · 会显示译文 ↗</button>`}<p class="question">${wordOnly?(reveal?'这个词或表达，是什么意思？':'先在心里想一想，这个词或表达是什么意思？'):(reveal?'这个词在这句话里，是什么意思？':'先在心里想一想，这个词在句中是什么意思？')}</p></div>
   ${reveal?`<div class="options">${round.orders[round.index].map((choice,i)=>`<button class="option ${answer?(choice===card.answer?'correct':choice===answer.choice?'wrong':'dim'):''}" data-choice="${i}" ${answer?'disabled':''}><span class="option-letter">${answer&&choice===card.answer?'✓':answer&&choice===answer.choice?'×':String.fromCharCode(65+i)}</span><span>${esc(choice)}</span></button>`).join('')}</div>`:'<div class="reveal-wrap"><button class="secondary" data-action="reveal">想好了，看看选项</button></div>'}
   ${answer?`<div class="feedback ${answer.correct?'':'incorrect'}" role="status"><div class="feedback-head">${answer.correct?'✓ 选对了。':answer.choice==='__unknown__'?'先记住这个意思，再遇见它。':'差一点，'+(wordOnly?'这个词或表达的意思是：':'这句话里是：')+esc(card.answer)}</div>${wordOnly?'':`<p>${esc(card.translation)}</p>`}<p>${wordOnly?'词义':'本句词义'}：${esc(card.answer)}${card.target!==word.word?' · 句中形式：<span lang="fr">'+esc(card.target)+'</span>':''}</p><button class="primary" data-action="next"><span>${round.index+1===round.ids.length?'看看本轮结果':'下一个词'}</span><span>→</span></button></div>`:'<div style="padding:0 32px 18px;text-align:center"><button class="text-btn" data-action="unknown">还想不起来，看看意思</button></div>'}`;
 }
@@ -201,7 +201,7 @@ function restoreActive(value){
   // Retire the accidental separate mode; actual answers and session IDs stay intact.
   if(value?.mode==='easy')value={...value,mode:'daily'};
   if(!resumeReviewRound(value,dayKey()))return null;
-  if(!value||!Array.isArray(value.ids)||!value.ids.length||value.ids.length>data.cards.length||new Set(value.ids).size!==value.ids.length||value.ids.some(id=>!cardMap.has(id))||!Number.isInteger(value.index)||value.index<0||value.index>value.ids.length||typeof value.sessionId!=='string'||!Array.isArray(value.orders)||value.orders.length!==value.ids.length||!['daily','mistakes','favorites','single','retry','free'].includes(value.mode)||![2,3,4,5,6,7].includes(value.scheduleVersion)||(value.mode==='daily'&&value.date!==dayKey()))return null;
+  if(!value||!Array.isArray(value.ids)||!value.ids.length||value.ids.length>data.cards.length||new Set(value.ids).size!==value.ids.length||value.ids.some(id=>!cardMap.has(id))||!Number.isInteger(value.index)||value.index<0||value.index>value.ids.length||typeof value.sessionId!=='string'||!Array.isArray(value.orders)||value.orders.length!==value.ids.length||!['daily','mistakes','favorites','single','retry','free'].includes(value.mode)||![2,3,4,5,6,7,8].includes(value.scheduleVersion)||(value.mode==='daily'&&value.date!==dayKey()))return null;
   const answers=value.ids.map((id,i)=>state.events.find(e=>e.id===value.sessionId+':'+i&&e.cardId===id));
   if(answers.slice(0,value.index).some(e=>!e))return null;
   const orders=migrateQuestionOrders(value.ids,value.orders,answers,data.cards,cardHistory);if(!orders)return null;

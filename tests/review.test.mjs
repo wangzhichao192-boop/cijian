@@ -18,7 +18,7 @@ test('recognition spacing advances only after a real due interval; hints reset t
  const first=attempt('2026-10-18');
  assert.equal(reviewSchedule(a,words[0],[first]).due,'2026-10-21');
  assert.equal(reviewSchedule(a,words[0],[first,attempt('2026-10-19')]).due,'2026-10-21');
- assert.equal(reviewSchedule(a,words[0],[first,attempt('2026-10-21')]).due,'2026-10-24');
+ assert.equal(reviewSchedule(a,words[0],[first,attempt('2026-10-21')]).due,'2026-10-28');
  assert.equal(reviewSchedule(a,words[0],[first,attempt('2026-10-21',true,true)]).due,'2026-10-22');
  const failed=attempt('2026-10-18',false),later={...first,id:'retry',at:'2026-10-18T03:00:00Z'};
  assert.equal(reviewSchedule(a,words[0],[failed,later]).due,'2026-10-19');

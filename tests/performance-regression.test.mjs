@@ -15,7 +15,7 @@ test('bulk scheduling preserves per-sense history, revisions and duplicate event
   assert.deepEqual(actual,reviewSchedule(card,words.find(w=>w.id===card.wordId),events));
  }
  assert.equal(plan.items.length,3);
- assert.equal(plan.items.find(r=>r.card.id==='a').due,'2026-10-16');
+ assert.equal(plan.items.find(r=>r.card.id==='a').due,'2026-10-20');
  assert.equal(plan.items.find(r=>r.card.id==='b').due,'2026-10-16');
  assert.equal(dayKey(new Date('2026-10-25T15:59:59Z')),'2026-10-25');
  assert.equal(dayKey(new Date('2026-10-25T16:00:00Z')),'2026-10-26');
