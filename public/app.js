@@ -270,7 +270,7 @@ function renderStats(){
   const date=dayKey(),today=firstToday(state.events,date),events=allEvents();
   const plan=cachedDailyPlan(date,syncReady);
   if(syncReady)updateReviewOutlook(plan,wordMap,date);
-  const completed=plan.completedCount,active=new Set(plan.items.map(r=>senseKey(r.card))),assignments=new Map([...readingAssignments(events,date)].filter(([id,p])=>p.hold||active.has(id))),correct=today.filter(e=>e.correct).length,days=activeStudyDays(state.events);
+  const completed=plan.completedCount,active=new Set(plan.items.map(r=>senseKey(r.card))),assignments=new Map([...readingAssignments(events,date)].filter(([id,p])=>p.hold||active.has(id))),correct=today.filter(e=>e.correct).length,days=activeStudyDays(events);
   const left=plan.items.filter(r=>!assignments.has(senseKey(r.card))).length,total=completed+left+assignments.size;
   $('#today-count').textContent=completed;$('#today-total').textContent=`已复习 · ${left} 个待选择 · ${assignments.size} 个待阅读`;$('#today-meter').style.width=(total?completed/total*100:0)+'%';
   $('#today-correct').textContent=today.length?`${correct} / ${today.length}`:'—';$('#days-count').textContent=days.size;
@@ -403,12 +403,12 @@ function renderJournal(){
   reading?.journal();
   const events=allEvents();
   $('#learning-snapshot').textContent=`词库更新于 ${data.snapshotDate} · ${studiedWordIds(data.words,events).size} 个已学习词条 · ${(data.learningEvents||[]).length} 项学习记录`;
-  const quizEvents=state.events.filter(isQuiz),readingSessions=new Set(state.events.filter(isReading).map(e=>e.sessionId));
-  const words=new Set(state.events.filter(e=>isQuiz(e)||isReading(e)).map(e=>e.wordId)),days=activeStudyDays(state.events);
+  const quizEvents=events.filter(isQuiz),readingSessions=new Set(events.filter(isReading).map(e=>e.sessionId));
+  const words=new Set(events.filter(e=>isQuiz(e)||isReading(e)).map(e=>e.wordId)),days=activeStudyDays(events);
   const pendingMistakes=makeRound(data.cards,{mode:'mistakes',words:data.words,events,masteredOps:state.masteredOps});
   $('#journal-stats').innerHTML=[[words.size,'练过/读过的不同词'],[readingSessions.size,'完成阅读篇次'],[quizEvents.length,'选择题作答次数'],[pendingMistakes.length,'等待巩固的义项'],[days.size,'有学习的日子']].map(([num,label])=>`<div class="stat-tile"><strong>${num}</strong><span>${label}</span></div>`).join('');
-  const noon=new Date(dayKey()+'T12:00:00+08:00');let activity='';for(let i=13;i>=0;i--){const date=new Date(noon.getTime()-i*86400000),key=dayKey(date),act=dayActivity(state.events,key);activity+=`<div class="activity-day ${i===0?'today':''}" title="${key}：共 ${act.total} 词（阅读 ${act.readingCount} · 选择题 ${act.quizCount}）"><i class="${act.total>=15?'l3':act.total>=5?'l2':act.total?'l1':''}">${act.total||'·'}</i><span>${key.slice(5).replace('-','/')}</span></div>`;}$('#activity').innerHTML=activity;
-  const filteredRecent=state.events.filter(e=>{
+  const noon=new Date(dayKey()+'T12:00:00+08:00');let activity='';for(let i=13;i>=0;i--){const date=new Date(noon.getTime()-i*86400000),key=dayKey(date),act=dayActivity(events,key);activity+=`<div class="activity-day ${i===0?'today':''}" title="${key}：共 ${act.total} 词（阅读 ${act.readingCount} · 选择题 ${act.quizCount}）"><i class="${act.total>=15?'l3':act.total>=5?'l2':act.total?'l1':''}">${act.total||'·'}</i><span>${key.slice(5).replace('-','/')}</span></div>`;}$('#activity').innerHTML=activity;
+  const filteredRecent=events.filter(e=>{
    if(isEnrollment(e))return false;
    if(recentFilter==='reading')return isReading(e)||isPlan(e);
    if(recentFilter==='quiz')return isQuiz(e);
