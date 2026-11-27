@@ -89,3 +89,27 @@ test('cats advance after a read across Shanghai days without requiring replies, 
  assert.equal(dailyContent('2026-11-12',[current]).cat.id,'cat-01');
  assert.equal(dailyContent('2026-11-09',[current,seen,op('catpath:cat-01',{path:['a']})]).cat.id,'cat-02');
 });
+
+import {DRAMA_EPISODES} from '../public/relax-drama.js';
+import {SUBTEXT_CARDS,PARIS_TRIVIA,CINEMA_CHANSON} from '../public/relax-flanerie.js';
+test('mini radio drama episode has valid cast, dual endings, audition sample lines and ordered timings',()=>{
+ assert.ok(DRAMA_EPISODES.length>=1);
+ const ep=DRAMA_EPISODES[0];
+ assert.equal(ep.id,'ep01-voisin');
+ assert.equal(ep.endings.length,2);
+ assert.ok(ep.part1.some(l=>l.sample),'Audition sample lines must be marked');
+ for(const block of [ep.part1,...ep.endings.map(e=>e.lines)]){
+  let prevEnd=0;
+  for(const l of block){
+   assert.ok(l.start>=prevEnd&&l.end>l.start,`Non-monotonic timestamp in ${l.id}`);
+   prevEnd=l.end;
+   if(l.speaker!=='sfx')assert.ok(l.fr&&l.zh,`Missing bilingual text in ${l.id}`);
+  }
+ }
+});
+test('flanerie culture cards have unique IDs and bilingual French/Chinese content',()=>{
+ const all=[...SUBTEXT_CARDS,...PARIS_TRIVIA,...CINEMA_CHANSON];
+ assert.equal(new Set(all.map(c=>c.id)).size,all.length);
+ assert.ok(SUBTEXT_CARDS.length>=6&&PARIS_TRIVIA.length>=5&&CINEMA_CHANSON.length>=5);
+ for(const c of all)assert.ok(c.fr&&(c.zh||c.realMeaning),c.id);
+});

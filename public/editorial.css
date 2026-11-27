@@ -1544,3 +1544,396 @@ main {
     padding: 16px 14px;
   }
 }
+
+/* ==========================================================================
+   Phase 4: Mini Radio Drama Player & French Culture Flânerie
+   ========================================================================== */
+.corner-subtabs {
+  display: inline-flex;
+  gap: 6px;
+  flex-wrap: wrap;
+  background: var(--surface-subtle);
+  padding: 4px;
+  border-radius: 11px;
+  margin-bottom: 18px;
+}
+.corner-subtabs button {
+  border: 0;
+  background: transparent;
+  color: var(--ink-secondary);
+  padding: 7px 14px;
+  border-radius: 8px;
+  font-size: 13px;
+  font-weight: 500;
+  min-height: 34px;
+}
+.corner-subtabs button[aria-pressed="true"] {
+  background: var(--paper);
+  color: var(--green);
+  box-shadow: var(--shadow-sm);
+}
+
+/* Radio Drama */
+.drama-card {
+  max-width: 780px;
+  margin: 0 auto;
+  background: var(--paper);
+  border: 1px solid var(--line);
+  border-radius: 20px;
+  padding: 28px 34px;
+  box-shadow: var(--shadow);
+}
+.drama-hero-meta {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 8px;
+}
+.drama-ep-badge {
+  display: inline-flex;
+  align-items: center;
+  background: var(--green);
+  color: #FFFFFF;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  padding: 3px 10px;
+  border-radius: 999px;
+}
+.drama-duration {
+  font-size: 12px;
+  color: var(--muted);
+}
+.drama-hero h2 {
+  font-size: 30px;
+  line-height: 1.25;
+  margin: 4px 0;
+  color: var(--ink);
+}
+.drama-title-zh {
+  font-size: 15px;
+  font-weight: 500;
+  color: var(--green);
+  margin: 0 0 10px;
+}
+.drama-premise {
+  font-size: 14px;
+  line-height: 1.8;
+  color: var(--ink-secondary);
+  margin: 0 0 14px;
+}
+.drama-cast {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+.cast-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  background: var(--surface-subtle);
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  padding: 5px 12px;
+  font-size: 12px;
+}
+.cast-chip i {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--spk, var(--green));
+}
+.cast-chip small {
+  color: var(--muted);
+}
+.drama-player-bar {
+  margin: 20px 0;
+  padding: 16px 18px;
+  background: var(--surface-tint);
+  border: 1px solid var(--green-border);
+  border-radius: 14px;
+}
+.drama-player-bar audio {
+  width: 100%;
+  margin-bottom: 10px;
+}
+.drama-audio-pending {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  margin-bottom: 12px;
+}
+.drama-audio-pending strong {
+  font-size: 14px;
+  color: var(--green);
+}
+.drama-audio-pending span {
+  font-size: 12px;
+  line-height: 1.65;
+  color: var(--ink-secondary);
+}
+.drama-controls-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+.drama-rate-group {
+  display: flex;
+  gap: 6px;
+}
+.drama-zh-btn {
+  min-height: 36px;
+  padding: 6px 14px;
+  font-size: 12px;
+}
+.drama-script {
+  margin-top: 20px;
+  display: grid;
+  gap: 10px;
+}
+.drama-sfx {
+  padding: 8px 14px;
+  border-radius: 10px;
+  background: var(--surface-subtle);
+  color: var(--muted);
+  font-size: 12px;
+  font-style: italic;
+}
+.drama-line {
+  display: grid;
+  grid-template-columns: 96px minmax(0, 1fr);
+  gap: 12px;
+  align-items: baseline;
+  padding: 10px 12px;
+  border-radius: 12px;
+  border: 1px solid transparent;
+  transition: background 0.15s, border-color 0.15s;
+}
+.drama-line:hover {
+  background: #FAF9F4;
+}
+.drama-line.is-speaking {
+  background: var(--surface-tint);
+  border-color: var(--green-border);
+}
+.drama-speaker-pill {
+  border: 1px solid color-mix(in srgb, var(--spk, var(--green)) 30%, transparent);
+  background: color-mix(in srgb, var(--spk, var(--green)) 10%, transparent);
+  color: var(--spk, var(--green));
+  border-radius: 999px;
+  padding: 4px 10px;
+  font-size: 12px;
+  font-weight: 600;
+  text-align: center;
+  min-height: 28px;
+}
+.drama-fr {
+  margin: 0;
+  font-size: 18px;
+  line-height: 1.7;
+  color: var(--ink);
+}
+.drama-zh {
+  margin: 4px 0 0;
+  font-size: 13px;
+  line-height: 1.65;
+  color: var(--muted);
+}
+.drama-choice-box {
+  margin-top: 24px;
+  padding: 20px;
+  border-radius: 16px;
+  background: #FAF7EE;
+  border: 1px solid var(--amber-border);
+}
+.drama-choice-box h3 {
+  margin: 6px 0 14px;
+  font-size: 16px;
+  color: var(--ink);
+}
+.drama-ending-btns {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+}
+.drama-ending-btn {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  text-align: left;
+  padding: 14px 16px;
+  border-radius: 12px;
+  border: 1px solid var(--line-strong);
+  background: var(--paper);
+  transition: border-color 0.15s, background 0.15s;
+}
+.drama-ending-btn:hover {
+  border-color: var(--green);
+  background: var(--surface-tint);
+}
+.drama-ending-btn.is-chosen {
+  border-color: var(--green);
+  background: var(--green);
+  color: #FFFFFF;
+}
+.drama-ending-btn.is-chosen span {
+  color: rgba(255, 255, 255, 0.85);
+}
+.drama-ending-btn strong {
+  font-size: 14px;
+}
+.drama-ending-btn span {
+  font-size: 13px;
+  color: var(--muted);
+}
+.drama-ending-script {
+  margin-top: 22px;
+  padding-top: 18px;
+  border-top: 1px dashed var(--line-strong);
+}
+.drama-ending-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  margin-bottom: 6px;
+}
+
+/* French Culture Flânerie */
+.flanerie-lead {
+  font-size: 14px;
+  line-height: 1.75;
+  color: var(--ink-secondary);
+  margin: 0 0 18px;
+  max-width: 760px;
+}
+.flanerie-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+  align-items: start;
+}
+.flanerie-card {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  padding: 20px 22px;
+  box-shadow: var(--shadow-sm);
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+.flanerie-card h3 {
+  margin: 2px 0 0;
+  font-size: 16px;
+  color: var(--ink);
+}
+.flanerie-fr {
+  font-size: 20px;
+  line-height: 1.65;
+  color: var(--ink);
+  margin: 4px 0 0;
+}
+.flanerie-literal {
+  font-size: 12px;
+  color: var(--muted);
+  margin: 0;
+}
+.flanerie-reveal {
+  margin-top: 6px;
+  padding: 12px 14px;
+  border-radius: 12px;
+  background: var(--surface-tint);
+  border: 1px solid var(--green-border);
+}
+.flanerie-real {
+  display: block;
+  font-size: 14px;
+  color: var(--green);
+  margin-bottom: 6px;
+}
+.flanerie-reveal > p {
+  margin: 0 0 10px;
+  font-size: 13px;
+  line-height: 1.7;
+  color: var(--ink-secondary);
+}
+.flanerie-reply {
+  padding-top: 8px;
+  border-top: 1px solid var(--green-border);
+}
+.flanerie-reply span {
+  font-size: 11px;
+  color: var(--muted);
+}
+.flanerie-reply p {
+  margin: 2px 0;
+  font-size: 16px;
+  color: var(--ink);
+}
+.flanerie-reply small {
+  font-size: 12px;
+  color: var(--ink-secondary);
+}
+.flanerie-flip-btn {
+  align-self: flex-start;
+  color: var(--green);
+  font-weight: 500;
+  padding-left: 0;
+}
+.flanerie-quote {
+  margin: 6px 0 4px;
+  padding-left: 14px;
+  border-left: 3px solid var(--green);
+  font-size: 19px;
+  line-height: 1.7;
+  color: var(--ink);
+}
+.flanerie-work {
+  font-size: 12px;
+  color: var(--muted);
+  margin: 0;
+}
+.flanerie-zh-toggle {
+  margin-top: 4px;
+  font-size: 13px;
+}
+.flanerie-zh-toggle summary {
+  cursor: pointer;
+  color: var(--green);
+  font-weight: 500;
+  padding: 4px 0;
+}
+.flanerie-zh {
+  margin: 8px 0 4px;
+  font-size: 14px;
+  color: var(--ink);
+  line-height: 1.7;
+}
+.flanerie-detail {
+  margin: 4px 0 0;
+  font-size: 13px;
+  color: var(--ink-secondary);
+  line-height: 1.75;
+}
+
+@media (max-width: 760px) {
+  .drama-card {
+    padding: 20px 16px;
+    border-radius: 16px;
+  }
+  .drama-line {
+    grid-template-columns: 1fr;
+    gap: 6px;
+  }
+  .drama-speaker-pill {
+    justify-self: start;
+  }
+  .drama-ending-btns,
+  .flanerie-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
