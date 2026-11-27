@@ -105,24 +105,35 @@ function encodePathSegments(path) {
  return String(path).split('/').filter(Boolean).map(encodeURIComponent).join('/');
 }
 
-export function createGithubRepoClient({owner, repo, branch = 'main', token, apiBase = DEFAULT_API_BASE, fetchImpl = fetch}) {
+export function createGithubRepoClient({owner, repo, branch = 'main', token, apiBase = DEFAULT_API_BASE, fetchImpl = (...args) => globalThis.fetch(...args)}) {
  const base = String(apiBase || DEFAULT_API_BASE).replace(/\/+$/, '');
+ const cleanToken = String(token || '').trim();
  const repoUrl = `${base}/repos/${encodeURIComponent(owner)}/${encodeURIComponent(repo)}`;
  const headers = (extra = {}) => ({
   Accept: 'application/vnd.github+json',
-  Authorization: `Bearer ${token}`,
+  Authorization: `Bearer ${cleanToken}`,
   'X-GitHub-Api-Version': '2022-11-28',
   ...extra,
  });
 
  async function ghFetch(url, options = {}) {
-  const res = await fetchImpl(url, {
-   ...options,
-   cache: 'no-store',
-   headers: headers(options.headers || {}),
-   signal: options.signal || (typeof AbortSignal !== 'undefined' && AbortSignal.timeout ? AbortSignal.timeout(20000) : undefined),
-  });
-  return res;
+  if (/[^\x21-\x7E]/.test(cleanToken)) {
+   throw Error('Token 只能包含英文、数字和下划线，请确认没有混入空格、换行或中文字符。');
+  }
+  try {
+   const res = await fetchImpl(url, {
+    ...options,
+    cache: 'no-store',
+    headers: headers(options.headers || {}),
+    signal: options.signal || (typeof AbortSignal !== 'undefined' && AbortSignal.timeout ? AbortSignal.timeout(20000) : undefined),
+   });
+   return res;
+  } catch (err) {
+   if (err?.name === 'TimeoutError' || err?.name === 'AbortError') {
+    throw Error('连接 GitHub 超时，请检查网络或代理后重试。');
+   }
+   throw Error(`连接 GitHub 失败（${err?.message || '网络异常'}），请确认当前网络能访问 api.github.com 后重试。`);
+  }
  }
 
  async function verify() {

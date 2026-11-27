@@ -19,6 +19,8 @@ export function initGithubAuthDialog({onSyncNow = () => {}, getStatus = () => ''
  let feedback = '';
  let feedbackError = false;
  let busy = false;
+ let draftRepo = '';
+ let draftToken = '';
 
  function render() {
   const auth = loadGithubAuth();
@@ -46,7 +48,7 @@ export function initGithubAuthDialog({onSyncNow = () => {}, getStatus = () => ''
    return;
   }
 
-  const prefillRepo = auth ? `${auth.owner}/${auth.repo}` : 'wangzhichao192-boop/cijian-sync';
+  const prefillRepo = draftRepo || (auth ? `${auth.owner}/${auth.repo}` : 'wangzhichao192-boop/cijian-sync');
   body.innerHTML = `
    <p class="gh-intro">词间页面公开只读，但云端同步仓库<strong>只有你自己凭 Token 才能修改</strong>。Token 仅保存在当前浏览器本地，不进代码、不经过第三方服务器。</p>
    <form id="gh-auth-form" class="gh-form" autocomplete="off">
@@ -57,7 +59,7 @@ export function initGithubAuthDialog({onSyncNow = () => {}, getStatus = () => ''
     <label class="gh-field">
      <span>GitHub Fine-grained Token</span>
      <div class="gh-token-row">
-      <input type="password" name="token" placeholder="github_pat_..." required spellcheck="false" autocomplete="off">
+      <input type="password" name="token" value="${esc(draftToken)}" placeholder="github_pat_..." required spellcheck="false" autocomplete="off">
       <button type="button" class="secondary gh-toggle-vis" data-gh-toggle-vis aria-label="显示或隐藏 Token">显示</button>
      </div>
     </label>
@@ -134,6 +136,8 @@ export function initGithubAuthDialog({onSyncNow = () => {}, getStatus = () => ''
   e.preventDefault();
   const repoInput = form.elements.repo.value;
   const tokenInput = form.elements.token.value.trim();
+  draftRepo = repoInput;
+  draftToken = tokenInput;
   const parsed = parseRepoSlug(repoInput);
   if (!parsed) {
    feedback = '仓库格式不正确，请填 用户名/仓库名（例如 alice/cijian-sync）。';
@@ -168,6 +172,8 @@ export function initGithubAuthDialog({onSyncNow = () => {}, getStatus = () => ''
     userLogin: info.userLogin,
    });
    editing = false;
+   draftRepo = '';
+   draftToken = '';
    feedback = info.isPrivate
     ? '验证成功！已连接私有同步仓库，正在同步进度…'
     : '验证成功！提示：当前仓库为公开状态，建议在 GitHub 设为 Private 保护个人学习记录。';
