@@ -26,6 +26,9 @@ def replace_block(text,start,end,body):
 def write_atomic(path,text):
     temp=path.with_name(path.name+'.pending');temp.write_text(text);os.replace(temp,path)
 
+ACTION_TYPES = ('review-snooze', 'review-boost', 'review-keep-final')
+ACTION_LABELS = {'review-snooze': '暂放延后', 'review-boost': '超熟跳一档', 'review-keep-final': '末轮再留一轮'}
+
 def refresh_summary(workspace,vocabulary,events):
     """Derived local display only: never invent events, scores or mastery."""
     pref=workspace/'网站/网站复习偏好.json'
@@ -35,7 +38,7 @@ def refresh_summary(workspace,vocabulary,events):
     for i,block in enumerate(blocks):
         match=re.match(r'### .+ · (V\d+)',block)
         if not match:continue
-        wid=match[1]; actual=sorted([e for e in events if e['wordId']==wid and e.get('type')!='reading-plan'],key=lambda e:(e['at'],e['id']))
+        wid=match[1]; actual=sorted([e for e in events if e['wordId']==wid and e.get('type') not in ('reading-plan',*ACTION_TYPES)],key=lambda e:(e['at'],e['id']))
         lines=[]
         if actual:
             e=actual[-1];when=iso(e['at']).astimezone(ZoneInfo('Asia/Shanghai')).strftime('%Y-%m-%d %H:%M:%S')
@@ -45,7 +48,7 @@ def refresh_summary(workspace,vocabulary,events):
             elif kind=='reading-review':label='阅读理解：'+{'understood':'好（按约定）','forgot':'没记住','assisted':'需要帮助'}[e['outcome']]
             else:label=('词义选择' if kind=='word-meaning-choice' else '例句选择')+'；'+('查词后，' if e.get('lookupUsed') else '')+('识别正确' if e['correct'] else '需巩固')
             lines.append('- 最近网站记录：'+when+'；'+label+'。')
-            quizzes=[e for e in actual if e.get('type') not in ['reading-review','self-reported-forgot','study-enrollment']]
+            quizzes=[e for e in actual if e.get('type') not in ('reading-review','self-reported-forgot','study-enrollment',*ACTION_TYPES)]
             if quizzes:lines.append('- 网站复习：'+str(len(quizzes))+'次真实作答；'+str(sum(e['correct'] for e in quizzes))+'次识别正确。属于选择题识别，不计自由回忆／主动使用；与下方历史阅读统计分列。')
         if preferences:
             op=ops.get(wid)
@@ -76,7 +79,7 @@ def run(workspace,payload,cards):
     promoted=set()
     for raw in incoming:
         wid=raw.get('wordId')
-        if wid in refs and wid not in ids and raw.get('type') not in ['reading-plan','study-enrollment']:
+        if wid in refs and wid not in ids and raw.get('type') not in ('reading-plan','study-enrollment',*ACTION_TYPES):
             ids.add(wid);promoted.add(wid)
     added=[]
     for raw in incoming:
@@ -100,6 +103,15 @@ def run(workspace,payload,cards):
                 if field!='outcome' or mode not in ['general','scheduled'] or (mode=='scheduled' and not raw['articleId'].startswith('r')):raise ValueError('无效阅读范围')
                 e['readingMode']=mode
 
+        elif raw.get('type') in ['review-snooze','review-boost','review-keep-final']:
+            if raw.get('wordId') not in ids or any(k in raw for k in ['cardId','choice','correct','reviewAhead']):raise ValueError('无效复习操作记录')
+            if not any(c['wordId']==raw['wordId'] and c.get('senseId',c['id'])==raw.get('senseId') for c in cards):raise ValueError('未知复习操作义项')
+            e={k:raw[k] for k in ['id','sessionId','wordId','senseId','type']}
+            e['at']=when.isoformat()
+            if raw['type']=='review-snooze':
+                days=raw.get('days',7)
+                if not isinstance(days,int) or isinstance(days,bool) or days<1 or days>30:raise ValueError('无效暂放天数')
+                e['days']=days
         elif raw.get('type')=='study-enrollment':
             lemma=raw.get('lemma')
             key=glossary_key(lemma)
@@ -158,17 +170,18 @@ def run(workspace,payload,cards):
         return {'added':0,'eventIds':[e['id'] for e in incoming]}
     for wid in sorted(promoted):
         entry=refs[wid]
-        last=max((e for e in known.values() if e['wordId']==wid and e.get('type') not in ['reading-plan','study-enrollment']),key=lambda e:e['at'])
+        last=max((e for e in known.values() if e['wordId']==wid and e.get('type') not in ('reading-plan','study-enrollment',*ACTION_TYPES)),key=lambda e:e['at'])
         failed=last.get('type')=='self-reported-forgot' or last.get('outcome') in ['forgot','assisted'] or last.get('correct') is False or last.get('lookupUsed')
         due=(iso(last['at']).astimezone(ZoneInfo('Asia/Shanghai'))+timedelta(days=1 if failed else 3)).date().isoformat()
         if last.get('readingMode')=='general':due='待建立基线'
         vocabulary+='\n\n### '+entry['word']+' · '+wid+'\n- 词性：'+entry['pos']+'。含义／用法：'+entry['meaning']+'\n- 例句：'+entry['example']+'\n- 来源：读书预备资料；本次由真实网站反馈转入个人词库，日期以WWEB事件为准。\n- 下次复习：'+due+'\n- 理解：依据本人的实际反馈，详见下方网站事件。\n<!-- cijian-usage:start -->\n- 词语用法：'+entry['usage']['summary']+'\n<!-- cijian-usage:end -->\n'
     events=sorted(known.values(),key=lambda e:(e['at'],e['id']))
     tz=ZoneInfo('Asia/Shanghai')
-    quizzes=[e for e in events if e.get('type') not in ['self-reported-forgot','reading-review','reading-plan','study-enrollment']]
+    quizzes=[e for e in events if e.get('type') not in ('self-reported-forgot','reading-review','reading-plan','study-enrollment',*ACTION_TYPES)]
     readings=[e for e in events if e.get('type')=='reading-review']
     plans=[e for e in events if e.get('type')=='reading-plan']
     reports=[e for e in events if e.get('type')=='self-reported-forgot']
+    actions=[e for e in events if e.get('type') in ACTION_TYPES]
     rows=['## 网站词义识别 · WWEB','', '来源：词间网站真实作答；包括词义选择和例句选择，均提供选项。按作答编号去重，按北京时间保留日期。只记录所考义项的识别，不据此确认阅读完成、主动使用、发音或拼写。','', '| 日期时间 | 会话 | 词条／题目 | 所考词义 | 本人选择 | 结果 | 作答编号 | 题型 |','|---|---|---|---|---|---|---|---|']
     for e in quizzes:
         rows.append('| '+' | '.join(map(clean,[iso(e['at']).astimezone(tz).strftime('%Y-%m-%d %H:%M:%S'),e['sessionId'],e['wordId']+' / '+e['cardId'],e['answer'],'想不起来' if e['choice']=='__unknown__' else e['choice'],('查词后：' if e.get('lookupUsed') else '')+('识别正确' if e['correct'] else '识别需巩固'),e['id'],'词义选择' if e.get('type')=='word-meaning-choice' else '例句选择']))+' |')
@@ -186,6 +199,11 @@ def run(workspace,payload,cards):
     if plans:
         rows+=['','### 阅读分配记录（只计安排，不计学习）','']
         for e in plans:rows.append('- '+clean(e['id'])+'：'+clean(e['articleId'])+' / '+clean(e['senseId'])+' '+('安排阅读' if e['action']=='assign' else '转回选择题')+'；'+iso(e['at']).astimezone(tz).strftime('%Y-%m-%d %H:%M'))
+    if actions:
+        rows+=['','### 复习节奏调节记录（只调排期，不计作答）','']
+        for e in actions:
+            detail=ACTION_LABELS.get(e['type'],e['type'])+(f" {e.get('days',7)} 天" if e['type']=='review-snooze' else '')
+            rows.append('- '+clean(e['id'])+'：'+clean(e['wordId'])+' / '+clean(e['senseId'])+' '+detail+'；'+iso(e['at']).astimezone(tz).strftime('%Y-%m-%d %H:%M'))
     learning=replace_block(learning,'<!-- cijian-reviews:start -->','<!-- cijian-reviews:end -->','\n'.join(rows))
     overview='| WWEB | '+iso(events[0]['at']).astimezone(tz).strftime('%Y-%m-%d')+' 起 | 网站词义／例句选择；详见文内 WWEB | 已导入 '+str(len(quizzes))+' 次真实作答；'+str(len(reports))+' 次本人报告没记住；'+str(len(readings))+' 条阅读义项反馈；'+str(len(plans))+' 条安排 | 单独统计词义识别；不冒充主动回忆 |'
     if re.search(r'^\| WWEB \|',learning,re.M):learning=re.sub(r'^\| WWEB \|.*$',lambda _:overview,learning,flags=re.M)

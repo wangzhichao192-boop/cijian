@@ -59,7 +59,8 @@ export function createWordHelp({data,bundle,engine,text,getState,onLookup,starBu
  }
  function contextCard(r,sentence){return `<section class="current-meaning"><span class="section-kicker">${r.precise?'这句话里':r.ambiguous?'候选解释':'词义参考'}</span><strong>${esc(r.meaning)}</strong>${r.reason?`<p>${esc(r.reason)}</p>`:''}${r.elision?`<p class="fine">${esc(r.elision)}</p>`:''}<blockquote lang="fr">${text(sentence,false,{target:r.phrase?.text||r.token})}</blockquote>${r.ambiguous?'<p class="fine">这个词有多个词性，下面可分别查看；这里的释义仅作候选参考。</p>':''}</section>`;}
  function renderQuick(item){const {r,sentence}=item,w=wordFor(r.lemma,r.wordId),k=bundle.wordLexicon?.[w?.id]||bundle.lexicon[bare(r.lemma)];
-  host.innerHTML=`${title(w||{word:r.lemma,pos:r.pos},k)}${r.token!==r.lemma?`<p class="surface-form">句中形式 <span lang="fr">${esc(r.token)}</span></p>`:''}${contextCard(r,sentence)}${item.quizCard?renderSenseHistory({card:item.quizCard,records:historyFor(item.quizCard)}):''}${enrollment(r)}<div class="help-primary-actions"><button class="primary" data-help-full>了解这个词 <span>→</span></button><button class="secondary" data-help-sentence>看整句</button></div>${r.ambiguous&&r.options.length>1?`<div class="candidate-entries">${r.options.map(w=>`<button class="text-btn" data-help-word="${w.id}">${esc(w.word)} · ${esc(w.pos)}</button>`).join('')}</div>`:''}<p class="help-footnote">查询不记作已学会${item.fromQuiz?' · 本题记为看过提示后作答':''}</p>`;
+  const footnote=item.countsAsHint?'查询不记作已学会 · 本题记为看过提示后作答（答对仅降 1 档）':item.fromQuiz?'查询配角词不计提示，也不记作已学会':'查询不记作已学会';
+  host.innerHTML=`${title(w||{word:r.lemma,pos:r.pos},k)}${r.token!==r.lemma?`<p class="surface-form">句中形式 <span lang="fr">${esc(r.token)}</span></p>`:''}${contextCard(r,sentence)}${item.quizCard?renderSenseHistory({card:item.quizCard,records:historyFor(item.quizCard)}):''}${enrollment(r)}<div class="help-primary-actions"><button class="primary" data-help-full>了解这个词 <span>→</span></button><button class="secondary" data-help-sentence>${item.fromQuiz?'看整句译文（计为提示）':'看整句'}</button></div>${r.ambiguous&&r.options.length>1?`<div class="candidate-entries">${r.options.map(w=>`<button class="text-btn" data-help-word="${w.id}">${esc(w.word)} · ${esc(w.pos)}</button>`).join('')}</div>`:''}<p class="help-footnote">${footnote}</p>`;
   const parts=r.phrase?tokens(r.phrase.text):[];
   if(parts.length>1){
    const pieces=item.related=bundle.components[sentence]?.[`${r.phrase.start}:${r.phrase.end}`]||parts.slice(0,5).map(t=>engine.resolve(sentence,t.text,r.phrase.start+t.start,{components:true}));
@@ -88,8 +89,8 @@ export function createWordHelp({data,bundle,engine,text,getState,onLookup,starBu
   const seen=new Set(),keys=item.related=rs.filter(r=>r.known&&(r.phrase||r.reason||bundle.lexicon[bare(r.lemma)])&&!['un','être','avoir','que','qui'].includes(r.lemma)).filter(r=>{const key=r.phrase?.lemma||r.lemma;if(seen.has(key))return false;seen.add(key);return true;}).slice(0,5);
   host.innerHTML=`<p class="section-kicker">把这句话读明白</p><h2 id="detail-title" class="sentence-help-title">句子小解</h2><div class="sentence-original" lang="fr">${text(sentence,false)}</div>${audio(sentence,'听这句')}<section class="sentence-translation"><span class="section-kicker">句意</span><p>${esc(zh||'这句还没有核对过的中文译文，可以先看下面的表达线索，或复制到 GPT 询问。')}</p></section>${notes.length?`<section class="lexicon-section"><h3>关键在这里</h3>${notes.map((n,i)=>`<p class="sentence-note"><span>${i+1}</span>${esc(n)}</p>`).join('')}</section>`:''}${keys.length?`<section class="lexicon-section"><h3>把表达连起来看</h3>${keys.map(r=>`<button class="sentence-key" data-help-lemma="${esc(r.lemma)}"><span lang="fr">${esc(r.phrase?.text||r.token)}</span><span>${esc(r.meaning)}</span>${r.reason?`<small>${esc(r.reason)}</small>`:''}</button>`).join('')}</section>`:''}<button class="secondary" data-copy-sentence>复制原句，去 GPT 问</button><p class="help-footnote">看解释不自动新增学习次数。</p>`;
  }
- function render(item){dialog.classList.toggle('quick-help',item.type==='quick');dialog.classList.toggle('full-word-help',item.type==='full');head.querySelector('[data-help-back]').hidden=stack.length<2;head.querySelector('.help-location').textContent=item.type==='sentence'?'读懂一句话':item.type==='paragraph'?'一句一句读':item.type==='trail'?'我的学习足迹':item.type==='full'?'词语小讲解':'这句话里的词';
-  if(item.type==='quick')renderQuick(item);else if(item.type==='full')renderFull(item);else if(item.type==='sentence')renderSentence(item);else if(item.type==='paragraph'){host.innerHTML=`<p class="section-kicker">一句一句读</p><h2 id="detail-title">这一段</h2><div class="paragraph-help-list">${item.paragraph.sentences.map((s,i)=>`<section><span class="section-kicker">${String(i+1).padStart(2,'0')}</span><p lang="fr">${text(s.fr,false)}</p><p>${esc(s.zh)}</p><button class="text-btn" data-explain-text="${esc(s.fr)}">讲解这句 ↗</button></section>`).join('')}</div>`;}else{const w=wordsById.get(item.id);host.innerHTML=title(w)+renderEncounters(w,data,getState().events).replace('这个词，我在哪见过？','我的学习足迹');}
+ function render(item){dialog.classList.toggle('quick-help',item.type==='quick'||item.type==='history');dialog.classList.toggle('full-word-help',item.type==='full');head.querySelector('[data-help-back]').hidden=stack.length<2;head.querySelector('.help-location').textContent=item.type==='history'?'复习记录':item.type==='sentence'?'读懂一句话':item.type==='paragraph'?'一句一句读':item.type==='trail'?'我的学习足迹':item.type==='full'?'词语小讲解':'这句话里的词';
+  if(item.type==='quick')renderQuick(item);else if(item.type==='history'){const w=wordsById.get(item.card.wordId);host.innerHTML=`<div class="lexicon-heading"><div><h2 id="detail-title" lang="fr">${esc(w?.word||item.card.target||'')}</h2><p class="lexicon-meta">${esc(w?.pos||'')}</p></div></div>${renderSenseHistory({card:item.card,records:historyFor(item.card),hideMeaning:item.hideMeaning})}`;}else if(item.type==='full')renderFull(item);else if(item.type==='sentence')renderSentence(item);else if(item.type==='paragraph'){host.innerHTML=`<p class="section-kicker">一句一句读</p><h2 id="detail-title">这一段</h2><div class="paragraph-help-list">${item.paragraph.sentences.map((s,i)=>`<section><span class="section-kicker">${String(i+1).padStart(2,'0')}</span><p lang="fr">${text(s.fr,false)}</p><p>${esc(s.zh)}</p><button class="text-btn" data-explain-text="${esc(s.fr)}">讲解这句 ↗</button></section>`).join('')}</div>`;}else{const w=wordsById.get(item.id);host.innerHTML=title(w)+renderEncounters(w,data,getState().events).replace('这个词，我在哪见过？','我的学习足迹');}
  }
  function close(){if(dialog.open)dialog.close();}
  dialog.addEventListener('close',()=>{document.documentElement.classList.remove('help-is-open');if(restoreOnClose&&location.hash===openingHash){window.scrollTo({top:pageY,behavior:'instant'});opener?.focus?.({preventScroll:true});}leaveHelp();});
@@ -135,8 +136,9 @@ export function createWordHelp({data,bundle,engine,text,getState,onLookup,starBu
  });
  function sentence(fr,fromQuiz=false,translation){if(fromQuiz)onLookup();open({type:'sentence',sentence:fr,fromQuiz,translation});}
  function openWord(id,context){openFull({type:'full',id,...(context?{fromQuiz:context.fromQuiz}:{})});}
- function openQuick(sentence,token,start,fromQuiz,quizCard){
-  if(fromQuiz)onLookup();
+ function openSenseHistory(card,hideMeaning=false){if(!card)return;open({type:'history',card,hideMeaning});}
+ function openQuick(sentence,token,start,fromQuiz,quizCard,countsAsHint=Boolean(fromQuiz&&quizCard)){
+  if(countsAsHint)onLookup();
   const resolved=bundle.contexts[sentence]?.find(r=>r.start===start&&r.token===token)||engine.resolve(sentence,token,start);
   const card=quizCard;
   const r=card?{
@@ -144,11 +146,11 @@ export function createWordHelp({data,bundle,engine,text,getState,onLookup,starBu
    meaning:card.answer,precise:true,
    ...(resolved.wordId===card.wordId&&resolved.meaning===card.answer?{reason:resolved.reason,elision:resolved.elision,phrase:resolved.phrase}:{})
   }:resolved;
-  const item={type:'quick',r,sentence,fromQuiz,quizCard};
+  const item={type:'quick',r,sentence,fromQuiz,quizCard,countsAsHint};
   open(item);
   prepareWord(r.lemma,wordFor(r.lemma,r.wordId))?.then(()=>{
    if(dialog.open&&stack.at(-1)===item)render(item);
   },()=>{});
  }
- return {openWord,openLemma:lemma=>openFull({type:'full',lemma}),openQuick,sentence,paragraph:p=>open({type:'paragraph',paragraph:p}),close,refresh(){if(dialog.open&&stack.at(-1))render(stack.at(-1));}};
+ return {openWord,openLemma:lemma=>openFull({type:'full',lemma}),openQuick,openSenseHistory,sentence,paragraph:p=>open({type:'paragraph',paragraph:p}),close,refresh(){if(dialog.open&&stack.at(-1))render(stack.at(-1));}};
 }

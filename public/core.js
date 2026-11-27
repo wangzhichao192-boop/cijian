@@ -5,11 +5,16 @@ export const choiceType = card => card.kind==='word'?'word-meaning-choice':'cont
 export const isReading = event => event.type==='reading-review';
 export const isPlan = event => event.type==='reading-plan';
 export const isEnrollment = event => event.type==='study-enrollment';
-export const isQuiz = event => !isEnrollment(event) && !['self-reported-forgot','reading-review','reading-plan'].includes(event.type);
+export const isSnooze = event => event.type==='review-snooze';
+export const isBoost = event => event.type==='review-boost';
+export const isKeepFinal = event => event.type==='review-keep-final';
+export const isReviewAction = event => isSnooze(event)||isBoost(event)||isKeepFinal(event);
+export const isQuiz = event => !isEnrollment(event) && !isReviewAction(event) && !['self-reported-forgot','reading-review','reading-plan'].includes(event.type);
 export const isForgotten = event => event.type==='self-reported-forgot'||(isReading(event)&&event.outcome!=='understood');
 export const senseKey = card => card.senseId||card.id;
 export function reviewEvents(...sources){const map=new Map();for(const e of sources.flat())if(!map.has(e.id))map.set(e.id,e);return [...map.values()].sort((a,b)=>a.at.localeCompare(b.at)||a.id.localeCompare(b.id));}
 export const isShortReading = articleId => /^r[0-9]{2,4}$/.test(articleId);
+export const isReviewArticle = article => !!article && !article.bookId && article.category!=='casual' && article.kind!=='趣味拓展' && isShortReading(article.id);
 export function readingAssignments(events,today=dayKey()){
  const assignments=new Map();
  for(const event of reviewEvents(events)){
@@ -21,7 +26,7 @@ export function readingAssignments(events,today=dayKey()){
   if(isPlan(event)){
    if(event.action==='release'&&current?.articleId===event.articleId)assignments.delete(key);
    if(event.action==='assign'&&(event.hold||day===today)&&(!current?.hold||current.articleId===event.articleId))assignments.set(key,event);
-  }else if(current&&event.wordId===current.wordId&&!isEnrollment(event)&&
+  }else if(current&&event.wordId===current.wordId&&!isEnrollment(event)&&!isReviewAction(event)&&
     (!current.hold||(isReading(event)&&event.readingMode!=='general'&&event.articleId===current.articleId))){
    assignments.delete(key);
   }
@@ -30,12 +35,12 @@ export function readingAssignments(events,today=dayKey()){
 }
 export function completedSenses(events,today=dayKey(),cards=[]) {
  const aliases=new Map(cards.map(c=>[c.id,senseKey(c)]));
- return new Set(events.filter(e=>!isPlan(e)&&!isEnrollment(e)&&e.type!=='self-reported-forgot'&&e.readingMode!=='general'&&dayKey(new Date(e.at))===today).map(e=>e.senseId||aliases.get(e.cardId)||e.cardId).filter(Boolean));
+ return new Set(events.filter(e=>!isPlan(e)&&!isEnrollment(e)&&!isReviewAction(e)&&e.type!=='self-reported-forgot'&&e.readingMode!=='general'&&dayKey(new Date(e.at))===today).map(e=>e.senseId||aliases.get(e.cardId)||e.cardId).filter(Boolean));
 }
 
 function legacyForgottenWordIds(events) {
  const latest=new Map();
- for(const event of reviewEvents(events))if(!isPlan(event)&&!isEnrollment(event))latest.set(event.wordId,event);
+ for(const event of reviewEvents(events))if(!isPlan(event)&&!isEnrollment(event)&&!isReviewAction(event))latest.set(event.wordId,event);
  return new Set([...latest.values()].filter(event=>isForgotten(event)&&!event.senseId).map(event=>event.wordId));
 }
 export function studiedWordIds(words=[],events=[]){
@@ -68,17 +73,34 @@ export const dayKey = (date = new Date()) => shanghaiDate.format(date);
 export const escapeHtml = text => String(text).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 export function randomSeed(seed) { let value=2166136261; for(const c of seed) value=Math.imul(value^c.charCodeAt(0),16777619); return () => {value += 0x6D2B79F5; let t=value; t=Math.imul(t^t>>>15,t|1); t^=t+Math.imul(t^t>>>7,t|61); return ((t^t>>>14)>>>0)/4294967296;}; }
 export function shuffle(array, random=Math.random) { const out=[...array]; for(let i=out.length-1;i>0;i--){const j=Math.floor(random()*(i+1));[out[i],out[j]]=[out[j],out[i]];} return out; }
-export const emptyState = () => ({version:1, events:[], favorites:[], masteredOps:[], delayed:false, active:null});
+export const emptyState = () => ({version:1, events:[], favorites:[], masteredOps:[], delayed:true, delayedPrefV2:true, active:null});
 export function latestResults(events) { const map=new Map(); for(const event of [...events].filter(isQuiz).sort((a,b)=>a.at.localeCompare(b.at)||a.id.localeCompare(b.id))) map.set(event.cardId,event); return map; }
 export function mistakeIds(events,cards=[]) {
  const aliases=new Map(cards.map(card=>[card.id,senseKey(card)])),latest=new Map();
  for(const event of reviewEvents(events)) {
   const key=event.senseId||aliases.get(event.cardId)||event.cardId;
-  if(key&&!isPlan(event)&&!isEnrollment(event))latest.set(key,event);
+  if(key&&!isPlan(event)&&!isEnrollment(event)&&!isReviewAction(event))latest.set(key,event);
  }
  return new Set([...latest].filter(([,event])=>isForgotten(event)||(isQuiz(event)&&!event.correct)).map(([key])=>key));
 }
 export function firstToday(events, today=dayKey()) {const map=new Map(); for(const event of [...events].filter(isQuiz).sort((a,b)=>a.at.localeCompare(b.at)||a.id.localeCompare(b.id))) if(dayKey(new Date(event.at))===today&&!map.has(event.wordId))map.set(event.wordId,event);return [...map.values()];}
+export function dayActivity(events, today=dayKey()) {
+ const quizWords=new Set(),readingWords=new Set(),articles=new Set();
+ for(const event of events){
+  if(dayKey(new Date(event.at))!==today)continue;
+  if(isQuiz(event))quizWords.add(event.wordId);
+  else if(isReading(event)){readingWords.add(event.wordId);if(event.articleId)articles.add(event.articleId);}
+ }
+ const totalWords=new Set([...quizWords,...readingWords]);
+ return {total:totalWords.size,quizCount:quizWords.size,readingCount:readingWords.size,readingArticles:articles.size};
+}
+export function activeStudyDays(events) {
+ const days=new Set();
+ for(const event of events){
+  if(isQuiz(event)||isReading(event))days.add(dayKey(new Date(event.at)));
+ }
+ return days;
+}
 export const masteredIds = state => new Set((state.masteredOps||[]).filter(o=>o.saved).map(o=>o.wordId));
 
 export function pausedReviewSense(masteredOps=[],events=[]) {
@@ -93,27 +115,64 @@ export function pausedReviewSense(masteredOps=[],events=[]) {
  return card=>mastery.has(card.wordId)&&!reopened.get(card.wordId)?.has(senseKey(card));
 }
 export const addDays=(day,n)=>dayKey(new Date(Date.parse(day+'T12:00:00+08:00')+n*86400000));
-export const REVIEW_INTERVALS=Object.freeze([3,7,14,14,30,30,60,60]);
-export const SCHEDULE_VERSION=16;
+export const REVIEW_INTERVALS=Object.freeze([3,7,14,30,60,60]);
+export const SCHEDULE_VERSION=17;
+export const V2_SCHEDULE_SINCE='2026-11-27';
 const PROFICIENCY_WAITS=[0,3,7,14];
 const EARLY_READING_SUCCESS_SINCE='2026-11-19';
 export const ADAPTIVE_REVIEW={since:'2026-11-05',moderateBacklog:200,highBacklog:500,fillTarget:0,advanceDays:0,maxInterval:120};
 const needsHelp=r=>!!r.last&&(isForgotten(r.last)||r.last.correct===false||r.last.lookupUsed);
 const successful=r=>!!r.last&&!r.completed&&!needsHelp(r)&&r.interval>1;
 // One due date per learned sense; evidence types remain distinct. Success is
-// one step per eligible success. Repeated intervals are separate stages, not values.
-// The success after the final wait completes scheduling; history stays immutable.
+// one step per eligible success. High-stage lapses soft-land 2 stages back after
+// consolidation; lookup-assisted correct answers drop 1 stage instead of resetting.
 export function reviewSchedule(card,word={},events=[]) {
  return scheduleFromOrderedEvents(card,word,reviewEvents(events));
 }
 function scheduleFromOrderedEvents(card,word={},events=[]) {
  const firstReviewDate=card.firstReviewDate||null;
  let due=firstReviewDate||word.review?.suggestedDate||null,interval=1,last=null,lastDay=null,lastStageChangeDay=null,stage=-1,completed=false;
+ let recoveryStage=null,snoozedUntil=null,lastBoostDay=null,keepFinalDay=null;
  let proficiency=0,proficiencyDate=null,difficultyDay=null,needsPractice=false;
  const key=senseKey(card);
- const attempts=events.filter(e=>!isPlan(e)&&e.wordId===card.wordId&&(e.senseId?e.senseId===key:e.type==='self-reported-forgot'||(e.cardId===card.id&&((e.revision||1)===(card.revision||1)||card.scheduleRevisions?.includes(e.revision||1)))));
+ const attempts=events.filter(e=>!isPlan(e)&&!isEnrollment(e)&&e.wordId===card.wordId&&(e.senseId?e.senseId===key:e.type==='self-reported-forgot'||(e.cardId===card.id&&((e.revision||1)===(card.revision||1)||card.scheduleRevisions?.includes(e.revision||1)))));
  for(const e of attempts){
-  const day=dayKey(new Date(e.at)),failed=isForgotten(e)||(isQuiz(e)&&(!e.correct||e.lookupUsed));
+  const day=dayKey(new Date(e.at));
+  if(isSnooze(e)){
+   if(!completed){
+    const days=Number.isInteger(e.days)&&e.days>=1&&e.days<=30?e.days:7;
+    due=addDays(day,days);
+    snoozedUntil=due;
+   }
+   continue;
+  }
+  if(isBoost(e)){
+   if(!completed&&stage>=0&&lastBoostDay!==day&&!needsHelp({last})){
+    lastBoostDay=day;
+    lastStageChangeDay=day;
+    recoveryStage=null;
+    snoozedUntil=null;
+    stage=Math.min(REVIEW_INTERVALS.length,stage+1);
+    completed=stage===REVIEW_INTERVALS.length;
+    interval=REVIEW_INTERVALS[Math.min(stage,REVIEW_INTERVALS.length-1)];
+    due=completed?null:addDays(day,interval);
+   }
+   continue;
+  }
+  if(isKeepFinal(e)){
+   keepFinalDay=day;
+   if(completed&&lastStageChangeDay===day){
+    completed=false;
+    stage=REVIEW_INTERVALS.length-1;
+    interval=REVIEW_INTERVALS[stage];
+    due=addDays(day,interval);
+    snoozedUntil=null;
+   }
+   continue;
+  }
+  const lookupAssisted=isQuiz(e)&&e.correct&&!!e.lookupUsed;
+  const hardFail=isForgotten(e)||(isQuiz(e)&&!e.correct);
+  const failed=hardFail||lookupAssisted;
   if(failed){
    if(difficultyDay!==day)proficiency=Math.max(0,proficiency-1);
    difficultyDay=day;
@@ -129,12 +188,38 @@ function scheduleFromOrderedEvents(card,word={},events=[]) {
    }
   }
   if(e.readingMode==='general')continue;
+  snoozedUntil=null;
   const readingSuccess=isReading(e)&&e.outcome==='understood'&&day>=EARLY_READING_SUCCESS_SINCE;
   const canAdvance=readingSuccess?day!==lastStageChangeDay:day!==lastDay&&(!due||day>=due||(!last&&firstReviewDate!==null));
-  if(failed){interval=1;stage=-1;completed=false;due=addDays(day,1);lastStageChangeDay=day;}
+  if(failed){
+   const v2=day>=V2_SCHEDULE_SINCE;
+   if(v2&&lookupAssisted){
+    const baseStage=recoveryStage!==null?recoveryStage:stage;
+    recoveryStage=baseStage>=1?Math.max(0,baseStage-1):null;
+   }else if(v2&&hardFail){
+    if(recoveryStage!==null){
+     recoveryStage=recoveryStage>=1?recoveryStage-1:null;
+    }else if(stage>=2){
+     recoveryStage=Math.max(0,stage-2);
+    }else{
+     recoveryStage=null;
+    }
+   }else{
+    recoveryStage=null;
+   }
+   interval=1;stage=-1;completed=false;due=addDays(day,1);lastStageChangeDay=day;
+  }
   else if(!completed&&canAdvance){
    lastStageChangeDay=day;
-   stage++;
+   if(recoveryStage!==null){
+    stage=recoveryStage;
+    recoveryStage=null;
+   }else{
+    stage++;
+   }
+   if(stage===REVIEW_INTERVALS.length&&keepFinalDay===day){
+    stage=REVIEW_INTERVALS.length-1;
+   }
    completed=stage===REVIEW_INTERVALS.length;
    interval=REVIEW_INTERVALS[Math.min(stage,REVIEW_INTERVALS.length-1)];
    due=completed?null:addDays(day,interval);
@@ -146,16 +231,17 @@ function scheduleFromOrderedEvents(card,word={},events=[]) {
   // Other incidental early successes only record evidence.
   lastDay=day;last=e;
  }
- return {due,firstReviewDate:last?null:firstReviewDate,interval,stage,successes:stage+1,proficiency,needsPractice,completed,finalRound:!completed&&stage===REVIEW_INTERVALS.length-1,last,lastStageChangeDay,reason:completed?'本用法已完成定期复习':last?(isForgotten(last)?'上次还没记住':last.lookupUsed?'上次需要帮助':isReading(last)?'阅读复习':'词义识别复习'):due?'统一复习计划':'待建复习基线'};
+ const snoozed=!!snoozedUntil&&due===snoozedUntil;
+ const reason=completed?'本用法已完成定期复习':snoozed?'已暂放，稍后再见':last?(isForgotten(last)?'上次还没记住':last.lookupUsed?'上次看过提示':isReading(last)?'阅读复习':'词义识别复习'):due?'统一复习计划':'待建复习基线';
+ return {due,firstReviewDate:last?null:firstReviewDate,interval,stage,recoveryStage,snoozed,boostedToday:lastBoostDay,successes:stage+1,proficiency,needsPractice,completed,finalRound:!completed&&stage===REVIEW_INTERVALS.length-1,last,lastStageChangeDay,reason};
 }
 export function reviewStageLabel(schedule,today=dayKey()){
  if(schedule.completed)return '本用法已完成定期复习，不再自动安排。';
- if(schedule.finalRound&&schedule.due<=today)return '最后一轮 · 本用法答对且未查词后，结束自动复习。';
+ if(schedule.finalRound&&(!schedule.due||schedule.due<=today))return '最后一轮 · 本用法答对且未看提示后，结束自动复习。';
  return '';
 }
 export const DAILY_REVIEW_LIMIT=100;
-// Release only the matching sense after genuine new evidence; merely viewing,
-// assigning reading or crossing a date never marks this batch completed.
+// Legacy Nov 12 fixed batch helper (retired from active scheduling since V2_SCHEDULE_SINCE).
 const fixedEntries=new Map(FIXED_REVIEW_BATCH.entries.map(e=>[e.senseId,e]));
 export function fixedReviewSchedule(row,today,batch=FIXED_REVIEW_BATCH){
  if(today<batch.createdDay||row.completed)return row;
@@ -169,8 +255,6 @@ export function fixedReviewSchedule(row,today,batch=FIXED_REVIEW_BATCH){
 function reviewPool(cards,{words=[],events=[],masteredOps=[],today=dayKey(),forGeneralReading=false,activeHolds=null}={}){
  const byId=new Map(words.map(w=>[w.id,w])),paused=pausedReviewSense(masteredOps,events),done=completedSenses(events,today,cards);
  const held=activeHolds||readingAssignments(events,today);
- // Deduplicate and order history once, then inspect only this word's events.
- // The same sense/revision rules are used by the single-card schedule above.
  const byWord=new Map();for(const event of reviewEvents(events)){if(!byWord.has(event.wordId))byWord.set(event.wordId,[]);byWord.get(event.wordId).push(event);}
  const studied=studiedWordIds(words,events),enrolled=new Set(events.filter(isEnrollment).map(e=>e.wordId));
  const items=cards.filter(c=>(!byId.get(c.wordId)?.referenceOnly||studied.has(c.wordId)||enrolled.has(c.wordId))&&!paused(c)&&(forGeneralReading||!done.has(senseKey(c))&&!held.get(senseKey(c))?.hold)).map(card=>({card,...scheduleFromOrderedEvents(card,byId.get(card.wordId),byWord.get(card.wordId))})).filter(row=>forGeneralReading||!row.completed);
@@ -190,26 +274,24 @@ function dueReviewQueue(pool,today){
  const dated=unique.filter(r=>r.due),baseline=unique.filter(r=>!r.due),rank=r=>randomSeed(today+':'+senseKey(r.card))();baseline.sort((a,b)=>rank(a)-rank(b)||a.card.id.localeCompare(b.card.id));
  const queue=[];let i=0,j=0;while(i<dated.length||j<baseline.length){for(let k=0;k<3&&i<dated.length;k++)queue.push(dated[i++]);if(j<baseline.length)queue.push(baseline[j++]);}return queue;
 }
-// Admission only: original evidence-derived due dates and grades are untouched.
+// Legacy Nov 12 adjacent-day balancer (retired from active scheduling since V2_SCHEDULE_SINCE).
 export function balanceReviewDays(dueRows,nextRows,today,minimumToday=0){
  const count=dueRows.length,nextCount=nextRows.length;
  let target=Math.min(count,DAILY_REVIEW_LIMIT),mode='unchanged';
- if(today>='2026-11-12'&&count<=DAILY_REVIEW_LIMIT){
+ if(today>='2026-11-12'&&today<V2_SCHEDULE_SINCE&&count<=DAILY_REVIEW_LIMIT){
   if(count<20){target=Math.min(20,count+nextCount);mode='fill';}
   else if(count<30&&nextCount>=count){target=Math.min(60,Math.floor((count+nextCount)/2));mode='average-low';}
   else if(count>60&&nextCount<count){target=Math.floor((count+nextCount)/2);mode='average-high';}
  }
- // Tomorrow's failures/help reports remain protected until their due date.
  target=Math.max(target,Math.min(DAILY_REVIEW_LIMIT,minimumToday));
- const early=nextRows.filter(successful).slice(0,Math.max(0,target-count)).map(r=>({...r,advanced:true,reason:r.reason+' · 从明天提前'}));
+ const early=today<V2_SCHEDULE_SINCE?nextRows.filter(successful).slice(0,Math.max(0,target-count)).map(r=>({...r,advanced:true,reason:r.reason+' · 从明天提前'})):[];
  const items=[...dueRows.slice(0,target),...early];
- return {items,enabled:today>='2026-11-12',mode,todayCount:count,nextCount,target,
+ return {items,enabled:today>='2026-11-12'&&today<V2_SCHEDULE_SINCE,mode,todayCount:count,nextCount,target,
   advancedCount:early.length,deferredCount:Math.max(0,count-items.length),plannedCount:items.length};
 }
 export function dailyReviewPlan(cards,{words=[],events=[],masteredOps=[],today=dayKey(),includeFuture=false}={}){
  const options={words,masteredOps,today},done=completedSenses(events,today,cards);
- // Reconstruct the day's admission order from evidence before Shanghai midnight.
- // Completed/assigned slots never pull replacement tasks in from the waiting pool.
+ const v2=today>=V2_SCHEDULE_SINCE;
  const before=events.filter(e=>dayKey(new Date(e.at))<today);
  const holds=readingAssignments(events,today);
  const openingHolds=readingAssignments(before,today);
@@ -220,33 +302,30 @@ export function dailyReviewPlan(cards,{words=[],events=[],masteredOps=[],today=d
  const enabled=today>=ADAPTIVE_REVIEW.since;
  const backlog=opening.filter(r=>!r.due||r.due<=today).length;
  const factor=!enabled?1:backlog>ADAPTIVE_REVIEW.highBacklog?2:backlog>ADAPTIVE_REVIEW.moderateBacklog?1.5:1;
- // A bounded offset from the evidence-derived date, never today + N: overdue
- // items cannot be postponed indefinitely. Difficulty and unknown baselines stay.
  const adjust=row=>{
-  if(factor===1||!row.due)return row;
+  if(factor===1||!row.due||row.snoozed)return row;
   const revised=today>='2026-11-09';
-  const wrong=revised&&row.last&&isQuiz(row.last)&&row.last.correct===false&&!row.last.lookupUsed;
-  if(!wrong&&!successful(row))return row;
-  const target=wrong?(factor===2?6:3):revised&&row.stage===0?(factor===2?8:5):Math.min(ADAPTIVE_REVIEW.maxInterval,Math.ceil(row.interval*factor));
+  const consolidation=v2
+   ? (row.last&&(isForgotten(row.last)||(isQuiz(row.last)&&(!row.last.correct||row.last.lookupUsed))))
+   : (revised&&row.last&&isQuiz(row.last)&&row.last.correct===false&&!row.last.lookupUsed);
+  if(!consolidation&&!successful(row))return row;
+  const target=consolidation?(factor===2?6:3):revised&&row.stage===0?(factor===2?8:5):Math.min(ADAPTIVE_REVIEW.maxInterval,Math.ceil(row.interval*factor));
   const extra=Math.max(0,target-row.interval);
   return extra?{...row,baseDue:row.due,due:addDays(row.due,extra),loadAdjusted:true,reason:row.reason+' · 积压期间放宽间隔'}:row;
  };
- // Apply the user's initial redistribution after automatic interval calculation,
- // then use the ordinary balancing rules for all rows without exceptions.
- const openingPool=opening.map(adjust).map(row=>fixedReviewSchedule(row,today));
- const cleanup=cleanupBatchSenses(cards,{words,events,masteredOps,today});
+ const applyFixed=row=>v2?row:fixedReviewSchedule(row,today);
+ const openingPool=opening.map(adjust).map(applyFixed);
+ const cleanup=v2?new Set():cleanupBatchSenses(cards,{words,events,masteredOps,today});
  const originalDue=dueReviewQueue(openingPool,today);
- // The announced batches get their first slot on the assigned day. Missed
- // slots rejoin the ordinary overdue pool, and feedback resumes normal review.
  const firstReviews=originalDue.filter(row=>row.firstReviewDate===today);
  const regularDue=originalDue.filter(row=>row.firstReviewDate!==today);
- const cleanupRows=orderReviewsByEase(regularDue.filter(r=>cleanup.has(senseKey(r.card))),words);
+ const cleanupRows=cleanup.size?orderReviewsByEase(regularDue.filter(r=>cleanup.has(senseKey(r.card))),words):[];
  const openingDue=[...firstReviews,...cleanupRows,...regularDue.filter(r=>!cleanup.has(senseKey(r.card)))];
  const tomorrow=addDays(today,1);
  const balanced=balanceReviewDays(openingDue,openingPool.filter(r=>r.due===tomorrow),today,firstReviews.length);
  const cohort=balanced.items;
  const remainingLimit=Math.max(0,DAILY_REVIEW_LIMIT-done.size);
- const pool=reviewPool(cards,{...options,events,activeHolds:holds}).map(adjust).map(row=>fixedReviewSchedule(row,today));
+ const pool=reviewPool(cards,{...options,events,activeHolds:holds}).map(adjust).map(applyFixed);
  const candidates=dueReviewQueue(pool,today);
  const current=new Map(pool.map(r=>[senseKey(r.card),r]));
  const items=cohort.flatMap(r=>{
@@ -262,7 +341,7 @@ export function dailyReviewPlan(cards,{words=[],events=[],masteredOps=[],today=d
  const active=new Set(items.map(r=>senseKey(r.card))),overflow=candidates.filter(r=>!active.has(senseKey(r.card)));
  const future=includeFuture?pool.filter(r=>r.due>today&&!active.has(senseKey(r.card))).sort((a,b)=>a.due.localeCompare(b.due)):[];
  return {limit:DAILY_REVIEW_LIMIT,completedCount:done.size,remainingLimit,items,overflow,future,readingHolds:[...holds.values()].filter(p=>p.hold),
-  fixedBatch:{id:FIXED_REVIEW_BATCH.id,protected:false,remaining:pool.filter(r=>r.fixedDate).length,dates:[...new Set(FIXED_REVIEW_BATCH.entries.map(e=>e.date))].map(date=>({date,remaining:pool.filter(r=>r.fixedDate===date).length})),todayCount:items.filter(r=>r.fixedDate).length},
+  fixedBatch:{id:FIXED_REVIEW_BATCH.id,protected:false,remaining:v2?0:pool.filter(r=>r.fixedDate).length,dates:v2?[]:[...new Set(FIXED_REVIEW_BATCH.entries.map(e=>e.date))].map(date=>({date,remaining:pool.filter(r=>r.fixedDate===date).length})),todayCount:v2?0:items.filter(r=>r.fixedDate).length},
   balance:{...balanced,items:undefined},
   cleanup:{remainingAtDayStart:cleanup.size,startedAt:REVIEW_CLEANUP.startedAt},
   adaptive:{enabled,factor,backlog,postponedCount:opening.filter(r=>r.due&&r.due<=today&&adjust(r).due>today).length,advancedCount:balanced.advancedCount,fillTarget:balanced.mode==='fill'?20:0,advanceDays:balanced.advancedCount?1:0,maxInterval:ADAPTIVE_REVIEW.maxInterval}};
@@ -278,25 +357,20 @@ export function scheduledReadingCandidates(cards,options={}){
   plan.future.sort((a,b)=>a.due.localeCompare(b.due)||compareReadingPriority(a,b));
  return {source,items};
 }
-// Snapshot membership is reconstructed from immutable evidence at a fixed instant.
-// No new meanings or later arrivals join; a real attempt (even wrong/assisted)
-// ends that sense's one-time priority. Midnight reconstruction prevents refills.
 export function cleanupBatchSenses(cards,{words=[],events=[],masteredOps=[],today=dayKey(),batch=REVIEW_CLEANUP}={}){
  const startDay=dayKey(new Date(batch.startedAt));
  if(today<startDay)return new Set();
  const enrolled=new Set(batch.senseIds),initial=reviewPool(cards,{words,events:events.filter(e=>e.at<batch.startedAt),masteredOps:masteredOps.filter(o=>!o.changedAt||o.changedAt<batch.startedAt),today:startDay});
  const aliases=new Map(cards.map(c=>[c.id,senseKey(c)]));
- const processed=new Set(events.filter(e=>e.at>=batch.startedAt&&dayKey(new Date(e.at))<today&&!isPlan(e)&&!isEnrollment(e)&&e.type!=='self-reported-forgot').map(e=>e.senseId||aliases.get(e.cardId)||e.cardId));
+ const processed=new Set(events.filter(e=>e.at>=batch.startedAt&&dayKey(new Date(e.at))<today&&!isPlan(e)&&!isEnrollment(e)&&!isReviewAction(e)&&e.type!=='self-reported-forgot').map(e=>e.senseId||aliases.get(e.cardId)||e.cardId));
  const learned=masteredIds({masteredOps});
  return new Set(initial.filter(r=>enrolled.has(senseKey(r.card))&&(!r.due||r.due<=startDay)&&!processed.has(senseKey(r.card))&&!learned.has(r.card.wordId)).map(r=>senseKey(r.card)));
 }
-// A practical ease estimate, not a tested CEFR level or a mastery judgement.
 const basicCleanupWords=new Set(normalize("bonjour|bonsoir|salut|merci|oui|non|au revoir|pardon|s'il vous plaît|un|deux|trois|quatre|cinq|six|sept|huit|neuf|dix|onze|douze|treize|quatorze|quinze|seize|vingt|trente|zéro|lundi|mardi|mercredi|jeudi|vendredi|samedi|dimanche|janvier|février|mars|avril|mai|juin|juillet|août|septembre|octobre|novembre|décembre|père|mère|frère|sœur|famille|ami|amie|enfant|fils|fille|homme|femme|maison|chambre|table|chaise|livre|stylo|école|université|étudiant|professeur|français|anglais|chinois|chat|chien|eau|pain|lait|café|thé|riz|pomme|orange|banane|repas|matin|midi|soir|nuit|jour|semaine|mois|année|an|heure|minute|aujourd'hui|demain|hier|maintenant|ici|là|avec|sans|dans|sur|sous|et|mais|ou|je|tu|il|elle|nous|vous|ils|elles|moi|toi|mon|ma|mes|ton|ta|tes|son|sa|ses|grand|petit|bon|mauvais|beau|joli|chaud|froid|rouge|bleu|blanc|noir|vert|jaune|être|avoir|aller|venir|manger|boire|dormir|habiter|aimer|parler|écouter|regarder|lire|écrire|travailler|étudier|marcher|jouer|acheter|voiture|vélo|bus|train|rue|ville|pays|photo|cinéma|musique|football|sport|vacances|heureux|content|triste|fatigué").split('|'));
 export function orderReviewsByEase(rows,words=[]){
  const byWord=new Map(words.map(w=>[w.id,w]));
  const lexicalTier=row=>{
   const w=byWord.get(row.card.wordId)||{},head=normalize(w.word||'').replace(/^(?:un \/ une|le \/ la|un|une|les|le|la) /,'');
-  // Additional senses get their own evidence; they don't inherit a basic headword's ease.
   if(/-(?:meaning-)?0[2-9]$/.test(row.card.id)&&!successful(row))return 2;
   if(basicCleanupWords.has(head))return 0;
   if((w.sources||[]).some(source=>/^Leçon [1-5]$/.test(source)))return 1;
@@ -318,8 +392,7 @@ export function makeRound(cards, {mode='daily', topic='all', favorites=[], event
   else if(mode==='favorites') pool=pool.filter(c=>favorites.includes(c.wordId));
   if(mode==='free'&&!ids){
     const plan=dailyReviewPlan(cards,{words,events,masteredOps,today:seed,includeFuture:true});
-    // Future rows use the same adjusted dates as the daily queue.
-    const rows=[...plan.items,...plan.overflow.filter(r=>r.due),...plan.future];
+    const rows=[...plan.items,...plan.overflow,...plan.future];
     pool=rows.map(r=>r.card).filter(c=>topic==='all'||c.group===topic);
   }
   else if(!ids){const paused=pausedReviewSense(masteredOps,events),studied=studiedWordIds(words,events),enrolled=new Set(events.filter(isEnrollment).map(e=>e.wordId)),pending=new Set(words.filter(w=>w.referenceOnly&&!studied.has(w.id)&&!enrolled.has(w.id)).map(w=>w.id));pool=pool.filter(c=>!paused(c)&&!pending.has(c.wordId));}
@@ -335,6 +408,7 @@ export function validateBackup(value, cards, words, history=[]) {
   if(!value||value.version!==1||!Array.isArray(value.events)||!Array.isArray(value.favorites))throw Error('这不是词间的有效备份文件。');
   if(value.events.length>50000||value.favorites.length>words.length)throw Error('备份记录过多，无法导入。');
   const cardMap=new Map([...history,...cards].map(c=>[c.id+':'+(c.revision||1),c])),wordIds=new Set(words.map(w=>w.id));
+  const senseIndex=new Set(cards.map(c=>c.wordId+'\0'+senseKey(c)));
   const events=value.events.map(event=>{
     if(isEnrollment(event)){
       const validWord=wordIds.has(event.wordId)||validGlossaryIdentity(event);
@@ -345,11 +419,20 @@ export function validateBackup(value, cards, words, history=[]) {
         ['cardId','choice','correct','senseId','reviewAhead'].some(key=>event[key]!==undefined))throw Error('无效的加入学习记录。');
       return {id:event.id,sessionId:event.sessionId,wordId:event.wordId,lemma:event.lemma,at:new Date(event.at).toISOString(),type:event.type,context:event.context,meaning:event.meaning};
     }
+    if(isReviewAction(event)){
+      if(!senseIndex.has(event.wordId+'\0'+event.senseId)||typeof event.id!=='string'||!event.id||event.id.length>120||typeof event.sessionId!=='string'||!event.sessionId||event.sessionId.length>120||typeof event.at!=='string'||event.at.length>40||!Number.isFinite(Date.parse(event.at))||['cardId','choice','correct','reviewAhead'].some(k=>event[k]!==undefined))throw Error('无效的复习操作记录。');
+      const base={id:event.id,sessionId:event.sessionId,wordId:event.wordId,senseId:event.senseId,at:new Date(event.at).toISOString(),type:event.type};
+      if(isSnooze(event)){
+        const days=event.days===undefined?7:event.days;
+        if(!Number.isInteger(days)||days<1||days>30)throw Error('无效的暂放天数。');
+        return {...base,days};
+      }
+      return base;
+    }
     if(event.reviewAhead!==undefined&&(event.reviewAhead!==true||isPlan(event)||event.type==='self-reported-forgot'))throw Error('无效提前复习标记');
     const ahead=event.reviewAhead?{reviewAhead:true}:{};
     if(isReading(event)||isPlan(event)){
-      const card=cards.find(c=>c.wordId===event.wordId&&senseKey(c)===event.senseId);
-      if(!card||typeof event.id!=='string'||!event.id||event.id.length>120||typeof event.sessionId!=='string'||!event.sessionId||event.sessionId.length>120||typeof event.at!=='string'||event.at.length>40||!Number.isFinite(Date.parse(event.at))||!/^(?:r[0-9]{2,4}|b[0-9]{2,4}-c[0-9]{2,4})$/.test(event.articleId)||typeof event.context!=='string'||event.context.length>2500||typeof event.meaning!=='string'||event.meaning.length>1000||event.correct!==undefined||event.choice!==undefined||event.cardId!==undefined)throw Error('无效的阅读复习记录。');
+      if(!senseIndex.has(event.wordId+'\0'+event.senseId)||typeof event.id!=='string'||!event.id||event.id.length>120||typeof event.sessionId!=='string'||!event.sessionId||event.sessionId.length>120||typeof event.at!=='string'||event.at.length>40||!Number.isFinite(Date.parse(event.at))||!/^(?:r[0-9]{2,4}|b[0-9]{2,4}-c[0-9]{2,4})$/.test(event.articleId)||typeof event.context!=='string'||event.context.length>2500||typeof event.meaning!=='string'||event.meaning.length>1000||event.correct!==undefined||event.choice!==undefined||event.cardId!==undefined)throw Error('无效的阅读复习记录。');
       const base={id:event.id,sessionId:event.sessionId,wordId:event.wordId,senseId:event.senseId,articleId:event.articleId,at:new Date(event.at).toISOString(),type:event.type,context:event.context,meaning:event.meaning};
       if(isPlan(event)){
         if(!['assign','release'].includes(event.action)||(event.hold!==undefined&&(event.hold!==true||!isShortReading(event.articleId)||event.action!=='assign'))||event.readingMode!==undefined)throw Error('无效的阅读安排。');
@@ -363,7 +446,7 @@ export function validateBackup(value, cards, words, history=[]) {
       const glossary=isGlossaryWordId(event.wordId);
       if(!(glossary?validGlossaryIdentity(event):wordIds.has(event.wordId))||typeof event.id!=='string'||!event.id||event.id.length>120||typeof event.sessionId!=='string'||!event.sessionId||event.sessionId.length>120||typeof event.at!=='string'||event.at.length>40||!Number.isFinite(Date.parse(event.at))||typeof event.context!=='string'||event.context.length>2500||typeof event.meaning!=='string'||event.meaning.length>1000||event.correct!==undefined||event.choice!==undefined||event.cardId!==undefined)throw Error('无效的没记住报告。');
       if(event.readingMode!==undefined&&event.readingMode!=='general')throw Error('无效阅读范围');
-      if(event.senseId!==undefined&&!cards.some(c=>c.wordId===event.wordId&&senseKey(c)===event.senseId))throw Error('未知遗忘义项。');
+      if(event.senseId!==undefined&&!senseIndex.has(event.wordId+'\0'+event.senseId))throw Error('未知遗忘义项。');
       return {id:event.id,sessionId:event.sessionId,wordId:event.wordId,at:new Date(event.at).toISOString(),type:'self-reported-forgot',context:event.context,meaning:event.meaning,...(glossary?{lemma:event.lemma}:{}),...(event.senseId?{senseId:event.senseId}:{}),...(event.readingMode?{readingMode:event.readingMode}:{})};
     }
     const card=cardMap.get(event?.cardId+':'+(event?.revision||1));
@@ -380,7 +463,7 @@ export function mergeBackup(state, incoming) {
   const events=new Map(state.events.map(e=>[e.id,e]));
   for(const event of incoming.events){
     const previous=events.get(event.id);
-    if(previous&&['sessionId','cardId','wordId','at','choice','correct','type','context','meaning','senseId','articleId','outcome','action','lemma','hold','readingMode'].some(k=>previous[k]!==event[k])||(previous&&((previous.revision||1)!==(event.revision||1)||!!previous.lookupUsed!==!!event.lookupUsed)))throw Error('备份中有编号相同但内容不同的记录，未导入。');
+    if(previous&&['sessionId','cardId','wordId','at','choice','correct','type','context','meaning','senseId','articleId','outcome','action','lemma','hold','readingMode','days'].some(k=>previous[k]!==event[k])||(previous&&((previous.revision||1)!==(event.revision||1)||!!previous.lookupUsed!==!!event.lookupUsed)))throw Error('备份中有编号相同但内容不同的记录，未导入。');
     // Old browser copies may lack the optional early-review flag.
     const reviewAhead=previous?.reviewAhead===true||event.reviewAhead===true;
     events.set(event.id,reviewAhead&&!event.reviewAhead?{...event,reviewAhead:true}:event);

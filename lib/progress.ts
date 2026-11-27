@@ -122,26 +122,37 @@ export async function sharedReviewQueue(user:string,cursor=0,mode="daily"){
  }
  const plan=dailyReviewPlan(data.cards,options);
  const rows=plan.items.map(r=>({wordId:r.card.wordId,senseId:senseKey(r.card),meaning:r.card.answer,due:r.due,baseDue:r.baseDue||r.due,advanced:!!r.advanced,loadAdjusted:!!r.loadAdjusted,fixedDate:r.fixedDate||null,fixedBatchId:r.fixedBatchId||null,interval:r.interval,successes:r.successes,proficiency:r.proficiency,needsPractice:r.needsPractice,stage:r.stage,finalRound:r.finalRound,completed:r.completed,reason:r.reason,assignedArticle:assigned.get(senseKey(r.card))?.articleId||null}));
- return {scheduleVersion:SCHEDULE_VERSION,...preferences,items:rows.slice(cursor,cursor+200),cursor:Math.min(cursor+200,rows.length),hasMore:cursor+200<rows.length,total:rows.length,dailyLimit:plan.limit,adaptive:plan.adaptive,balance:plan.balance,fixedBatch:plan.fixedBatch,cleanup:plan.cleanup,completedToday:plan.completedCount,waitingCount:plan.overflow.length,readingHolds:plan.readingHolds.map(p=>({wordId:p.wordId,senseId:p.senseId,articleId:p.articleId,meaning:p.meaning})),rule:'11月12日剩余积压初始均分到11月19日至24日，此批照常参与补足和均衡，没有保护或额外优先；有真实新反馈则恢复该义项正常排期。成功后的等待间隔为3→7→14→14→30→30→60→60天，每个义项每天最多升一格。短文选中的义项暂停出题，确认读懂从实际完成日按新档起算。一般阅读只记录真实表现和熟练度。选择题按到期成功升档。最后一轮成功结束本义项自动复习。阅读与选择题共用每日最多100义项，完成占额、不补位；按相邻两日负担补足或均分：不足20从明天补到20；20至29且明天不少于今天时均分，今天最多60项；61至100且明天少于今天时均分；超过100仍取100。奇数今天少一项。提前只取已有成功证据的义项，完成不补位。waitingCount仅为排队项。基础待处理池超过200/500项：首次成功5/8天，其余成功间隔1.5/2倍、最长120天；选择题答错3/6天，自报遗忘与需帮助次日。日期从实际证据计算。仅11月5日原有存货临时简单优先，处理一次退出；随心练依次处理今日未完成、到期候补、按日期从近到远的未来复习。完成定期复习的义项不自动加入每日或随心练，仍可手动选词练习；再次失败或遗忘恢复巩固。本人加入学习的词立即进入普通复习候选，加入操作本身不记成绩。安排和生成不计学习。'};
+ return {scheduleVersion:SCHEDULE_VERSION,...preferences,items:rows.slice(cursor,cursor+200),cursor:Math.min(cursor+200,rows.length),hasMore:cursor+200<rows.length,total:rows.length,dailyLimit:plan.limit,adaptive:plan.adaptive,balance:plan.balance,fixedBatch:plan.fixedBatch,cleanup:plan.cleanup,completedToday:plan.completedCount,waitingCount:plan.overflow.length,readingHolds:plan.readingHolds.map(p=>({wordId:p.wordId,senseId:p.senseId,articleId:p.articleId,meaning:p.meaning})),rule:'6档柔和间隔：3→7→14→30→60→60天，每个义项每天最多升一格。高档位（stage>=2）答错或自报没记住软着陆退2档、先经1/3/6天巩固（正常次日，积压>200为3天，>500为6天），巩固成功后恢复目标档位；查提示后答对仅降1档。支持先放7天（review-snooze）、超熟跳一档（review-boost）与末轮再留一轮（review-keep-final）。阅读与选择题共用每日最多100义项；复习文章命中今日/积压义项确认读懂后同步抵扣并推进排期，轻松阅读只记足迹。'};
 }
 export async function saveReadingReviews(user:string,events:any[]){
  if(!Array.isArray(events)||!events.length||events.length>250||events.some(e=>e.type!=='reading-review'))throw Error('仅接受实际完成阅读的逐义项证据。');
  const current=await reviewState(user),known=new Map(current.events.map(e=>[e.id,e]));
  const atCache=new Map();
+ const dueCache=new Map<string,Set<string>>();
  const classified=events.map(e=>{
   const old=known.get(e.id);
   if(old)return e.readingMode===undefined&&old.readingMode?{...e,readingMode:old.readingMode}:e;
   const stamp=new Date(e.at);
   if(!Number.isFinite(stamp.getTime()))throw Error('无效阅读完成时间。');
   const at=stamp.toISOString();
+  const day=dayKey(stamp);
   if(!atCache.has(at)){
    const earlier=current.events.filter(p=>new Date(p.at).getTime()<=stamp.getTime());
-   atCache.set(at,readingAssignments(earlier,dayKey(stamp)));
+   atCache.set(at,readingAssignments(earlier,day));
+  }
+  if(!dueCache.has(day)){
+   const p=dailyReviewPlan(data.cards,{words:data.words,events:current.events,...current.preferences,today:day});
+   dueCache.set(day,new Set([...p.items,...p.overflow].map(r=>senseKey(r.card))));
   }
   const reservation=atCache.get(at).get(e.senseId);
-  const scheduled=isShortReading(e.articleId)&&(reservation?.articleId===e.articleId&&reservation?.wordId===e.wordId||
-   current.events.some(p=>p.type==='reading-review'&&p.readingMode==='scheduled'&&p.sessionId===e.sessionId&&p.articleId===e.articleId&&p.senseId===e.senseId&&p.wordId===e.wordId));
-  if(e.readingMode==='scheduled'&&!scheduled)throw Error('只有已加入本篇短文阅读的义项可以更新排期。');
+  const article=baseData.articles.find(a=>a.id===e.articleId);
+  const reviewEligible=!!article&&isShortReading(e.articleId)&&article.kind!=='趣味拓展'&&(article as any).category!=='casual';
+  const scheduled=reviewEligible&&(
+   (reservation?.articleId===e.articleId&&reservation?.wordId===e.wordId)||
+   dueCache.get(day)!.has(e.senseId)||
+   current.events.some(p=>p.type==='reading-review'&&p.readingMode==='scheduled'&&p.sessionId===e.sessionId&&p.articleId===e.articleId&&p.senseId===e.senseId&&p.wordId===e.wordId)
+  );
+  if(e.readingMode==='scheduled'&&!scheduled)throw Error('只有已加入本篇短文阅读或命中今日待复习的义项可以更新排期。');
   return {...e,readingMode:e.readingMode??(scheduled?'scheduled':'general')};
  });
  return save(user,{events:classified});

@@ -27,6 +27,35 @@ def completed(eid):
  cells=overview.get(eid,[])
  return bool(cells and ('全文已完成' in cells[3] or '已完成阅读' in cells[3]))
 answer_source=json.loads((root/'scripts/reading-answers.json').read_text())
+CATEGORY_LABELS={'review':'纯复习','standard':'正常阅读','study':'学习文章','casual':'轻松阅读'}
+def parse_article_meta(raw,num):
+ cat_m=re.search(r'<!--\s*category:\s*(review|standard|study|casual)\s*-->',raw)
+ fmt_m=re.search(r'<!--\s*format:\s*(micro-scenes|standard)\s*-->',raw)
+ category=cat_m[1] if cat_m else ('casual' if num in ('06','07') else 'standard')
+ fmt=fmt_m[1] if fmt_m else 'standard'
+ return category, CATEGORY_LABELS[category], fmt
+
+def parse_scenes(body_raw):
+ """Parse optional ### scene headings inside ## Texte for micro-scenes articles."""
+ if not re.search(r'^###\s+',body_raw,re.M):
+  return None,[clean(x) for x in body_raw.strip().split('\n\n') if x.strip()]
+ scenes=[]; paragraphs=[]
+ chunks=re.split(r'(?=^###\s+)',body_raw.strip(),flags=re.M)
+ for chunk in chunks:
+  chunk=chunk.strip()
+  if not chunk:continue
+  m=re.match(r'^###\s+([^\n]+)\n+(.*)$',chunk,re.S)
+  if m:
+   title=clean(m[1]); rest=m[2].strip()
+   parts=[clean(x) for x in rest.split('\n\n') if x.strip()]
+   start=len(paragraphs)
+   paragraphs.extend(parts)
+   scenes.append({'title':title,'paragraphs':list(range(start,len(paragraphs)))})
+  else:
+   parts=[clean(x) for x in chunk.split('\n\n') if x.strip()]
+   paragraphs.extend(parts)
+ return (scenes or None), paragraphs
+
 articles=[]
 for file in sorted((workspace/'阅读文本').glob('*.md')):
  raw=file.read_text(); num=file.name[:2]; title=raw.splitlines()[0].lstrip('# ')
@@ -36,10 +65,14 @@ for file in sorted((workspace/'阅读文本').glob('*.md')):
   body='Salut ! Tu n’es pas venu au travail ce matin. Comment vas-tu ? Tu es malade ? Je suis inquiet. Je ne t’ai pas appelé pour ne pas te déranger. Est-ce que je peux te parler maintenant ?'
   title='Un message à un ami'
  if not body.strip():continue
+ category,category_label,fmt=parse_article_meta(raw,num)
+ scenes,paragraphs=parse_scenes(body)
+ if scenes and fmt=='standard':fmt='micro-scenes'
  questions=next((v for k,v in sections.items() if k.startswith('Questions')),'')
  translation=next((v for k,v in sections.items() if '译文' in k),'')
  notes=[clean(l[2:]) for k,v in sections.items() if any(x in k for x in (['词汇','表达','新词','复现'] if int(num)>=8 else ['词汇','表达','新词'])) for l in v.splitlines() if l.startswith('- ')]
- article={'id':'r'+num,'number':num,'title':title,'level':'A2','kind':'趣味拓展' if num in ('06','07') else '我的阅读','status':'已完成阅读' if completed(article_events.get(num)) else '已提交写作' if num=='03' else '待学习','paragraphs':[clean(x) for x in body.strip().split('\n\n') if x.strip()], 'questions':[clean(x) for x in re.findall(r'^\d\. (.+)$',questions,re.M)],'translation':[clean(x) for x in translation.strip().split('\n\n') if x.strip()], 'notes':notes}
+ article={'id':'r'+num,'number':num,'title':title,'level':'A2','kind':'趣味拓展' if num in ('06','07') else '我的阅读','category':category,'categoryLabel':category_label,'format':fmt,'status':'已完成阅读' if completed(article_events.get(num)) else '已提交写作' if num=='03' else '待学习','paragraphs':paragraphs,'questions':[clean(x) for x in re.findall(r'^\d\. (.+)$',questions,re.M)],'translation':[clean(x) for x in translation.strip().split('\n\n') if x.strip()], 'notes':notes}
+ if scenes:article['scenes']=scenes
  if article['questions']:
   reference=answer_source[article['id']]
   assert reference['paragraphs']==article['paragraphs'] and reference['questions']==article['questions'], 'Recheck answers after article edits: '+article['id']
@@ -65,7 +98,7 @@ for book in books:
         assert reference['paragraphs']==paragraphs and reference['questions']==c['questions']
         count=len(re.findall(r"[A-Za-zÀ-ÿŒœ]+",' '.join(paragraphs)))
         assert 0<count<=400
-        articles.append({'id':c['id'],'number':str(c['number']).zfill(2),'title':c['title'],'titleZh':c['titleZh'],'level':book['level'],'kind':'读书','status':'待阅读','bookId':book['id'],'chapter':c['number'],'audioStatus':'ready' if c['id'] in book.get('audioReadyChapterIds',[]) else 'pending','paragraphs':paragraphs,'translation':[' '.join(s['zh'] for s in p) for p in c['paragraphs']],'questions':c['questions'],'questionsZh':c['questionsZh'],'answers':c['answers'],'notes':c['notes'],'eventId':None,'completedDate':None,'wordCount':count})
+        articles.append({'id':c['id'],'number':str(c['number']).zfill(2),'title':c['title'],'titleZh':c['titleZh'],'level':book['level'],'kind':'读书','category':'casual','categoryLabel':'轻松阅读','format':'standard','status':'待阅读','bookId':book['id'],'chapter':c['number'],'audioStatus':'ready' if c['id'] in book.get('audioReadyChapterIds',[]) else 'pending','paragraphs':paragraphs,'translation':[' '.join(s['zh'] for s in p) for p in c['paragraphs']],'questions':c['questions'],'questionsZh':c['questionsZh'],'answers':c['answers'],'notes':c['notes'],'eventId':None,'completedDate':None,'wordCount':count})
         chapter_ids.append(c['id'])
     data['books'].append({k:v for k,v in book.items() if k!='chapters'}|{'chapterIds':chapter_ids})
 

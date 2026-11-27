@@ -97,4 +97,21 @@ class ImportTests(unittest.TestCase):
    self.assertIs(ledger['events'][0].get('reviewAhead'),True)
    with self.assertRaises(ValueError):
     module.run(root,{'version':1,'events':[{**event,'id':'ahead:bad','reviewAhead':'yes'}]},[c])
+ def test_review_action_events_import_without_counting_as_quiz(self):
+  with tempfile.TemporaryDirectory() as td:
+   root=Path(td)
+   (root/'单词库.md').write_text('### mot · V0001\n\n- 原有记录不变。\n')
+   (root/'学习记录.md').write_text('# 学习\n\n| 编号 | 日期 |\n|---|---|\n| H001 | 未知 |\n\n历史。\n')
+   c={'id':'V0001-01','wordId':'V0001','answer':'意思','example':'Un mot.','distractors':['错1','错2','错3']}
+   events=[
+    {'id':'snz:1','sessionId':'snz','wordId':'V0001','senseId':'V0001-01','type':'review-snooze','days':7,'at':'2026-11-27T02:00:00Z'},
+    {'id':'bst:1','sessionId':'bst','wordId':'V0001','senseId':'V0001-01','type':'review-boost','at':'2026-11-27T02:01:00Z'},
+    {'id':'kf:1','sessionId':'kf','wordId':'V0001','senseId':'V0001-01','type':'review-keep-final','at':'2026-11-27T02:02:00Z'},
+   ]
+   self.assertEqual(module.run(root,{'version':1,'events':events},[c])['added'],3)
+   self.assertEqual(module.run(root,{'version':1,'events':events},[c])['added'],0)
+   learning=(root/'学习记录.md').read_text()
+   self.assertIn('0 次真实作答',learning)
+   self.assertIn('复习节奏调节记录',learning)
+   self.assertIn('暂放延后 7 天',learning)
 if __name__=='__main__':unittest.main()

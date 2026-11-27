@@ -17,11 +17,12 @@ export function senseReviewHistory(card, events, versions=[]) {
 }
 
 const statuses={success:'成功',failed:'失败',assisted:'需帮助'};
-export function renderSenseHistory({card,records}) {
+export function renderSenseHistory({card,records,hideMeaning=false}) {
  const items=[...records].reverse().map(({date,attempt,status,source})=>{
   const label=Number(date.slice(5,7))+'月'+Number(date.slice(8,10))+'日';
   return '<li><time datetime="'+date+'" title="'+date+'">'+label+'</time><span>第 '+attempt+' 次</span><strong class="sense-result sense-result--'+status+'">'+statuses[status]+'</strong><span class="sense-history-source">'+source+'</span></li>';
  }).join('');
- return '<section class="sense-history" aria-label="本义项的复习记录"><h3>本义项的复习记录</h3><p class="sense-history-meaning">'+esc(card.answer)+'</p>'+
+ const meaningHtml=hideMeaning?'<p class="sense-history-spoiler-guard">作答前已隐藏中文释义，查看不计提示</p>':'<p class="sense-history-meaning">'+esc(card.answer)+'</p>';
+ return '<section class="sense-history" aria-label="本义项的复习记录"><h3>本义项的复习记录</h3>'+meaningHtml+
   (items?'<ul>'+items+'</ul>':'<p class="sense-history-empty">这个义项还没有复习记录。</p>')+'</section>';
 }
