@@ -9,8 +9,8 @@ import {buildCompleteWordNotes} from '../scripts/complete-word-notes.mjs';
 import {resolveStudyRoot} from '../scripts/study-paths.mjs';
 const data=JSON.parse(fs.readFileSync(new URL('../public/data.json',import.meta.url)));
 const reader=JSON.parse(fs.readFileSync(new URL('../public/reader-data.json',import.meta.url)));
-const vocabPath=path.join(resolveStudyRoot(),'单词库.md');
-const vocabulary=fs.existsSync(vocabPath)?fs.readFileSync(vocabPath,'utf8'):null;
+let vocabPath=null;try{vocabPath=path.join(resolveStudyRoot(),'单词库.md');}catch{}
+const vocabulary=vocabPath&&fs.existsSync(vocabPath)?fs.readFileSync(vocabPath,'utf8'):null;
 
 test('every personal word has an authored construction and a translated fixed example',()=>{
  const ids=vocabulary?[...vocabulary.matchAll(/^### .+ · (V\d+)/gm)].map(m=>m[1]):data.words.filter(w=>!w.referenceOnly).map(w=>w.id);
