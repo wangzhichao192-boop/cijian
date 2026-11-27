@@ -92,11 +92,16 @@ test('cats advance after a read across Shanghai days without requiring replies, 
 
 import {DRAMA_EPISODES} from '../public/relax-drama.js';
 import {SUBTEXT_CARDS,PARIS_TRIVIA,CINEMA_CHANSON} from '../public/relax-flanerie.js';
-test('mini radio drama episode has valid cast, dual endings, audition sample lines and ordered timings',()=>{
+test('mini radio drama episode has valid cast, dual endings, audio files, warmups and ordered timings',()=>{
  assert.ok(DRAMA_EPISODES.length>=1);
  const ep=DRAMA_EPISODES[0];
  assert.equal(ep.id,'ep01-voisin');
  assert.equal(ep.endings.length,2);
+ assert.ok(ep.warmups.length>=3);
+ for(const src of [ep.audio.part1Src,ep.audio.endingASrc,ep.audio.endingBSrc]){
+  assert.ok(src,'Missing drama audio path');
+  assert.ok(fs.statSync(new URL('../public/'+src,import.meta.url)).size>10000,`Drama audio too small: ${src}`);
+ }
  assert.ok(ep.part1.some(l=>l.sample),'Audition sample lines must be marked');
  for(const block of [ep.part1,...ep.endings.map(e=>e.lines)]){
   let prevEnd=0;
