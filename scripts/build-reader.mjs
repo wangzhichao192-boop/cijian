@@ -5,6 +5,17 @@ import {loadWordUsage} from './usage-source.mjs';
 import {relaxContexts} from './relax-contexts.mjs';
 import {readingContexts} from './reading-contexts.mjs';
 import {bookContexts} from './book-contexts.mjs';
+import {addLookupForms,addNominalForms} from './lookup-forms.mjs';
+import {buildKitchenContexts} from './kitchen-contexts.mjs';
+import {loadTopicTranslations} from './topic-translations.mjs';
+import {siteSentenceSources,extendSentenceTranslations} from './site-sentences.mjs';
+import {buildLibraryIndex} from './library-index.mjs';
+import {buildStudyCatalog} from './study-catalog.mjs';
+import {buildSiteWordDetails} from './site-word-details.mjs';
+import {buildWordGuides} from './word-guides.mjs';
+import {buildCompleteWordNotes} from './complete-word-notes.mjs';
+import {buildWordHelpShards} from './word-help-shards.mjs';
+import {wordHelpShard,wordHelpShardCount} from '../public/word-help-data.js';
 const curatedContexts={...relaxContexts,...readingContexts,...bookContexts};
 import {notes,cats,shop,relaxLines} from '../public/relax.js';
 import {makeContextEngine,tokens,sentences,bare,normalizeForm} from '../public/context.js';
@@ -28,10 +39,33 @@ for(const file of fs.readdirSync('scripts').filter(f=>/^usage-glossary(?:-[a-z]+
   const key=normalizeForm(form.trim());if(!glossary[key])glossary[key]={lemma,meaning,pos:pos||'用法例句辅助词典'};
  }
 }
+for(const line of fs.readFileSync('scripts/site-lookup-glosses.tsv','utf8').split('\n')){
+ if(!line||line.startsWith('#'))continue;
+ const [forms,lemma,meaning,pos]=line.split('|');
+ if(!forms||!lemma||!meaning)throw Error('Incomplete lookup gloss: '+line);
+ for(const form of forms.split(',')){
+  const key=normalizeForm(form);
+  if(!glossary[key]?.meaning||!/\p{Script=Han}/u.test(glossary[key].meaning))glossary[key]={lemma,meaning,...(pos?{pos}:{})};
+ }
+}
+// Explain incidental forms in examples without enrolling them in the lookup catalog.
+const exampleOnlyForms=new Set();
+for(const file of ['textbook-quiz-glosses.tsv','word-detail-example-glosses.tsv'])for(const line of fs.readFileSync('scripts/'+file,'utf8').trim().split('\n')){
+ const [forms,lemma,meaning]=line.split('|');
+ for(const form of forms.split(',')){
+  const key=normalizeForm(form);
+  if(glossary[key]?.meaning)continue;
+  glossary[key]={lemma,meaning};
+  exampleOnlyForms.add(key);
+ }
+}
+addLookupForms(glossary,wordLexicon,data.words);
+addNominalForms(glossary);
 const articles=JSON.parse(fs.readFileSync('scripts/reading-help.json','utf8'));
 const specific=JSON.parse(fs.readFileSync('scripts/sentence-notes.json','utf8'));
 const exampleRefs=JSON.parse(fs.readFileSync('scripts/lexicon-example-refs.json','utf8'));
 const exampleAdditions=JSON.parse(fs.readFileSync('scripts/lexicon-example-additions.json','utf8'));
+const commonSenses=JSON.parse(fs.readFileSync('scripts/common-senses.json','utf8'));
 const corpus=new Set(),translations={};
 function add(text,zh=''){if(!text)return;corpus.add(text);if(zh)translations[text]=zh;for(const s of sentences(text))corpus.add(s.text);}
 for(const a of data.articles){const paragraphs=articles[a.id];if(!paragraphs||paragraphs.length!==a.paragraphs.length)throw Error('Missing reading help '+a.id);
@@ -44,6 +78,16 @@ for(const k of Object.values(wordLexicon))for(const e of k.examples||[])add(e.fr
 for(const examples of Object.values(exampleAdditions))for(const e of examples)add(e.fr,e.zh);
 for(const n of notes)add(n[1],n[2]);for(const c of cats)add(c[0],c[1]);for(const s of shop){add(s.fr,s.story);add(s.name,s.zh);}
 for(const line of relaxLines())add(line.fr,line.zh);
+const topicHelp=loadTopicTranslations();
+// Existing topic translations feed sentence help without inventing token annotations or study evidence.
+for(const [fr,zh] of Object.entries(topicHelp.translations))if(!translations[fr])translations[fr]=zh;
+for(const a of data.articles)for(const paragraph of a.paragraphs){
+ for(const sentence of sentences(paragraph)){
+  if(sentence.text===paragraph||!curatedContexts[sentence.text])continue;
+  const overrides=curatedContexts[paragraph]??={};
+  for(const [offset,entry] of Object.entries(curatedContexts[sentence.text]))overrides[sentence.start+Number(offset)]??=entry;
+ }
+}
 const engine=makeContextEngine(data,glossary,lexicon,curatedContexts),contexts={},missing=new Set();
 for(const text of corpus){contexts[text]=tokens(text).map(t=>{const r=engine.resolve(text,t.text,t.start);if(!r.known)missing.add(t.text);return{...r,start:t.start,end:t.end};});}
 const recordings=JSON.parse(fs.readFileSync('public/audio-index.json','utf8')).recordings;
@@ -64,8 +108,71 @@ for(const [lemma,k] of Object.entries(lexicon)){
 const extraTranslations=JSON.parse(fs.readFileSync('scripts/extra-translations.json','utf8'));
 for(const [fr,zh] of Object.entries(extraTranslations)){if(!corpus.has(fr))throw Error('Stale supplemental sentence translation: '+fr);translations[fr]=zh;}
 for(const w of data.words)if(!wordLexicon[w.id].examples?.length)wordLexicon[w.id].examples=lexicon[bare(w.word)]?.examples||[];
-const result={version:2,curated:curatedContexts,reviewed:'2026-10-28',lexicon,wordLexicon,glossary,articles,translations,notes:specific,contexts,sourceHash:crypto.createHash('sha256').update(JSON.stringify([...corpus])).digest('hex'),coverage:{detailedEntries:Object.keys(lexicon).length,personalEntries:data.words.filter(w=>!w.referenceOnly).length,referenceEntries:data.words.filter(w=>w.referenceOnly).length,contextTexts:corpus.size,occurrences:Object.values(contexts).reduce((n,a)=>n+a.length,0),unresolvedForms:missing.size}};
+const kitchenContexts=buildKitchenContexts(topicHelp.topicReadings,data,glossary,lexicon,curatedContexts);
+Object.assign(contexts,kitchenContexts);
+const sources=siteSentenceSources(data,wordLexicon,lexicon);
+const checked=JSON.parse(fs.readFileSync('scripts/site-sentence-translations.json','utf8'));
+const {units,gaps}=extendSentenceTranslations(translations,sources,checked);
+if(gaps.size)throw Error('Missing sentence translations: '+JSON.stringify([...gaps.keys()]));
+for(const fr of units)if(!contexts[fr]){
+ contexts[fr]=tokens(fr).map(t=>({...engine.resolve(fr,t.text,t.start),start:t.start,end:t.end}));
+ for(const r of contexts[fr])if(!r.known)missing.add(r.token);
+}
+const {details,topicDetails,addedExamples}=buildSiteWordDetails({engine,glossary,lexicon,contexts,translations,sources,exampleOnlyForms});
+const result={version:2,curated:curatedContexts,reviewed:'2026-10-28',lexicon,wordLexicon,glossary,articles,translations,notes:specific,contexts,details,topicDetails,topicReadings:topicHelp.topicReadings,sourceHash:crypto.createHash('sha256').update(JSON.stringify([...corpus])).digest('hex'),coverage:{...topicHelp.coverage,detailedEntries:Object.keys(lexicon).length,personalEntries:data.words.filter(w=>!w.referenceOnly).length,referenceEntries:data.words.filter(w=>w.referenceOnly).length,contextTexts:corpus.size,occurrences:Object.values(contexts).reduce((n,a)=>n+a.length,0),unresolvedForms:missing.size,siteSentenceUnits:units.size,checkedTranslations:Object.keys(checked).length,encounterDetails:Object.keys(details).length,addedExamples}};
+result.commonSenses=commonSenses;
+result.dictionarySenses=JSON.parse(fs.readFileSync('scripts/dictionary-senses.json','utf8'));
+// Dictionary examples have their own target sense and do not create study entries.
+const exampleGlosses=JSON.parse(fs.readFileSync('scripts/sense-example-glosses.json','utf8'));
+for(const [lemma,word] of Object.entries(commonSenses)){
+ for(const sense of word.senses){
+  translations[sense.fr]=sense.zh;
+  const matches=tokens(sense.fr).filter(t=>[lemma,lemma+'s'].includes(bare(t.text)));
+  if(!matches.length)throw Error('Missing '+lemma+' in '+sense.fr);
+  for(const token of matches){
+   (curatedContexts[sense.fr]??={})[token.start]={lemma,pos:'名词',meaning:sense.meaning,reason:sense.pattern};
+  }
+  for(const token of tokens(sense.fr)){
+   const extra=exampleGlosses[token.text];
+   if(extra)curatedContexts[sense.fr][token.start]=extra;
+  }
+  contexts[sense.fr]=tokens(sense.fr).map(t=>({...engine.resolve(sense.fr,t.text,t.start),start:t.start,end:t.end}));
+ }
+}
+const index=buildLibraryIndex(data.words,result,engine);
+const study=buildWordGuides(index,result,engine);
+result.guideReferences=study.references;
+result.wordGuides=study.guides;
+const complete=buildCompleteWordNotes(index,result,study.guides);
+result.wordNotes=complete.notes;
+Object.assign(result.coverage,study.coverage,complete.coverage);
+const studyPath='public/study-data.json';
+const studyCatalog=buildStudyCatalog(index,result,data.articles,fs.existsSync(studyPath)?JSON.parse(fs.readFileSync(studyPath)):{});
+if(studyCatalog.gaps.length)throw Error('Missing independent study examples: '+studyCatalog.gaps.join(', '));
+fs.writeFileSync(studyPath,JSON.stringify(studyCatalog));
+Object.assign(result.coverage,{enrollableEntries:studyCatalog.cards.length,studyGaps:studyCatalog.gaps.length});
 fs.writeFileSync('public/reader-data.json',JSON.stringify(result));
+const {contexts:fullContexts,...helpData}=result;
+fs.writeFileSync('public/reader-help.json',JSON.stringify(helpData));
+fs.mkdirSync('public/word-help',{recursive:true});
+buildWordHelpShards(data,result).forEach((shard,index)=>{
+ fs.writeFileSync(`public/word-help/${index}.json`,JSON.stringify(shard));
+});
+const sentenceShards=Array.from({length:wordHelpShardCount},()=>({}));
+for(const [fr,records] of Object.entries(contexts)){
+ const components={};
+ for(const {phrase} of records){
+  if(!phrase)continue;
+  const key=`${phrase.start}:${phrase.end}`;
+  if(components[key])continue;
+  const words=tokens(phrase.text);
+  if(words.length>1)components[key]=words.slice(0,5).map(token=>engine.resolve(fr,token.text,phrase.start+token.start,{components:true}));
+ }
+ sentenceShards[wordHelpShard(fr)][fr]={records,zh:translations[fr],notes:specific[fr],...(Object.keys(components).length?{components}:{})};
+}
+fs.mkdirSync('public/sentence-help',{recursive:true});
+sentenceShards.forEach((shard,index)=>fs.writeFileSync(`public/sentence-help/${index}.json`,JSON.stringify(shard)));
+fs.writeFileSync('public/library-index.json',JSON.stringify(index));
 fs.mkdirSync('work',{recursive:true});fs.writeFileSync('work/lookup-unresolved.txt',[...missing].sort().join('\n'));
 const exampleTexts=new Set([...Object.values(lexicon),...Object.values(wordLexicon)].flatMap(k=>k.examples.map(e=>e.fr)));
 const missingAudio=[...exampleTexts].filter(t=>!recordings[t]);fs.writeFileSync('work/reader-audio-missing.json',JSON.stringify(missingAudio));

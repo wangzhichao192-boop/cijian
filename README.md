@@ -101,11 +101,11 @@ public/audio-index.json 将完整原文映射到保存的 MP3；短词按音频�
 
 ## Shared due queue (2026-10-24)
 
-Reading and choices share one schedule per learned sense (senseId defaults to the stable question ID). The first successful review schedules 3 days; thereafter two separate on-time successes advance through 3,7,14,30,60 days. Forgetting, wrong answers and help reset to tomorrow. Early/same-day successes preserve the interval. Evidence types stay separate; reading and plans never enter quiz accuracy.
+Reading and choices share one schedule per learned sense (senseId defaults to the stable question ID). The base intervals are 3, 7, 14, 14, 30, 30, 60 and 60 days. Starting on 2026-11-19 in Shanghai, confirmed reading comprehension advances a stage even before the due date and starts the next interval on the actual reading date. Choices advance on a qualifying due success. A sense advances at most once per day. Forgetting and help schedule next-day practice. Reading evidence and plans are excluded from quiz accuracy.
 
 The daily shared queue admits at most 100 distinct learned senses across reading and choices; overflow waits for later days. Today’s distinct completed quiz/reading senses consume that budget, including wrong/helped attempts without treating them as successful evidence. Existing activity counts; if already at or above 100, no further required work is added. Finished slots are not continually refilled. There is no separate 60-choice limit.
 
-The daily view recommends existing articles whose actual contextual meaning matches only senses in that current queue. Picking one creates reversible reading-plan assignments (up to eight targets) inside the same budget; the remaining senses stay in choices. Assignment alone is not completion. Cancel returns them to choices; unfinished assignments expire at the Shanghai day boundary and become candidates under the next day’s cap. The reader's explicit completion button creates reading-review records, respects forgetting during the reading and satisfies only the matched senses. GPT maintenance still audits every existing body unit and merges into the original session without extra rounds. Voluntary free practice first covers unfinished current-queue senses, then due overflow, then the existing unpracticed/least-recently-practiced order.
+The daily view recommends existing articles whose actual contextual meaning matches only senses in that current queue. Picking one creates reversible reading-plan assignments (up to eight targets) inside the same budget; the remaining senses stay in choices. Assignment alone is not completion. Cancel returns them to choices; unfinished assignments expire at the Shanghai day boundary and become candidates under the next day’s cap. The reader's explicit completion button creates reading-review records, respects forgetting during the reading and satisfies only the matched senses. GPT maintenance still audits every existing body unit and merges into the original session without extra rounds. Voluntary free practice first covers unfinished current-queue senses, then due overflow, then future reviews ordered by their scheduled dates. Future questions answered early are recorded as advanced reviews; a correct early answer restarts the current interval on the actual answer date.
 
 MCP: get_review_queue returns current unified due senses and preferences; record_reading_plan assigns/releases; record_reading_review saves actual completed reading evidence after local event maintenance. get_pending_reviews/acknowledge_reviews retain the event-first receipt contract. API, backup and importer validate immutable new event types without synthetic choices.
 
@@ -143,3 +143,31 @@ Workspace instructions are in ../../法语阅读学习工作流指导.md and ../
 - 放宽日期从固定实际证据派生，不用“今天＋间隔”滚动后推。排期进阶以基础到期日判断；积压调节只改变建议入队日期，不额外增加成功次数。原事件、成绩、时间、题号和历史计数保留，按新序列重放计算未来排期。
 - 当前实现SCHEDULE_VERSION=8；stage=-1表示困难／无成功基线，0–7表示八个等待阶段，8表示已完成；finalRound表示正在等待最后一轮，到期题显示提示；completed区分结束排期与无日期基线。successes为当前未失败连续段的合格成功数（stage+1）。云端队列与浏览器共用core.js；兼容返回advanced=false、advancedCount/fillTarget/advanceDays=0。
 - 本次为规则和网站功能更新，不导入／回执作答、不改词库或学习记录、不生成配音。研究文档中的7→14→30→60建议已被本次用户指定序列取代；本补充覆盖以前“两次到期成功才升档”、最高60天和提前凑数的规定。
+
+
+## Reading topics · body atlas (2026-11-12)
+
+The Reading → 专题 section mounts the read-only `public/topics.js` atlas. Curated content lives in `public/topics/body-parts.json` (23 parts and 44 French family words), with CNRTL/Etymonline references and separate etymology/mnemonic fields. It does not call review, preference, learning, or paid audio APIs. Viewing a word is not learning evidence. The front/face/back diagrams and word list support keyboard selection; mobile selection scrolls to the card with a return-to-map button. Extend the topic content without allocating personal vocabulary IDs or changing review dates.
+
+Run `node --test tests/topics.test.mjs` after content or navigation changes. Include nested topic JSON when regenerating font subsets with `scripts/build-fonts.py`; font URLs carry content hashes to refresh cached glyph sets. Local study text is saved outside the repository under 阅读文本/专题.
+
+
+## 2026-11-12 相邻两天均衡（排期第9版）
+
+上海日初证据冻结每日队列，总负担含积压和待建基线，完成占额、不补位。依次匹配互斥分支：少于20从明天补至20（候选不足则尽量补）；20–29且明天不少于今天则两日均分，今天最多60项；61–100且明天少于今天则两日均分；超过100仍按原规则取100；30–60不调。均分取今天向下取整、余数留明天，最多从下一天取，提前只取已有成功证据且未失败／需帮助的已学义项。
+
+保留基础到期日、原证据、八段阶段和原题号；均衡改变每日入选数量，不把候补全算今日未做。未入选项留候补供后续日及自愿随心练处理。提前完成使用可选`reviewAhead:true`保存到原真实事件；提前成功不升档，以实际完成日加原基础间隔安排下次，避免明天重复；提前失败／求助次日。历史无标记的提前成功仍按旧规则只留证据。浏览器、云端和阅读共用core.js。
+
+
+## 2026-11-12 剩余积压固定安排（排期第10版）
+
+本次真实队列剩余233个义项，仅这批固定为11月19–23日各39项、11月24日38项。名单和原证据锚点在public/review-fixed.js；不新增学习事件或改旧成绩，不把未到期的其他词加进本批。固定项优先于普通候选保留当日位置，不被相邻两日均衡、补20或积压倍率重新挪动；总负担仍最多100、完成不补位。未做保持原固定日期逾期，不重新均分。
+
+各义项出现新的真实作答／阅读完成／遗忘反馈后退出本次固定安排，后续按真实结果恢复原排期；查词、听音频、reading-plan不退出，不牵连同词其他义项。已学会偏好照常排除。基础到期和阶段保留，积压倍率的基础池仍从原证据日期计算，避免仅移动积压让其他已后移项反弹到今天。浏览器与云端同用core.js，fixedBatch返回固定各日的未完成数。
+
+
+## 2026-11-12 用户纠正：积压不设保护（排期第11版）
+
+保留233项本次初始分配：11月19–23日各39、24日38。取消助手额外添加的均衡保护、固定项优先预留名额和随心练排除；本批照常参与少于20补足、20–29均分今日最多60、61–100按条件均分，以及原随心练顺序。日期列表是初始安排，不保证今后每日数量永远不变。
+
+public/review-fixed.js及fixedDate/fixedBatch是兼容沿用的字段名称，只标本批初始重排来源；fixedBatch.protected=false明确表示无均衡保护。手动分配日期仍保留，原学习证据和基础阶段不改；有真实新反馈后按实际表现排下一轮。此补充覆盖上一段关于固定项不参与均衡、优先预留和随心练排除的说明。

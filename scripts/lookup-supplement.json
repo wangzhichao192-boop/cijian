@@ -1056,5 +1056,195 @@
     "lemma": "vase",
     "meaning": "花瓶",
     "pos": "例句辅助词典"
+  },
+  "associez": {
+    "lemma": "associer",
+    "meaning": "请匹配、配对（命令式）",
+    "pos": "阅读题辅助知识"
+  },
+  "b": {
+    "lemma": "B",
+    "meaning": "选项B",
+    "pos": "阅读题辅助知识"
+  },
+  "corrigez": {
+    "lemma": "corriger",
+    "meaning": "请改正（命令式）",
+    "pos": "阅读题辅助知识"
+  },
+  "faux": {
+    "lemma": "faux",
+    "meaning": "错误的；不符合原文",
+    "pos": "阅读题辅助知识"
+  },
+  "justifiez": {
+    "lemma": "justifier",
+    "meaning": "请说明依据（命令式）",
+    "pos": "阅读题辅助知识"
+  },
+  "l’auteur": {
+    "lemma": "auteur",
+    "meaning": "作者、发信人",
+    "pos": "阅读题辅助知识"
+  },
+  "quelles": {
+    "lemma": "quel",
+    "meaning": "哪些（阴性复数）",
+    "pos": "阅读题辅助知识"
+  },
+  "remettez": {
+    "lemma": "remettre",
+    "meaning": "请重新放置；remettre dans l’ordre 按顺序排列",
+    "pos": "阅读题辅助知识"
+  },
+  "résumez": {
+    "lemma": "résumer",
+    "meaning": "请概括（命令式）",
+    "pos": "阅读题辅助知识"
+  },
+  "absent": {
+    "lemma": "absent",
+    "meaning": "缺席的",
+    "pos": "阅读题辅助知识"
+  },
+  "action": {
+    "lemma": "action",
+    "meaning": "行动、行为",
+    "pos": "阅读题辅助知识"
+  },
+  "affiche-t-elle": {
+    "lemma": "afficher",
+    "meaning": "她张贴吗（疑问倒装）",
+    "pos": "阅读题辅助知识"
+  },
+  "affirme": {
+    "lemma": "affirmer",
+    "meaning": "断言、确认说",
+    "pos": "阅读题辅助知识"
+  },
+  "attentif": {
+    "lemma": "attentif",
+    "meaning": "专心的、注意的",
+    "pos": "阅读题辅助知识"
+  },
+  "but": {
+    "lemma": "but",
+    "meaning": "目的",
+    "pos": "阅读题辅助知识"
+  },
+  "colorées": {
+    "lemma": "coloré",
+    "meaning": "色彩丰富的（阴性复数）",
+    "pos": "阅读题辅助知识"
+  },
+  "coûte-t-il": {
+    "lemma": "coûter",
+    "meaning": "它花费多少／为什么花费……（疑问倒装）",
+    "pos": "阅读题辅助知识"
+  },
+  "devait": {
+    "lemma": "devoir",
+    "meaning": "原本应当、预计（未完成过去时）",
+    "pos": "阅读题辅助知识"
+  },
+  "disponibilité": {
+    "lemma": "disponibilité",
+    "meaning": "有空、方便的状态",
+    "pos": "阅读题辅助知识"
+  },
+  "découvertes": {
+    "lemma": "découverte",
+    "meaning": "发现（复数名词）",
+    "pos": "阅读题辅助知识"
+  },
+  "essai": {
+    "lemma": "essai",
+    "meaning": "尝试",
+    "pos": "阅读题辅助知识"
+  },
+  "exprimer": {
+    "lemma": "exprimer",
+    "meaning": "表达",
+    "pos": "阅读题辅助知识"
+  },
+  "habitudes": {
+    "lemma": "habitude",
+    "meaning": "习惯（复数）",
+    "pos": "阅读题辅助知识"
+  },
+  "nouvelles": {
+    "lemma": "nouvelle",
+    "meaning": "消息、近况（des nouvelles）",
+    "pos": "阅读题辅助知识"
+  },
+  "peuvent-ils": {
+    "lemma": "pouvoir",
+    "meaning": "他们能否／可以在哪里……（疑问倒装）",
+    "pos": "阅读题辅助知识"
+  },
+  "photographe": {
+    "lemma": "photographe",
+    "meaning": "摄影者、摄影师",
+    "pos": "阅读题辅助知识"
+  },
+  "pose-t-il": {
+    "lemma": "poser",
+    "meaning": "他提出吗；poser une question 提问",
+    "pos": "阅读题辅助知识"
+  },
+  "préférences": {
+    "lemma": "préférence",
+    "meaning": "偏好、喜好（复数）",
+    "pos": "阅读题辅助知识"
+  },
+  "présentée": {
+    "lemma": "présenter",
+    "meaning": "被介绍的、被呈现的（阴性过去分词）",
+    "pos": "阅读题辅助知识"
+  },
+  "regarde-t-elle": {
+    "lemma": "regarder",
+    "meaning": "她看吗／为什么看……（疑问倒装）",
+    "pos": "阅读题辅助知识"
+  },
+  "repartir": {
+    "lemma": "repartir",
+    "meaning": "离开、返回",
+    "pos": "阅读题辅助知识"
+  },
+  "résume": {
+    "lemma": "résumer",
+    "meaning": "概括、总结",
+    "pos": "阅读题辅助知识"
+  },
+  "saluer": {
+    "lemma": "saluer",
+    "meaning": "问候、打招呼",
+    "pos": "阅读题辅助知识"
+  },
+  "sentiment": {
+    "lemma": "sentiment",
+    "meaning": "感受、情绪",
+    "pos": "阅读题辅助知识"
+  },
+  "s’inquiète": {
+    "lemma": "s’inquiéter",
+    "meaning": "担心",
+    "pos": "阅读题辅助知识"
+  },
+  "veut-elle": {
+    "lemma": "vouloir",
+    "meaning": "她想要吗／为什么想……（疑问倒装）",
+    "pos": "阅读题辅助知识"
+  },
+  "vérifient": {
+    "lemma": "vérifier",
+    "meaning": "他们检查",
+    "pos": "阅读题辅助知识"
+  },
+  "étapes": {
+    "lemma": "étape",
+    "meaning": "步骤、阶段（复数）",
+    "pos": "阅读题辅助知识"
   }
 }

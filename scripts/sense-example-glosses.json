@@ -1,0 +1,122 @@
+{
+  "Molière": {
+    "lemma": "Molière",
+    "meaning": "莫里哀，法国剧作家",
+    "pos": "专名"
+  },
+  "actrice": {
+    "lemma": "actrice",
+    "meaning": "女演员",
+    "pos": "阴性名词"
+  },
+  "appuyé": {
+    "lemma": "appuyer",
+    "meaning": "靠着、倚着",
+    "pos": "过去分词"
+  },
+  "cassé": {
+    "lemma": "casser",
+    "meaning": "断了、坏了",
+    "pos": "过去分词"
+  },
+  "ceinture": {
+    "lemma": "ceinture",
+    "meaning": "腰带",
+    "pos": "阴性名词"
+  },
+  "centimètres": {
+    "lemma": "centimètre",
+    "meaning": "厘米",
+    "pos": "阳性名词复数"
+  },
+  "citrons": {
+    "lemma": "citron",
+    "meaning": "柠檬",
+    "pos": "阳性名词复数"
+  },
+  "convient": {
+    "lemma": "convenir",
+    "meaning": "合适、适合",
+    "pos": "动词"
+  },
+  "dragon": {
+    "lemma": "dragon",
+    "meaning": "龙",
+    "pos": "阳性名词"
+  },
+  "enquête": {
+    "lemma": "enquêter",
+    "meaning": "调查",
+    "pos": "动词"
+  },
+  "grossit": {
+    "lemma": "grossir",
+    "meaning": "放大",
+    "pos": "动词"
+  },
+  "hall": {
+    "lemma": "hall",
+    "meaning": "门厅",
+    "pos": "阳性名词"
+  },
+  "heurtent": {
+    "lemma": "heurter",
+    "meaning": "碰到、撞上",
+    "pos": "动词"
+  },
+  "hirondelles": {
+    "lemma": "hirondelle",
+    "meaning": "燕子",
+    "pos": "阴性名词复数"
+  },
+  "observons": {
+    "lemma": "observer",
+    "meaning": "我们观察",
+    "pos": "动词"
+  },
+  "points": {
+    "lemma": "point",
+    "meaning": "点、标记",
+    "pos": "阳性名词复数"
+  },
+  "pommiers": {
+    "lemma": "pommier",
+    "meaning": "苹果树",
+    "pos": "阳性名词复数"
+  },
+  "postale": {
+    "lemma": "postal",
+    "meaning": "邮政的",
+    "pos": "阴性形容词"
+  },
+  "rapide": {
+    "lemma": "rapide",
+    "meaning": "快的",
+    "pos": "形容词"
+  },
+  "représentent": {
+    "lemma": "représenter",
+    "meaning": "代表、表示",
+    "pos": "动词"
+  },
+  "sentier": {
+    "lemma": "sentier",
+    "meaning": "小径",
+    "pos": "阳性名词"
+  },
+  "serre": {
+    "lemma": "serrer",
+    "meaning": "勒紧",
+    "pos": "动词"
+  },
+  "trouveras": {
+    "lemma": "trouver",
+    "meaning": "你将找到",
+    "pos": "动词"
+  },
+  "vivait": {
+    "lemma": "vivre",
+    "meaning": "过去住在",
+    "pos": "动词"
+  }
+}

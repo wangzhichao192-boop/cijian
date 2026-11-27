@@ -1,0 +1,1899 @@
+{
+  "r01": {
+    "revision": 2,
+    "paragraphs": [
+      "Samedi matin, Lucas s’est réveillé plus tard que d’habitude. Il n’avait aucun programme précis, mais il ne voulait pas rester toute la journée dans son appartement. Après avoir pris son petit déjeuner, il a décidé de faire une promenade dans son quartier.",
+      "Il faisait doux et les rues étaient déjà pleines de monde. En passant devant une boulangerie, Lucas a senti l’odeur du pain chaud. Il est entré pour acheter une baguette et deux croissants. Comme il n’était pas pressé, il a discuté quelques minutes avec la boulangère. Elle lui a conseillé d’aller au marché qui se trouvait près de la gare.",
+      "Lucas ne connaissait pas encore ce marché. Il a donc suivi son conseil. Sur place, il a découvert des fruits de saison, des légumes frais et plusieurs produits locaux. Un commerçant lui a proposé de goûter un morceau de fromage. Au début, Lucas hésitait, car l’odeur était assez forte. Finalement, il l’a goûté et l’a trouvé délicieux.",
+      "À midi, il avait déjà beaucoup marché. Il s’est assis à la terrasse d’un petit restaurant et a choisi la formule du jour. Le repas était simple mais très agréable. À la table voisine, deux touristes cherchaient leur chemin sur une carte. Lucas leur a expliqué comment aller au musée situé au centre-ville.",
+      "En rentrant chez lui, il s’est rendu compte qu’une journée sans programme pouvait être pleine de surprises. Il n’avait rien organisé, mais il avait découvert un nouveau marché, goûté un fromage inconnu et aidé deux personnes. Depuis ce jour-là, il essaie de laisser parfois un peu de place à l’imprévu."
+    ],
+    "items": [
+      {
+        "id": "r01-v2-m1",
+        "group": "mixed",
+        "type": "choice",
+        "fr": "Quel titre résume le mieux cette journée ?",
+        "zh": "哪个标题最能概括这一天？",
+        "options": [
+          "Une journée pleine de découvertes",
+          "Un voyage organisé au musée",
+          "Une matinée de travail difficile"
+        ],
+        "answer": {
+          "fr": "A. Une journée pleine de découvertes",
+          "zh": "A。一天中有多次新发现；没有安排博物馆旅行，也没有工作。",
+          "evidence": "En rentrant chez lui, il s’est rendu compte qu’une journée sans programme pouvait être pleine de surprises."
+        }
+      },
+      {
+        "id": "r01-v2-m2",
+        "group": "mixed",
+        "type": "true-false",
+        "fr": "Vrai ou faux ? Lucas aide les touristes à trouver la gare. Corrigez si nécessaire.",
+        "zh": "判断正误，必要时改正：Lucas 帮游客找火车站。",
+        "options": [],
+        "answer": {
+          "fr": "Faux. Il leur explique comment aller au musée.",
+          "zh": "错。他指的是去博物馆的路；火车站是市场附近的地点。",
+          "evidence": "Lucas leur a expliqué comment aller au musée situé au centre-ville."
+        }
+      },
+      {
+        "id": "r01-v2-m3",
+        "group": "mixed",
+        "type": "order",
+        "fr": "Remettez ces étapes dans l’ordre : A. déjeuner au restaurant ; B. entrer à la boulangerie ; C. visiter le marché.",
+        "zh": "将三件事按先后排序：A 在餐厅吃午饭；B 进面包店；C 逛市场。",
+        "options": [],
+        "answer": {
+          "fr": "B → C → A.",
+          "zh": "先买面包，听从面包师建议逛市场，最后中午在餐厅吃饭。",
+          "evidence": "À midi, il avait déjà beaucoup marché."
+        }
+      },
+      {
+        "id": "r01-v2-e1",
+        "group": "expression",
+        "type": "recall",
+        "fr": "Pourquoi est-ce que Lucas a décidé de sortir de chez lui ?",
+        "zh": "Lucas 为什么决定出门？",
+        "options": [],
+        "answer": {
+          "fr": "Il ne voulait pas rester toute la journée dans son appartement.",
+          "zh": "他不想整天待在公寓里。 接受意思正确的自然改写。",
+          "evidence": "Samedi matin, Lucas s’est réveillé plus tard que d’habitude. Il n’avait aucun programme précis, mais il ne voulait pas rester toute la journée dans son appartement. Après avoir pris son petit déjeuner, il a décidé de faire une promenade dans son quartier."
+        }
+      },
+      {
+        "id": "r01-v2-e2",
+        "group": "expression",
+        "type": "recall",
+        "fr": "Pourquoi est-ce que Lucas hésitait à goûter le fromage ?",
+        "zh": "Lucas 为什么犹豫要不要尝奶酪？",
+        "options": [],
+        "answer": {
+          "fr": "Parce que l’odeur du fromage était assez forte.",
+          "zh": "因为奶酪的气味比较浓。 接受意思正确的自然改写。",
+          "evidence": "Lucas ne connaissait pas encore ce marché. Il a donc suivi son conseil. Sur place, il a découvert des fruits de saison, des légumes frais et plusieurs produits locaux. Un commerçant lui a proposé de goûter un morceau de fromage. Au début, Lucas hésitait, car l’odeur était assez forte. Finalement, il l’a goûté et l’a trouvé délicieux."
+        }
+      },
+      {
+        "id": "r01-v2-e3",
+        "group": "expression",
+        "type": "retell",
+        "fr": "Raconte sa journée en trois ou quatre phrases.",
+        "zh": "用3–4句法语复述这一天。",
+        "options": [],
+        "answer": {
+          "fr": "Lucas sort se promener et achète du pain. Il découvre un marché et goûte un fromage. Il déjeune au restaurant et aide deux touristes. Il comprend qu’une journée sans programme peut être agréable.",
+          "zh": "Lucas出门散步买面包，发现市场、品尝奶酪，吃饭并帮助游客，体会到随性的一天也很愉快。 接受意思正确的自然改写。",
+          "evidence": "Samedi matin, Lucas s’est réveillé plus tard que d’habitude. Il n’avait aucun programme précis, mais il ne voulait pas rester toute la journée dans son appartement. Après avoir pris son petit déjeuner, il a décidé de faire une promenade dans son quartier.\n\nIl faisait doux et les rues étaient déjà pleines de monde. En passant devant une boulangerie, Lucas a senti l’odeur du pain chaud. Il est entré pour acheter une baguette et deux croissants. Comme il n’était pas pressé, il a discuté quelques minutes avec la boulangère. Elle lui a conseillé d’aller au marché qui se trouvait près de la gare.\n\nLucas ne connaissait pas encore ce marché. Il a donc suivi son conseil. Sur place, il a découvert des fruits de saison, des légumes frais et plusieurs produits locaux. Un commerçant lui a proposé de goûter un morceau de fromage. Au début, Lucas hésitait, car l’odeur était assez forte. Finalement, il l’a goûté et l’a trouvé délicieux.\n\nÀ midi, il avait déjà beaucoup marché. Il s’est assis à la terrasse d’un petit restaurant et a choisi la formule du jour. Le repas était simple mais très agréable. À la table voisine, deux touristes cherchaient leur chemin sur une carte. Lucas leur a expliqué comment aller au musée situé au centre-ville.\n\nEn rentrant chez lui, il s’est rendu compte qu’une journée sans programme pouvait être pleine de surprises. Il n’avait rien organisé, mais il avait découvert un nouveau marché, goûté un fromage inconnu et aidé deux personnes. Depuis ce jour-là, il essaie de laisser parfois un peu de place à l’imprévu."
+        }
+      }
+    ]
+  },
+  "r02": {
+    "revision": 2,
+    "paragraphs": [
+      "Vendredi soir, Emma reçoit un message de son ami Sami : « Tu es libre dimanche ? On pourrait passer la journée au bord du lac. » Elle trouve l’idée agréable, mais elle regarde d’abord la météo. Il va faire frais le matin, puis le soleil va revenir.",
+      "Ils discutent de leur départ. Sami veut partir à huit heures, mais Emma préfère prendre le train suivant. « D’habitude, je me réveille tôt, mais dimanche, j’aimerais dormir un peu plus longtemps », explique-t-elle. Ils choisissent donc un train à neuf heures. Avant d’acheter les billets, ils tiennent compte du prix : avec leur carte de réduction, le voyage coûte moins cher.",
+      "Dimanche matin, Emma prépare son sac. Elle y met une bouteille d’eau, une veste et les sandwichs qu’elle a préparés. Au moment de sortir, elle cherche ses clés. Elle les trouve enfin sous un livre, puis part sans prendre son parapluie.",
+      "À la gare, Sami l’attend devant l’entrée. Pendant le trajet, ils regardent le paysage et essaient de reconnaître les villages. Une heure plus tard, ils arrivent dans une petite ville qu’ils ne connaissent pas encore. Une dame leur conseille de suivre le chemin qui passe derrière l’église.",
+      "Au bord du lac, ils découvrent un endroit calme pour déjeuner. Ils s’assoient sous un arbre et laissent leurs sacs à côté d’eux. Mais après quelques minutes, Emma sent une goutte sur sa main. Il commence à pleuvoir ! Ils rangent vite leurs affaires et courent jusqu’à un café.",
+      "« On n’a pas eu de chance avec la météo », dit Sami en riant. Emma commande un chocolat chaud. Par la fenêtre, elle voit la pluie tomber sur le lac. Finalement, elle trouve ce moment très agréable. Ils restent au café pour discuter et attendent la fin de la pluie avant de rentrer."
+    ],
+    "items": [
+      {
+        "id": "r02-v2-m1",
+        "group": "mixed",
+        "type": "choice",
+        "fr": "Pourquoi le voyage coûte-t-il moins cher ?",
+        "zh": "车费为什么便宜一些？",
+        "options": [
+          "Ils prennent un bus.",
+          "Ils ont une carte de réduction.",
+          "Une dame paie leurs billets."
+        ],
+        "answer": {
+          "fr": "B. Ils ont une carte de réduction.",
+          "zh": "B。便宜是因为优惠卡，不是交通工具或陌生人的帮助。",
+          "evidence": "avec leur carte de réduction, le voyage coûte moins cher."
+        }
+      },
+      {
+        "id": "r02-v2-m2",
+        "group": "mixed",
+        "type": "true-false",
+        "fr": "Vrai ou faux ? Emma emporte un parapluie. Justifiez.",
+        "zh": "判断并找依据：Emma 带了雨伞。",
+        "options": [],
+        "answer": {
+          "fr": "Faux. Elle part sans prendre son parapluie.",
+          "zh": "错。她没有带伞；带的是水、外套和三明治。",
+          "evidence": "puis part sans prendre son parapluie."
+        }
+      },
+      {
+        "id": "r02-v2-m3",
+        "group": "mixed",
+        "type": "order",
+        "fr": "Remettez dans l’ordre : A. attendre la fin de la pluie ; B. prendre le train ; C. déjeuner sous un arbre.",
+        "zh": "排序：A 等雨停；B 坐火车；C 在树下吃午饭。",
+        "options": [],
+        "answer": {
+          "fr": "B → C → A.",
+          "zh": "先坐车，再在湖边吃午饭，下雨后到咖啡馆等雨停。",
+          "evidence": "Ils restent au café pour discuter et attendent la fin de la pluie avant de rentrer."
+        }
+      },
+      {
+        "id": "r02-v2-e1",
+        "group": "expression",
+        "type": "recall",
+        "fr": "Pourquoi est-ce qu’Emma préfère partir à neuf heures ?",
+        "zh": "Emma 为什么想九点出发？",
+        "options": [],
+        "answer": {
+          "fr": "Elle veut dormir un peu plus longtemps dimanche.",
+          "zh": "她周日想多睡一会儿。 接受意思正确的自然改写。",
+          "evidence": "Ils discutent de leur départ. Sami veut partir à huit heures, mais Emma préfère prendre le train suivant. « D’habitude, je me réveille tôt, mais dimanche, j’aimerais dormir un peu plus longtemps », explique-t-elle. Ils choisissent donc un train à neuf heures. Avant d’acheter les billets, ils tiennent compte du prix : avec leur carte de réduction, le voyage coûte moins cher."
+        }
+      },
+      {
+        "id": "r02-v2-e2",
+        "group": "expression",
+        "type": "recall",
+        "fr": "Comment est-ce qu’Emma et Sami trouvent le chemin pour aller au lac ?",
+        "zh": "Emma 和 Sami 怎样找到去湖边的路？",
+        "options": [],
+        "answer": {
+          "fr": "Une dame leur conseille de suivre le chemin derrière l’église.",
+          "zh": "一位女士建议他们沿着教堂后面的小路走。 接受意思正确的自然改写。",
+          "evidence": "À la gare, Sami l’attend devant l’entrée. Pendant le trajet, ils regardent le paysage et essaient de reconnaître les villages. Une heure plus tard, ils arrivent dans une petite ville qu’ils ne connaissent pas encore. Une dame leur conseille de suivre le chemin qui passe derrière l’église."
+        }
+      },
+      {
+        "id": "r02-v2-e3",
+        "group": "expression",
+        "type": "retell",
+        "fr": "Raconte leur sortie en trois ou quatre phrases.",
+        "zh": "用3–4句法语复述这次出游。",
+        "options": [],
+        "answer": {
+          "fr": "Emma et Sami prennent le train pour aller au lac. Une dame leur montre le chemin. Il commence à pleuvoir pendant leur déjeuner. Ils vont dans un café et passent un bon moment ensemble.",
+          "zh": "两人坐火车去湖边，经女士指路到达，午餐时下雨，随后在咖啡馆愉快地聊天。 接受意思正确的自然改写。",
+          "evidence": "Vendredi soir, Emma reçoit un message de son ami Sami : « Tu es libre dimanche ? On pourrait passer la journée au bord du lac. » Elle trouve l’idée agréable, mais elle regarde d’abord la météo. Il va faire frais le matin, puis le soleil va revenir.\n\nIls discutent de leur départ. Sami veut partir à huit heures, mais Emma préfère prendre le train suivant. « D’habitude, je me réveille tôt, mais dimanche, j’aimerais dormir un peu plus longtemps », explique-t-elle. Ils choisissent donc un train à neuf heures. Avant d’acheter les billets, ils tiennent compte du prix : avec leur carte de réduction, le voyage coûte moins cher.\n\nDimanche matin, Emma prépare son sac. Elle y met une bouteille d’eau, une veste et les sandwichs qu’elle a préparés. Au moment de sortir, elle cherche ses clés. Elle les trouve enfin sous un livre, puis part sans prendre son parapluie.\n\nÀ la gare, Sami l’attend devant l’entrée. Pendant le trajet, ils regardent le paysage et essaient de reconnaître les villages. Une heure plus tard, ils arrivent dans une petite ville qu’ils ne connaissent pas encore. Une dame leur conseille de suivre le chemin qui passe derrière l’église.\n\nAu bord du lac, ils découvrent un endroit calme pour déjeuner. Ils s’assoient sous un arbre et laissent leurs sacs à côté d’eux. Mais après quelques minutes, Emma sent une goutte sur sa main. Il commence à pleuvoir ! Ils rangent vite leurs affaires et courent jusqu’à un café.\n\n« On n’a pas eu de chance avec la météo », dit Sami en riant. Emma commande un chocolat chaud. Par la fenêtre, elle voit la pluie tomber sur le lac. Finalement, elle trouve ce moment très agréable. Ils restent au café pour discuter et attendent la fin de la pluie avant de rentrer."
+        }
+      }
+    ]
+  },
+  "r03": {
+    "revision": 2,
+    "paragraphs": [
+      "Salut ! Tu n’es pas venu au travail ce matin. Comment vas-tu ? Tu es malade ? Je suis inquiet. Je ne t’ai pas appelé pour ne pas te déranger. Est-ce que je peux te parler maintenant ?"
+    ],
+    "items": [
+      {
+        "id": "r03-v2-m1",
+        "group": "mixed",
+        "type": "choice",
+        "fr": "Quel est le but principal du message ?",
+        "zh": "这条短信的主要目的是什么？",
+        "options": [
+          "Demander des nouvelles d’un ami absent",
+          "Donner un rendez-vous médical",
+          "Annoncer un changement de travail"
+        ],
+        "answer": {
+          "fr": "A. Demander des nouvelles d’un ami absent",
+          "zh": "A。发信人关心缺席朋友的情况；没有预约医生或宣布换工作。",
+          "evidence": "Comment vas-tu ? Tu es malade ? Je suis inquiet."
+        }
+      },
+      {
+        "id": "r03-v2-m2",
+        "group": "mixed",
+        "type": "true-false",
+        "fr": "Vrai ou faux ? Le message affirme que l’ami est malade. Justifiez.",
+        "zh": "判断并找依据：短信确定朋友病了。",
+        "options": [],
+        "answer": {
+          "fr": "Faux. « Tu es malade ? » est une question.",
+          "zh": "错。这里是询问，并未确认生病。",
+          "evidence": "Tu es malade ?"
+        }
+      },
+      {
+        "id": "r03-v2-m3",
+        "group": "mixed",
+        "type": "matching",
+        "fr": "Associez : 1. « Salut ! » ; 2. « Je suis inquiet. » ; 3. « Est-ce que je peux te parler maintenant ? » — A. demander la disponibilité ; B. saluer ; C. exprimer un sentiment.",
+        "zh": "匹配三句话的作用：A 询问现在是否方便；B 问候；C 表达感受。",
+        "options": [],
+        "answer": {
+          "fr": "1 → B ; 2 → C ; 3 → A.",
+          "zh": "分别是打招呼、表达担心、询问现在是否方便交谈。",
+          "evidence": "Est-ce que je peux te parler maintenant ?"
+        }
+      },
+      {
+        "id": "r03-v2-e1",
+        "group": "expression",
+        "type": "recall",
+        "fr": "Pourquoi l’auteur n’a-t-il pas appelé son ami ?",
+        "zh": "发信人为什么没有打电话？",
+        "options": [],
+        "answer": {
+          "fr": "Il ne voulait pas le déranger.",
+          "zh": "要点：不想打扰朋友。 接受意思正确的自然改写。",
+          "evidence": "Je ne t’ai pas appelé pour ne pas te déranger."
+        }
+      },
+      {
+        "id": "r03-v2-e2",
+        "group": "expression",
+        "type": "recall",
+        "fr": "Quelles questions l’auteur pose-t-il sur la situation de son ami ?",
+        "zh": "发信人询问了朋友哪些情况？",
+        "options": [],
+        "answer": {
+          "fr": "Il demande comment va son ami et s’il est malade.",
+          "zh": "要点：询问近况和是否生病；不能写成已经确定生病。 接受意思正确的自然改写。",
+          "evidence": "Comment vas-tu ? Tu es malade ?"
+        }
+      },
+      {
+        "id": "r03-v2-e3",
+        "group": "expression",
+        "type": "retell",
+        "fr": "Résumez le message en deux ou trois phrases.",
+        "zh": "用2–3句法语概括这条短信。",
+        "options": [],
+        "answer": {
+          "fr": "L’auteur s’inquiète pour son ami absent au travail. Il demande de ses nouvelles et s’il peut lui parler maintenant.",
+          "zh": "示例：交代朋友缺席、发信人关心并询问现在能否交谈。 接受意思正确的自然改写。",
+          "evidence": "Tu n’es pas venu au travail ce matin."
+        }
+      }
+    ]
+  },
+  "r04": {
+    "revision": 2,
+    "paragraphs": [
+      "Lina et Karim organisent une soirée cinéma à l’université vendredi. Ils disposent d’une salle de trente places. Ils choisissent un film français et invitent les étudiants de leur classe. La séance doit commencer à dix-neuf heures. Après le film, tout le monde peut rester pour discuter.",
+      "Mardi, ils regardent le début du film dans la salle. Après une minute, le projecteur tombe en panne et l’écran reste noir. Lina appelle la bibliothèque. « Nous pouvons vous prêter un projecteur jusqu’à lundi, mais il faut venir le chercher vendredi avant dix-sept heures », explique une employée.",
+      "Lina a cours vendredi après-midi, mais Karim est disponible. Il propose d’emprunter le projecteur et de le rendre lundi matin. Lina lui demande d’arriver assez tôt vendredi pour préparer la salle.",
+      "Mercredi, quarante étudiants disent qu’ils veulent venir. La salle est trop petite pour tout le monde. Lina tient compte des places disponibles et propose deux séances, à dix-neuf heures et à vingt et une heures. Les étudiants doivent s’inscrire par message et choisir une séance.",
+      "Vendredi, Karim arrive avec le projecteur, et le film commence à l’heure. Lors de la deuxième séance, quelques places restent libres. Deux étudiants viennent sans inscription. Lina les invite à s’asseoir avec les autres. Après le film, ils restent un moment pour discuter en français."
+    ],
+    "items": [
+      {
+        "id": "r04-v2-m1",
+        "group": "mixed",
+        "type": "choice",
+        "fr": "À qui s’adresse cette soirée ?",
+        "zh": "电影晚会邀请谁？",
+        "options": [
+          "Aux employés de la bibliothèque",
+          "Aux étudiants de leur classe",
+          "À tous les touristes de la ville"
+        ],
+        "answer": {
+          "fr": "B. Aux étudiants de leur classe",
+          "zh": "B。邀请的是同班学生，图书馆是设备出借方。",
+          "evidence": "invitent les étudiants de leur classe."
+        }
+      },
+      {
+        "id": "r04-v2-m2",
+        "group": "mixed",
+        "type": "true-false",
+        "fr": "Vrai ou faux ? Les deux étudiants sans inscription doivent repartir. Justifiez.",
+        "zh": "判断并找依据：没报名的两名学生必须离开。",
+        "options": [],
+        "answer": {
+          "fr": "Faux. Lina les invite à s’asseoir, car il reste des places.",
+          "zh": "错。第二场仍有空位，Lina 让他们坐下。",
+          "evidence": "Lina les invite à s’asseoir avec les autres."
+        }
+      },
+      {
+        "id": "r04-v2-m3",
+        "group": "mixed",
+        "type": "matching",
+        "fr": "Associez chaque personne à son action : 1. Lina ; 2. Karim ; 3. une employée — A. propose de prêter le matériel ; B. appelle la bibliothèque ; C. va chercher le projecteur.",
+        "zh": "匹配人物与行动：A 提供设备出借；B 联系图书馆；C 去取放映机。",
+        "options": [],
+        "answer": {
+          "fr": "1 → B ; 2 → C ; 3 → A.",
+          "zh": "Lina 联系，职员说明借用条件，Karim 负责去取。",
+          "evidence": "Lina appelle la bibliothèque."
+        }
+      },
+      {
+        "id": "r04-v2-e1",
+        "group": "expression",
+        "type": "recall",
+        "fr": "Quel problème est-ce qu’ils ont mardi ?",
+        "zh": "周二出了什么问题？",
+        "options": [],
+        "answer": {
+          "fr": "Le projecteur tombe en panne et l’écran reste noir.",
+          "zh": "放映机坏了，屏幕一直黑着。 接受意思正确的自然改写。",
+          "evidence": "Mardi, ils regardent le début du film dans la salle. Après une minute, le projecteur tombe en panne et l’écran reste noir. Lina appelle la bibliothèque. « Nous pouvons vous prêter un projecteur jusqu’à lundi, mais il faut venir le chercher vendredi avant dix-sept heures », explique une employée."
+        }
+      },
+      {
+        "id": "r04-v2-e2",
+        "group": "expression",
+        "type": "recall",
+        "fr": "Que doit faire Karim pour préparer la soirée ?",
+        "zh": "Karim 为晚会需要做哪些准备？",
+        "options": [],
+        "answer": {
+          "fr": "Il doit emprunter un projecteur et arriver assez tôt pour préparer la salle. Il le rendra lundi matin.",
+          "zh": "他要借放映机，并早点到场布置，周一早上归还。 接受意思正确的自然改写。",
+          "evidence": "Lina a cours vendredi après-midi, mais Karim est disponible. Il propose d’emprunter le projecteur et de le rendre lundi matin. Lina lui demande d’arriver assez tôt vendredi pour préparer la salle."
+        }
+      },
+      {
+        "id": "r04-v2-e3",
+        "group": "expression",
+        "type": "retell",
+        "fr": "Raconte cette histoire en trois ou quatre phrases.",
+        "zh": "用3–4句法语复述这件事。",
+        "options": [],
+        "answer": {
+          "fr": "Lina et Karim organisent une soirée cinéma. Leur projecteur tombe en panne, alors Karim en emprunte un. Ils proposent deux séances parce que la salle est trop petite. Vendredi, le film commence à l’heure et les étudiants discutent après la séance.",
+          "zh": "两人组织电影之夜；放映机坏后借来一台；因座位少安排两场；活动按时开始，观众映后讨论。 接受意思正确的自然改写。",
+          "evidence": "Lina et Karim organisent une soirée cinéma à l’université vendredi. Ils disposent d’une salle de trente places. Ils choisissent un film français et invitent les étudiants de leur classe. La séance doit commencer à dix-neuf heures. Après le film, tout le monde peut rester pour discuter.\n\nMardi, ils regardent le début du film dans la salle. Après une minute, le projecteur tombe en panne et l’écran reste noir. Lina appelle la bibliothèque. « Nous pouvons vous prêter un projecteur jusqu’à lundi, mais il faut venir le chercher vendredi avant dix-sept heures », explique une employée.\n\nLina a cours vendredi après-midi, mais Karim est disponible. Il propose d’emprunter le projecteur et de le rendre lundi matin. Lina lui demande d’arriver assez tôt vendredi pour préparer la salle.\n\nMercredi, quarante étudiants disent qu’ils veulent venir. La salle est trop petite pour tout le monde. Lina tient compte des places disponibles et propose deux séances, à dix-neuf heures et à vingt et une heures. Les étudiants doivent s’inscrire par message et choisir une séance.\n\nVendredi, Karim arrive avec le projecteur, et le film commence à l’heure. Lors de la deuxième séance, quelques places restent libres. Deux étudiants viennent sans inscription. Lina les invite à s’asseoir avec les autres. Après le film, ils restent un moment pour discuter en français."
+        }
+      }
+    ]
+  },
+  "r05": {
+    "revision": 2,
+    "paragraphs": [
+      "Samedi matin, Nora veut faire de la place dans sa chambre. Elle a beaucoup de livres qu’elle ne lit plus, mais elle ne veut pas les jeter. Elle propose à son voisin Paul de préparer une boîte de livres pour les voisins de leur immeuble. Paul est disponible et vient l’aider.",
+      "Ils commencent par trier les livres sur la table. Ils choisissent des livres pour enfants et des livres de cuisine. Dans un autre livre, Nora trouve le nom de son amie Léa. Elle se rend compte que ce livre n’est pas à elle. Elle le garde pour le rendre à Léa lundi.",
+      "Ensuite, ils cherchent une place pour la boîte. Dans l’entrée de l’immeuble, il y a une petite table près de la porte. Ils y mettent la boîte. Nora affiche une annonce : « Ces livres sont gratuits. Vous pouvez prendre un livre ou en laisser un. »",
+      "L’après-midi, un voisin choisit un livre de cuisine. Une autre voisine laisse trois livres pour enfants. Elle demande à Nora si elle peut aussi laisser des livres en anglais. Nora lui répond : « Oui, s’ils sont propres. »",
+      "Le soir, Nora regarde la boîte avec Paul. Il reste encore plusieurs livres, mais ce ne sont plus tous les mêmes. Ils décident de laisser la boîte sur la table et de regarder chaque samedi si tout est en bon état."
+    ],
+    "items": [
+      {
+        "id": "r05-v2-m1",
+        "group": "mixed",
+        "type": "choice",
+        "fr": "Où les voisins peuvent-ils trouver la boîte ?",
+        "zh": "邻居们能在哪里找到书箱？",
+        "options": [
+          "Dans la chambre de Nora",
+          "À la bibliothèque",
+          "Dans l’entrée de l’immeuble"
+        ],
+        "answer": {
+          "fr": "C. Dans l’entrée de l’immeuble",
+          "zh": "C。书箱在楼门厅的小桌上，不在卧室或图书馆。",
+          "evidence": "Dans l’entrée de l’immeuble, il y a une petite table près de la porte."
+        }
+      },
+      {
+        "id": "r05-v2-m2",
+        "group": "mixed",
+        "type": "true-false",
+        "fr": "Vrai ou faux ? Les voisins doivent payer pour prendre un livre. Justifiez.",
+        "zh": "判断并找依据：邻居取书需要付钱。",
+        "options": [],
+        "answer": {
+          "fr": "Faux. Les livres sont gratuits.",
+          "zh": "错。告示明确说明免费。",
+          "evidence": "Ces livres sont gratuits."
+        }
+      },
+      {
+        "id": "r05-v2-m3",
+        "group": "mixed",
+        "type": "matching",
+        "fr": "Associez : 1. le voisin ; 2. la voisine ; 3. Nora et Paul — A. vérifient la boîte chaque samedi ; B. choisit un livre de cuisine ; C. laisse trois livres pour enfants.",
+        "zh": "匹配人物和行为：A 每周六检查书箱；B 选了一本菜谱；C 放入三本童书。",
+        "options": [],
+        "answer": {
+          "fr": "1 → B ; 2 → C ; 3 → A.",
+          "zh": "男邻居取菜谱，女邻居放童书；Nora 和 Paul 决定每周检查。",
+          "evidence": "Une autre voisine laisse trois livres pour enfants."
+        }
+      },
+      {
+        "id": "r05-v2-e1",
+        "group": "expression",
+        "type": "recall",
+        "fr": "Pourquoi est-ce que Nora veut donner des livres ?",
+        "zh": "Nora 为什么想送出书？",
+        "options": [],
+        "answer": {
+          "fr": "Elle veut faire de la place dans sa chambre et elle a beaucoup de livres qu’elle ne lit plus.",
+          "zh": "她想给房间腾空间，而且有很多书已经不再看了。 接受意思正确的自然改写。",
+          "evidence": "Samedi matin, Nora veut faire de la place dans sa chambre. Elle a beaucoup de livres qu’elle ne lit plus, mais elle ne veut pas les jeter. Elle propose à son voisin Paul de préparer une boîte de livres pour les voisins de leur immeuble. Paul est disponible et vient l’aider."
+        }
+      },
+      {
+        "id": "r05-v2-e2",
+        "group": "expression",
+        "type": "recall",
+        "fr": "Pourquoi est-ce que Nora garde un des livres ?",
+        "zh": "Nora 为什么留下其中一本书？",
+        "options": [],
+        "answer": {
+          "fr": "Elle trouve le nom de Léa dans ce livre. Il n’est pas à elle, alors elle le garde pour le rendre à Léa lundi.",
+          "zh": "她发现书里有Léa的名字，知道书不属于自己，于是留下准备周一归还。 接受意思正确的自然改写。",
+          "evidence": "Ils commencent par trier les livres sur la table. Ils choisissent des livres pour enfants et des livres de cuisine. Dans un autre livre, Nora trouve le nom de son amie Léa. Elle se rend compte que ce livre n’est pas à elle. Elle le garde pour le rendre à Léa lundi."
+        }
+      },
+      {
+        "id": "r05-v2-e3",
+        "group": "expression",
+        "type": "retell",
+        "fr": "Raconte cette histoire en trois ou quatre phrases.",
+        "zh": "用3–4句法语复述书箱的故事。",
+        "options": [],
+        "answer": {
+          "fr": "Nora et Paul trient des livres pour les voisins. Nora garde un livre pour le rendre à Léa. Ils mettent une boîte dans l’entrée et les voisins peuvent prendre ou laisser des livres. Chaque samedi, ils vont vérifier si les livres sont en bon état.",
+          "zh": "两人整理书；留下一本还给Léa；在门厅设书箱供邻居取放；打算每周六检查书的状况。 接受意思正确的自然改写。",
+          "evidence": "Samedi matin, Nora veut faire de la place dans sa chambre. Elle a beaucoup de livres qu’elle ne lit plus, mais elle ne veut pas les jeter. Elle propose à son voisin Paul de préparer une boîte de livres pour les voisins de leur immeuble. Paul est disponible et vient l’aider.\n\nIls commencent par trier les livres sur la table. Ils choisissent des livres pour enfants et des livres de cuisine. Dans un autre livre, Nora trouve le nom de son amie Léa. Elle se rend compte que ce livre n’est pas à elle. Elle le garde pour le rendre à Léa lundi.\n\nEnsuite, ils cherchent une place pour la boîte. Dans l’entrée de l’immeuble, il y a une petite table près de la porte. Ils y mettent la boîte. Nora affiche une annonce : « Ces livres sont gratuits. Vous pouvez prendre un livre ou en laisser un. »\n\nL’après-midi, un voisin choisit un livre de cuisine. Une autre voisine laisse trois livres pour enfants. Elle demande à Nora si elle peut aussi laisser des livres en anglais. Nora lui répond : « Oui, s’ils sont propres. »\n\nLe soir, Nora regarde la boîte avec Paul. Il reste encore plusieurs livres, mais ce ne sont plus tous les mêmes. Ils décident de laisser la boîte sur la table et de regarder chaque samedi si tout est en bon état."
+        }
+      }
+    ]
+  },
+  "r06": {
+    "revision": 2,
+    "paragraphs": [
+      "Dans un petit café, Alice trouve une boîte près de la porte. Sur la boîte, il y a une phrase : « Vous avez oublié quelque chose ? Regardez ici ! » À l’intérieur, elle voit un livre, trois clés et une petite cuillère.",
+      "Alice demande au serveur pourquoi il garde cette cuillère. Il répond : « Une cliente l’a apportée de chez elle. Elle dit que le café est meilleur avec sa cuillère préférée ! » Alice trouve cette idée amusante.",
+      "Quelques minutes plus tard, une vieille dame entre. Elle cherche sa cuillère, mais elle découvre aussi son livre. « J’oublie beaucoup de choses, dit-elle, mais jamais l’heure du café ! » Tout le monde sourit. Avant de partir, Alice vérifie son sac. Son téléphone est encore sur la table."
+    ],
+    "items": [
+      {
+        "id": "r06-v2-m1",
+        "group": "mixed",
+        "type": "choice",
+        "fr": "Quel est le ton de cette histoire ?",
+        "zh": "故事的语气最接近哪一种？",
+        "options": [
+          "Amusant",
+          "Inquiétant",
+          "Administratif"
+        ],
+        "answer": {
+          "fr": "A. Amusant",
+          "zh": "A。老太太的玩笑和大家的笑容使故事轻松有趣。",
+          "evidence": "Tout le monde sourit."
+        }
+      },
+      {
+        "id": "r06-v2-m2",
+        "group": "mixed",
+        "type": "true-false",
+        "fr": "Vrai ou faux ? La vieille dame retrouve seulement sa cuillère. Justifiez.",
+        "zh": "判断并找依据：老太太只找回了勺子。",
+        "options": [],
+        "answer": {
+          "fr": "Faux. Elle retrouve aussi son livre.",
+          "zh": "错。她还发现了自己的书。",
+          "evidence": "Elle cherche sa cuillère, mais elle découvre aussi son livre."
+        }
+      },
+      {
+        "id": "r06-v2-m3",
+        "group": "mixed",
+        "type": "order",
+        "fr": "Remettez dans l’ordre : A. Alice vérifie son sac ; B. Alice parle au serveur ; C. la vieille dame entre.",
+        "zh": "排序：A Alice 检查包；B Alice 和服务员交谈；C 老太太进门。",
+        "options": [],
+        "answer": {
+          "fr": "B → C → A.",
+          "zh": "先向服务员询问，然后老太太到来，Alice 临走检查自己的东西。",
+          "evidence": "Avant de partir, Alice vérifie son sac."
+        }
+      },
+      {
+        "id": "r06-v2-e1",
+        "group": "expression",
+        "type": "recall",
+        "fr": "Que trouve Alice près de la porte ?",
+        "zh": "Alice 在门边发现什么？",
+        "options": [],
+        "answer": {
+          "fr": "Elle trouve une boîte avec des objets oubliés : un livre, trois clés et une petite cuillère.",
+          "zh": "她发现一个失物箱，里面有一本书、三把钥匙和一把小勺。 接受意思正确的自然改写。",
+          "evidence": "Dans un petit café, Alice trouve une boîte près de la porte. Sur la boîte, il y a une phrase : « Vous avez oublié quelque chose ? Regardez ici ! » À l’intérieur, elle voit un livre, trois clés et une petite cuillère."
+        }
+      },
+      {
+        "id": "r06-v2-e2",
+        "group": "expression",
+        "type": "recall",
+        "fr": "Pourquoi la cliente utilise-t-elle sa propre cuillère ?",
+        "zh": "顾客为什么使用自己的勺子？",
+        "options": [],
+        "answer": {
+          "fr": "Elle pense que le café est meilleur avec sa cuillère préférée.",
+          "zh": "她觉得用最喜欢的勺子喝咖啡，咖啡更好喝。 接受意思正确的自然改写。",
+          "evidence": "Alice demande au serveur pourquoi il garde cette cuillère. Il répond : « Une cliente l’a apportée de chez elle. Elle dit que le café est meilleur avec sa cuillère préférée ! » Alice trouve cette idée amusante."
+        }
+      },
+      {
+        "id": "r06-v2-e3",
+        "group": "expression",
+        "type": "retell",
+        "fr": "Raconte cette petite histoire en trois ou quatre phrases.",
+        "zh": "用3–4句法语复述咖啡馆里的故事。",
+        "options": [],
+        "answer": {
+          "fr": "Alice trouve une boîte d’objets oubliés dans un café. Le serveur lui raconte l’histoire d’une cuillère. Une vieille dame vient chercher sa cuillère et retrouve aussi son livre. Avant de partir, Alice remarque que son téléphone est encore sur la table.",
+          "zh": "Alice发现失物箱，听服务员讲勺子的故事；老太太找勺子时也发现自己的书；Alice离开前发现手机还在桌上。 接受意思正确的自然改写。",
+          "evidence": "Dans un petit café, Alice trouve une boîte près de la porte. Sur la boîte, il y a une phrase : « Vous avez oublié quelque chose ? Regardez ici ! » À l’intérieur, elle voit un livre, trois clés et une petite cuillère.\n\nAlice demande au serveur pourquoi il garde cette cuillère. Il répond : « Une cliente l’a apportée de chez elle. Elle dit que le café est meilleur avec sa cuillère préférée ! » Alice trouve cette idée amusante.\n\nQuelques minutes plus tard, une vieille dame entre. Elle cherche sa cuillère, mais elle découvre aussi son livre. « J’oublie beaucoup de choses, dit-elle, mais jamais l’heure du café ! » Tout le monde sourit. Avant de partir, Alice vérifie son sac. Son téléphone est encore sur la table."
+        }
+      }
+    ]
+  },
+  "r07": {
+    "revision": 2,
+    "paragraphs": [
+      "Vendredi soir, Hugo invite deux amis à dîner. Il veut préparer une soupe et un gâteau au chocolat. Mais il lit trop vite sa liste : il achète beaucoup de chocolat et oublie les légumes.",
+      "Quand ses amis arrivent, le gâteau est prêt, mais la soupe n’existe pas. Hugo est un peu gêné. « On peut commencer par le dessert », propose Inès. Les trois amis mangent donc une petite part de gâteau avant de sortir ensemble.",
+      "Au marché du quartier, ils choisissent des carottes et des pommes de terre. De retour chez Hugo, chacun prépare quelque chose. La soupe est enfin prête à neuf heures. « C’est un dîner à l’envers, dit Hugo. Mais c’est plus amusant de cuisiner ensemble ! » Cette fois, personne n’a besoin de dessert."
+    ],
+    "items": [
+      {
+        "id": "r07-v2-m1",
+        "group": "mixed",
+        "type": "choice",
+        "fr": "Pourquoi Hugo n’a-t-il pas de légumes ?",
+        "zh": "Hugo 为什么没有蔬菜？",
+        "options": [
+          "Ses amis les ont mangés.",
+          "Il a lu sa liste trop vite.",
+          "Le marché est fermé."
+        ],
+        "answer": {
+          "fr": "B. Il a lu sa liste trop vite.",
+          "zh": "B。是读购物清单太快导致遗漏，不是市场关门。",
+          "evidence": "Mais il lit trop vite sa liste"
+        }
+      },
+      {
+        "id": "r07-v2-m2",
+        "group": "mixed",
+        "type": "true-false",
+        "fr": "Vrai ou faux ? Hugo prépare la soupe tout seul après les courses. Justifiez.",
+        "zh": "判断并找依据：买完菜后 Hugo 独自做汤。",
+        "options": [],
+        "answer": {
+          "fr": "Faux. Chacun prépare quelque chose.",
+          "zh": "错。三个人一起动手。",
+          "evidence": "De retour chez Hugo, chacun prépare quelque chose."
+        }
+      },
+      {
+        "id": "r07-v2-m3",
+        "group": "mixed",
+        "type": "order",
+        "fr": "Remettez dans l’ordre : A. manger la soupe ; B. manger du gâteau ; C. acheter des légumes.",
+        "zh": "排序：A 喝汤；B 吃蛋糕；C 买蔬菜。",
+        "options": [],
+        "answer": {
+          "fr": "B → C → A.",
+          "zh": "先吃甜点，再买菜做汤，所以称为“倒过来的晚餐”。",
+          "evidence": "Les trois amis mangent donc une petite part de gâteau avant de sortir ensemble."
+        }
+      },
+      {
+        "id": "r07-v2-e1",
+        "group": "expression",
+        "type": "recall",
+        "fr": "Que veut préparer Hugo ?",
+        "zh": "Hugo 原本想准备什么？",
+        "options": [],
+        "answer": {
+          "fr": "Il veut préparer une soupe et un gâteau au chocolat.",
+          "zh": "他想做汤和巧克力蛋糕。 接受意思正确的自然改写。",
+          "evidence": "Vendredi soir, Hugo invite deux amis à dîner. Il veut préparer une soupe et un gâteau au chocolat. Mais il lit trop vite sa liste : il achète beaucoup de chocolat et oublie les légumes."
+        }
+      },
+      {
+        "id": "r07-v2-e2",
+        "group": "expression",
+        "type": "recall",
+        "fr": "Pourquoi les amis commencent-ils par le dessert ?",
+        "zh": "朋友们为什么先吃甜点？",
+        "options": [],
+        "answer": {
+          "fr": "Le gâteau est prêt, mais Hugo a oublié d’acheter les légumes pour la soupe.",
+          "zh": "蛋糕做好了，但Hugo忘了买做汤的蔬菜。 接受意思正确的自然改写。",
+          "evidence": "Quand ses amis arrivent, le gâteau est prêt, mais la soupe n’existe pas. Hugo est un peu gêné. « On peut commencer par le dessert », propose Inès. Les trois amis mangent donc une petite part de gâteau avant de sortir ensemble."
+        }
+      },
+      {
+        "id": "r07-v2-e3",
+        "group": "expression",
+        "type": "retell",
+        "fr": "Raconte le dîner en trois ou quatre phrases.",
+        "zh": "用3–4句法语复述这顿晚餐。",
+        "options": [],
+        "answer": {
+          "fr": "Hugo invite deux amis à dîner, mais il oublie les légumes. Ils commencent donc par le gâteau au chocolat. Puis ils achètent des légumes au marché et préparent la soupe ensemble. Ils trouvent ce dîner à l’envers amusant.",
+          "zh": "Hugo请朋友吃饭却忘了买菜；先吃蛋糕，再去市场买菜一起做汤，觉得倒着吃很有趣。 接受意思正确的自然改写。",
+          "evidence": "Vendredi soir, Hugo invite deux amis à dîner. Il veut préparer une soupe et un gâteau au chocolat. Mais il lit trop vite sa liste : il achète beaucoup de chocolat et oublie les légumes.\n\nQuand ses amis arrivent, le gâteau est prêt, mais la soupe n’existe pas. Hugo est un peu gêné. « On peut commencer par le dessert », propose Inès. Les trois amis mangent donc une petite part de gâteau avant de sortir ensemble.\n\nAu marché du quartier, ils choisissent des carottes et des pommes de terre. De retour chez Hugo, chacun prépare quelque chose. La soupe est enfin prête à neuf heures. « C’est un dîner à l’envers, dit Hugo. Mais c’est plus amusant de cuisiner ensemble ! » Cette fois, personne n’a besoin de dessert."
+        }
+      }
+    ]
+  },
+  "r08": {
+    "revision": 2,
+    "paragraphs": [
+      "Depuis une semaine, Inès ne va plus à l’université à vélo. Ses freins ont un problème et elle ne sait pas les réparer. Elle prend le bus, mais le trajet est long. Jeudi, elle lit sur son téléphone qu’un atelier gratuit pour apprendre à réparer son vélo va avoir lieu samedi matin. Elle décide d’aller à cet atelier.",
+      "L’atelier a lieu dans une salle près de la bibliothèque. Deux étudiants sont là pour aider les autres. « Nous disposons de deux heures, explique Amina. Les outils sont à votre disposition, mais nous allons travailler ensemble. » Inès pensait simplement donner son vélo aux étudiants et revenir plus tard. Elle comprend qu’elle va faire le travail avec eux.",
+      "Amina lui montre d’abord comment régler les freins. Inès regarde, puis essaie. Elle ne réussit pas tout de suite. Amina explique encore une fois, mais laisse Inès essayer. Cette fois, Inès réussit à régler les freins. Ensuite, elle prend une pompe et apprend à gonfler les pneus. Avant de partir, elle essaie son vélo dans la cour, avec Amina. Elle peut enfin rentrer chez elle à vélo.",
+      "Le prochain atelier aura lieu dans un mois. Inès veut revenir pour apprendre d’autres choses. Pour le moment, elle note sur son téléphone ce qu’elle a fait aujourd’hui. Le lundi suivant, elle prend son vélo pour aller en cours. Elle arrive à l’heure, sans attendre le bus."
+    ],
+    "items": [
+      {
+        "id": "r08-v2-m1",
+        "group": "mixed",
+        "type": "choice",
+        "fr": "Quel est le but de l’atelier ?",
+        "zh": "工作坊的目的是什么？",
+        "options": [
+          "Vendre des vélos neufs",
+          "Apprendre à réparer son vélo",
+          "Organiser une course"
+        ],
+        "answer": {
+          "fr": "B. Apprendre à réparer son vélo",
+          "zh": "B。是教人动手修车，没有卖新车或比赛。",
+          "evidence": "un atelier gratuit pour apprendre à réparer son vélo"
+        }
+      },
+      {
+        "id": "r08-v2-m2",
+        "group": "mixed",
+        "type": "true-false",
+        "fr": "Vrai ou faux ? Inès règle les freins dès son premier essai. Justifiez.",
+        "zh": "判断并找依据：Inès 第一次尝试就调好了刹车。",
+        "options": [],
+        "answer": {
+          "fr": "Faux. Elle ne réussit pas tout de suite ; Amina explique encore une fois.",
+          "zh": "错。需要再听一遍解释、再试一次。",
+          "evidence": "Elle ne réussit pas tout de suite."
+        }
+      },
+      {
+        "id": "r08-v2-m3",
+        "group": "mixed",
+        "type": "order",
+        "fr": "Remettez dans l’ordre : A. essayer le vélo dans la cour ; B. régler les freins ; C. gonfler les pneus.",
+        "zh": "排序：A 在院子试骑；B 调节刹车；C 给轮胎充气。",
+        "options": [],
+        "answer": {
+          "fr": "B → C → A.",
+          "zh": "先修刹车，再打气，离开前试骑检验。",
+          "evidence": "Avant de partir, elle essaie son vélo dans la cour, avec Amina."
+        }
+      },
+      {
+        "id": "r08-v2-e1",
+        "group": "expression",
+        "type": "recall",
+        "fr": "Pourquoi Inès décide-t-elle d’aller à l’atelier ?",
+        "zh": "Inès 为什么决定参加工作坊？",
+        "options": [],
+        "answer": {
+          "fr": "Les freins de son vélo ont un problème. Elle veut apprendre à les réparer.",
+          "zh": "自行车刹车有问题，她想学会修理。 接受意思正确的自然改写。",
+          "evidence": "Depuis une semaine, Inès ne va plus à l’université à vélo. Ses freins ont un problème et elle ne sait pas les réparer. Elle prend le bus, mais le trajet est long. Jeudi, elle lit sur son téléphone qu’un atelier gratuit pour apprendre à réparer son vélo va avoir lieu samedi matin. Elle décide d’aller à cet atelier."
+        }
+      },
+      {
+        "id": "r08-v2-e2",
+        "group": "expression",
+        "type": "recall",
+        "fr": "Quelle différence y a-t-il entre ce qu’Inès pensait faire et ce qu’elle fait pendant l’atelier ?",
+        "zh": "她原本的想法与实际参与方式有何不同？",
+        "options": [],
+        "answer": {
+          "fr": "Elle pensait laisser son vélo aux étudiants et revenir plus tard. En réalité, elle répare son vélo avec leur aide.",
+          "zh": "她原以为放下车，稍后再来取；实际上要在他们帮助下自己动手。 接受意思正确的自然改写。",
+          "evidence": "L’atelier a lieu dans une salle près de la bibliothèque. Deux étudiants sont là pour aider les autres. « Nous disposons de deux heures, explique Amina. Les outils sont à votre disposition, mais nous allons travailler ensemble. » Inès pensait simplement donner son vélo aux étudiants et revenir plus tard. Elle comprend qu’elle va faire le travail avec eux."
+        }
+      },
+      {
+        "id": "r08-v2-e3",
+        "group": "expression",
+        "type": "retell",
+        "fr": "Raconte cette histoire en trois ou quatre phrases simples.",
+        "zh": "用3–4句法语复述学习修车的过程。",
+        "options": [],
+        "answer": {
+          "fr": "Inès va à un atelier parce que ses freins ont un problème. Avec Amina, elle apprend à régler les freins et à gonfler les pneus. Elle essaie son vélo et rentre chez elle à vélo. Le lundi suivant, elle peut de nouveau aller en cours à vélo.",
+          "zh": "她参加工作坊，跟Amina学调刹车、给轮胎打气，试骑后骑车回家，周一又能骑车上课。 接受意思正确的自然改写。",
+          "evidence": "Depuis une semaine, Inès ne va plus à l’université à vélo. Ses freins ont un problème et elle ne sait pas les réparer. Elle prend le bus, mais le trajet est long. Jeudi, elle lit sur son téléphone qu’un atelier gratuit pour apprendre à réparer son vélo va avoir lieu samedi matin. Elle décide d’aller à cet atelier.\n\nL’atelier a lieu dans une salle près de la bibliothèque. Deux étudiants sont là pour aider les autres. « Nous disposons de deux heures, explique Amina. Les outils sont à votre disposition, mais nous allons travailler ensemble. » Inès pensait simplement donner son vélo aux étudiants et revenir plus tard. Elle comprend qu’elle va faire le travail avec eux.\n\nAmina lui montre d’abord comment régler les freins. Inès regarde, puis essaie. Elle ne réussit pas tout de suite. Amina explique encore une fois, mais laisse Inès essayer. Cette fois, Inès réussit à régler les freins. Ensuite, elle prend une pompe et apprend à gonfler les pneus. Avant de partir, elle essaie son vélo dans la cour, avec Amina. Elle peut enfin rentrer chez elle à vélo.\n\nLe prochain atelier aura lieu dans un mois. Inès veut revenir pour apprendre d’autres choses. Pour le moment, elle note sur son téléphone ce qu’elle a fait aujourd’hui. Le lundi suivant, elle prend son vélo pour aller en cours. Elle arrive à l’heure, sans attendre le bus."
+        }
+      }
+    ]
+  },
+  "r09": {
+    "revision": 2,
+    "paragraphs": [
+      "Lundi soir, Léa rentre chez elle et voit un nouvel avis à l’entrée de son immeuble. La gardienne a affiché ce document : il va y avoir une coupure d’eau. « Demain, il n’y aura pas d’eau courante entre neuf heures et midi. Le plombier doit réparer une fuite dans l’immeuble. Merci de prévenir les voisins qui ne peuvent pas lire cet avis. » Léa prend une photo du document avec son téléphone.",
+      "Mardi matin, elle invite son voisin Paul à prendre un café avant neuf heures. Elle dispose deux chaises près de la fenêtre et prépare le petit déjeuner. Paul n’a pas vu l’avis : lundi soir, il est rentré très tard. Léa lui montre donc la photo. Paul comprend le problème. Après le café, il va travailler à la bibliothèque avec elle. Ils peuvent continuer à préparer leurs examens pendant la coupure.",
+      "À midi, Léa rentre et ouvre le robinet de la cuisine. Il n’y a toujours pas d’eau. Dans l’entrée, la gardienne lui explique que le plombier travaille encore. Il faut attendre un peu. Léa téléphone à Paul pour le prévenir. Il choisit de manger au restaurant universitaire avant de rentrer. À une heure, la fuite est réparée et l’eau courante est revenue. La gardienne affiche un nouvel avis. Cette fois, Paul lit l’avis avant de rentrer chez lui."
+    ],
+    "items": [
+      {
+        "id": "r09-v2-m1",
+        "group": "mixed",
+        "type": "choice",
+        "fr": "Pourquoi la gardienne affiche-t-elle le premier avis ?",
+        "zh": "门卫为什么贴第一张通知？",
+        "options": [
+          "Pour annoncer des examens",
+          "Pour proposer un repas",
+          "Pour prévenir d’une coupure d’eau"
+        ],
+        "answer": {
+          "fr": "C. Pour prévenir d’une coupure d’eau",
+          "zh": "C。通知居民停水；考试和午餐只是后文活动。",
+          "evidence": "il va y avoir une coupure d’eau."
+        }
+      },
+      {
+        "id": "r09-v2-m2",
+        "group": "mixed",
+        "type": "true-false",
+        "fr": "Vrai ou faux ? L’eau revient à l’heure prévue dans le premier avis. Justifiez.",
+        "zh": "判断并找依据：供水在第一张通知预计的时间恢复。",
+        "options": [],
+        "answer": {
+          "fr": "Faux. Elle devait revenir à midi, mais elle revient à une heure.",
+          "zh": "错。原定中午，实际下午一点；这里时间直接影响安排。",
+          "evidence": "À une heure, la fuite est réparée et l’eau courante est revenue."
+        }
+      },
+      {
+        "id": "r09-v2-m3",
+        "group": "mixed",
+        "type": "matching",
+        "fr": "Associez : 1. la gardienne ; 2. le plombier ; 3. Léa — A. répare la fuite ; B. téléphone à Paul ; C. affiche les avis.",
+        "zh": "匹配人物与行动：A 修漏水；B 给 Paul 打电话；C 贴通知。",
+        "options": [],
+        "answer": {
+          "fr": "1 → C ; 2 → A ; 3 → B.",
+          "zh": "门卫负责通知，水管工维修，Léa 告知 Paul 延误。",
+          "evidence": "Léa téléphone à Paul pour le prévenir."
+        }
+      },
+      {
+        "id": "r09-v2-e1",
+        "group": "expression",
+        "type": "recall",
+        "fr": "Pourquoi n’y a-t-il pas d’eau dans l’immeuble mardi matin ?",
+        "zh": "楼里为什么停水？",
+        "options": [],
+        "answer": {
+          "fr": "Le plombier doit réparer une fuite dans l’immeuble.",
+          "zh": "水管工要修理楼里的漏水处。 接受意思正确的自然改写。",
+          "evidence": "Lundi soir, Léa rentre chez elle et voit un nouvel avis à l’entrée de son immeuble. La gardienne a affiché ce document : il va y avoir une coupure d’eau. « Demain, il n’y aura pas d’eau courante entre neuf heures et midi. Le plombier doit réparer une fuite dans l’immeuble. Merci de prévenir les voisins qui ne peuvent pas lire cet avis. » Léa prend une photo du document avec son téléphone."
+        }
+      },
+      {
+        "id": "r09-v2-e2",
+        "group": "expression",
+        "type": "recall",
+        "fr": "Comment Paul apprend-il qu’il va y avoir une coupure, et que fait-il ensuite ?",
+        "zh": "Paul 怎样得知停水，之后做了什么？",
+        "options": [],
+        "answer": {
+          "fr": "Léa lui montre une photo de l’avis. Après le café, il va travailler à la bibliothèque avec elle.",
+          "zh": "Léa给他看通知照片；喝完咖啡，他和她一起去图书馆学习。 接受意思正确的自然改写。",
+          "evidence": "Mardi matin, elle invite son voisin Paul à prendre un café avant neuf heures. Elle dispose deux chaises près de la fenêtre et prépare le petit déjeuner. Paul n’a pas vu l’avis : lundi soir, il est rentré très tard. Léa lui montre donc la photo. Paul comprend le problème. Après le café, il va travailler à la bibliothèque avec elle. Ils peuvent continuer à préparer leurs examens pendant la coupure."
+        }
+      },
+      {
+        "id": "r09-v2-e3",
+        "group": "expression",
+        "type": "retell",
+        "fr": "Raconte cette matinée en trois ou quatre phrases.",
+        "zh": "用3–4句法语复述这个上午。",
+        "options": [],
+        "answer": {
+          "fr": "Léa voit un avis de coupure d’eau et le photographie. Elle prévient Paul et ils vont travailler à la bibliothèque. À midi, l’eau n’est pas encore revenue. À une heure, la fuite est réparée et Paul lit le nouvel avis.",
+          "zh": "Léa拍下停水通知，告诉Paul后一起去图书馆；中午尚未恢复，一点修好并贴新通知。 接受意思正确的自然改写。",
+          "evidence": "Lundi soir, Léa rentre chez elle et voit un nouvel avis à l’entrée de son immeuble. La gardienne a affiché ce document : il va y avoir une coupure d’eau. « Demain, il n’y aura pas d’eau courante entre neuf heures et midi. Le plombier doit réparer une fuite dans l’immeuble. Merci de prévenir les voisins qui ne peuvent pas lire cet avis. » Léa prend une photo du document avec son téléphone.\n\nMardi matin, elle invite son voisin Paul à prendre un café avant neuf heures. Elle dispose deux chaises près de la fenêtre et prépare le petit déjeuner. Paul n’a pas vu l’avis : lundi soir, il est rentré très tard. Léa lui montre donc la photo. Paul comprend le problème. Après le café, il va travailler à la bibliothèque avec elle. Ils peuvent continuer à préparer leurs examens pendant la coupure.\n\nÀ midi, Léa rentre et ouvre le robinet de la cuisine. Il n’y a toujours pas d’eau. Dans l’entrée, la gardienne lui explique que le plombier travaille encore. Il faut attendre un peu. Léa téléphone à Paul pour le prévenir. Il choisit de manger au restaurant universitaire avant de rentrer. À une heure, la fuite est réparée et l’eau courante est revenue. La gardienne affiche un nouvel avis. Cette fois, Paul lit l’avis avant de rentrer chez lui."
+        }
+      }
+    ]
+  },
+  "r10": {
+    "revision": 2,
+    "paragraphs": [
+      "La semaine dernière, Léa et Samir ont proposé une petite exposition de photos à l’université. Leur idée est simple : montrer les endroits de l’université où les étudiants aiment passer du temps. L’exposition ouvre lundi prochain. Actuellement, ils préparent les photos dans une salle de la bibliothèque.",
+      "Ils ont douze photos, mais il y a seulement de la place pour six grands tirages. Samir préfère les images avec beaucoup de couleurs. Léa aime surtout les photos de la vie quotidienne. Une photo de la cour leur plaît à tous les deux : on y voit trois étudiants qui jouent aux cartes après les cours.",
+      "Ils regardent ensuite une image du jardin. Elle est un peu floue, alors ils décident de ne pas la garder. Samir regarde souvent son téléphone. « Ça m’agace, tu ne m’aides pas à choisir les photos », dit Léa. Samir met le téléphone dans son sac et ils continuent leur travail.",
+      "Pour chaque photo, ils écrivent une légende avec le nom du lieu. La dernière fois, beaucoup d’étudiants ne connaissaient pas les lieux sur les images. Cette fois, les noms des lieux seront juste sous les photos. Il y aura aussi le nom de la personne qui a pris chaque photo.",
+      "Vendredi, ils accrochent les six tirages au mur. La dernière photo montre la bibliothèque le soir. À l’entrée, ils préparent une boîte pour un vote. Chaque étudiant peut écrire le nom de sa photo préférée sur un papier et le mettre dans la boîte. Les deux amis vont préparer la prochaine exposition avec les images qui plaisent le plus."
+    ],
+    "items": [
+      {
+        "id": "r10-v2-m1",
+        "group": "mixed",
+        "type": "choice",
+        "fr": "Pourquoi faut-il choisir parmi les douze photos ?",
+        "zh": "为什么必须从十二张照片里挑选？",
+        "options": [
+          "Il n’y a de la place que pour six tirages.",
+          "Six photos sont perdues.",
+          "La bibliothèque refuse les couleurs."
+        ],
+        "answer": {
+          "fr": "A. Il n’y a de la place que pour six tirages.",
+          "zh": "A。空间只够六幅大照片，并非照片丢失或不能用彩色。",
+          "evidence": "il y a seulement de la place pour six grands tirages."
+        }
+      },
+      {
+        "id": "r10-v2-m2",
+        "group": "mixed",
+        "type": "true-false",
+        "fr": "Vrai ou faux ? Seul le nom du photographe sera écrit sous chaque photo. Corrigez.",
+        "zh": "判断并改正：每张照片下面只写摄影者姓名。",
+        "options": [],
+        "answer": {
+          "fr": "Faux. Il y aura aussi le nom du lieu.",
+          "zh": "错。地点名称和摄影者姓名都会标明。",
+          "evidence": "Cette fois, les noms des lieux seront juste sous les photos."
+        }
+      },
+      {
+        "id": "r10-v2-m3",
+        "group": "mixed",
+        "type": "matching",
+        "fr": "Associez les préférences : 1. Samir ; 2. Léa ; 3. tous les deux — A. les photos de la vie quotidienne ; B. la photo de la cour ; C. les images très colorées.",
+        "zh": "匹配喜好：A 日常生活照片；B 庭院照片；C 色彩丰富的照片。",
+        "options": [],
+        "answer": {
+          "fr": "1 → C ; 2 → A ; 3 → B.",
+          "zh": "Samir 喜欢颜色，Léa 喜欢日常生活，两人都喜欢庭院照片。",
+          "evidence": "Une photo de la cour leur plaît à tous les deux"
+        }
+      },
+      {
+        "id": "r10-v2-e1",
+        "group": "expression",
+        "type": "recall",
+        "fr": "Que veulent montrer Léa et Samir dans leur exposition ?",
+        "zh": "展览想展示什么？",
+        "options": [],
+        "answer": {
+          "fr": "Ils veulent montrer les endroits de l’université où les étudiants aiment passer du temps.",
+          "zh": "他们想展示学生喜欢逗留的校园地点。 接受意思正确的自然改写。",
+          "evidence": "La semaine dernière, Léa et Samir ont proposé une petite exposition de photos à l’université. Leur idée est simple : montrer les endroits de l’université où les étudiants aiment passer du temps. L’exposition ouvre lundi prochain. Actuellement, ils préparent les photos dans une salle de la bibliothèque."
+        }
+      },
+      {
+        "id": "r10-v2-e2",
+        "group": "expression",
+        "type": "recall",
+        "fr": "Pourquoi décident-ils de ne pas garder la photo du jardin ?",
+        "zh": "为什么不用花园照片？",
+        "options": [],
+        "answer": {
+          "fr": "Ils ne la gardent pas parce qu’elle est un peu floue.",
+          "zh": "因为照片有点模糊。 接受意思正确的自然改写。",
+          "evidence": "Ils regardent ensuite une image du jardin. Elle est un peu floue, alors ils décident de ne pas la garder. Samir regarde souvent son téléphone. « Ça m’agace, tu ne m’aides pas à choisir les photos », dit Léa. Samir met le téléphone dans son sac et ils continuent leur travail."
+        }
+      },
+      {
+        "id": "r10-v2-e3",
+        "group": "expression",
+        "type": "retell",
+        "fr": "Raconte la préparation de cette exposition en trois ou quatre phrases.",
+        "zh": "用3–4句法语复述展览准备过程。",
+        "options": [],
+        "answer": {
+          "fr": "Léa et Samir préparent une exposition de six photos. Ils choisissent les images et enlèvent une photo floue. Ils écrivent les noms des lieux et des photographes sous les photos. Les étudiants pourront voter pour leurs images préférées.",
+          "zh": "两人选六张照片、去掉模糊照片，配地点和摄影者姓名，并让学生投票。 接受意思正确的自然改写。",
+          "evidence": "La semaine dernière, Léa et Samir ont proposé une petite exposition de photos à l’université. Leur idée est simple : montrer les endroits de l’université où les étudiants aiment passer du temps. L’exposition ouvre lundi prochain. Actuellement, ils préparent les photos dans une salle de la bibliothèque.\n\nIls ont douze photos, mais il y a seulement de la place pour six grands tirages. Samir préfère les images avec beaucoup de couleurs. Léa aime surtout les photos de la vie quotidienne. Une photo de la cour leur plaît à tous les deux : on y voit trois étudiants qui jouent aux cartes après les cours.\n\nIls regardent ensuite une image du jardin. Elle est un peu floue, alors ils décident de ne pas la garder. Samir regarde souvent son téléphone. « Ça m’agace, tu ne m’aides pas à choisir les photos », dit Léa. Samir met le téléphone dans son sac et ils continuent leur travail.\n\nPour chaque photo, ils écrivent une légende avec le nom du lieu. La dernière fois, beaucoup d’étudiants ne connaissaient pas les lieux sur les images. Cette fois, les noms des lieux seront juste sous les photos. Il y aura aussi le nom de la personne qui a pris chaque photo.\n\nVendredi, ils accrochent les six tirages au mur. La dernière photo montre la bibliothèque le soir. À l’entrée, ils préparent une boîte pour un vote. Chaque étudiant peut écrire le nom de sa photo préférée sur un papier et le mettre dans la boîte. Les deux amis vont préparer la prochaine exposition avec les images qui plaisent le plus."
+        }
+      }
+    ]
+  },
+  "b01-c01": {
+    "revision": 2,
+    "paragraphs": [
+      "Nora habite depuis trois jours dans un petit appartement. Elle connaît deux voisins et le nom de la boulangerie. Ce soir, elle prépare une soupe, puis elle ouvre la fenêtre. Un chat gris entre et s’assoit sur sa seule chaise.",
+      "Nora pose un petit morceau de poulet dans une assiette. Le chat mange, puis regarde la casserole avec beaucoup d’intérêt. Nora rit et lui explique que la soupe est pour elle. Le chat ferme les yeux, comme un client très déçu.",
+      "Sous son cou, Nora remarque un petit collier rouge. Sur le collier, elle lit un seul mot : Minuit. À huit heures, Minuit saute par la fenêtre et traverse la rue. Il entre dans la boulangerie, qui est pourtant déjà fermée."
+    ],
+    "items": [
+      {
+        "id": "b01-c01-v2-m1",
+        "group": "mixed",
+        "type": "choice",
+        "fr": "Quelle situation est présentée au début ?",
+        "zh": "开头介绍了什么情况？",
+        "options": [
+          "Nora vient de s’installer dans le quartier.",
+          "Nora tient une boulangerie.",
+          "Nora cherche un chat perdu."
+        ],
+        "answer": {
+          "fr": "A. Nora vient de s’installer dans le quartier.",
+          "zh": "A。她刚搬来三天；没有经营面包店或寻找失猫。",
+          "evidence": "Nora habite depuis trois jours dans un petit appartement."
+        }
+      },
+      {
+        "id": "b01-c01-v2-m2",
+        "group": "mixed",
+        "type": "true-false",
+        "fr": "Vrai ou faux ? Nora prépare la soupe pour le chat. Justifiez.",
+        "zh": "判断并找依据：Nora 做汤是给猫吃。",
+        "options": [],
+        "answer": {
+          "fr": "Faux. La soupe est pour Nora.",
+          "zh": "错。汤是 Nora 自己的。",
+          "evidence": "Nora rit et lui explique que la soupe est pour elle."
+        }
+      },
+      {
+        "id": "b01-c01-v2-m3",
+        "group": "mixed",
+        "type": "matching",
+        "fr": "Associez : 1. rouge ; 2. gris ; 3. Minuit — A. le nom sur le collier ; B. la couleur du chat ; C. la couleur du collier.",
+        "zh": "匹配：1 红色；2 灰色；3 Minuit；A 项圈上的名字；B 猫的颜色；C 项圈的颜色。",
+        "options": [],
+        "answer": {
+          "fr": "1 → C ; 2 → B ; 3 → A.",
+          "zh": "猫是灰色，项圈是红色，Minuit 是项圈上的名字。",
+          "evidence": "Sur le collier, elle lit un seul mot : Minuit."
+        }
+      },
+      {
+        "id": "b01-c01-v2-e1",
+        "group": "expression",
+        "type": "recall",
+        "fr": "Comment le chat entre-t-il chez Nora ?",
+        "zh": "猫怎样进入 Nora 家？",
+        "options": [],
+        "answer": {
+          "fr": "Il entre par la fenêtre.",
+          "zh": "它从窗户进来。 接受意思正确的自然改写。",
+          "evidence": "Nora habite depuis trois jours dans un petit appartement. Elle connaît deux voisins et le nom de la boulangerie. Ce soir, elle prépare une soupe, puis elle ouvre la fenêtre. Un chat gris entre et s’assoit sur sa seule chaise."
+        }
+      },
+      {
+        "id": "b01-c01-v2-e2",
+        "group": "expression",
+        "type": "recall",
+        "fr": "Que donne Nora au chat ?",
+        "zh": "Nora 给猫吃了什么？",
+        "options": [],
+        "answer": {
+          "fr": "Elle lui donne un petit morceau de poulet.",
+          "zh": "她给它一小块鸡肉。 接受意思正确的自然改写。",
+          "evidence": "Nora pose un petit morceau de poulet dans une assiette. Le chat mange, puis regarde la casserole avec beaucoup d’intérêt. Nora rit et lui explique que la soupe est pour elle. Le chat ferme les yeux, comme un client très déçu."
+        }
+      },
+      {
+        "id": "b01-c01-v2-e3",
+        "group": "expression",
+        "type": "retell",
+        "fr": "Raconte cette visite en trois phrases.",
+        "zh": "用三句法语讲讲这次来访。",
+        "options": [],
+        "answer": {
+          "fr": "Un chat gris entre chez Nora. Elle lui donne du poulet. Puis le chat va dans la boulangerie.",
+          "zh": "示例：灰猫来访，吃了鸡肉，随后去了面包店。 接受意思正确的自然改写。",
+          "evidence": "Nora habite depuis trois jours dans un petit appartement. Elle connaît deux voisins et le nom de la boulangerie. Ce soir, elle prépare une soupe, puis elle ouvre la fenêtre. Un chat gris entre et s’assoit sur sa seule chaise.\n\nNora pose un petit morceau de poulet dans une assiette. Le chat mange, puis regarde la casserole avec beaucoup d’intérêt. Nora rit et lui explique que la soupe est pour elle. Le chat ferme les yeux, comme un client très déçu.\n\nSous son cou, Nora remarque un petit collier rouge. Sur le collier, elle lit un seul mot : Minuit. À huit heures, Minuit saute par la fenêtre et traverse la rue. Il entre dans la boulangerie, qui est pourtant déjà fermée."
+        }
+      }
+    ]
+  },
+  "b01-c02": {
+    "revision": 2,
+    "paragraphs": [
+      "Le lendemain matin, Nora entre dans la boulangerie pour acheter du pain. Derrière la caisse, Minuit dort dans une grande boîte vide. Son nez est blanc, et Nora montre son propre nez au boulanger.",
+      "Le boulanger regarde le chat et commence à rire. Il explique que Minuit aime dormir près des sacs de farine. Nora demande si le chat habite ici depuis longtemps. Le boulanger répond que le chat vient chaque matin depuis un mois.",
+      "Il lui donne un peu à manger et une boîte pour dormir. Il ne connaît pas son nom, alors il l’appelle Croissant. Nora regarde le collier rouge : Minuit est toujours écrit dessus. À ce moment, un homme passe devant la porte et appelle le chat. Il lui dit bonjour et l’appelle Capitaine."
+    ],
+    "items": [
+      {
+        "id": "b01-c02-v2-m1",
+        "group": "mixed",
+        "type": "choice",
+        "fr": "Pourquoi Nora entre-t-elle dans la boulangerie ?",
+        "zh": "Nora 为什么去面包店？",
+        "options": [
+          "Pour acheter du pain",
+          "Pour vendre un collier",
+          "Pour appeler Paul"
+        ],
+        "answer": {
+          "fr": "A. Pour acheter du pain",
+          "zh": "A。她原本去买面包，随后才发现猫。",
+          "evidence": "Nora entre dans la boulangerie pour acheter du pain."
+        }
+      },
+      {
+        "id": "b01-c02-v2-m2",
+        "group": "mixed",
+        "type": "true-false",
+        "fr": "Vrai ou faux ? Le boulanger connaît le nom écrit sur le collier. Justifiez.",
+        "zh": "判断并找依据：面包师知道项圈上的名字。",
+        "options": [],
+        "answer": {
+          "fr": "Faux. Il ne connaît pas son nom et l’appelle Croissant.",
+          "zh": "错。面包师给猫另起了名字。",
+          "evidence": "Il ne connaît pas son nom, alors il l’appelle Croissant."
+        }
+      },
+      {
+        "id": "b01-c02-v2-m3",
+        "group": "mixed",
+        "type": "order",
+        "fr": "Remettez dans l’ordre : A. un homme appelle le chat ; B. Nora voit le chat dans une boîte ; C. le boulanger explique son nez blanc.",
+        "zh": "排序：A 一名男子叫猫；B Nora 看见箱子里的猫；C 面包师解释白鼻子的原因。",
+        "options": [],
+        "answer": {
+          "fr": "B → C → A.",
+          "zh": "先发现猫，再听解释，最后有人从门前经过叫猫。",
+          "evidence": "À ce moment, un homme passe devant la porte et appelle le chat."
+        }
+      },
+      {
+        "id": "b01-c02-v2-e1",
+        "group": "expression",
+        "type": "recall",
+        "fr": "Pourquoi le nez du chat est-il blanc ?",
+        "zh": "猫的鼻子为什么白了？",
+        "options": [],
+        "answer": {
+          "fr": "Il dort près des sacs de farine.",
+          "zh": "它睡在面粉袋附近，鼻子沾了面粉。 接受意思正确的自然改写。",
+          "evidence": "Le boulanger regarde le chat et commence à rire. Il explique que Minuit aime dormir près des sacs de farine. Nora demande si le chat habite ici depuis longtemps. Le boulanger répond que le chat vient chaque matin depuis un mois."
+        }
+      },
+      {
+        "id": "b01-c02-v2-e2",
+        "group": "expression",
+        "type": "recall",
+        "fr": "Quel nom le boulanger donne-t-il au chat ?",
+        "zh": "面包师给猫起了什么名字？",
+        "options": [],
+        "answer": {
+          "fr": "Il l’appelle Croissant.",
+          "zh": "他叫它 Croissant。 接受意思正确的自然改写。",
+          "evidence": "Il lui donne un peu à manger et une boîte pour dormir. Il ne connaît pas son nom, alors il l’appelle Croissant. Nora regarde le collier rouge : Minuit est toujours écrit dessus. À ce moment, un homme passe devant la porte et appelle le chat. Il lui dit bonjour et l’appelle Capitaine."
+        }
+      },
+      {
+        "id": "b01-c02-v2-e3",
+        "group": "expression",
+        "type": "retell",
+        "fr": "Raconte la découverte de Nora en trois phrases.",
+        "zh": "用三句法语讲讲 Nora 的发现。",
+        "options": [],
+        "answer": {
+          "fr": "Nora retrouve Minuit à la boulangerie. Le boulanger l’appelle Croissant. Un autre homme l’appelle Capitaine.",
+          "zh": "示例：同一只猫，竟有三个名字。 接受意思正确的自然改写。",
+          "evidence": "Le lendemain matin, Nora entre dans la boulangerie pour acheter du pain. Derrière la caisse, Minuit dort dans une grande boîte vide. Son nez est blanc, et Nora montre son propre nez au boulanger.\n\nLe boulanger regarde le chat et commence à rire. Il explique que Minuit aime dormir près des sacs de farine. Nora demande si le chat habite ici depuis longtemps. Le boulanger répond que le chat vient chaque matin depuis un mois.\n\nIl lui donne un peu à manger et une boîte pour dormir. Il ne connaît pas son nom, alors il l’appelle Croissant. Nora regarde le collier rouge : Minuit est toujours écrit dessus. À ce moment, un homme passe devant la porte et appelle le chat. Il lui dit bonjour et l’appelle Capitaine."
+        }
+      }
+    ]
+  },
+  "b01-c03": {
+    "revision": 2,
+    "paragraphs": [
+      "L’après-midi, Nora retrouve Paul devant son immeuble. Il l’invite à prendre un café chez lui. Le chat les suit et monte l’escalier avant eux. Dans le salon, une assiette attend déjà sous la table.",
+      "Paul pose du poisson dedans, et Minuit mange sans hésiter. Nora regarde le grand fauteuil bleu près de la fenêtre. « C’est sa place », dit Paul. Nora demande : « Il vient ici tous les jours ? » « Oui, l’après-midi. »",
+      "Nora appelle le boulanger et lui raconte la visite. Le boulanger répète : « L’après-midi ? » « Alors, tout va bien : le matin, il dort chez moi. » Nora pense au poulet du soir et regarde Paul. Tous les deux regardent le chat. Minuit commence tranquillement à se laver."
+    ],
+    "items": [
+      {
+        "id": "b01-c03-v2-m1",
+        "group": "mixed",
+        "type": "choice",
+        "fr": "Qu’est-ce qui montre que le chat est attendu chez Paul ?",
+        "zh": "什么细节表明 Paul 家早为猫作了准备？",
+        "options": [
+          "La porte est fermée.",
+          "Une assiette est déjà sous la table.",
+          "Paul achète une boîte."
+        ],
+        "answer": {
+          "fr": "B. Une assiette est déjà sous la table.",
+          "zh": "B。盘子已经准备好，表明猫是常客。",
+          "evidence": "Dans le salon, une assiette attend déjà sous la table."
+        }
+      },
+      {
+        "id": "b01-c03-v2-m2",
+        "group": "mixed",
+        "type": "true-false",
+        "fr": "Vrai ou faux ? Le boulanger est inquiet quand il apprend où le chat passe l’après-midi. Justifiez.",
+        "zh": "判断并找依据：面包师得知猫下午的去处后很担心。",
+        "options": [],
+        "answer": {
+          "fr": "Faux. Il dit : « Alors, tout va bien ».",
+          "zh": "错。面包师发现时间并不冲突，表示一切正常。",
+          "evidence": "Alors, tout va bien"
+        }
+      },
+      {
+        "id": "b01-c03-v2-m3",
+        "group": "mixed",
+        "type": "matching",
+        "fr": "Associez : 1. chez le boulanger ; 2. chez Paul ; 3. le soir avec Nora — A. du poulet ; B. le matin ; C. du poisson.",
+        "zh": "匹配：1 面包师那里；2 Paul 家；3 晚上 Nora 那里；A 鸡肉；B 上午；C 鱼。",
+        "options": [],
+        "answer": {
+          "fr": "1 → B ; 2 → C ; 3 → A.",
+          "zh": "面包师上午接待猫，Paul 给鱼，Nora 想到晚上的鸡肉。",
+          "evidence": "Nora pense au poulet du soir"
+        }
+      },
+      {
+        "id": "b01-c03-v2-e1",
+        "group": "expression",
+        "type": "recall",
+        "fr": "Quand le chat vient-il chez Paul ?",
+        "zh": "猫什么时候去 Paul 家？",
+        "options": [],
+        "answer": {
+          "fr": "Il vient l’après-midi.",
+          "zh": "它下午来。 接受意思正确的自然改写。",
+          "evidence": "Paul pose du poisson dedans, et Minuit mange sans hésiter. Nora regarde le grand fauteuil bleu près de la fenêtre. « C’est sa place », dit Paul. Nora demande : « Il vient ici tous les jours ? » « Oui, l’après-midi. »"
+        }
+      },
+      {
+        "id": "b01-c03-v2-e2",
+        "group": "expression",
+        "type": "recall",
+        "fr": "Que mange le chat chez Paul ?",
+        "zh": "猫在 Paul 家吃什么？",
+        "options": [],
+        "answer": {
+          "fr": "Il mange du poisson.",
+          "zh": "它吃鱼。 接受意思正确的自然改写。",
+          "evidence": "Paul pose du poisson dedans, et Minuit mange sans hésiter. Nora regarde le grand fauteuil bleu près de la fenêtre. « C’est sa place », dit Paul. Nora demande : « Il vient ici tous les jours ? » « Oui, l’après-midi. »"
+        }
+      },
+      {
+        "id": "b01-c03-v2-e3",
+        "group": "expression",
+        "type": "retell",
+        "fr": "Raconte leur découverte en trois phrases.",
+        "zh": "用三句法语讲讲他们的发现。",
+        "options": [],
+        "answer": {
+          "fr": "Paul donne du poisson au chat. Nora appelle le boulanger. Ils découvrent que Minuit passe sa journée chez plusieurs voisins.",
+          "zh": "示例：Paul 喂鱼，Nora 打电话，邻居们拼出了猫一天的行程。 接受意思正确的自然改写。",
+          "evidence": "L’après-midi, Nora retrouve Paul devant son immeuble. Il l’invite à prendre un café chez lui. Le chat les suit et monte l’escalier avant eux. Dans le salon, une assiette attend déjà sous la table.\n\nPaul pose du poisson dedans, et Minuit mange sans hésiter. Nora regarde le grand fauteuil bleu près de la fenêtre. « C’est sa place », dit Paul. Nora demande : « Il vient ici tous les jours ? » « Oui, l’après-midi. »\n\nNora appelle le boulanger et lui raconte la visite. Le boulanger répète : « L’après-midi ? » « Alors, tout va bien : le matin, il dort chez moi. » Nora pense au poulet du soir et regarde Paul. Tous les deux regardent le chat. Minuit commence tranquillement à se laver."
+        }
+      }
+    ]
+  },
+  "b01-c04": {
+    "revision": 2,
+    "paragraphs": [
+      "Dimanche matin, la chaise de Nora reste vide. À midi, Paul descend avec une assiette de poisson encore pleine. Devant la boulangerie, le boulanger les attend, un peu inquiet.",
+      "Ils cherchent ensemble dans la rue, mais personne ne voit le chat. Paul appelle Capitaine et regarde sous les voitures. Le boulanger appelle Croissant et ouvre son sac de farine. Nora préfère regarder les fenêtres, car Minuit aime les entrées discrètes.",
+      "Au bout de la rue, elle remarque une trace blanche sur une porte. C’est la porte de la petite bibliothèque du quartier. Sur la vitre, une affiche annonce que la bibliothèque ouvre le dimanche. Nora pousse la porte et entend une femme parler doucement. Elle demande à quelqu’un de laisser sa place aux lecteurs."
+    ],
+    "items": [
+      {
+        "id": "b01-c04-v2-m1",
+        "group": "mixed",
+        "type": "choice",
+        "fr": "Pourquoi Nora regarde-t-elle les fenêtres ?",
+        "zh": "Nora 为什么留意窗户？",
+        "options": [
+          "Elle cherche une affiche de cinéma.",
+          "Minuit aime les entrées discrètes.",
+          "Elle veut acheter un appartement."
+        ],
+        "answer": {
+          "fr": "B. Minuit aime les entrées discrètes.",
+          "zh": "B。她根据猫喜欢悄悄进出的习惯寻找。",
+          "evidence": "car Minuit aime les entrées discrètes."
+        }
+      },
+      {
+        "id": "b01-c04-v2-m2",
+        "group": "mixed",
+        "type": "true-false",
+        "fr": "Vrai ou faux ? La bibliothèque est fermée ce dimanche. Justifiez.",
+        "zh": "判断并找依据：图书馆这个周日关门。",
+        "options": [],
+        "answer": {
+          "fr": "Faux. Une affiche annonce qu’elle ouvre le dimanche.",
+          "zh": "错。告示说周日开放。",
+          "evidence": "une affiche annonce que la bibliothèque ouvre le dimanche."
+        }
+      },
+      {
+        "id": "b01-c04-v2-m3",
+        "group": "mixed",
+        "type": "matching",
+        "fr": "Associez : 1. Paul ; 2. le boulanger ; 3. Nora — A. regarde sous les voitures ; B. remarque une trace sur une porte ; C. ouvre son sac de farine.",
+        "zh": "匹配：A 查看车底；B 注意到门上的痕迹；C 打开面粉袋。",
+        "options": [],
+        "answer": {
+          "fr": "1 → A ; 2 → C ; 3 → B.",
+          "zh": "各人根据猫的习惯，用不同方式寻找。",
+          "evidence": "Paul appelle Capitaine et regarde sous les voitures."
+        }
+      },
+      {
+        "id": "b01-c04-v2-e1",
+        "group": "expression",
+        "type": "recall",
+        "fr": "Pourquoi les voisins cherchent-ils le chat ?",
+        "zh": "邻居们为什么寻找猫？",
+        "options": [],
+        "answer": {
+          "fr": "Le chat ne vient pas comme d’habitude.",
+          "zh": "猫没有像平时那样来。 接受意思正确的自然改写。",
+          "evidence": "Dimanche matin, la chaise de Nora reste vide. À midi, Paul descend avec une assiette de poisson encore pleine. Devant la boulangerie, le boulanger les attend, un peu inquiet."
+        }
+      },
+      {
+        "id": "b01-c04-v2-e2",
+        "group": "expression",
+        "type": "recall",
+        "fr": "Quelle trace Nora voit-elle ?",
+        "zh": "Nora 发现什么痕迹？",
+        "options": [],
+        "answer": {
+          "fr": "Elle voit une trace blanche sur la porte.",
+          "zh": "她在门上看到一个白印。 接受意思正确的自然改写。",
+          "evidence": "Au bout de la rue, elle remarque une trace blanche sur une porte. C’est la porte de la petite bibliothèque du quartier. Sur la vitre, une affiche annonce que la bibliothèque ouvre le dimanche. Nora pousse la porte et entend une femme parler doucement. Elle demande à quelqu’un de laisser sa place aux lecteurs."
+        }
+      },
+      {
+        "id": "b01-c04-v2-e3",
+        "group": "expression",
+        "type": "retell",
+        "fr": "Raconte la recherche en trois phrases.",
+        "zh": "用三句法语讲讲寻找过程。",
+        "options": [],
+        "answer": {
+          "fr": "Les voisins cherchent le chat. Nora remarque une trace blanche. Elle entre dans la bibliothèque.",
+          "zh": "示例：邻居找猫，Nora 顺着白印找到图书馆。 接受意思正确的自然改写。",
+          "evidence": "Dimanche matin, la chaise de Nora reste vide. À midi, Paul descend avec une assiette de poisson encore pleine. Devant la boulangerie, le boulanger les attend, un peu inquiet.\n\nIls cherchent ensemble dans la rue, mais personne ne voit le chat. Paul appelle Capitaine et regarde sous les voitures. Le boulanger appelle Croissant et ouvre son sac de farine. Nora préfère regarder les fenêtres, car Minuit aime les entrées discrètes.\n\nAu bout de la rue, elle remarque une trace blanche sur une porte. C’est la porte de la petite bibliothèque du quartier. Sur la vitre, une affiche annonce que la bibliothèque ouvre le dimanche. Nora pousse la porte et entend une femme parler doucement. Elle demande à quelqu’un de laisser sa place aux lecteurs."
+        }
+      }
+    ]
+  },
+  "b01-c05": {
+    "revision": 2,
+    "paragraphs": [
+      "Minuit est là, sur une chaise, devant un livre ouvert. La femme se présente : elle s’appelle Lucie et travaille ici. Elle explique que le Professeur occupe souvent la meilleure place.",
+      "Nora regarde Paul, puis le boulanger : encore un autre nom. Lucie connaît bien le chat, car il habite chez elle. Son vrai nom est Minuit, et son collier porte son nom. Elle habite derrière la bibliothèque et laisse sa fenêtre ouverte.",
+      "Le dimanche, Minuit vient écouter les histoires pour les enfants. Enfin, il vient surtout dormir au milieu des enfants. Paul montre la photo du fauteuil, et le boulanger parle de sa boîte. Lucie rit et dit que Minuit aime beaucoup ses voisins. Nora précise que Minuit aime aussi beaucoup leurs cuisines."
+    ],
+    "items": [
+      {
+        "id": "b01-c05-v2-m1",
+        "group": "mixed",
+        "type": "choice",
+        "fr": "Qui est Lucie ?",
+        "zh": "Lucie 是谁？",
+        "options": [
+          "Une cliente du boulanger",
+          "Une employée de la bibliothèque chez qui habite Minuit",
+          "Une amie qui ne connaît pas le chat"
+        ],
+        "answer": {
+          "fr": "B. Une employée de la bibliothèque chez qui habite Minuit",
+          "zh": "B。她在图书馆工作，也是猫真正住处的主人。",
+          "evidence": "Lucie connaît bien le chat, car il habite chez elle."
+        }
+      },
+      {
+        "id": "b01-c05-v2-m2",
+        "group": "mixed",
+        "type": "true-false",
+        "fr": "Vrai ou faux ? Le chat reste toujours attentif pendant les histoires. Justifiez.",
+        "zh": "判断并找依据：讲故事时猫始终专心听。",
+        "options": [],
+        "answer": {
+          "fr": "Faux. Il vient surtout dormir au milieu des enfants.",
+          "zh": "错。叙述紧接着用 surtout dormir 作了幽默修正。",
+          "evidence": "il vient surtout dormir au milieu des enfants."
+        }
+      },
+      {
+        "id": "b01-c05-v2-m3",
+        "group": "mixed",
+        "type": "matching",
+        "fr": "Associez les lieux ou objets : 1. Paul ; 2. le boulanger ; 3. Lucie — A. une boîte ; B. un fauteuil ; C. la bibliothèque.",
+        "zh": "匹配人物与相关物品／地点：A 箱子；B 扶手椅；C 图书馆。",
+        "options": [],
+        "answer": {
+          "fr": "1 → B ; 2 → A ; 3 → C.",
+          "zh": "Paul 有扶手椅，面包师有箱子，Lucie 在图书馆工作。",
+          "evidence": "Paul montre la photo du fauteuil, et le boulanger parle de sa boîte."
+        }
+      },
+      {
+        "id": "b01-c05-v2-e1",
+        "group": "expression",
+        "type": "recall",
+        "fr": "Chez qui Minuit habite-t-il ?",
+        "zh": "Minuit 住在谁家？",
+        "options": [],
+        "answer": {
+          "fr": "Il habite chez Lucie.",
+          "zh": "它住在 Lucie 家。 接受意思正确的自然改写。",
+          "evidence": "Nora regarde Paul, puis le boulanger : encore un autre nom. Lucie connaît bien le chat, car il habite chez elle. Son vrai nom est Minuit, et son collier porte son nom. Elle habite derrière la bibliothèque et laisse sa fenêtre ouverte."
+        }
+      },
+      {
+        "id": "b01-c05-v2-e2",
+        "group": "expression",
+        "type": "recall",
+        "fr": "Pourquoi vient-il à la bibliothèque le dimanche ?",
+        "zh": "它星期天为什么来图书馆？",
+        "options": [],
+        "answer": {
+          "fr": "Il vient pendant les histoires pour les enfants, surtout pour dormir.",
+          "zh": "它在儿童故事时间过来，主要是睡觉。 接受意思正确的自然改写。",
+          "evidence": "Le dimanche, Minuit vient écouter les histoires pour les enfants. Enfin, il vient surtout dormir au milieu des enfants. Paul montre la photo du fauteuil, et le boulanger parle de sa boîte. Lucie rit et dit que Minuit aime beaucoup ses voisins. Nora précise que Minuit aime aussi beaucoup leurs cuisines."
+        }
+      },
+      {
+        "id": "b01-c05-v2-e3",
+        "group": "expression",
+        "type": "retell",
+        "fr": "Explique les différents noms du chat en trois phrases.",
+        "zh": "用三句法语介绍猫的几个名字。",
+        "options": [],
+        "answer": {
+          "fr": "Son vrai nom est Minuit. Paul l’appelle Capitaine et le boulanger l’appelle Croissant. À la bibliothèque, c’est le Professeur.",
+          "zh": "示例：一个真名，外加邻居们起的不同昵称。 接受意思正确的自然改写。",
+          "evidence": "Minuit est là, sur une chaise, devant un livre ouvert. La femme se présente : elle s’appelle Lucie et travaille ici. Elle explique que le Professeur occupe souvent la meilleure place.\n\nNora regarde Paul, puis le boulanger : encore un autre nom. Lucie connaît bien le chat, car il habite chez elle. Son vrai nom est Minuit, et son collier porte son nom. Elle habite derrière la bibliothèque et laisse sa fenêtre ouverte.\n\nLe dimanche, Minuit vient écouter les histoires pour les enfants. Enfin, il vient surtout dormir au milieu des enfants. Paul montre la photo du fauteuil, et le boulanger parle de sa boîte. Lucie rit et dit que Minuit aime beaucoup ses voisins. Nora précise que Minuit aime aussi beaucoup leurs cuisines."
+        }
+      }
+    ]
+  },
+  "b01-c06": {
+    "revision": 2,
+    "paragraphs": [
+      "Le soir, Nora invite ses trois voisins à manger chez elle. Paul apporte deux chaises, et Lucie en apporte une autre. Le boulanger arrive avec du pain et un gâteau au chocolat.",
+      "Cette fois, il y a quatre personnes et quatre chaises. Nora prépare sa soupe, et tout le monde parle du chat. Lucie remercie ses voisins, mais propose de ne plus lui donner à manger. Minuit a déjà ses repas chez elle et mange maintenant beaucoup trop.",
+      "Ils peuvent toujours lui offrir une place pour dormir et des caresses. Nora regarde sa chaise et demande où le chat va s’installer. Personne ne répond, car un bruit vient de la cuisine. Minuit dort déjà dans la boîte vide du gâteau. Devant lui, sur le carton, Nora écrit son cinquième nom : Monsieur le Directeur."
+    ],
+    "items": [
+      {
+        "id": "b01-c06-v2-m1",
+        "group": "mixed",
+        "type": "choice",
+        "fr": "Pourquoi Lucie veut-elle changer les habitudes des voisins ?",
+        "zh": "Lucie 为什么希望邻居改变习惯？",
+        "options": [
+          "Le chat mange trop.",
+          "Elle veut vendre le chat.",
+          "Le chat a peur des voisins."
+        ],
+        "answer": {
+          "fr": "A. Le chat mange trop.",
+          "zh": "A。猫在家已有饭吃，多处投喂让它吃得太多。",
+          "evidence": "Minuit a déjà ses repas chez elle et mange maintenant beaucoup trop."
+        }
+      },
+      {
+        "id": "b01-c06-v2-m2",
+        "group": "mixed",
+        "type": "true-false",
+        "fr": "Vrai ou faux ? Les voisins ne peuvent plus accueillir Minuit chez eux. Justifiez.",
+        "zh": "判断并找依据：邻居以后不能再接待 Minuit。",
+        "options": [],
+        "answer": {
+          "fr": "Faux. Ils peuvent lui offrir une place pour dormir et des caresses.",
+          "zh": "错。仍可留它睡觉、抚摸它，只是不再喂食。",
+          "evidence": "Ils peuvent toujours lui offrir une place pour dormir et des caresses."
+        }
+      },
+      {
+        "id": "b01-c06-v2-m3",
+        "group": "mixed",
+        "type": "matching",
+        "fr": "Associez : 1. Paul ; 2. Lucie ; 3. le boulanger — A. du pain et un gâteau ; B. deux chaises ; C. une chaise.",
+        "zh": "匹配每位客人带来的东西：A 面包和蛋糕；B 两把椅子；C 一把椅子。",
+        "options": [],
+        "answer": {
+          "fr": "1 → B ; 2 → C ; 3 → A.",
+          "zh": "Paul 两把椅子，Lucie 一把，面包师带食物。",
+          "evidence": "Paul apporte deux chaises, et Lucie en apporte une autre."
+        }
+      },
+      {
+        "id": "b01-c06-v2-e1",
+        "group": "expression",
+        "type": "recall",
+        "fr": "Comment Nora trouve-t-elle assez de chaises ?",
+        "zh": "Nora 怎样凑齐足够的椅子？",
+        "options": [],
+        "answer": {
+          "fr": "Paul apporte deux chaises et Lucie en apporte une.",
+          "zh": "Paul 带来两把，Lucie 带来一把，加上 Nora 原有的一把正好四把。 接受意思正确的自然改写。",
+          "evidence": "Le soir, Nora invite ses trois voisins à manger chez elle. Paul apporte deux chaises, et Lucie en apporte une autre. Le boulanger arrive avec du pain et un gâteau au chocolat."
+        }
+      },
+      {
+        "id": "b01-c06-v2-e2",
+        "group": "expression",
+        "type": "recall",
+        "fr": "Que demande Lucie aux voisins ?",
+        "zh": "Lucie 向邻居们提出什么请求？",
+        "options": [],
+        "answer": {
+          "fr": "Elle leur propose de ne plus donner à manger à Minuit.",
+          "zh": "她提议邻居们别再喂猫，因为它在家已有饭吃。 接受意思正确的自然改写。",
+          "evidence": "Cette fois, il y a quatre personnes et quatre chaises. Nora prépare sa soupe, et tout le monde parle du chat. Lucie remercie ses voisins, mais propose de ne plus lui donner à manger. Minuit a déjà ses repas chez elle et mange maintenant beaucoup trop."
+        }
+      },
+      {
+        "id": "b01-c06-v2-e3",
+        "group": "expression",
+        "type": "retell",
+        "fr": "Raconte la fin de l’histoire en trois phrases.",
+        "zh": "用三句法语讲讲故事结尾。",
+        "options": [],
+        "answer": {
+          "fr": "Les voisins mangent ensemble chez Nora. Ils décident de ne plus nourrir Minuit. Le chat préfère dormir dans la boîte du gâteau.",
+          "zh": "示例：邻居们聚餐，猫选择了蛋糕盒当床。 接受意思正确的自然改写。",
+          "evidence": "Le soir, Nora invite ses trois voisins à manger chez elle. Paul apporte deux chaises, et Lucie en apporte une autre. Le boulanger arrive avec du pain et un gâteau au chocolat.\n\nCette fois, il y a quatre personnes et quatre chaises. Nora prépare sa soupe, et tout le monde parle du chat. Lucie remercie ses voisins, mais propose de ne plus lui donner à manger. Minuit a déjà ses repas chez elle et mange maintenant beaucoup trop.\n\nIls peuvent toujours lui offrir une place pour dormir et des caresses. Nora regarde sa chaise et demande où le chat va s’installer. Personne ne répond, car un bruit vient de la cuisine. Minuit dort déjà dans la boîte vide du gâteau. Devant lui, sur le carton, Nora écrit son cinquième nom : Monsieur le Directeur."
+        }
+      }
+    ]
+  },
+  "topic-kitchen-k01": {
+    "revision": 2,
+    "paragraphs": [
+      "Vendredi soir, il pleut et Léa n’a aucune envie de sortir. Elle a invité sa voisine Maya à dîner, mais le réfrigérateur est presque vide : quelques carottes, deux pommes de terre et un oignon. Tom propose de commander une pizza.",
+      "« On peut quand même préparer une soupe ! » répond Léa. Tom lave les légumes dans l’évier, puis les épluche. Sur une planche à découper, il coupe les carottes en petits morceaux. Léa lui demande de faire des morceaux de taille semblable.",
+      "Pendant ce temps, elle fait revenir l’oignon dans une casserole avec un peu d’huile. Quand il devient tendre, elle ajoute les légumes et de l’eau. Tom veut mettre le couvercle et partir, mais Léa l’appelle : il faut d’abord attendre que l’eau commence à bouillir.",
+      "Quand de grosses bulles apparaissent, Léa baisse le feu. La soupe doit maintenant mijoter doucement. « Faire bouillir et laisser mijoter, ce n’est donc pas la même chose ? » demande Tom. Il reste près de la casserole et mélange de temps en temps.",
+      "Les légumes sont enfin tendres. Léa les mixe, puis goûte la soupe. Elle a mis un peu trop de sel ! Tom verse alors un peu d’eau chaude et mélange encore. Ils goûtent à nouveau : cette fois, la soupe leur plaît.",
+      "Maya arrive avec du pain. Tom pose les bols et les cuillères sur la table ; Léa apporte la casserole. Leur voisine demande la recette. Tom sourit : « Très simple : des légumes, un peu de patience… et quelqu’un pour surveiller le sel ! »"
+    ],
+    "items": [
+      {
+        "id": "topic-kitchen-k01-v2-1",
+        "group": "mixed",
+        "type": "choice",
+        "fr": "Pourquoi Léa décide-t-elle de préparer une soupe ?",
+        "zh": "莱娅为什么决定做汤？",
+        "options": [
+          "Pour utiliser les légumes et recevoir Maya.",
+          "Pour participer à un concours.",
+          "Parce que Maya déteste les pizzas.",
+          "Parce que Tom a déjà fait les courses."
+        ],
+        "answer": {
+          "fr": "Elle utilise les légumes qui restent pour recevoir Maya.",
+          "zh": "冰箱里剩下的食材可以做汤，用来招待邻居。",
+          "evidence": "Vendredi soir, il pleut et Léa n’a aucune envie de sortir. Elle a invité sa voisine Maya à dîner, mais le réfrigérateur est presque vide : quelques carottes, deux pommes de terre et un oignon. Tom propose de commander une pizza."
+        }
+      },
+      {
+        "id": "topic-kitchen-k01-v2-2",
+        "group": "mixed",
+        "type": "true-false-evidence",
+        "fr": "Tom peut quitter la cuisine dès que Léa ajoute l’eau. Vrai ou faux ?",
+        "zh": "加水以后，汤姆就可以立刻离开厨房了。对吗？",
+        "answer": {
+          "fr": "Faux. Il faut d’abord attendre que l’eau commence à bouillir.",
+          "zh": "第三段莱娅叫住他，要先等水开始沸腾。",
+          "evidence": "Pendant ce temps, elle fait revenir l’oignon dans une casserole avec un peu d’huile. Quand il devient tendre, elle ajoute les légumes et de l’eau. Tom veut mettre le couvercle et partir, mais Léa l’appelle : il faut d’abord attendre que l’eau commence à bouillir."
+        }
+      },
+      {
+        "id": "topic-kitchen-k01-v2-3",
+        "group": "mixed",
+        "type": "sequence",
+        "fr": "Remettez dans l’ordre : baisser le feu / couper les carottes / goûter / ajouter l’eau.",
+        "zh": "排序：调小火／切胡萝卜／尝味道／加水。",
+        "answer": {
+          "fr": "Couper les carottes → ajouter l’eau → baisser le feu → goûter.",
+          "zh": "按备菜、加水、调火、调味的时间顺序。",
+          "evidence": "« On peut quand même préparer une soupe ! » répond Léa. Tom lave les légumes dans l’évier, puis les épluche. Sur une planche à découper, il coupe les carottes en petits morceaux. Léa lui demande de faire des morceaux de taille semblable."
+        }
+      },
+      {
+        "id": "topic-kitchen-k01-v2-4",
+        "group": "mixed",
+        "type": "short-answer",
+        "fr": "Comment les deux amis corrigent-ils le goût de la soupe ?",
+        "zh": "他们怎样调整汤的味道？",
+        "answer": {
+          "fr": "Tom ajoute un peu d’eau chaude ; ils mélangent et goûtent à nouveau.",
+          "zh": "不是再加盐，而是加少许热水、搅拌并重尝。",
+          "evidence": "Les légumes sont enfin tendres. Léa les mixe, puis goûte la soupe. Elle a mis un peu trop de sel ! Tom verse alors un peu d’eau chaude et mélange encore. Ils goûtent à nouveau : cette fois, la soupe leur plaît."
+        }
+      },
+      {
+        "id": "topic-kitchen-k01-v2-5",
+        "group": "expression",
+        "type": "recall",
+        "fr": "Expliquez les trois étapes : éplucher, couper, faire revenir.",
+        "zh": "遮住正文，用三句话说明备菜和起锅。",
+        "answer": {
+          "fr": "Tom épluche les légumes. Il coupe les carottes en morceaux. Léa fait revenir l’oignon dans une casserole.",
+          "zh": "人物与动作合理、搭配准确即可。",
+          "evidence": "« On peut quand même préparer une soupe ! » répond Léa. Tom lave les légumes dans l’évier, puis les épluche. Sur une planche à découper, il coupe les carottes en petits morceaux. Léa lui demande de faire des morceaux de taille semblable."
+        }
+      },
+      {
+        "id": "topic-kitchen-k01-v2-6",
+        "group": "expression",
+        "type": "recall",
+        "fr": "Expliquez à Tom la différence entre faire bouillir et laisser mijoter.",
+        "zh": "用法语向汤姆解释“煮沸”和“慢炖”的区别。",
+        "answer": {
+          "fr": "On attend que l’eau fasse de grosses bulles, puis on baisse le feu et on laisse la soupe mijoter doucement.",
+          "zh": "抓住先沸腾、再调小火慢炖的过程。",
+          "evidence": "Quand de grosses bulles apparaissent, Léa baisse le feu. La soupe doit maintenant mijoter doucement. « Faire bouillir et laisser mijoter, ce n’est donc pas la même chose ? » demande Tom. Il reste près de la casserole et mélange de temps en temps."
+        }
+      },
+      {
+        "id": "topic-kitchen-k01-v2-7",
+        "group": "expression",
+        "type": "recall",
+        "fr": "Racontez le dîner en trois ou quatre phrases, avec le petit problème et sa solution.",
+        "zh": "用三四句复述晚餐，包含小意外和解决办法。",
+        "answer": {
+          "fr": "Léa et Tom préparent une soupe pour Maya. Tom coupe les légumes et Léa fait revenir l’oignon. La soupe est un peu trop salée, alors Tom ajoute de l’eau chaude. Maya arrive avec du pain.",
+          "zh": "参考表达可合理改写，不作为本人作答。",
+          "evidence": "Les légumes sont enfin tendres. Léa les mixe, puis goûte la soupe. Elle a mis un peu trop de sel ! Tom verse alors un peu d’eau chaude et mélange encore. Ils goûtent à nouveau : cette fois, la soupe leur plaît."
+        }
+      }
+    ]
+  },
+  "topic-kitchen-k02": {
+    "revision": 2,
+    "paragraphs": [
+      "Samedi midi, Tom a faim, mais il ne veut pas passer une heure dans la cuisine. Il trouve des champignons et du pain de la veille. Léa lui propose de préparer des tartines chaudes. « Cette fois, je m’occupe de la poêle ! » annonce-t-il.",
+      "Il nettoie les champignons, les sèche et les coupe en tranches. Léa hache un peu de persil sur la planche à découper. Elle sort deux assiettes et une spatule en bois pendant que Tom verse un peu d’huile dans la poêle.",
+      "Dès que l’huile est chaude, Tom ajoute tous les champignons. La poêle est trop pleine : les morceaux se touchent et de l’eau s’accumule au fond. « Ils ne dorent pas du tout ! » se plaint-il. Léa lui conseille d’en retirer une partie.",
+      "Tom garde seulement une couche de champignons dans la poêle. Il les fait sauter à feu assez vif et les retourne avec la spatule. Peu à peu, ils prennent une belle couleur. Il fait ensuite cuire le reste de la même manière.",
+      "Léa fait griller le pain. Tom voudrait ajouter le persil tout de suite, mais elle préfère le mettre à la fin. Ils salent, poivrent et mélangent les deux portions de champignons. La cuisine sent si bon que leur voisin frappe à la porte.",
+      "Ils partagent les tartines à trois. Tom explique fièrement qu’il a fait sauter les champignons : il n’a pas rempli la poêle d’huile pour les faire frire. Le voisin demande une deuxième tartine. Tom regarde Léa : « Heureusement qu’on n’a pas commandé de pizza ! »"
+    ],
+    "items": [
+      {
+        "id": "topic-kitchen-k02-v2-1",
+        "group": "mixed",
+        "type": "choice",
+        "fr": "Que veulent préparer Léa et Tom pour le déjeuner ?",
+        "zh": "他们想做什么午餐？",
+        "options": [
+          "Des tartines chaudes aux champignons.",
+          "Une soupe de légumes.",
+          "Des pommes de terre frites.",
+          "Une pizza au fromage."
+        ],
+        "answer": {
+          "fr": "Des tartines chaudes aux champignons.",
+          "zh": "面包和蘑菇组合成热面包片。",
+          "evidence": "Samedi midi, Tom a faim, mais il ne veut pas passer une heure dans la cuisine. Il trouve des champignons et du pain de la veille. Léa lui propose de préparer des tartines chaudes. « Cette fois, je m’occupe de la poêle ! » annonce-t-il."
+        }
+      },
+      {
+        "id": "topic-kitchen-k02-v2-2",
+        "group": "mixed",
+        "type": "true-false-evidence",
+        "fr": "Les champignons dorent bien dès que Tom les met tous dans la poêle. Vrai ou faux ?",
+        "zh": "蘑菇一次全下锅后就很快变金黄了。对吗？",
+        "answer": {
+          "fr": "Faux. La poêle est trop pleine et de l’eau s’accumule au fond.",
+          "zh": "锅太满，积水，汤姆抱怨没有上色。",
+          "evidence": "Dès que l’huile est chaude, Tom ajoute tous les champignons. La poêle est trop pleine : les morceaux se touchent et de l’eau s’accumule au fond. « Ils ne dorent pas du tout ! » se plaint-il. Léa lui conseille d’en retirer une partie."
+        }
+      },
+      {
+        "id": "topic-kitchen-k02-v2-3",
+        "group": "mixed",
+        "type": "sequence",
+        "fr": "Classez les actions : griller le pain / retirer des champignons / couper les champignons / faire sauter une couche.",
+        "zh": "排序：烤面包／取出部分蘑菇／切蘑菇／炒一层蘑菇。",
+        "answer": {
+          "fr": "Couper → retirer une partie → faire sauter une couche → griller le pain.",
+          "zh": "遵循正文动作顺序。",
+          "evidence": "Il nettoie les champignons, les sèche et les coupe en tranches. Léa hache un peu de persil sur la planche à découper. Elle sort deux assiettes et une spatule en bois pendant que Tom verse un peu d’huile dans la poêle."
+        }
+      },
+      {
+        "id": "topic-kitchen-k02-v2-4",
+        "group": "mixed",
+        "type": "short-answer",
+        "fr": "Qui fait quoi ? Tom : deux actions. Léa : deux actions.",
+        "zh": "汤姆和莱娅各做了什么？各找两个动作。",
+        "answer": {
+          "fr": "Tom coupe les champignons et les fait sauter. Léa hache le persil et fait griller le pain.",
+          "zh": "可以选择文中其他正确的人物分工。",
+          "evidence": "Il nettoie les champignons, les sèche et les coupe en tranches. Léa hache un peu de persil sur la planche à découper. Elle sort deux assiettes et une spatule en bois pendant que Tom verse un peu d’huile dans la poêle."
+        }
+      },
+      {
+        "id": "topic-kitchen-k02-v2-5",
+        "group": "expression",
+        "type": "recall",
+        "fr": "Pourquoi la première poêle ne donne-t-elle pas le résultat attendu ? Que fait Tom ensuite ?",
+        "zh": "回忆第一次下锅的问题，以及汤姆怎样调整。",
+        "answer": {
+          "fr": "La poêle est trop pleine. Tom retire une partie des champignons et les fait cuire en deux fois.",
+          "zh": "锅太满→分两批，因果清楚即可。",
+          "evidence": "Dès que l’huile est chaude, Tom ajoute tous les champignons. La poêle est trop pleine : les morceaux se touchent et de l’eau s’accumule au fond. « Ils ne dorent pas du tout ! » se plaint-il. Léa lui conseille d’en retirer une partie."
+        }
+      },
+      {
+        "id": "topic-kitchen-k02-v2-6",
+        "group": "expression",
+        "type": "recall",
+        "fr": "Expliquez la différence entre faire sauter et faire frire dans cette scène.",
+        "zh": "结合本篇，用法语解释快炒与油炸的区别。",
+        "answer": {
+          "fr": "Tom fait sauter les champignons avec un peu d’huile. Il ne les plonge pas dans beaucoup d’huile pour les faire frire.",
+          "zh": "按本场景区分做法，不要求背词典定义。",
+          "evidence": "Ils partagent les tartines à trois. Tom explique fièrement qu’il a fait sauter les champignons : il n’a pas rempli la poêle d’huile pour les faire frire. Le voisin demande une deuxième tartine. Tom regarde Léa : « Heureusement qu’on n’a pas commandé de pizza ! »"
+        }
+      },
+      {
+        "id": "topic-kitchen-k02-v2-7",
+        "group": "expression",
+        "type": "recall",
+        "fr": "Racontez le déjeuner en trois ou quatre phrases, avec au moins trois mots de cuisine.",
+        "zh": "用三四句复述午餐，至少用三个厨房词。",
+        "answer": {
+          "fr": "Tom coupe les champignons et les fait sauter dans une poêle. Il utilise une spatule. Léa hache le persil et fait griller le pain. Ils partagent les tartines avec un voisin.",
+          "zh": "示例使用 couper、faire sauter、poêle、spatule、hacher、griller，可合理换词。",
+          "evidence": "Léa fait griller le pain. Tom voudrait ajouter le persil tout de suite, mais elle préfère le mettre à la fin. Ils salent, poivrent et mélangent les deux portions de champignons. La cuisine sent si bon que leur voisin frappe à la porte."
+        }
+      }
+    ]
+  },
+  "topic-kitchen-k03": {
+    "revision": 2,
+    "paragraphs": [
+      "Dimanche, Léa et Tom invitent deux amis à dîner. Ils veulent préparer des légumes de deux façons : des pommes de terre rôties au four et du brocoli à la vapeur. Tom pense qu’il suffit de tout commencer en même temps pour manger ensemble.",
+      "Léa n’est pas de cet avis. Elle allume d’abord le four. Tom épluche les pommes de terre, les coupe et les mélange avec un peu d’huile et des herbes. Il les met dans un plat, puis glisse le plat dans le four.",
+      "Pendant que les pommes de terre cuisent, Léa lave le brocoli et le coupe en petits bouquets. Elle verse de l’eau dans une casserole, pose un panier vapeur au-dessus et vérifie que les légumes ne touchent pas l’eau. Tom prépare les assiettes.",
+      "Un peu plus tard, Léa allume la plaque de cuisson. L’eau chauffe, puis la vapeur monte vers le panier. Tom veut ouvrir le couvercle toutes les minutes pour regarder. « Laisse-le fermé un moment, sinon la vapeur s’échappe ! » lui dit Léa.",
+      "Les amis arrivent. Une personne sort le yaourt du réfrigérateur, une autre coupe du citron. Ensemble, ils préparent une sauce avec du poivre et un peu de sel. Tom vérifie les pommes de terre ; Léa goûte un petit morceau de brocoli.",
+      "Tout est prêt presque en même temps. Les pommes de terre sont dorées, le brocoli est tendre et la sauce apporte de la fraîcheur. À table, Tom résume sa leçon : « Au four, à la vapeur… chaque méthode a son rythme. Heureusement que Léa a pensé à commencer par le four ! »"
+    ],
+    "items": [
+      {
+        "id": "topic-kitchen-k03-v2-1",
+        "group": "mixed",
+        "type": "choice",
+        "fr": "Pourquoi Léa commence-t-elle par le four ?",
+        "zh": "莱娅为什么先开烤箱？",
+        "options": [
+          "Pour organiser les deux cuissons et servir les plats ensemble.",
+          "Parce que le brocoli doit cuire dans le four.",
+          "Parce que les invités ont déjà mangé.",
+          "Parce que la casserole ne fonctionne pas."
+        ],
+        "answer": {
+          "fr": "Les deux préparations n’ont pas le même rythme ; elle veut que tout soit prêt ensemble.",
+          "zh": "结尾点明，要照顾两种做法各自的节奏，让菜差不多同时完成。",
+          "evidence": "Tout est prêt presque en même temps. Les pommes de terre sont dorées, le brocoli est tendre et la sauce apporte de la fraîcheur. À table, Tom résume sa leçon : « Au four, à la vapeur… chaque méthode a son rythme. Heureusement que Léa a pensé à commencer par le four ! »"
+        }
+      },
+      {
+        "id": "topic-kitchen-k03-v2-2",
+        "group": "mixed",
+        "type": "true-false-evidence",
+        "fr": "Le brocoli est plongé dans l’eau. Vrai ou faux ?",
+        "zh": "西兰花直接泡在水里。对吗？",
+        "answer": {
+          "fr": "Faux. Il est dans le panier, au-dessus de l’eau, sans la toucher.",
+          "zh": "第三段明确说明水在下、蒸篮在上，菜不碰水。",
+          "evidence": "Pendant que les pommes de terre cuisent, Léa lave le brocoli et le coupe en petits bouquets. Elle verse de l’eau dans une casserole, pose un panier vapeur au-dessus et vérifie que les légumes ne touchent pas l’eau. Tom prépare les assiettes."
+        }
+      },
+      {
+        "id": "topic-kitchen-k03-v2-3",
+        "group": "mixed",
+        "type": "matching",
+        "fr": "Associez chaque objet à son rôle : le four / le panier vapeur / le réfrigérateur.",
+        "zh": "把烤箱、蒸篮、冰箱分别与本篇用途配对。",
+        "answer": {
+          "fr": "Le four : les pommes de terre. Le panier vapeur : le brocoli. Le réfrigérateur : le yaourt.",
+          "zh": "根据实际放入、拿出的食物匹配。",
+          "evidence": "Les amis arrivent. Une personne sort le yaourt du réfrigérateur, une autre coupe du citron. Ensemble, ils préparent une sauce avec du poivre et un peu de sel. Tom vérifie les pommes de terre ; Léa goûte un petit morceau de brocoli."
+        }
+      },
+      {
+        "id": "topic-kitchen-k03-v2-4",
+        "group": "mixed",
+        "type": "short-answer",
+        "fr": "Pourquoi Léa demande-t-elle à Tom de laisser le couvercle fermé ?",
+        "zh": "莱娅为何让汤姆先盖好锅盖？",
+        "answer": {
+          "fr": "Parce que la vapeur s’échappe quand on ouvre le couvercle.",
+          "zh": "重点是保留蒸气，正文没有要求一直不许查看。",
+          "evidence": "Un peu plus tard, Léa allume la plaque de cuisson. L’eau chauffe, puis la vapeur monte vers le panier. Tom veut ouvrir le couvercle toutes les minutes pour regarder. « Laisse-le fermé un moment, sinon la vapeur s’échappe ! » lui dit Léa."
+        }
+      },
+      {
+        "id": "topic-kitchen-k03-v2-5",
+        "group": "expression",
+        "type": "recall",
+        "fr": "Décrivez la préparation des pommes de terre en trois étapes.",
+        "zh": "回忆土豆入烤箱之前的三步准备。",
+        "answer": {
+          "fr": "Tom épluche les pommes de terre, les coupe, puis les mélange avec de l’huile et des herbes.",
+          "zh": "三步顺序和食材正确即可。",
+          "evidence": "Léa n’est pas de cet avis. Elle allume d’abord le four. Tom épluche les pommes de terre, les coupe et les mélange avec un peu d’huile et des herbes. Il les met dans un plat, puis glisse le plat dans le four."
+        }
+      },
+      {
+        "id": "topic-kitchen-k03-v2-6",
+        "group": "expression",
+        "type": "recall",
+        "fr": "Expliquez à quelqu’un comment le brocoli cuit à la vapeur dans cette scène.",
+        "zh": "用法语说明本篇的西兰花怎样蒸熟。",
+        "answer": {
+          "fr": "On met le brocoli dans un panier au-dessus de l’eau. L’eau chauffe et la vapeur monte vers les légumes.",
+          "zh": "保留蒸篮在上、菜不泡水的关系。",
+          "evidence": "Pendant que les pommes de terre cuisent, Léa lave le brocoli et le coupe en petits bouquets. Elle verse de l’eau dans une casserole, pose un panier vapeur au-dessus et vérifie que les légumes ne touchent pas l’eau. Tom prépare les assiettes."
+        }
+      },
+      {
+        "id": "topic-kitchen-k03-v2-7",
+        "group": "expression",
+        "type": "recall",
+        "fr": "Racontez le repas et ce que Tom apprend, en trois ou quatre phrases.",
+        "zh": "用三四句复述晚餐，并说明汤姆学到了什么。",
+        "answer": {
+          "fr": "Léa et Tom préparent des pommes de terre au four et du brocoli à la vapeur. Leurs amis font une sauce au yaourt. Les plats sont prêts presque ensemble. Tom comprend que chaque méthode a son rythme.",
+          "zh": "情节、分工和最后的认识连贯即可。",
+          "evidence": "Tout est prêt presque en même temps. Les pommes de terre sont dorées, le brocoli est tendre et la sauce apporte de la fraîcheur. À table, Tom résume sa leçon : « Au four, à la vapeur… chaque méthode a son rythme. Heureusement que Léa a pensé à commencer par le four ! »"
+        }
+      }
+    ]
+  },
+  "r11": {
+    "revision": 1,
+    "paragraphs": [
+      "Tous les jeudis, Nina et Karim se retrouvent dans la petite salle de leur immeuble pour jouer aux cartes. Mais actuellement, la salle est fermée : on repeint les murs. Nina a prévenu tout le monde, sauf Monsieur Vidal, qui n’a pas de téléphone portable.",
+      "À sept heures, Nina le trouve devant la salle avec son jeu de cartes à la main. « Ça m’agace. La semaine dernière, j’ai attendu ici pendant vingt minutes. Aujourd’hui, je suis encore descendu pour rien ! »",
+      "Karim descend avec deux chaises. Il propose de jouer au fond du hall. Monsieur Vidal regarde les chaises et sourit : « Et la table ? » Nina remonte chez elle chercher une petite table pliante. Pendant ce temps, Karim accroche un mot à la porte de la salle pour indiquer où ils jouent.",
+      "À huit heures, ils sont cinq autour de la table. Deux voisins sont venus après avoir lu le mot. La salle rouvre jeudi prochain, mais Monsieur Vidal a déjà une autre idée : « S’il fait beau, on joue dans la cour ! »"
+    ],
+    "items": [
+      {
+        "group": "mixed",
+        "fr": "Pourquoi les joueurs doivent-ils changer de lieu ?",
+        "zh": "为什么打牌的人需要换地方？",
+        "answer": {
+          "fr": "A. On repeint les murs de leur salle.",
+          "zh": "他们平时打牌的活动室在重新粉刷。",
+          "evidence": "Mais actuellement, la salle est fermée : on repeint les murs."
+        },
+        "id": "r11-v1-m1",
+        "type": "choice",
+        "options": [
+          "On repeint les murs de leur salle.",
+          "Il y a trop de joueurs dans la salle.",
+          "La salle est réservée pour une autre activité."
+        ]
+      },
+      {
+        "group": "mixed",
+        "fr": "Vrai ou faux ? Monsieur Vidal attend encore vingt minutes ce jeudi. Corrigez si nécessaire.",
+        "zh": "判断正误，必要时改正。维达尔先生这个周四又等了二十分钟。",
+        "answer": {
+          "fr": "Faux. Il a attendu vingt minutes la semaine dernière.",
+          "zh": "错。等二十分钟是上周的事。",
+          "evidence": "La semaine dernière, j’ai attendu ici pendant vingt minutes."
+        },
+        "id": "r11-v1-m2",
+        "type": "true-false",
+        "options": []
+      },
+      {
+        "group": "mixed",
+        "fr": "Associez : 1. Nina, 2. Karim, 3. Monsieur Vidal — A. le jeu de cartes, B. les chaises, C. la table.",
+        "zh": "把三个人与对应的东西配对。A 一副牌，B 椅子，C 桌子。",
+        "answer": {
+          "fr": "1 → C, 2 → B, 3 → A.",
+          "zh": "妮娜找来桌子，卡里姆拿了椅子，维达尔先生手里拿着一副牌。",
+          "evidence": "À sept heures, Nina le trouve devant la salle avec son jeu de cartes à la main. « Ça m’agace. La semaine dernière, j’ai attendu ici pendant vingt minutes. Aujourd’hui, je suis encore descendu pour rien ! »\n\nKarim descend avec deux chaises. Il propose de jouer au fond du hall. Monsieur Vidal regarde les chaises et sourit : « Et la table ? » Nina remonte chez elle chercher une petite table pliante. Pendant ce temps, Karim accroche un mot à la porte de la salle pour indiquer où ils jouent."
+        },
+        "id": "r11-v1-m3",
+        "type": "matching",
+        "options": []
+      },
+      {
+        "group": "mixed",
+        "fr": "Comment les deux voisins ont-ils trouvé le groupe ?",
+        "zh": "两位邻居是怎么找到大家的？",
+        "answer": {
+          "fr": "Ils ont lu le mot à la porte de la salle.",
+          "zh": "他们看了活动室门上的字条。",
+          "evidence": "Deux voisins sont venus après avoir lu le mot."
+        },
+        "id": "r11-v1-m4",
+        "type": "short-answer",
+        "options": []
+      },
+      {
+        "group": "expression",
+        "fr": "Expliquez en une ou deux phrases pourquoi Monsieur Vidal est venu quand même à la salle.",
+        "zh": "用一两句话说说，为什么维达尔先生还是来到了活动室。",
+        "answer": {
+          "fr": "Monsieur Vidal n’a pas de téléphone portable. Nina ne l’a pas prévenu que la salle était fermée.",
+          "zh": "维达尔先生没有手机，妮娜没通知他活动室关了。",
+          "evidence": "Nina a prévenu tout le monde, sauf Monsieur Vidal, qui n’a pas de téléphone portable."
+        },
+        "id": "r11-v1-e1",
+        "type": "recall",
+        "options": []
+      },
+      {
+        "group": "expression",
+        "fr": "Comment Nina et Karim ont-ils organisé la partie dans le hall ?",
+        "zh": "说说妮娜和卡里姆怎样在大厅组织这场牌局。",
+        "answer": {
+          "fr": "Karim a proposé de jouer dans le hall et a apporté des chaises. Nina est allée chercher une table.",
+          "zh": "卡里姆提议在大厅打牌并搬来椅子，妮娜去拿桌子。也可以补充卡里姆挂了字条。",
+          "evidence": "Karim descend avec deux chaises. Il propose de jouer au fond du hall. Monsieur Vidal regarde les chaises et sourit : « Et la table ? » Nina remonte chez elle chercher une petite table pliante. Pendant ce temps, Karim accroche un mot à la porte de la salle pour indiquer où ils jouent."
+        },
+        "id": "r11-v1-e2",
+        "type": "recall",
+        "options": []
+      },
+      {
+        "group": "expression",
+        "fr": "Racontez cette soirée en trois ou quatre phrases. Terminez par l’idée de Monsieur Vidal pour la semaine suivante.",
+        "zh": "用三到四句话复述这个晚上，最后说说维达尔先生对下周的提议。",
+        "answer": {
+          "fr": "La salle était fermée, alors les voisins ont joué dans le hall. Nina et Karim ont trouvé une table et des chaises. Deux voisins les ont rejoints après avoir lu le mot. Pour jeudi prochain, Monsieur Vidal propose de jouer dans la cour s’il fait beau.",
+          "zh": "活动室关了，邻居们改到大厅打牌。妮娜和卡里姆找来了桌椅。两位邻居看了字条后也来了。维达尔先生提议下周四天气好就在院子里打牌。",
+          "evidence": "À huit heures, ils sont cinq autour de la table. Deux voisins sont venus après avoir lu le mot. La salle rouvre jeudi prochain, mais Monsieur Vidal a déjà une autre idée : « S’il fait beau, on joue dans la cour ! »"
+        },
+        "id": "r11-v1-e3",
+        "type": "retell",
+        "options": []
+      }
+    ]
+  }
+}

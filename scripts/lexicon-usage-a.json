@@ -1719,12 +1719,22 @@
   "V0066": {
     "lemma": "avis",
     "pos": "名词·阳性",
-    "summary": "意见；看法。",
+    "summary": "意见、看法；通知、公告。",
     "uses": [
       {
-        "title": "前者是发表意见",
+        "title": "发表意见或表达看法",
         "pattern": "donner son avis / à mon avis",
         "explain": "前者是发表意见，后者引出在我看来；avis单复数拼写相同。"
+      },
+      {
+        "title": "通知、公告",
+        "pattern": "afficher un avis / publier un avis",
+        "explain": "指面向有关人员发布的书面通知。afficher un avis 表示张贴通知，publier un avis 表示发布公告。"
+      },
+      {
+        "title": "通知",
+        "pattern": "afficher un avis",
+        "explain": "afficher un avis；un avis de fermeture；另有意见义"
       }
     ],
     "forms": [
@@ -1736,6 +1746,15 @@
       {
         "fr": "À mon avis, il faut demander l’avis des voisins.",
         "zh": "我认为，应当征求邻居的意见。"
+      },
+      {
+        "fr": "La mairie a affiché un avis pour annoncer la fermeture de la piscine.",
+        "zh": "市政府贴出通知，告知大家游泳池将关闭。"
+      },
+      {
+        "fr": "Un avis à l’entrée annonce que la piscine sera fermée lundi.",
+        "zh": "入口处的一则通知说游泳池周一关闭。",
+        "meaning": "通知"
       }
     ],
     "reviewed": "2026-10-28",

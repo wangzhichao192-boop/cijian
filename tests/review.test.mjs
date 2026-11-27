@@ -48,14 +48,14 @@ test('mastery cancellation wins over an offline device and old backup cannot res
 });
 
 
-test('optional free review includes today and future-due words while respecting topic and learned preferences',()=>{
+test('optional free review skips today’s completed work and respects topic and learned preferences',()=>{
  const cards=[{id:'a',wordId:'V0001',group:'生活日常',revision:1},{id:'b',wordId:'V0002',group:'生活日常',revision:1},{id:'c',wordId:'V0003',group:'生活日常',revision:1},{id:'d',wordId:'V0004',group:'出行通知',revision:1}];
  const words=cards.map(c=>({id:c.wordId,review:{suggestedDate:'2099-01-01'}}));
  const events=[{id:'today',cardId:'a',wordId:'V0001',at:new Date().toISOString(),correct:true,revision:1}];
  const masteredOps=[{wordId:'V0003',saved:true}];
  assert.deepEqual(makeRound(cards,{words,events,masteredOps,topic:'生活日常'}),[]);
  const free=makeRound(cards,{mode:'free',words,events,masteredOps,topic:'生活日常'});
- assert.deepEqual(new Set(free),new Set(['a','b']));assert.equal(free.length,2);
+ assert.deepEqual(free,['b']);
 });
 
 test('a renewing due pile cannot starve undated baseline words',()=>{
@@ -65,9 +65,25 @@ test('a renewing due pile cannot starve undated baseline words',()=>{
  assert.equal(queue[3].card.id,'card8');assert.equal(queue.length,9);
  assert.deepEqual(queue,reviewQueue(cards,{words,today:'2026-10-24'}));
 });
-test('free review starts with unseen words and leaves the most recently practised last',()=>{
- const cards=[a,b,c],events=[attempt('2026-10-21',true,false,a),attempt('2026-10-23',true,false,b)];
- assert.deepEqual(makeRound(cards,{mode:'free',events}),[c.id,a.id,b.id]);
+test('free review skips dates with no work and sorts future tasks by due date',()=>{
+ const today='2026-11-19';
+ const cards=[a,b,c],words=[
+  {id:a.wordId,review:{suggestedDate:'2026-11-26'}},
+  {id:b.wordId,review:{suggestedDate:'2026-11-21'}},
+  {id:c.wordId,review:{suggestedDate:'2026-11-22'}},
+ ];
+ const events=[attempt('2026-10-21',true,false,a),attempt('2026-11-15',true,false,b)];
+ assert.deepEqual(makeRound(cards,{mode:'free',words,events,seed:today}),[b.id,c.id,a.id]);
+ const answer={...attempt(today,true,false,b),reviewAhead:true};
+ assert.deepEqual(makeRound(cards,{mode:'free',words,events:[...events,answer],seed:today}),[c.id,a.id]);
+});
+test('a successful pulled-forward quiz starts the same interval on the day it was done',()=>{
+ const prior=attempt('2026-11-18',true,false,a),today='2026-11-19';
+ const early={...attempt(today,true,false,a),reviewAhead:true};
+ assert.equal(reviewSchedule(a,{},[prior]).due,'2026-11-21');
+ const resumed=reviewSchedule(a,{},[prior,early]);
+ assert.equal(resumed.stage,0);
+ assert.equal(resumed.due,'2026-11-22');
 });
 test('standalone choice evidence survives backup and cannot masquerade as sentence evidence',()=>{
  const card={...a,kind:'word',example:'avoir'},e={...attempt('2026-10-20'),type:'word-meaning-choice'};

@@ -856,6 +856,11 @@
         "title": "镜片",
         "pattern": "une lentille / des lentilles de contact",
         "explain": "光学镜片义靠上下文区分。"
+      },
+      {
+        "title": "隐形眼镜",
+        "pattern": "porter des lentilles (de contact)",
+        "explain": "porter des lentilles (de contact)；也可指扁豆或光学透镜"
       }
     ],
     "forms": [
@@ -867,6 +872,11 @@
       {
         "fr": "Je prépare des lentilles avec des carottes.",
         "zh": "我用扁豆和胡萝卜做菜。"
+      },
+      {
+        "fr": "Elle retire ses lentilles avant de se coucher.",
+        "zh": "她睡前摘下隐形眼镜。",
+        "meaning": "隐形眼镜"
       }
     ],
     "reviewed": "2026-10-28",

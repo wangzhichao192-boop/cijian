@@ -15806,5 +15806,70 @@
     "example": "Le chien porte un collier vert.",
     "translation": "这只狗戴着一个绿色项圈。",
     "revision": 2
+  },
+  {
+    "id": "V1352",
+    "answer": "刹车、制动器",
+    "distractors": [
+      "加速器",
+      "车把",
+      "脚踏板"
+    ],
+    "target": "frein",
+    "example": "Le frein arrière ne fonctionne plus.",
+    "translation": "后刹车坏了。",
+    "revision": 2
+  },
+  {
+    "id": "V1353",
+    "answer": "工作坊（动手学习的活动）",
+    "distractors": [
+      "个人展览",
+      "竞速比赛",
+      "营业时间"
+    ],
+    "target": "atelier",
+    "example": "La médiathèque propose un atelier d’écriture pour les adolescents.",
+    "translation": "媒体图书馆为青少年开设写作工作坊。",
+    "revision": 2
+  },
+  {
+    "id": "V1354",
+    "answer": "工具",
+    "distractors": [
+      "零件",
+      "材料",
+      "说明书"
+    ],
+    "target": "outil",
+    "example": "J’ai besoin d’un outil pour serrer cette vis.",
+    "translation": "我需要一件工具来拧紧这颗螺丝。",
+    "revision": 2
+  },
+  {
+    "id": "V1355",
+    "answer": "给……充气",
+    "distractors": [
+      "清洗",
+      "折叠",
+      "修补"
+    ],
+    "target": "gonfler",
+    "example": "Il faut gonfler le matelas avant de dormir dessus.",
+    "translation": "要先给气垫充好气，才能睡在上面。",
+    "revision": 2
+  },
+  {
+    "id": "V1356",
+    "answer": "轮胎",
+    "distractors": [
+      "车轮轴",
+      "挡泥板",
+      "保险杠"
+    ],
+    "target": "pneu",
+    "example": "Le garagiste a changé le pneu crevé de la voiture.",
+    "translation": "修车师傅换掉了汽车扎破的轮胎。",
+    "revision": 2
   }
 ]

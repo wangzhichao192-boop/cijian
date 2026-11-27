@@ -1,9 +1,12 @@
 import fs from 'node:fs';
 import {sentences} from '../public/context.js';
-import {validateBackup,senseKey} from '../public/core.js';
+import {validateBackup,senseKey,withStudyCatalog} from '../public/core.js';
+import {FIRST_REVIEW_DATES} from '../public/review-intake.js';
 const data=JSON.parse(fs.readFileSync('public/data.json')),reader=JSON.parse(fs.readFileSync('public/reader-data.json')),source=JSON.parse(fs.readFileSync('scripts/review-source.json'));
 for(const card of data.cards)if(source.senseAliases[card.id])card.senseId=source.senseAliases[card.id];
-const checked=validateBackup({version:1,events:source.events,favorites:[]},data.cards,data.words,JSON.parse(fs.readFileSync('public/card-history.json')));
+const study=JSON.parse(fs.readFileSync('public/study-data.json'));
+const merged=withStudyCatalog(data,study);
+const checked=validateBackup({version:1,events:source.events,favorites:[]},merged.cards,merged.words,[...JSON.parse(fs.readFileSync('public/card-history.json')),...study.history]);
 for(const e of checked.events){
  if(e.type==='self-reported-forgot'){
   if(!e.senseId||!e.context.trim()||!e.meaning.trim())throw Error('Shared self-report requires a verified sense and actual report context: '+e.id);
@@ -13,6 +16,12 @@ for(const e of checked.events){
  if(!data.articles.some(a=>a.id===e.articleId&&e.context&&a.paragraphs.some(p=>p.includes(e.context))))throw Error('Reading evidence must use exact actual body context: '+e.id);
 }
 data.reviewEvents=checked.events;
+const byCardId = new Map(data.cards.map(card=>[card.id,card]));
+for (const [cardId,date] of Object.entries(FIRST_REVIEW_DATES)) {
+ const card=byCardId.get(cardId);
+ if (!card) throw Error('Unknown first-review question: '+cardId);
+ card.firstReviewDate=date;
+}
 const norm=s=>s.replace(/[\s。，；、：？！…,.!?;:（）()]/g,'');
 for(const a of data.articles){
  const found=new Map();

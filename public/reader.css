@@ -13,3 +13,18 @@ html{scrollbar-gutter:stable}.help-is-open{overflow:hidden}.section-kicker{font-
 #reading-suggestions{margin-bottom:20px}.reading-completion .button-row{flex-wrap:wrap}.reading-completion button{max-width:100%}
 
 .review-reading-plan strong,#reading-suggestions .text-btn{overflow-wrap:anywhere;white-space:normal}.review-reading-plan .button-row{flex-wrap:wrap}
+
+.exercise-option-translations {
+  margin: .35rem 0 .75rem;
+  font-size: .9rem;
+  color: var(--ink);
+}
+.exercise-option-translations summary {
+  min-height: 36px;
+  align-content: center;
+  cursor: pointer;
+}
+.exercise-option-translations ol {
+  margin: .15rem 0 .45rem;
+  padding-inline-start: 1.5rem;
+}

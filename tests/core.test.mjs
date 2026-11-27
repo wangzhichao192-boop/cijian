@@ -1,12 +1,14 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import {readFileSync} from 'node:fs';
+import path from 'node:path';
 import {dayKey,normalize,makeRound,mistakeIds,firstToday,validateBackup,mergeBackup,emptyState} from '../public/core.js';
+import {resolveStudyRoot} from '../scripts/study-paths.mjs';
 const data=JSON.parse(readFileSync(new URL('../public/data.json',import.meta.url)));
 const card=data.cards[0];
 const event=(id,correct,at='2026-10-16T02:00:00.000Z')=>({id,sessionId:'test',cardId:card.id,wordId:card.wordId,at,choice:correct?card.answer:card.distractors[0],correct,type:'contextual-meaning-choice'});
 test('complete snapshot and all questions reference existing words with four distinct choices',()=>{
-  const source=readFileSync(new URL('../../../单词库.md',import.meta.url),'utf8');assert.deepEqual(data.words.filter(w=>!w.referenceOnly).map(w=>w.id),[...source.matchAll(/^### .+ · (V\d+)/gm)].map(m=>m[1]));assert.ok(data.cards.length>=80);
+  const source=readFileSync(path.join(resolveStudyRoot(),'单词库.md'),'utf8');assert.deepEqual(data.words.filter(w=>!w.referenceOnly).map(w=>w.id),[...source.matchAll(/^### .+ · (V\d+)/gm)].map(m=>m[1]));assert.ok(data.cards.length>=80);
   assert.equal(new Set(data.words.map(w=>w.id)).size,data.words.length);
   assert.deepEqual(new Set(data.cards.map(c=>c.wordId)),new Set(data.words.map(w=>w.id)),'Every learned vocabulary entry needs a usable quiz');
   for(const c of data.cards){assert.ok(data.words.some(w=>w.id===c.wordId));assert.ok(c.example.toLowerCase().includes(c.target.toLowerCase()));assert.equal(new Set([c.answer,...c.distractors]).size,4);assert.ok(c.translation);}

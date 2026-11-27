@@ -1,5 +1,5 @@
 import test from 'node:test';import assert from 'node:assert/strict';
-import {reviewSchedule,reviewQueue,validateBackup,mergeBackup,emptyState,firstToday,latestResults,readingAssignments,completedSenses} from '../public/core.js';
+import {reviewSchedule,reviewQueue,validateBackup,mergeBackup,emptyState,firstToday,latestResults,readingAssignments,completedSenses,dailyReviewPlan,makeRound,generalReadingCandidates,compareReadingPriority,scheduledReadingCandidates} from '../public/core.js';
 const c={id:'V0001-01',wordId:'V0001',revision:1,answer:'意思',example:'Un mot.',distractors:['a','b','c']},other={...c,id:'V0001-02'},words=[{id:c.wordId,review:{suggestedDate:'2026-10-20'}}];
 const base=(id,day)=>({id,sessionId:'reading:one',wordId:c.wordId,senseId:c.id,articleId:'r01',at:day+'T02:00:00.000Z',context:'Un mot.',meaning:'意思'});
 const reading=(id,day,outcome='understood')=>({...base(id,day),type:'reading-review',outcome});
@@ -41,3 +41,66 @@ test('same-day correction never lengthens a failed reading and unscoped forgetti
 });
 
 test('incidental reading before a known initial due date preserves the date',()=>{assert.equal(reviewSchedule(c,{id:c.wordId,review:{suggestedDate:'2026-11-10'}},[reading('early','2026-10-20')]).due,'2026-11-10');});
+
+test('a reserved short-reading sense stays out of quizzes across days until the same short is completed',()=>{
+ const card={id:'s1',wordId:'w1',answer:'a'},word={id:card.wordId,review:{suggestedDate:'2026-11-19'}};
+ const plan={id:'hold',sessionId:'p1',type:'reading-plan',wordId:card.wordId,senseId:card.id,articleId:'r08',
+  at:'2026-11-19T03:00:00Z',context:'Il répare son vélo.',meaning:'a',action:'assign',hold:true};
+ const reading={...plan,id:'general',sessionId:'r1',type:'reading-review',at:'2026-11-21T03:00:00Z',outcome:'understood',articleId:'b01-c01',readingMode:'general'};
+ delete reading.action;delete reading.hold;
+ const options={words:[word],events:[plan,reading],today:'2026-11-21'};
+ assert.equal(readingAssignments(options.events,options.today).get(card.id),plan);
+ assert.deepEqual(dailyReviewPlan([card],options).readingHolds,[plan]);
+ assert.equal(dailyReviewPlan([card],options).completedCount,0);
+ assert.equal(reviewSchedule(card,word,options.events).due,'2026-11-19');
+ assert.equal(reviewSchedule(card,word,options.events).proficiency,1);
+ for(const mode of ['daily','free','mistakes','favorites','single']){
+  assert.deepEqual(makeRound([card],{...options,seed:options.today,mode,favorites:[word.id],...(mode==='single'?{ids:[card.id]}:{})}),[]);
+ }
+ const done={...reading,id:'done',articleId:plan.articleId,at:'2026-11-21T04:00:00Z',readingMode:'scheduled'};
+ const completed=[...options.events,done];
+ assert.equal(readingAssignments(completed,options.today).size,0);
+ assert.equal(reviewSchedule(card,word,completed).due,'2026-11-24');
+ assert.equal(dailyReviewPlan([card],{...options,events:completed}).completedCount,1);
+ assert.deepEqual(validateBackup({version:1,events:[plan,reading,done],favorites:[]},[card],[word]).events.map(e=>e.hold||e.readingMode),[true,'general','scheduled']);
+ const released={...plan,id:'release',at:done.at,action:'release'};delete released.hold;
+ assert.equal(readingAssignments([plan,released],options.today).size,0);
+ assert.deepEqual(makeRound([card],{...options,seed:options.today,events:[plan,released]}),[card.id]);
+});
+test('ordinary reading preserves choice dates and uses understanding as proficiency evidence',()=>{
+ const card={id:'s1',wordId:'w1'},word={id:'w1',review:{suggestedDate:'2026-12-01'}};
+ const read=(date,outcome='understood')=>({id:date+outcome,type:'reading-review',articleId:'r08',
+  at:date+'T03:00:00Z',wordId:card.wordId,senseId:card.id,readingMode:'general',outcome});
+ const events=[read('2026-11-19'),read('2026-11-20'),read('2026-11-22'),read('2026-11-29')];
+ const options={words:[word],events,today:'2026-11-29'};
+ const result=reviewSchedule(card,word,events);
+ assert.equal(result.proficiency,3);
+ assert.equal(result.due,'2026-12-01');
+ assert.deepEqual(dailyReviewPlan([card],{...options,includeFuture:true}).future.map(r=>r.card.id),[card.id]);
+ const difficulties=[...events,read('2026-11-30','forgot'),read('2026-11-30','assisted')];
+ const reset=reviewSchedule(card,word,difficulties);
+ assert.equal(reset.proficiency,2);assert.equal(reset.needsPractice,true);assert.equal(reset.due,result.due);
+ const cards=[card,{id:'s2',wordId:'w2'}];
+ const general=generalReadingCandidates(cards,options);
+ assert.deepEqual(general.map(r=>r.card.id),['s2',card.id]);
+ assert.deepEqual([...general].sort(compareReadingPriority).map(r=>r.card.id),['s2',card.id]);
+});
+
+test('review shorts use the available daily cohort and otherwise follow future dates',()=>{
+ const today='2026-11-19';
+ const cards=['today','later','near','held','mastered','done'].map(id=>({id,wordId:id,answer:'意思'}));
+ const dates=['2026-11-19','2026-11-23','2026-11-20','2026-11-20','2026-11-20','2026-11-20'];
+ const words=cards.map(({wordId},i)=>({id:wordId,review:{suggestedDate:dates[i]}}));
+ const held={...plan('held-plan',today),wordId:'held',senseId:'held',hold:true};
+ const done={...quiz('done-today',today),wordId:'done',cardId:'done'};
+ const options={today,words,events:[held,done],masteredOps:[{wordId:'mastered',saved:true}]};
+ const current=scheduledReadingCandidates(cards,{...options,events:[held]});
+ assert.equal(current.source,'today');
+ assert.deepEqual(current.items.map(r=>r.card.id),['today']);
+ const heldToday={...held,id:'today-plan',wordId:'today',senseId:'today'};
+ const future=scheduledReadingCandidates(cards,{...options,events:[...options.events,heldToday]});
+ assert.equal(future.source,'future');
+ assert.deepEqual(future.items.map(r=>[r.due,r.card.id]),[
+  ['2026-11-20','near'],['2026-11-23','later']
+ ]);
+});

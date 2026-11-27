@@ -702,7 +702,7 @@
       "monte"
     ],
     "usage": {
-      "summary": "上去。",
+      "summary": "上去；组装、搭起。",
       "forms": [
         "monte"
       ],
@@ -711,6 +711,11 @@
           "title": "常见搭配",
           "pattern": "monter l’escalier / monter au troisième étage",
           "explain": "表示向上移动；monter l’escalier 是上楼梯。"
+        },
+        {
+          "title": "搭起",
+          "pattern": "monter un meuble / une tente",
+          "explain": "monter un meuble / une tente；此及物义用 avoir"
         }
       ],
       "memory": "先记这个动作在句子里的意思；变位形式可以回到不定式查。",
@@ -718,6 +723,11 @@
         {
           "fr": "Nous montons au troisième étage.",
           "zh": "我们上到四楼。"
+        },
+        {
+          "fr": "On a monté la tente juste avant la pluie.",
+          "zh": "就在下雨前，我们把帐篷搭好了。",
+          "meaning": "搭起"
         }
       ]
     },
@@ -1175,7 +1185,7 @@
       "bout"
     ],
     "usage": {
-      "summary": "尽头。",
+      "summary": "尽头；一小段；一小块。",
       "forms": [
         "bout"
       ],
@@ -1184,6 +1194,16 @@
           "title": "常见搭配",
           "pattern": "au bout de la rue",
           "explain": "表示某个空间的尽头；au = à + le。"
+        },
+        {
+          "title": "尽头",
+          "pattern": "au bout de la rue",
+          "explain": "au bout de la rue；le bout du doigt"
+        },
+        {
+          "title": "一小段",
+          "pattern": "un bout de pain / de ficelle",
+          "explain": "un bout de pain / de ficelle；un bout de chemin"
         }
       ],
       "memory": "把这个名词连同冠词一起记。",
@@ -1191,6 +1211,16 @@
         {
           "fr": "La poste est au bout de la rue.",
           "zh": "邮局在街的尽头。"
+        },
+        {
+          "fr": "Au bout du couloir, tu trouveras une porte bleue.",
+          "zh": "走廊尽头有一扇蓝色的门。",
+          "meaning": "尽头"
+        },
+        {
+          "fr": "Tu as un bout de ficelle pour fermer ce paquet ?",
+          "zh": "你有一小段绳子可以把这个包裹系上吗？",
+          "meaning": "一小段"
         }
       ]
     },

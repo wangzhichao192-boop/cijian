@@ -1,7 +1,9 @@
 """Index real source locations, preserving material vs. learning evidence."""
-import json,re
+import json,re,sys
 from pathlib import Path
-root=Path(__file__).resolve().parents[1]; workspace=root.parent.parent
+sys.path.insert(0,str(Path(__file__).resolve().parent))
+from study_paths import resolve_study_root
+root=Path(__file__).resolve().parents[1]; workspace=resolve_study_root(root)
 path=root/'public/data.json';data=json.loads(path.read_text());record=(workspace/'学习记录.md').read_text()
 def norm(s):return s.casefold().replace('’',"'")
 def clean(s):return re.sub(r'\[([^\]]+)\]\([^)]*\)',r'\1',s).replace('**','').strip()

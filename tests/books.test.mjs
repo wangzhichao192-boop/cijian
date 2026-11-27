@@ -2,8 +2,8 @@ import test from 'node:test';import assert from 'node:assert/strict';import fs f
 const d=JSON.parse(fs.readFileSync(new URL('../public/data.json',import.meta.url))),r=JSON.parse(fs.readFileSync(new URL('../public/reader-data.json',import.meta.url))),recordings=JSON.parse(fs.readFileSync(new URL('../public/audio-index.json',import.meta.url))).recordings;
 test('book has a stable six-chapter hierarchy with short, uncompleted chapters',()=>{
  const b=d.books.find(b=>b.id==='b01');assert.equal(b.chapterIds.length,6);assert.equal(new Set(b.chapterIds).size,6);
- b.chapterIds.forEach((id,i)=>{const a=d.articles.find(a=>a.id===id);assert.equal(a.bookId,b.id);assert.equal(a.chapter,i+1);assert.ok(a.wordCount>90&&a.wordCount<=400);assert.equal(a.status,'待阅读');assert.equal(a.completedDate,null);assert.equal(a.questionsZh.length,4);assert.ok(a.answers.every(x=>x.fr&&x.zh));});
- assert.ok(!d.reviewEvents.some(e=>b.chapterIds.includes(e.articleId)),'Generating a book must never fabricate reading evidence');
+ b.chapterIds.forEach((id,i)=>{const a=d.articles.find(a=>a.id===id);assert.equal(a.bookId,b.id);assert.equal(a.chapter,i+1);assert.ok(a.wordCount>90&&a.wordCount<=400);assert.equal(a.status,'待阅读');assert.equal(a.completedDate,null);assert.equal(a.questionsZh.length,6);assert.ok(a.answers.every(x=>x.fr&&x.zh));});
+ const source=JSON.parse(fs.readFileSync(new URL('../scripts/review-source.json',import.meta.url)));const recorded=new Map(source.events.map(e=>[e.id,e]));for(const e of d.reviewEvents.filter(e=>b.chapterIds.includes(e.articleId)))assert.deepEqual(e,{...recorded.get(e.id),at:new Date(recorded.get(e.id)?.at).toISOString()},'Book evidence must come from a saved real source event');
 });
 test('every book body word has a lookup and every sentence has a reviewed translation and note',()=>{
  for(const a of d.articles.filter(a=>a.bookId))for(const p of r.articles[a.id])for(const s of p.sentences){assert.ok(s.zh);assert.ok(r.notes[s.fr]?.length,s.fr);for(const token of r.contexts[s.fr])assert.ok(token.known,`${a.id}: ${token.token}`);}

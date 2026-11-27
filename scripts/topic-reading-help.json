@@ -1,0 +1,390 @@
+{
+  "topic-kitchen-k01": [
+    {
+      "text": "Vendredi soir, il pleut et Léa n’a aucune envie de sortir. Elle a invité sa voisine Maya à dîner, mais le réfrigérateur est presque vide : quelques carottes, deux pommes de terre et un oignon. Tom propose de commander une pizza.",
+      "sentences": [
+        {
+          "fr": "Vendredi soir, il pleut et Léa n’a aucune envie de sortir.",
+          "zh": "周五晚上，下着雨，莱娅一点也不想出门。"
+        },
+        {
+          "fr": "Elle a invité sa voisine Maya à dîner, mais le réfrigérateur est presque vide : quelques carottes, deux pommes de terre et un oignon.",
+          "zh": "她邀请邻居玛雅来吃晚饭，可冰箱几乎空了：只有几根胡萝卜、两个土豆和一个洋葱。"
+        },
+        {
+          "fr": "Tom propose de commander une pizza.",
+          "zh": "汤姆提议点一份披萨。"
+        }
+      ]
+    },
+    {
+      "text": "« On peut quand même préparer une soupe ! » répond Léa. Tom lave les légumes dans l’évier, puis les épluche. Sur une planche à découper, il coupe les carottes en petits morceaux. Léa lui demande de faire des morceaux de taille semblable.",
+      "sentences": [
+        {
+          "fr": "« On peut quand même préparer une soupe ! »",
+          "zh": "“我们照样可以做一锅汤呀！”"
+        },
+        {
+          "fr": "répond Léa.",
+          "zh": "莱娅回答道。"
+        },
+        {
+          "fr": "Tom lave les légumes dans l’évier, puis les épluche.",
+          "zh": "汤姆在水槽里洗蔬菜，然后给它们削皮。"
+        },
+        {
+          "fr": "Sur une planche à découper, il coupe les carottes en petits morceaux.",
+          "zh": "他在砧板上把胡萝卜切成小块。"
+        },
+        {
+          "fr": "Léa lui demande de faire des morceaux de taille semblable.",
+          "zh": "莱娅让他把块切得大小差不多。"
+        }
+      ]
+    },
+    {
+      "text": "Pendant ce temps, elle fait revenir l’oignon dans une casserole avec un peu d’huile. Quand il devient tendre, elle ajoute les légumes et de l’eau. Tom veut mettre le couvercle et partir, mais Léa l’appelle : il faut d’abord attendre que l’eau commence à bouillir.",
+      "sentences": [
+        {
+          "fr": "Pendant ce temps, elle fait revenir l’oignon dans une casserole avec un peu d’huile.",
+          "zh": "与此同时，莱娅在锅里用少许油煸香洋葱。"
+        },
+        {
+          "fr": "Quand il devient tendre, elle ajoute les légumes et de l’eau.",
+          "zh": "洋葱变软时，她加入蔬菜和水。"
+        },
+        {
+          "fr": "Tom veut mettre le couvercle et partir, mais Léa l’appelle : il faut d’abord attendre que l’eau commence à bouillir.",
+          "zh": "汤姆想盖上锅盖就离开，但莱娅叫住了他：得先等水开始沸腾。"
+        }
+      ]
+    },
+    {
+      "text": "Quand de grosses bulles apparaissent, Léa baisse le feu. La soupe doit maintenant mijoter doucement. « Faire bouillir et laisser mijoter, ce n’est donc pas la même chose ? » demande Tom. Il reste près de la casserole et mélange de temps en temps.",
+      "sentences": [
+        {
+          "fr": "Quand de grosses bulles apparaissent, Léa baisse le feu.",
+          "zh": "水冒出大气泡时，莱娅把火调小。"
+        },
+        {
+          "fr": "La soupe doit maintenant mijoter doucement.",
+          "zh": "现在，汤需要小火慢慢炖。"
+        },
+        {
+          "fr": "« Faire bouillir et laisser mijoter, ce n’est donc pas la même chose ? »",
+          "zh": "“那么，煮沸和小火慢炖不是一回事喽？”"
+        },
+        {
+          "fr": "demande Tom.",
+          "zh": "汤姆问道。"
+        },
+        {
+          "fr": "Il reste près de la casserole et mélange de temps en temps.",
+          "zh": "他留在锅边，时不时搅拌一下。"
+        }
+      ]
+    },
+    {
+      "text": "Les légumes sont enfin tendres. Léa les mixe, puis goûte la soupe. Elle a mis un peu trop de sel ! Tom verse alors un peu d’eau chaude et mélange encore. Ils goûtent à nouveau : cette fois, la soupe leur plaît.",
+      "sentences": [
+        {
+          "fr": "Les légumes sont enfin tendres.",
+          "zh": "蔬菜终于软了。"
+        },
+        {
+          "fr": "Léa les mixe, puis goûte la soupe.",
+          "zh": "莱娅把它们搅打成浓汤，然后尝了尝。"
+        },
+        {
+          "fr": "Elle a mis un peu trop de sel !",
+          "zh": "她盐放得稍微多了一点！"
+        },
+        {
+          "fr": "Tom verse alors un peu d’eau chaude et mélange encore.",
+          "zh": "于是汤姆倒入少许热水，再搅拌一下。"
+        },
+        {
+          "fr": "Ils goûtent à nouveau : cette fois, la soupe leur plaît.",
+          "zh": "他们重新尝了尝：这一次，汤合他们的口味了。"
+        }
+      ]
+    },
+    {
+      "text": "Maya arrive avec du pain. Tom pose les bols et les cuillères sur la table ; Léa apporte la casserole. Leur voisine demande la recette. Tom sourit : « Très simple : des légumes, un peu de patience… et quelqu’un pour surveiller le sel ! »",
+      "sentences": [
+        {
+          "fr": "Maya arrive avec du pain.",
+          "zh": "玛雅带着面包到了。"
+        },
+        {
+          "fr": "Tom pose les bols et les cuillères sur la table ; Léa apporte la casserole.",
+          "zh": "汤姆把碗和勺子摆在桌上；莱娅端来锅。"
+        },
+        {
+          "fr": "Leur voisine demande la recette.",
+          "zh": "邻居向他们询问做法。"
+        },
+        {
+          "fr": "Tom sourit : « Très simple : des légumes, un peu de patience… et quelqu’un pour surveiller le sel ! »",
+          "zh": "汤姆笑着说：“很简单：蔬菜、一点耐心……再加一个帮忙盯着盐的人！”"
+        }
+      ]
+    }
+  ],
+  "topic-kitchen-k02": [
+    {
+      "text": "Samedi midi, Tom a faim, mais il ne veut pas passer une heure dans la cuisine. Il trouve des champignons et du pain de la veille. Léa lui propose de préparer des tartines chaudes. « Cette fois, je m’occupe de la poêle ! » annonce-t-il.",
+      "sentences": [
+        {
+          "fr": "Samedi midi, Tom a faim, mais il ne veut pas passer une heure dans la cuisine.",
+          "zh": "周六中午，汤姆饿了，但他不想在厨房里花上一个小时。"
+        },
+        {
+          "fr": "Il trouve des champignons et du pain de la veille.",
+          "zh": "他找到了蘑菇和前一天剩下的面包。"
+        },
+        {
+          "fr": "Léa lui propose de préparer des tartines chaudes.",
+          "zh": "莱娅提议做热面包片。"
+        },
+        {
+          "fr": "« Cette fois, je m’occupe de la poêle ! »",
+          "zh": "“这次平底锅归我管！”"
+        },
+        {
+          "fr": "annonce-t-il.",
+          "zh": "他宣布道。"
+        }
+      ]
+    },
+    {
+      "text": "Il nettoie les champignons, les sèche et les coupe en tranches. Léa hache un peu de persil sur la planche à découper. Elle sort deux assiettes et une spatule en bois pendant que Tom verse un peu d’huile dans la poêle.",
+      "sentences": [
+        {
+          "fr": "Il nettoie les champignons, les sèche et les coupe en tranches.",
+          "zh": "他把蘑菇清理干净、擦干，再切成片。"
+        },
+        {
+          "fr": "Léa hache un peu de persil sur la planche à découper.",
+          "zh": "莱娅在砧板上切碎少许欧芹。"
+        },
+        {
+          "fr": "Elle sort deux assiettes et une spatule en bois pendant que Tom verse un peu d’huile dans la poêle.",
+          "zh": "她拿出两个盘子和一把木铲；与此同时，汤姆往平底锅里倒入少许油。"
+        }
+      ]
+    },
+    {
+      "text": "Dès que l’huile est chaude, Tom ajoute tous les champignons. La poêle est trop pleine : les morceaux se touchent et de l’eau s’accumule au fond. « Ils ne dorent pas du tout ! » se plaint-il. Léa lui conseille d’en retirer une partie.",
+      "sentences": [
+        {
+          "fr": "Dès que l’huile est chaude, Tom ajoute tous les champignons.",
+          "zh": "油一热，汤姆就把所有蘑菇都加了进去。"
+        },
+        {
+          "fr": "La poêle est trop pleine : les morceaux se touchent et de l’eau s’accumule au fond.",
+          "zh": "平底锅里装得太满了：蘑菇块挤在一起，水积在锅底。"
+        },
+        {
+          "fr": "« Ils ne dorent pas du tout ! »",
+          "zh": "“它们根本没有煎出金黄色呀！”"
+        },
+        {
+          "fr": "se plaint-il.",
+          "zh": "他抱怨道。"
+        },
+        {
+          "fr": "Léa lui conseille d’en retirer une partie.",
+          "zh": "莱娅建议他先取出一部分蘑菇。"
+        }
+      ]
+    },
+    {
+      "text": "Tom garde seulement une couche de champignons dans la poêle. Il les fait sauter à feu assez vif et les retourne avec la spatule. Peu à peu, ils prennent une belle couleur. Il fait ensuite cuire le reste de la même manière.",
+      "sentences": [
+        {
+          "fr": "Tom garde seulement une couche de champignons dans la poêle.",
+          "zh": "汤姆只在平底锅里留下一层蘑菇。"
+        },
+        {
+          "fr": "Il les fait sauter à feu assez vif et les retourne avec la spatule.",
+          "zh": "他用较旺的火快炒蘑菇，并用锅铲翻动。"
+        },
+        {
+          "fr": "Peu à peu, ils prennent une belle couleur.",
+          "zh": "渐渐地，蘑菇呈现出漂亮的颜色。"
+        },
+        {
+          "fr": "Il fait ensuite cuire le reste de la même manière.",
+          "zh": "接着，他用同样的方法把剩下的蘑菇做熟。"
+        }
+      ]
+    },
+    {
+      "text": "Léa fait griller le pain. Tom voudrait ajouter le persil tout de suite, mais elle préfère le mettre à la fin. Ils salent, poivrent et mélangent les deux portions de champignons. La cuisine sent si bon que leur voisin frappe à la porte.",
+      "sentences": [
+        {
+          "fr": "Léa fait griller le pain.",
+          "zh": "莱娅把面包烤脆。"
+        },
+        {
+          "fr": "Tom voudrait ajouter le persil tout de suite, mais elle préfère le mettre à la fin.",
+          "zh": "汤姆想马上加入欧芹，但莱娅更愿意最后再放。"
+        },
+        {
+          "fr": "Ils salent, poivrent et mélangent les deux portions de champignons.",
+          "zh": "他们加盐、撒胡椒，再把两批蘑菇混合起来。"
+        },
+        {
+          "fr": "La cuisine sent si bon que leur voisin frappe à la porte.",
+          "zh": "厨房里香气扑鼻，连邻居都来敲门了。"
+        }
+      ]
+    },
+    {
+      "text": "Ils partagent les tartines à trois. Tom explique fièrement qu’il a fait sauter les champignons : il n’a pas rempli la poêle d’huile pour les faire frire. Le voisin demande une deuxième tartine. Tom regarde Léa : « Heureusement qu’on n’a pas commandé de pizza ! »",
+      "sentences": [
+        {
+          "fr": "Ils partagent les tartines à trois.",
+          "zh": "三个人一起分着吃这些面包片。"
+        },
+        {
+          "fr": "Tom explique fièrement qu’il a fait sauter les champignons : il n’a pas rempli la poêle d’huile pour les faire frire.",
+          "zh": "汤姆骄傲地解释说，他把蘑菇快炒了一下，并没有往平底锅里倒满油来炸。"
+        },
+        {
+          "fr": "Le voisin demande une deuxième tartine.",
+          "zh": "邻居还想再来一片面包。"
+        },
+        {
+          "fr": "Tom regarde Léa : « Heureusement qu’on n’a pas commandé de pizza ! »",
+          "zh": "汤姆看着莱娅说：“幸亏我们没点披萨！”"
+        }
+      ]
+    }
+  ],
+  "topic-kitchen-k03": [
+    {
+      "text": "Dimanche, Léa et Tom invitent deux amis à dîner. Ils veulent préparer des légumes de deux façons : des pommes de terre rôties au four et du brocoli à la vapeur. Tom pense qu’il suffit de tout commencer en même temps pour manger ensemble.",
+      "sentences": [
+        {
+          "fr": "Dimanche, Léa et Tom invitent deux amis à dîner.",
+          "zh": "星期天，莱娅和汤姆邀请两位朋友来吃晚饭。"
+        },
+        {
+          "fr": "Ils veulent préparer des légumes de deux façons : des pommes de terre rôties au four et du brocoli à la vapeur.",
+          "zh": "他们想用两种方法做蔬菜：用烤箱烤土豆，用蒸气蒸西兰花。"
+        },
+        {
+          "fr": "Tom pense qu’il suffit de tout commencer en même temps pour manger ensemble.",
+          "zh": "汤姆以为，只要所有东西同时开始做，大家就能一起开饭。"
+        }
+      ]
+    },
+    {
+      "text": "Léa n’est pas de cet avis. Elle allume d’abord le four. Tom épluche les pommes de terre, les coupe et les mélange avec un peu d’huile et des herbes. Il les met dans un plat, puis glisse le plat dans le four.",
+      "sentences": [
+        {
+          "fr": "Léa n’est pas de cet avis.",
+          "zh": "莱娅不这么想。"
+        },
+        {
+          "fr": "Elle allume d’abord le four.",
+          "zh": "她先打开烤箱。"
+        },
+        {
+          "fr": "Tom épluche les pommes de terre, les coupe et les mélange avec un peu d’huile et des herbes.",
+          "zh": "汤姆给土豆削皮、切块，再拌入少许油和香草。"
+        },
+        {
+          "fr": "Il les met dans un plat, puis glisse le plat dans le four.",
+          "zh": "他把土豆放进烤盘，然后把烤盘推入烤箱。"
+        }
+      ]
+    },
+    {
+      "text": "Pendant que les pommes de terre cuisent, Léa lave le brocoli et le coupe en petits bouquets. Elle verse de l’eau dans une casserole, pose un panier vapeur au-dessus et vérifie que les légumes ne touchent pas l’eau. Tom prépare les assiettes.",
+      "sentences": [
+        {
+          "fr": "Pendant que les pommes de terre cuisent, Léa lave le brocoli et le coupe en petits bouquets.",
+          "zh": "土豆烘烤时，莱娅洗净西兰花，再切成小朵。"
+        },
+        {
+          "fr": "Elle verse de l’eau dans une casserole, pose un panier vapeur au-dessus et vérifie que les légumes ne touchent pas l’eau.",
+          "zh": "她往锅里倒水，把蒸篮放在上面，并确认蔬菜没有碰到水。"
+        },
+        {
+          "fr": "Tom prépare les assiettes.",
+          "zh": "汤姆准备盘子。"
+        }
+      ]
+    },
+    {
+      "text": "Un peu plus tard, Léa allume la plaque de cuisson. L’eau chauffe, puis la vapeur monte vers le panier. Tom veut ouvrir le couvercle toutes les minutes pour regarder. « Laisse-le fermé un moment, sinon la vapeur s’échappe ! » lui dit Léa.",
+      "sentences": [
+        {
+          "fr": "Un peu plus tard, Léa allume la plaque de cuisson.",
+          "zh": "过了一会儿，莱娅打开炉灶。"
+        },
+        {
+          "fr": "L’eau chauffe, puis la vapeur monte vers le panier.",
+          "zh": "水热起来了，接着蒸气升向蒸篮。"
+        },
+        {
+          "fr": "Tom veut ouvrir le couvercle toutes les minutes pour regarder.",
+          "zh": "汤姆想每隔一分钟就打开锅盖看看。"
+        },
+        {
+          "fr": "« Laisse-le fermé un moment, sinon la vapeur s’échappe ! »",
+          "zh": "“锅盖先盖着一会儿，不然蒸气就跑掉了！”"
+        },
+        {
+          "fr": "lui dit Léa.",
+          "zh": "莱娅对他说。"
+        }
+      ]
+    },
+    {
+      "text": "Les amis arrivent. Une personne sort le yaourt du réfrigérateur, une autre coupe du citron. Ensemble, ils préparent une sauce avec du poivre et un peu de sel. Tom vérifie les pommes de terre ; Léa goûte un petit morceau de brocoli.",
+      "sentences": [
+        {
+          "fr": "Les amis arrivent.",
+          "zh": "朋友们到了。"
+        },
+        {
+          "fr": "Une personne sort le yaourt du réfrigérateur, une autre coupe du citron.",
+          "zh": "一个人从冰箱里拿出酸奶，另一个人切柠檬。"
+        },
+        {
+          "fr": "Ensemble, ils préparent une sauce avec du poivre et un peu de sel.",
+          "zh": "大家一起调制酱汁，加入胡椒和少许盐。"
+        },
+        {
+          "fr": "Tom vérifie les pommes de terre ; Léa goûte un petit morceau de brocoli.",
+          "zh": "汤姆查看土豆的情况；莱娅尝了一小块西兰花。"
+        }
+      ]
+    },
+    {
+      "text": "Tout est prêt presque en même temps. Les pommes de terre sont dorées, le brocoli est tendre et la sauce apporte de la fraîcheur. À table, Tom résume sa leçon : « Au four, à la vapeur… chaque méthode a son rythme. Heureusement que Léa a pensé à commencer par le four ! »",
+      "sentences": [
+        {
+          "fr": "Tout est prêt presque en même temps.",
+          "zh": "所有东西差不多同时做好了。"
+        },
+        {
+          "fr": "Les pommes de terre sont dorées, le brocoli est tendre et la sauce apporte de la fraîcheur.",
+          "zh": "土豆烤得金黄，西兰花软嫩，酱汁又添了一份清爽。"
+        },
+        {
+          "fr": "À table, Tom résume sa leçon : « Au four, à la vapeur… chaque méthode a son rythme.",
+          "zh": "在餐桌上，汤姆总结自己学到的道理：烤箱烤、蒸气蒸……每种做法都有自己的节奏。"
+        },
+        {
+          "fr": "Heureusement que Léa a pensé à commencer par le four ! »",
+          "zh": "幸亏莱娅想到先开烤箱！"
+        }
+      ]
+    }
+  ]
+}

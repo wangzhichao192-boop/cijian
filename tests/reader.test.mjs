@@ -78,5 +78,12 @@ test('new readings distinguish contextual senses without inventing learning',()=
  assert.match(lookup('Amina lui montre d’abord comment régler les freins.','régler').meaning,/调节/);
  assert.equal(lookup('Ses freins ont un problème et elle ne sait pas les réparer.','les').pos,'代词');
  assert.match(lookup('Ensuite, elle prend une pompe et apprend à gonfler les pneus.','pompe').meaning,/打气筒/);
- for(const id of ['r08','r09','r10']){const a=data.articles.find(a=>a.id===id);assert.equal(a.status,'待学习');assert.equal(a.kind,'我的阅读');assert.equal(a.questions.length,4);}
+ for(const id of ['r08','r09','r10']){
+  const a=data.articles.find(a=>a.id===id);
+  const event=data.learningEvents.find(e=>e.id===a.eventId);
+  assert.ok(event);
+  assert.equal(a.status,event.pending?'待学习':'已完成阅读');
+  assert.equal(a.kind,'我的阅读');
+  assert.equal(a.questions.length,6);
+ }
 });

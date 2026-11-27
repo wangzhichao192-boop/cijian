@@ -1,0 +1,1740 @@
+{
+  "id": "body-parts",
+  "title": "身体部位",
+  "subtitle": "把英语里熟悉的线索，接回法语的身体地图。",
+  "words": [
+    {
+      "id": "main",
+      "fr": "la main",
+      "zh": "手",
+      "ipa": "/mɛ̃/",
+      "forms": "une main → des mains",
+      "english": "manual · 手工的；manuscript · 手稿",
+      "relation": "共享拉丁词根",
+      "root": "manus · 手",
+      "etymology": "main 由拉丁语 manus 演变；manual、manuscript 也保留了表示手的 man-/manu-。",
+      "memory": "想象用手写 manuscript（手稿）：写字的那只手，就是 la main。",
+      "example": "Elle tient une tasse à la main.",
+      "translation": "她手里拿着一只杯子。",
+      "tip": "main 是阴性；把 la main 一起记。",
+      "view": "front",
+      "x": 168,
+      "y": 339,
+      "side": "left",
+      "labelY": 340,
+      "sources": [
+        {
+          "label": "CNRTL · main",
+          "url": "https://www.cnrtl.fr/etymologie/main"
+        },
+        {
+          "label": "Etymonline · manual",
+          "url": "https://www.etymonline.com/word/manual"
+        }
+      ],
+      "family": [
+        {
+          "fr": "manuel / manuelle",
+          "zh": "手工的；手动的",
+          "note": "同源词：从 manus 保留 manu-，不是现代 main 直接加后缀。"
+        },
+        {
+          "fr": "manuellement",
+          "zh": "用手；手动地",
+          "note": "由 manuel 派生的副词。"
+        }
+      ],
+      "usage": [
+        {
+          "fr": "tenir à la main",
+          "zh": "手里拿着"
+        },
+        {
+          "fr": "fait à la main",
+          "zh": "手工制作"
+        },
+        {
+          "fr": "se laver les mains",
+          "zh": "洗手"
+        },
+        {
+          "fr": "donner un coup de main",
+          "zh": "帮一把"
+        }
+      ],
+      "examples": [
+        {
+          "fr": "Elle tient une tasse à la main.",
+          "zh": "她手里拿着一只杯子。"
+        },
+        {
+          "fr": "Cette bague est faite à la main.",
+          "zh": "这枚戒指是手工制作的。"
+        },
+        {
+          "fr": "Tu peux me donner un coup de main ?",
+          "zh": "你能帮我一把吗？"
+        }
+      ],
+      "contrast": "main 是手的整体，doigt 是一根手指，bras 是从肩部延伸下来的胳膊。",
+      "pronunciation": "/mɛ̃/ 是鼻化元音，不在末尾加 /n/。",
+      "audioText": "la main"
+    },
+    {
+      "id": "doigt",
+      "fr": "le doigt",
+      "zh": "手指",
+      "ipa": "/dwa/",
+      "forms": "un doigt → des doigts",
+      "english": "digit · 数字／手指；digital · 数字的",
+      "relation": "共享拉丁词根",
+      "root": "digitus · 手指／脚趾",
+      "etymology": "doigt 和 digit 都可追到拉丁语 digitus；英语的数字义与用手指数数有关。",
+      "memory": "伸出手指数 1—5：digit 是数，doigt 是帮你数的手指。",
+      "example": "Il montre la photo du doigt.",
+      "translation": "他用手指着照片。",
+      "tip": "oi 读 /wa/；词尾 gt 不发音。日常说脚趾优先用 orteil。",
+      "view": "front",
+      "x": 158,
+      "y": 364,
+      "side": "left",
+      "labelY": 385,
+      "sources": [
+        {
+          "label": "CNRTL · doigt",
+          "url": "https://www.cnrtl.fr/etymologie/doigt"
+        },
+        {
+          "label": "Etymonline · digit",
+          "url": "https://www.etymonline.com/word/digit"
+        }
+      ],
+      "family": [
+        {
+          "fr": "une empreinte digitale",
+          "zh": "指纹",
+          "note": "digital / digitale 在这里是“手指的”，与 doigt 同源。"
+        },
+        {
+          "fr": "digital / digitale",
+          "zh": "手指的；也可指数字技术的",
+          "note": "同源词；科技语境的“数字”义受英语影响。"
+        }
+      ],
+      "usage": [
+        {
+          "fr": "montrer du doigt",
+          "zh": "用手指着"
+        },
+        {
+          "fr": "compter sur ses doigts",
+          "zh": "掰手指数数"
+        },
+        {
+          "fr": "le bout du doigt",
+          "zh": "指尖"
+        },
+        {
+          "fr": "une empreinte digitale",
+          "zh": "指纹"
+        }
+      ],
+      "examples": [
+        {
+          "fr": "Il montre la photo du doigt.",
+          "zh": "他用手指着照片。"
+        },
+        {
+          "fr": "Elle compte sur ses doigts.",
+          "zh": "她掰着手指数数。"
+        },
+        {
+          "fr": "Il s’est coupé le doigt.",
+          "zh": "他割伤了手指。"
+        }
+      ],
+      "contrast": "doigt 日常通常说手指；脚趾用 orteil。digital 在指纹语境里不是数字的意思。",
+      "pronunciation": "oi 合起来读 /wa/，gt 都不发音。",
+      "audioText": "le doigt"
+    },
+    {
+      "id": "pied",
+      "fr": "le pied",
+      "zh": "脚",
+      "ipa": "/pje/",
+      "forms": "un pied → des pieds",
+      "english": "pedal · 踏板；pedestrian · 行人",
+      "relation": "共享拉丁词根",
+      "root": "pes / pedis · 脚",
+      "etymology": "pied 和 pedal 的词源都连接拉丁语表示脚的 pes（属格 pedis）。",
+      "memory": "脚踩 pedal（踏板）：踩踏板的 le pied，不是整条 la jambe。",
+      "example": "Il marche pieds nus sur le sable.",
+      "translation": "他赤脚走在沙地上。",
+      "tip": "词尾 d 不发音；à pied 表示步行，pied 用单数。",
+      "view": "front",
+      "x": 236,
+      "y": 582,
+      "side": "left",
+      "labelY": 582,
+      "sources": [
+        {
+          "label": "CNRTL · pied",
+          "url": "https://www.cnrtl.fr/etymologie/pied"
+        },
+        {
+          "label": "Etymonline · pedal",
+          "url": "https://www.etymonline.com/word/pedal"
+        }
+      ],
+      "family": [
+        {
+          "fr": "une pédale",
+          "zh": "踏板",
+          "note": "同源词：ped- 表示脚。"
+        },
+        {
+          "fr": "un piéton / une piétonne",
+          "zh": "行人",
+          "note": "和 pied 同族：步行的人。"
+        }
+      ],
+      "usage": [
+        {
+          "fr": "aller à pied",
+          "zh": "步行去"
+        },
+        {
+          "fr": "à pieds nus",
+          "zh": "赤脚"
+        },
+        {
+          "fr": "le pied droit",
+          "zh": "右脚"
+        },
+        {
+          "fr": "avoir les pieds froids",
+          "zh": "脚冷"
+        }
+      ],
+      "examples": [
+        {
+          "fr": "Il marche pieds nus sur le sable.",
+          "zh": "他赤脚走在沙地上。"
+        },
+        {
+          "fr": "Je vais à l’université à pied.",
+          "zh": "我步行去大学。"
+        },
+        {
+          "fr": "J’ai les pieds froids.",
+          "zh": "我的双脚很冷。"
+        }
+      ],
+      "contrast": "pied 是脚，jambe 是腿；à pied 是固定表达，单数，不能照搬成 à pieds。",
+      "pronunciation": "/pje/，结尾 d 不发音；pie 连在一起读。",
+      "audioText": "le pied"
+    },
+    {
+      "id": "bras",
+      "fr": "le bras",
+      "zh": "胳膊／手臂",
+      "ipa": "/bʁa/",
+      "forms": "un bras → des bras",
+      "english": "bracelet · 手链",
+      "relation": "共享词源；英语经法语借入",
+      "root": "bracchium · 手臂",
+      "etymology": "bras 来自拉丁语 bracchium；英语 bracelet 经古法语，也连接这一手臂词根。",
+      "memory": "想象 bracelet 戴在手腕，沿手链向上看整条胳膊：le bras。",
+      "example": "Elle prend son bébé dans ses bras.",
+      "translation": "她把婴儿抱在怀里。",
+      "tip": "bras 的单复数拼写相同，s 不发音；手掌是 la main。",
+      "view": "front",
+      "x": 202,
+      "y": 230,
+      "side": "left",
+      "labelY": 230,
+      "sources": [
+        {
+          "label": "CNRTL · bras",
+          "url": "https://www.cnrtl.fr/etymologie/bras"
+        },
+        {
+          "label": "Etymonline · bracelet",
+          "url": "https://www.etymonline.com/word/bracelet"
+        }
+      ],
+      "family": [
+        {
+          "fr": "un bracelet",
+          "zh": "手链；手镯",
+          "note": "与 bras 共享 bracchium 词源，佩戴在手腕。"
+        },
+        {
+          "fr": "embrasser",
+          "zh": "亲吻；拥抱",
+          "note": "历史上与 bras 同族，从用双臂环抱发展；现代常指亲吻。"
+        }
+      ],
+      "usage": [
+        {
+          "fr": "lever le bras",
+          "zh": "举起胳膊"
+        },
+        {
+          "fr": "croiser les bras",
+          "zh": "交叉双臂"
+        },
+        {
+          "fr": "dans les bras",
+          "zh": "在怀里"
+        },
+        {
+          "fr": "à bras ouverts",
+          "zh": "张开双臂，热情地"
+        }
+      ],
+      "examples": [
+        {
+          "fr": "Elle prend son bébé dans ses bras.",
+          "zh": "她把婴儿抱在怀里。"
+        },
+        {
+          "fr": "Il lève le bras pour poser une question.",
+          "zh": "他举手提问。"
+        },
+        {
+          "fr": "Elle accueille son amie à bras ouverts.",
+          "zh": "她张开双臂欢迎朋友。"
+        }
+      ],
+      "contrast": "lever la main 强调举手示意，lever le bras 强调抬起胳膊；两者可在具体场景重合。",
+      "pronunciation": "/bʁa/，结尾 s 不发音；un bras 和 des bras 的名词形式相同。",
+      "audioText": "le bras"
+    },
+    {
+      "id": "epaule",
+      "fr": "l’épaule",
+      "zh": "肩膀",
+      "ipa": "/e.pol/",
+      "forms": "une épaule → des épaules",
+      "english": "epaulette · 肩章",
+      "relation": "英语借自法语派生词",
+      "root": "épaule → épaulette",
+      "etymology": "英语 epaulette 借自法语 épaulette（肩章），由 épaule 派生；épaule 更早来自晚期拉丁语 spathula。",
+      "memory": "把军装上的 epaulette 想象成肩膀上的小标记：l’épaule。",
+      "example": "Elle porte un sac sur l’épaule.",
+      "translation": "她肩上挎着一个包。",
+      "tip": "省音的 l’ 藏住了性别：是 une épaule，阴性。",
+      "view": "front",
+      "x": 226,
+      "y": 170,
+      "side": "left",
+      "labelY": 170,
+      "sources": [
+        {
+          "label": "CNRTL · épaule",
+          "url": "https://www.cnrtl.fr/etymologie/épaule"
+        },
+        {
+          "label": "Etymonline · epaulet",
+          "url": "https://www.etymonline.com/word/epaulet"
+        }
+      ],
+      "family": [
+        {
+          "fr": "une épaulette",
+          "zh": "肩章",
+          "note": "由 épaule 加指小后缀派生。"
+        },
+        {
+          "fr": "épauler",
+          "zh": "支持；帮助",
+          "note": "由 épaule 派生，可以想成给人肩膀般的支撑。"
+        }
+      ],
+      "usage": [
+        {
+          "fr": "sur l’épaule",
+          "zh": "在肩上"
+        },
+        {
+          "fr": "hausser les épaules",
+          "zh": "耸肩"
+        },
+        {
+          "fr": "avoir mal à l’épaule",
+          "zh": "肩膀疼"
+        },
+        {
+          "fr": "épauler quelqu’un",
+          "zh": "支持某人"
+        }
+      ],
+      "examples": [
+        {
+          "fr": "Elle porte un sac sur l’épaule.",
+          "zh": "她肩上挎着一个包。"
+        },
+        {
+          "fr": "Il hausse les épaules sans répondre.",
+          "zh": "他耸耸肩，没有回答。"
+        },
+        {
+          "fr": "Ce sac me fait mal à l’épaule.",
+          "zh": "这个包弄得我肩膀疼。"
+        }
+      ],
+      "contrast": "l’épaule 省音后看不出性别，要用 une épaule 把阴性一起记住。",
+      "pronunciation": "é 读 /e/，au 合起来读 /o/，不是逐字母发音。",
+      "audioText": "l’épaule"
+    },
+    {
+      "id": "cou",
+      "fr": "le cou",
+      "zh": "脖子",
+      "ipa": "/ku/",
+      "forms": "un cou → des cous",
+      "english": "collar · 衣领／项圈",
+      "relation": "共享拉丁词根",
+      "root": "collum · 脖子",
+      "etymology": "cou 与 col 是同源双式；英语 collar 经古法语连接拉丁语 collum（脖子）。",
+      "memory": "先想 collar 围在哪里，再指着脖子说 le cou。",
+      "example": "Il porte une écharpe autour du cou.",
+      "translation": "他在脖子上围了一条围巾。",
+      "tip": "cou 和 coup 同音，但 coup 表示一下／击打。cou 的复数是 cous。",
+      "view": "front",
+      "x": 270,
+      "y": 143,
+      "side": "right",
+      "labelY": 137,
+      "sources": [
+        {
+          "label": "CNRTL · cou",
+          "url": "https://www.cnrtl.fr/etymologie/cou"
+        },
+        {
+          "label": "Etymonline · collar",
+          "url": "https://www.etymonline.com/word/collar"
+        }
+      ],
+      "family": [
+        {
+          "fr": "un collier",
+          "zh": "项链；项圈",
+          "note": "同族词，保留 coll-：戴在脖子周围。"
+        },
+        {
+          "fr": "un col",
+          "zh": "衣领；也可指山口",
+          "note": "与 cou 同源双式，衣领围着脖子。"
+        }
+      ],
+      "usage": [
+        {
+          "fr": "autour du cou",
+          "zh": "围在脖子周围"
+        },
+        {
+          "fr": "un tour de cou",
+          "zh": "颈围，围脖"
+        },
+        {
+          "fr": "avoir mal au cou",
+          "zh": "脖子疼"
+        },
+        {
+          "fr": "un collier",
+          "zh": "项链／项圈"
+        }
+      ],
+      "examples": [
+        {
+          "fr": "Il porte une écharpe autour du cou.",
+          "zh": "他在脖子上围了一条围巾。"
+        },
+        {
+          "fr": "Elle porte un collier autour du cou.",
+          "zh": "她脖子上戴着项链。"
+        },
+        {
+          "fr": "J’ai mal au cou depuis ce matin.",
+          "zh": "我从今天早上起脖子疼。"
+        }
+      ],
+      "contrast": "cou 是脖子，coude 是肘，coup 是一下／击打；cou 和 coup 同音，拼写决定意思。",
+      "pronunciation": "ou 读 /u/；coude 多出一个要发音的 /d/。",
+      "audioText": "le cou"
+    },
+    {
+      "id": "ventre",
+      "fr": "le ventre",
+      "zh": "肚子／腹部",
+      "ipa": "/vɑ̃tʁ/",
+      "forms": "un ventre → des ventres",
+      "english": "ventral · 腹侧的",
+      "relation": "共享拉丁词根",
+      "root": "venter / ventris · 腹部",
+      "etymology": "ventre 和英语 ventral 都连接拉丁语 venter／ventris。",
+      "memory": "见到 ventral，想到身体前面的肚子 le ventre；背面另记 le dos。",
+      "example": "J’ai mal au ventre.",
+      "translation": "我肚子疼。",
+      "tip": "à + le 缩合成 au：au ventre。",
+      "view": "front",
+      "x": 272,
+      "y": 287,
+      "side": "right",
+      "labelY": 285,
+      "sources": [
+        {
+          "label": "CNRTL · ventre",
+          "url": "https://www.cnrtl.fr/etymologie/ventre"
+        },
+        {
+          "label": "Etymonline · ventral",
+          "url": "https://www.etymonline.com/word/ventral"
+        }
+      ],
+      "family": [
+        {
+          "fr": "ventral / ventrale",
+          "zh": "腹部的；腹侧的",
+          "note": "同源形容词，较常见于解剖或运动描述。"
+        },
+        {
+          "fr": "un ventriloque / une ventriloque",
+          "zh": "腹语表演者",
+          "note": "同源构词：ventr- 与“说话”的词根结合；拓展了解即可。"
+        }
+      ],
+      "usage": [
+        {
+          "fr": "avoir mal au ventre",
+          "zh": "肚子疼"
+        },
+        {
+          "fr": "sur le ventre",
+          "zh": "俯卧"
+        },
+        {
+          "fr": "le ventre plein",
+          "zh": "肚子饱饱的"
+        },
+        {
+          "fr": "ventral / ventrale",
+          "zh": "腹部的"
+        }
+      ],
+      "examples": [
+        {
+          "fr": "J’ai mal au ventre.",
+          "zh": "我肚子疼。"
+        },
+        {
+          "fr": "Il dort sur le ventre.",
+          "zh": "他趴着睡觉。"
+        },
+        {
+          "fr": "Après ce repas, j’ai le ventre plein.",
+          "zh": "吃过这顿饭，我肚子饱饱的。"
+        }
+      ],
+      "contrast": "ventre 是腹部区域，estomac 是胃；日常说肚子疼常用 avoir mal au ventre。",
+      "pronunciation": "en 是鼻化元音 /ɑ̃/；后面的 /tʁ/ 要连起来。",
+      "audioText": "le ventre"
+    },
+    {
+      "id": "jambe",
+      "fr": "la jambe",
+      "zh": "腿",
+      "ipa": "/ʒɑ̃b/",
+      "forms": "une jambe → des jambes",
+      "english": "leg · 腿（先用位置记）；gambol · 跳跃嬉戏（拓展）",
+      "relation": "gambol 是较远的同源线索",
+      "root": "晚期拉丁语 gamba · 腿",
+      "etymology": "jambe 来自晚期拉丁语 gamba；英语 gambol 经法语 gambade 也连接 gamba。这个英语词较生僻，可跳过。",
+      "memory": "把腿和脚分开指：大段的腿 la jambe，最下面踩地的脚 le pied。",
+      "example": "Elle a mal à la jambe droite.",
+      "translation": "她右腿疼。",
+      "tip": "日常 jambe 可泛指腿；更精确的解剖语境也可专指膝以下。",
+      "view": "front",
+      "x": 303,
+      "y": 433,
+      "side": "right",
+      "labelY": 423,
+      "sources": [
+        {
+          "label": "CNRTL · jambe",
+          "url": "https://www.cnrtl.fr/etymologie/jambe"
+        },
+        {
+          "label": "Etymonline · gambol",
+          "url": "https://www.etymonline.com/word/gambol"
+        }
+      ],
+      "family": [
+        {
+          "fr": "enjamber",
+          "zh": "跨过",
+          "note": "由 jambe 派生，迈腿跨过障碍。"
+        },
+        {
+          "fr": "une enjambée",
+          "zh": "一大步；步幅",
+          "note": "由 enjamber 派生，连成“腿 → 跨过 → 一大步”。"
+        }
+      ],
+      "usage": [
+        {
+          "fr": "croiser les jambes",
+          "zh": "跷腿，交叉双腿"
+        },
+        {
+          "fr": "se casser la jambe",
+          "zh": "摔断腿"
+        },
+        {
+          "fr": "une jambe de pantalon",
+          "zh": "一条裤腿"
+        },
+        {
+          "fr": "enjamber un obstacle",
+          "zh": "跨过障碍"
+        }
+      ],
+      "examples": [
+        {
+          "fr": "Elle a mal à la jambe droite.",
+          "zh": "她右腿疼。"
+        },
+        {
+          "fr": "Elle croise les jambes.",
+          "zh": "她交叉双腿。"
+        },
+        {
+          "fr": "Il enjambe une petite barrière.",
+          "zh": "他跨过一道小围栏。"
+        }
+      ],
+      "contrast": "生活中 jambe 常说整条腿；精确解剖语境可专指膝盖到脚踝之间。大腿叫 cuisse。",
+      "pronunciation": "j 读 /ʒ/，am 在这里读鼻化 /ɑ̃/；末尾 b 要发音。",
+      "audioText": "la jambe"
+    },
+    {
+      "id": "genou",
+      "fr": "le genou",
+      "zh": "膝盖",
+      "ipa": "/ʒə.nu/",
+      "forms": "un genou → des genoux",
+      "english": "genuflect · 屈膝／跪拜（拓展）",
+      "relation": "同源；经过不同派生形式",
+      "root": "genu · 膝盖",
+      "etymology": "genou 经晚期拉丁语 genuculum（与 geniculum、genu 有关）演变；genuflect 是表示屈膝的英语词。",
+      "memory": "弯一下膝盖，念 le genou。不认识 genuflect 时，先用动作记即可。",
+      "example": "Il pose un genou à terre.",
+      "translation": "他单膝着地。",
+      "tip": "复数是 genoux，用 x；x 不发音。",
+      "view": "front",
+      "x": 239,
+      "y": 467,
+      "side": "left",
+      "labelY": 470,
+      "sources": [
+        {
+          "label": "CNRTL · genou",
+          "url": "https://www.cnrtl.fr/etymologie/genou"
+        },
+        {
+          "label": "Etymonline · genuflect",
+          "url": "https://www.etymonline.com/word/genuflect"
+        }
+      ],
+      "family": [
+        {
+          "fr": "s’agenouiller",
+          "zh": "跪下",
+          "note": "由 genou 的旧形式派生，双膝弯曲着地。"
+        },
+        {
+          "fr": "une genouillère",
+          "zh": "护膝",
+          "note": "由 genou 派生，保护膝盖的用品。"
+        }
+      ],
+      "usage": [
+        {
+          "fr": "plier les genoux",
+          "zh": "屈膝"
+        },
+        {
+          "fr": "à genoux",
+          "zh": "跪着"
+        },
+        {
+          "fr": "se mettre à genoux",
+          "zh": "跪下"
+        },
+        {
+          "fr": "une genouillère",
+          "zh": "护膝"
+        }
+      ],
+      "examples": [
+        {
+          "fr": "Il pose un genou à terre.",
+          "zh": "他单膝着地。"
+        },
+        {
+          "fr": "Plie un peu les genoux.",
+          "zh": "把膝盖稍微弯一点。"
+        },
+        {
+          "fr": "Elle se met à genoux pour chercher son chat.",
+          "zh": "她跪下来找猫。"
+        }
+      ],
+      "contrast": "genou 膝盖与 coude 胳膊肘分别是腿和胳膊中间弯曲的关节；别把 genou 记成整条腿。",
+      "pronunciation": "ge 读 /ʒə/，nou 读 /nu/；复数 genoux 不把 x 发出来。",
+      "audioText": "le genou"
+    },
+    {
+      "id": "corps",
+      "fr": "le corps",
+      "zh": "身体",
+      "ipa": "/kɔʁ/",
+      "forms": "un corps → des corps",
+      "english": "corporal · 身体的（形容词）",
+      "relation": "共享拉丁词根",
+      "root": "corpus / corporis · 身体",
+      "etymology": "corps 来自拉丁语 corpus；英语形容词 corporal（身体的）也连接 corpus。",
+      "memory": "把 corporal punishment 理解为身体上的惩罚；corps 指整个身体。",
+      "example": "Le sport fait du bien au corps.",
+      "translation": "运动对身体有好处。",
+      "tip": "corporal 的“下士”名词另有词源；这里只借形容词义。corps 的 ps 不发音。",
+      "view": "front",
+      "x": 303,
+      "y": 332,
+      "side": "right",
+      "labelY": 340,
+      "sources": [
+        {
+          "label": "CNRTL · corps",
+          "url": "https://www.cnrtl.fr/etymologie/corps"
+        },
+        {
+          "label": "Etymonline · corporal",
+          "url": "https://www.etymonline.com/word/corporal"
+        }
+      ],
+      "family": [
+        {
+          "fr": "corporel / corporelle",
+          "zh": "身体的",
+          "note": "同源形容词，保留 corpor-。"
+        },
+        {
+          "fr": "incorporer",
+          "zh": "加入；混入",
+          "note": "同源构词，想成把东西并入一个整体；不是 corps 的身体义本身。"
+        }
+      ],
+      "usage": [
+        {
+          "fr": "le corps humain",
+          "zh": "人体"
+        },
+        {
+          "fr": "le corps entier",
+          "zh": "全身"
+        },
+        {
+          "fr": "prendre soin de son corps",
+          "zh": "照顾身体"
+        },
+        {
+          "fr": "une activité corporelle",
+          "zh": "身体活动"
+        }
+      ],
+      "examples": [
+        {
+          "fr": "Le sport fait du bien au corps.",
+          "zh": "运动对身体有好处。"
+        },
+        {
+          "fr": "Il faut prendre soin de son corps.",
+          "zh": "要照顾好自己的身体。"
+        },
+        {
+          "fr": "Elle tourne tout le corps.",
+          "zh": "她把整个身体转过来。"
+        }
+      ],
+      "contrast": "corps 是整体，cœur 是心脏；两词外形相近，发音 corps /kɔʁ/、cœur /kœʁ/ 不同。",
+      "pronunciation": "ps 都不发音；保留结尾 /ʁ/。",
+      "audioText": "le corps"
+    },
+    {
+      "id": "orteil",
+      "fr": "l’orteil",
+      "zh": "脚趾",
+      "ipa": "/ɔʁ.tɛj/",
+      "forms": "un orteil → des orteils",
+      "english": "toe · 脚趾",
+      "relation": "位置助记；不作英语同源解释",
+      "root": "脚的最前端",
+      "etymology": "这里先用脚 → 脚趾的位置关系记，不强接一个陌生英语词根。",
+      "memory": "脚 le pied 的最前端，一根根小脚趾是 les orteils；手指则是 les doigts。",
+      "example": "Je me suis cogné le gros orteil.",
+      "translation": "我的大脚趾磕到了。",
+      "tip": "orteil 是阳性：un orteil；大脚趾说 le gros orteil。",
+      "view": "front",
+      "x": 321,
+      "y": 588,
+      "side": "right",
+      "labelY": 582,
+      "sources": [
+        {
+          "label": "CNRTL · orteil",
+          "url": "https://www.cnrtl.fr/etymologie/orteil"
+        }
+      ],
+      "family": [],
+      "familyNote": "这个词先和 pied（脚）、doigt（手指）作位置对照；不为凑数量硬加生僻派生词。",
+      "usage": [
+        {
+          "fr": "le gros orteil",
+          "zh": "大脚趾"
+        },
+        {
+          "fr": "les orteils",
+          "zh": "脚趾"
+        },
+        {
+          "fr": "se cogner un orteil",
+          "zh": "磕到脚趾"
+        },
+        {
+          "fr": "bouger les orteils",
+          "zh": "动动脚趾"
+        }
+      ],
+      "examples": [
+        {
+          "fr": "Je me suis cogné le gros orteil.",
+          "zh": "我的大脚趾磕到了。"
+        },
+        {
+          "fr": "Il bouge les orteils dans le sable.",
+          "zh": "他在沙子里动动脚趾。"
+        },
+        {
+          "fr": "Ces chaussures me serrent les orteils.",
+          "zh": "这双鞋挤脚趾。"
+        }
+      ],
+      "contrast": "orteil 是脚上的一根趾；pied 是整只脚；doigt 日常优先理解为手指。",
+      "pronunciation": "/ɔʁ.tɛj/，末尾 eil 读 /ɛj/；是阳性 un orteil。",
+      "audioText": "l’orteil"
+    },
+    {
+      "id": "coeur",
+      "fr": "le cœur",
+      "zh": "心脏／心",
+      "ipa": "/kœʁ/",
+      "forms": "un cœur → des cœurs",
+      "english": "cordial · 热情友好的",
+      "relation": "共享拉丁词根",
+      "root": "cor / cordis · 心",
+      "etymology": "cœur 来自拉丁语 cor；cordial 经 cordialis 也连接 cor／cordis，含义由心延伸到真心、热情。",
+      "memory": "把 cordial 的热情想成“发自内心”：胸腔中的心是 le cœur。",
+      "example": "Son cœur bat vite.",
+      "translation": "他的心跳得很快。",
+      "tip": "图上是胸部位置示意；cœur 不等于肚子。“avoir mal au cœur”常表示恶心。",
+      "view": "front",
+      "x": 289,
+      "y": 206,
+      "side": "right",
+      "labelY": 211,
+      "sources": [
+        {
+          "label": "CNRTL · coeur",
+          "url": "https://www.cnrtl.fr/etymologie/coeur"
+        },
+        {
+          "label": "Etymonline · cordial",
+          "url": "https://www.etymonline.com/word/cordial"
+        }
+      ],
+      "family": [
+        {
+          "fr": "un courage",
+          "zh": "勇气",
+          "note": "从 cœur 的古形式派生，历史上把心看作勇气的所在。"
+        },
+        {
+          "fr": "courageux / courageuse",
+          "zh": "勇敢的",
+          "note": "由 courage 派生。"
+        }
+      ],
+      "usage": [
+        {
+          "fr": "le cœur bat",
+          "zh": "心脏跳动"
+        },
+        {
+          "fr": "par cœur",
+          "zh": "熟记，背下来"
+        },
+        {
+          "fr": "de bon cœur",
+          "zh": "乐意地"
+        },
+        {
+          "fr": "avoir du courage",
+          "zh": "有勇气"
+        }
+      ],
+      "examples": [
+        {
+          "fr": "Son cœur bat vite.",
+          "zh": "他的心跳得很快。"
+        },
+        {
+          "fr": "J’apprends ce poème par cœur.",
+          "zh": "我把这首诗背下来。"
+        },
+        {
+          "fr": "Elle accepte de bon cœur.",
+          "zh": "她欣然接受。"
+        }
+      ],
+      "contrast": "cœur 的具体器官义和情感／中心等引申义分开记。avoir mal au cœur 常表示恶心，不直接等于心脏疼。",
+      "pronunciation": "œu 读 /œ/；词尾 r 要发音，与 corps 的 /ɔ/ 区别开。",
+      "audioText": "le cœur"
+    },
+    {
+      "id": "tete",
+      "fr": "la tête",
+      "zh": "头",
+      "ipa": "/tɛt/",
+      "forms": "une tête → des têtes",
+      "english": "head · 头（意思对应）",
+      "relation": "词源故事＋形状助记",
+      "root": "拉丁语 testa · 陶罐／壳",
+      "etymology": "tête 由拉丁语 testa 演变，原来的陶罐／壳义后来用于头。head 是英语对应词，这里不把两者说成直接同源。",
+      "memory": "把头想成装着想法的小罐子：la tête。这个画面是助记。",
+      "example": "J’ai mal à la tête.",
+      "translation": "我头疼。",
+      "tip": "tête 是整个头；visage 是头前面的脸。",
+      "view": "face",
+      "x": 270,
+      "y": 70,
+      "side": "left",
+      "labelY": 55,
+      "sources": [
+        {
+          "label": "CNRTL · tête",
+          "url": "https://www.cnrtl.fr/etymologie/tête"
+        }
+      ],
+      "family": [
+        {
+          "fr": "têtu / têtue",
+          "zh": "固执的",
+          "note": "由 tête 派生，可用“认准一个想法不转头”助记。"
+        },
+        {
+          "fr": "un en-tête",
+          "zh": "页眉；抬头",
+          "note": "由 tête 构成，出现在页面最上方。"
+        }
+      ],
+      "usage": [
+        {
+          "fr": "avoir mal à la tête",
+          "zh": "头疼"
+        },
+        {
+          "fr": "tourner la tête",
+          "zh": "转头"
+        },
+        {
+          "fr": "en tête",
+          "zh": "在前面，领先"
+        },
+        {
+          "fr": "de la tête aux pieds",
+          "zh": "从头到脚"
+        }
+      ],
+      "examples": [
+        {
+          "fr": "J’ai mal à la tête.",
+          "zh": "我头疼。"
+        },
+        {
+          "fr": "Elle tourne la tête vers la fenêtre.",
+          "zh": "她把头转向窗户。"
+        },
+        {
+          "fr": "Je suis fatigué de la tête aux pieds.",
+          "zh": "我从头到脚都累。"
+        }
+      ],
+      "contrast": "tête 是整个头部；visage 是脸；cheveux 是头上的头发。头疼不能说 au tête。",
+      "pronunciation": "两个 t 都发音，ê 读 /ɛ/；/tɛt/ 是一个音节。",
+      "audioText": "la tête"
+    },
+    {
+      "id": "cheveux",
+      "fr": "les cheveux",
+      "zh": "头发",
+      "ipa": "/ʃə.vø/",
+      "forms": "un cheveu → des cheveux",
+      "english": "capillary · 毛细的／毛细血管",
+      "relation": "共享拉丁词根",
+      "root": "capillus · 头发",
+      "etymology": "cheveu 来自拉丁语 capillus；capillary 也源自 capillus，最初与头发、发丝状有关。",
+      "memory": "想象毛细血管像发丝一样细：capillary → 一根 cheveu → 一头 cheveux。",
+      "example": "Elle attache ses cheveux.",
+      "translation": "她把头发扎起来。",
+      "tip": "一根头发 un cheveu；整头头发常用 les cheveux。单复数末尾都读 /vø/。",
+      "view": "face",
+      "x": 273,
+      "y": 114,
+      "side": "right",
+      "labelY": 92,
+      "sources": [
+        {
+          "label": "CNRTL · cheveu",
+          "url": "https://www.cnrtl.fr/etymologie/cheveu"
+        },
+        {
+          "label": "Etymonline · capillary",
+          "url": "https://www.etymonline.com/word/capillary"
+        }
+      ],
+      "family": [
+        {
+          "fr": "une chevelure",
+          "zh": "一头头发；头发整体",
+          "note": "与 cheveu 同族，强调一整头头发。"
+        },
+        {
+          "fr": "chevelu / chevelue",
+          "zh": "头发浓密的；长着长发的",
+          "note": "与 cheveu 同族的形容词。"
+        }
+      ],
+      "usage": [
+        {
+          "fr": "avoir les cheveux longs",
+          "zh": "留长发"
+        },
+        {
+          "fr": "se laver les cheveux",
+          "zh": "洗头"
+        },
+        {
+          "fr": "se couper les cheveux",
+          "zh": "剪头发"
+        },
+        {
+          "fr": "une chevelure",
+          "zh": "一头头发"
+        }
+      ],
+      "examples": [
+        {
+          "fr": "Elle attache ses cheveux.",
+          "zh": "她把头发扎起来。"
+        },
+        {
+          "fr": "Elle a les cheveux courts.",
+          "zh": "她留着短发。"
+        },
+        {
+          "fr": "Il se lave les cheveux le matin.",
+          "zh": "他早上洗头。"
+        }
+      ],
+      "contrast": "一根头发 un cheveu；一头头发 les cheveux。马是 cheval，复数 chevaux，拼写和发音都不同。",
+      "pronunciation": "cheveu /ʃə.vø/，cheveux 读音相同；不要把 cheveux 读成 chevaux /ʃə.vo/。",
+      "audioText": "les cheveux"
+    },
+    {
+      "id": "visage",
+      "fr": "le visage",
+      "zh": "脸／面容",
+      "ipa": "/vi.zaʒ/",
+      "forms": "un visage → des visages",
+      "english": "visage · 面容（英语文学用词）",
+      "relation": "英语借自法语",
+      "root": "visage · 面容",
+      "etymology": "英语也有 visage，借自法语，语域偏文学；日常英语通常说 face。",
+      "memory": "照镜子，看到的是面容 le visage；把眼鼻嘴想成 visage 上的几部分。",
+      "example": "Elle se lave le visage.",
+      "translation": "她洗脸。",
+      "tip": "脸是 le visage，头是 la tête；这里的 visage 是阳性。",
+      "view": "face",
+      "x": 222,
+      "y": 238,
+      "side": "left",
+      "labelY": 170,
+      "sources": [
+        {
+          "label": "CNRTL · visage",
+          "url": "https://www.cnrtl.fr/etymologie/visage"
+        }
+      ],
+      "family": [
+        {
+          "fr": "dévisager",
+          "zh": "盯着某人的脸看；打量",
+          "note": "由 visage 派生。"
+        },
+        {
+          "fr": "envisager",
+          "zh": "考虑；设想",
+          "note": "由 visage 派生，含义已抽象化，不能逐字译为脸。"
+        }
+      ],
+      "usage": [
+        {
+          "fr": "se laver le visage",
+          "zh": "洗脸"
+        },
+        {
+          "fr": "un visage souriant",
+          "zh": "一张带笑的脸"
+        },
+        {
+          "fr": "dévisager quelqu’un",
+          "zh": "盯着某人打量"
+        },
+        {
+          "fr": "envisager une solution",
+          "zh": "考虑一种方案"
+        }
+      ],
+      "examples": [
+        {
+          "fr": "Elle se lave le visage.",
+          "zh": "她洗脸。"
+        },
+        {
+          "fr": "Son visage est souriant.",
+          "zh": "她脸上带着笑容。"
+        },
+        {
+          "fr": "Il envisage de partir demain.",
+          "zh": "他考虑明天出发。"
+        }
+      ],
+      "contrast": "visage 是日常说脸的常用词；envisager 已发展为考虑／设想，不能按字面译成脸。",
+      "pronunciation": "vi /vi/、sage /zaʒ/；两个不同的浊辅音 /z/ 和 /ʒ/。",
+      "audioText": "le visage"
+    },
+    {
+      "id": "oeil",
+      "fr": "l’œil",
+      "zh": "眼睛",
+      "ipa": "/œj/；复数 /jø/",
+      "forms": "un œil → des yeux",
+      "english": "ocular · 眼睛的",
+      "relation": "共享拉丁词根",
+      "root": "oculus · 眼睛",
+      "etymology": "œil 来自拉丁语 oculus；英语 ocular 也连接 oculus。两条演变路线让拼写差别变大。",
+      "memory": "ocular → 看东西的眼睛。指一只念 un œil，指两只念 les yeux。",
+      "example": "Elle ouvre les yeux.",
+      "translation": "她睁开眼睛。",
+      "tip": "不写 œils；复数 yeux 要作为一整组记。",
+      "view": "face",
+      "x": 231,
+      "y": 218,
+      "side": "left",
+      "labelY": 246,
+      "sources": [
+        {
+          "label": "CNRTL · oeil",
+          "url": "https://www.cnrtl.fr/etymologie/oeil"
+        },
+        {
+          "label": "Etymonline · ocular",
+          "url": "https://www.etymonline.com/word/ocular"
+        }
+      ],
+      "family": [
+        {
+          "fr": "oculaire",
+          "zh": "眼睛的",
+          "note": "与 œil 同源的学术形式，保留 ocul-。"
+        },
+        {
+          "fr": "une œillère",
+          "zh": "眼罩；马的遮眼罩",
+          "note": "由 œil 派生；œillères 也可比喻狭隘的眼界。"
+        }
+      ],
+      "usage": [
+        {
+          "fr": "ouvrir les yeux",
+          "zh": "睁眼"
+        },
+        {
+          "fr": "fermer les yeux",
+          "zh": "闭眼"
+        },
+        {
+          "fr": "avoir les yeux bleus",
+          "zh": "有蓝眼睛"
+        },
+        {
+          "fr": "un coup d’œil",
+          "zh": "一瞥"
+        }
+      ],
+      "examples": [
+        {
+          "fr": "Elle ouvre les yeux.",
+          "zh": "她睁开眼睛。"
+        },
+        {
+          "fr": "Ferme les yeux un instant.",
+          "zh": "闭上眼睛一会儿。"
+        },
+        {
+          "fr": "Elle jette un coup d’œil à sa montre.",
+          "zh": "她瞥了一眼手表。"
+        }
+      ],
+      "contrast": "un œil → des yeux 是不规则单复数；词形整体记，不能加 s 拼成 œils。",
+      "pronunciation": "单数 /œj/；复数 /jø/。les yeux 连读 /le.zjø/。",
+      "audioText": "l’œil"
+    },
+    {
+      "id": "nez",
+      "fr": "le nez",
+      "zh": "鼻子",
+      "ipa": "/ne/",
+      "forms": "un nez → des nez",
+      "english": "nasal · 鼻的／鼻音的",
+      "relation": "共享拉丁词根",
+      "root": "nasus · 鼻子",
+      "etymology": "nez 和英语 nasal 都连接拉丁语 nasus。",
+      "memory": "学法语鼻音时想到 nasal：鼻子 le nez 帮你找到鼻音的位置。",
+      "example": "Il a le nez rouge.",
+      "translation": "他的鼻子红红的。",
+      "tip": "z 不发音；单复数拼写相同。",
+      "view": "face",
+      "x": 273,
+      "y": 268,
+      "side": "right",
+      "labelY": 250,
+      "sources": [
+        {
+          "label": "CNRTL · nez",
+          "url": "https://www.cnrtl.fr/etymologie/nez"
+        },
+        {
+          "label": "Etymonline · nasal",
+          "url": "https://www.etymonline.com/word/nasal"
+        }
+      ],
+      "family": [
+        {
+          "fr": "nasal / nasale",
+          "zh": "鼻的；鼻音的",
+          "note": "与 nez 同源，保留 nas-。"
+        },
+        {
+          "fr": "une narine",
+          "zh": "鼻孔",
+          "note": "与 nez 属于同一拉丁词源家族；一只鼻子有两只鼻孔。"
+        }
+      ],
+      "usage": [
+        {
+          "fr": "se moucher",
+          "zh": "擤鼻涕"
+        },
+        {
+          "fr": "avoir le nez bouché",
+          "zh": "鼻子堵了"
+        },
+        {
+          "fr": "un son nasal",
+          "zh": "鼻音"
+        },
+        {
+          "fr": "une narine",
+          "zh": "鼻孔"
+        }
+      ],
+      "examples": [
+        {
+          "fr": "Il a le nez rouge.",
+          "zh": "他的鼻子红红的。"
+        },
+        {
+          "fr": "J’ai le nez bouché.",
+          "zh": "我的鼻子堵了。"
+        },
+        {
+          "fr": "Elle se mouche avec un mouchoir.",
+          "zh": "她用手帕擤鼻涕。"
+        }
+      ],
+      "contrast": "nez 是整个鼻子，narine 是鼻孔；nasal 是鼻的／鼻音的形容词，不是名词鼻子。",
+      "pronunciation": "/ne/，z 不发音；un nez 和 des nez 拼写相同。",
+      "audioText": "le nez"
+    },
+    {
+      "id": "oreille",
+      "fr": "l’oreille",
+      "zh": "耳朵",
+      "ipa": "/ɔ.ʁɛj/",
+      "forms": "une oreille → des oreilles",
+      "english": "auricular · 耳的（拓展）",
+      "relation": "共享拉丁词源",
+      "root": "auricula · 小耳朵",
+      "etymology": "oreille 来自拉丁语 auricula，是 auris（耳朵）的指小形式；auricular 保留较明显的 auricul-。",
+      "memory": "如果 auricular 太陌生，先轻碰耳朵说 une oreille，让位置帮你记。",
+      "example": "Elle tend l’oreille.",
+      "translation": "她侧耳细听。",
+      "tip": "是 une oreille，阴性。oreille 的 ll 在这里不读普通 /l/。",
+      "view": "face",
+      "x": 361,
+      "y": 244,
+      "side": "right",
+      "labelY": 175,
+      "sources": [
+        {
+          "label": "CNRTL · oreille",
+          "url": "https://www.cnrtl.fr/etymologie/oreille"
+        }
+      ],
+      "family": [
+        {
+          "fr": "un oreiller",
+          "zh": "枕头",
+          "note": "由 oreille 派生：躺下后耳朵靠着的东西。"
+        },
+        {
+          "fr": "une oreillette",
+          "zh": "小耳机；耳塞式耳机",
+          "note": "由 oreille 派生；另有其他专业义。"
+        }
+      ],
+      "usage": [
+        {
+          "fr": "tendre l’oreille",
+          "zh": "侧耳细听"
+        },
+        {
+          "fr": "avoir mal aux oreilles",
+          "zh": "耳朵疼"
+        },
+        {
+          "fr": "une oreillette",
+          "zh": "小耳机"
+        },
+        {
+          "fr": "un oreiller",
+          "zh": "枕头"
+        }
+      ],
+      "examples": [
+        {
+          "fr": "Elle tend l’oreille.",
+          "zh": "她侧耳细听。"
+        },
+        {
+          "fr": "Elle écoute de la musique avec des oreillettes.",
+          "zh": "她戴着耳塞式耳机听音乐。"
+        },
+        {
+          "fr": "Pose la tête sur l’oreiller.",
+          "zh": "把头放在枕头上。"
+        }
+      ],
+      "contrast": "oreille 是耳朵；oreiller 是枕头，多一个要发音的词尾 /e/；别把性别也混起来。",
+      "pronunciation": "oreille /ɔ.ʁɛj/，oreiller /ɔ.ʁɛ.je/；枕头是 un oreiller。",
+      "audioText": "l’oreille"
+    },
+    {
+      "id": "bouche",
+      "fr": "la bouche",
+      "zh": "嘴",
+      "ipa": "/buʃ/",
+      "forms": "une bouche → des bouches",
+      "english": "buccal · 口腔的／颊的（拓展）",
+      "relation": "共享拉丁词根",
+      "root": "bucca · 脸颊，后引申为口",
+      "etymology": "bouche 来自拉丁语 bucca，由脸颊扩展到口的意思；英语 buccal 也保留 bucc-。",
+      "memory": "张开嘴说 bouche；想象口腔和两边脸颊围成一个空间。",
+      "example": "Ouvre la bouche, s’il te plaît.",
+      "translation": "请张开嘴。",
+      "tip": "bouche 是嘴；里面的舌头是 langue，牙齿是 dents。",
+      "view": "face",
+      "x": 270,
+      "y": 316,
+      "side": "left",
+      "labelY": 325,
+      "sources": [
+        {
+          "label": "CNRTL · bouche",
+          "url": "https://www.cnrtl.fr/etymologie/bouche"
+        }
+      ],
+      "family": [
+        {
+          "fr": "une bouchée",
+          "zh": "一口食物",
+          "note": "由 bouche 派生：一嘴吃进去的量。"
+        },
+        {
+          "fr": "une embouchure",
+          "zh": "河口；吹奏乐器的吹口",
+          "note": "由 bouche 派生，可想成河流或乐器的“口”。"
+        }
+      ],
+      "usage": [
+        {
+          "fr": "ouvrir la bouche",
+          "zh": "张嘴"
+        },
+        {
+          "fr": "fermer la bouche",
+          "zh": "闭嘴"
+        },
+        {
+          "fr": "une bouchée",
+          "zh": "一口食物"
+        },
+        {
+          "fr": "une embouchure",
+          "zh": "河口／吹口"
+        }
+      ],
+      "examples": [
+        {
+          "fr": "Ouvre la bouche, s’il te plaît.",
+          "zh": "请张开嘴。"
+        },
+        {
+          "fr": "Il mange une bouchée de pain.",
+          "zh": "他吃了一口面包。"
+        },
+        {
+          "fr": "Elle ouvre la bouche pour parler.",
+          "zh": "她张嘴说话。"
+        }
+      ],
+      "contrast": "嘴是 bouche，牙齿 dents、舌头 langue 都在嘴里面；une bouchée 不是一整顿饭。",
+      "pronunciation": "ou 读 /u/，ch 读 /ʃ/；词尾 e 不另成音节。",
+      "audioText": "la bouche"
+    },
+    {
+      "id": "dent",
+      "fr": "la dent",
+      "zh": "牙齿",
+      "ipa": "/dɑ̃/",
+      "forms": "une dent → des dents",
+      "english": "dental · 牙齿的；dentist · 牙医",
+      "relation": "共享拉丁词根",
+      "root": "dens / dentis · 牙齿",
+      "etymology": "dent、dental、dentist 都连接表示牙齿的拉丁语词根 dent-。",
+      "memory": "dentist 帮你看什么？一颗 dent；一口牙 les dents。",
+      "example": "Je me brosse les dents.",
+      "translation": "我刷牙。",
+      "tip": "dent 是阴性；末尾 t 不发音。",
+      "view": "face",
+      "x": 267,
+      "y": 316,
+      "side": "right",
+      "labelY": 325,
+      "sources": [
+        {
+          "label": "CNRTL · dent",
+          "url": "https://www.cnrtl.fr/etymologie/dent"
+        },
+        {
+          "label": "Etymonline · dental",
+          "url": "https://www.etymonline.com/word/dental"
+        }
+      ],
+      "family": [
+        {
+          "fr": "un dentiste / une dentiste",
+          "zh": "牙医",
+          "note": "以 dent 构词：看牙的人。"
+        },
+        {
+          "fr": "dentaire",
+          "zh": "牙齿的；牙科的",
+          "note": "同族形容词，如 un appareil dentaire（牙套／牙科装置）。"
+        }
+      ],
+      "usage": [
+        {
+          "fr": "se brosser les dents",
+          "zh": "刷牙"
+        },
+        {
+          "fr": "avoir mal aux dents",
+          "zh": "牙疼"
+        },
+        {
+          "fr": "aller chez le dentiste",
+          "zh": "看牙医"
+        },
+        {
+          "fr": "un appareil dentaire",
+          "zh": "牙套／牙科装置"
+        }
+      ],
+      "examples": [
+        {
+          "fr": "Je me brosse les dents.",
+          "zh": "我刷牙。"
+        },
+        {
+          "fr": "Je vais chez le dentiste demain.",
+          "zh": "我明天去看牙医。"
+        },
+        {
+          "fr": "Il porte un appareil dentaire.",
+          "zh": "他戴着牙套。"
+        }
+      ],
+      "contrast": "dent 是阴性；dentiste 可指男或女牙医；dentaire 是形容词，两种性别形式相同。",
+      "pronunciation": "/dɑ̃/，t 不发音；dentiste /dɑ̃.tist/ 里的 t 发出来了。",
+      "audioText": "la dent"
+    },
+    {
+      "id": "langue",
+      "fr": "la langue",
+      "zh": "舌头",
+      "ipa": "/lɑ̃ɡ/",
+      "forms": "une langue → des langues",
+      "english": "language · 语言",
+      "relation": "同源；英语经法语借入",
+      "root": "lingua · 舌头／语言",
+      "etymology": "langue 来自拉丁语 lingua，既可指舌头，也可指语言；英语 language 经法语同族形式传入。",
+      "memory": "用舌头说 language：同一个 la langue 连接身体的舌头和抽象的语言。",
+      "example": "Le médecin lui demande de tirer la langue.",
+      "translation": "医生请他伸出舌头。",
+      "tip": "词尾 gue 读 /ɡ/；“语言”义和“舌头”义分别理解。",
+      "view": "face",
+      "x": 275,
+      "y": 342,
+      "side": "left",
+      "labelY": 405,
+      "sources": [
+        {
+          "label": "CNRTL · langue",
+          "url": "https://www.cnrtl.fr/etymologie/langue"
+        }
+      ],
+      "family": [
+        {
+          "fr": "le langage",
+          "zh": "语言表达；表达方式",
+          "note": "由 langue 的词干构成，和指某门语言的 langue 用法有区别。"
+        },
+        {
+          "fr": "linguistique",
+          "zh": "语言的；语言学的",
+          "note": "同源词，保留拉丁语 lingua 的 lingu-；la linguistique 指语言学。"
+        }
+      ],
+      "usage": [
+        {
+          "fr": "tirer la langue",
+          "zh": "伸舌头"
+        },
+        {
+          "fr": "une langue étrangère",
+          "zh": "外语"
+        },
+        {
+          "fr": "le bout de la langue",
+          "zh": "舌尖"
+        },
+        {
+          "fr": "le langage courant",
+          "zh": "日常表达"
+        }
+      ],
+      "examples": [
+        {
+          "fr": "Le médecin lui demande de tirer la langue.",
+          "zh": "医生请他伸出舌头。"
+        },
+        {
+          "fr": "Le mot est sur le bout de ma langue.",
+          "zh": "这个词就在嘴边，却一时想不起来。"
+        },
+        {
+          "fr": "Elle apprend une langue étrangère.",
+          "zh": "她在学一门外语。"
+        }
+      ],
+      "contrast": "langue 可指舌头，也可指一种语言；langage 更侧重表达系统／方式，不能处处替换。",
+      "pronunciation": "/lɑ̃ɡ/；gue 在这里读 /ɡ/，不要读成 /ʒ/。",
+      "audioText": "la langue"
+    },
+    {
+      "id": "coude",
+      "fr": "le coude",
+      "zh": "肘／胳膊肘",
+      "ipa": "/kud/",
+      "forms": "un coude → des coudes",
+      "english": "elbow · 肘（意思对应）",
+      "relation": "动作助记",
+      "root": "手臂中间弯曲的关节",
+      "etymology": "先用动作建立位置：肩膀和手之间，弯胳膊时突出的关节是 coude。这里不依赖生僻英语词。",
+      "memory": "把胳膊弯成 L 形：折弯处 le coude；脖子 le cou 末尾没有 /d/。",
+      "example": "Il pose les coudes sur la table.",
+      "translation": "他把双肘放在桌上。",
+      "tip": "cou /ku/ 是脖子；coude /kud/ 是肘，要发末尾 d。",
+      "view": "front",
+      "x": 193,
+      "y": 277,
+      "side": "left",
+      "labelY": 285,
+      "sources": [
+        {
+          "label": "CNRTL · coude",
+          "url": "https://www.cnrtl.fr/etymologie/coude"
+        }
+      ],
+      "family": [
+        {
+          "fr": "s’accouder",
+          "zh": "倚着胳膊肘；以肘支撑",
+          "note": "由 coude 派生。"
+        },
+        {
+          "fr": "coudé / coudée",
+          "zh": "弯成肘形的",
+          "note": "由 coude 派生，如 un tuyau coudé（弯管）。"
+        }
+      ],
+      "usage": [
+        {
+          "fr": "plier le coude",
+          "zh": "弯胳膊肘"
+        },
+        {
+          "fr": "poser les coudes sur la table",
+          "zh": "把肘放桌上"
+        },
+        {
+          "fr": "s’accouder à la fenêtre",
+          "zh": "倚肘靠在窗边"
+        },
+        {
+          "fr": "un tuyau coudé",
+          "zh": "弯管"
+        }
+      ],
+      "examples": [
+        {
+          "fr": "Il pose les coudes sur la table.",
+          "zh": "他把双肘放在桌上。"
+        },
+        {
+          "fr": "Elle s’accoude à la fenêtre.",
+          "zh": "她倚肘靠在窗边。"
+        },
+        {
+          "fr": "Il plie le coude gauche.",
+          "zh": "他弯起左胳膊肘。"
+        }
+      ],
+      "contrast": "cou 是脖子、coude 是肘；coude 与 coudé（肘形的）最后一个音也不一样。",
+      "pronunciation": "coude /kud/，coudé /ku.de/；重音符号决定末尾 e 发不发。",
+      "audioText": "le coude"
+    },
+    {
+      "id": "dos",
+      "fr": "le dos",
+      "zh": "背",
+      "ipa": "/do/",
+      "forms": "un dos → des dos",
+      "english": "dorsal · 背部的／背鳍的",
+      "relation": "共享拉丁词根",
+      "root": "dorsum · 背",
+      "etymology": "dos 与英语 dorsal 都连接拉丁语 dorsum。",
+      "memory": "想象鱼背上的 dorsal fin（背鳍），再把位置换到自己的背 le dos。",
+      "example": "J’ai mal au dos.",
+      "translation": "我背疼。",
+      "tip": "s 不发音；单复数拼写相同。肚子在前面，背在后面。",
+      "view": "back",
+      "x": 270,
+      "y": 238,
+      "side": "right",
+      "labelY": 238,
+      "sources": [
+        {
+          "label": "CNRTL · dos",
+          "url": "https://www.cnrtl.fr/etymologie/dos"
+        },
+        {
+          "label": "Etymonline · dorsal",
+          "url": "https://www.etymonline.com/word/dorsal"
+        }
+      ],
+      "family": [
+        {
+          "fr": "un dossier",
+          "zh": "椅背；文件材料／档案",
+          "note": "由 dos 派生；“椅背”和“文件”是不同常见义。"
+        },
+        {
+          "fr": "dorsal / dorsale",
+          "zh": "背部的；背侧的",
+          "note": "与 dos 同源，保留 dors-。"
+        }
+      ],
+      "usage": [
+        {
+          "fr": "avoir mal au dos",
+          "zh": "背疼"
+        },
+        {
+          "fr": "sur le dos",
+          "zh": "仰卧，在背上"
+        },
+        {
+          "fr": "un sac à dos",
+          "zh": "双肩包"
+        },
+        {
+          "fr": "le dossier d’une chaise",
+          "zh": "椅背"
+        }
+      ],
+      "examples": [
+        {
+          "fr": "J’ai mal au dos.",
+          "zh": "我背疼。"
+        },
+        {
+          "fr": "Il dort sur le dos.",
+          "zh": "他仰卧着睡觉。"
+        },
+        {
+          "fr": "Elle porte un sac à dos.",
+          "zh": "她背着双肩包。"
+        }
+      ],
+      "contrast": "dos 是背；dossier 可以是椅背，也可以是档案／材料；靠具体搭配辨义。",
+      "pronunciation": "/do/，s 不发音；dos 与 doux /du/ 的元音不同。",
+      "audioText": "le dos"
+    }
+  ]
+}

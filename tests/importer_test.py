@@ -71,4 +71,18 @@ class ImportTests(unittest.TestCase):
    self.assertEqual(module.run(root,payload,[c])['added'],0);self.assertEqual((root/'单词库.md').read_text(),before)
    with self.assertRaises(ValueError):module.run(root,{'version':1,'events':[{**event,'choice':'意思','correct':True}]},[c])
    self.assertEqual((root/'单词库.md').read_text(),before)
+ def test_glossary_feedback_retains_lemma_without_creating_a_personal_word(self):
+  with tempfile.TemporaryDirectory() as td:
+   root=Path(td)
+   vocabulary='### mot · V0001\n- 原有记录。\n'
+   (root/'单词库.md').write_text(vocabulary)
+   (root/'学习记录.md').write_text('# 学习\n\n| 编号 | 日期 |\n|---|---|\n| H001 | 未知 |\n\n历史。\n')
+   event={'id':'report:gloss','sessionId':'feedback:gloss','wordId':'gloss:évier','lemma':'évier','at':'2026-11-05T01:00:00Z','type':'self-reported-forgot','context':'Je lave les légumes dans l’évier.','meaning':'水槽'}
+   payload={'version':1,'events':[event]}
+   self.assertEqual(module.run(root,payload,[])['added'],1)
+   self.assertEqual(module.run(root,payload,[])['added'],0)
+   self.assertEqual((root/'单词库.md').read_text(),vocabulary)
+   learning=(root/'学习记录.md').read_text()
+   self.assertIn('| évier | 水槽',learning)
+   self.assertIn('0 次真实作答；1 次本人报告没记住',learning)
 if __name__=='__main__':unittest.main()

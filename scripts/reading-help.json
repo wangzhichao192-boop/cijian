@@ -1392,5 +1392,87 @@
         }
       ]
     }
+  ],
+  "r11": [
+    {
+      "text": "Tous les jeudis, Nina et Karim se retrouvent dans la petite salle de leur immeuble pour jouer aux cartes. Mais actuellement, la salle est fermée : on repeint les murs. Nina a prévenu tout le monde, sauf Monsieur Vidal, qui n’a pas de téléphone portable.",
+      "sentences": [
+        {
+          "fr": "Tous les jeudis, Nina et Karim se retrouvent dans la petite salle de leur immeuble pour jouer aux cartes.",
+          "zh": "每周四，妮娜和卡里姆都在他们公寓楼的小活动室碰面打牌。"
+        },
+        {
+          "fr": "Mais actuellement, la salle est fermée : on repeint les murs.",
+          "zh": "不过这阵子活动室关着，因为正在重新粉刷墙壁。"
+        },
+        {
+          "fr": "Nina a prévenu tout le monde, sauf Monsieur Vidal, qui n’a pas de téléphone portable.",
+          "zh": "妮娜通知了大家，唯独没通知没有手机的维达尔先生。"
+        }
+      ]
+    },
+    {
+      "text": "À sept heures, Nina le trouve devant la salle avec son jeu de cartes à la main. « Ça m’agace. La semaine dernière, j’ai attendu ici pendant vingt minutes. Aujourd’hui, je suis encore descendu pour rien ! »",
+      "sentences": [
+        {
+          "fr": "À sept heures, Nina le trouve devant la salle avec son jeu de cartes à la main.",
+          "zh": "七点钟，妮娜在活动室门前碰见他，他手里拿着一副牌。"
+        },
+        {
+          "fr": "« Ça m’agace.",
+          "zh": "“这真让人烦。"
+        },
+        {
+          "fr": "La semaine dernière, j’ai attendu ici pendant vingt minutes.",
+          "zh": "上周我就在这儿等了二十分钟。"
+        },
+        {
+          "fr": "Aujourd’hui, je suis encore descendu pour rien ! »",
+          "zh": "今天我又白跑一趟下楼了！”"
+        }
+      ]
+    },
+    {
+      "text": "Karim descend avec deux chaises. Il propose de jouer au fond du hall. Monsieur Vidal regarde les chaises et sourit : « Et la table ? » Nina remonte chez elle chercher une petite table pliante. Pendant ce temps, Karim accroche un mot à la porte de la salle pour indiquer où ils jouent.",
+      "sentences": [
+        {
+          "fr": "Karim descend avec deux chaises.",
+          "zh": "卡里姆拿着两把椅子下楼。"
+        },
+        {
+          "fr": "Il propose de jouer au fond du hall.",
+          "zh": "他提议到大厅靠里面的地方打牌。"
+        },
+        {
+          "fr": "Monsieur Vidal regarde les chaises et sourit : « Et la table ? »",
+          "zh": "维达尔先生看看椅子，笑着问：“那桌子呢？”"
+        },
+        {
+          "fr": "Nina remonte chez elle chercher une petite table pliante.",
+          "zh": "妮娜上楼回家去拿一张小折叠桌。"
+        },
+        {
+          "fr": "Pendant ce temps, Karim accroche un mot à la porte de la salle pour indiquer où ils jouent.",
+          "zh": "与此同时，卡里姆把一张字条挂在活动室门上，告诉大家他们在哪儿打牌。"
+        }
+      ]
+    },
+    {
+      "text": "À huit heures, ils sont cinq autour de la table. Deux voisins sont venus après avoir lu le mot. La salle rouvre jeudi prochain, mais Monsieur Vidal a déjà une autre idée : « S’il fait beau, on joue dans la cour ! »",
+      "sentences": [
+        {
+          "fr": "À huit heures, ils sont cinq autour de la table.",
+          "zh": "八点钟，桌边已经围坐了五个人。"
+        },
+        {
+          "fr": "Deux voisins sont venus après avoir lu le mot.",
+          "zh": "两位邻居看了字条后也来了。"
+        },
+        {
+          "fr": "La salle rouvre jeudi prochain, mais Monsieur Vidal a déjà une autre idée : « S’il fait beau, on joue dans la cour ! »",
+          "zh": "活动室下周四重新开放，但维达尔先生已经有了另一个主意：“要是天气好，我们就在院子里打牌！”"
+        }
+      ]
+    }
   ]
 }

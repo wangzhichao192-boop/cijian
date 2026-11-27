@@ -7,6 +7,7 @@ No downloads or paid requests are made by this script.
 """
 from pathlib import Path
 import sys
+import hashlib
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "work/font-python"))
 from fontTools.ttLib import TTFont
 from fontTools.varLib.instancer import instantiateVariableFont
@@ -14,7 +15,7 @@ from fontTools import subset
 
 root = Path(__file__).resolve().parents[1]
 public = root / "public"
-text = "".join(p.read_text() for p in public.iterdir() if p.suffix in (".js", ".json", ".html", ".css"))
+text = "".join(p.read_text() for p in public.rglob("*") if p.suffix in (".js", ".json", ".html", ".css"))
 unicodes = set(map(ord, text)) | set(range(0x20, 0x250))
 css = []
 for original, family, slug in [("NotoSerifSC", "Cijian Serif", "serif"), ("NotoSansSC", "Cijian UI", "ui"), ("NotoSerif", "Cijian Latin", "latin")]:
@@ -35,6 +36,7 @@ for original, family, slug in [("NotoSerifSC", "Cijian Serif", "serif"), ("NotoS
         instance.flavor = "woff2"
         name = f"cijian-{slug}-{weight}.woff2"
         instance.save(public / "fonts" / name)
-        css.append(f"@font-face{{font-family:'{family}';src:url('fonts/{name}') format('woff2');font-weight:{weight};font-style:normal;font-display:swap}}")
+        version = hashlib.sha256((public / "fonts" / name).read_bytes()).hexdigest()[:12]
+        css.append(f"@font-face{{font-family:'{family}';src:url('fonts/{name}?v={version}') format('woff2');font-weight:{weight};font-style:normal;font-display:swap}}")
         print(name, (public / "fonts" / name).stat().st_size)
 (public / "fonts.css").write_text("\n".join(css) + "\n")

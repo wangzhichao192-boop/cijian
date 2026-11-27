@@ -350,7 +350,7 @@
   "V0874": {
     "lemma": "offre",
     "pos": "名词·阴性",
-    "summary": "所提供的产品或服务；报价；提议。",
+    "summary": "所提供的产品或服务；报价；提议；提供物；提议、录用通知。",
     "uses": [
       {
         "title": "说明供应的内容",
@@ -361,6 +361,11 @@
         "title": "提出或接受一项提议、报价。",
         "pattern": "faire / accepter une offre",
         "explain": "提出或接受一项提议、报价。"
+      },
+      {
+        "title": "工作录用提议",
+        "pattern": "une offre d’emploi",
+        "explain": "une offre d’emploi；une offre commerciale；offrir 是提供"
       }
     ],
     "forms": [
@@ -372,6 +377,11 @@
       {
         "fr": "La ville développe son offre de transports publics.",
         "zh": "这座城市正在扩充公共交通服务。"
+      },
+      {
+        "fr": "Après deux entretiens, elle a reçu une offre d’emploi.",
+        "zh": "两次面试后，她收到了工作机会。",
+        "meaning": "工作录用提议"
       }
     ],
     "reviewed": "2026-10-28",
@@ -9762,12 +9772,17 @@
   "V1185": {
     "lemma": "un entretien",
     "pos": "名词·阳性",
-    "summary": "面谈、面试；des entretiens为复数。",
+    "summary": "面谈、面试；des entretiens为复数；维护、保养。",
     "uses": [
       {
         "title": "常用结构与辨义",
         "pattern": "avoir / passer un entretien avec quelqu’un",
         "explain": "可指面谈或面试；entretien d’embauche为招聘面试。"
+      },
+      {
+        "title": "保养",
+        "pattern": "l’entretien de la voiture / d’un jardin",
+        "explain": "l’entretien de la voiture / d’un jardin；另有面谈义"
       }
     ],
     "forms": [],
@@ -9776,6 +9791,15 @@
       {
         "fr": "Son entretien avec le directeur est prévu demain.",
         "zh": "她与经理的面谈定在明天。"
+      },
+      {
+        "fr": "L’entretien d’un vélo coûte moins cher que celui d’une voiture.",
+        "zh": "自行车的保养费用比汽车低。",
+        "meaning": "保养"
+      },
+      {
+        "fr": "Elle prépare un entretien d’embauche.",
+        "zh": "她在准备求职面试。"
       }
     ],
     "reviewed": "2026-10-28",
@@ -10674,20 +10698,34 @@
   "V1223": {
     "lemma": "régler",
     "pos": "动词",
-    "summary": "解决、处理；réglé为过去分词；不与règle规则混同。",
+    "summary": "解决、处理；réglé为过去分词；不与règle规则混同。；调节、调校。",
     "uses": [
       {
         "title": "常用结构与辨义",
         "pattern": "régler un problème / régler un appareil",
         "explain": "前者解决问题，后者调节设备；也可指支付账款。"
+      },
+      {
+        "title": "调节、调校",
+        "pattern": "régler les freins / régler la hauteur de la selle",
+        "explain": "表示把设备、部件或设置调整到所需状态。"
       }
     ],
     "forms": [],
     "memory": "前者解决问题，后者调节设备；也可指支付账款。",
     "examples": [
       {
+        "fr": "Ce problème n’est pas encore réglé.",
+        "zh": "这个问题尚未解决。"
+      },
+      {
         "fr": "Nous devons régler ce problème avant demain.",
         "zh": "我们必须在明天前解决这个问题。"
+      },
+      {
+        "fr": "Avant la répétition, le technicien règle le volume des micros.",
+        "zh": "排练前，技术人员调节麦克风的音量。",
+        "meaning": "调节、调校"
       }
     ],
     "reviewed": "2026-10-28",
@@ -12705,5 +12743,6348 @@
         "zh": "这只狗戴着一个绿色项圈。"
       }
     ]
+  },
+  "V1352": {
+    "summary": "刹车、制动器",
+    "uses": [
+      {
+        "title": "刹车、制动器",
+        "pattern": "vérifier les freins / serrer les freins",
+        "explain": "用于自行车、汽车等的制动装置。整套刹车常用复数 les freins。"
+      }
+    ],
+    "memory": "用于自行车、汽车等的制动装置。整套刹车常用复数 les freins。",
+    "forms": [
+      "复数 les freins"
+    ],
+    "examples": [
+      {
+        "fr": "Le frein arrière ne fonctionne plus.",
+        "zh": "后刹车坏了。",
+        "meaning": "刹车、制动器"
+      }
+    ]
+  },
+  "V1353": {
+    "summary": "工作坊（动手学习的活动）",
+    "uses": [
+      {
+        "title": "工作坊（动手学习的活动）",
+        "pattern": "participer à un atelier / un atelier de réparation",
+        "explain": "这里指有指导、参与者可以动手的学习活动。atelier 也可指工作间。"
+      }
+    ],
+    "memory": "这里指有指导、参与者可以动手的学习活动。atelier 也可指工作间。",
+    "forms": [
+      "复数 des ateliers"
+    ],
+    "examples": [
+      {
+        "fr": "La médiathèque propose un atelier d’écriture pour les adolescents.",
+        "zh": "媒体图书馆为青少年开设写作工作坊。",
+        "meaning": "工作坊（动手学习的活动）"
+      }
+    ]
+  },
+  "V1356": {
+    "summary": "轮胎",
+    "uses": [
+      {
+        "title": "轮胎",
+        "pattern": "un pneu crevé / changer un pneu / la pression des pneus",
+        "explain": "指车辆轮胎。轮胎扎破可以说 un pneu crevé。"
+      }
+    ],
+    "memory": "指车辆轮胎。轮胎扎破可以说 un pneu crevé。",
+    "forms": [
+      "复数 des pneus"
+    ],
+    "examples": [
+      {
+        "fr": "Le garagiste a changé le pneu crevé de la voiture.",
+        "zh": "修车师傅换掉了汽车扎破的轮胎。",
+        "meaning": "轮胎"
+      }
+    ]
+  },
+  "V1354": {
+    "summary": "工具",
+    "uses": [
+      {
+        "title": "工具",
+        "pattern": "une boîte à outils / un outil de bricolage",
+        "explain": "用于指实际做事的工具，也可引申为完成某个目标的手段。"
+      }
+    ],
+    "memory": "用于指实际做事的工具，也可引申为完成某个目标的手段。",
+    "forms": [
+      "复数 des outils；词尾 l 通常不发音"
+    ],
+    "examples": [
+      {
+        "fr": "J’ai besoin d’un outil pour serrer cette vis.",
+        "zh": "我需要一件工具来拧紧这颗螺丝。",
+        "meaning": "工具"
+      }
+    ]
+  },
+  "V1355": {
+    "summary": "给……充气",
+    "uses": [
+      {
+        "title": "给……充气",
+        "pattern": "gonfler un pneu / gonfler un ballon",
+        "explain": "往轮胎、气球或气垫里充气，使其鼓起来。"
+      }
+    ],
+    "memory": "往轮胎、气球或气垫里充气，使其鼓起来。",
+    "forms": [
+      "je gonfle / nous gonflons / j’ai gonflé"
+    ],
+    "examples": [
+      {
+        "fr": "Il faut gonfler le matelas avant de dormir dessus.",
+        "zh": "要先给气垫充好气，才能睡在上面。",
+        "meaning": "给……充气"
+      }
+    ]
+  },
+  "V1357": {
+    "lemma": "fuir",
+    "pos": "动词",
+    "summary": "逃离；躲避；逃避、回避。",
+    "uses": [
+      {
+        "title": "逃离",
+        "pattern": "fuis, fuit, fuyons, fuient",
+        "explain": "fuis, fuit, fuyons, fuient；过去分词 fui；fuir + 直接宾语"
+      },
+      {
+        "title": "逃避",
+        "pattern": "fuir ses responsabilités",
+        "explain": "fuir ses responsabilités；fuir la réalité"
+      }
+    ],
+    "examples": [
+      {
+        "fr": "Les habitants fuient la ville avant l’arrivée de la tempête.",
+        "zh": "暴风雨来临前，居民们逃离了这座城市。",
+        "meaning": "逃离"
+      },
+      {
+        "fr": "Tu ne peux pas fuir tes responsabilités à chaque problème.",
+        "zh": "不能每次一遇到问题就逃避责任。",
+        "meaning": "逃避"
+      }
+    ],
+    "memory": "fuis, fuit, fuyons, fuient；过去分词 fui；fuir + 直接宾语",
+    "forms": [
+      "fuir",
+      "fuient"
+    ],
+    "reviewed": "2026-11-23"
+  },
+  "V1358": {
+    "lemma": "souhaiter",
+    "pos": "动词",
+    "summary": "希望；想要；祝愿；希望；想要。",
+    "uses": [
+      {
+        "title": "希望、想要",
+        "pattern": "souhaiter + 不定式",
+        "explain": "souhaiter + 不定式；souhaiter que + 虚拟式"
+      },
+      {
+        "title": "祝愿",
+        "pattern": "souhaiter quelque chose à quelqu’un",
+        "explain": "souhaiter quelque chose à quelqu’un"
+      }
+    ],
+    "examples": [
+      {
+        "fr": "Je souhaite parler à la personne responsable des inscriptions.",
+        "zh": "我想跟负责报名的人谈谈。",
+        "meaning": "希望、想要"
+      },
+      {
+        "fr": "Avant son départ, nous lui avons souhaité bon voyage.",
+        "zh": "他出发前，我们祝他旅途愉快。",
+        "meaning": "祝愿"
+      }
+    ],
+    "memory": "souhaiter + 不定式；souhaiter que + 虚拟式",
+    "forms": [
+      "souhaiter",
+      "souhaite",
+      "souhaité"
+    ],
+    "reviewed": "2026-11-23"
+  },
+  "V1359": {
+    "lemma": "envisager",
+    "pos": "动词",
+    "summary": "考虑、设想。",
+    "uses": [
+      {
+        "title": "考虑、设想",
+        "pattern": "envisager de + 不定式",
+        "explain": "envisager de + 不定式；对应英语 envisage"
+      }
+    ],
+    "examples": [
+      {
+        "fr": "Nous envisageons de déménager plus près de la gare.",
+        "zh": "我们在考虑搬到离车站近一点的地方。",
+        "meaning": "考虑、设想"
+      }
+    ],
+    "memory": "envisager de + 不定式；对应英语 envisage",
+    "forms": [
+      "envisager",
+      "envisageons"
+    ],
+    "reviewed": "2026-11-23"
+  },
+  "V1360": {
+    "lemma": "moyen",
+    "pos": "名词·阳性",
+    "summary": "方法、手段。",
+    "uses": [
+      {
+        "title": "方法、手段",
+        "pattern": "un moyen de faire quelque chose",
+        "explain": "un moyen de faire quelque chose；par tous les moyens"
+      }
+    ],
+    "examples": [
+      {
+        "fr": "Le vélo est un bon moyen de se déplacer en ville.",
+        "zh": "自行车是在城里出行的一种好办法。",
+        "meaning": "方法、手段"
+      },
+      {
+        "fr": "Le vélo est un moyen de transport pratique.",
+        "zh": "自行车是一种方便的交通工具。"
+      }
+    ],
+    "memory": "un moyen de faire quelque chose；par tous les moyens",
+    "forms": [
+      "un moyen",
+      "moyen"
+    ],
+    "reviewed": "2026-11-23"
+  },
+  "V1361": {
+    "lemma": "moyen",
+    "pos": "形容词",
+    "summary": "平均的；中等的。",
+    "uses": [
+      {
+        "title": "平均的",
+        "pattern": "阴性 moyenne",
+        "explain": "阴性 moyenne；un prix moyen, une taille moyenne"
+      }
+    ],
+    "examples": [
+      {
+        "fr": "Le prix moyen d’un repas ici est de quinze euros.",
+        "zh": "这里一餐的平均价格是十五欧元。",
+        "meaning": "平均的"
+      }
+    ],
+    "memory": "阴性 moyenne；un prix moyen, une taille moyenne",
+    "forms": [
+      "moyen"
+    ],
+    "reviewed": "2026-11-23"
+  },
+  "V1362": {
+    "lemma": "bateau",
+    "pos": "名词·阳性",
+    "summary": "船。",
+    "uses": [
+      {
+        "title": "船",
+        "pattern": "复数 bateaux",
+        "explain": "复数 bateaux；prendre le bateau, voyager en bateau"
+      }
+    ],
+    "examples": [
+      {
+        "fr": "En été, un bateau relie l’île au continent toutes les heures.",
+        "zh": "夏天每小时有一班船往返岛屿和大陆。",
+        "meaning": "船"
+      }
+    ],
+    "memory": "复数 bateaux；prendre le bateau, voyager en bateau",
+    "forms": [
+      "un bateau",
+      "bateau"
+    ],
+    "reviewed": "2026-11-23"
+  },
+  "V1363": {
+    "lemma": "tiroir",
+    "pos": "名词·阳性",
+    "summary": "抽屉。",
+    "uses": [
+      {
+        "title": "抽屉",
+        "pattern": "tirer 有拉的意思",
+        "explain": "tirer 有拉的意思；ouvrir un tiroir"
+      }
+    ],
+    "examples": [
+      {
+        "fr": "Le reçu est dans le premier tiroir de mon bureau.",
+        "zh": "收据在我书桌的第一个抽屉里。",
+        "meaning": "抽屉"
+      }
+    ],
+    "memory": "tirer 有拉的意思；ouvrir un tiroir",
+    "forms": [
+      "un tiroir",
+      "tiroir"
+    ],
+    "reviewed": "2026-11-23"
+  },
+  "V1364": {
+    "lemma": "naître",
+    "pos": "动词",
+    "summary": "出生；诞生。",
+    "uses": [
+      {
+        "title": "出生",
+        "pattern": "je nais, il naît, nous naissons",
+        "explain": "je nais, il naît, nous naissons；复合时态用 être，过去分词 né / née"
+      }
+    ],
+    "examples": [
+      {
+        "fr": "Ma grand-mère est née dans un village près de Lille.",
+        "zh": "我奶奶出生在里尔附近的一个村子。",
+        "meaning": "出生"
+      }
+    ],
+    "memory": "je nais, il naît, nous naissons；复合时态用 être，过去分词 né / née",
+    "forms": [
+      "naître",
+      "née"
+    ],
+    "reviewed": "2026-11-23"
+  },
+  "V1365": {
+    "lemma": "revenir",
+    "pos": "动词",
+    "summary": "回来、再来。",
+    "uses": [
+      {
+        "title": "回来",
+        "pattern": "je reviens, nous revenons",
+        "explain": "je reviens, nous revenons；être revenu；revenir de + 出发处"
+      }
+    ],
+    "examples": [
+      {
+        "fr": "Laisse un mot à Nora pour qu’elle nous appelle quand elle reviendra.",
+        "zh": "给诺拉留张纸条，让她回来后给我们打电话。",
+        "meaning": "回来"
+      }
+    ],
+    "memory": "je reviens, nous revenons；être revenu；revenir de + 出发处",
+    "forms": [
+      "revenir",
+      "reviendra"
+    ],
+    "reviewed": "2026-11-23"
+  },
+  "V1366": {
+    "lemma": "ce n’est pas la peine",
+    "pos": "固定表达",
+    "summary": "没必要；不用了。",
+    "uses": [
+      {
+        "title": "没必要",
+        "pattern": "ce n’est pas la peine de + 不定式",
+        "explain": "ce n’est pas la peine de + 不定式；ça vaut la peine de 表示值得"
+      }
+    ],
+    "examples": [
+      {
+        "fr": "Ce n’est pas la peine de prendre un taxi, le métro roule encore.",
+        "zh": "不用打车，地铁还在运行。",
+        "meaning": "没必要"
+      }
+    ],
+    "memory": "ce n’est pas la peine de + 不定式；ça vaut la peine de 表示值得",
+    "forms": [
+      "ce n’est pas la peine"
+    ],
+    "reviewed": "2026-11-23"
+  },
+  "V1367": {
+    "lemma": "rouler",
+    "pos": "动词",
+    "summary": "滚动；行驶、骑行。",
+    "uses": [
+      {
+        "title": "滚动",
+        "pattern": "rouler par terre",
+        "explain": "rouler par terre；英 roll 可辅助记忆"
+      },
+      {
+        "title": "行驶",
+        "pattern": "rouler à vélo",
+        "explain": "rouler à vélo；rouler à 50 km/h"
+      }
+    ],
+    "examples": [
+      {
+        "fr": "Une orange est tombée du panier et a roulé sous la table.",
+        "zh": "一个橙子从篮子里掉下来，滚到了桌子底下。",
+        "meaning": "滚动"
+      },
+      {
+        "fr": "Sur cette petite route, les voitures doivent rouler lentement.",
+        "zh": "在这条小路上，汽车必须缓慢行驶。",
+        "meaning": "行驶"
+      }
+    ],
+    "memory": "rouler par terre；英 roll 可辅助记忆",
+    "forms": [
+      "rouler",
+      "roulé"
+    ],
+    "reviewed": "2026-11-23"
+  },
+  "V1368": {
+    "lemma": "tant pis",
+    "pos": "固定表达",
+    "summary": "那就算了；只好接受。",
+    "uses": [
+      {
+        "title": "那就算了",
+        "pattern": "口语常用",
+        "explain": "口语常用；与表示庆幸的 tant mieux 相对"
+      }
+    ],
+    "examples": [
+      {
+        "fr": "Il n’y a plus de places pour ce soir ? Tant pis, on ira demain.",
+        "zh": "今晚没位子了？那就算了，我们明天去。",
+        "meaning": "那就算了"
+      }
+    ],
+    "memory": "口语常用；与表示庆幸的 tant mieux 相对",
+    "forms": [
+      "tant pis"
+    ],
+    "reviewed": "2026-11-23"
+  },
+  "V0683": {
+    "lemma": "rendre",
+    "pos": "动词",
+    "summary": "使……变得……。",
+    "uses": [
+      {
+        "title": "使……变得",
+        "pattern": "rendre + 宾语 + 形容词",
+        "explain": "rendre + 宾语 + 形容词；rendu"
+      }
+    ],
+    "examples": [
+      {
+        "fr": "Ces rideaux clairs rendent le salon plus lumineux.",
+        "zh": "这些浅色窗帘让客厅更明亮。",
+        "meaning": "使……变得"
+      }
+    ],
+    "memory": "rendre + 宾语 + 形容词；rendu",
+    "forms": [
+      "rendre",
+      "rendent"
+    ],
+    "reviewed": "2026-11-23"
+  },
+  "V1369": {
+    "lemma": "roman",
+    "pos": "名词·阳性",
+    "summary": "小说。",
+    "uses": [
+      {
+        "title": "小说",
+        "pattern": "un roman policier / historique",
+        "explain": "un roman policier / historique；英语 novel"
+      }
+    ],
+    "examples": [
+      {
+        "fr": "Elle lit un roman qui se déroule à Marseille.",
+        "zh": "她在读一本故事发生在马赛的小说。",
+        "meaning": "小说"
+      }
+    ],
+    "memory": "un roman policier / historique；英语 novel",
+    "forms": [
+      "un roman",
+      "roman"
+    ],
+    "reviewed": "2026-11-23"
+  },
+  "V1370": {
+    "lemma": "au lieu de",
+    "pos": "介词短语",
+    "summary": "代替；本来要做……却做了……；代替；本来要做……却做了……。",
+    "uses": [
+      {
+        "title": "不……而……",
+        "pattern": "au lieu de + 名词或不定式",
+        "explain": "au lieu de + 名词或不定式；近英语 instead of"
+      }
+    ],
+    "examples": [
+      {
+        "fr": "Au lieu de commander une pizza, on a préparé le dîner ensemble.",
+        "zh": "我们没有点披萨，而是一起做了晚饭。",
+        "meaning": "不……而……"
+      }
+    ],
+    "memory": "au lieu de + 名词或不定式；近英语 instead of",
+    "forms": [
+      "au lieu de"
+    ],
+    "reviewed": "2026-11-23"
+  },
+  "V1371": {
+    "lemma": "court",
+    "pos": "形容词",
+    "summary": "短的、简短的。",
+    "uses": [
+      {
+        "title": "短的",
+        "pattern": "阴性 courte",
+        "explain": "阴性 courte；un film court, une courte pause"
+      }
+    ],
+    "examples": [
+      {
+        "fr": "Le trajet est trop court pour écouter l’émission en entier.",
+        "zh": "路程太短，听不完整期节目。",
+        "meaning": "短的"
+      }
+    ],
+    "memory": "阴性 courte；un film court, une courte pause",
+    "forms": [
+      "court"
+    ],
+    "reviewed": "2026-11-23"
+  },
+  "V1372": {
+    "lemma": "court",
+    "pos": "名词·阳性",
+    "summary": "网球场。",
+    "uses": [
+      {
+        "title": "网球场",
+        "pattern": "un court de tennis",
+        "explain": "un court de tennis；与 une cour（院子）同音"
+      }
+    ],
+    "examples": [
+      {
+        "fr": "Le club ferme ses courts de tennis quand il pleut.",
+        "zh": "下雨时，俱乐部会关闭网球场。",
+        "meaning": "网球场"
+      }
+    ],
+    "memory": "un court de tennis；与 une cour（院子）同音",
+    "forms": [
+      "un court",
+      "courts"
+    ],
+    "reviewed": "2026-11-23"
+  },
+  "V1373": {
+    "lemma": "sommeil",
+    "pos": "名词·阳性",
+    "summary": "睡眠；睡意。",
+    "uses": [
+      {
+        "title": "睡眠",
+        "pattern": "avoir sommeil",
+        "explain": "avoir sommeil；manquer de sommeil；注意双 m"
+      }
+    ],
+    "examples": [
+      {
+        "fr": "Après deux nuits de mauvais sommeil, il a du mal à se concentrer.",
+        "zh": "连续两晚睡不好后，他很难集中注意力。",
+        "meaning": "睡眠"
+      }
+    ],
+    "memory": "avoir sommeil；manquer de sommeil；注意双 m",
+    "forms": [
+      "le sommeil",
+      "sommeil"
+    ],
+    "reviewed": "2026-11-23"
+  },
+  "V1374": {
+    "lemma": "dur",
+    "pos": "形容词",
+    "summary": "坚硬的；艰苦的；难熬的。",
+    "uses": [
+      {
+        "title": "坚硬的",
+        "pattern": "阴性 dure",
+        "explain": "阴性 dure；du pain dur"
+      },
+      {
+        "title": "艰苦的",
+        "pattern": "une période dure",
+        "explain": "une période dure；travailler dur 中 dur 作副词"
+      }
+    ],
+    "examples": [
+      {
+        "fr": "Cette croûte est trop dure pour le bébé.",
+        "zh": "这个面包皮对宝宝来说太硬了。",
+        "meaning": "坚硬的"
+      },
+      {
+        "fr": "Après une dure journée de travail, elle est rentrée épuisée.",
+        "zh": "辛苦工作了一天后，她筋疲力尽地回到家。",
+        "meaning": "艰苦的"
+      }
+    ],
+    "memory": "阴性 dure；du pain dur",
+    "forms": [
+      "dur",
+      "dure"
+    ],
+    "reviewed": "2026-11-23"
+  },
+  "V1375": {
+    "lemma": "époque",
+    "pos": "名词·阴性",
+    "summary": "时代、时期。",
+    "uses": [
+      {
+        "title": "时期",
+        "pattern": "à cette époque",
+        "explain": "à cette époque；英语 epoch 同源，可帮助记忆"
+      }
+    ],
+    "examples": [
+      {
+        "fr": "À l’époque où mes parents étaient étudiants, Internet était encore rare.",
+        "zh": "我父母上大学那个时期，互联网还很少见。",
+        "meaning": "时期"
+      }
+    ],
+    "memory": "à cette époque；英语 epoch 同源，可帮助记忆",
+    "forms": [
+      "une époque",
+      "époque"
+    ],
+    "reviewed": "2026-11-23"
+  },
+  "V1376": {
+    "lemma": "pareil",
+    "pos": "形容词",
+    "summary": "一样的；类似的。",
+    "uses": [
+      {
+        "title": "一样的",
+        "pattern": "阴性 pareille",
+        "explain": "阴性 pareille；pareil à + 比较对象"
+      }
+    ],
+    "examples": [
+      {
+        "fr": "J’ai un sac pareil au tien, mais en vert.",
+        "zh": "我有一个和你的包一样的，不过是绿色的。",
+        "meaning": "一样的"
+      }
+    ],
+    "memory": "阴性 pareille；pareil à + 比较对象",
+    "forms": [
+      "pareil"
+    ],
+    "reviewed": "2026-11-23"
+  },
+  "V1377": {
+    "lemma": "hausser",
+    "pos": "动词",
+    "summary": "抬高、提高。",
+    "uses": [
+      {
+        "title": "提高",
+        "pattern": "hausser la voix / le ton",
+        "explain": "hausser la voix / le ton；hausser les épaules 表示耸肩，h 为嘘音"
+      }
+    ],
+    "examples": [
+      {
+        "fr": "Il a haussé la voix pour se faire entendre dans la salle.",
+        "zh": "他提高了嗓门，好让大厅里的人听见。",
+        "meaning": "提高"
+      }
+    ],
+    "memory": "hausser la voix / le ton；hausser les épaules 表示耸肩，h 为嘘音",
+    "forms": [
+      "hausser",
+      "haussé"
+    ],
+    "reviewed": "2026-11-23"
+  },
+  "V1378": {
+    "lemma": "presque",
+    "pos": "副词",
+    "summary": "几乎、差不多。",
+    "uses": [
+      {
+        "title": "差不多",
+        "pattern": "可修饰数量、形容词或动词",
+        "explain": "可修饰数量、形容词或动词；presque toujours"
+      }
+    ],
+    "examples": [
+      {
+        "fr": "Nous avons presque terminé : il ne reste qu’une page.",
+        "zh": "我们差不多做完了，只剩一页。",
+        "meaning": "差不多"
+      }
+    ],
+    "memory": "可修饰数量、形容词或动词；presque toujours",
+    "forms": [
+      "presque"
+    ],
+    "reviewed": "2026-11-23"
+  },
+  "V1379": {
+    "lemma": "désormais",
+    "pos": "副词",
+    "summary": "从今以后；从那时起；从今以后；从那时起。",
+    "uses": [
+      {
+        "title": "今后",
+        "pattern": "用于参照点之后",
+        "explain": "用于参照点之后；英语 from now on / from then on"
+      }
+    ],
+    "examples": [
+      {
+        "fr": "Le magasin ouvre désormais aussi le dimanche.",
+        "zh": "这家店今后周日也开门。",
+        "meaning": "今后"
+      }
+    ],
+    "memory": "用于参照点之后；英语 from now on / from then on",
+    "forms": [
+      "désormais"
+    ],
+    "reviewed": "2026-11-23"
+  },
+  "V1380": {
+    "lemma": "obtenir",
+    "pos": "动词",
+    "summary": "获得、取得。",
+    "uses": [
+      {
+        "title": "获得",
+        "pattern": "j’obtiens, nous obtenons",
+        "explain": "j’obtiens, nous obtenons；过去分词 obtenu；英语 obtain"
+      }
+    ],
+    "examples": [
+      {
+        "fr": "Elle a obtenu une bourse pour étudier à Lyon.",
+        "zh": "她获得了去里昂学习的奖学金。",
+        "meaning": "获得"
+      }
+    ],
+    "memory": "j’obtiens, nous obtenons；过去分词 obtenu；英语 obtain",
+    "forms": [
+      "obtenir",
+      "obtenu"
+    ],
+    "reviewed": "2026-11-23"
+  },
+  "V1381": {
+    "lemma": "but",
+    "pos": "名词·阳性",
+    "summary": "目标、目的；进球；球门。",
+    "uses": [
+      {
+        "title": "目的",
+        "pattern": "avoir pour but de",
+        "explain": "avoir pour but de；dans le but de"
+      },
+      {
+        "title": "进球",
+        "pattern": "marquer un but 表示进球",
+        "explain": "marquer un but 表示进球"
+      }
+    ],
+    "examples": [
+      {
+        "fr": "Le but de l’exercice est de raconter la même histoire au passé.",
+        "zh": "这道练习的目的是用过去时讲同一个故事。",
+        "meaning": "目的"
+      },
+      {
+        "fr": "L’équipe a marqué son premier but à la dernière minute.",
+        "zh": "这支队在最后一分钟打进了第一球。",
+        "meaning": "进球"
+      }
+    ],
+    "memory": "avoir pour but de；dans le but de",
+    "forms": [
+      "un but",
+      "but"
+    ],
+    "reviewed": "2026-11-23"
+  },
+  "V1382": {
+    "lemma": "devenir",
+    "pos": "动词",
+    "summary": "变成、成为；变成、成为。",
+    "uses": [
+      {
+        "title": "变得",
+        "pattern": "devenir + 名词或形容词作主语表语",
+        "explain": "devenir + 名词或形容词作主语表语；不及物；être devenu"
+      }
+    ],
+    "examples": [
+      {
+        "fr": "Le quartier est devenu très calme après la fermeture du marché.",
+        "zh": "市场关闭后，这个街区变得很安静。",
+        "meaning": "变得"
+      }
+    ],
+    "memory": "devenir + 名词或形容词作主语表语；不及物；être devenu",
+    "forms": [
+      "devenir",
+      "devenu"
+    ],
+    "reviewed": "2026-11-23"
+  },
+  "V1383": {
+    "lemma": "compter",
+    "pos": "动词",
+    "summary": "数、计算；打算；数、计算。",
+    "uses": [
+      {
+        "title": "数一数",
+        "pattern": "/kɔ̃.te/，p 不发音",
+        "explain": "/kɔ̃.te/，p 不发音；compter jusqu’à + 数字"
+      },
+      {
+        "title": "打算",
+        "pattern": "compter + 不定式",
+        "explain": "compter + 不定式；compter sur 则是指望、依靠"
+      }
+    ],
+    "examples": [
+      {
+        "fr": "Compte les chaises pour savoir s’il y en a assez.",
+        "zh": "数一下椅子，看看够不够。",
+        "meaning": "数一数"
+      },
+      {
+        "fr": "Je compte passer chez toi samedi matin.",
+        "zh": "我打算周六早上去你家一趟。",
+        "meaning": "打算"
+      }
+    ],
+    "memory": "/kɔ̃.te/，p 不发音；compter jusqu’à + 数字",
+    "forms": [
+      "compter",
+      "compte"
+    ],
+    "reviewed": "2026-11-23"
+  },
+  "V1384": {
+    "lemma": "carnet",
+    "pos": "名词·阳性",
+    "summary": "小本子、记事本。",
+    "uses": [
+      {
+        "title": "小本子",
+        "pattern": "un carnet de notes / de voyage",
+        "explain": "un carnet de notes / de voyage；与 cabinet 和 cabine 区分"
+      }
+    ],
+    "examples": [
+      {
+        "fr": "Il note chaque nouveau mot dans un petit carnet.",
+        "zh": "他把每个新词都记在一个小本子上。",
+        "meaning": "小本子"
+      }
+    ],
+    "memory": "un carnet de notes / de voyage；与 cabinet 和 cabine 区分",
+    "forms": [
+      "un carnet",
+      "carnet"
+    ],
+    "reviewed": "2026-11-23"
+  },
+  "V1385": {
+    "lemma": "cabine",
+    "pos": "名词·阴性",
+    "summary": "小隔间；船舱。",
+    "uses": [
+      {
+        "title": "小隔间",
+        "pattern": "cabine d’essayage / cabine téléphonique",
+        "explain": "cabine d’essayage / cabine téléphonique；英语 cabin 同族"
+      }
+    ],
+    "examples": [
+      {
+        "fr": "La vendeuse me montre où sont les cabines d’essayage.",
+        "zh": "店员指给我看试衣间在哪里。",
+        "meaning": "小隔间"
+      }
+    ],
+    "memory": "cabine d’essayage / cabine téléphonique；英语 cabin 同族",
+    "forms": [
+      "une cabine",
+      "cabines"
+    ],
+    "reviewed": "2026-11-23"
+  },
+  "V1386": {
+    "lemma": "dessiner",
+    "pos": "动词",
+    "summary": "画、勾画；画、勾画。",
+    "uses": [
+      {
+        "title": "画出",
+        "pattern": "dessiner au crayon",
+        "explain": "dessiner au crayon；un dessin 是画、图画"
+      }
+    ],
+    "examples": [
+      {
+        "fr": "Pour m’expliquer le trajet, elle a dessiné un plan sur une serviette.",
+        "zh": "为了给我讲路线，她在纸巾上画了一张地图。",
+        "meaning": "画出"
+      }
+    ],
+    "memory": "dessiner au crayon；un dessin 是画、图画",
+    "forms": [
+      "dessiner",
+      "dessiné"
+    ],
+    "reviewed": "2026-11-23"
+  },
+  "V1387": {
+    "lemma": "dessin",
+    "pos": "名词·阳性",
+    "summary": "画、图画。",
+    "uses": [
+      {
+        "title": "画",
+        "pattern": "faire un dessin",
+        "explain": "faire un dessin；dessin 是图案，dessein 表示意图"
+      }
+    ],
+    "examples": [
+      {
+        "fr": "Le dessin de sa fille est accroché au-dessus du bureau.",
+        "zh": "她女儿的画挂在书桌上方。",
+        "meaning": "画"
+      }
+    ],
+    "memory": "faire un dessin；dessin 是图案，dessein 表示意图",
+    "forms": [
+      "un dessin",
+      "dessin"
+    ],
+    "reviewed": "2026-11-23"
+  },
+  "V1388": {
+    "lemma": "dessein",
+    "pos": "名词·阳性",
+    "summary": "意图、目的。",
+    "uses": [
+      {
+        "title": "意图",
+        "pattern": "较书面",
+        "explain": "较书面；à dessein 表示有意地；与 dessin 同音"
+      }
+    ],
+    "examples": [
+      {
+        "fr": "Quel dessein poursuivait-il en proposant ce changement ?",
+        "zh": "他提出这项改动有什么意图？",
+        "meaning": "意图"
+      }
+    ],
+    "memory": "较书面；à dessein 表示有意地；与 dessin 同音",
+    "forms": [
+      "un dessein",
+      "dessein"
+    ],
+    "reviewed": "2026-11-23"
+  },
+  "V1389": {
+    "lemma": "désigner",
+    "pos": "动词",
+    "summary": "指定、选定；指称。",
+    "uses": [
+      {
+        "title": "指定",
+        "pattern": "désigner quelqu’un comme + 身份",
+        "explain": "désigner quelqu’un comme + 身份；英 designate"
+      }
+    ],
+    "examples": [
+      {
+        "fr": "Le comité a désigné Léa comme porte-parole.",
+        "zh": "委员会指定莱娅担任发言人。",
+        "meaning": "指定"
+      },
+      {
+        "fr": "Le mot « évier » désigne le bac où l’on lave la vaisselle.",
+        "zh": "“évier”指的是用来洗餐具的水槽。"
+      }
+    ],
+    "memory": "désigner quelqu’un comme + 身份；英 designate",
+    "forms": [
+      "désigner",
+      "désigné"
+    ],
+    "reviewed": "2026-11-23"
+  },
+  "V1390": {
+    "lemma": "design",
+    "pos": "名词·阳性",
+    "summary": "设计，尤指造型或使用体验。",
+    "uses": [
+      {
+        "title": "设计",
+        "pattern": "le design d’un objet",
+        "explain": "le design d’un objet；un designer 是设计师"
+      }
+    ],
+    "examples": [
+      {
+        "fr": "Le design de cette lampe permet de l’orienter facilement.",
+        "zh": "这盏灯的设计让人很容易调整照射方向。",
+        "meaning": "设计"
+      }
+    ],
+    "memory": "le design d’un objet；un designer 是设计师",
+    "forms": [
+      "le design",
+      "design"
+    ],
+    "reviewed": "2026-11-23"
+  },
+  "V1391": {
+    "lemma": "bande dessinée",
+    "pos": "名词·阴性",
+    "summary": "漫画。",
+    "uses": [
+      {
+        "title": "漫画",
+        "pattern": "复数 bandes dessinées",
+        "explain": "复数 bandes dessinées；常缩写为 BD"
+      }
+    ],
+    "examples": [
+      {
+        "fr": "La bibliothèque prête aussi des bandes dessinées aux adultes.",
+        "zh": "图书馆也把漫画书借给成人。",
+        "meaning": "漫画"
+      }
+    ],
+    "memory": "复数 bandes dessinées；常缩写为 BD",
+    "forms": [
+      "une bande dessinée"
+    ],
+    "reviewed": "2026-11-23"
+  },
+  "V1392": {
+    "lemma": "hâte",
+    "pos": "名词·阴性",
+    "summary": "急切；匆忙。",
+    "uses": [
+      {
+        "title": "匆忙",
+        "pattern": "avoir hâte de 表示迫不及待",
+        "explain": "avoir hâte de 表示迫不及待；à la hâte 表示匆匆忙忙"
+      }
+    ],
+    "examples": [
+      {
+        "fr": "Dans sa hâte, elle a laissé ses clés à l’intérieur.",
+        "zh": "她匆忙中把钥匙落在屋里了。",
+        "meaning": "匆忙"
+      }
+    ],
+    "memory": "avoir hâte de 表示迫不及待；à la hâte 表示匆匆忙忙",
+    "forms": [
+      "la hâte",
+      "hâte"
+    ],
+    "reviewed": "2026-11-23"
+  },
+  "V1393": {
+    "lemma": "se hâter",
+    "pos": "动词·代词式",
+    "summary": "赶紧、加快。",
+    "uses": [
+      {
+        "title": "赶紧",
+        "pattern": "se hâter de + 不定式",
+        "explain": "se hâter de + 不定式；也说 se dépêcher de"
+      }
+    ],
+    "examples": [
+      {
+        "fr": "Nous nous sommes hâtés de rentrer avant l’orage.",
+        "zh": "我们赶紧在暴风雨前回了家。",
+        "meaning": "赶紧"
+      }
+    ],
+    "memory": "se hâter de + 不定式；也说 se dépêcher de",
+    "forms": [
+      "se hâter",
+      "hâtés"
+    ],
+    "reviewed": "2026-11-23"
+  },
+  "V1394": {
+    "lemma": "hâtif",
+    "pos": "形容词",
+    "summary": "仓促的；过早的。",
+    "uses": [
+      {
+        "title": "仓促的",
+        "pattern": "阴性 hâtive",
+        "explain": "阴性 hâtive；un jugement hâtif"
+      }
+    ],
+    "examples": [
+      {
+        "fr": "Il est trop tôt pour tirer une conclusion hâtive.",
+        "zh": "现在就仓促下结论还太早。",
+        "meaning": "仓促的"
+      }
+    ],
+    "memory": "阴性 hâtive；un jugement hâtif",
+    "forms": [
+      "hâtif",
+      "hâtive"
+    ],
+    "reviewed": "2026-11-23"
+  },
+  "V1395": {
+    "lemma": "hâtivement",
+    "pos": "副词",
+    "summary": "仓促地。",
+    "uses": [
+      {
+        "title": "仓促地",
+        "pattern": "由阴性 hâtive 加 -ment",
+        "explain": "由阴性 hâtive 加 -ment；较常用搭配 conclure hâtivement"
+      }
+    ],
+    "examples": [
+      {
+        "fr": "Le message a été rédigé hâtivement et contient plusieurs erreurs.",
+        "zh": "这条消息写得很匆忙，有好几处错误。",
+        "meaning": "仓促地"
+      }
+    ],
+    "memory": "由阴性 hâtive 加 -ment；较常用搭配 conclure hâtivement",
+    "forms": [
+      "hâtivement"
+    ],
+    "reviewed": "2026-11-23"
+  },
+  "V1396": {
+    "lemma": "gêné",
+    "pos": "形容词",
+    "summary": "尴尬的；不好意思的。",
+    "uses": [
+      {
+        "title": "不好意思的",
+        "pattern": "阴性 gênée",
+        "explain": "阴性 gênée；être gêné de dire ou de demander quelque chose"
+      }
+    ],
+    "examples": [
+      {
+        "fr": "Il était gêné de demander une deuxième fois le prénom de sa voisine.",
+        "zh": "他不好意思第二次问邻居的名字。",
+        "meaning": "不好意思的"
+      }
+    ],
+    "memory": "阴性 gênée；être gêné de dire ou de demander quelque chose",
+    "forms": [
+      "gêné"
+    ],
+    "reviewed": "2026-11-23"
+  },
+  "V1398": {
+    "lemma": "envers",
+    "pos": "介词",
+    "summary": "对待；对于。 à l’envers：反过来。",
+    "uses": [
+      {
+        "title": "对待",
+        "pattern": "être gentil envers quelqu’un",
+        "explain": "être gentil envers quelqu’un；à l’envers 是倒着，l’envers 是反面"
+      },
+      {
+        "title": "反过来、穿反",
+        "pattern": "à l’envers",
+        "explain": "这里 envers 是名词，整个表达表示方向反了。"
+      }
+    ],
+    "examples": [
+      {
+        "fr": "Elle a toujours été juste envers ses élèves.",
+        "zh": "她对待学生一向公正。",
+        "meaning": "对待"
+      },
+      {
+        "fr": "Tu as mis ton pull à l’envers.",
+        "zh": "你把毛衣穿反了。"
+      }
+    ],
+    "memory": "être gentil envers quelqu’un；à l’envers 是倒着，l’envers 是反面",
+    "forms": [
+      "envers"
+    ],
+    "reviewed": "2026-11-23"
+  },
+  "V1399": {
+    "lemma": "légende",
+    "pos": "名词·阴性",
+    "summary": "图例；图注。 也表示图注。",
+    "uses": [
+      {
+        "title": "图例",
+        "pattern": "la légende d’une carte / d’une photo",
+        "explain": "la légende d’une carte / d’une photo；另可指传说"
+      },
+      {
+        "title": "图注、图片说明",
+        "pattern": "la légende sous une image",
+        "explain": "图下的文字说明可交代时间、来源或图中内容。"
+      }
+    ],
+    "examples": [
+      {
+        "fr": "D’après la légende de la carte, les points rouges indiquent les gares.",
+        "zh": "按地图图例，红点表示火车站。",
+        "meaning": "图例"
+      },
+      {
+        "fr": "La légende sous la carte indique la date du relevé.",
+        "zh": "地图下方的图注标明了测绘日期。"
+      }
+    ],
+    "memory": "la légende d’une carte / d’une photo；另可指传说",
+    "forms": [
+      "une légende",
+      "légende"
+    ],
+    "reviewed": "2026-11-23"
+  },
+  "V1400": {
+    "lemma": "toilettes",
+    "pos": "名词·阴性复数",
+    "summary": "卫生间、厕所。",
+    "uses": [
+      {
+        "title": "卫生间",
+        "pattern": "aller aux toilettes",
+        "explain": "aller aux toilettes；faire sa toilette 为洗漱"
+      }
+    ],
+    "examples": [
+      {
+        "fr": "Excusez-moi, les toilettes sont-elles au rez-de-chaussée ?",
+        "zh": "请问卫生间在一楼吗？",
+        "meaning": "卫生间"
+      }
+    ],
+    "memory": "aller aux toilettes；faire sa toilette 为洗漱",
+    "forms": [
+      "les toilettes"
+    ],
+    "reviewed": "2026-11-23"
+  },
+  "V1401": {
+    "lemma": "allô",
+    "pos": "感叹词",
+    "summary": "喂（接打电话时）。",
+    "uses": [
+      {
+        "title": "喂",
+        "pattern": "Allô ?",
+        "explain": "Allô ?；不用来当面正式问候"
+      }
+    ],
+    "examples": [
+      {
+        "fr": "Allô, vous m’entendez bien ?",
+        "zh": "喂，您听得清我说话吗？",
+        "meaning": "喂"
+      }
+    ],
+    "memory": "Allô ?；不用来当面正式问候",
+    "forms": [
+      "allô"
+    ],
+    "reviewed": "2026-11-23"
+  },
+  "V1402": {
+    "lemma": "allumer",
+    "pos": "动词",
+    "summary": "点燃；打开灯或电器；点燃；打开灯或电器。",
+    "uses": [
+      {
+        "title": "打开、点亮",
+        "pattern": "allumer la lumière / le chauffage",
+        "explain": "allumer la lumière / le chauffage；反义 éteindre"
+      }
+    ],
+    "examples": [
+      {
+        "fr": "Tu peux allumer la lampe, s’il te plaît ?",
+        "zh": "请你把灯打开，好吗？",
+        "meaning": "打开、点亮"
+      }
+    ],
+    "memory": "allumer la lumière / le chauffage；反义 éteindre",
+    "forms": [
+      "allumer"
+    ],
+    "reviewed": "2026-11-23"
+  },
+  "V1403": {
+    "lemma": "arrêt",
+    "pos": "名词·阳性",
+    "summary": "车站；停下；车站；停下。",
+    "uses": [
+      {
+        "title": "车站、站点",
+        "pattern": "un arrêt de bus",
+        "explain": "un arrêt de bus；sans arrêt 表示不停地"
+      }
+    ],
+    "examples": [
+      {
+        "fr": "Nous descendrons au prochain arrêt pour rejoindre le musée.",
+        "zh": "我们在下一站下车去博物馆。",
+        "meaning": "车站、站点"
+      }
+    ],
+    "memory": "un arrêt de bus；sans arrêt 表示不停地",
+    "forms": [
+      "un arrêt",
+      "arrêt"
+    ],
+    "reviewed": "2026-11-23"
+  },
+  "V1404": {
+    "lemma": "bol",
+    "pos": "名词·阳性",
+    "summary": "碗；一碗的量。",
+    "uses": [
+      {
+        "title": "一碗",
+        "pattern": "un bol de soupe / de lait",
+        "explain": "un bol de soupe / de lait"
+      }
+    ],
+    "examples": [
+      {
+        "fr": "Je prends un bol de soupe pour le dîner.",
+        "zh": "我晚饭喝一碗汤。",
+        "meaning": "一碗"
+      }
+    ],
+    "memory": "un bol de soupe / de lait",
+    "forms": [
+      "un bol",
+      "bol"
+    ],
+    "reviewed": "2026-11-23"
+  },
+  "V1405": {
+    "lemma": "se brosser",
+    "pos": "动词·代词式",
+    "summary": "给自己刷、梳；给自己刷、梳。",
+    "uses": [
+      {
+        "title": "刷自己的",
+        "pattern": "se brosser les dents / les cheveux",
+        "explain": "se brosser les dents / les cheveux"
+      }
+    ],
+    "examples": [
+      {
+        "fr": "Les enfants se brossent les dents avant de partir à l’école.",
+        "zh": "孩子们去学校前刷牙。",
+        "meaning": "刷自己的"
+      }
+    ],
+    "memory": "se brosser les dents / les cheveux",
+    "forms": [
+      "se brosser"
+    ],
+    "reviewed": "2026-11-23"
+  },
+  "V1406": {
+    "lemma": "calme",
+    "pos": "形容词",
+    "summary": "安静的；平静的。",
+    "uses": [
+      {
+        "title": "安静的",
+        "pattern": "阴阳同形",
+        "explain": "阴阳同形；rester calme"
+      }
+    ],
+    "examples": [
+      {
+        "fr": "Cette rue est très calme après neuf heures du soir.",
+        "zh": "晚上九点过后，这条街很安静。",
+        "meaning": "安静的"
+      }
+    ],
+    "memory": "阴阳同形；rester calme",
+    "forms": [
+      "calme"
+    ],
+    "reviewed": "2026-11-23"
+  },
+  "V1407": {
+    "lemma": "certain",
+    "pos": "形容词",
+    "summary": "确定的；某个、某些。",
+    "uses": [
+      {
+        "title": "确定的",
+        "pattern": "阴性 certaine",
+        "explain": "阴性 certaine；être certain de / que；certains jours"
+      }
+    ],
+    "examples": [
+      {
+        "fr": "Je suis certaine d’avoir fermé la fenêtre.",
+        "zh": "我很确定自己关好窗了。",
+        "meaning": "确定的"
+      }
+    ],
+    "memory": "阴性 certaine；être certain de / que；certains jours",
+    "forms": [
+      "certain",
+      "certaine"
+    ],
+    "reviewed": "2026-11-23"
+  },
+  "V1408": {
+    "lemma": "coiffure",
+    "pos": "名词·阴性",
+    "summary": "发型；理发造型。",
+    "uses": [
+      {
+        "title": "发型",
+        "pattern": "changer de coiffure",
+        "explain": "changer de coiffure；同族 coiffer, un coiffeur"
+      }
+    ],
+    "examples": [
+      {
+        "fr": "Elle a changé de coiffure avant la rentrée.",
+        "zh": "她开学前换了个发型。",
+        "meaning": "发型"
+      }
+    ],
+    "memory": "changer de coiffure；同族 coiffer, un coiffeur",
+    "forms": [
+      "une coiffure",
+      "coiffure"
+    ],
+    "reviewed": "2026-11-23"
+  },
+  "V1409": {
+    "lemma": "cousin",
+    "pos": "名词·人称",
+    "summary": "堂表兄弟；女性堂表姐妹。",
+    "uses": [
+      {
+        "title": "堂表兄弟",
+        "pattern": "une cousine",
+        "explain": "une cousine；英语 cousin 同形"
+      }
+    ],
+    "examples": [
+      {
+        "fr": "Mon cousin vient dîner avec ses parents dimanche.",
+        "zh": "我表哥周日和他父母一起来吃晚饭。",
+        "meaning": "堂表兄弟"
+      }
+    ],
+    "memory": "une cousine；英语 cousin 同形",
+    "forms": [
+      "un cousin",
+      "cousin"
+    ],
+    "reviewed": "2026-11-23"
+  },
+  "V1410": {
+    "lemma": "droit",
+    "pos": "副词",
+    "summary": "笔直地、直向前；笔直地、直向前。",
+    "uses": [
+      {
+        "title": "一直直走",
+        "pattern": "aller tout droit",
+        "explain": "aller tout droit；方位 à droite 则是向右"
+      }
+    ],
+    "examples": [
+      {
+        "fr": "En sortant du métro, allez tout droit jusqu’à la place.",
+        "zh": "出了地铁一直直走到广场。",
+        "meaning": "一直直走"
+      }
+    ],
+    "memory": "aller tout droit；方位 à droite 则是向右",
+    "forms": [
+      "droit"
+    ],
+    "reviewed": "2026-11-23"
+  },
+  "V1411": {
+    "lemma": "fac",
+    "pos": "名词·阴性",
+    "summary": "大学、学院（口语）。",
+    "uses": [
+      {
+        "title": "大学",
+        "pattern": "faculté 的口语缩写",
+        "explain": "faculté 的口语缩写；aller à la fac"
+      }
+    ],
+    "examples": [
+      {
+        "fr": "On se retrouve devant la fac après mon dernier cours.",
+        "zh": "我最后一节课结束后，我们在大学门口碰面。",
+        "meaning": "大学"
+      }
+    ],
+    "memory": "faculté 的口语缩写；aller à la fac",
+    "forms": [
+      "une fac",
+      "fac"
+    ],
+    "reviewed": "2026-11-23"
+  },
+  "V1412": {
+    "lemma": "février",
+    "pos": "名词·阳性",
+    "summary": "二月。",
+    "uses": [
+      {
+        "title": "二月",
+        "pattern": "en février",
+        "explain": "en février；月份名通常小写"
+      }
+    ],
+    "examples": [
+      {
+        "fr": "Mon abonnement se termine à la fin de février.",
+        "zh": "我的订阅二月底结束。",
+        "meaning": "二月"
+      }
+    ],
+    "memory": "en février；月份名通常小写",
+    "forms": [
+      "février"
+    ],
+    "reviewed": "2026-11-23"
+  },
+  "V1413": {
+    "lemma": "fille",
+    "pos": "名词·阴性",
+    "summary": "女孩；女儿。",
+    "uses": [
+      {
+        "title": "女儿",
+        "pattern": "une petite fille",
+        "explain": "une petite fille；ma fille 常指我的女儿"
+      }
+    ],
+    "examples": [
+      {
+        "fr": "Sa fille aînée vient d’avoir dix-huit ans.",
+        "zh": "她的大女儿刚满十八岁。",
+        "meaning": "女儿"
+      }
+    ],
+    "memory": "une petite fille；ma fille 常指我的女儿",
+    "forms": [
+      "une fille",
+      "fille"
+    ],
+    "reviewed": "2026-11-23"
+  },
+  "V1414": {
+    "lemma": "aller à la guerre",
+    "pos": "固定表达",
+    "summary": "去打仗、上战场；去打仗、上战场。",
+    "uses": [
+      {
+        "title": "上了战场",
+        "pattern": "la guerre 法语阴性",
+        "explain": "la guerre 法语阴性；faire la guerre 是作战"
+      }
+    ],
+    "examples": [
+      {
+        "fr": "Son grand-père est allé à la guerre à vingt ans.",
+        "zh": "他爷爷二十岁时上了战场。",
+        "meaning": "上了战场"
+      }
+    ],
+    "memory": "la guerre 法语阴性；faire la guerre 是作战",
+    "forms": [
+      "aller à la guerre"
+    ],
+    "reviewed": "2026-11-23"
+  },
+  "V1415": {
+    "lemma": "habituer",
+    "pos": "动词",
+    "summary": "使……习惯；使……习惯。",
+    "uses": [
+      {
+        "title": "让……习惯",
+        "pattern": "habituer quelqu’un à quelque chose",
+        "explain": "habituer quelqu’un à quelque chose；s’habituer à 表示自己习惯"
+      }
+    ],
+    "examples": [
+      {
+        "fr": "Ils habituent le chien à rester seul une heure.",
+        "zh": "他们让狗慢慢习惯独处一小时。",
+        "meaning": "让……习惯"
+      }
+    ],
+    "memory": "habituer quelqu’un à quelque chose；s’habituer à 表示自己习惯",
+    "forms": [
+      "habituer",
+      "habituent"
+    ],
+    "reviewed": "2026-11-23"
+  },
+  "V1416": {
+    "lemma": "haut",
+    "pos": "形容词",
+    "summary": "高的；处于高处的。",
+    "uses": [
+      {
+        "title": "高的",
+        "pattern": "阴性 haute",
+        "explain": "阴性 haute；haut 的 h 为嘘音；副词 en haut 表示在上方"
+      }
+    ],
+    "examples": [
+      {
+        "fr": "La fenêtre est trop haute pour que l’enfant l’ouvre.",
+        "zh": "窗户太高，小孩够不到，打不开。",
+        "meaning": "高的"
+      }
+    ],
+    "memory": "阴性 haute；haut 的 h 为嘘音；副词 en haut 表示在上方",
+    "forms": [
+      "haut",
+      "haute"
+    ],
+    "reviewed": "2026-11-23"
+  },
+  "V1417": {
+    "lemma": "en haut",
+    "pos": "副词短语",
+    "summary": "在上方；在楼上。",
+    "uses": [
+      {
+        "title": "在楼上",
+        "pattern": "en haut de + 地点",
+        "explain": "en haut de + 地点；反义 en bas"
+      }
+    ],
+    "examples": [
+      {
+        "fr": "Les serviettes sont en haut, dans la salle de bains.",
+        "zh": "毛巾在楼上的浴室里。",
+        "meaning": "在楼上"
+      }
+    ],
+    "memory": "en haut de + 地点；反义 en bas",
+    "forms": [
+      "en haut"
+    ],
+    "reviewed": "2026-11-23"
+  },
+  "V1418": {
+    "lemma": "laitier",
+    "pos": "形容词",
+    "summary": "乳制的；产奶的。",
+    "uses": [
+      {
+        "title": "乳制的",
+        "pattern": "阴性 laitière",
+        "explain": "阴性 laitière；un produit laitier；与 lait 同族"
+      }
+    ],
+    "examples": [
+      {
+        "fr": "Ces biscuits ne contiennent aucun produit laitier.",
+        "zh": "这些饼干不含任何乳制品。",
+        "meaning": "乳制的"
+      }
+    ],
+    "memory": "阴性 laitière；un produit laitier；与 lait 同族",
+    "forms": [
+      "laitier"
+    ],
+    "reviewed": "2026-11-23"
+  },
+  "V1419": {
+    "lemma": "long de",
+    "pos": "介词短语",
+    "summary": "沿着……。",
+    "uses": [
+      {
+        "title": "沿着",
+        "pattern": "marcher le long de + 地点",
+        "explain": "marcher le long de + 地点；le long du / des"
+      }
+    ],
+    "examples": [
+      {
+        "fr": "On a fait une promenade le long du canal.",
+        "zh": "我们沿着运河散了步。",
+        "meaning": "沿着"
+      }
+    ],
+    "memory": "marcher le long de + 地点；le long du / des",
+    "forms": [
+      "le long de"
+    ],
+    "reviewed": "2026-11-23"
+  },
+  "V1420": {
+    "lemma": "mal",
+    "pos": "副词",
+    "summary": "不好地；糟糕地。",
+    "uses": [
+      {
+        "title": "不好地",
+        "pattern": "dormir mal",
+        "explain": "dormir mal；与 bien 相对；avoir mal à 表示疼"
+      }
+    ],
+    "examples": [
+      {
+        "fr": "J’ai mal dormi à cause du bruit dans la rue.",
+        "zh": "因为街上的噪声，我睡得不好。",
+        "meaning": "不好地"
+      }
+    ],
+    "memory": "dormir mal；与 bien 相对；avoir mal à 表示疼",
+    "forms": [
+      "mal"
+    ],
+    "reviewed": "2026-11-23"
+  },
+  "V1421": {
+    "lemma": "maths",
+    "pos": "名词·阴性复数",
+    "summary": "数学（数学课）。",
+    "uses": [
+      {
+        "title": "数学",
+        "pattern": "mathématiques 的常用简称",
+        "explain": "mathématiques 的常用简称；也写 les math"
+      }
+    ],
+    "examples": [
+      {
+        "fr": "Ma sœur donne des cours de maths à des collégiens.",
+        "zh": "我姐姐给初中生上数学课。",
+        "meaning": "数学"
+      }
+    ],
+    "memory": "mathématiques 的常用简称；也写 les math",
+    "forms": [
+      "les maths",
+      "maths"
+    ],
+    "reviewed": "2026-11-23"
+  },
+  "V1422": {
+    "lemma": "ne… jamais",
+    "pos": "否定结构",
+    "summary": "从不、从来没有。",
+    "uses": [
+      {
+        "title": "从不",
+        "pattern": "ne / n’ 放在变位动词前，复合时态 jamais 通常放在助动词后",
+        "explain": "ne / n’ 放在变位动词前，复合时态 jamais 通常放在助动词后"
+      }
+    ],
+    "examples": [
+      {
+        "fr": "Elle ne prend jamais le bus après minuit.",
+        "zh": "她午夜后从来不坐公交。",
+        "meaning": "从不"
+      }
+    ],
+    "memory": "ne / n’ 放在变位动词前，复合时态 jamais 通常放在助动词后",
+    "forms": [
+      "ne… jamais",
+      "jamais"
+    ],
+    "reviewed": "2026-11-23"
+  },
+  "V1423": {
+    "lemma": "note",
+    "pos": "名词·阴性",
+    "summary": "分数、成绩；笔记。",
+    "uses": [
+      {
+        "title": "分数",
+        "pattern": "avoir une bonne note",
+        "explain": "avoir une bonne note；prendre des notes 是记笔记"
+      }
+    ],
+    "examples": [
+      {
+        "fr": "J’ai eu une bonne note à l’examen de français.",
+        "zh": "我法语考试得了个好分数。",
+        "meaning": "分数"
+      }
+    ],
+    "memory": "avoir une bonne note；prendre des notes 是记笔记",
+    "forms": [
+      "une note",
+      "note"
+    ],
+    "reviewed": "2026-11-23"
+  },
+  "V1424": {
+    "lemma": "œuf",
+    "pos": "名词·阳性",
+    "summary": "鸡蛋、蛋。",
+    "uses": [
+      {
+        "title": "鸡蛋",
+        "pattern": "des œufs",
+        "explain": "des œufs；单数 /œf/，常见复数读 /ø/"
+      }
+    ],
+    "examples": [
+      {
+        "fr": "Elle casse un œuf dans un petit bol.",
+        "zh": "她在小碗里打了一个鸡蛋。",
+        "meaning": "鸡蛋"
+      }
+    ],
+    "memory": "des œufs；单数 /œf/，常见复数读 /ø/",
+    "forms": [
+      "un œuf",
+      "œuf"
+    ],
+    "reviewed": "2026-11-23"
+  },
+  "V1425": {
+    "lemma": "oh",
+    "pos": "感叹词",
+    "summary": "噢！啊！（惊讶或感叹）。",
+    "uses": [
+      {
+        "title": "噢",
+        "pattern": "依语气可表达惊讶、喜悦或失望",
+        "explain": "依语气可表达惊讶、喜悦或失望"
+      }
+    ],
+    "examples": [
+      {
+        "fr": "Oh, je ne savais pas que tu étais déjà là !",
+        "zh": "噢，我不知道你已经到了！",
+        "meaning": "噢"
+      }
+    ],
+    "memory": "依语气可表达惊讶、喜悦或失望",
+    "forms": [
+      "oh"
+    ],
+    "reviewed": "2026-11-23"
+  },
+  "V1426": {
+    "lemma": "parents",
+    "pos": "名词·人称复数",
+    "summary": "父母。",
+    "uses": [
+      {
+        "title": "父母",
+        "pattern": "mes parents 表示我的父母",
+        "explain": "mes parents 表示我的父母；un parent 可指亲属"
+      }
+    ],
+    "examples": [
+      {
+        "fr": "Mes parents ont déménagé l’année dernière.",
+        "zh": "我父母去年搬家了。",
+        "meaning": "父母"
+      }
+    ],
+    "memory": "mes parents 表示我的父母；un parent 可指亲属",
+    "forms": [
+      "les parents",
+      "parents"
+    ],
+    "reviewed": "2026-11-23"
+  },
+  "V1427": {
+    "lemma": "payer",
+    "pos": "动词",
+    "summary": "支付、付钱。",
+    "uses": [
+      {
+        "title": "付钱",
+        "pattern": "payer par carte / en espèces",
+        "explain": "payer par carte / en espèces；je paie / je paye"
+      }
+    ],
+    "examples": [
+      {
+        "fr": "Vous pouvez payer par carte à l’accueil.",
+        "zh": "您可以在前台刷卡付款。",
+        "meaning": "付钱"
+      }
+    ],
+    "memory": "payer par carte / en espèces；je paie / je paye",
+    "forms": [
+      "payer"
+    ],
+    "reviewed": "2026-11-23"
+  },
+  "V1428": {
+    "lemma": "période",
+    "pos": "名词·阴性",
+    "summary": "时期、时段。",
+    "uses": [
+      {
+        "title": "时期",
+        "pattern": "une période de trois mois",
+        "explain": "une période de trois mois；英语 period"
+      }
+    ],
+    "examples": [
+      {
+        "fr": "La bibliothèque ouvre plus tard pendant la période des examens.",
+        "zh": "考试期间图书馆开放得更晚。",
+        "meaning": "时期"
+      }
+    ],
+    "memory": "une période de trois mois；英语 period",
+    "forms": [
+      "une période",
+      "période"
+    ],
+    "reviewed": "2026-11-23"
+  },
+  "V1429": {
+    "lemma": "phonétique",
+    "pos": "名词·阴性",
+    "summary": "语音学；教材中的语音练习。",
+    "uses": [
+      {
+        "title": "语音",
+        "pattern": "l’alphabet phonétique",
+        "explain": "l’alphabet phonétique；英语 phonetics"
+      }
+    ],
+    "examples": [
+      {
+        "fr": "Dans ce cours de phonétique, on compare les voyelles du français.",
+        "zh": "这门语音课比较法语的元音。",
+        "meaning": "语音"
+      }
+    ],
+    "memory": "l’alphabet phonétique；英语 phonetics",
+    "forms": [
+      "la phonétique",
+      "phonétique"
+    ],
+    "reviewed": "2026-11-23"
+  },
+  "V1430": {
+    "lemma": "avec plaisir",
+    "pos": "固定表达",
+    "summary": "很乐意；欣然。",
+    "uses": [
+      {
+        "title": "很乐意",
+        "pattern": "用于接受邀请或回应感谢",
+        "explain": "用于接受邀请或回应感谢"
+      }
+    ],
+    "examples": [
+      {
+        "fr": "Tu peux m’aider à déplacer cette chaise ? — Avec plaisir.",
+        "zh": "你能帮我挪一下这把椅子吗？——当然乐意。",
+        "meaning": "很乐意"
+      }
+    ],
+    "memory": "用于接受邀请或回应感谢",
+    "forms": [
+      "avec plaisir"
+    ],
+    "reviewed": "2026-11-23"
+  },
+  "V1431": {
+    "lemma": "plus",
+    "pos": "副词",
+    "summary": "更；更多。",
+    "uses": [
+      {
+        "title": "更多",
+        "pattern": "plus de + 名词",
+        "explain": "plus de + 名词；作肯定数量副词句末常读 /plys/"
+      }
+    ],
+    "examples": [
+      {
+        "fr": "Il faudrait plus de temps pour finir le projet.",
+        "zh": "完成这个项目还需要更多时间。",
+        "meaning": "更多"
+      }
+    ],
+    "memory": "plus de + 名词；作肯定数量副词句末常读 /plys/",
+    "forms": [
+      "plus"
+    ],
+    "reviewed": "2026-11-23"
+  },
+  "V1432": {
+    "lemma": "de plus",
+    "pos": "固定表达",
+    "summary": "此外、而且。",
+    "uses": [
+      {
+        "title": "而且",
+        "pattern": "也可表示额外：un jour de plus",
+        "explain": "也可表示额外：un jour de plus"
+      }
+    ],
+    "examples": [
+      {
+        "fr": "Le trajet est court et, de plus, le billet n’est pas cher.",
+        "zh": "路程短，而且车票也不贵。",
+        "meaning": "而且"
+      }
+    ],
+    "memory": "也可表示额外：un jour de plus",
+    "forms": [
+      "de plus"
+    ],
+    "reviewed": "2026-11-23"
+  },
+  "V1433": {
+    "lemma": "prof",
+    "pos": "名词·人称",
+    "summary": "老师（口语）。",
+    "uses": [
+      {
+        "title": "老师",
+        "pattern": "professeur 的非正式简称",
+        "explain": "professeur 的非正式简称；une prof"
+      }
+    ],
+    "examples": [
+      {
+        "fr": "Ma prof de français nous fait écouter un podcast chaque semaine.",
+        "zh": "我的法语老师每周让我们听一集播客。",
+        "meaning": "老师"
+      }
+    ],
+    "memory": "professeur 的非正式简称；une prof",
+    "forms": [
+      "un prof",
+      "prof"
+    ],
+    "reviewed": "2026-11-23"
+  },
+  "V1434": {
+    "lemma": "question",
+    "pos": "名词·阴性",
+    "summary": "问题；疑问。",
+    "uses": [
+      {
+        "title": "问题",
+        "pattern": "poser une question à quelqu’un",
+        "explain": "poser une question à quelqu’un；répondre à une question"
+      }
+    ],
+    "examples": [
+      {
+        "fr": "J’ai une question sur le dernier exercice.",
+        "zh": "我有一个关于最后一道练习的问题。",
+        "meaning": "问题"
+      }
+    ],
+    "memory": "poser une question à quelqu’un；répondre à une question",
+    "forms": [
+      "une question",
+      "question"
+    ],
+    "reviewed": "2026-11-23"
+  },
+  "V1435": {
+    "lemma": "tabac",
+    "pos": "名词·阳性",
+    "summary": "烟草；烟草制品。",
+    "uses": [
+      {
+        "title": "烟草",
+        "pattern": "tabac à rouler",
+        "explain": "tabac à rouler；un bureau de tabac 为烟草零售店"
+      }
+    ],
+    "examples": [
+      {
+        "fr": "Ce magasin ne vend plus de tabac.",
+        "zh": "这家店不再卖烟草制品。",
+        "meaning": "烟草"
+      }
+    ],
+    "memory": "tabac à rouler；un bureau de tabac 为烟草零售店",
+    "forms": [
+      "le tabac",
+      "tabac"
+    ],
+    "reviewed": "2026-11-23"
+  },
+  "V1436": {
+    "lemma": "télé",
+    "pos": "名词·阴性",
+    "summary": "电视（口语）。",
+    "uses": [
+      {
+        "title": "电视",
+        "pattern": "télévision 的常用简称",
+        "explain": "télévision 的常用简称；regarder la télé"
+      }
+    ],
+    "examples": [
+      {
+        "fr": "On a regardé le match à la télé.",
+        "zh": "我们在电视上看了比赛。",
+        "meaning": "电视"
+      }
+    ],
+    "memory": "télévision 的常用简称；regarder la télé",
+    "forms": [
+      "la télé",
+      "télé"
+    ],
+    "reviewed": "2026-11-23"
+  },
+  "V1437": {
+    "lemma": "de temps en temps",
+    "pos": "固定表达",
+    "summary": "时不时、偶尔。",
+    "uses": [
+      {
+        "title": "偶尔",
+        "pattern": "与 parfois 接近",
+        "explain": "与 parfois 接近；英语 from time to time"
+      }
+    ],
+    "examples": [
+      {
+        "fr": "Je vais à la piscine de temps en temps.",
+        "zh": "我偶尔去游泳馆。",
+        "meaning": "偶尔"
+      }
+    ],
+    "memory": "与 parfois 接近；英语 from time to time",
+    "forms": [
+      "de temps en temps"
+    ],
+    "reviewed": "2026-11-23"
+  },
+  "V1438": {
+    "lemma": "tour",
+    "pos": "名词·阴性",
+    "summary": "塔、塔楼；一圈；一次短程游逛。",
+    "uses": [
+      {
+        "title": "塔楼",
+        "pattern": "une tour de contrôle",
+        "explain": "une tour de contrôle；阳性 un tour 表示一圈等"
+      },
+      {
+        "title": "一圈",
+        "pattern": "faire le tour de",
+        "explain": "faire le tour de；faire un tour au marché"
+      }
+    ],
+    "examples": [
+      {
+        "fr": "Du haut de la tour, on voit toute la ville.",
+        "zh": "从塔上能看见全城。",
+        "meaning": "塔楼"
+      },
+      {
+        "fr": "On a fait le tour du lac à pied.",
+        "zh": "我们绕湖步行了一圈。",
+        "meaning": "一圈"
+      }
+    ],
+    "memory": "une tour de contrôle；阳性 un tour 表示一圈等",
+    "forms": [
+      "une tour",
+      "tour"
+    ],
+    "reviewed": "2026-11-23"
+  },
+  "V1439": {
+    "lemma": "Europe",
+    "pos": "名词·阴性·专名",
+    "summary": "欧洲。",
+    "uses": [
+      {
+        "title": "欧洲",
+        "pattern": "en Europe",
+        "explain": "en Europe；d’Europe"
+      }
+    ],
+    "examples": [
+      {
+        "fr": "Ce train de nuit traverse une partie de l’Europe.",
+        "zh": "这趟夜车穿越欧洲的一部分地区。",
+        "meaning": "欧洲"
+      }
+    ],
+    "memory": "en Europe；d’Europe",
+    "forms": [
+      "l’Europe"
+    ],
+    "reviewed": "2026-11-23"
+  },
+  "V1440": {
+    "lemma": "européen",
+    "pos": "形容词",
+    "summary": "欧洲的。",
+    "uses": [
+      {
+        "title": "欧洲的",
+        "pattern": "阴性 européenne",
+        "explain": "阴性 européenne；复数 européens / européennes"
+      }
+    ],
+    "examples": [
+      {
+        "fr": "La ville organise un festival de cinéma européen.",
+        "zh": "这座城市举办一个欧洲电影节。",
+        "meaning": "欧洲的"
+      }
+    ],
+    "memory": "阴性 européenne；复数 européens / européennes",
+    "forms": [
+      "européen"
+    ],
+    "reviewed": "2026-11-23"
+  },
+  "V1441": {
+    "lemma": "Européen",
+    "pos": "名词·人称",
+    "summary": "欧洲人。",
+    "uses": [
+      {
+        "title": "欧洲人",
+        "pattern": "une Européenne",
+        "explain": "une Européenne；表示人时首字母大写"
+      }
+    ],
+    "examples": [
+      {
+        "fr": "C’est le premier Européen à avoir remporté ce concours.",
+        "zh": "他是首位赢得这项比赛的欧洲人。",
+        "meaning": "欧洲人"
+      }
+    ],
+    "memory": "une Européenne；表示人时首字母大写",
+    "forms": [
+      "un Européen",
+      "européen"
+    ],
+    "reviewed": "2026-11-23"
+  },
+  "V1442": {
+    "lemma": "occidental",
+    "pos": "形容词",
+    "summary": "西部的；西方的。",
+    "uses": [
+      {
+        "title": "西部的",
+        "pattern": "阴性 occidentale",
+        "explain": "阴性 occidentale；阳性复数 occidentaux"
+      }
+    ],
+    "examples": [
+      {
+        "fr": "La côte occidentale de l’île reçoit beaucoup de pluie.",
+        "zh": "这座岛的西岸降雨很多。",
+        "meaning": "西部的"
+      }
+    ],
+    "memory": "阴性 occidentale；阳性复数 occidentaux",
+    "forms": [
+      "occidental",
+      "occidentale"
+    ],
+    "reviewed": "2026-11-23"
+  },
+  "V1443": {
+    "lemma": "superficie",
+    "pos": "名词·阴性",
+    "summary": "面积。",
+    "uses": [
+      {
+        "title": "面积",
+        "pattern": "avoir une superficie de + 数值",
+        "explain": "avoir une superficie de + 数值"
+      }
+    ],
+    "examples": [
+      {
+        "fr": "Le parc a une superficie de vingt hectares.",
+        "zh": "这座公园占地二十公顷。",
+        "meaning": "面积"
+      }
+    ],
+    "memory": "avoir une superficie de + 数值",
+    "forms": [
+      "une superficie",
+      "superficie"
+    ],
+    "reviewed": "2026-11-23"
+  },
+  "V1444": {
+    "lemma": "métropolitain",
+    "pos": "形容词",
+    "summary": "本土的。",
+    "uses": [
+      {
+        "title": "本土的",
+        "pattern": "阴性 métropolitaine",
+        "explain": "阴性 métropolitaine；la France métropolitaine"
+      }
+    ],
+    "examples": [
+      {
+        "fr": "Les départements d’outre-mer ne font pas partie de la France métropolitaine.",
+        "zh": "海外省不属于法国本土。",
+        "meaning": "本土的"
+      }
+    ],
+    "memory": "阴性 métropolitaine；la France métropolitaine",
+    "forms": [
+      "métropolitain",
+      "métropolitaine"
+    ],
+    "reviewed": "2026-11-23"
+  },
+  "V1445": {
+    "lemma": "kilomètre",
+    "pos": "名词·阳性",
+    "summary": "公里。",
+    "uses": [
+      {
+        "title": "公里",
+        "pattern": "缩写 km",
+        "explain": "缩写 km；à deux kilomètres de"
+      }
+    ],
+    "examples": [
+      {
+        "fr": "Le refuge se trouve à cinq kilomètres du village.",
+        "zh": "山间小屋距村子五公里。",
+        "meaning": "公里"
+      }
+    ],
+    "memory": "缩写 km；à deux kilomètres de",
+    "forms": [
+      "un kilomètre",
+      "kilomètres"
+    ],
+    "reviewed": "2026-11-23"
+  },
+  "V1446": {
+    "lemma": "carré",
+    "pos": "形容词",
+    "summary": "正方形的；平方的。",
+    "uses": [
+      {
+        "title": "正方形的",
+        "pattern": "阴性 carrée",
+        "explain": "阴性 carrée；un mètre carré"
+      }
+    ],
+    "examples": [
+      {
+        "fr": "Les deux enfants jouent à une table carrée.",
+        "zh": "两个孩子在一张方桌旁玩。",
+        "meaning": "正方形的"
+      }
+    ],
+    "memory": "阴性 carrée；un mètre carré",
+    "forms": [
+      "carré",
+      "carrée"
+    ],
+    "reviewed": "2026-11-23"
+  },
+  "V1447": {
+    "lemma": "population",
+    "pos": "名词·阴性",
+    "summary": "人口。",
+    "uses": [
+      {
+        "title": "人口",
+        "pattern": "la population d’une ville",
+        "explain": "la population d’une ville；英语 population 同形"
+      }
+    ],
+    "examples": [
+      {
+        "fr": "La population de ce village double en été.",
+        "zh": "这个村子夏天的人口会翻倍。",
+        "meaning": "人口"
+      }
+    ],
+    "memory": "la population d’une ville；英语 population 同形",
+    "forms": [
+      "une population",
+      "population"
+    ],
+    "reviewed": "2026-11-23"
+  },
+  "V1448": {
+    "lemma": "habitant",
+    "pos": "名词·人称",
+    "summary": "居民。",
+    "uses": [
+      {
+        "title": "居民",
+        "pattern": "une habitante",
+        "explain": "une habitante；来自 habiter，居住"
+      }
+    ],
+    "examples": [
+      {
+        "fr": "Les habitants du quartier demandent un passage piéton.",
+        "zh": "这一带的居民要求增设一条人行横道。",
+        "meaning": "居民"
+      }
+    ],
+    "memory": "une habitante；来自 habiter，居住",
+    "forms": [
+      "un habitant",
+      "habitants"
+    ],
+    "reviewed": "2026-11-23"
+  },
+  "V1449": {
+    "lemma": "environ",
+    "pos": "副词",
+    "summary": "大约。",
+    "uses": [
+      {
+        "title": "大约",
+        "pattern": "通常放在数字之前或之后",
+        "explain": "通常放在数字之前或之后；une heure environ"
+      }
+    ],
+    "examples": [
+      {
+        "fr": "Le trajet dure environ vingt minutes.",
+        "zh": "这段路大约要二十分钟。",
+        "meaning": "大约"
+      }
+    ],
+    "memory": "通常放在数字之前或之后；une heure environ",
+    "forms": [
+      "environ"
+    ],
+    "reviewed": "2026-11-23"
+  },
+  "V1450": {
+    "lemma": "environs",
+    "pos": "名词·阳性复数",
+    "summary": "附近、周边。",
+    "uses": [
+      {
+        "title": "周边",
+        "pattern": "dans les environs de + 地点",
+        "explain": "dans les environs de + 地点"
+      }
+    ],
+    "examples": [
+      {
+        "fr": "Il cherche une chambre dans les environs de la gare.",
+        "zh": "他想在车站附近找个房间。",
+        "meaning": "周边"
+      }
+    ],
+    "memory": "dans les environs de + 地点",
+    "forms": [
+      "les environs",
+      "environs"
+    ],
+    "reviewed": "2026-11-23"
+  },
+  "V1451": {
+    "lemma": "nord",
+    "pos": "名词·阳性",
+    "summary": "北方、北部。",
+    "uses": [
+      {
+        "title": "北方",
+        "pattern": "au nord de",
+        "explain": "au nord de；位于范围内部可用 dans le nord de"
+      }
+    ],
+    "examples": [
+      {
+        "fr": "Une forêt s’étend au nord du lac.",
+        "zh": "湖的北面是一片森林。",
+        "meaning": "北方"
+      }
+    ],
+    "memory": "au nord de；位于范围内部可用 dans le nord de",
+    "forms": [
+      "le nord",
+      "nord"
+    ],
+    "reviewed": "2026-11-23"
+  },
+  "V1452": {
+    "lemma": "est",
+    "pos": "名词·阳性",
+    "summary": "东方、东部。",
+    "uses": [
+      {
+        "title": "东方",
+        "pattern": "/ɛst/",
+        "explain": "/ɛst/；与 être 的 est /ɛ/ 区别"
+      }
+    ],
+    "examples": [
+      {
+        "fr": "Le soleil se lève à l’est.",
+        "zh": "太阳从东方升起。",
+        "meaning": "东方"
+      }
+    ],
+    "memory": "/ɛst/；与 être 的 est /ɛ/ 区别",
+    "forms": [
+      "l’est"
+    ],
+    "reviewed": "2026-11-23"
+  },
+  "V1453": {
+    "lemma": "Belgique",
+    "pos": "名词·阴性·专名",
+    "summary": "比利时。",
+    "uses": [
+      {
+        "title": "比利时",
+        "pattern": "en Belgique",
+        "explain": "en Belgique；de Belgique"
+      }
+    ],
+    "examples": [
+      {
+        "fr": "Bruxelles est la capitale de la Belgique.",
+        "zh": "布鲁塞尔是比利时的首都。",
+        "meaning": "比利时"
+      }
+    ],
+    "memory": "en Belgique；de Belgique",
+    "forms": [
+      "la Belgique",
+      "belgique"
+    ],
+    "reviewed": "2026-11-23"
+  },
+  "V1454": {
+    "lemma": "belge",
+    "pos": "形容词",
+    "summary": "比利时的。",
+    "uses": [
+      {
+        "title": "比利时的",
+        "pattern": "阴阳同形",
+        "explain": "阴阳同形；名词 un Belge / une Belge 为比利时人"
+      }
+    ],
+    "examples": [
+      {
+        "fr": "J’aime beaucoup le chocolat belge.",
+        "zh": "我很喜欢比利时巧克力。",
+        "meaning": "比利时的"
+      }
+    ],
+    "memory": "阴阳同形；名词 un Belge / une Belge 为比利时人",
+    "forms": [
+      "belge"
+    ],
+    "reviewed": "2026-11-23"
+  },
+  "V1455": {
+    "lemma": "Belge",
+    "pos": "名词·人称",
+    "summary": "比利时人。",
+    "uses": [
+      {
+        "title": "比利时人",
+        "pattern": "une Belge",
+        "explain": "une Belge；形容词写 belge"
+      }
+    ],
+    "examples": [
+      {
+        "fr": "Un Belge et une Française ont remporté le concours.",
+        "zh": "一名比利时人和一名法国人赢得了比赛。",
+        "meaning": "比利时人"
+      }
+    ],
+    "memory": "une Belge；形容词写 belge",
+    "forms": [
+      "un Belge",
+      "belge"
+    ],
+    "reviewed": "2026-11-23"
+  },
+  "V1456": {
+    "lemma": "Luxembourg",
+    "pos": "名词·阳性·专名",
+    "summary": "卢森堡。",
+    "uses": [
+      {
+        "title": "卢森堡",
+        "pattern": "au Luxembourg",
+        "explain": "au Luxembourg；du Luxembourg"
+      }
+    ],
+    "examples": [
+      {
+        "fr": "Le train vous emmène de Metz au Luxembourg.",
+        "zh": "这班火车从梅斯开往卢森堡。",
+        "meaning": "卢森堡"
+      }
+    ],
+    "memory": "au Luxembourg；du Luxembourg",
+    "forms": [
+      "le Luxembourg",
+      "luxembourg"
+    ],
+    "reviewed": "2026-11-23"
+  },
+  "V1457": {
+    "lemma": "luxembourgeois",
+    "pos": "形容词",
+    "summary": "卢森堡的。",
+    "uses": [
+      {
+        "title": "卢森堡的",
+        "pattern": "阴性 luxembourgeoise",
+        "explain": "阴性 luxembourgeoise"
+      }
+    ],
+    "examples": [
+      {
+        "fr": "Ils ont visité un musée luxembourgeois.",
+        "zh": "他们参观了一家卢森堡博物馆。",
+        "meaning": "卢森堡的"
+      }
+    ],
+    "memory": "阴性 luxembourgeoise",
+    "forms": [
+      "luxembourgeois"
+    ],
+    "reviewed": "2026-11-23"
+  },
+  "V1458": {
+    "lemma": "Luxembourgeois",
+    "pos": "名词·人称",
+    "summary": "卢森堡人。",
+    "uses": [
+      {
+        "title": "卢森堡人",
+        "pattern": "une Luxembourgeoise",
+        "explain": "une Luxembourgeoise；作形容词小写"
+      }
+    ],
+    "examples": [
+      {
+        "fr": "Un Luxembourgeois de ma classe parle quatre langues.",
+        "zh": "我班上有个卢森堡人会说四种语言。",
+        "meaning": "卢森堡人"
+      }
+    ],
+    "memory": "une Luxembourgeoise；作形容词小写",
+    "forms": [
+      "un Luxembourgeois",
+      "luxembourgeois"
+    ],
+    "reviewed": "2026-11-23"
+  },
+  "V1459": {
+    "lemma": "Allemagne",
+    "pos": "名词·阴性·专名",
+    "summary": "德国。",
+    "uses": [
+      {
+        "title": "德国",
+        "pattern": "en Allemagne",
+        "explain": "en Allemagne；venir d’Allemagne"
+      }
+    ],
+    "examples": [
+      {
+        "fr": "L’Allemagne a une frontière avec la Pologne.",
+        "zh": "德国和波兰接壤。",
+        "meaning": "德国"
+      }
+    ],
+    "memory": "en Allemagne；venir d’Allemagne",
+    "forms": [
+      "l’Allemagne"
+    ],
+    "reviewed": "2026-11-23"
+  },
+  "V1460": {
+    "lemma": "allemand",
+    "pos": "形容词",
+    "summary": "德国的。",
+    "uses": [
+      {
+        "title": "德国的",
+        "pattern": "阴性 allemande",
+        "explain": "阴性 allemande；un Allemand / une Allemande 是德国人"
+      }
+    ],
+    "examples": [
+      {
+        "fr": "C’est un film allemand sorti l’an dernier.",
+        "zh": "这是一部去年上映的德国电影。",
+        "meaning": "德国的"
+      }
+    ],
+    "memory": "阴性 allemande；un Allemand / une Allemande 是德国人",
+    "forms": [
+      "allemand"
+    ],
+    "reviewed": "2026-11-23"
+  },
+  "V1461": {
+    "lemma": "allemand",
+    "pos": "名词·阳性",
+    "summary": "德语。",
+    "uses": [
+      {
+        "title": "德语",
+        "pattern": "parler allemand",
+        "explain": "parler allemand；apprendre l’allemand"
+      }
+    ],
+    "examples": [
+      {
+        "fr": "J’apprends l’allemand depuis le début du semestre.",
+        "zh": "我从这学期初开始学德语。",
+        "meaning": "德语"
+      }
+    ],
+    "memory": "parler allemand；apprendre l’allemand",
+    "forms": [
+      "l’allemand"
+    ],
+    "reviewed": "2026-11-23"
+  },
+  "V1462": {
+    "lemma": "Allemand",
+    "pos": "名词·人称",
+    "summary": "德国人。",
+    "uses": [
+      {
+        "title": "德国人",
+        "pattern": "une Allemande",
+        "explain": "une Allemande；表示国籍的人称名词大写"
+      }
+    ],
+    "examples": [
+      {
+        "fr": "Un Allemand de Hambourg a rejoint notre équipe.",
+        "zh": "一位来自汉堡的德国人加入了我们队。",
+        "meaning": "德国人"
+      }
+    ],
+    "memory": "une Allemande；表示国籍的人称名词大写",
+    "forms": [
+      "un Allemand",
+      "allemand"
+    ],
+    "reviewed": "2026-11-23"
+  },
+  "V1463": {
+    "lemma": "Suisse",
+    "pos": "名词·阴性·专名",
+    "summary": "瑞士。",
+    "uses": [
+      {
+        "title": "瑞士",
+        "pattern": "en Suisse",
+        "explain": "en Suisse；venir de Suisse"
+      }
+    ],
+    "examples": [
+      {
+        "fr": "La Suisse est connue pour ses paysages de montagne.",
+        "zh": "瑞士以山地风光闻名。",
+        "meaning": "瑞士"
+      }
+    ],
+    "memory": "en Suisse；venir de Suisse",
+    "forms": [
+      "la Suisse",
+      "suisse"
+    ],
+    "reviewed": "2026-11-23"
+  },
+  "V1464": {
+    "lemma": "suisse",
+    "pos": "形容词",
+    "summary": "瑞士的。",
+    "uses": [
+      {
+        "title": "瑞士的",
+        "pattern": "阴阳同形",
+        "explain": "阴阳同形；名词 un Suisse / une Suissesse 也可说 une Suisse"
+      }
+    ],
+    "examples": [
+      {
+        "fr": "Ma sœur a acheté une montre suisse.",
+        "zh": "我姐姐买了一块瑞士手表。",
+        "meaning": "瑞士的"
+      }
+    ],
+    "memory": "阴阳同形；名词 un Suisse / une Suissesse 也可说 une Suisse",
+    "forms": [
+      "suisse"
+    ],
+    "reviewed": "2026-11-23"
+  },
+  "V1465": {
+    "lemma": "Suisse",
+    "pos": "名词·人称",
+    "summary": "瑞士人。",
+    "uses": [
+      {
+        "title": "瑞士人",
+        "pattern": "阴性 une Suisse / une Suissesse",
+        "explain": "阴性 une Suisse / une Suissesse"
+      }
+    ],
+    "examples": [
+      {
+        "fr": "Un Suisse de Genève a gagné la course.",
+        "zh": "一位日内瓦来的瑞士人赢得了赛跑。",
+        "meaning": "瑞士人"
+      }
+    ],
+    "memory": "阴性 une Suisse / une Suissesse",
+    "forms": [
+      "un Suisse",
+      "suisse"
+    ],
+    "reviewed": "2026-11-23"
+  },
+  "V1466": {
+    "lemma": "sud",
+    "pos": "名词·阳性",
+    "summary": "南方、南部。",
+    "uses": [
+      {
+        "title": "南方",
+        "pattern": "/syd/",
+        "explain": "/syd/；au sud de / dans le sud de"
+      }
+    ],
+    "examples": [
+      {
+        "fr": "Les hirondelles partent vers le sud en automne.",
+        "zh": "燕子秋天往南方飞。",
+        "meaning": "南方"
+      }
+    ],
+    "memory": "/syd/；au sud de / dans le sud de",
+    "forms": [
+      "le sud",
+      "sud"
+    ],
+    "reviewed": "2026-11-23"
+  },
+  "V1467": {
+    "lemma": "Italie",
+    "pos": "名词·阴性·专名",
+    "summary": "意大利。",
+    "uses": [
+      {
+        "title": "意大利",
+        "pattern": "en Italie",
+        "explain": "en Italie；venir d’Italie"
+      }
+    ],
+    "examples": [
+      {
+        "fr": "Florence se trouve dans le centre de l’Italie.",
+        "zh": "佛罗伦萨位于意大利中部。",
+        "meaning": "意大利"
+      }
+    ],
+    "memory": "en Italie；venir d’Italie",
+    "forms": [
+      "l’Italie"
+    ],
+    "reviewed": "2026-11-23"
+  },
+  "V1468": {
+    "lemma": "italien",
+    "pos": "形容词",
+    "summary": "意大利的。",
+    "uses": [
+      {
+        "title": "意大利的",
+        "pattern": "阴性 italienne",
+        "explain": "阴性 italienne；作人称名词首字母大写"
+      }
+    ],
+    "examples": [
+      {
+        "fr": "Ils ont dîné dans un restaurant italien.",
+        "zh": "他们在一家意大利餐厅吃了晚饭。",
+        "meaning": "意大利的"
+      }
+    ],
+    "memory": "阴性 italienne；作人称名词首字母大写",
+    "forms": [
+      "italien"
+    ],
+    "reviewed": "2026-11-23"
+  },
+  "V1469": {
+    "lemma": "italien",
+    "pos": "名词·阳性",
+    "summary": "意大利语。",
+    "uses": [
+      {
+        "title": "意大利语",
+        "pattern": "apprendre l’italien",
+        "explain": "apprendre l’italien；parler italien"
+      }
+    ],
+    "examples": [
+      {
+        "fr": "Pour son stage à Rome, il apprend l’italien.",
+        "zh": "为了去罗马实习，他在学意大利语。",
+        "meaning": "意大利语"
+      }
+    ],
+    "memory": "apprendre l’italien；parler italien",
+    "forms": [
+      "l’italien"
+    ],
+    "reviewed": "2026-11-23"
+  },
+  "V1470": {
+    "lemma": "Italien",
+    "pos": "名词·人称",
+    "summary": "意大利人。",
+    "uses": [
+      {
+        "title": "意大利人",
+        "pattern": "une Italienne",
+        "explain": "une Italienne"
+      }
+    ],
+    "examples": [
+      {
+        "fr": "Un Italien de Turin présente son film ce soir.",
+        "zh": "今晚一位来自都灵的意大利人介绍自己的电影。",
+        "meaning": "意大利人"
+      }
+    ],
+    "memory": "une Italienne",
+    "forms": [
+      "un Italien",
+      "italien"
+    ],
+    "reviewed": "2026-11-23"
+  },
+  "V1471": {
+    "lemma": "ouest",
+    "pos": "名词·阳性",
+    "summary": "西方、西部。",
+    "uses": [
+      {
+        "title": "西方",
+        "pattern": "/wɛst/",
+        "explain": "/wɛst/；à l’ouest de"
+      }
+    ],
+    "examples": [
+      {
+        "fr": "Le soleil disparaît à l’ouest derrière les collines.",
+        "zh": "太阳在西边的山丘后落下。",
+        "meaning": "西方"
+      }
+    ],
+    "memory": "/wɛst/；à l’ouest de",
+    "forms": [
+      "l’ouest"
+    ],
+    "reviewed": "2026-11-23"
+  },
+  "V1472": {
+    "lemma": "Espagne",
+    "pos": "名词·阴性·专名",
+    "summary": "西班牙。",
+    "uses": [
+      {
+        "title": "西班牙",
+        "pattern": "en Espagne",
+        "explain": "en Espagne；venir d’Espagne"
+      }
+    ],
+    "examples": [
+      {
+        "fr": "Madrid se trouve au centre de l’Espagne.",
+        "zh": "马德里位于西班牙中部。",
+        "meaning": "西班牙"
+      }
+    ],
+    "memory": "en Espagne；venir d’Espagne",
+    "forms": [
+      "l’Espagne"
+    ],
+    "reviewed": "2026-11-23"
+  },
+  "V1473": {
+    "lemma": "espagnol",
+    "pos": "形容词",
+    "summary": "西班牙的。",
+    "uses": [
+      {
+        "title": "西班牙的",
+        "pattern": "阴性 espagnole",
+        "explain": "阴性 espagnole"
+      }
+    ],
+    "examples": [
+      {
+        "fr": "Nous avons choisi un film espagnol avec des sous-titres.",
+        "zh": "我们选了一部带字幕的西班牙电影。",
+        "meaning": "西班牙的"
+      }
+    ],
+    "memory": "阴性 espagnole",
+    "forms": [
+      "espagnol"
+    ],
+    "reviewed": "2026-11-23"
+  },
+  "V1474": {
+    "lemma": "espagnol",
+    "pos": "名词·阳性",
+    "summary": "西班牙语。",
+    "uses": [
+      {
+        "title": "西班牙语",
+        "pattern": "parler espagnol",
+        "explain": "parler espagnol；apprendre l’espagnol"
+      }
+    ],
+    "examples": [
+      {
+        "fr": "Elle pratique l’espagnol avec son correspondant de Madrid.",
+        "zh": "她和马德里的笔友练习西班牙语。",
+        "meaning": "西班牙语"
+      }
+    ],
+    "memory": "parler espagnol；apprendre l’espagnol",
+    "forms": [
+      "l’espagnol"
+    ],
+    "reviewed": "2026-11-23"
+  },
+  "V1475": {
+    "lemma": "Espagnol",
+    "pos": "名词·人称",
+    "summary": "西班牙人。",
+    "uses": [
+      {
+        "title": "西班牙人",
+        "pattern": "une Espagnole",
+        "explain": "une Espagnole"
+      }
+    ],
+    "examples": [
+      {
+        "fr": "Un Espagnol de Séville m’a recommandé cette recette.",
+        "zh": "一位塞维利亚来的西班牙人向我推荐了这个菜谱。",
+        "meaning": "西班牙人"
+      }
+    ],
+    "memory": "une Espagnole",
+    "forms": [
+      "un Espagnol",
+      "espagnol"
+    ],
+    "reviewed": "2026-11-23"
+  },
+  "V1476": {
+    "lemma": "séparer",
+    "pos": "动词",
+    "summary": "分开、隔开。",
+    "uses": [
+      {
+        "title": "隔开",
+        "pattern": "séparer A de B",
+        "explain": "séparer A de B；être séparé de…"
+      }
+    ],
+    "examples": [
+      {
+        "fr": "Un petit mur sépare le jardin de la rue.",
+        "zh": "一堵矮墙把花园和街道隔开。",
+        "meaning": "隔开"
+      }
+    ],
+    "memory": "séparer A de B；être séparé de…",
+    "forms": [
+      "séparer",
+      "sépare"
+    ],
+    "reviewed": "2026-11-23"
+  },
+  "V1477": {
+    "lemma": "Royaume-Uni",
+    "pos": "名词·阳性·专名",
+    "summary": "英国；联合王国。",
+    "uses": [
+      {
+        "title": "英国",
+        "pattern": "au Royaume-Uni",
+        "explain": "au Royaume-Uni；du Royaume-Uni"
+      }
+    ],
+    "examples": [
+      {
+        "fr": "Londres est la capitale du Royaume-Uni.",
+        "zh": "伦敦是英国的首都。",
+        "meaning": "英国"
+      }
+    ],
+    "memory": "au Royaume-Uni；du Royaume-Uni",
+    "forms": [
+      "le Royaume-Uni",
+      "royaume-uni"
+    ],
+    "reviewed": "2026-11-23"
+  },
+  "V1478": {
+    "lemma": "britannique",
+    "pos": "形容词",
+    "summary": "英国的；不列颠的。",
+    "uses": [
+      {
+        "title": "英国的",
+        "pattern": "阴阳同形",
+        "explain": "阴阳同形；英语 British"
+      }
+    ],
+    "examples": [
+      {
+        "fr": "Elle regarde une série policière britannique.",
+        "zh": "她在看一部英国警匪剧。",
+        "meaning": "英国的"
+      }
+    ],
+    "memory": "阴阳同形；英语 British",
+    "forms": [
+      "britannique"
+    ],
+    "reviewed": "2026-11-23"
+  },
+  "V1479": {
+    "lemma": "Britannique",
+    "pos": "名词·人称",
+    "summary": "英国人。",
+    "uses": [
+      {
+        "title": "英国人",
+        "pattern": "une Britannique",
+        "explain": "une Britannique；作形容词小写"
+      }
+    ],
+    "examples": [
+      {
+        "fr": "Une Britannique installée à Lyon a créé ce club.",
+        "zh": "一位住在里昂的英国人创办了这个俱乐部。",
+        "meaning": "英国人"
+      }
+    ],
+    "memory": "une Britannique；作形容词小写",
+    "forms": [
+      "un Britannique",
+      "britannique"
+    ],
+    "reviewed": "2026-11-23"
+  },
+  "V1480": {
+    "lemma": "baigner",
+    "pos": "动词",
+    "summary": "河海流经、环绕；浸泡；给……洗澡；河海流经、环绕；浸泡；给……洗澡。",
+    "uses": [
+      {
+        "title": "濒临、冲刷着",
+        "pattern": "baigner un littoral",
+        "explain": "baigner un littoral；se baigner 表示游泳、泡水"
+      }
+    ],
+    "examples": [
+      {
+        "fr": "L’océan baigne la côte occidentale du pays.",
+        "zh": "海洋濒临这个国家的西海岸。",
+        "meaning": "濒临、冲刷着"
+      }
+    ],
+    "memory": "baigner un littoral；se baigner 表示游泳、泡水",
+    "forms": [
+      "baigner",
+      "baigne"
+    ],
+    "reviewed": "2026-11-23"
+  },
+  "V1481": {
+    "lemma": "frontière",
+    "pos": "名词·阴性",
+    "summary": "边界、边境。",
+    "uses": [
+      {
+        "title": "边境",
+        "pattern": "passer la frontière",
+        "explain": "passer la frontière；la frontière entre A et B"
+      }
+    ],
+    "examples": [
+      {
+        "fr": "Les deux villages sont de part et d’autre de la frontière.",
+        "zh": "两个村子分处边境两侧。",
+        "meaning": "边境"
+      }
+    ],
+    "memory": "passer la frontière；la frontière entre A et B",
+    "forms": [
+      "une frontière",
+      "frontière"
+    ],
+    "reviewed": "2026-11-23"
+  },
+  "V1482": {
+    "lemma": "important",
+    "pos": "形容词",
+    "summary": "重要的；重大的。",
+    "uses": [
+      {
+        "title": "重要的",
+        "pattern": "阴性 importante",
+        "explain": "阴性 importante；英 important 同形"
+      }
+    ],
+    "examples": [
+      {
+        "fr": "Ce rendez-vous est important pour la suite du projet.",
+        "zh": "这次会面对项目后续很重要。",
+        "meaning": "重要的"
+      }
+    ],
+    "memory": "阴性 importante；英 important 同形",
+    "forms": [
+      "important"
+    ],
+    "reviewed": "2026-11-23"
+  },
+  "V1483": {
+    "lemma": "mont",
+    "pos": "名词·阳性",
+    "summary": "山、山峰。",
+    "uses": [
+      {
+        "title": "山峰",
+        "pattern": "le mont Blanc",
+        "explain": "le mont Blanc；同族 montagne"
+      }
+    ],
+    "examples": [
+      {
+        "fr": "On aperçoit le mont Fuji quand le ciel est dégagé.",
+        "zh": "天气晴朗时能望见富士山。",
+        "meaning": "山峰"
+      }
+    ],
+    "memory": "le mont Blanc；同族 montagne",
+    "forms": [
+      "un mont",
+      "mont"
+    ],
+    "reviewed": "2026-11-23"
+  },
+  "V1484": {
+    "lemma": "cours d’eau",
+    "pos": "名词·阳性",
+    "summary": "水道、河流。",
+    "uses": [
+      {
+        "title": "河流",
+        "pattern": "复数 des cours d’eau",
+        "explain": "复数 des cours d’eau；cours 本身已有 s"
+      }
+    ],
+    "examples": [
+      {
+        "fr": "Plusieurs cours d’eau traversent le parc naturel.",
+        "zh": "有几条河流穿过这个自然公园。",
+        "meaning": "河流"
+      }
+    ],
+    "memory": "复数 des cours d’eau；cours 本身已有 s",
+    "forms": [
+      "un cours d’eau"
+    ],
+    "reviewed": "2026-11-23"
+  },
+  "V1485": {
+    "lemma": "parcourir",
+    "pos": "动词",
+    "summary": "走过、穿过；浏览。",
+    "uses": [
+      {
+        "title": "穿过",
+        "pattern": "parcourir un pays / un document",
+        "explain": "parcourir un pays / un document；parcouru"
+      }
+    ],
+    "examples": [
+      {
+        "fr": "Le sentier parcourt toute la forêt avant d’arriver au lac.",
+        "zh": "这条步道穿过整片森林后到达湖边。",
+        "meaning": "穿过"
+      }
+    ],
+    "memory": "parcourir un pays / un document；parcouru",
+    "forms": [
+      "parcourir",
+      "parcourt"
+    ],
+    "reviewed": "2026-11-23"
+  },
+  "V1486": {
+    "lemma": "fleuve",
+    "pos": "名词·阳性",
+    "summary": "流入大海的河流；流入大海的河流。",
+    "uses": [
+      {
+        "title": "入海河流",
+        "pattern": "一般与 rivière 区别",
+        "explain": "一般与 rivière 区别；se jeter dans la mer"
+      }
+    ],
+    "examples": [
+      {
+        "fr": "Ce fleuve se jette dans l’Atlantique.",
+        "zh": "这条河流入大西洋。",
+        "meaning": "入海河流"
+      }
+    ],
+    "memory": "一般与 rivière 区别；se jeter dans la mer",
+    "forms": [
+      "un fleuve",
+      "fleuve"
+    ],
+    "reviewed": "2026-11-23"
+  },
+  "V1487": {
+    "lemma": "se jeter",
+    "pos": "动词·代词式",
+    "summary": "注入、汇入；纵身投入。",
+    "uses": [
+      {
+        "title": "汇入",
+        "pattern": "un fleuve se jette dans la mer",
+        "explain": "un fleuve se jette dans la mer；se jeter à l’eau"
+      }
+    ],
+    "examples": [
+      {
+        "fr": "La petite rivière se jette dans le Rhône près du village.",
+        "zh": "小河在村子附近汇入罗讷河。",
+        "meaning": "汇入"
+      }
+    ],
+    "memory": "un fleuve se jette dans la mer；se jeter à l’eau",
+    "forms": [
+      "se jeter"
+    ],
+    "reviewed": "2026-11-23"
+  },
+  "V1488": {
+    "lemma": "capitale",
+    "pos": "名词·阴性",
+    "summary": "首都、首府。",
+    "uses": [
+      {
+        "title": "首都",
+        "pattern": "la capitale d’un pays",
+        "explain": "la capitale d’un pays；与 capital（资金）区别"
+      }
+    ],
+    "examples": [
+      {
+        "fr": "Nous avons passé deux jours dans la capitale de la Grèce.",
+        "zh": "我们在希腊首都待了两天。",
+        "meaning": "首都"
+      }
+    ],
+    "memory": "la capitale d’un pays；与 capital（资金）区别",
+    "forms": [
+      "une capitale",
+      "capitale"
+    ],
+    "reviewed": "2026-11-23"
+  },
+  "V1489": {
+    "lemma": "port",
+    "pos": "名词·阳性",
+    "summary": "港口。",
+    "uses": [
+      {
+        "title": "港口",
+        "pattern": "un port de pêche",
+        "explain": "un port de pêche；英 port 同形"
+      }
+    ],
+    "examples": [
+      {
+        "fr": "Les bateaux de pêche rentrent au port avant le coucher du soleil.",
+        "zh": "渔船在日落前返回港口。",
+        "meaning": "港口"
+      }
+    ],
+    "memory": "un port de pêche；英 port 同形",
+    "forms": [
+      "un port",
+      "port"
+    ],
+    "reviewed": "2026-11-23"
+  },
+  "V1490": {
+    "lemma": "industriel",
+    "pos": "形容词",
+    "summary": "工业的。",
+    "uses": [
+      {
+        "title": "工业的",
+        "pattern": "阴性 industrielle",
+        "explain": "阴性 industrielle；une zone industrielle"
+      }
+    ],
+    "examples": [
+      {
+        "fr": "L’usine se trouve dans une zone industrielle en dehors de la ville.",
+        "zh": "工厂位于城外的一个工业区。",
+        "meaning": "工业的"
+      }
+    ],
+    "memory": "阴性 industrielle；une zone industrielle",
+    "forms": [
+      "industriel",
+      "industrielle"
+    ],
+    "reviewed": "2026-11-23"
+  },
+  "V1491": {
+    "lemma": "agricole",
+    "pos": "形容词",
+    "summary": "农业的。",
+    "uses": [
+      {
+        "title": "农业的",
+        "pattern": "阴阳同形",
+        "explain": "阴阳同形；les terres agricoles"
+      }
+    ],
+    "examples": [
+      {
+        "fr": "La sécheresse a réduit la production agricole de la région.",
+        "zh": "干旱降低了这个地区的农业产量。",
+        "meaning": "农业的"
+      }
+    ],
+    "memory": "阴阳同形；les terres agricoles",
+    "forms": [
+      "agricole"
+    ],
+    "reviewed": "2026-11-23"
+  },
+  "V1492": {
+    "lemma": "plan",
+    "pos": "名词·阳性",
+    "summary": "平面图、示意图；计划。",
+    "uses": [
+      {
+        "title": "平面图",
+        "pattern": "un plan de métro",
+        "explain": "un plan de métro；faire un plan"
+      }
+    ],
+    "examples": [
+      {
+        "fr": "Sur le plan du bâtiment, la sortie se trouve en bas à gauche.",
+        "zh": "在建筑平面图上，出口位于左下方。",
+        "meaning": "平面图"
+      }
+    ],
+    "memory": "un plan de métro；faire un plan",
+    "forms": [
+      "un plan",
+      "plan"
+    ],
+    "reviewed": "2026-11-23"
+  },
+  "V1493": {
+    "lemma": "sur le plan de",
+    "pos": "介词短语",
+    "summary": "在……方面。",
+    "uses": [
+      {
+        "title": "在……方面",
+        "pattern": "sur le plan de la sécurité",
+        "explain": "sur le plan de la sécurité；sur le plan économique"
+      }
+    ],
+    "examples": [
+      {
+        "fr": "Sur le plan de la sécurité, le nouveau modèle est meilleur.",
+        "zh": "在安全方面，新款更好。",
+        "meaning": "在……方面"
+      }
+    ],
+    "memory": "sur le plan de la sécurité；sur le plan économique",
+    "forms": [
+      "sur le plan de"
+    ],
+    "reviewed": "2026-11-23"
+  },
+  "V1494": {
+    "lemma": "politique",
+    "pos": "形容词",
+    "summary": "政治的。",
+    "uses": [
+      {
+        "title": "政治的",
+        "pattern": "阴阳同形",
+        "explain": "阴阳同形；un débat politique"
+      }
+    ],
+    "examples": [
+      {
+        "fr": "Les étudiants ont organisé un débat politique sur les élections.",
+        "zh": "学生组织了一场有关选举的政治辩论。",
+        "meaning": "政治的"
+      }
+    ],
+    "memory": "阴阳同形；un débat politique",
+    "forms": [
+      "politique"
+    ],
+    "reviewed": "2026-11-23"
+  },
+  "V1495": {
+    "lemma": "politique",
+    "pos": "名词·阴性",
+    "summary": "政治；政策。",
+    "uses": [
+      {
+        "title": "政治",
+        "pattern": "faire de la politique",
+        "explain": "faire de la politique；la politique de la ville"
+      }
+    ],
+    "examples": [
+      {
+        "fr": "Il s’intéresse à la politique française depuis longtemps.",
+        "zh": "他对法国政治感兴趣已经很久了。",
+        "meaning": "政治"
+      }
+    ],
+    "memory": "faire de la politique；la politique de la ville",
+    "forms": [
+      "la politique",
+      "politique"
+    ],
+    "reviewed": "2026-11-23"
+  },
+  "V1496": {
+    "lemma": "économique",
+    "pos": "形容词",
+    "summary": "经济的。",
+    "uses": [
+      {
+        "title": "经济的",
+        "pattern": "la situation économique",
+        "explain": "la situation économique；也可指省钱的"
+      }
+    ],
+    "examples": [
+      {
+        "fr": "La situation économique de la région s’est améliorée.",
+        "zh": "这个地区的经济形势有所好转。",
+        "meaning": "经济的"
+      }
+    ],
+    "memory": "la situation économique；也可指省钱的",
+    "forms": [
+      "économique"
+    ],
+    "reviewed": "2026-11-23"
+  },
+  "V1497": {
+    "lemma": "culturel",
+    "pos": "形容词",
+    "summary": "文化的。",
+    "uses": [
+      {
+        "title": "文化的",
+        "pattern": "阴性 culturelle",
+        "explain": "阴性 culturelle；un échange culturel"
+      }
+    ],
+    "examples": [
+      {
+        "fr": "La ville finance des échanges culturels entre les deux écoles.",
+        "zh": "市政府资助这两所学校之间的文化交流。",
+        "meaning": "文化的"
+      }
+    ],
+    "memory": "阴性 culturelle；un échange culturel",
+    "forms": [
+      "culturel",
+      "culturels"
+    ],
+    "reviewed": "2026-11-23"
+  },
+  "V1498": {
+    "lemma": "détester",
+    "pos": "动词",
+    "summary": "讨厌；厌恶。",
+    "uses": [
+      {
+        "title": "讨厌",
+        "pattern": "détester + 名词或不定式",
+        "explain": "détester + 名词或不定式"
+      }
+    ],
+    "examples": [
+      {
+        "fr": "Je déteste attendre sous la pluie sans parapluie.",
+        "zh": "我讨厌没带伞还要在雨里等。",
+        "meaning": "讨厌"
+      }
+    ],
+    "memory": "détester + 名词或不定式",
+    "forms": [
+      "détester",
+      "déteste"
+    ],
+    "reviewed": "2026-11-23"
+  },
+  "V1499": {
+    "lemma": "étranger",
+    "pos": "名词·阳性",
+    "summary": "国外。",
+    "uses": [
+      {
+        "title": "国外",
+        "pattern": "à l’étranger",
+        "explain": "à l’étranger；venir de l’étranger"
+      }
+    ],
+    "examples": [
+      {
+        "fr": "Elle a fait un semestre d’études à l’étranger.",
+        "zh": "她在国外读了一个学期。",
+        "meaning": "国外"
+      }
+    ],
+    "memory": "à l’étranger；venir de l’étranger",
+    "forms": [
+      "l’étranger"
+    ],
+    "reviewed": "2026-11-23"
+  },
+  "V1500": {
+    "lemma": "étranger",
+    "pos": "名词·人称",
+    "summary": "外国人；陌生人。",
+    "uses": [
+      {
+        "title": "外国人",
+        "pattern": "une étrangère",
+        "explain": "une étrangère；作形容词也写 étranger / étrangère"
+      }
+    ],
+    "examples": [
+      {
+        "fr": "Un étranger doit parfois présenter son passeport à l’hôtel.",
+        "zh": "外国人有时需要在酒店出示护照。",
+        "meaning": "外国人"
+      }
+    ],
+    "memory": "une étrangère；作形容词也写 étranger / étrangère",
+    "forms": [
+      "un étranger",
+      "étranger"
+    ],
+    "reviewed": "2026-11-23"
+  },
+  "V1501": {
+    "lemma": "agence de voyages",
+    "pos": "固定表达",
+    "summary": "旅行社。",
+    "uses": [
+      {
+        "title": "旅行社",
+        "pattern": "也写 agence de voyage",
+        "explain": "也写 agence de voyage；réserver auprès d’une agence"
+      }
+    ],
+    "examples": [
+      {
+        "fr": "L’agence de voyages nous propose un séjour à Lisbonne.",
+        "zh": "旅行社向我们推荐了一趟里斯本旅行。",
+        "meaning": "旅行社"
+      }
+    ],
+    "memory": "也写 agence de voyage；réserver auprès d’une agence",
+    "forms": [
+      "une agence de voyages"
+    ],
+    "reviewed": "2026-11-23"
+  },
+  "V1502": {
+    "lemma": "circuit",
+    "pos": "名词·阳性",
+    "summary": "游览路线；电路。",
+    "uses": [
+      {
+        "title": "游览路线",
+        "pattern": "un circuit touristique / électrique",
+        "explain": "un circuit touristique / électrique"
+      }
+    ],
+    "examples": [
+      {
+        "fr": "Ce circuit à vélo passe par quatre anciens villages.",
+        "zh": "这条自行车游览线路经过四个古村。",
+        "meaning": "游览路线"
+      }
+    ],
+    "memory": "un circuit touristique / électrique",
+    "forms": [
+      "un circuit",
+      "circuit"
+    ],
+    "reviewed": "2026-11-23"
+  },
+  "V1503": {
+    "lemma": "monument",
+    "pos": "名词·阳性",
+    "summary": "纪念性建筑；古迹。",
+    "uses": [
+      {
+        "title": "古迹",
+        "pattern": "un monument historique",
+        "explain": "un monument historique；un monument aux morts"
+      }
+    ],
+    "examples": [
+      {
+        "fr": "La mairie a fait restaurer ce monument historique.",
+        "zh": "市政府安排修缮了这座历史古迹。",
+        "meaning": "古迹"
+      }
+    ],
+    "memory": "un monument historique；un monument aux morts",
+    "forms": [
+      "un monument",
+      "monument"
+    ],
+    "reviewed": "2026-11-23"
+  },
+  "V1504": {
+    "lemma": "historique",
+    "pos": "形容词",
+    "summary": "历史的；有历史意义的。",
+    "uses": [
+      {
+        "title": "历史的",
+        "pattern": "un quartier historique",
+        "explain": "un quartier historique；与 histoire 同族"
+      }
+    ],
+    "examples": [
+      {
+        "fr": "Nous avons visité le centre historique de la ville.",
+        "zh": "我们参观了这座城市的历史中心。",
+        "meaning": "历史的"
+      }
+    ],
+    "memory": "un quartier historique；与 histoire 同族",
+    "forms": [
+      "historique"
+    ],
+    "reviewed": "2026-11-23"
+  },
+  "V1505": {
+    "lemma": "église",
+    "pos": "名词·阴性",
+    "summary": "教堂。",
+    "uses": [
+      {
+        "title": "教堂",
+        "pattern": "à l’église",
+        "explain": "à l’église；le clocher d’une église"
+      }
+    ],
+    "examples": [
+      {
+        "fr": "On entend les cloches de l’église depuis la place.",
+        "zh": "从广场上能听见教堂的钟声。",
+        "meaning": "教堂"
+      }
+    ],
+    "memory": "à l’église；le clocher d’une église",
+    "forms": [
+      "une église",
+      "église"
+    ],
+    "reviewed": "2026-11-23"
+  },
+  "V1506": {
+    "lemma": "suffire",
+    "pos": "动词",
+    "summary": "够、足够。",
+    "uses": [
+      {
+        "title": "足够",
+        "pattern": "ça suffit",
+        "explain": "ça suffit；il suffit de + 不定式；过去分词 suffi"
+      }
+    ],
+    "examples": [
+      {
+        "fr": "Cette somme suffit pour payer les billets.",
+        "zh": "这笔钱够付票款。",
+        "meaning": "足够"
+      }
+    ],
+    "memory": "ça suffit；il suffit de + 不定式；过去分词 suffi",
+    "forms": [
+      "suffire",
+      "suffit"
+    ],
+    "reviewed": "2026-11-23"
+  },
+  "V1507": {
+    "lemma": "ça suffit",
+    "pos": "固定表达",
+    "summary": "够了、到此为止。",
+    "uses": [
+      {
+        "title": "够了",
+        "pattern": "看语境表示数量够用或喊停",
+        "explain": "看语境表示数量够用或喊停"
+      }
+    ],
+    "examples": [
+      {
+        "fr": "Arrêtez de vous couper la parole, ça suffit !",
+        "zh": "别再互相打断了，够了！",
+        "meaning": "够了"
+      }
+    ],
+    "memory": "看语境表示数量够用或喊停",
+    "forms": [
+      "ça suffit"
+    ],
+    "reviewed": "2026-11-23"
+  },
+  "V1508": {
+    "lemma": "plutôt",
+    "pos": "副词",
+    "summary": "宁可、更倾向于；更确切地说；宁可、更倾向于；更确切地说。",
+    "uses": [
+      {
+        "title": "更愿意",
+        "pattern": "plutôt que",
+        "explain": "plutôt que；与 plus tôt（更早）区别"
+      }
+    ],
+    "examples": [
+      {
+        "fr": "On pourrait marcher, mais je prendrais plutôt le bus avec cette pluie.",
+        "zh": "我们可以走路，不过下这么大的雨，我更愿意坐公交。",
+        "meaning": "更愿意"
+      }
+    ],
+    "memory": "plutôt que；与 plus tôt（更早）区别",
+    "forms": [
+      "plutôt"
+    ],
+    "reviewed": "2026-11-23"
+  },
+  "V1509": {
+    "lemma": "côte",
+    "pos": "名词·阴性",
+    "summary": "海岸。",
+    "uses": [
+      {
+        "title": "海岸",
+        "pattern": "la côte atlantique",
+        "explain": "la côte atlantique；la Côte d’Azur"
+      }
+    ],
+    "examples": [
+      {
+        "fr": "Le vent est plus fort sur la côte qu’à l’intérieur du pays.",
+        "zh": "海岸上的风比内陆更大。",
+        "meaning": "海岸"
+      }
+    ],
+    "memory": "la côte atlantique；la Côte d’Azur",
+    "forms": [
+      "une côte",
+      "côte"
+    ],
+    "reviewed": "2026-11-23"
+  },
+  "V1510": {
+    "lemma": "Côte d’Azur",
+    "pos": "名词·专名",
+    "summary": "法国蔚蓝海岸。",
+    "uses": [
+      {
+        "title": "蔚蓝海岸",
+        "pattern": "sur la Côte d’Azur",
+        "explain": "sur la Côte d’Azur；Azur 首字母大写"
+      }
+    ],
+    "examples": [
+      {
+        "fr": "Menton est une ville de la Côte d’Azur.",
+        "zh": "芒通是法国蔚蓝海岸的一座城市。",
+        "meaning": "蔚蓝海岸"
+      }
+    ],
+    "memory": "sur la Côte d’Azur；Azur 首字母大写",
+    "forms": [
+      "la Côte d’Azur"
+    ],
+    "reviewed": "2026-11-23"
+  },
+  "V1511": {
+    "lemma": "car",
+    "pos": "名词·阳性",
+    "summary": "长途大巴；旅游客车。",
+    "uses": [
+      {
+        "title": "大巴",
+        "pattern": "en car",
+        "explain": "en car；和连词 car 区分"
+      }
+    ],
+    "examples": [
+      {
+        "fr": "Un car attend les voyageurs devant la gare.",
+        "zh": "一辆大巴在火车站前等着乘客。",
+        "meaning": "大巴"
+      }
+    ],
+    "memory": "en car；和连词 car 区分",
+    "forms": [
+      "un car",
+      "car"
+    ],
+    "reviewed": "2026-11-23"
+  },
+  "V1512": {
+    "lemma": "réfléchir",
+    "pos": "动词",
+    "summary": "考虑、思考。",
+    "uses": [
+      {
+        "title": "考虑",
+        "pattern": "réfléchir à quelque chose",
+        "explain": "réfléchir à quelque chose；英语 reflect 可帮助记忆"
+      }
+    ],
+    "examples": [
+      {
+        "fr": "On va réfléchir à votre proposition avant de répondre.",
+        "zh": "我们会先考虑你的提议再给答复。",
+        "meaning": "考虑"
+      }
+    ],
+    "memory": "réfléchir à quelque chose；英语 reflect 可帮助记忆",
+    "forms": [
+      "réfléchir"
+    ],
+    "reviewed": "2026-11-23"
+  },
+  "V1513": {
+    "lemma": "ultramarin",
+    "pos": "形容词",
+    "summary": "海外的。",
+    "uses": [
+      {
+        "title": "海外的",
+        "pattern": "阴性 ultramarine",
+        "explain": "阴性 ultramarine；les territoires ultramarins"
+      }
+    ],
+    "examples": [
+      {
+        "fr": "La réunion aborde la situation des territoires ultramarins.",
+        "zh": "会议讨论海外领土的情况。",
+        "meaning": "海外的"
+      }
+    ],
+    "memory": "阴性 ultramarine；les territoires ultramarins",
+    "forms": [
+      "ultramarin",
+      "ultramarins"
+    ],
+    "reviewed": "2026-11-23"
+  },
+  "V1514": {
+    "lemma": "peuplé",
+    "pos": "形容词",
+    "summary": "有人居住的；人口密集的。",
+    "uses": [
+      {
+        "title": "人口密集的",
+        "pattern": "阴性 peuplée",
+        "explain": "阴性 peuplée；densément peuplé"
+      }
+    ],
+    "examples": [
+      {
+        "fr": "La côte est plus peuplée que le centre de l’île.",
+        "zh": "海岸一带比岛中心人口更密集。",
+        "meaning": "人口密集的"
+      }
+    ],
+    "memory": "阴性 peuplée；densément peuplé",
+    "forms": [
+      "peuplé",
+      "peuplée"
+    ],
+    "reviewed": "2026-11-23"
+  },
+  "V1515": {
+    "lemma": "municipal",
+    "pos": "形容词",
+    "summary": "市镇的；市政的。",
+    "uses": [
+      {
+        "title": "市政的",
+        "pattern": "阴性 municipale",
+        "explain": "阴性 municipale；阳性复数 municipaux"
+      }
+    ],
+    "examples": [
+      {
+        "fr": "Le conseil municipal a voté l’ouverture d’une nouvelle bibliothèque.",
+        "zh": "市镇议会投票决定开一家新图书馆。",
+        "meaning": "市政的"
+      }
+    ],
+    "memory": "阴性 municipale；阳性复数 municipaux",
+    "forms": [
+      "municipal"
+    ],
+    "reviewed": "2026-11-23"
+  },
+  "V1516": {
+    "lemma": "addition",
+    "pos": "名词·阴性",
+    "summary": "加法。",
+    "uses": [
+      {
+        "title": "加法",
+        "pattern": "faire une addition",
+        "explain": "faire une addition；英语 addition 同形，也可指餐厅账单"
+      }
+    ],
+    "examples": [
+      {
+        "fr": "Pour vérifier l’addition de 17 et de 25, je trouve 42.",
+        "zh": "为了验算 17 加 25，我得出 42。",
+        "meaning": "加法"
+      }
+    ],
+    "memory": "faire une addition；英语 addition 同形，也可指餐厅账单",
+    "forms": [
+      "une addition",
+      "addition"
+    ],
+    "reviewed": "2026-11-23"
+  },
+  "V1517": {
+    "lemma": "soustraction",
+    "pos": "名词·阴性",
+    "summary": "减法。",
+    "uses": [
+      {
+        "title": "减法",
+        "pattern": "soustraire A de B",
+        "explain": "soustraire A de B；英语 subtraction"
+      }
+    ],
+    "examples": [
+      {
+        "fr": "Dans cette soustraction, retire 5 de 12.",
+        "zh": "这道减法题里，用 12 减 5。",
+        "meaning": "减法"
+      }
+    ],
+    "memory": "soustraire A de B；英语 subtraction",
+    "forms": [
+      "une soustraction",
+      "soustraction"
+    ],
+    "reviewed": "2026-11-23"
+  },
+  "V1518": {
+    "lemma": "multiplication",
+    "pos": "名词·阴性",
+    "summary": "乘法。",
+    "uses": [
+      {
+        "title": "乘法",
+        "pattern": "multiplier A par B",
+        "explain": "multiplier A par B；tables de multiplication"
+      }
+    ],
+    "examples": [
+      {
+        "fr": "Cette multiplication donne 36 : six fois six.",
+        "zh": "这个乘法的结果是 36，即 6 乘以 6。",
+        "meaning": "乘法"
+      }
+    ],
+    "memory": "multiplier A par B；tables de multiplication",
+    "forms": [
+      "une multiplication",
+      "multiplication"
+    ],
+    "reviewed": "2026-11-23"
+  },
+  "V1519": {
+    "lemma": "division",
+    "pos": "名词·阴性",
+    "summary": "除法。",
+    "uses": [
+      {
+        "title": "除法",
+        "pattern": "diviser A par B",
+        "explain": "diviser A par B；division euclidienne"
+      }
+    ],
+    "examples": [
+      {
+        "fr": "La division de 15 par 4 laisse un reste de 3.",
+        "zh": "15 除以 4 的余数是 3。",
+        "meaning": "除法"
+      }
+    ],
+    "memory": "diviser A par B；division euclidienne",
+    "forms": [
+      "une division",
+      "division"
+    ],
+    "reviewed": "2026-11-23"
+  },
+  "V1520": {
+    "lemma": "science",
+    "pos": "名词·阴性",
+    "summary": "科学；学科。",
+    "uses": [
+      {
+        "title": "科学",
+        "pattern": "les sciences naturelles",
+        "explain": "les sciences naturelles；un cours de sciences"
+      }
+    ],
+    "examples": [
+      {
+        "fr": "Au collège, elle aimait surtout les sciences.",
+        "zh": "上初中时，她最喜欢科学课。",
+        "meaning": "科学"
+      }
+    ],
+    "memory": "les sciences naturelles；un cours de sciences",
+    "forms": [
+      "une science",
+      "sciences"
+    ],
+    "reviewed": "2026-11-23"
+  },
+  "V1521": {
+    "lemma": "technologie",
+    "pos": "名词·阴性",
+    "summary": "技术；科技。",
+    "uses": [
+      {
+        "title": "技术",
+        "pattern": "les nouvelles technologies",
+        "explain": "les nouvelles technologies；英语 technology"
+      }
+    ],
+    "examples": [
+      {
+        "fr": "Cette technologie permet de recycler plus de plastique.",
+        "zh": "这项技术能回收更多塑料。",
+        "meaning": "技术"
+      }
+    ],
+    "memory": "les nouvelles technologies；英语 technology",
+    "forms": [
+      "une technologie",
+      "technologie"
+    ],
+    "reviewed": "2026-11-23"
+  },
+  "V1522": {
+    "lemma": "futur",
+    "pos": "名词·阳性",
+    "summary": "未来；将来时。",
+    "uses": [
+      {
+        "title": "未来",
+        "pattern": "dans le futur",
+        "explain": "dans le futur；le futur simple 为简单将来时"
+      }
+    ],
+    "examples": [
+      {
+        "fr": "Dans le futur, ce bâtiment pourrait devenir une école.",
+        "zh": "将来，这座建筑有可能变成一所学校。",
+        "meaning": "未来"
+      }
+    ],
+    "memory": "dans le futur；le futur simple 为简单将来时",
+    "forms": [
+      "le futur",
+      "futur"
+    ],
+    "reviewed": "2026-11-23"
+  },
+  "V1523": {
+    "lemma": "innovation",
+    "pos": "名词·阴性",
+    "summary": "创新、革新。",
+    "uses": [
+      {
+        "title": "创新",
+        "pattern": "une innovation technique",
+        "explain": "une innovation technique；同族 innover，英语 innovation"
+      }
+    ],
+    "examples": [
+      {
+        "fr": "Cette innovation réduit le temps de recharge des batteries.",
+        "zh": "这项创新缩短了电池充电时间。",
+        "meaning": "创新"
+      }
+    ],
+    "memory": "une innovation technique；同族 innover，英语 innovation",
+    "forms": [
+      "une innovation",
+      "innovation"
+    ],
+    "reviewed": "2026-11-23"
+  },
+  "V1524": {
+    "lemma": "sorte",
+    "pos": "名词·阴性",
+    "summary": "种、类；种、类。",
+    "uses": [
+      {
+        "title": "种类",
+        "pattern": "une sorte de + 名词",
+        "explain": "une sorte de + 名词；des fruits de toutes sortes"
+      }
+    ],
+    "examples": [
+      {
+        "fr": "Le boulanger prépare trois sortes de pain.",
+        "zh": "面包师做三种面包。",
+        "meaning": "种类"
+      }
+    ],
+    "memory": "une sorte de + 名词；des fruits de toutes sortes",
+    "forms": [
+      "une sorte",
+      "sortes"
+    ],
+    "reviewed": "2026-11-23"
+  },
+  "V1525": {
+    "lemma": "de toutes sortes",
+    "pos": "固定表达",
+    "summary": "各种各样的。",
+    "uses": [
+      {
+        "title": "各种各样的",
+        "pattern": "放在名词后：des objets de toutes sortes",
+        "explain": "放在名词后：des objets de toutes sortes"
+      }
+    ],
+    "examples": [
+      {
+        "fr": "Le marché vend des fruits de toutes sortes.",
+        "zh": "这个市场卖各种各样的水果。",
+        "meaning": "各种各样的"
+      }
+    ],
+    "memory": "放在名词后：des objets de toutes sortes",
+    "forms": [
+      "de toutes sortes"
+    ],
+    "reviewed": "2026-11-23"
+  },
+  "V1526": {
+    "lemma": "technique",
+    "pos": "名词·阴性",
+    "summary": "技术；方法。",
+    "uses": [
+      {
+        "title": "方法",
+        "pattern": "une technique de fabrication",
+        "explain": "une technique de fabrication；技术的也可用形容词 technique"
+      }
+    ],
+    "examples": [
+      {
+        "fr": "Il m’a montré une technique pour couper les légumes plus vite.",
+        "zh": "他教我一种切菜更快的办法。",
+        "meaning": "方法"
+      }
+    ],
+    "memory": "une technique de fabrication；技术的也可用形容词 technique",
+    "forms": [
+      "une technique",
+      "technique"
+    ],
+    "reviewed": "2026-11-23"
+  },
+  "V1527": {
+    "lemma": "tel que",
+    "pos": "固定表达",
+    "summary": "例如；诸如。",
+    "uses": [
+      {
+        "title": "诸如",
+        "pattern": "tel 随所举例的上位名词配合：des villes telles que…",
+        "explain": "tel 随所举例的上位名词配合：des villes telles que…"
+      }
+    ],
+    "examples": [
+      {
+        "fr": "On peut visiter des villes telles que Lille et Nantes en train.",
+        "zh": "可以坐火车游览里尔、南特等城市。",
+        "meaning": "诸如"
+      }
+    ],
+    "memory": "tel 随所举例的上位名词配合：des villes telles que…",
+    "forms": [
+      "tel que"
+    ],
+    "reviewed": "2026-11-23"
+  },
+  "V1528": {
+    "lemma": "intelligence",
+    "pos": "名词·阴性",
+    "summary": "智力、智能。",
+    "uses": [
+      {
+        "title": "智力",
+        "pattern": "l’intelligence artificielle",
+        "explain": "l’intelligence artificielle；英语 intelligence 同形"
+      }
+    ],
+    "examples": [
+      {
+        "fr": "Les chercheurs étudient l’intelligence des corbeaux.",
+        "zh": "研究人员研究乌鸦的智力。",
+        "meaning": "智力"
+      }
+    ],
+    "memory": "l’intelligence artificielle；英语 intelligence 同形",
+    "forms": [
+      "l’intelligence"
+    ],
+    "reviewed": "2026-11-23"
+  },
+  "V1529": {
+    "lemma": "artificiel",
+    "pos": "形容词",
+    "summary": "人工的、人造的。",
+    "uses": [
+      {
+        "title": "人造的",
+        "pattern": "阴性 artificielle",
+        "explain": "阴性 artificielle；une lumière artificielle"
+      }
+    ],
+    "examples": [
+      {
+        "fr": "Les plantes poussent ici sous une lumière artificielle.",
+        "zh": "这里的植物在人造光下生长。",
+        "meaning": "人造的"
+      }
+    ],
+    "memory": "阴性 artificielle；une lumière artificielle",
+    "forms": [
+      "artificiel",
+      "artificielle"
+    ],
+    "reviewed": "2026-11-23"
+  },
+  "V1530": {
+    "lemma": "virtuel",
+    "pos": "形容词",
+    "summary": "虚拟的。",
+    "uses": [
+      {
+        "title": "虚拟的",
+        "pattern": "阴性 virtuelle",
+        "explain": "阴性 virtuelle；une visite virtuelle；英语 virtual"
+      }
+    ],
+    "examples": [
+      {
+        "fr": "Le musée propose une visite virtuelle sur son site.",
+        "zh": "博物馆在网站上提供虚拟参观。",
+        "meaning": "虚拟的"
+      }
+    ],
+    "memory": "阴性 virtuelle；une visite virtuelle；英语 virtual",
+    "forms": [
+      "virtuel",
+      "virtuelle"
+    ],
+    "reviewed": "2026-11-23"
+  },
+  "V1531": {
+    "lemma": "intelligent",
+    "pos": "形容词",
+    "summary": "聪明的；智能的。",
+    "uses": [
+      {
+        "title": "智能的",
+        "pattern": "阴性 intelligente",
+        "explain": "阴性 intelligente；un téléphone intelligent"
+      }
+    ],
+    "examples": [
+      {
+        "fr": "Cette montre intelligente peut enregistrer tes entraînements.",
+        "zh": "这块智能手表能记录你的训练。",
+        "meaning": "智能的"
+      }
+    ],
+    "memory": "阴性 intelligente；un téléphone intelligent",
+    "forms": [
+      "intelligent",
+      "intelligente"
+    ],
+    "reviewed": "2026-11-23"
+  },
+  "V1532": {
+    "lemma": "robot",
+    "pos": "名词·阳性",
+    "summary": "机器人。",
+    "uses": [
+      {
+        "title": "机器人",
+        "pattern": "un robot industriel",
+        "explain": "un robot industriel；英语 robot 同形"
+      }
+    ],
+    "examples": [
+      {
+        "fr": "Un robot trie les colis dans l’entrepôt.",
+        "zh": "仓库里有一台机器人分拣包裹。",
+        "meaning": "机器人"
+      }
+    ],
+    "memory": "un robot industriel；英语 robot 同形",
+    "forms": [
+      "un robot",
+      "robot"
+    ],
+    "reviewed": "2026-11-23"
+  },
+  "V1533": {
+    "lemma": "imaginer",
+    "pos": "动词",
+    "summary": "想象、设想。",
+    "uses": [
+      {
+        "title": "想象",
+        "pattern": "imaginer + 名词或 que 从句",
+        "explain": "imaginer + 名词或 que 从句；英语 imagine"
+      }
+    ],
+    "examples": [
+      {
+        "fr": "Imagine une ville sans voitures dans le centre.",
+        "zh": "想象一座市中心没有汽车的城市。",
+        "meaning": "想象"
+      }
+    ],
+    "memory": "imaginer + 名词或 que 从句；英语 imagine",
+    "forms": [
+      "imaginer",
+      "imagine"
+    ],
+    "reviewed": "2026-11-23"
+  },
+  "V1534": {
+    "lemma": "service",
+    "pos": "名词·阳性",
+    "summary": "服务；部门。",
+    "uses": [
+      {
+        "title": "服务",
+        "pattern": "un service de livraison",
+        "explain": "un service de livraison；rendre service 是帮忙"
+      }
+    ],
+    "examples": [
+      {
+        "fr": "Le magasin propose un service de livraison le soir.",
+        "zh": "这家店提供晚间送货服务。",
+        "meaning": "服务"
+      }
+    ],
+    "memory": "un service de livraison；rendre service 是帮忙",
+    "forms": [
+      "un service",
+      "service"
+    ],
+    "reviewed": "2026-11-23"
+  },
+  "V1535": {
+    "lemma": "gérer",
+    "pos": "动词",
+    "summary": "管理、处理。",
+    "uses": [
+      {
+        "title": "管理",
+        "pattern": "gérer un projet / un compte",
+        "explain": "gérer un projet / un compte；je gère, nous gérons"
+      }
+    ],
+    "examples": [
+      {
+        "fr": "Elle gère le budget de l’association depuis janvier.",
+        "zh": "她从一月起管理协会的预算。",
+        "meaning": "管理"
+      }
+    ],
+    "memory": "gérer un projet / un compte；je gère, nous gérons",
+    "forms": [
+      "gérer",
+      "gère"
+    ],
+    "reviewed": "2026-11-23"
+  },
+  "V1536": {
+    "lemma": "bancaire",
+    "pos": "形容词",
+    "summary": "银行的。",
+    "uses": [
+      {
+        "title": "银行的",
+        "pattern": "un compte bancaire",
+        "explain": "un compte bancaire；une carte bancaire"
+      }
+    ],
+    "examples": [
+      {
+        "fr": "Ce formulaire demande vos coordonnées bancaires.",
+        "zh": "这张表要求填写银行账户信息。",
+        "meaning": "银行的"
+      }
+    ],
+    "memory": "un compte bancaire；une carte bancaire",
+    "forms": [
+      "bancaire",
+      "bancaires"
+    ],
+    "reviewed": "2026-11-23"
+  },
+  "V1537": {
+    "lemma": "commerce",
+    "pos": "名词·阳性",
+    "summary": "贸易、商业。",
+    "uses": [
+      {
+        "title": "商业",
+        "pattern": "le commerce en ligne / international",
+        "explain": "le commerce en ligne / international；英语 commerce"
+      }
+    ],
+    "examples": [
+      {
+        "fr": "Le commerce en ligne progresse dans cette région.",
+        "zh": "这片地区的电子商务在增长。",
+        "meaning": "商业"
+      }
+    ],
+    "memory": "le commerce en ligne / international；英语 commerce",
+    "forms": [
+      "le commerce",
+      "commerce"
+    ],
+    "reviewed": "2026-11-23"
+  },
+  "V1538": {
+    "lemma": "document",
+    "pos": "名词·阳性",
+    "summary": "文件、资料。",
+    "uses": [
+      {
+        "title": "文件",
+        "pattern": "un document officiel",
+        "explain": "un document officiel；joindre un document"
+      }
+    ],
+    "examples": [
+      {
+        "fr": "Il manque un document pour compléter ton dossier.",
+        "zh": "你的材料里还缺一份文件。",
+        "meaning": "文件"
+      }
+    ],
+    "memory": "un document officiel；joindre un document",
+    "forms": [
+      "un document",
+      "document"
+    ],
+    "reviewed": "2026-11-23"
+  },
+  "V1539": {
+    "lemma": "communiquer",
+    "pos": "动词",
+    "summary": "告知；交流、传递。",
+    "uses": [
+      {
+        "title": "告知",
+        "pattern": "communiquer une information à quelqu’un",
+        "explain": "communiquer une information à quelqu’un；communiquer avec quelqu’un"
+      }
+    ],
+    "examples": [
+      {
+        "fr": "La directrice nous a communiqué les nouvelles dates.",
+        "zh": "主任把新的日期通知了我们。",
+        "meaning": "告知"
+      }
+    ],
+    "memory": "communiquer une information à quelqu’un；communiquer avec quelqu’un",
+    "forms": [
+      "communiquer",
+      "communiqué"
+    ],
+    "reviewed": "2026-11-23"
+  },
+  "V1540": {
+    "lemma": "consulter",
+    "pos": "动词",
+    "summary": "查阅；咨询、就诊。",
+    "uses": [
+      {
+        "title": "查阅",
+        "pattern": "consulter un document / un médecin",
+        "explain": "consulter un document / un médecin；英语 consult"
+      }
+    ],
+    "examples": [
+      {
+        "fr": "Consulte le plan avant de prendre cette rue.",
+        "zh": "走这条街之前先查一下地图。",
+        "meaning": "查阅"
+      }
+    ],
+    "memory": "consulter un document / un médecin；英语 consult",
+    "forms": [
+      "consulter",
+      "consulte"
+    ],
+    "reviewed": "2026-11-23"
+  },
+  "V1541": {
+    "lemma": "avenir",
+    "pos": "名词·阳性",
+    "summary": "未来、前途。",
+    "uses": [
+      {
+        "title": "前途",
+        "pattern": "à l’avenir",
+        "explain": "à l’avenir；l’avenir de quelqu’un；比较 le futur"
+      }
+    ],
+    "examples": [
+      {
+        "fr": "Elle réfléchit à son avenir après les études.",
+        "zh": "她在考虑毕业后的前途。",
+        "meaning": "前途"
+      }
+    ],
+    "memory": "à l’avenir；l’avenir de quelqu’un；比较 le futur",
+    "forms": [
+      "l’avenir",
+      "avenir"
+    ],
+    "reviewed": "2026-11-23"
+  },
+  "V1542": {
+    "lemma": "apparition",
+    "pos": "名词·阴性",
+    "summary": "出现。",
+    "uses": [
+      {
+        "title": "出现",
+        "pattern": "faire son apparition",
+        "explain": "faire son apparition；同族 apparaître"
+      }
+    ],
+    "examples": [
+      {
+        "fr": "L’apparition du soleil a fait fondre le givre.",
+        "zh": "太阳一出来，霜就融化了。",
+        "meaning": "出现"
+      }
+    ],
+    "memory": "faire son apparition；同族 apparaître",
+    "forms": [
+      "une apparition"
+    ],
+    "reviewed": "2026-11-23"
+  },
+  "V1543": {
+    "lemma": "déplacer",
+    "pos": "动词",
+    "summary": "移动、挪动；改期。",
+    "uses": [
+      {
+        "title": "挪动",
+        "pattern": "déplacer un meuble / une réunion",
+        "explain": "déplacer un meuble / une réunion"
+      }
+    ],
+    "examples": [
+      {
+        "fr": "Peux-tu déplacer cette table près de la fenêtre ?",
+        "zh": "你能把这张桌子挪到窗边吗？",
+        "meaning": "挪动"
+      }
+    ],
+    "memory": "déplacer un meuble / une réunion",
+    "forms": [
+      "déplacer"
+    ],
+    "reviewed": "2026-11-23"
+  },
+  "V1544": {
+    "lemma": "se déplacer",
+    "pos": "动词·代词式",
+    "summary": "出行；移动。",
+    "uses": [
+      {
+        "title": "出行",
+        "pattern": "se déplacer à vélo / en métro",
+        "explain": "se déplacer à vélo / en métro"
+      }
+    ],
+    "examples": [
+      {
+        "fr": "Dans ce quartier, on se déplace surtout à pied.",
+        "zh": "在这个街区，大家主要步行出行。",
+        "meaning": "出行"
+      }
+    ],
+    "memory": "se déplacer à vélo / en métro",
+    "forms": [
+      "se déplacer"
+    ],
+    "reviewed": "2026-11-23"
+  },
+  "V1545": {
+    "lemma": "information",
+    "pos": "名词·阴性",
+    "summary": "信息、消息。",
+    "uses": [
+      {
+        "title": "信息",
+        "pattern": "une information sur quelque chose",
+        "explain": "une information sur quelque chose；des informations 也可指新闻"
+      }
+    ],
+    "examples": [
+      {
+        "fr": "J’ai besoin d’une information sur les horaires du train.",
+        "zh": "我想了解一条关于火车时刻的信息。",
+        "meaning": "信息"
+      }
+    ],
+    "memory": "une information sur quelque chose；des informations 也可指新闻",
+    "forms": [
+      "une information",
+      "information"
+    ],
+    "reviewed": "2026-11-23"
+  },
+  "V1546": {
+    "lemma": "moyen de transport",
+    "pos": "名词短语",
+    "summary": "交通工具、出行方式。",
+    "uses": [
+      {
+        "title": "出行方式",
+        "pattern": "复数 moyens de transport",
+        "explain": "复数 moyens de transport"
+      }
+    ],
+    "examples": [
+      {
+        "fr": "Quel moyen de transport utilises-tu pour venir à l’université ?",
+        "zh": "你用什么交通方式来学校？",
+        "meaning": "出行方式"
+      }
+    ],
+    "memory": "复数 moyens de transport",
+    "forms": [
+      "un moyen de transport"
+    ],
+    "reviewed": "2026-11-23"
+  },
+  "V1547": {
+    "lemma": "confort",
+    "pos": "名词·阳性",
+    "summary": "舒适、舒适度。",
+    "uses": [
+      {
+        "title": "舒适度",
+        "pattern": "améliorer le confort",
+        "explain": "améliorer le confort；英语 comfort"
+      }
+    ],
+    "examples": [
+      {
+        "fr": "Ces sièges offrent plus de confort sur les longs trajets.",
+        "zh": "这些座椅让长途出行更舒适。",
+        "meaning": "舒适度"
+      }
+    ],
+    "memory": "améliorer le confort；英语 comfort",
+    "forms": [
+      "le confort",
+      "confort"
+    ],
+    "reviewed": "2026-11-23"
+  },
+  "V1548": {
+    "lemma": "sécurité",
+    "pos": "名词·阴性",
+    "summary": "安全。",
+    "uses": [
+      {
+        "title": "安全",
+        "pattern": "en sécurité",
+        "explain": "en sécurité；les règles de sécurité"
+      }
+    ],
+    "examples": [
+      {
+        "fr": "Pour la sécurité des enfants, fermez toujours ce portail.",
+        "zh": "为了孩子们的安全，请随时关好这道门。",
+        "meaning": "安全"
+      }
+    ],
+    "memory": "en sécurité；les règles de sécurité",
+    "forms": [
+      "la sécurité",
+      "sécurité"
+    ],
+    "reviewed": "2026-11-23"
+  },
+  "V1549": {
+    "lemma": "protection",
+    "pos": "名词·阴性",
+    "summary": "保护、防护。",
+    "uses": [
+      {
+        "title": "防护",
+        "pattern": "la protection de l’environnement",
+        "explain": "la protection de l’environnement；英语 protection 同形"
+      }
+    ],
+    "examples": [
+      {
+        "fr": "Cette crème offre une protection contre le soleil.",
+        "zh": "这种面霜能防晒。",
+        "meaning": "防护"
+      }
+    ],
+    "memory": "la protection de l’environnement；英语 protection 同形",
+    "forms": [
+      "la protection",
+      "protection"
+    ],
+    "reviewed": "2026-11-23"
+  },
+  "V1550": {
+    "lemma": "environnement",
+    "pos": "名词·阳性",
+    "summary": "环境。",
+    "uses": [
+      {
+        "title": "环境",
+        "pattern": "protéger l’environnement",
+        "explain": "protéger l’environnement；英语 environment"
+      }
+    ],
+    "examples": [
+      {
+        "fr": "Cette mesure réduit les effets du trafic sur l’environnement.",
+        "zh": "这项措施减轻了交通对环境的影响。",
+        "meaning": "环境"
+      }
+    ],
+    "memory": "protéger l’environnement；英语 environment",
+    "forms": [
+      "l’environnement"
+    ],
+    "reviewed": "2026-11-23"
+  },
+  "V1551": {
+    "lemma": "conducteur",
+    "pos": "名词·人称",
+    "summary": "驾驶员、司机。",
+    "uses": [
+      {
+        "title": "驾驶员",
+        "pattern": "une conductrice",
+        "explain": "une conductrice；同族 conduire"
+      }
+    ],
+    "examples": [
+      {
+        "fr": "La conductrice du bus a attendu que tout le monde s’assoie.",
+        "zh": "公交车司机等到所有人都坐下。",
+        "meaning": "驾驶员"
+      }
+    ],
+    "memory": "une conductrice；同族 conduire",
+    "forms": [
+      "un conducteur",
+      "conductrice"
+    ],
+    "reviewed": "2026-11-23"
+  },
+  "V1552": {
+    "lemma": "actuel",
+    "pos": "形容词",
+    "summary": "目前的、当前的。",
+    "uses": [
+      {
+        "title": "目前的",
+        "pattern": "阴性 actuelle",
+        "explain": "阴性 actuelle；英 actual 多指实际的，法语 actuel 常指当前的"
+      }
+    ],
+    "examples": [
+      {
+        "fr": "Les horaires actuels changeront en septembre.",
+        "zh": "现行时刻表将在九月调整。",
+        "meaning": "目前的"
+      }
+    ],
+    "memory": "阴性 actuelle；英 actual 多指实际的，法语 actuel 常指当前的",
+    "forms": [
+      "actuel",
+      "actuels"
+    ],
+    "reviewed": "2026-11-23"
+  },
+  "V1553": {
+    "lemma": "électrique",
+    "pos": "形容词",
+    "summary": "电的、电动的。",
+    "uses": [
+      {
+        "title": "电动的",
+        "pattern": "un vélo électrique",
+        "explain": "un vélo électrique；英语 electric"
+      }
+    ],
+    "examples": [
+      {
+        "fr": "Je prends un vélo électrique quand la route monte.",
+        "zh": "路上有上坡时，我骑电动自行车。",
+        "meaning": "电动的"
+      }
+    ],
+    "memory": "un vélo électrique；英语 electric",
+    "forms": [
+      "électrique"
+    ],
+    "reviewed": "2026-11-23"
+  },
+  "V1554": {
+    "lemma": "autonome",
+    "pos": "形容词",
+    "summary": "自主的、独立运行的；自主的、独立运行的。",
+    "uses": [
+      {
+        "title": "自动运行的",
+        "pattern": "un véhicule autonome",
+        "explain": "un véhicule autonome；être autonome"
+      }
+    ],
+    "examples": [
+      {
+        "fr": "Un véhicule autonome peut rouler sans conducteur dans certaines conditions.",
+        "zh": "在某些条件下，自动驾驶车辆可以不靠司机行驶。",
+        "meaning": "自动运行的"
+      }
+    ],
+    "memory": "un véhicule autonome；être autonome",
+    "forms": [
+      "autonome"
+    ],
+    "reviewed": "2026-11-23"
+  },
+  "V1555": {
+    "lemma": "électronique",
+    "pos": "形容词",
+    "summary": "电子的。",
+    "uses": [
+      {
+        "title": "电子的",
+        "pattern": "un billet électronique",
+        "explain": "un billet électronique；英语 electronic"
+      }
+    ],
+    "examples": [
+      {
+        "fr": "Montrez votre billet électronique sur votre téléphone.",
+        "zh": "请出示手机上的电子票。",
+        "meaning": "电子的"
+      }
+    ],
+    "memory": "un billet électronique；英语 electronic",
+    "forms": [
+      "électronique"
+    ],
+    "reviewed": "2026-11-23"
+  },
+  "V1556": {
+    "lemma": "siècle",
+    "pos": "名词·阳性",
+    "summary": "世纪、一百年。",
+    "uses": [
+      {
+        "title": "世纪",
+        "pattern": "XXIe siècle",
+        "explain": "XXIe siècle；depuis un siècle"
+      }
+    ],
+    "examples": [
+      {
+        "fr": "Cette école a ouvert il y a plus d’un siècle.",
+        "zh": "这所学校一百多年前就开办了。",
+        "meaning": "世纪"
+      }
+    ],
+    "memory": "XXIe siècle；depuis un siècle",
+    "forms": [
+      "un siècle",
+      "siècle"
+    ],
+    "reviewed": "2026-11-23"
+  },
+  "V1557": {
+    "lemma": "développé",
+    "pos": "形容词",
+    "summary": "发达的；发展充分的。",
+    "uses": [
+      {
+        "title": "发达的",
+        "pattern": "阴性 développée",
+        "explain": "阴性 développée；un pays développé"
+      }
+    ],
+    "examples": [
+      {
+        "fr": "Les deux pays ont des réseaux ferroviaires très développés.",
+        "zh": "这两个国家的铁路网都很发达。",
+        "meaning": "发达的"
+      }
+    ],
+    "memory": "阴性 développée；un pays développé",
+    "forms": [
+      "développé",
+      "développés"
+    ],
+    "reviewed": "2026-11-23"
+  },
+  "V1558": {
+    "lemma": "paiement",
+    "pos": "名词·阳性",
+    "summary": "支付、付款。",
+    "uses": [
+      {
+        "title": "付款",
+        "pattern": "le paiement en ligne",
+        "explain": "le paiement en ligne；同族 payer"
+      }
+    ],
+    "examples": [
+      {
+        "fr": "Le paiement se fait à la sortie du parking.",
+        "zh": "停车费在驶出停车场时支付。",
+        "meaning": "付款"
+      }
+    ],
+    "memory": "le paiement en ligne；同族 payer",
+    "forms": [
+      "un paiement",
+      "paiement"
+    ],
+    "reviewed": "2026-11-23"
+  },
+  "V1559": {
+    "lemma": "espèce",
+    "pos": "名词·阴性",
+    "summary": "种、种类。",
+    "uses": [
+      {
+        "title": "种类",
+        "pattern": "une espèce d’oiseau",
+        "explain": "une espèce d’oiseau；espèces 也见于 en espèces"
+      }
+    ],
+    "examples": [
+      {
+        "fr": "Cette espèce d’oiseau ne vit que sur l’île.",
+        "zh": "这种鸟只生活在岛上。",
+        "meaning": "种类"
+      }
+    ],
+    "memory": "une espèce d’oiseau；espèces 也见于 en espèces",
+    "forms": [
+      "une espèce",
+      "espèce"
+    ],
+    "reviewed": "2026-11-23"
+  },
+  "V1560": {
+    "lemma": "en espèces",
+    "pos": "固定表达",
+    "summary": "用现金。",
+    "uses": [
+      {
+        "title": "用现金",
+        "pattern": "payer en espèces",
+        "explain": "payer en espèces；与 payer par carte 相对"
+      }
+    ],
+    "examples": [
+      {
+        "fr": "Le marché n’accepte que les paiements en espèces.",
+        "zh": "这个市场只收现金。",
+        "meaning": "用现金"
+      }
+    ],
+    "memory": "payer en espèces；与 payer par carte 相对",
+    "forms": [
+      "en espèces"
+    ],
+    "reviewed": "2026-11-23"
+  },
+  "V1561": {
+    "lemma": "crédit",
+    "pos": "名词·阳性",
+    "summary": "信贷、贷款。",
+    "uses": [
+      {
+        "title": "贷款",
+        "pattern": "demander un crédit",
+        "explain": "demander un crédit；acheter à crédit"
+      }
+    ],
+    "examples": [
+      {
+        "fr": "Ils ont demandé un crédit à la banque pour acheter leur appartement.",
+        "zh": "他们向银行申请贷款买公寓。",
+        "meaning": "贷款"
+      }
+    ],
+    "memory": "demander un crédit；acheter à crédit",
+    "forms": [
+      "un crédit",
+      "crédit"
+    ],
+    "reviewed": "2026-11-23"
+  },
+  "V1562": {
+    "lemma": "carte de crédit",
+    "pos": "名词短语",
+    "summary": "信用卡。",
+    "uses": [
+      {
+        "title": "信用卡",
+        "pattern": "par carte de crédit",
+        "explain": "par carte de crédit；与 carte de débit 区别"
+      }
+    ],
+    "examples": [
+      {
+        "fr": "Elle a payé l’hôtel avec sa carte de crédit.",
+        "zh": "她用信用卡付了酒店费用。",
+        "meaning": "信用卡"
+      }
+    ],
+    "memory": "par carte de crédit；与 carte de débit 区别",
+    "forms": [
+      "une carte de crédit"
+    ],
+    "reviewed": "2026-11-23"
+  },
+  "V1563": {
+    "lemma": "n’importe",
+    "pos": "固定搭配",
+    "summary": "随便哪一个；任何。",
+    "uses": [
+      {
+        "title": "随便哪一个",
+        "pattern": "n’importe quel + 名词",
+        "explain": "n’importe quel + 名词；n’importe qui / où / quand"
+      }
+    ],
+    "examples": [
+      {
+        "fr": "Tu peux choisir n’importe quelle place dans la salle.",
+        "zh": "你可以在大厅里随便挑一个位子。",
+        "meaning": "随便哪一个"
+      }
+    ],
+    "memory": "n’importe quel + 名词；n’importe qui / où / quand",
+    "forms": [
+      "n’importe"
+    ],
+    "reviewed": "2026-11-23"
+  },
+  "V1564": {
+    "lemma": "numérique",
+    "pos": "形容词",
+    "summary": "数字的、数码的。",
+    "uses": [
+      {
+        "title": "数字的",
+        "pattern": "un appareil numérique",
+        "explain": "un appareil numérique；une version numérique"
+      }
+    ],
+    "examples": [
+      {
+        "fr": "La version numérique du manuel pèse moins lourd dans le sac.",
+        "zh": "这本教材的电子版能给书包减负。",
+        "meaning": "数字的"
+      }
+    ],
+    "memory": "un appareil numérique；une version numérique",
+    "forms": [
+      "numérique"
+    ],
+    "reviewed": "2026-11-23"
+  },
+  "V1565": {
+    "lemma": "concept",
+    "pos": "名词·阳性",
+    "summary": "概念。",
+    "uses": [
+      {
+        "title": "概念",
+        "pattern": "expliquer un concept",
+        "explain": "expliquer un concept；英语 concept 同形"
+      }
+    ],
+    "examples": [
+      {
+        "fr": "Le professeur explique ce concept avec un exemple simple.",
+        "zh": "老师用一个简单的例子来解释这个概念。",
+        "meaning": "概念"
+      }
+    ],
+    "memory": "expliquer un concept；英语 concept 同形",
+    "forms": [
+      "un concept",
+      "concept"
+    ],
+    "reviewed": "2026-11-23"
+  },
+  "V1566": {
+    "lemma": "humain",
+    "pos": "名词·人称",
+    "summary": "人、人类成员；人、人类成员。",
+    "uses": [
+      {
+        "title": "人类玩家",
+        "pattern": "une humaine",
+        "explain": "une humaine；les humains；un être humain"
+      }
+    ],
+    "examples": [
+      {
+        "fr": "Dans ce jeu, un robot peut jouer contre un humain.",
+        "zh": "在这个游戏中，机器人可以与人类玩家对战。",
+        "meaning": "人类玩家"
+      }
+    ],
+    "memory": "une humaine；les humains；un être humain",
+    "forms": [
+      "un humain",
+      "humain"
+    ],
+    "reviewed": "2026-11-23"
+  },
+  "V1567": {
+    "lemma": "humain",
+    "pos": "形容词",
+    "summary": "人的、人类的。",
+    "uses": [
+      {
+        "title": "人类的",
+        "pattern": "阴性 humaine",
+        "explain": "阴性 humaine；le corps humain"
+      }
+    ],
+    "examples": [
+      {
+        "fr": "Ce cours présente les grandes fonctions du corps humain.",
+        "zh": "这门课介绍人体的主要功能。",
+        "meaning": "人类的"
+      }
+    ],
+    "memory": "阴性 humaine；le corps humain",
+    "forms": [
+      "humain"
+    ],
+    "reviewed": "2026-11-23"
+  },
+  "V1568": {
+    "lemma": "terme",
+    "pos": "名词·阳性",
+    "summary": "词语、术语；期限。",
+    "uses": [
+      {
+        "title": "术语",
+        "pattern": "un terme technique",
+        "explain": "un terme technique；à long terme；en d’autres termes"
+      }
+    ],
+    "examples": [
+      {
+        "fr": "Je ne connais pas ce terme médical.",
+        "zh": "我不认识这个医学术语。",
+        "meaning": "术语"
+      }
+    ],
+    "memory": "un terme technique；à long terme；en d’autres termes",
+    "forms": [
+      "un terme",
+      "terme"
+    ],
+    "reviewed": "2026-11-23"
+  },
+  "V1569": {
+    "lemma": "en d’autres termes",
+    "pos": "固定表达",
+    "summary": "换言之、也就是说；换言之、也就是说。",
+    "uses": [
+      {
+        "title": "换句话说",
+        "pattern": "约等于 autrement dit",
+        "explain": "约等于 autrement dit"
+      }
+    ],
+    "examples": [
+      {
+        "fr": "Le spectacle est complet. En d’autres termes, il n’y a plus aucun billet.",
+        "zh": "演出已经满座。换句话说，一张票都没有了。",
+        "meaning": "换句话说"
+      }
+    ],
+    "memory": "约等于 autrement dit",
+    "forms": [
+      "en d’autres termes"
+    ],
+    "reviewed": "2026-11-23"
+  },
+  "V1570": {
+    "lemma": "tâche",
+    "pos": "名词·阴性",
+    "summary": "任务、活儿。",
+    "uses": [
+      {
+        "title": "任务",
+        "pattern": "accomplir une tâche",
+        "explain": "accomplir une tâche；与 une tache（污渍）区别"
+      }
+    ],
+    "examples": [
+      {
+        "fr": "Nous avons réparti les tâches avant le début du projet.",
+        "zh": "项目开始前，我们分配了各项任务。",
+        "meaning": "任务"
+      }
+    ],
+    "memory": "accomplir une tâche；与 une tache（污渍）区别",
+    "forms": [
+      "une tâche",
+      "tâches"
+    ],
+    "reviewed": "2026-11-23"
+  },
+  "V1571": {
+    "lemma": "raisonner",
+    "pos": "动词",
+    "summary": "推理、按逻辑思考。",
+    "uses": [
+      {
+        "title": "推理",
+        "pattern": "raisonner à partir de faits",
+        "explain": "raisonner à partir de faits；与 résonner 区别"
+      }
+    ],
+    "examples": [
+      {
+        "fr": "Pour résoudre le problème, essaie de raisonner à partir de ce que tu sais déjà.",
+        "zh": "要解决这道题，试着从已知条件推理。",
+        "meaning": "推理"
+      }
+    ],
+    "memory": "raisonner à partir de faits；与 résonner 区别",
+    "forms": [
+      "raisonner"
+    ],
+    "reviewed": "2026-11-23"
+  },
+  "V1572": {
+    "lemma": "langage",
+    "pos": "名词·阳性",
+    "summary": "语言、表达系统。",
+    "uses": [
+      {
+        "title": "语言",
+        "pattern": "un langage informatique / des signes",
+        "explain": "un langage informatique / des signes；与 langue 的分工视语境而定"
+      }
+    ],
+    "examples": [
+      {
+        "fr": "Python est le premier langage de programmation que j’ai appris.",
+        "zh": "Python 是我学的第一门编程语言。",
+        "meaning": "语言"
+      }
+    ],
+    "memory": "un langage informatique / des signes；与 langue 的分工视语境而定",
+    "forms": [
+      "un langage",
+      "langage"
+    ],
+    "reviewed": "2026-11-23"
+  },
+  "V1573": {
+    "lemma": "accomplir",
+    "pos": "动词",
+    "summary": "完成；履行。",
+    "uses": [
+      {
+        "title": "完成",
+        "pattern": "accomplir une tâche / une mission",
+        "explain": "accomplir une tâche / une mission；英语 accomplish"
+      }
+    ],
+    "examples": [
+      {
+        "fr": "L’équipe a accompli sa mission malgré le mauvais temps.",
+        "zh": "尽管天气不好，团队还是完成了任务。",
+        "meaning": "完成"
+      }
+    ],
+    "memory": "accomplir une tâche / une mission；英语 accomplish",
+    "forms": [
+      "accomplir",
+      "accompli"
+    ],
+    "reviewed": "2026-11-23"
+  },
+  "V1574": {
+    "lemma": "résoudre",
+    "pos": "动词",
+    "summary": "解决；解出。",
+    "uses": [
+      {
+        "title": "解出",
+        "pattern": "je résous, nous résolvons",
+        "explain": "je résous, nous résolvons；过去分词 résolu"
+      }
+    ],
+    "examples": [
+      {
+        "fr": "Elle a résolu le problème sans ouvrir le manuel.",
+        "zh": "她没有翻教材就解出了这道题。",
+        "meaning": "解出"
+      }
+    ],
+    "memory": "je résous, nous résolvons；过去分词 résolu",
+    "forms": [
+      "résoudre",
+      "résolu"
+    ],
+    "reviewed": "2026-11-23"
+  },
+  "V1575": {
+    "lemma": "normalement",
+    "pos": "副词",
+    "summary": "通常；在正常情况下。",
+    "uses": [
+      {
+        "title": "正常情况下",
+        "pattern": "由 normale + -ment 构成",
+        "explain": "由 normale + -ment 构成"
+      }
+    ],
+    "examples": [
+      {
+        "fr": "Normalement, le bus passe toutes les dix minutes.",
+        "zh": "正常情况下，公交每十分钟一班。",
+        "meaning": "正常情况下"
+      }
+    ],
+    "memory": "由 normale + -ment 构成",
+    "forms": [
+      "normalement"
+    ],
+    "reviewed": "2026-11-23"
+  },
+  "V1576": {
+    "lemma": "réserver",
+    "pos": "动词",
+    "summary": "保留、留给；预订；预订；保留、留给；预订。",
+    "uses": [
+      {
+        "title": "留了",
+        "pattern": "réserver quelque chose à quelqu’un",
+        "explain": "réserver quelque chose à quelqu’un；réserver une chambre"
+      },
+      {
+        "title": "预订",
+        "pattern": "réserver une chambre / une table",
+        "explain": "réserver une chambre / une table"
+      }
+    ],
+    "examples": [
+      {
+        "fr": "Nous avons réservé une place près de la fenêtre pour Léa.",
+        "zh": "我们给莱娅留了一个靠窗的座位。",
+        "meaning": "留了"
+      },
+      {
+        "fr": "Je voudrais réserver une chambre pour samedi soir.",
+        "zh": "我想预订周六晚上的一间房。",
+        "meaning": "预订"
+      }
+    ],
+    "memory": "réserver quelque chose à quelqu’un；réserver une chambre",
+    "forms": [
+      "réserver",
+      "réservé"
+    ],
+    "reviewed": "2026-11-23"
+  },
+  "V1577": {
+    "lemma": "sentiment",
+    "pos": "名词·阳性",
+    "summary": "情感、感受。",
+    "uses": [
+      {
+        "title": "情感、感受",
+        "pattern": "avoir le sentiment de / que",
+        "explain": "avoir le sentiment de / que；英语 sentiment"
+      }
+    ],
+    "examples": [
+      {
+        "fr": "Elle a ressenti un sentiment de soulagement en apprenant la nouvelle.",
+        "zh": "得知消息后，她松了一口气。",
+        "meaning": "情感、感受"
+      }
+    ],
+    "memory": "avoir le sentiment de / que；英语 sentiment",
+    "forms": [
+      "un sentiment",
+      "sentiment"
+    ],
+    "reviewed": "2026-11-23"
+  },
+  "V1578": {
+    "lemma": "peur",
+    "pos": "名词·阴性",
+    "summary": "害怕、恐惧。",
+    "uses": [
+      {
+        "title": "害怕",
+        "pattern": "avoir peur de + 名词或不定式",
+        "explain": "avoir peur de + 名词或不定式；avoir peur que + 虚拟式"
+      }
+    ],
+    "examples": [
+      {
+        "fr": "L’enfant a peur du bruit pendant les orages.",
+        "zh": "这个孩子害怕打雷时的响声。",
+        "meaning": "害怕"
+      }
+    ],
+    "memory": "avoir peur de + 名词或不定式；avoir peur que + 虚拟式",
+    "forms": [
+      "la peur",
+      "peur"
+    ],
+    "reviewed": "2026-11-23"
+  },
+  "V1579": {
+    "lemma": "valeur",
+    "pos": "名词·阴性",
+    "summary": "价值；价值观。",
+    "uses": [
+      {
+        "title": "价值观",
+        "pattern": "la valeur d’un objet",
+        "explain": "la valeur d’un objet；les valeurs morales"
+      }
+    ],
+    "examples": [
+      {
+        "fr": "Le respect des autres fait partie de nos valeurs.",
+        "zh": "尊重他人是我们的价值观之一。",
+        "meaning": "价值观"
+      }
+    ],
+    "memory": "la valeur d’un objet；les valeurs morales",
+    "forms": [
+      "une valeur",
+      "valeurs"
+    ],
+    "reviewed": "2026-11-23"
+  },
+  "V1580": {
+    "lemma": "moral",
+    "pos": "形容词",
+    "summary": "道德的、伦理的。",
+    "uses": [
+      {
+        "title": "道德的",
+        "pattern": "阴性 morale",
+        "explain": "阴性 morale；阳性复数 moraux；另有 le moral（精神状态）"
+      }
+    ],
+    "examples": [
+      {
+        "fr": "Ce choix soulève une question morale.",
+        "zh": "这个选择引出了一个道德问题。",
+        "meaning": "道德的"
+      }
+    ],
+    "memory": "阴性 morale；阳性复数 moraux；另有 le moral（精神状态）",
+    "forms": [
+      "moral",
+      "morale"
+    ],
+    "reviewed": "2026-11-23"
+  },
+  "V1581": {
+    "lemma": "entreprise",
+    "pos": "名词·阴性",
+    "summary": "企业。",
+    "uses": [
+      {
+        "title": "企业",
+        "pattern": "créer une entreprise",
+        "explain": "créer une entreprise；une petite entreprise"
+      }
+    ],
+    "examples": [
+      {
+        "fr": "Cette entreprise fabrique des vélos près de Lyon.",
+        "zh": "这家公司在里昂附近生产自行车。",
+        "meaning": "企业"
+      }
+    ],
+    "memory": "créer une entreprise；une petite entreprise",
+    "forms": [
+      "une entreprise",
+      "entreprise"
+    ],
+    "reviewed": "2026-11-23"
+  },
+  "V1582": {
+    "lemma": "concurrence",
+    "pos": "名词·阴性",
+    "summary": "竞争。",
+    "uses": [
+      {
+        "title": "竞争",
+        "pattern": "faire concurrence à",
+        "explain": "faire concurrence à；la concurrence entre entreprises"
+      }
+    ],
+    "examples": [
+      {
+        "fr": "La concurrence entre les deux librairies a fait baisser les prix.",
+        "zh": "两家书店的竞争让价格降了下来。",
+        "meaning": "竞争"
+      }
+    ],
+    "memory": "faire concurrence à；la concurrence entre entreprises",
+    "forms": [
+      "la concurrence",
+      "concurrence"
+    ],
+    "reviewed": "2026-11-23"
+  },
+  "V1583": {
+    "lemma": "Asie",
+    "pos": "名词·阴性·专名",
+    "summary": "亚洲。",
+    "uses": [
+      {
+        "title": "亚洲",
+        "pattern": "en Asie",
+        "explain": "en Asie；d’Asie"
+      }
+    ],
+    "examples": [
+      {
+        "fr": "Ce chercheur a travaillé plusieurs années en Asie.",
+        "zh": "这位研究员在亚洲工作了好几年。",
+        "meaning": "亚洲"
+      }
+    ],
+    "memory": "en Asie；d’Asie",
+    "forms": [
+      "l’Asie",
+      "asie"
+    ],
+    "reviewed": "2026-11-23"
+  },
+  "V1584": {
+    "lemma": "asiatique",
+    "pos": "形容词",
+    "summary": "亚洲的。",
+    "uses": [
+      {
+        "title": "亚洲的",
+        "pattern": "阴阳同形",
+        "explain": "阴阳同形；人称名词 un Asiatique 大写"
+      }
+    ],
+    "examples": [
+      {
+        "fr": "Le festival présente des films asiatiques de plusieurs pays.",
+        "zh": "这个电影节展映好几个亚洲国家的电影。",
+        "meaning": "亚洲的"
+      }
+    ],
+    "memory": "阴阳同形；人称名词 un Asiatique 大写",
+    "forms": [
+      "asiatique",
+      "asiatiques"
+    ],
+    "reviewed": "2026-11-23"
+  },
+  "V1585": {
+    "lemma": "Asiatique",
+    "pos": "名词·人称",
+    "summary": "亚洲人。",
+    "uses": [
+      {
+        "title": "亚洲人",
+        "pattern": "une Asiatique",
+        "explain": "une Asiatique；形容词 asiatique 小写"
+      }
+    ],
+    "examples": [
+      {
+        "fr": "Un Asiatique et une Européenne dirigent ensemble l’association.",
+        "zh": "一位亚洲人和一位欧洲人共同负责这个协会。",
+        "meaning": "亚洲人"
+      }
+    ],
+    "memory": "une Asiatique；形容词 asiatique 小写",
+    "forms": [
+      "un Asiatique",
+      "asiatique"
+    ],
+    "reviewed": "2026-11-23"
+  },
+  "V1586": {
+    "lemma": "cause",
+    "pos": "名词·阴性",
+    "summary": "原因；事业。",
+    "uses": [
+      {
+        "title": "原因",
+        "pattern": "chercher la cause de",
+        "explain": "chercher la cause de；à cause de；défendre une cause"
+      }
+    ],
+    "examples": [
+      {
+        "fr": "On cherche encore la cause de la panne.",
+        "zh": "大家还在寻找故障的原因。",
+        "meaning": "原因"
+      }
+    ],
+    "memory": "chercher la cause de；à cause de；défendre une cause",
+    "forms": [
+      "une cause",
+      "cause"
+    ],
+    "reviewed": "2026-11-23"
+  },
+  "V1587": {
+    "lemma": "refuser",
+    "pos": "动词",
+    "summary": "拒绝。",
+    "uses": [
+      {
+        "title": "拒绝",
+        "pattern": "refuser une offre",
+        "explain": "refuser une offre；refuser de + 不定式"
+      }
+    ],
+    "examples": [
+      {
+        "fr": "Il a refusé de signer le document sans le lire.",
+        "zh": "他拒绝不看文件就签字。",
+        "meaning": "拒绝"
+      }
+    ],
+    "memory": "refuser une offre；refuser de + 不定式",
+    "forms": [
+      "refuser",
+      "refusé"
+    ],
+    "reviewed": "2026-11-23"
+  },
+  "V1588": {
+    "lemma": "moderniser",
+    "pos": "动词",
+    "summary": "使现代化、更新。",
+    "uses": [
+      {
+        "title": "使现代化",
+        "pattern": "moderniser une usine / un équipement",
+        "explain": "moderniser une usine / un équipement；英语 modernize"
+      }
+    ],
+    "examples": [
+      {
+        "fr": "La ville va moderniser ses équipements de transport.",
+        "zh": "市政府将更新交通设施。",
+        "meaning": "使现代化"
+      }
+    ],
+    "memory": "moderniser une usine / un équipement；英语 modernize",
+    "forms": [
+      "moderniser"
+    ],
+    "reviewed": "2026-11-23"
+  },
+  "V1589": {
+    "lemma": "licencier",
+    "pos": "动词",
+    "summary": "解雇、辞退。",
+    "uses": [
+      {
+        "title": "解雇",
+        "pattern": "licencier un salarié",
+        "explain": "licencier un salarié；同族 licenciement"
+      }
+    ],
+    "examples": [
+      {
+        "fr": "L’entreprise a dû licencier dix employés après la baisse des ventes.",
+        "zh": "销售下滑后，公司不得不裁掉十名员工。",
+        "meaning": "解雇"
+      }
+    ],
+    "memory": "licencier un salarié；同族 licenciement",
+    "forms": [
+      "licencier"
+    ],
+    "reviewed": "2026-11-23"
+  },
+  "V1590": {
+    "lemma": "sauver",
+    "pos": "动词",
+    "summary": "救、挽救。",
+    "uses": [
+      {
+        "title": "挽救",
+        "pattern": "sauver quelqu’un / un projet",
+        "explain": "sauver quelqu’un / un projet；英语 save 可帮助记忆"
+      }
+    ],
+    "examples": [
+      {
+        "fr": "Ils cherchent une solution pour sauver l’atelier de la fermeture.",
+        "zh": "他们想找个办法挽救这家面临关闭的工坊。",
+        "meaning": "挽救"
+      }
+    ],
+    "memory": "sauver quelqu’un / un projet；英语 save 可帮助记忆",
+    "forms": [
+      "sauver"
+    ],
+    "reviewed": "2026-11-23"
+  },
+  "V1591": {
+    "lemma": "grâce à",
+    "pos": "介词短语",
+    "summary": "多亏；得益于。",
+    "uses": [
+      {
+        "title": "多亏",
+        "pattern": "grâce à + 名词或代词",
+        "explain": "grâce à + 名词或代词；grâce au / aux"
+      }
+    ],
+    "examples": [
+      {
+        "fr": "Grâce à ton aide, nous avons fini à temps.",
+        "zh": "多亏你帮忙，我们按时完成了。",
+        "meaning": "多亏"
+      }
+    ],
+    "memory": "grâce à + 名词或代词；grâce au / aux",
+    "forms": [
+      "grâce à"
+    ],
+    "reviewed": "2026-11-23"
+  },
+  "V1592": {
+    "lemma": "changer",
+    "pos": "动词",
+    "summary": "改变；换掉、更换；改变；换掉、更换。",
+    "uses": [
+      {
+        "title": "换一部",
+        "pattern": "changer quelque chose",
+        "explain": "changer quelque chose；changer de + 无冠词名词"
+      }
+    ],
+    "examples": [
+      {
+        "fr": "Je vais changer de téléphone, le mien ne s’allume plus.",
+        "zh": "我打算换部手机，我这部已经开不了机。",
+        "meaning": "换一部"
+      }
+    ],
+    "memory": "changer quelque chose；changer de + 无冠词名词",
+    "forms": [
+      "changer"
+    ],
+    "reviewed": "2026-11-23"
+  },
+  "V1593": {
+    "lemma": "énerver",
+    "pos": "动词",
+    "summary": "使心烦、恼火；使心烦、恼火。",
+    "uses": [
+      {
+        "title": "让我心烦",
+        "pattern": "ça m’énerve",
+        "explain": "ça m’énerve；s’énerver 表示发火"
+      }
+    ],
+    "examples": [
+      {
+        "fr": "Ce bruit répétitif finit par m’énerver.",
+        "zh": "这反复不断的声音最终把我惹烦了。",
+        "meaning": "让我心烦"
+      }
+    ],
+    "memory": "ça m’énerve；s’énerver 表示发火",
+    "forms": [
+      "énerver"
+    ],
+    "reviewed": "2026-11-23"
+  },
+  "V1594": {
+    "lemma": "ennuyeux",
+    "pos": "形容词",
+    "summary": "令人烦恼的；无聊的。",
+    "uses": [
+      {
+        "title": "令人烦恼的",
+        "pattern": "阴性 ennuyeuse",
+        "explain": "阴性 ennuyeuse；un problème ennuyeux / un film ennuyeux"
+      }
+    ],
+    "examples": [
+      {
+        "fr": "Cette panne est ennuyeuse : elle nous empêche de travailler.",
+        "zh": "这故障挺麻烦，我们没法工作了。",
+        "meaning": "令人烦恼的"
+      }
+    ],
+    "memory": "阴性 ennuyeuse；un problème ennuyeux / un film ennuyeux",
+    "forms": [
+      "ennuyeux",
+      "ennuyeuse"
+    ],
+    "reviewed": "2026-11-23"
+  },
+  "V1595": {
+    "lemma": "puissant",
+    "pos": "形容词",
+    "summary": "强大的；功率大的；强大的；功率大的。",
+    "uses": [
+      {
+        "title": "性能强的",
+        "pattern": "阴性 puissante",
+        "explain": "阴性 puissante；un ordinateur puissant"
+      }
+    ],
+    "examples": [
+      {
+        "fr": "Il faut un ordinateur plus puissant pour traiter ces images.",
+        "zh": "得用一台性能更强的电脑来处理这些图像。",
+        "meaning": "性能强的"
+      }
+    ],
+    "memory": "阴性 puissante；un ordinateur puissant",
+    "forms": [
+      "puissant"
+    ],
+    "reviewed": "2026-11-23"
+  },
+  "V1596": {
+    "lemma": "évoluer",
+    "pos": "动词",
+    "summary": "变化、演变。",
+    "uses": [
+      {
+        "title": "演变",
+        "pattern": "évoluer rapidement",
+        "explain": "évoluer rapidement；英语 evolve"
+      }
+    ],
+    "examples": [
+      {
+        "fr": "Les habitudes de lecture évoluent avec le numérique.",
+        "zh": "阅读习惯随着数字技术而变化。",
+        "meaning": "演变"
+      }
+    ],
+    "memory": "évoluer rapidement；英语 evolve",
+    "forms": [
+      "évoluer",
+      "évoluent"
+    ],
+    "reviewed": "2026-11-23"
+  },
+  "V1597": {
+    "lemma": "logiciel",
+    "pos": "名词·阳性",
+    "summary": "软件。",
+    "uses": [
+      {
+        "title": "软件",
+        "pattern": "installer un logiciel",
+        "explain": "installer un logiciel；复数 logiciels"
+      }
+    ],
+    "examples": [
+      {
+        "fr": "Ce logiciel permet de retoucher des photos.",
+        "zh": "这款软件可以修图。",
+        "meaning": "软件"
+      }
+    ],
+    "memory": "installer un logiciel；复数 logiciels",
+    "forms": [
+      "un logiciel",
+      "logiciel"
+    ],
+    "reviewed": "2026-11-23"
+  },
+  "V1598": {
+    "lemma": "mémoire",
+    "pos": "名词·阴性",
+    "summary": "内存；记忆。",
+    "uses": [
+      {
+        "title": "内存",
+        "pattern": "la mémoire vive / RAM",
+        "explain": "la mémoire vive / RAM；un mémoire 阳性可指研究论文"
+      }
+    ],
+    "examples": [
+      {
+        "fr": "Cet ordinateur manque de mémoire pour ouvrir tous mes fichiers à la fois.",
+        "zh": "这台电脑内存不足，无法同时打开我的所有文件。",
+        "meaning": "内存"
+      }
+    ],
+    "memory": "la mémoire vive / RAM；un mémoire 阳性可指研究论文",
+    "forms": [
+      "la mémoire",
+      "mémoire"
+    ],
+    "reviewed": "2026-11-23"
+  },
+  "V1599": {
+    "lemma": "opéra",
+    "pos": "名词·阳性",
+    "summary": "歌剧；歌剧院。",
+    "uses": [
+      {
+        "title": "歌剧",
+        "pattern": "aller à l’opéra 可指去看歌剧",
+        "explain": "aller à l’opéra 可指去看歌剧；英语 opera"
+      }
+    ],
+    "examples": [
+      {
+        "fr": "L’orchestre répète un opéra de Mozart.",
+        "zh": "乐团在排练莫扎特的一部歌剧。",
+        "meaning": "歌剧"
+      }
+    ],
+    "memory": "aller à l’opéra 可指去看歌剧；英语 opera",
+    "forms": [
+      "un opéra",
+      "opéra"
+    ],
+    "reviewed": "2026-11-23"
+  },
+  "V1600": {
+    "lemma": "théâtre",
+    "pos": "名词·阳性",
+    "summary": "剧院、戏剧。",
+    "uses": [
+      {
+        "title": "剧院",
+        "pattern": "aller au théâtre",
+        "explain": "aller au théâtre；une pièce de théâtre"
+      }
+    ],
+    "examples": [
+      {
+        "fr": "Le nouveau théâtre ouvre près de la mairie.",
+        "zh": "新剧院开在市政厅附近。",
+        "meaning": "剧院"
+      }
+    ],
+    "memory": "aller au théâtre；une pièce de théâtre",
+    "forms": [
+      "un théâtre",
+      "théâtre"
+    ],
+    "reviewed": "2026-11-23"
+  },
+  "V1601": {
+    "lemma": "innover",
+    "pos": "动词",
+    "summary": "创新。",
+    "uses": [
+      {
+        "title": "创新",
+        "pattern": "innover dans un domaine",
+        "explain": "innover dans un domaine；同族 innovation"
+      }
+    ],
+    "examples": [
+      {
+        "fr": "Pour rester compétitive, l’entreprise doit innover.",
+        "zh": "为了保持竞争力，这家企业必须创新。",
+        "meaning": "创新"
+      }
+    ],
+    "memory": "innover dans un domaine；同族 innovation",
+    "forms": [
+      "innover"
+    ],
+    "reviewed": "2026-11-23"
+  },
+  "V1602": {
+    "lemma": "sans arrêt",
+    "pos": "固定表达",
+    "summary": "不停地、一直。",
+    "uses": [
+      {
+        "title": "不停地",
+        "pattern": "pleuvoir sans arrêt",
+        "explain": "pleuvoir sans arrêt；un arrêt 是一次停下或站点"
+      }
+    ],
+    "examples": [
+      {
+        "fr": "Le téléphone sonne sans arrêt depuis ce matin.",
+        "zh": "这部电话从早上起响个不停。",
+        "meaning": "不停地"
+      }
+    ],
+    "memory": "pleuvoir sans arrêt；un arrêt 是一次停下或站点",
+    "forms": [
+      "sans arrêt"
+    ],
+    "reviewed": "2026-11-23"
+  },
+  "V1603": {
+    "lemma": "se développer",
+    "pos": "动词·代词式",
+    "summary": "发展；增长。",
+    "uses": [
+      {
+        "title": "发展",
+        "pattern": "se développe / se sont développés",
+        "explain": "se développe / se sont développés；英语 develop"
+      }
+    ],
+    "examples": [
+      {
+        "fr": "Le quartier se développe rapidement depuis l’ouverture de la gare.",
+        "zh": "车站开通后，这个街区发展很快。",
+        "meaning": "发展"
+      }
+    ],
+    "memory": "se développe / se sont développés；英语 develop",
+    "forms": [
+      "se développer"
+    ],
+    "reviewed": "2026-11-23"
+  },
+  "V1604": {
+    "lemma": "mettre en service",
+    "pos": "固定表达",
+    "summary": "投入使用、启用。",
+    "uses": [
+      {
+        "title": "启用",
+        "pattern": "mettre une ligne en service",
+        "explain": "mettre une ligne en service；être mis en service"
+      }
+    ],
+    "examples": [
+      {
+        "fr": "La ville mettra en service deux nouvelles lignes de bus en juin.",
+        "zh": "市里将在六月启用两条新的公交线路。",
+        "meaning": "启用"
+      }
+    ],
+    "memory": "mettre une ligne en service；être mis en service",
+    "forms": [
+      "mettre en service"
+    ],
+    "reviewed": "2026-11-23"
+  },
+  "V1605": {
+    "lemma": "intelligence artificielle",
+    "pos": "名词短语",
+    "summary": "人工智能。",
+    "uses": [
+      {
+        "title": "人工智能",
+        "pattern": "缩写 IA",
+        "explain": "缩写 IA；英语 artificial intelligence（AI）"
+      }
+    ],
+    "examples": [
+      {
+        "fr": "Cet outil utilise l’intelligence artificielle pour reconnaître les images.",
+        "zh": "这个工具用人工智能识别图像。",
+        "meaning": "人工智能"
+      }
+    ],
+    "memory": "缩写 IA；英语 artificial intelligence（AI）",
+    "forms": [
+      "une intelligence artificielle"
+    ],
+    "reviewed": "2026-11-23"
   }
 }

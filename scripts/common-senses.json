@@ -1,0 +1,333 @@
+{
+  "avis": {
+    "connection": "看说话人用 avis 做什么。donner son avis 是说出自己的判断，demander un avis médical 是请专业人士给意见，afficher un avis 是把要让大家知道的消息贴出来。",
+    "senses": [
+      {
+        "meaning": "意见、看法",
+        "pattern": "à mon avis / donner son avis",
+        "fr": "À mon avis, ce bus est plus rapide.",
+        "zh": "我觉得坐这趟公交更快。"
+      },
+      {
+        "meaning": "专业意见、建议",
+        "pattern": "demander un avis médical",
+        "fr": "Elle préfère demander un avis médical.",
+        "zh": "她想先听听医生的意见。"
+      },
+      {
+        "meaning": "通知、公告",
+        "pattern": "afficher un avis",
+        "fr": "La gardienne affiche un avis dans le hall.",
+        "zh": "管理员在门厅贴了一张通知。"
+      }
+    ],
+    "family": [
+      {
+        "word": "préavis",
+        "zh": "提前通知、预告期",
+        "relation": "派生词",
+        "note": "pré- 表示「在……之前」。un mois de préavis 指提前一个月通知。"
+      },
+      {
+        "word": "aviser",
+        "zh": "告知",
+        "relation": "同族词",
+        "note": "aviser quelqu’un de quelque chose 表示把某件事通知某人。"
+      },
+      {
+        "word": "changer d’avis",
+        "zh": "改变主意",
+        "relation": "固定搭配",
+        "note": "这里的 avis 取「看法」义。"
+      },
+      {
+        "word": "avis de passage",
+        "zh": "到访通知单",
+        "relation": "固定搭配",
+        "note": "快递员上门未能交付时，可以留下一张 avis de passage。"
+      }
+    ]
+  },
+  "légende": {
+    "connection": "中世纪拉丁语 legenda 原意是「应当读的东西」，曾指供人诵读的圣徒故事。法语也用 légende 指刻在钱币上的文字，后来有了地图上解释符号的文字这一用法。看照片时读图注，看地图时读图例，这两个用法尤其接近。",
+    "senses": [
+      {
+        "meaning": "传说",
+        "pattern": "une légende locale",
+        "fr": "Selon la légende, un dragon vivait dans ce lac.",
+        "zh": "传说这片湖里曾住着一条龙。"
+      },
+      {
+        "meaning": "图注、图片说明",
+        "pattern": "la légende d’une photo",
+        "fr": "La légende indique le nom de la photographe.",
+        "zh": "图注写着摄影师的名字。"
+      },
+      {
+        "meaning": "图例",
+        "pattern": "la légende d’une carte",
+        "fr": "D’après la légende, les points rouges représentent les gares.",
+        "zh": "按图例，红点代表火车站。"
+      },
+      {
+        "meaning": "传奇人物",
+        "pattern": "une légende du cinéma",
+        "fr": "Cette actrice est une légende du cinéma.",
+        "zh": "这位演员是影坛传奇。"
+      }
+    ],
+    "source": "https://www.cnrtl.fr/definition/l%C3%A9gende"
+  },
+  "lentille": {
+    "connection": "把一颗小扁豆的侧面和凸透镜的剖面联想在一起，两者都是中间厚、边缘薄。lentille de contact 指直接戴在眼睛上的镜片。",
+    "senses": [
+      {
+        "meaning": "小扁豆",
+        "pattern": "une soupe de lentilles",
+        "fr": "Je prépare une soupe de lentilles.",
+        "zh": "我在煮小扁豆汤。"
+      },
+      {
+        "meaning": "透镜",
+        "pattern": "une lentille optique",
+        "fr": "Cette lentille grossit les lettres.",
+        "zh": "这个透镜能放大字母。"
+      },
+      {
+        "meaning": "隐形眼镜",
+        "pattern": "des lentilles de contact",
+        "fr": "Je porte des lentilles de contact pour faire du sport.",
+        "zh": "我运动时戴隐形眼镜。"
+      }
+    ]
+  },
+  "rayon": {
+    "connection": "想象从中心伸出的一条线，就容易把光线、圆的半径和车轮辐条联在一起。在商店里，rayon 指摆某类货品的区域，常用 au rayon 加商品类别。",
+    "senses": [
+      {
+        "meaning": "光线",
+        "pattern": "un rayon de soleil",
+        "fr": "Un rayon de soleil entre par la fenêtre.",
+        "zh": "一缕阳光从窗户照进来。"
+      },
+      {
+        "meaning": "半径",
+        "pattern": "le rayon d’un cercle",
+        "fr": "Ce cercle a un rayon de trois centimètres.",
+        "zh": "这个圆的半径是三厘米。"
+      },
+      {
+        "meaning": "辐条",
+        "pattern": "un rayon de roue",
+        "fr": "Un rayon de ma roue de vélo est cassé.",
+        "zh": "我的自行车轮断了一根辐条。"
+      },
+      {
+        "meaning": "搁板",
+        "pattern": "un rayon de bibliothèque",
+        "fr": "Le dictionnaire est sur le rayon du haut.",
+        "zh": "词典放在最上面的搁板上。"
+      },
+      {
+        "meaning": "商品区、专柜",
+        "pattern": "au rayon des fruits",
+        "fr": "Tu trouveras les citrons au rayon des fruits.",
+        "zh": "你在水果区能找到柠檬。"
+      }
+    ]
+  },
+  "bureau": {
+    "connection": "可以从一个工作场景记住：手放在书桌上，人坐在办公室里，办事时去找负责这项工作的部门。",
+    "senses": [
+      {
+        "meaning": "书桌、办公桌",
+        "pattern": "sur le bureau",
+        "fr": "J’ai posé ta lettre sur mon bureau.",
+        "zh": "我把你的信放在我书桌上了。"
+      },
+      {
+        "meaning": "办公室",
+        "pattern": "dans le bureau",
+        "fr": "Elle travaille dans un bureau au deuxième étage.",
+        "zh": "她在二楼的一间办公室工作。"
+      },
+      {
+        "meaning": "办事部门、服务处",
+        "pattern": "le bureau des inscriptions",
+        "fr": "Le bureau des inscriptions ouvre à neuf heures.",
+        "zh": "报名处九点开门。"
+      }
+    ]
+  },
+  "vol": {
+    "connection": "看搭配能判断这里说的是飞行、航班还是盗窃。以航空公司或目的地为线索时常指航班，porter plainte pour vol 则出现在报案语境。",
+    "senses": [
+      {
+        "meaning": "飞行",
+        "pattern": "le vol des oiseaux",
+        "fr": "Nous observons le vol des hirondelles.",
+        "zh": "我们在观察燕子飞行。"
+      },
+      {
+        "meaning": "航班",
+        "pattern": "un vol direct",
+        "fr": "Notre vol pour Lyon part à midi.",
+        "zh": "我们飞往里昂的航班中午起飞。"
+      },
+      {
+        "meaning": "盗窃",
+        "pattern": "un vol de vélo",
+        "fr": "La police enquête sur un vol de vélo.",
+        "zh": "警方在调查一起自行车盗窃案。"
+      }
+    ]
+  },
+  "pièce": {
+    "connection": "une pièce 可以是从整体中区分出来的一部分。公寓分成几个房间，机器由若干部件组成。une pièce de deux euros 则是一枚两欧元硬币。",
+    "senses": [
+      {
+        "meaning": "房间",
+        "pattern": "un appartement de trois pièces",
+        "fr": "Cette pièce donne sur le jardin.",
+        "zh": "这个房间朝向花园。"
+      },
+      {
+        "meaning": "硬币",
+        "pattern": "une pièce de deux euros",
+        "fr": "As-tu une pièce de deux euros ?",
+        "zh": "你有一枚两欧元硬币吗？"
+      },
+      {
+        "meaning": "零件",
+        "pattern": "une pièce de rechange",
+        "fr": "Il manque une pièce dans le moteur.",
+        "zh": "发动机里少了一个零件。"
+      },
+      {
+        "meaning": "戏剧作品",
+        "pattern": "une pièce de théâtre",
+        "fr": "Nous allons voir une pièce de Molière.",
+        "zh": "我们要去看一部莫里哀的戏。"
+      },
+      {
+        "meaning": "证件、文件",
+        "pattern": "une pièce d’identité",
+        "fr": "Veuillez présenter une pièce d’identité.",
+        "zh": "请出示身份证件。"
+      }
+    ]
+  },
+  "taille": {
+    "connection": "衣服有尺码，人有身高，物体也有大小。这几个用法都涉及尺寸。tour de taille 量的是腰围。taille 还可以对应动词 tailler 的修剪动作。",
+    "senses": [
+      {
+        "meaning": "大小、尺寸",
+        "pattern": "la taille de l’écran",
+        "fr": "La taille de l’écran me convient.",
+        "zh": "屏幕大小很适合我。"
+      },
+      {
+        "meaning": "服装尺码",
+        "pattern": "faire quelle taille",
+        "fr": "Vous faites quelle taille ?",
+        "zh": "您穿什么尺码？"
+      },
+      {
+        "meaning": "身高",
+        "pattern": "être de grande taille",
+        "fr": "Les deux frères ont la même taille.",
+        "zh": "兄弟俩一样高。"
+      },
+      {
+        "meaning": "腰部",
+        "pattern": "le tour de taille",
+        "fr": "La ceinture me serre à la taille.",
+        "zh": "腰带勒着我的腰。"
+      },
+      {
+        "meaning": "修剪",
+        "pattern": "la taille des arbres",
+        "fr": "La taille des pommiers commence demain.",
+        "zh": "苹果树的修剪明天开始。"
+      }
+    ]
+  },
+  "mur": {
+    "connection": "墙可以挡住去路，所以 mur 也可以比喻阻碍沟通或行动的东西。un mur de silence 描写的是问了也无人回应的处境。",
+    "senses": [
+      {
+        "meaning": "墙、墙壁",
+        "pattern": "contre le mur",
+        "fr": "Le vélo est appuyé contre le mur.",
+        "zh": "自行车靠在墙上。"
+      },
+      {
+        "meaning": "屏障、阻碍（比喻）",
+        "pattern": "se heurter à un mur de silence",
+        "fr": "Nos questions se heurtent à un mur de silence.",
+        "zh": "面对我们的提问，大家始终沉默。"
+      }
+    ],
+    "family": [
+      {
+        "word": "murer",
+        "zh": "用砖石封住",
+        "relation": "派生词",
+        "note": "mur → murer。murer une fenêtre 就是把窗户砌死。"
+      },
+      {
+        "word": "murage",
+        "zh": "砌墙封堵",
+        "relation": "派生词",
+        "note": "murer → murage。le murage d’une porte 指用砖石封住门口这一动作或其结果。"
+      },
+      {
+        "word": "muraille",
+        "zh": "厚墙、城墙",
+        "relation": "同族词",
+        "note": "mur 可以是一面普通的墙，muraille 常让人想到高大厚实的墙，如城墙。"
+      },
+      {
+        "word": "nuage-mur",
+        "zh": "墙云",
+        "relation": "复合词",
+        "note": "nuage（云）＋ mur（墙）。气象用语，指雷暴云底部局部降低、形似墙壁的云体。"
+      }
+    ]
+  },
+  "carte": {
+    "connection": "地图记录地点，菜单列出菜品，明信片传递问候。可以把它们想成用途不同的纸片，再用搭配辨义：sur la carte 找位置，demander la carte 在餐厅点菜，jouer aux cartes 是打牌。",
+    "senses": [
+      {
+        "meaning": "地图",
+        "pattern": "une carte de la région",
+        "fr": "Nous suivons le sentier sur la carte.",
+        "zh": "我们对照地图沿着小径走。"
+      },
+      {
+        "meaning": "菜单",
+        "pattern": "demander la carte",
+        "fr": "Le serveur nous apporte la carte des desserts.",
+        "zh": "服务员给我们拿来甜点菜单。"
+      },
+      {
+        "meaning": "卡、证件",
+        "pattern": "une carte bancaire",
+        "fr": "Je règle mes achats par carte.",
+        "zh": "我刷卡付款。"
+      },
+      {
+        "meaning": "扑克牌、游戏用牌",
+        "pattern": "jouer aux cartes",
+        "fr": "Les enfants distribuent les cartes avant de jouer.",
+        "zh": "孩子们在开玩之前发牌。"
+      },
+      {
+        "meaning": "明信片、贺卡",
+        "pattern": "écrire une carte",
+        "fr": "Elle envoie une carte postale de Nice.",
+        "zh": "她从尼斯寄出一张明信片。"
+      }
+    ]
+  }
+}

@@ -1,11 +1,14 @@
 """Mirror reviewed dictionary knowledge to Markdown without changing learning evidence."""
-import json,re,subprocess
+import json,re,subprocess,sys
 from pathlib import Path
+
+sys.path.insert(0,str(Path(__file__).resolve().parent))
+from study_paths import resolve_study_root
 
 root=Path(__file__).resolve().parents[1]
 code="""import fs from 'node:fs';import curated from './scripts/lexicon-source.mjs';import {loadWordUsage} from './scripts/usage-source.mjs';const words=JSON.parse(fs.readFileSync('public/data.json')).words;const reader=JSON.parse(fs.readFileSync('public/reader-data.json'));const entries=loadWordUsage(words,curated);for(const [id,k]of Object.entries(entries)){if(!k.examples?.length)k.examples=reader.lexicon[k.lemma]?.examples||[];}process.stdout.write(JSON.stringify(entries));"""
 entries=json.loads(subprocess.check_output(['node','--input-type=module','-e',code],cwd=root,text=True))
-path=root.parent.parent/'单词库.md'
+path=resolve_study_root(root)/'单词库.md'
 raw=path.read_text()
 def supplement(match):
     block=match.group(0);wid=re.match(r'### .+ · (V\d+)',block)[1];k=entries[wid]

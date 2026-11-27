@@ -1,0 +1,1586 @@
+{
+  "celui": {
+    "name": "celui",
+    "pos": "指示代词·阳性单数",
+    "summary": "那个、那一个（阳性单数）"
+  },
+  "celle": {
+    "name": "celle",
+    "pos": "指示代词·阴性单数",
+    "summary": "那个、那一个（阴性单数）"
+  },
+  "sécher": {
+    "name": "sécher",
+    "pos": "动词",
+    "summary": "使干燥、晾干；自行变干"
+  },
+  "salé": {
+    "name": "salé",
+    "pos": "形容词",
+    "summary": "加了盐的、偏咸的（阴性 salée）"
+  },
+  "sucré": {
+    "name": "sucré",
+    "pos": "形容词",
+    "summary": "加了糖的、甜的（阴性 sucrée）"
+  },
+  "adjectif": {
+    "name": "adjectif",
+    "pos": "名词·阳性",
+    "summary": "形容词这一词类"
+  },
+  "une guérison": {
+    "name": "une guérison",
+    "pos": "名词·阴性",
+    "summary": "康复；治愈",
+    "forms": "une guérison · des guérisons",
+    "senses": [
+      {
+        "meaning": "康复",
+        "pattern": "la guérison de + 人",
+        "when": "说某人康复这件事，也常在祝愿里用。",
+        "fr": "Nous lui souhaitons une prompte guérison.",
+        "zh": "我们祝他早日康复。",
+        "form": "guérison"
+      }
+    ]
+  },
+  "un guérisseur": {
+    "name": "un guérisseur",
+    "pos": "名词",
+    "summary": "民间治疗者",
+    "forms": "un guérisseur · une guérisseuse",
+    "senses": [
+      {
+        "meaning": "民间治疗者",
+        "pattern": "consulter un guérisseur",
+        "when": "通常指用民间或传统方法替人治病的人。",
+        "fr": "Dans ce village, certains habitants consultent encore un guérisseur.",
+        "zh": "这个村子里，仍有一些居民会去找民间治疗者。",
+        "form": "guérisseur"
+      }
+    ]
+  },
+  "guérissable": {
+    "name": "guérissable",
+    "pos": "形容词",
+    "summary": "可治愈的",
+    "forms": "guérissable · guérissables",
+    "senses": [
+      {
+        "meaning": "可治愈的",
+        "pattern": "une maladie guérissable",
+        "when": "描述疾病有机会治好。",
+        "fr": "Cette infection est généralement guérissable.",
+        "zh": "这种感染通常可以治愈。",
+        "form": "guérissable"
+      }
+    ]
+  },
+  "inguérissable": {
+    "name": "inguérissable",
+    "pos": "形容词",
+    "summary": "无法治愈的",
+    "forms": "inguérissable · inguérissables",
+    "senses": [
+      {
+        "meaning": "无法治愈的",
+        "pattern": "une maladie inguérissable",
+        "when": "字面是治疗难以使病彻底消失，也可夸张地形容人的习性。",
+        "fr": "Dans ce roman, le héros souffre d’une maladie inguérissable.",
+        "zh": "这部小说的主人公患有一种无法治愈的病。",
+        "form": "inguérissable"
+      }
+    ]
+  },
+  "un objectif": {
+    "name": "un objectif",
+    "pos": "名词·阳性",
+    "summary": "目标；镜头",
+    "forms": "un objectif · des objectifs",
+    "senses": [
+      {
+        "meaning": "目标",
+        "pattern": "fixer / atteindre un objectif",
+        "when": "把要达到的结果说清楚。",
+        "fr": "Mon objectif est de réussir cet examen.",
+        "zh": "我的目标是通过这场考试。",
+        "form": "objectif"
+      },
+      {
+        "meaning": "镜头",
+        "pattern": "l’objectif d’un appareil photo",
+        "when": "在拍照语境里是相机前面用来成像的部件。",
+        "fr": "Elle nettoie l’objectif de son appareil photo.",
+        "zh": "她在清洁相机镜头。",
+        "form": "objectif"
+      }
+    ]
+  },
+  "ainsi": {
+    "name": "ainsi",
+    "pos": "副词",
+    "summary": "这样；因此、这样一来",
+    "forms": "ainsi · ainsi que",
+    "senses": [
+      {
+        "meaning": "这样、以这种方式",
+        "pattern": "faire ainsi",
+        "when": "说明前面提到的方法。",
+        "fr": "Si tu plies la feuille ainsi, elle entrera dans l’enveloppe.",
+        "zh": "你这样折纸，它就能放进信封里。",
+        "form": "ainsi"
+      },
+      {
+        "meaning": "这样一来",
+        "pattern": "… et ainsi + 动词",
+        "when": "从前面的做法引出结果。",
+        "fr": "Pars un peu plus tôt : ainsi, tu éviteras les embouteillages.",
+        "zh": "早点出发，这样你就能避开堵车。",
+        "form": "ainsi"
+      }
+    ]
+  },
+  "tendre la main": {
+    "name": "tendre la main",
+    "pos": "动词短语",
+    "summary": "伸手；主动帮忙",
+    "forms": "il tend la main · nous tendons la main",
+    "senses": [
+      {
+        "meaning": "伸手",
+        "pattern": "tendre la main pour + 不定式",
+        "when": "手向某人或某物伸出去。",
+        "fr": "L’enfant tend la main pour attraper la feuille.",
+        "zh": "孩子伸手去拿那张纸。",
+        "form": "tend la main"
+      },
+      {
+        "meaning": "主动帮忙",
+        "pattern": "tendre la main à + 人",
+        "when": "从伸手的动作引申为主动帮助别人。",
+        "fr": "Elle a tendu la main à sa voisine quand celle-ci a perdu son travail.",
+        "zh": "邻居失业时，她主动伸出了援手。",
+        "form": "tendu la main"
+      }
+    ]
+  },
+  "tendre vers": {
+    "name": "tendre vers",
+    "pos": "动词结构",
+    "summary": "趋向；越来越接近",
+    "forms": "tendre vers · tend vers · tendent vers",
+    "senses": [
+      {
+        "meaning": "趋向、趋近",
+        "pattern": "tendre vers + 名词／数值",
+        "when": "说某个量或过程越来越接近一个目标。",
+        "fr": "Cette suite tend vers zéro.",
+        "zh": "这个数列趋于零。",
+        "form": "tend vers"
+      }
+    ]
+  },
+ "faire revenir": {
+  "name": "faire revenir",
+  "summary": "用少量油煸炒，使食材变香或略上色",
+  "forms": "je fais revenir · nous faisons revenir · faire revenir les oignons",
+  "uses": [
+   {
+    "fr": "faire revenir l’oignon dans un peu d’huile",
+    "zh": "用少许油把洋葱煸香"
+   },
+   {
+    "fr": "faire revenir à feu moyen",
+    "zh": "用中火煸炒"
+   }
+  ],
+  "contrast": "单独用 revenir 常表示回来、返回。在菜谱里，faire revenir 是一个整体。"
+ },
+ "dorer": {
+  "name": "dorer",
+  "summary": "使表面呈金黄色；变成金黄色",
+  "forms": "je dore · ils dorent · doré / dorée / dorés / dorées",
+  "uses": [
+   {
+    "fr": "faire dorer les champignons",
+    "zh": "把蘑菇煎至金黄"
+   },
+   {
+    "fr": "laisser dorer quelques minutes",
+    "zh": "让食材继续加热几分钟，直到上色"
+   }
+  ],
+  "contrast": "dorer 指表面上色。即使外面已经金黄，里面也可能还没熟透。"
+ },
+ "remuer": {
+  "name": "remuer",
+  "summary": "搅动；移动",
+  "forms": "je remue · nous remuons · remué",
+  "uses": [
+   {
+    "fr": "remuer la sauce",
+    "zh": "搅动酱汁"
+   },
+   {
+    "fr": "remuer de temps en temps",
+    "zh": "偶尔搅一下"
+   }
+  ],
+  "contrast": "remuer 强调动起来；mélanger 强调把不同材料混到一起。"
+ },
+ "retourner": {
+  "name": "retourner",
+  "summary": "翻过来；返回原处",
+  "forms": "je retourne · nous retournons · retourné",
+  "uses": [
+   {
+    "fr": "retourner les morceaux avec une spatule",
+    "zh": "用锅铲把食材翻面"
+   },
+   {
+    "fr": "retourner dans la cuisine",
+    "zh": "回到厨房"
+   }
+  ],
+  "contrast": "直接接食物时常表示翻面；接 à 加地点时通常是回去。"
+ },
+ "un couvercle": {
+  "name": "un couvercle",
+  "summary": "盖子，尤其是锅盖或容器盖",
+  "forms": "un couvercle · des couvercles",
+  "uses": [
+   {
+    "fr": "mettre le couvercle",
+    "zh": "盖上锅盖"
+   },
+   {
+    "fr": "soulever le couvercle",
+    "zh": "揭开盖子"
+   }
+  ]
+ },
+ "une gousse": {
+  "name": "une gousse",
+  "summary": "一瓣（大蒜）；豆荚",
+  "forms": "une gousse · des gousses",
+  "uses": [
+   {
+    "fr": "une gousse d’ail",
+    "zh": "一瓣大蒜"
+   },
+   {
+    "fr": "une gousse de vanille",
+    "zh": "一根香草豆荚"
+   }
+  ]
+ },
+ "un morceau": {
+  "name": "un morceau",
+  "summary": "一块；一片；一段",
+  "forms": "un morceau · des morceaux",
+  "uses": [
+   {
+    "fr": "couper les légumes en petits morceaux",
+    "zh": "把蔬菜切成小块"
+   },
+   {
+    "fr": "un morceau de pain",
+    "zh": "一块面包"
+   }
+  ],
+  "note": "表示切完的形状用 en morceaux；说某物的一块用 un morceau de。"
+ },
+ "s’accumuler": {
+  "name": "s’accumuler",
+  "summary": "逐渐堆积；积聚",
+  "forms": "ça s’accumule · ils s’accumulent",
+  "uses": [
+   {
+    "fr": "l’eau s’accumule au fond de la poêle",
+    "zh": "水积在煎锅底部"
+   }
+  ],
+  "note": "accumuler 后面可以直接接积累的东西；s’accumuler 把逐渐积聚的东西放在主语位置。"
+ },
+ "une miette": {
+  "name": "une miette",
+  "summary": "碎屑，常指面包屑",
+  "forms": "une miette · des miettes",
+  "uses": [
+   {
+    "fr": "des miettes de pain",
+    "zh": "一些面包屑"
+   },
+   {
+    "fr": "ramasser les miettes",
+    "zh": "把碎屑收拾起来"
+   }
+  ]
+ },
+ "un tirage": {
+  "name": "un tirage",
+  "summary": "冲印出来的照片；印制或印数",
+  "forms": "un tirage · des tirages",
+  "uses": [
+   {
+    "fr": "un tirage grand format",
+    "zh": "一张大幅冲印照片"
+   },
+   {
+    "fr": "le tirage d’un livre",
+    "zh": "书的印刷或印数"
+   }
+  ],
+  "note": "展览语境里的 tirage 可以指数码照片冲印出来的纸质成品。"
+ },
+ "givre": {
+  "name": "le givre",
+  "summary": "霜，附着在物体表面的白色冰晶",
+  "forms": "le givre · du givre",
+  "uses": [
+   {
+    "fr": "être couvert de givre",
+    "zh": "覆着一层霜"
+   },
+   {
+    "fr": "du givre sur la vitre",
+    "zh": "玻璃上的霜"
+   }
+  ]
+ },
+ "un plombier": {
+  "name": "un plombier",
+  "summary": "水管工；管道维修工",
+  "forms": "un plombier · une plombière · des plombiers",
+  "uses": [
+   {
+    "fr": "appeler le plombier",
+    "zh": "叫水管工来"
+   },
+   {
+    "fr": "réparer une fuite d’eau",
+    "zh": "修好漏水处"
+   }
+  ]
+ },
+ "une coupure d’eau": {
+  "name": "une coupure d’eau",
+  "summary": "停水；供水中断",
+  "forms": "une coupure d’eau · des coupures d’eau",
+  "uses": [
+   {
+    "fr": "annoncer une coupure d’eau",
+    "zh": "发布停水通知"
+   },
+   {
+    "fr": "une coupure d’eau dans l’immeuble",
+    "zh": "楼里停水"
+   }
+  ],
+  "examples": [
+   {
+    "fr": "Il y aura une coupure d’eau demain matin.",
+    "zh": "明天上午会停水。"
+   }
+  ]
+ },
+ "obtenir": {
+  "name": "obtenir",
+  "pos": "及物动词",
+  "summary": "取得、获得。着眼于最后有没有拿到想要的东西，或达成想要的结果。",
+  "origin": "来自拉丁语 obtinēre，由 ob- 与 tenēre 构成。tenēre 是 tenir（拿住、握住）的来源。拉丁语 ob- 有面向、对着等历史用法，在这个词里没有一个必须译成「朝向」的现代含义。",
+  "memory": "可以从「手里最终拿到了」来记：demander 是提出请求，obtenir 是请求有了结果。英语 obtain 同源，和法语一样常用于许可、文件和结果。",
+  "forms": "j’obtiens · nous obtenons · j’ai obtenu",
+  "uses": [
+   {
+    "fr": "obtenir une réponse",
+    "zh": "得到答复"
+   },
+   {
+    "fr": "obtenir de quelqu’un qu’il revienne",
+    "zh": "说服、促使某人回来（que 后用虚拟式）"
+   }
+  ],
+  "examples": [
+   {
+    "fr": "J’ai demandé une réponse, mais je n’ai rien obtenu.",
+    "zh": "我请求对方给个答复，但什么也没得到。"
+   }
+  ],
+  "family": [
+   {
+    "fr": "une obtention",
+    "zh": "取得、获得的过程或结果",
+    "note": "同源名词。l’obtention d’un diplôme 是取得文凭。"
+   },
+   {
+    "fr": "tenir",
+    "zh": "拿住，保持",
+    "note": "基本动词，obtenir 也照它变位。",
+    "relation": "同族词"
+   },
+   {
+    "fr": "retenir",
+    "zh": "留住；记住",
+    "note": "同族动词。把信息留在脑子里，就记住了。",
+    "relation": "同族词"
+   }
+  ],
+  "references": [
+   {
+    "label": "法兰西学院词典 · obtenir",
+    "url": "https://www.dictionnaire-academie.fr/article/A9O0100"
+   },
+   {
+    "label": "法兰西学院词典 · obtention",
+    "url": "https://www.dictionnaire-academie.fr/article/A9O0101"
+   }
+  ],
+  "senses": [
+   {
+    "pattern": "obtenir + 文件、答复、结果",
+    "meaning": "取得、得到",
+    "when": "demander 是提出请求。obtenir 说的是请求、努力或操作有了结果。",
+    "fr": "J’ai demandé une réponse, mais je n’ai rien obtenu.",
+    "zh": "我请求对方给个答复，但什么也没得到。"
+   },
+   {
+    "pattern": "obtenir de + 人 + qu’il / qu’elle + 虚拟式",
+    "meaning": "促使某人答应或做某事",
+    "when": "这里取得的是对方的同意或行动。",
+    "fr": "On a obtenu de lui qu’il revienne.",
+    "zh": "我们说服了他回来。"
+   }
+  ]
+ },
+ "découvrir": {
+  "name": "découvrir",
+  "pos": "及物动词",
+  "summary": "发现、初次认识。原先被遮住或你不知道的东西，现在看见了、知道了。",
+  "origin": "来自晚期拉丁语 discooperire，有揭去覆盖物、使显露的意思。联系现代法语 couvrir「盖住」和带解除意味的 dé- 来记。",
+  "memory": "盖着时看不见，揭开后才知道里面有什么。从揭开看得见的东西，延伸到发现一座城市、一个秘密。英语 discover 也能帮你记这层意思。",
+  "forms": "je découvre · nous découvrons · j’ai découvert",
+  "uses": [
+   {
+    "fr": "découvrir une ville",
+    "zh": "第一次认识、探索一座城市"
+   },
+   {
+    "fr": "découvrir que quelque chose a changé",
+    "zh": "发现有件事变了"
+   }
+  ],
+  "examples": [
+   {
+    "fr": "En ouvrant la boîte, j’ai découvert une lettre.",
+    "zh": "我一打开盒子，就发现里面有封信。"
+   }
+  ],
+  "family": [
+   {
+    "fr": "une découverte",
+    "zh": "一次发现；新发现的事物",
+    "note": "名词源自 découvrir 的阴性过去分词形式。"
+   },
+   {
+    "fr": "couvrir",
+    "zh": "盖住、覆盖",
+    "note": "一起记住盖上与揭开这对动作。"
+   }
+  ],
+  "references": [
+   {
+    "label": "CNRTL · découvrir",
+    "url": "https://www.cnrtl.fr/etymologie/d%C3%A9couvrir"
+   },
+   {
+    "label": "CNRTL · découverte",
+    "url": "https://www.cnrtl.fr/definition/d%C3%A9couverte/nom"
+   }
+  ],
+  "senses": [
+   {
+    "pattern": "découvrir + 地方、人或事物",
+    "meaning": "发现、第一次探索",
+    "when": "既可以是偶然找到东西，也可以是第一次认识一个地方。",
+    "fr": "En ouvrant la boîte, j’ai découvert une lettre.",
+    "zh": "我一打开盒子，就发现里面有封信。"
+   },
+   {
+    "pattern": "découvrir que + 句子",
+    "meaning": "发现某件事实",
+    "when": "que 后面告诉你现在知道了什么。",
+    "fr": "J’ai découvert que le magasin était fermé.",
+    "zh": "我发现那家店关门了。"
+   }
+  ]
+ },
+ "rencontre": {
+  "name": "une rencontre",
+  "pos": "阴性名词",
+  "summary": "一次相遇、会面。重点是人、队伍或两种事物碰到了一起。",
+  "origin": "这是由 rencontrer 得来的名词。rencontrer 可以追到古法语 encontrer，早期可表示迎面遭遇、交锋，后来也表示偶然碰到。",
+  "memory": "先想两个人走着走着迎面碰上。une rencontre 可以是偶遇，也可以是安排好的会面；un rendez-vous 强调事先约了时间或地点。",
+  "forms": "une rencontre · des rencontres",
+  "uses": [
+   {
+    "fr": "faire une rencontre",
+    "zh": "遇到一个人"
+   },
+   {
+    "fr": "une rencontre entre deux équipes",
+    "zh": "两队间的一场比赛"
+   }
+  ],
+  "examples": [
+   {
+    "fr": "Cette rencontre a changé ma vie.",
+    "zh": "这次相遇改变了我的人生。"
+   }
+  ],
+  "family": [
+   {
+    "fr": "rencontrer",
+    "zh": "遇见；会见；遇到困难",
+    "note": "动词可以直接接人，也可以说 rencontrer un problème。"
+   },
+   {
+    "fr": "se rencontrer",
+    "zh": "相遇，见面",
+    "note": "Nous nous sommes rencontrés 表示我们相遇了。"
+   }
+  ],
+  "references": [
+   {
+    "label": "法兰西学院词典 · rencontre",
+    "url": "https://dictionnaire-academie.fr/article/A9R1679"
+   },
+   {
+    "label": "CNRTL · rencontrer",
+    "url": "https://www.cnrtl.fr/etymologie/rencontrer"
+   }
+  ],
+  "senses": [
+   {
+    "pattern": "faire une rencontre",
+    "meaning": "遇见一个人",
+    "when": "强调发生了一次相遇。想突出事先约好，可以说 avoir rendez-vous。",
+    "fr": "Cette rencontre a changé ma vie.",
+    "zh": "这次相遇改变了我的人生。"
+   },
+   {
+    "pattern": "une rencontre entre deux équipes",
+    "meaning": "一场比赛",
+    "when": "在体育语境里，想成两支队伍碰到一起。",
+    "fr": "La rencontre commence à huit heures.",
+    "zh": "比赛八点开始。"
+   }
+  ]
+ },
+ "remettre": {
+  "name": "remettre",
+  "pos": "及物动词",
+  "summary": "放回、重新开始；交给、归还；推迟；恢复。",
+  "origin": "由 re– 和 mettre 构成。现代法语用法跟宾语和 à 后面的词一起记。",
+  "memory": "先记 remettre les clés à leur place，把钥匙放回原处。钥匙交到某人手上用 remettre à quelqu’un，日期改到稍后用 remettre à plus tard。",
+  "forms": "je remets · nous remettons · j’ai remis",
+  "uses": [
+   {
+    "fr": "remettre un livre à sa place",
+    "zh": "把书放回原处"
+   },
+   {
+    "fr": "remettre un document à quelqu’un",
+    "zh": "把文件交给某人"
+   },
+   {
+    "fr": "remettre la réunion à demain",
+    "zh": "把会议推到明天"
+   },
+   {
+    "fr": "se remettre à lire",
+    "zh": "重新开始读书"
+   }
+  ],
+  "examples": [
+   {
+    "fr": "Je te remets le dossier demain.",
+    "zh": "我明天把文件交给你。"
+   },
+   {
+    "fr": "On remet la réunion à demain.",
+    "zh": "我们把会议推到明天。"
+   }
+  ],
+  "family": [
+   {
+    "fr": "mettre",
+    "zh": "放；使处于",
+    "relation": "同族词"
+   },
+   {
+    "fr": "remise",
+    "zh": "交付；折扣；重新放置",
+    "relation": "同族词"
+   }
+  ],
+  "references": [
+   {
+    "label": "TLFi · remettre",
+    "url": "https://www.cnrtl.fr/etymologie/remettre"
+   }
+  ],
+  "senses": [
+   {
+    "pattern": "remettre + 物品 + à sa place",
+    "meaning": "放回原处",
+    "when": "回到原来的位置。",
+    "fr": "Remets le livre à sa place.",
+    "zh": "把书放回原处。"
+   },
+   {
+    "pattern": "remettre quelque chose à quelqu’un",
+    "meaning": "交给某人",
+    "when": "à 后的人是接收者，可用于较正式的交付。",
+    "fr": "J’ai remis les clés au gardien.",
+    "zh": "我把钥匙交给了管理员。"
+   },
+   {
+    "pattern": "remettre à plus tard",
+    "meaning": "推迟",
+    "when": "把计划移到更晚的时候。",
+    "fr": "On a remis la réunion à vendredi.",
+    "zh": "我们把会议推迟到周五。"
+   }
+  ]
+ },
+ "guère": {
+  "name": "guère",
+  "pos": "副词",
+  "summary": "不太、不多、几乎不。常和 ne 搭配，表示程度或数量很低，语气偏书面。",
+  "origin": "CNRTL 追溯到古低地法兰克语重建形式 *waigaro，原义是「很多」。古法语已经用 ne… guère 表示「不多」。它和拼写相近的 guerre「战争」没有这种词源关系。",
+  "memory": "直接记整组 ne… guère，想成英语 hardly 或 not much。先问少的是时间、程度还是数量，再选中文。",
+  "uses": [
+   {
+    "fr": "ne guère avoir le choix",
+    "zh": "几乎没什么选择"
+   },
+   {
+    "fr": "ne guère avoir de temps",
+    "zh": "没多少时间"
+   }
+  ],
+  "examples": [
+   {
+    "fr": "Je n’ai guère le choix.",
+    "zh": "我几乎没得选。"
+   }
+  ],
+  "family": [
+   {
+    "fr": "pas beaucoup",
+    "zh": "不多",
+    "note": "日常表达，可先用它理解 guère 的数量义。"
+   },
+   {
+    "fr": "à peine",
+    "zh": "勉强、仅仅",
+    "note": "可用于接近的语境，尤其强调刚刚达到某个程度。"
+   }
+  ],
+  "references": [
+   {
+    "label": "CNRTL · guère",
+    "url": "https://www.cnrtl.fr/etymologie/gu%C3%A8re"
+   }
+  ]
+ },
+ "enjeu": {
+  "name": "un enjeu",
+  "pos": "阳性名词",
+  "summary": "结果攸关的东西，也指必须应对的重大问题。问自己：这件事成或败，会影响什么？",
+  "origin": "由 en- 与 jeu「游戏」构成。早期可指押在游戏里的赌注，后来也说利益、影响或重要挑战。",
+  "memory": "把它和英语 what’s at stake? 连起来。un enjeu de santé publique 指攸关公共健康的重要问题；这里重点在后果和影响。",
+  "forms": "un enjeu · des enjeux",
+  "uses": [
+   {
+    "fr": "un enjeu de santé publique",
+    "zh": "攸关公共健康的重要问题"
+   },
+   {
+    "fr": "les enjeux d’une décision",
+    "zh": "这项决定攸关的利益和影响"
+   }
+  ],
+  "examples": [
+   {
+    "fr": "L’accès à l’eau est un enjeu majeur.",
+    "zh": "能否获得用水是个重大问题。"
+   }
+  ],
+  "family": [
+   {
+    "fr": "jeu",
+    "zh": "游戏",
+    "note": "构词的来源。"
+   },
+   {
+    "fr": "être en jeu",
+    "zh": "处在利害关系中，面临风险",
+    "note": "La sécurité est en jeu 表示安全受到影响或面临风险。"
+   }
+  ],
+  "references": [
+   {
+    "label": "CNRTL · enjeu",
+    "url": "https://www.cnrtl.fr/etymologie/enjeu"
+   }
+  ]
+ },
+ "malgré": {
+  "name": "malgré",
+  "pos": "介词",
+  "summary": "尽管有某个阻碍，事情还是发生了。接人称重读代词时也可表示违背某人的意愿。",
+  "origin": "由旧用法中的 mal 和 gré 组成。gré 指意愿、心意。malgré lui 保留了「违背他自己的意愿」这一层。",
+  "memory": "先记 malgré lui，再看 malgré la pluie：下雨按理会阻止你出门，你还是去了。英语可对照 despite。",
+  "uses": [
+   {
+    "fr": "malgré la pluie",
+    "zh": "尽管下着雨"
+   },
+   {
+    "fr": "malgré moi",
+    "zh": "并非我本意；我不由自主地"
+   },
+   {
+    "fr": "malgré tout",
+    "zh": "尽管如此；无论如何还是"
+   }
+  ],
+  "examples": [
+   {
+    "fr": "Nous sommes sortis malgré la pluie.",
+    "zh": "尽管下雨，我们还是出门了。"
+   }
+  ],
+  "contrast": "接名词说 malgré la pluie；接一个有主语和动词的从句，常用 bien qu’il pleuve。",
+  "family": [
+   {
+    "fr": "de bon gré",
+    "zh": "心甘情愿地",
+    "note": "从正面记 gré 表示意愿。"
+   },
+   {
+    "fr": "contre son gré",
+    "zh": "违背本人意愿",
+    "note": "在表示本人不愿意的语境里，可和 malgré lui/elle 对照。"
+   }
+  ],
+  "references": [
+   {
+    "label": "法兰西学院词典 · malgré",
+    "url": "https://www.dictionnaire-academie.fr/article/A9M0342"
+   }
+  ]
+ },
+ "apercevoir": {
+  "uses": [],
+  "name": "apercevoir",
+  "pos": "动词",
+  "summary": "瞥见、望见。视线在人群、远处或不清楚的地方捕捉到了一个目标。",
+  "origin": "a- + percevoir。按学习时的联想，先用英语 perceive 记住 percevoir，再接到 apercevoir。",
+  "memory": "眼睛捕捉到一个身影，就是 apercevoir；心里忽然发现一件事，就用 s’apercevoir。",
+  "forms": "j’aperçois · nous apercevons · j’ai aperçu",
+  "family": [
+   {
+    "fr": "percevoir",
+    "zh": "感知到，察觉到",
+    "note": "英语 perceive 帮你先记住这一层。",
+    "relation": "构词基础"
+   },
+   {
+    "fr": "un aperçu",
+    "zh": "概览、简介",
+    "note": "先看一眼整体，得到一个大概印象。",
+    "relation": "同族名词"
+   },
+   {
+    "fr": "inaperçu",
+    "zh": "没被注意到的",
+    "note": "passer inaperçu 可以整组记，意思是没有引起注意。",
+    "relation": "同族词"
+   }
+  ],
+  "references": [
+   {
+    "label": "CNRTL · apercevoir 的词源",
+    "url": "https://www.cnrtl.fr/etymologie/apercevoir"
+   },
+   {
+    "label": "法兰西学院词典 · apercevoir",
+    "url": "https://www.dictionnaire-academie.fr/article/A9A2082"
+   }
+  ],
+  "senses": [
+   {
+    "pattern": "apercevoir + 人或事物",
+    "meaning": "瞥见、望见",
+    "when": "侧重在人群、远处或一瞬间看到了目标。voir 的适用场景更广。",
+    "fr": "J’ai aperçu Léa dans la foule.",
+    "zh": "我在人群里瞥见了莱娅。"
+   },
+   {
+    "pattern": "s’apercevoir de + 名词／que + 句子",
+    "meaning": "察觉到、意识到",
+    "when": "说的是忽然发现了先前没注意到的事。日常也常说 s’en apercevoir，en 指前面提到的事。",
+    "fr": "Je me suis aperçu que j’avais oublié mes clés.",
+    "zh": "我这才发现自己忘带钥匙了。"
+   }
+  ]
+ },
+ "percevoir": {
+  "uses": [],
+  "name": "percevoir",
+  "pos": "及物动词",
+  "summary": "感知到、察觉到。也常用于正式语境，表示收取款项。",
+  "origin": "和英语 perceive 有共同的来源。日常记忆可以从 perceive「感知到」直接连到 percevoir。",
+  "memory": "先看宾语：声响、气味或差异是你感知到的；税费或款项是你收取的。",
+  "forms": "je perçois · nous percevons · j’ai perçu",
+  "family": [
+   {
+    "fr": "une perception",
+    "zh": "感知；看法",
+    "note": "percevoir 的同族名词，英语也有 perception。",
+    "relation": "同族名词"
+   },
+   {
+    "fr": "apercevoir",
+    "zh": "瞥见、望见",
+    "note": "主要用在视觉，同组的 s’apercevoir 表示察觉到。",
+    "relation": "派生词"
+   }
+  ],
+  "references": [
+   {
+    "label": "法兰西学院词典 · percevoir",
+    "url": "https://www.dictionnaire-academie.fr/article/A9P1465"
+   }
+  ],
+  "senses": [
+   {
+    "pattern": "percevoir un bruit / une odeur",
+    "meaning": "感官察觉到",
+    "when": "适合说一个声音、一点气味或其他不那么明显的信号。",
+    "fr": "Je perçois un bruit.",
+    "zh": "我听见了一点声响。"
+   },
+   {
+    "pattern": "percevoir une différence",
+    "meaning": "察觉差别或情绪",
+    "when": "用于从线索里感觉到某种变化，和英语 perceive 接近。",
+    "fr": "Je perçois une différence.",
+    "zh": "我察觉到了一点区别。"
+   },
+   {
+    "pattern": "percevoir des impôts / un loyer",
+    "meaning": "征收、收取款项",
+    "when": "常出现在税款、租金等正式的收款场景。",
+    "fr": "La ville perçoit des taxes.",
+    "zh": "市政府征收税费。"
+   }
+  ]
+ },
+ "démarche": {
+  "uses": [],
+  "name": "une démarche",
+  "pos": "阴性名词",
+  "summary": "走路的姿态、做事的思路，或为办成一件事采取的步骤。",
+  "origin": "和 marcher「走路」同一家，早期可以说走路这件事和走路的样子。这里抓住 marche 就够了。",
+  "memory": "按自己的路径记：走路的方式 → 做事的方式 → 办事要走的步骤。",
+  "family": [
+   {
+    "fr": "marcher",
+    "zh": "走路",
+    "note": "先抓住这个你已经认识的动词。",
+    "relation": "同族词"
+   },
+   {
+    "fr": "démarcher",
+    "zh": "上门或主动联系客户",
+    "note": "现代常见于销售。démarcher des clients 是主动招揽客户。",
+    "relation": "构词基础"
+   }
+  ],
+  "references": [
+   {
+    "label": "CNRTL · démarche 的词源",
+    "url": "https://www.cnrtl.fr/etymologie/d%C3%A9marche"
+   },
+   {
+    "label": "法兰西学院词典 · démarche",
+    "url": "https://www.dictionnaire-academie.fr/article/A9D1123"
+   }
+  ],
+  "senses": [
+   {
+    "pattern": "reconnaître quelqu’un à sa démarche",
+    "meaning": "步态、走路的样子",
+    "when": "谈的是一个人怎么走，比如步伐轻重。",
+    "fr": "Je l’ai reconnu à sa démarche.",
+    "zh": "我从他走路的样子认出了他。"
+   },
+   {
+    "pattern": "une démarche de recherche",
+    "meaning": "思路、做事的方法",
+    "when": "想知道一个人是沿着怎样的步骤思考、研究或解决问题。",
+    "fr": "Elle explique sa démarche.",
+    "zh": "她解释了自己的做事思路。"
+   },
+   {
+    "pattern": "faire les démarches",
+    "meaning": "办手续、采取行动",
+    "when": "复数常指为达成目的要办的几道手续。",
+    "fr": "Je fais les démarches pour renouveler mon passeport.",
+    "zh": "我正在办换发护照的手续。"
+   }
+  ]
+ },
+ "délai": {
+  "uses": [],
+  "name": "un délai",
+  "pos": "阳性名词",
+  "summary": "一段给定的时间，可以是办完某事的期限，也可以是要等多久。",
+  "origin": "来自古法语表示「把事情往后推」的 deslaier。先记住「留给这件事一段时间」就够了。",
+  "memory": "把 délai 想成日历上两个时间点之间的一段长度。date limite 则是那段时间结束的日期。",
+  "family": [
+   {
+    "fr": "une date limite",
+    "zh": "截止日期",
+    "note": "常和 délai 搭配对照。两周是时限，周五是截止日期。"
+   },
+   {
+    "fr": "sans délai",
+    "zh": "立即，毫不耽搁",
+    "note": "把等待的时间缩到零，可以整组记。"
+   }
+  ],
+  "references": [
+   {
+    "label": "法兰西学院词典 · délai",
+    "url": "https://www.dictionnaire-academie.fr/article/A9D0989"
+   }
+  ],
+  "senses": [
+   {
+    "pattern": "avoir un délai de + 时长 + pour",
+    "meaning": "有多长时间完成某事",
+    "when": "常见于申请、交材料或付款。",
+    "fr": "Vous avez un délai de deux semaines pour répondre.",
+    "zh": "您有两周时间答复。"
+   },
+   {
+    "pattern": "un délai de livraison / d’attente",
+    "meaning": "交付或等待所需的时间",
+    "when": "这里关心从现在到收到货或办好事需要多久。",
+    "fr": "Quel est le délai de livraison ?",
+    "zh": "送货要等多久？"
+   }
+  ]
+ },
+ "tenir": {
+  "name": "tenir",
+  "uses": [],
+  "summary": "握住、撑住；在某些搭配里表示重视或坚持。",
+  "memory": "先想手里握住一件东西。tenir à 里的东西是心里放不下的。tenir compte de 是把一个条件放在心上，做事时考虑进去。",
+  "origin": "从拉丁语 tenere 的「握住、使保持」发展而来。obtenir、retenir、maintenir 里都能认出 tenir 这一族。",
+  "family": [
+   {
+    "fr": "retenir",
+    "zh": "留住；记住",
+    "relation": "同族词"
+   },
+   {
+    "fr": "obtenir",
+    "zh": "取得；争取到",
+    "relation": "同族词"
+   },
+   {
+    "fr": "maintenir",
+    "zh": "维持；保持",
+    "relation": "同族词"
+   },
+   {
+    "fr": "contenir",
+    "zh": "装有；抑制",
+    "relation": "同族词"
+   }
+  ],
+  "senses": [
+   {
+    "pattern": "tenir quelque chose",
+    "meaning": "握着、扶着",
+    "when": "手里拿稳，或者用手支撑。",
+    "fr": "Tiens bien la porte.",
+    "zh": "把门扶稳。"
+   },
+   {
+    "pattern": "tenir à quelqu’un / à quelque chose",
+    "meaning": "在乎、看重",
+    "when": "à 后面是心里重视的人或事。",
+    "fr": "Je tiens beaucoup à cette photo.",
+    "zh": "我很珍惜这张照片。"
+   },
+   {
+    "pattern": "tenir compte de",
+    "meaning": "把……考虑进去",
+    "when": "做决定时把某个条件算进去。",
+    "fr": "Il faut tenir compte du prix.",
+    "zh": "得把价格考虑进去。"
+   }
+  ],
+  "references": [
+   {
+    "label": "TLFi · tenir",
+    "url": "https://www.cnrtl.fr/etymologie/tenir"
+   }
+  ]
+ },
+ "retenir": {
+  "name": "retenir",
+  "uses": [],
+  "summary": "留住、拦住；记住；保留或选定。",
+  "memory": "认识 tenir 以后，把 retenir 想成「让它留在手里」。名字留在脑子里，某个人被你想办法留住，位置被留给某人。",
+  "origin": "与 tenir 同族。早期形式已带有「往回拦、留下」的意思，这条线索也能串起今天的几个用法。",
+  "family": [
+   {
+    "fr": "tenir",
+    "zh": "握住；保持",
+    "relation": "同族词"
+   },
+   {
+    "fr": "obtenir",
+    "zh": "取得",
+    "relation": "同族词"
+   },
+   {
+    "fr": "maintenir",
+    "zh": "维持",
+    "relation": "同族词"
+   },
+   {
+    "fr": "détenir",
+    "zh": "持有；拘留",
+    "relation": "同族词"
+   }
+  ],
+  "senses": [
+   {
+    "pattern": "retenir un nom / une date",
+    "meaning": "记住",
+    "when": "信息留在脑子里，之后能想起来。",
+    "fr": "J’ai retenu son nom.",
+    "zh": "我记住了他的名字。"
+   },
+   {
+    "pattern": "retenir quelqu’un",
+    "meaning": "留住、耽搁",
+    "when": "让人没能走，或者比计划离开得更晚。",
+    "fr": "Je ne veux pas te retenir.",
+    "zh": "我不想耽搁你。"
+   },
+   {
+    "pattern": "retenir une place / une proposition",
+    "meaning": "留座；选中一个方案",
+    "when": "宾语是座位时表示留位，宾语是方案时表示经过考虑后选定。",
+    "fr": "Nous avons retenu sa proposition.",
+    "zh": "我们选中了他的方案。"
+   }
+  ],
+  "references": [
+   {
+    "label": "TLFi · retenir",
+    "url": "https://www.cnrtl.fr/etymologie/retenir"
+   }
+  ]
+ },
+ "prendre": {
+  "name": "prendre",
+  "uses": [],
+  "summary": "拿、取；选用一种交通方式；吃喝一点；做出决定。",
+  "memory": "把 prendre 当作「把它拿到手里，接下来就用它」。拿钥匙、选一辆车、点一杯饮料和作出选择，可以沿着这个动作记。",
+  "origin": "早期形式有「抓住、拿取」的意思。comprendre、apprendre、reprendre 和 entreprendre 都可以围绕这个家族记，现代用法分别看搭配。",
+  "family": [
+   {
+    "fr": "reprendre",
+    "zh": "重新拿起；继续",
+    "relation": "同族词"
+   },
+   {
+    "fr": "apprendre",
+    "zh": "学会；得知；教",
+    "relation": "同族词"
+   },
+   {
+    "fr": "comprendre",
+    "zh": "理解；包括",
+    "relation": "同族词"
+   },
+   {
+    "fr": "entreprendre",
+    "zh": "着手开展",
+    "relation": "同族词"
+   }
+  ],
+  "senses": [
+   {
+    "pattern": "prendre + 物品",
+    "meaning": "拿取",
+    "when": "宾语是可以拿起来的东西。",
+    "fr": "Prends les clés en partant.",
+    "zh": "走的时候把钥匙带上。"
+   },
+   {
+    "pattern": "prendre le métro / le train",
+    "meaning": "搭乘",
+    "when": "交通方式作直接宾语。",
+    "fr": "Je prends le métro tous les matins.",
+    "zh": "我每天早上坐地铁。"
+   },
+   {
+    "pattern": "prendre un café / un verre",
+    "meaning": "喝一杯；点一杯",
+    "when": "在咖啡馆说 je vais prendre… 常用于点单。",
+    "fr": "Je vais prendre un café.",
+    "zh": "我要一杯咖啡。"
+   },
+   {
+    "pattern": "prendre une décision",
+    "meaning": "作决定",
+    "when": "把某个选择定下来。",
+    "fr": "On doit prendre une décision aujourd’hui.",
+    "zh": "我们今天得作决定。"
+   }
+  ],
+  "references": [
+   {
+    "label": "TLFi · prendre",
+    "url": "https://www.cnrtl.fr/etymologie/prendre"
+   }
+  ]
+ },
+ "reprendre": {
+  "name": "reprendre",
+  "uses": [],
+  "summary": "重新拿起；接着做；恢复；指出别人说错或做错的地方。",
+  "memory": "先把 re– 和 prendre 连起来想。书重新读起来，课程暂停后接着上，慢慢也能想到把别人一句话接过来纠正。",
+  "origin": "早期来源和 prendre 同族。法语里的「再拿起、继续」把 re– 的重复意味表现得特别清楚。",
+  "family": [
+   {
+    "fr": "prendre",
+    "zh": "拿取；乘坐",
+    "relation": "同族词"
+   },
+   {
+    "fr": "reprise",
+    "zh": "恢复；重新开始",
+    "relation": "同族词"
+   }
+  ],
+  "senses": [
+   {
+    "pattern": "reprendre le travail / la lecture",
+    "meaning": "恢复、接着做",
+    "when": "先做过，中途停过，现在又开始。",
+    "fr": "On reprend le travail lundi.",
+    "zh": "我们周一复工。"
+   },
+   {
+    "pattern": "reprendre quelqu’un",
+    "meaning": "纠正某人",
+    "when": "指出对方说的或做的哪里有问题。",
+    "fr": "Elle m’a repris sur la prononciation.",
+    "zh": "她纠正了我的发音。"
+   }
+  ],
+  "references": [
+   {
+    "label": "TLFi · reprendre",
+    "url": "https://www.cnrtl.fr/etymologie/reprendre"
+   }
+  ]
+ },
+ "comprendre": {
+  "name": "comprendre",
+  "uses": [],
+  "summary": "听懂、理解；体谅；包括在内。",
+  "memory": "把拿住东西的 prendre 想成用脑子「抓住」意思。第二条线是把好几样一起纳入一个整体，所以套餐也可以 comprendre 一杯咖啡。",
+  "origin": "与 prendre 同族。早期有「一起抓住、包在里面」的意思，再用于头脑掌握内容。",
+  "family": [
+   {
+    "fr": "prendre",
+    "zh": "拿取",
+    "relation": "同族词"
+   },
+   {
+    "fr": "compréhension",
+    "zh": "理解",
+    "relation": "同族词"
+   },
+   {
+    "fr": "compréhensible",
+    "zh": "可以理解的",
+    "relation": "同族词"
+   },
+   {
+    "fr": "incompréhensible",
+    "zh": "难以理解的",
+    "relation": "同族词"
+   }
+  ],
+  "senses": [
+   {
+    "pattern": "comprendre + 内容 / pourquoi…",
+    "meaning": "听懂、弄明白",
+    "when": "宾语可以是一句话，也可以是一整件事。",
+    "fr": "Je comprends enfin pourquoi elle est partie.",
+    "zh": "我终于明白她为什么走了。"
+   },
+   {
+    "pattern": "comprendre quelqu’un",
+    "meaning": "理解、体谅某人",
+    "when": "对对方的处境或感受表示理解。",
+    "fr": "Je te comprends, c’est difficile.",
+    "zh": "我理解你，这事很难。"
+   },
+   {
+    "pattern": "un prix / un ensemble comprend…",
+    "meaning": "包括",
+    "when": "主语是整体，宾语是包含的项目。",
+    "fr": "Le prix comprend le petit déjeuner.",
+    "zh": "价格包含早餐。"
+   }
+  ],
+  "references": [
+   {
+    "label": "TLFi · comprendre",
+    "url": "https://www.cnrtl.fr/etymologie/comprendre"
+   }
+  ]
+ },
+ "apprendre": {
+  "name": "apprendre",
+  "uses": [],
+  "summary": "学习、学会；得知；教某人某事。",
+  "memory": "把 prendre 的「抓住」借来记。自己逐渐掌握的是学，刚得到一个消息是得知，让另一个人掌握就是教。",
+  "origin": "和 prendre 同族，早期已把「抓住」用到头脑掌握内容。今天很好用的判断是看后面接动作、消息，还是接学习的人。",
+  "family": [
+   {
+    "fr": "prendre",
+    "zh": "拿取",
+    "relation": "同族词"
+   },
+   {
+    "fr": "apprentissage",
+    "zh": "学习；学徒训练",
+    "relation": "同族词"
+   },
+   {
+    "fr": "apprenti",
+    "zh": "学徒",
+    "relation": "同族词"
+   },
+   {
+    "fr": "réapprendre",
+    "zh": "重新学",
+    "relation": "同族词"
+   }
+  ],
+  "senses": [
+   {
+    "pattern": "apprendre à + 不定式",
+    "meaning": "学做某事",
+    "when": "à 后面是自己在学的技能。",
+    "fr": "Elle apprend à conduire.",
+    "zh": "她在学开车。"
+   },
+   {
+    "pattern": "apprendre que…",
+    "meaning": "得知",
+    "when": "que 后面是刚听说的消息。",
+    "fr": "J’ai appris qu’il déménageait.",
+    "zh": "我听说他要搬家。"
+   },
+   {
+    "pattern": "apprendre à quelqu’un à + 不定式",
+    "meaning": "教某人做某事",
+    "when": "第一个 à 引出学习的人，第二个 à 引出动作。",
+    "fr": "Elle m’a appris à nager.",
+    "zh": "她教会了我游泳。"
+   }
+  ],
+  "references": [
+   {
+    "label": "TLFi · apprendre",
+    "url": "https://www.cnrtl.fr/etymologie/apprendre"
+   }
+  ]
+ },
+ "entreprendre": {
+  "name": "entreprendre",
+  "uses": [],
+  "summary": "着手做一件需要投入时间和精力的事。",
+  "memory": "想自己把一件事情接过来开始做。项目、工作、长期行动都适合用 entreprendre。",
+  "origin": "法语词形由 entre 和 prendre 组成。「开始实施」这一义项有较早的形式来源，整块记「着手开展」最方便。",
+  "family": [
+   {
+    "fr": "prendre",
+    "zh": "拿取",
+    "relation": "同族词"
+   },
+   {
+    "fr": "entreprise",
+    "zh": "企业；着手做的事",
+    "relation": "同族词"
+   },
+   {
+    "fr": "entrepreneur",
+    "zh": "企业经营者；创业者",
+    "relation": "同族词"
+   }
+  ],
+  "senses": [
+   {
+    "pattern": "entreprendre + 工作／计划",
+    "meaning": "着手开展",
+    "when": "常用于需要连续投入、规模较大的事。",
+    "fr": "Ils ont entrepris des travaux dans la maison.",
+    "zh": "他们着手翻修房子。"
+   }
+  ],
+  "references": [
+   {
+    "label": "TLFi · entreprendre",
+    "url": "https://www.cnrtl.fr/etymologie/entreprendre"
+   }
+  ]
+ },
+ "mettre": {
+  "name": "mettre",
+  "uses": [],
+  "summary": "放、摆；穿戴；使进入某种状态；花一段时间；开始做。",
+  "memory": "先抓「把东西放到某处」。衣服放到身上是穿，给人放到一种处境里是使他进入某状态。有介词和代词时把整块搭配一起记。",
+  "origin": "法语 mettre 的早期形式有「送出、放置」的意思，后来「放到哪里」发展出许多搭配。",
+  "family": [
+   {
+    "fr": "remettre",
+    "zh": "放回原位；交还；推迟",
+    "relation": "同族词"
+   },
+   {
+    "fr": "permettre",
+    "zh": "允许；使成为可能",
+    "relation": "同族词"
+   },
+   {
+    "fr": "mise",
+    "zh": "放置；实施",
+    "relation": "同族词"
+   }
+  ],
+  "senses": [
+   {
+    "pattern": "mettre quelque chose sur / dans…",
+    "meaning": "把某物放到……",
+    "when": "介词决定位置。",
+    "fr": "Mets le lait au frigo.",
+    "zh": "把牛奶放进冰箱。"
+   },
+   {
+    "pattern": "mettre un vêtement",
+    "meaning": "穿上",
+    "when": "说穿上时的动作。",
+    "fr": "Mets ton manteau, il fait froid.",
+    "zh": "穿上外套，天冷。"
+   },
+   {
+    "pattern": "mettre du temps à + 不定式",
+    "meaning": "花多久做某事",
+    "when": "时间作宾语，à 引出花时间做的事。",
+    "fr": "J’ai mis dix minutes à trouver la clé.",
+    "zh": "我花了十分钟才找到钥匙。"
+   },
+   {
+    "pattern": "se mettre à + 不定式",
+    "meaning": "开始做",
+    "when": "主语从原来的状态转入一个动作。",
+    "fr": "Il s’est mis à pleuvoir.",
+    "zh": "开始下雨了。"
+   }
+  ],
+  "references": [
+   {
+    "label": "TLFi · mettre",
+    "url": "https://www.cnrtl.fr/etymologie/mettre"
+   }
+  ]
+ },
+ "permettre": {
+  "name": "permettre",
+  "uses": [],
+  "summary": "允许某人做某事；让某事成为可能。",
+  "memory": "先记 « Vous permettez ? » 征求许可。主语换成工具或条件时，可以理解成它打开了可做这件事的门。",
+  "origin": "来自一个本来就表示「允许、放行」的早期形式。法语词形按 mettre 这一族变，记住 permettre → permis。",
+  "family": [
+   {
+    "fr": "mettre",
+    "zh": "放、使处于",
+    "relation": "同族词"
+   },
+   {
+    "fr": "permis",
+    "zh": "许可；驾驶证",
+    "relation": "同族词"
+   },
+   {
+    "fr": "permission",
+    "zh": "许可",
+    "relation": "同族词"
+   }
+  ],
+  "senses": [
+   {
+    "pattern": "permettre à quelqu’un de + 不定式",
+    "meaning": "允许某人做",
+    "when": "à 引出被允许的人，de 引出允许的动作。",
+    "fr": "Elle m’a permis de partir plus tôt.",
+    "zh": "她允许我早点走。"
+   },
+   {
+    "pattern": "un moyen / un outil permet de…",
+    "meaning": "使……成为可能",
+    "when": "主语是手段、资源或条件，后面说它能办到什么。",
+    "fr": "Ce billet permet de prendre le bus toute la journée.",
+    "zh": "这张票可以坐一整天的公交。"
+   }
+  ],
+  "references": [
+   {
+    "label": "TLFi · permettre",
+    "url": "https://www.cnrtl.fr/etymologie/permettre"
+   }
+  ]
+ },
+ "bouillir": {
+  "name": "bouillir",
+  "uses": [],
+  "summary": "液体沸腾；让液体沸腾用 faire bouillir。",
+  "memory": "水冒泡的动作记 bouillir。bouillant 形容滚烫，bouilloire 是给水加热直至沸腾的水壶。",
+  "origin": "早期形式描写液体冒泡、翻滚。用今天的 bouillir → bouillant → bouilloire 来记就够用了。",
+  "family": [
+   {
+    "fr": "bouilloire",
+    "zh": "烧水壶",
+    "relation": "同族词"
+   },
+   {
+    "fr": "bouillant",
+    "zh": "滚烫的",
+    "relation": "同族词"
+   },
+   {
+    "fr": "ébullition",
+    "zh": "沸腾",
+    "relation": "同族词"
+   }
+  ],
+  "senses": [
+   {
+    "pattern": "l’eau bout",
+    "meaning": "水开了",
+    "when": "液体本身作主语。",
+    "fr": "L’eau bout, tu peux mettre les pâtes.",
+    "zh": "水开了，可以下意大利面了。"
+   },
+   {
+    "pattern": "faire bouillir de l’eau",
+    "meaning": "把水烧开",
+    "when": "faire 引出使液体沸腾的动作。",
+    "fr": "Fais bouillir un peu d’eau pour le thé.",
+    "zh": "烧点水泡茶。"
+   }
+  ],
+  "references": [
+   {
+    "label": "TLFi · bouillir",
+    "url": "https://www.cnrtl.fr/etymologie/bouillir"
+   }
+  ]
+ },
+ "chaussette": {
+  "name": "chaussette",
+  "uses": [],
+  "summary": "短袜、袜子。",
+  "memory": "把 chaussette 和 chaussure 放在一起记，大小和用途一眼能分开。袜子用 enfiler une chaussette，鞋子用 mettre ses chaussures 或 se chausser。",
+  "origin": "历史上和表示包住腿脚的 chausse 有关。–ette 在这里有小称意味。",
+  "family": [
+   {
+    "fr": "chaussure",
+    "zh": "鞋",
+    "relation": "同族词"
+   },
+   {
+    "fr": "chausser",
+    "zh": "给……穿鞋；穿某个鞋码",
+    "relation": "同族词"
+   },
+   {
+    "fr": "chausson",
+    "zh": "便鞋；拖鞋",
+    "relation": "同族词"
+   }
+  ],
+  "senses": [
+   {
+    "pattern": "une paire de chaussettes",
+    "meaning": "一双袜子",
+    "when": "一只用 une chaussette，一双用 une paire de 加复数。",
+    "fr": "Il me faut une paire de chaussettes propres.",
+    "zh": "我需要一双干净袜子。"
+   }
+  ],
+  "references": [
+   {
+    "label": "TLFi · chaussette",
+    "url": "https://www.cnrtl.fr/etymologie/chaussette"
+   }
+  ]
+ },
+ "cuire": {
+  "name": "cuire",
+  "summary": "烹熟；使食材变熟。",
+  "senses": [
+   {
+    "meaning": "把食材做熟",
+    "pattern": "faire cuire + 食材",
+    "when": "人在做饭时，可用 faire cuire 说明正在让什么食材变熟。",
+    "fr": "Fais cuire le riz pendant quinze minutes.",
+    "zh": "把米煮十五分钟。"
+   },
+   {
+    "meaning": "用某种方式烹熟",
+    "pattern": "cuire à la vapeur / au four",
+    "when": "介词引出烹调方式。au four 是在烤箱里，à la vapeur 是用蒸汽。",
+    "fr": "Je fais cuire les légumes à la vapeur.",
+    "zh": "我把蔬菜蒸熟。"
+   },
+   {
+    "meaning": "食材正在变熟",
+    "pattern": "食材 + cuire",
+    "when": "食材自己作主语，后面可接器具或时间。",
+    "fr": "Les légumes cuisent dans la casserole.",
+    "zh": "蔬菜在锅里煮着。"
+   }
+  ]
+ }
+}

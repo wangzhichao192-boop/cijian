@@ -82,27 +82,43 @@
           ]
         ],
         "questions": [
+          "Quelle situation est présentée au début ?",
+          "Vrai ou faux ? Nora prépare la soupe pour le chat. Justifiez.",
+          "Associez : 1. rouge ; 2. gris ; 3. Minuit — A. le nom sur le collier ; B. la couleur du chat ; C. la couleur du collier.",
           "Comment le chat entre-t-il chez Nora ?",
           "Que donne Nora au chat ?",
-          "Où va Minuit à la fin ?",
           "Raconte cette visite en trois phrases."
         ],
         "answers": [
           {
+            "fr": "A. Nora vient de s’installer dans le quartier.",
+            "zh": "A。她刚搬来三天；没有经营面包店或寻找失猫。",
+            "evidence": "Nora habite depuis trois jours dans un petit appartement."
+          },
+          {
+            "fr": "Faux. La soupe est pour Nora.",
+            "zh": "错。汤是 Nora 自己的。",
+            "evidence": "Nora rit et lui explique que la soupe est pour elle."
+          },
+          {
+            "fr": "1 → C ; 2 → B ; 3 → A.",
+            "zh": "猫是灰色，项圈是红色，Minuit 是项圈上的名字。",
+            "evidence": "Sur le collier, elle lit un seul mot : Minuit."
+          },
+          {
             "fr": "Il entre par la fenêtre.",
-            "zh": "它从窗户进来。"
+            "zh": "它从窗户进来。 接受意思正确的自然改写。",
+            "evidence": "Nora habite depuis trois jours dans un petit appartement. Elle connaît deux voisins et le nom de la boulangerie. Ce soir, elle prépare une soupe, puis elle ouvre la fenêtre. Un chat gris entre et s’assoit sur sa seule chaise."
           },
           {
             "fr": "Elle lui donne un petit morceau de poulet.",
-            "zh": "她给它一小块鸡肉。"
-          },
-          {
-            "fr": "Il va dans la boulangerie fermée.",
-            "zh": "它进了已经关门的面包店。"
+            "zh": "她给它一小块鸡肉。 接受意思正确的自然改写。",
+            "evidence": "Nora pose un petit morceau de poulet dans une assiette. Le chat mange, puis regarde la casserole avec beaucoup d’intérêt. Nora rit et lui explique que la soupe est pour elle. Le chat ferme les yeux, comme un client très déçu."
           },
           {
             "fr": "Un chat gris entre chez Nora. Elle lui donne du poulet. Puis le chat va dans la boulangerie.",
-            "zh": "示例：灰猫来访，吃了鸡肉，随后去了面包店。"
+            "zh": "示例：灰猫来访，吃了鸡肉，随后去了面包店。 接受意思正确的自然改写。",
+            "evidence": "Nora habite depuis trois jours dans un petit appartement. Elle connaît deux voisins et le nom de la boulangerie. Ce soir, elle prépare une soupe, puis elle ouvre la fenêtre. Un chat gris entre et s’assoit sur sa seule chaise.\n\nNora pose un petit morceau de poulet dans une assiette. Le chat mange, puis regarde la casserole avec beaucoup d’intérêt. Nora rit et lui explique que la soupe est pour elle. Le chat ferme les yeux, comme un client très déçu.\n\nSous son cou, Nora remarque un petit collier rouge. Sur le collier, elle lit un seul mot : Minuit. À huit heures, Minuit saute par la fenêtre et traverse la rue. Il entre dans la boulangerie, qui est pourtant déjà fermée."
           }
         ],
         "notes": [
@@ -110,10 +126,12 @@
           "Minuit 是这只猫项圈上的名字。"
         ],
         "questionsZh": [
+          "开头介绍了什么情况？",
+          "判断并找依据：Nora 做汤是给猫吃。",
+          "匹配：1 红色；2 灰色；3 Minuit；A 项圈上的名字；B 猫的颜色；C 项圈的颜色。",
           "猫怎样进入 Nora 家？",
           "Nora 给猫吃了什么？",
-          "Minuit 最后去了哪里？",
-          "用三句法语讲讲这次来访。（可选）"
+          "用三句法语讲讲这次来访。"
         ]
       },
       {
@@ -190,27 +208,43 @@
           ]
         ],
         "questions": [
+          "Pourquoi Nora entre-t-elle dans la boulangerie ?",
+          "Vrai ou faux ? Le boulanger connaît le nom écrit sur le collier. Justifiez.",
+          "Remettez dans l’ordre : A. un homme appelle le chat ; B. Nora voit le chat dans une boîte ; C. le boulanger explique son nez blanc.",
           "Pourquoi le nez du chat est-il blanc ?",
           "Quel nom le boulanger donne-t-il au chat ?",
-          "Comment l’homme appelle-t-il le chat ?",
           "Raconte la découverte de Nora en trois phrases."
         ],
         "answers": [
           {
+            "fr": "A. Pour acheter du pain",
+            "zh": "A。她原本去买面包，随后才发现猫。",
+            "evidence": "Nora entre dans la boulangerie pour acheter du pain."
+          },
+          {
+            "fr": "Faux. Il ne connaît pas son nom et l’appelle Croissant.",
+            "zh": "错。面包师给猫另起了名字。",
+            "evidence": "Il ne connaît pas son nom, alors il l’appelle Croissant."
+          },
+          {
+            "fr": "B → C → A.",
+            "zh": "先发现猫，再听解释，最后有人从门前经过叫猫。",
+            "evidence": "À ce moment, un homme passe devant la porte et appelle le chat."
+          },
+          {
             "fr": "Il dort près des sacs de farine.",
-            "zh": "它睡在面粉袋附近，鼻子沾了面粉。"
+            "zh": "它睡在面粉袋附近，鼻子沾了面粉。 接受意思正确的自然改写。",
+            "evidence": "Le boulanger regarde le chat et commence à rire. Il explique que Minuit aime dormir près des sacs de farine. Nora demande si le chat habite ici depuis longtemps. Le boulanger répond que le chat vient chaque matin depuis un mois."
           },
           {
             "fr": "Il l’appelle Croissant.",
-            "zh": "他叫它 Croissant。"
-          },
-          {
-            "fr": "Il l’appelle Capitaine.",
-            "zh": "那个男人叫它 Capitaine。"
+            "zh": "他叫它 Croissant。 接受意思正确的自然改写。",
+            "evidence": "Il lui donne un peu à manger et une boîte pour dormir. Il ne connaît pas son nom, alors il l’appelle Croissant. Nora regarde le collier rouge : Minuit est toujours écrit dessus. À ce moment, un homme passe devant la porte et appelle le chat. Il lui dit bonjour et l’appelle Capitaine."
           },
           {
             "fr": "Nora retrouve Minuit à la boulangerie. Le boulanger l’appelle Croissant. Un autre homme l’appelle Capitaine.",
-            "zh": "示例：同一只猫，竟有三个名字。"
+            "zh": "示例：同一只猫，竟有三个名字。 接受意思正确的自然改写。",
+            "evidence": "Le lendemain matin, Nora entre dans la boulangerie pour acheter du pain. Derrière la caisse, Minuit dort dans une grande boîte vide. Son nez est blanc, et Nora montre son propre nez au boulanger.\n\nLe boulanger regarde le chat et commence à rire. Il explique que Minuit aime dormir près des sacs de farine. Nora demande si le chat habite ici depuis longtemps. Le boulanger répond que le chat vient chaque matin depuis un mois.\n\nIl lui donne un peu à manger et une boîte pour dormir. Il ne connaît pas son nom, alors il l’appelle Croissant. Nora regarde le collier rouge : Minuit est toujours écrit dessus. À ce moment, un homme passe devant la porte et appelle le chat. Il lui dit bonjour et l’appelle Capitaine."
           }
         ],
         "notes": [
@@ -218,10 +252,12 @@
           "Croissant 和 Capitaine 都是邻居给猫起的昵称。"
         ],
         "questionsZh": [
+          "Nora 为什么去面包店？",
+          "判断并找依据：面包师知道项圈上的名字。",
+          "排序：A 一名男子叫猫；B Nora 看见箱子里的猫；C 面包师解释白鼻子的原因。",
           "猫的鼻子为什么白了？",
           "面包师给猫起了什么名字？",
-          "那个男人怎样称呼猫？",
-          "用三句法语讲讲 Nora 的发现。（可选）"
+          "用三句法语讲讲 Nora 的发现。"
         ]
       },
       {
@@ -313,27 +349,43 @@
           ]
         ],
         "questions": [
+          "Qu’est-ce qui montre que le chat est attendu chez Paul ?",
+          "Vrai ou faux ? Le boulanger est inquiet quand il apprend où le chat passe l’après-midi. Justifiez.",
+          "Associez : 1. chez le boulanger ; 2. chez Paul ; 3. le soir avec Nora — A. du poulet ; B. le matin ; C. du poisson.",
           "Quand le chat vient-il chez Paul ?",
           "Que mange le chat chez Paul ?",
-          "Que découvrent Nora et Paul sur la journée du chat ?",
           "Raconte leur découverte en trois phrases."
         ],
         "answers": [
           {
+            "fr": "B. Une assiette est déjà sous la table.",
+            "zh": "B。盘子已经准备好，表明猫是常客。",
+            "evidence": "Dans le salon, une assiette attend déjà sous la table."
+          },
+          {
+            "fr": "Faux. Il dit : « Alors, tout va bien ».",
+            "zh": "错。面包师发现时间并不冲突，表示一切正常。",
+            "evidence": "Alors, tout va bien"
+          },
+          {
+            "fr": "1 → B ; 2 → C ; 3 → A.",
+            "zh": "面包师上午接待猫，Paul 给鱼，Nora 想到晚上的鸡肉。",
+            "evidence": "Nora pense au poulet du soir"
+          },
+          {
             "fr": "Il vient l’après-midi.",
-            "zh": "它下午来。"
+            "zh": "它下午来。 接受意思正确的自然改写。",
+            "evidence": "Paul pose du poisson dedans, et Minuit mange sans hésiter. Nora regarde le grand fauteuil bleu près de la fenêtre. « C’est sa place », dit Paul. Nora demande : « Il vient ici tous les jours ? » « Oui, l’après-midi. »"
           },
           {
             "fr": "Il mange du poisson.",
-            "zh": "它吃鱼。"
-          },
-          {
-            "fr": "Il dort chez le boulanger le matin, chez Paul l’après-midi, et mange chez Nora le soir.",
-            "zh": "上午面包店、下午 Paul 家、晚上 Nora 家：大家原来在轮流招待同一只猫。"
+            "zh": "它吃鱼。 接受意思正确的自然改写。",
+            "evidence": "Paul pose du poisson dedans, et Minuit mange sans hésiter. Nora regarde le grand fauteuil bleu près de la fenêtre. « C’est sa place », dit Paul. Nora demande : « Il vient ici tous les jours ? » « Oui, l’après-midi. »"
           },
           {
             "fr": "Paul donne du poisson au chat. Nora appelle le boulanger. Ils découvrent que Minuit passe sa journée chez plusieurs voisins.",
-            "zh": "示例：Paul 喂鱼，Nora 打电话，邻居们拼出了猫一天的行程。"
+            "zh": "示例：Paul 喂鱼，Nora 打电话，邻居们拼出了猫一天的行程。 接受意思正确的自然改写。",
+            "evidence": "L’après-midi, Nora retrouve Paul devant son immeuble. Il l’invite à prendre un café chez lui. Le chat les suit et monte l’escalier avant eux. Dans le salon, une assiette attend déjà sous la table.\n\nPaul pose du poisson dedans, et Minuit mange sans hésiter. Nora regarde le grand fauteuil bleu près de la fenêtre. « C’est sa place », dit Paul. Nora demande : « Il vient ici tous les jours ? » « Oui, l’après-midi. »\n\nNora appelle le boulanger et lui raconte la visite. Le boulanger répète : « L’après-midi ? » « Alors, tout va bien : le matin, il dort chez moi. » Nora pense au poulet du soir et regarde Paul. Tous les deux regardent le chat. Minuit commence tranquillement à se laver."
           }
         ],
         "notes": [
@@ -341,10 +393,12 @@
           "les jours、le matin、l’après-midi：这里都在说习惯性的日常。"
         ],
         "questionsZh": [
+          "什么细节表明 Paul 家早为猫作了准备？",
+          "判断并找依据：面包师得知猫下午的去处后很担心。",
+          "匹配：1 面包师那里；2 Paul 家；3 晚上 Nora 那里；A 鸡肉；B 上午；C 鱼。",
           "猫什么时候去 Paul 家？",
           "猫在 Paul 家吃什么？",
-          "Nora 和 Paul 发现猫的一天是怎样过的？",
-          "用三句法语讲讲他们的发现。（可选）"
+          "用三句法语讲讲他们的发现。"
         ]
       },
       {
@@ -421,37 +475,55 @@
           ]
         ],
         "questions": [
+          "Pourquoi Nora regarde-t-elle les fenêtres ?",
+          "Vrai ou faux ? La bibliothèque est fermée ce dimanche. Justifiez.",
+          "Associez : 1. Paul ; 2. le boulanger ; 3. Nora — A. regarde sous les voitures ; B. remarque une trace sur une porte ; C. ouvre son sac de farine.",
           "Pourquoi les voisins cherchent-ils le chat ?",
           "Quelle trace Nora voit-elle ?",
-          "Où Nora entre-t-elle ?",
           "Raconte la recherche en trois phrases."
         ],
         "answers": [
           {
+            "fr": "B. Minuit aime les entrées discrètes.",
+            "zh": "B。她根据猫喜欢悄悄进出的习惯寻找。",
+            "evidence": "car Minuit aime les entrées discrètes."
+          },
+          {
+            "fr": "Faux. Une affiche annonce qu’elle ouvre le dimanche.",
+            "zh": "错。告示说周日开放。",
+            "evidence": "une affiche annonce que la bibliothèque ouvre le dimanche."
+          },
+          {
+            "fr": "1 → A ; 2 → C ; 3 → B.",
+            "zh": "各人根据猫的习惯，用不同方式寻找。",
+            "evidence": "Paul appelle Capitaine et regarde sous les voitures."
+          },
+          {
             "fr": "Le chat ne vient pas comme d’habitude.",
-            "zh": "猫没有像平时那样来。"
+            "zh": "猫没有像平时那样来。 接受意思正确的自然改写。",
+            "evidence": "Dimanche matin, la chaise de Nora reste vide. À midi, Paul descend avec une assiette de poisson encore pleine. Devant la boulangerie, le boulanger les attend, un peu inquiet."
           },
           {
             "fr": "Elle voit une trace blanche sur la porte.",
-            "zh": "她在门上看到一个白印。"
-          },
-          {
-            "fr": "Elle entre dans la bibliothèque du quartier.",
-            "zh": "她进入街区图书馆。"
+            "zh": "她在门上看到一个白印。 接受意思正确的自然改写。",
+            "evidence": "Au bout de la rue, elle remarque une trace blanche sur une porte. C’est la porte de la petite bibliothèque du quartier. Sur la vitre, une affiche annonce que la bibliothèque ouvre le dimanche. Nora pousse la porte et entend une femme parler doucement. Elle demande à quelqu’un de laisser sa place aux lecteurs."
           },
           {
             "fr": "Les voisins cherchent le chat. Nora remarque une trace blanche. Elle entre dans la bibliothèque.",
-            "zh": "示例：邻居找猫，Nora 顺着白印找到图书馆。"
+            "zh": "示例：邻居找猫，Nora 顺着白印找到图书馆。 接受意思正确的自然改写。",
+            "evidence": "Dimanche matin, la chaise de Nora reste vide. À midi, Paul descend avec une assiette de poisson encore pleine. Devant la boulangerie, le boulanger les attend, un peu inquiet.\n\nIls cherchent ensemble dans la rue, mais personne ne voit le chat. Paul appelle Capitaine et regarde sous les voitures. Le boulanger appelle Croissant et ouvre son sac de farine. Nora préfère regarder les fenêtres, car Minuit aime les entrées discrètes.\n\nAu bout de la rue, elle remarque une trace blanche sur une porte. C’est la porte de la petite bibliothèque du quartier. Sur la vitre, une affiche annonce que la bibliothèque ouvre le dimanche. Nora pousse la porte et entend une femme parler doucement. Elle demande à quelqu’un de laisser sa place aux lecteurs."
           }
         ],
         "notes": [
           "une trace：痕迹；une vitre：窗玻璃。"
         ],
         "questionsZh": [
+          "Nora 为什么留意窗户？",
+          "判断并找依据：图书馆这个周日关门。",
+          "匹配：A 查看车底；B 注意到门上的痕迹；C 打开面粉袋。",
           "邻居们为什么寻找猫？",
           "Nora 发现什么痕迹？",
-          "Nora 走进了哪里？",
-          "用三句法语讲讲寻找过程。（可选）"
+          "用三句法语讲讲寻找过程。"
         ]
       },
       {
@@ -528,37 +600,55 @@
           ]
         ],
         "questions": [
+          "Qui est Lucie ?",
+          "Vrai ou faux ? Le chat reste toujours attentif pendant les histoires. Justifiez.",
+          "Associez les lieux ou objets : 1. Paul ; 2. le boulanger ; 3. Lucie — A. une boîte ; B. un fauteuil ; C. la bibliothèque.",
           "Chez qui Minuit habite-t-il ?",
           "Pourquoi vient-il à la bibliothèque le dimanche ?",
-          "Que dit Nora sur les goûts du chat ?",
           "Explique les différents noms du chat en trois phrases."
         ],
         "answers": [
           {
+            "fr": "B. Une employée de la bibliothèque chez qui habite Minuit",
+            "zh": "B。她在图书馆工作，也是猫真正住处的主人。",
+            "evidence": "Lucie connaît bien le chat, car il habite chez elle."
+          },
+          {
+            "fr": "Faux. Il vient surtout dormir au milieu des enfants.",
+            "zh": "错。叙述紧接着用 surtout dormir 作了幽默修正。",
+            "evidence": "il vient surtout dormir au milieu des enfants."
+          },
+          {
+            "fr": "1 → B ; 2 → A ; 3 → C.",
+            "zh": "Paul 有扶手椅，面包师有箱子，Lucie 在图书馆工作。",
+            "evidence": "Paul montre la photo du fauteuil, et le boulanger parle de sa boîte."
+          },
+          {
             "fr": "Il habite chez Lucie.",
-            "zh": "它住在 Lucie 家。"
+            "zh": "它住在 Lucie 家。 接受意思正确的自然改写。",
+            "evidence": "Nora regarde Paul, puis le boulanger : encore un autre nom. Lucie connaît bien le chat, car il habite chez elle. Son vrai nom est Minuit, et son collier porte son nom. Elle habite derrière la bibliothèque et laisse sa fenêtre ouverte."
           },
           {
             "fr": "Il vient pendant les histoires pour les enfants, surtout pour dormir.",
-            "zh": "它在儿童故事时间过来，主要是睡觉。"
-          },
-          {
-            "fr": "Elle dit qu’il aime les cuisines de ses voisins.",
-            "zh": "她说猫很喜欢邻居们的厨房。"
+            "zh": "它在儿童故事时间过来，主要是睡觉。 接受意思正确的自然改写。",
+            "evidence": "Le dimanche, Minuit vient écouter les histoires pour les enfants. Enfin, il vient surtout dormir au milieu des enfants. Paul montre la photo du fauteuil, et le boulanger parle de sa boîte. Lucie rit et dit que Minuit aime beaucoup ses voisins. Nora précise que Minuit aime aussi beaucoup leurs cuisines."
           },
           {
             "fr": "Son vrai nom est Minuit. Paul l’appelle Capitaine et le boulanger l’appelle Croissant. À la bibliothèque, c’est le Professeur.",
-            "zh": "示例：一个真名，外加邻居们起的不同昵称。"
+            "zh": "示例：一个真名，外加邻居们起的不同昵称。 接受意思正确的自然改写。",
+            "evidence": "Minuit est là, sur une chaise, devant un livre ouvert. La femme se présente : elle s’appelle Lucie et travaille ici. Elle explique que le Professeur occupe souvent la meilleure place.\n\nNora regarde Paul, puis le boulanger : encore un autre nom. Lucie connaît bien le chat, car il habite chez elle. Son vrai nom est Minuit, et son collier porte son nom. Elle habite derrière la bibliothèque et laisse sa fenêtre ouverte.\n\nLe dimanche, Minuit vient écouter les histoires pour les enfants. Enfin, il vient surtout dormir au milieu des enfants. Paul montre la photo du fauteuil, et le boulanger parle de sa boîte. Lucie rit et dit que Minuit aime beaucoup ses voisins. Nora précise que Minuit aime aussi beaucoup leurs cuisines."
           }
         ],
         "notes": [
           "le Professeur：教授，这里是昵称；au milieu de：在……中间。"
         ],
         "questionsZh": [
+          "Lucie 是谁？",
+          "判断并找依据：讲故事时猫始终专心听。",
+          "匹配人物与相关物品／地点：A 箱子；B 扶手椅；C 图书馆。",
           "Minuit 住在谁家？",
           "它星期天为什么来图书馆？",
-          "Nora 怎样形容猫的喜好？",
-          "用三句法语介绍猫的几个名字。（可选）"
+          "用三句法语介绍猫的几个名字。"
         ]
       },
       {
@@ -635,37 +725,55 @@
           ]
         ],
         "questions": [
+          "Pourquoi Lucie veut-elle changer les habitudes des voisins ?",
+          "Vrai ou faux ? Les voisins ne peuvent plus accueillir Minuit chez eux. Justifiez.",
+          "Associez : 1. Paul ; 2. Lucie ; 3. le boulanger — A. du pain et un gâteau ; B. deux chaises ; C. une chaise.",
           "Comment Nora trouve-t-elle assez de chaises ?",
           "Que demande Lucie aux voisins ?",
-          "Où dort Minuit à la fin ?",
           "Raconte la fin de l’histoire en trois phrases."
         ],
         "answers": [
           {
+            "fr": "A. Le chat mange trop.",
+            "zh": "A。猫在家已有饭吃，多处投喂让它吃得太多。",
+            "evidence": "Minuit a déjà ses repas chez elle et mange maintenant beaucoup trop."
+          },
+          {
+            "fr": "Faux. Ils peuvent lui offrir une place pour dormir et des caresses.",
+            "zh": "错。仍可留它睡觉、抚摸它，只是不再喂食。",
+            "evidence": "Ils peuvent toujours lui offrir une place pour dormir et des caresses."
+          },
+          {
+            "fr": "1 → B ; 2 → C ; 3 → A.",
+            "zh": "Paul 两把椅子，Lucie 一把，面包师带食物。",
+            "evidence": "Paul apporte deux chaises, et Lucie en apporte une autre."
+          },
+          {
             "fr": "Paul apporte deux chaises et Lucie en apporte une.",
-            "zh": "Paul 带来两把，Lucie 带来一把，加上 Nora 原有的一把正好四把。"
+            "zh": "Paul 带来两把，Lucie 带来一把，加上 Nora 原有的一把正好四把。 接受意思正确的自然改写。",
+            "evidence": "Le soir, Nora invite ses trois voisins à manger chez elle. Paul apporte deux chaises, et Lucie en apporte une autre. Le boulanger arrive avec du pain et un gâteau au chocolat."
           },
           {
             "fr": "Elle leur propose de ne plus donner à manger à Minuit.",
-            "zh": "她提议邻居们别再喂猫，因为它在家已有饭吃。"
-          },
-          {
-            "fr": "Il dort dans la boîte vide du gâteau.",
-            "zh": "它睡在空蛋糕盒里。"
+            "zh": "她提议邻居们别再喂猫，因为它在家已有饭吃。 接受意思正确的自然改写。",
+            "evidence": "Cette fois, il y a quatre personnes et quatre chaises. Nora prépare sa soupe, et tout le monde parle du chat. Lucie remercie ses voisins, mais propose de ne plus lui donner à manger. Minuit a déjà ses repas chez elle et mange maintenant beaucoup trop."
           },
           {
             "fr": "Les voisins mangent ensemble chez Nora. Ils décident de ne plus nourrir Minuit. Le chat préfère dormir dans la boîte du gâteau.",
-            "zh": "示例：邻居们聚餐，猫选择了蛋糕盒当床。"
+            "zh": "示例：邻居们聚餐，猫选择了蛋糕盒当床。 接受意思正确的自然改写。",
+            "evidence": "Le soir, Nora invite ses trois voisins à manger chez elle. Paul apporte deux chaises, et Lucie en apporte une autre. Le boulanger arrive avec du pain et un gâteau au chocolat.\n\nCette fois, il y a quatre personnes et quatre chaises. Nora prépare sa soupe, et tout le monde parle du chat. Lucie remercie ses voisins, mais propose de ne plus lui donner à manger. Minuit a déjà ses repas chez elle et mange maintenant beaucoup trop.\n\nIls peuvent toujours lui offrir une place pour dormir et des caresses. Nora regarde sa chaise et demande où le chat va s’installer. Personne ne répond, car un bruit vient de la cuisine. Minuit dort déjà dans la boîte vide du gâteau. Devant lui, sur le carton, Nora écrit son cinquième nom : Monsieur le Directeur."
           }
         ],
         "notes": [
           "une caresse：抚摸；s’installer：坐好、安顿下来。"
         ],
         "questionsZh": [
+          "Lucie 为什么希望邻居改变习惯？",
+          "判断并找依据：邻居以后不能再接待 Minuit。",
+          "匹配每位客人带来的东西：A 面包和蛋糕；B 两把椅子；C 一把椅子。",
           "Nora 怎样凑齐足够的椅子？",
           "Lucie 向邻居们提出什么请求？",
-          "Minuit 最后在哪里睡着了？",
-          "用三句法语讲讲故事结尾。（可选）"
+          "用三句法语讲讲故事结尾。"
         ]
       }
     ],

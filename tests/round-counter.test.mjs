@@ -77,7 +77,8 @@ test('a newly opened or synchronized remaining group shows its own actual count 
 });
 
 test('voluntary practice has a question number without any pool-size denominator and remains uncapped', () => {
-  const {cards, words} = fixture(160);
+  const {cards, words} = fixture(260);
+  for (const word of words.slice(160)) word.review.suggestedDate = '2026-10-28';
   const originalPlan = dailyReviewPlan(cards, {words, today});
   const events = originalPlan.items.map(({card}, index) => quiz(card, index));
   const plan = dailyReviewPlan(cards, {words, events, today});

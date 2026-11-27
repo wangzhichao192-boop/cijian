@@ -264,5 +264,74 @@
     "duration": 49.783,
     "method": "ElevenLabs exact character timestamps",
     "voiceId": "IKne3meq5aSn9XLyUdCD"
+  },
+  "topic-kitchen-k01": {
+    "paragraphs": [
+      "Vendredi soir, il pleut et Léa n’a aucune envie de sortir. Elle a invité sa voisine Maya à dîner, mais le réfrigérateur est presque vide : quelques carottes, deux pommes de terre et un oignon. Tom propose de commander une pizza.",
+      "« On peut quand même préparer une soupe ! » répond Léa. Tom lave les légumes dans l’évier, puis les épluche. Sur une planche à découper, il coupe les carottes en petits morceaux. Léa lui demande de faire des morceaux de taille semblable.",
+      "Pendant ce temps, elle fait revenir l’oignon dans une casserole avec un peu d’huile. Quand il devient tendre, elle ajoute les légumes et de l’eau. Tom veut mettre le couvercle et partir, mais Léa l’appelle : il faut d’abord attendre que l’eau commence à bouillir.",
+      "Quand de grosses bulles apparaissent, Léa baisse le feu. La soupe doit maintenant mijoter doucement. « Faire bouillir et laisser mijoter, ce n’est donc pas la même chose ? » demande Tom. Il reste près de la casserole et mélange de temps en temps.",
+      "Les légumes sont enfin tendres. Léa les mixe, puis goûte la soupe. Elle a mis un peu trop de sel ! Tom verse alors un peu d’eau chaude et mélange encore. Ils goûtent à nouveau : cette fois, la soupe leur plaît.",
+      "Maya arrive avec du pain. Tom pose les bols et les cuillères sur la table ; Léa apporte la casserole. Leur voisine demande la recette. Tom sourit : « Très simple : des légumes, un peu de patience… et quelqu’un pour surveiller le sel ! »"
+    ],
+    "src": "audio/45bbd9cd3c055adf922e.mp3",
+    "paragraphStarts": [
+      0,
+      14.0,
+      28.651,
+      44.952,
+      65.559,
+      81.07
+    ],
+    "duration": 99.427846,
+    "method": "ElevenLabs exact character timestamps; local denoise preserves timeline",
+    "voiceId": "DbbNuBL7lf62XwY7arQb",
+    "voiceName": "Hugo"
+  },
+  "topic-kitchen-k02": {
+    "paragraphs": [
+      "Samedi midi, Tom a faim, mais il ne veut pas passer une heure dans la cuisine. Il trouve des champignons et du pain de la veille. Léa lui propose de préparer des tartines chaudes. « Cette fois, je m’occupe de la poêle ! » annonce-t-il.",
+      "Il nettoie les champignons, les sèche et les coupe en tranches. Léa hache un peu de persil sur la planche à découper. Elle sort deux assiettes et une spatule en bois pendant que Tom verse un peu d’huile dans la poêle.",
+      "Dès que l’huile est chaude, Tom ajoute tous les champignons. La poêle est trop pleine : les morceaux se touchent et de l’eau s’accumule au fond. « Ils ne dorent pas du tout ! » se plaint-il. Léa lui conseille d’en retirer une partie.",
+      "Tom garde seulement une couche de champignons dans la poêle. Il les fait sauter à feu assez vif et les retourne avec la spatule. Peu à peu, ils prennent une belle couleur. Il fait ensuite cuire le reste de la même manière.",
+      "Léa fait griller le pain. Tom voudrait ajouter le persil tout de suite, mais elle préfère le mettre à la fin. Ils salent, poivrent et mélangent les deux portions de champignons. La cuisine sent si bon que leur voisin frappe à la porte.",
+      "Ils partagent les tartines à trois. Tom explique fièrement qu’il a fait sauter les champignons : il n’a pas rempli la poêle d’huile pour les faire frire. Le voisin demande une deuxième tartine. Tom regarde Léa : « Heureusement qu’on n’a pas commandé de pizza ! »"
+    ],
+    "src": "audio/dca27e3296f59146f0fd.mp3",
+    "paragraphStarts": [
+      0,
+      9.809,
+      19.91,
+      30.289,
+      41.505,
+      52.511
+    ],
+    "duration": 63.808435,
+    "method": "ElevenLabs exact character timestamps; local denoise preserves timeline",
+    "voiceId": "5Qfm4RqcAer0xoyWtoHC",
+    "voiceName": "Maxime"
+  },
+  "topic-kitchen-k03": {
+    "paragraphs": [
+      "Dimanche, Léa et Tom invitent deux amis à dîner. Ils veulent préparer des légumes de deux façons : des pommes de terre rôties au four et du brocoli à la vapeur. Tom pense qu’il suffit de tout commencer en même temps pour manger ensemble.",
+      "Léa n’est pas de cet avis. Elle allume d’abord le four. Tom épluche les pommes de terre, les coupe et les mélange avec un peu d’huile et des herbes. Il les met dans un plat, puis glisse le plat dans le four.",
+      "Pendant que les pommes de terre cuisent, Léa lave le brocoli et le coupe en petits bouquets. Elle verse de l’eau dans une casserole, pose un panier vapeur au-dessus et vérifie que les légumes ne touchent pas l’eau. Tom prépare les assiettes.",
+      "Un peu plus tard, Léa allume la plaque de cuisson. L’eau chauffe, puis la vapeur monte vers le panier. Tom veut ouvrir le couvercle toutes les minutes pour regarder. « Laisse-le fermé un moment, sinon la vapeur s’échappe ! » lui dit Léa.",
+      "Les amis arrivent. Une personne sort le yaourt du réfrigérateur, une autre coupe du citron. Ensemble, ils préparent une sauce avec du poivre et un peu de sel. Tom vérifie les pommes de terre ; Léa goûte un petit morceau de brocoli.",
+      "Tout est prêt presque en même temps. Les pommes de terre sont dorées, le brocoli est tendre et la sauce apporte de la fraîcheur. À table, Tom résume sa leçon : « Au four, à la vapeur… chaque méthode a son rythme. Heureusement que Léa a pensé à commencer par le four ! »"
+    ],
+    "src": "audio/c3122564fd6476fbb7e2.mp3",
+    "paragraphStarts": [
+      0,
+      14.44,
+      26.143,
+      39.646,
+      53.346,
+      67.812
+    ],
+    "duration": 85.031474,
+    "method": "ElevenLabs exact character timestamps; local denoise preserves timeline",
+    "voiceId": "yG4Uc56cLYQyZFnWaYv2",
+    "voiceName": "Kael"
   }
 }

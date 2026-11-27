@@ -1,0 +1,211 @@
+{
+  "versions": [
+    {
+      "revision": 1,
+      "readings": [
+        {
+          "id": "k01",
+          "title": "Une soupe du soir",
+          "titleZh": "晚上的热汤",
+          "level": "A2",
+          "panel": 0,
+          "text": "Léa coupe une carotte. Elle la met dans une casserole d’eau. La soupe mijote. Tom met les bols sur la table.",
+          "translation": "莱娅切好一根胡萝卜。她把它放进装着水的长柄锅。汤慢慢炖着。汤姆把碗摆上桌。",
+          "terms": [
+            "couper",
+            "casserole",
+            "mijoter"
+          ],
+          "notes": [
+            "la 指 une carotte，不是 casserole。",
+            "mijote 是 mijoter 的现在时。",
+            "mettre les bols sur la table：把碗摆上桌。"
+          ],
+          "questions": [
+            {
+              "kind": "主旨选择",
+              "fr": "Que prépare Léa ?",
+              "zh": "她在做什么？",
+              "answer": "Une soupe. — 一份汤。",
+              "explanation": "根据 La soupe mijote。",
+              "options": [
+                "Une soupe.",
+                "Une salade.",
+                "Un gâteau."
+              ]
+            },
+            {
+              "kind": "判断并找依据",
+              "fr": "Tom coupe la carotte. Vrai ou faux ?",
+              "zh": "汤姆切胡萝卜，对吗？",
+              "answer": "Faux. Léa coupe la carotte.",
+              "explanation": "第一句的主语是 Léa。"
+            },
+            {
+              "kind": "步骤排序",
+              "fr": "Mettez dans l’ordre : la soupe mijote / Léa coupe / Léa met dans la casserole.",
+              "zh": "把三步按顺序排列。",
+              "answer": "Léa coupe → elle met dans la casserole → la soupe mijote.",
+              "explanation": "按正文动作顺序。"
+            },
+            {
+              "kind": "表达回忆",
+              "fr": "Que fait Léa avec la carotte ?",
+              "zh": "遮住正文回忆：莱娅如何处理胡萝卜？",
+              "answer": "Elle la coupe et la met dans une casserole.",
+              "explanation": "保留切、放入锅两步即可。"
+            },
+            {
+              "kind": "表达回忆",
+              "fr": "Que fait Tom ?",
+              "zh": "遮住正文回忆：汤姆做什么？",
+              "answer": "Il met les bols sur la table.",
+              "explanation": "需要人物＋摆碗的动作。"
+            },
+            {
+              "kind": "表达回忆",
+              "fr": "Racontez la scène en deux phrases.",
+              "zh": "用两句法语复述。",
+              "answer": "Léa prépare une soupe de carotte. Tom met les bols sur la table.",
+              "explanation": "示例不是本人作答；接受合理改写。"
+            }
+          ]
+        },
+        {
+          "id": "k02",
+          "title": "Des champignons à la poêle",
+          "titleZh": "一锅香煎蘑菇",
+          "level": "A2",
+          "panel": 1,
+          "text": "Tom chauffe un peu d’huile dans une poêle. Il fait sauter des champignons et remue avec une spatule. Léa apporte le pain.",
+          "translation": "汤姆在平底锅里加热少许油。他快炒蘑菇，并用锅铲翻动。莱娅拿来面包。",
+          "terms": [
+            "poêle",
+            "sauter",
+            "spatule"
+          ],
+          "notes": [
+            "un peu de + huile → un peu d’huile：少许油。",
+            "fait sauter：faire 随主语变位，sauter 保持不定式。",
+            "remuer：搅动、翻动。"
+          ],
+          "questions": [
+            {
+              "kind": "主旨选择",
+              "fr": "Quel plat prépare Tom ?",
+              "zh": "汤姆做什么菜？",
+              "answer": "Des champignons sautés. — 炒蘑菇。",
+              "explanation": "核心动作 fait sauter des champignons。",
+              "options": [
+                "Des champignons sautés.",
+                "Un poulet rôti.",
+                "Une soupe."
+              ]
+            },
+            {
+              "kind": "判断并找依据",
+              "fr": "Tom utilise beaucoup d’huile. Vrai ou faux ?",
+              "zh": "他用了很多油，对吗？",
+              "answer": "Faux. Il utilise un peu d’huile.",
+              "explanation": "un peu 表示少量。"
+            },
+            {
+              "kind": "信息匹配",
+              "fr": "Associez : Tom / Léa — apporte le pain / fait sauter les champignons.",
+              "zh": "匹配人物与动作。",
+              "answer": "Tom fait sauter les champignons ; Léa apporte le pain.",
+              "explanation": "根据两个不同主语。"
+            },
+            {
+              "kind": "表达回忆",
+              "fr": "Quels objets Tom utilise-t-il ?",
+              "zh": "遮住正文回忆：汤姆使用哪些器具？",
+              "answer": "Il utilise une poêle et une spatule.",
+              "explanation": "两件器具都来自正文。"
+            },
+            {
+              "kind": "表达回忆",
+              "fr": "Que fait Léa ?",
+              "zh": "遮住正文回忆：莱娅做什么？",
+              "answer": "Elle apporte le pain.",
+              "explanation": "不虚构莱娅炒菜。"
+            },
+            {
+              "kind": "表达回忆",
+              "fr": "Racontez la préparation en deux phrases.",
+              "zh": "用两句法语复述做菜过程。",
+              "answer": "Tom chauffe un peu d’huile. Il fait sauter des champignons avec une spatule.",
+              "explanation": "过程正确、表达清楚即可。"
+            }
+          ]
+        },
+        {
+          "id": "k03",
+          "title": "Un dîner à la vapeur",
+          "titleZh": "一顿蒸菜晚饭",
+          "level": "A2",
+          "panel": 2,
+          "text": "Léa pose le brocoli dans le panier vapeur, au-dessus de l’eau. Tom prépare les assiettes. À table !",
+          "translation": "莱娅把西兰花放在水面上方的蒸篮里。汤姆准备盘子。开饭啦！",
+          "terms": [
+            "vapeur"
+          ],
+          "notes": [
+            "au-dessus de：在……上方；菜没有泡在水里。",
+            "prépare：préparer 的现在时，准备。",
+            "À table !：开饭啦！"
+          ],
+          "questions": [
+            {
+              "kind": "主旨选择",
+              "fr": "Comment les légumes sont-ils cuits ?",
+              "zh": "蔬菜如何做熟？",
+              "answer": "À la vapeur. — 蒸熟。",
+              "explanation": "蒸篮在水上方。",
+              "options": [
+                "À la vapeur.",
+                "Au four.",
+                "Dans un bain d’huile."
+              ]
+            },
+            {
+              "kind": "判断并找依据",
+              "fr": "Le brocoli est dans l’eau. Vrai ou faux ?",
+              "zh": "西兰花泡在水里，对吗？",
+              "answer": "Faux. Il est dans le panier, au-dessus de l’eau.",
+              "explanation": "明确区分食物在上、水在下。"
+            },
+            {
+              "kind": "信息匹配",
+              "fr": "Associez : Léa / Tom — prépare les assiettes / pose le brocoli.",
+              "zh": "匹配人物与动作。",
+              "answer": "Léa pose le brocoli ; Tom prépare les assiettes.",
+              "explanation": "根据正文两位人物的分工。"
+            },
+            {
+              "kind": "表达回忆",
+              "fr": "Où Léa pose-t-elle le brocoli ?",
+              "zh": "遮住正文回忆：她把西兰花放在哪里？",
+              "answer": "Elle le pose dans le panier vapeur, au-dessus de l’eau.",
+              "explanation": "关键是蒸篮而非水中。"
+            },
+            {
+              "kind": "表达回忆",
+              "fr": "Que dit-on pour annoncer le repas ?",
+              "zh": "遮住正文回忆：如何招呼开饭？",
+              "answer": "À table !",
+              "explanation": "这是日常招呼，不要求逐字复述其他句子。"
+            },
+            {
+              "kind": "表达回忆",
+              "fr": "Racontez la scène en deux phrases.",
+              "zh": "用两句法语复述。",
+              "answer": "Léa fait cuire du brocoli à la vapeur. Tom prépare les assiettes pour le dîner.",
+              "explanation": "可用专题所学表达改写。"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

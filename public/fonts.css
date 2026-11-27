@@ -1,6 +1,6 @@
-@font-face{font-family:'Cijian Serif';src:url('fonts/cijian-serif-400.woff2') format('woff2');font-weight:400;font-style:normal;font-display:swap}
-@font-face{font-family:'Cijian Serif';src:url('fonts/cijian-serif-600.woff2') format('woff2');font-weight:600;font-style:normal;font-display:swap}
-@font-face{font-family:'Cijian UI';src:url('fonts/cijian-ui-400.woff2') format('woff2');font-weight:400;font-style:normal;font-display:swap}
-@font-face{font-family:'Cijian UI';src:url('fonts/cijian-ui-600.woff2') format('woff2');font-weight:600;font-style:normal;font-display:swap}
-@font-face{font-family:'Cijian Latin';src:url('fonts/cijian-latin-400.woff2') format('woff2');font-weight:400;font-style:normal;font-display:swap}
-@font-face{font-family:'Cijian Latin';src:url('fonts/cijian-latin-600.woff2') format('woff2');font-weight:600;font-style:normal;font-display:swap}
+@font-face{font-family:'Cijian Serif';src:url('fonts/cijian-serif-400.woff2?v=304797bbf00e') format('woff2');font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:'Cijian Serif';src:url('fonts/cijian-serif-600.woff2?v=8ee62d03d83c') format('woff2');font-weight:600;font-style:normal;font-display:swap}
+@font-face{font-family:'Cijian UI';src:url('fonts/cijian-ui-400.woff2?v=5d06211faaae') format('woff2');font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:'Cijian UI';src:url('fonts/cijian-ui-600.woff2?v=ac4d8fdb4dfd') format('woff2');font-weight:600;font-style:normal;font-display:swap}
+@font-face{font-family:'Cijian Latin';src:url('fonts/cijian-latin-400.woff2?v=f136507ccdd5') format('woff2');font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:'Cijian Latin';src:url('fonts/cijian-latin-600.woff2?v=b6213ad44ffa') format('woff2');font-weight:600;font-style:normal;font-display:swap}

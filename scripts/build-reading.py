@@ -1,7 +1,9 @@
 """Publish curated reading and event summaries; never raw conversations or local links."""
-import json,re
+import json,re,sys
 from pathlib import Path
-root=Path(__file__).resolve().parents[1]; workspace=root.parent.parent
+sys.path.insert(0,str(Path(__file__).resolve().parent))
+from study_paths import resolve_study_root
+root=Path(__file__).resolve().parents[1]; workspace=resolve_study_root(root)
 p=root/'public/data.json';data=json.loads(p.read_text());words=data['words']; byid={w['id']:w for w in words}
 def clean(s):
  s=re.sub(r'\[([^\]]+)\]\([^)]*\)',r'\1',s)
@@ -20,7 +22,7 @@ overview={}
 for line in record.split('## 学习事件总览',1)[1].split('<a id=',1)[0].splitlines():
  cells=[x.strip() for x in line.split('|')[1:-1]]
  if len(cells)==5:overview[cells[0]]=cells
-article_events={'01':'S001','02':'R002','03':'W001','04':'R004','05':'R005','06':'R006','08':'R008','09':'R009','10':'R010'}
+article_events={'01':'S001','02':'R002','03':'W001','04':'R004','05':'R005','06':'R006','08':'R008','09':'R009','10':'R010','11':'R012'}
 def completed(eid):
  cells=overview.get(eid,[])
  return bool(cells and ('全文已完成' in cells[3] or '已完成阅读' in cells[3]))
@@ -43,6 +45,10 @@ for file in sorted((workspace/'阅读文本').glob('*.md')):
   assert reference['paragraphs']==article['paragraphs'] and reference['questions']==article['questions'], 'Recheck answers after article edits: '+article['id']
   assert len(reference['answers'])==len(article['questions']) and all(x['fr'] and x['zh'] for x in reference['answers'])
   article['answers']=reference['answers']
+ if num=='11':
+  article['titleZh']='大厅里的一局牌'
+  audio_index=json.loads((root/'public/audio-index.json').read_text())['recordings']
+  article['audioStatus']='ready' if '\n\n'.join(article['paragraphs']) in audio_index else 'pending'
  article['eventId']=article_events.get(num)
  dates=re.findall(r'\d{4}-\d{2}-\d{2}',overview.get(article_events.get(num),['',''])[1])
  article['completedDate']=dates[0] if completed(article_events.get(num)) and dates else None
@@ -62,6 +68,20 @@ for book in books:
         articles.append({'id':c['id'],'number':str(c['number']).zfill(2),'title':c['title'],'titleZh':c['titleZh'],'level':book['level'],'kind':'读书','status':'待阅读','bookId':book['id'],'chapter':c['number'],'audioStatus':'ready' if c['id'] in book.get('audioReadyChapterIds',[]) else 'pending','paragraphs':paragraphs,'translation':[' '.join(s['zh'] for s in p) for p in c['paragraphs']],'questions':c['questions'],'questionsZh':c['questionsZh'],'answers':c['answers'],'notes':c['notes'],'eventId':None,'completedDate':None,'wordCount':count})
         chapter_ids.append(c['id'])
     data['books'].append({k:v for k,v in book.items() if k!='chapters'}|{'chapterIds':chapter_ids})
+
+# Exercise source is pinned to the unchanged body; mixed comprehension and recall stay separate.
+exercise_source=json.loads((root/'scripts/reading-exercises.json').read_text())
+for article in articles:
+    exercises=exercise_source[article['id']]
+    assert exercises['paragraphs']==article['paragraphs'], 'Recheck exercises after body edits: '+article['id']
+    items=exercises['items']
+    assert 3<=sum(q['group']=='mixed' for q in items)<=5
+    assert sum(q['group']=='expression' for q in items)==3
+    assert [q['fr'] for q in items]==article['questions']
+    assert all(q['answer']['evidence'] in '\n\n'.join(article['paragraphs']) for q in items)
+    article['exerciseItems']=items
+    article['exerciseRevision']=exercises['revision']
+    article['questionsZh']=[q['zh'] for q in items]
 
 # Keep earlier example selections stable; use verified sentence boundaries and translations for new readings.
 reading_help=json.loads((root/'scripts/reading-help.json').read_text())

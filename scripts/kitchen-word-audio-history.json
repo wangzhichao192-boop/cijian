@@ -1,0 +1,226 @@
+{
+  "date": "2026-11-17",
+  "reason": "User requested replacing kitchen title audio; cuire old recording pronounced like English",
+  "previousRecordings": {
+    "cuire": {
+      "src": "audio/909e2a1f1fb6db5777b6.mp3",
+      "voice": "male",
+      "voiceName": "Roger",
+      "model": "eleven_flash_v2_5",
+      "language": "fr",
+      "verifiedText": "cuire",
+      "topic": "kitchen",
+      "alignmentVerified": true
+    },
+    "faire bouillir": {
+      "src": "audio/7abe313ffcabf7af8ddb.mp3",
+      "voice": "male",
+      "voiceName": "Roger",
+      "model": "eleven_flash_v2_5",
+      "language": "fr",
+      "verifiedText": "faire bouillir",
+      "topic": "kitchen",
+      "alignmentVerified": true
+    },
+    "cuire à la vapeur": {
+      "src": "audio/924616d4a75ab89f6e2c.mp3",
+      "voice": "male",
+      "voiceName": "Roger",
+      "model": "eleven_flash_v2_5",
+      "language": "fr",
+      "verifiedText": "cuire à la vapeur",
+      "topic": "kitchen",
+      "alignmentVerified": true
+    },
+    "faire sauter": {
+      "src": "audio/5f56e001820982b4602d.mp3",
+      "voice": "male",
+      "voiceName": "Roger",
+      "model": "eleven_flash_v2_5",
+      "language": "fr",
+      "verifiedText": "faire sauter",
+      "topic": "kitchen",
+      "alignmentVerified": true
+    },
+    "frire": {
+      "src": "audio/dc2c34d73ce20068aa18.mp3",
+      "voice": "male",
+      "voiceName": "Roger",
+      "model": "eleven_flash_v2_5",
+      "language": "fr",
+      "verifiedText": "frire",
+      "topic": "kitchen",
+      "alignmentVerified": true
+    },
+    "griller": {
+      "src": "audio/09de39632fb5b8022612.mp3",
+      "voice": "male",
+      "voiceName": "Roger",
+      "model": "eleven_flash_v2_5",
+      "language": "fr",
+      "verifiedText": "griller",
+      "topic": "kitchen",
+      "alignmentVerified": true
+    },
+    "rôtir": {
+      "src": "audio/f0f39b525cd31078426d.mp3",
+      "voice": "male",
+      "voiceName": "Roger",
+      "model": "eleven_flash_v2_5",
+      "language": "fr",
+      "verifiedText": "rôtir",
+      "topic": "kitchen",
+      "alignmentVerified": true
+    },
+    "mijoter": {
+      "src": "audio/75c045884f821ba6284c.mp3",
+      "voice": "male",
+      "voiceName": "Roger",
+      "model": "eleven_flash_v2_5",
+      "language": "fr",
+      "verifiedText": "mijoter",
+      "topic": "kitchen",
+      "alignmentVerified": true
+    },
+    "couper": {
+      "src": "audio/c94aa74adfa8317e23ed.mp3",
+      "voice": "male",
+      "voiceName": "Roger",
+      "model": "eleven_flash_v2_5",
+      "language": "fr",
+      "verifiedText": "couper",
+      "topic": "kitchen",
+      "alignmentVerified": true
+    },
+    "éplucher": {
+      "src": "audio/28cf51ffda96b4498144.mp3",
+      "voice": "male",
+      "voiceName": "Roger",
+      "model": "eleven_flash_v2_5",
+      "language": "fr",
+      "verifiedText": "éplucher",
+      "topic": "kitchen",
+      "alignmentVerified": true
+    },
+    "hacher": {
+      "src": "audio/4cfb3cdad20a06c6d714.mp3",
+      "voice": "male",
+      "voiceName": "Roger",
+      "model": "eleven_flash_v2_5",
+      "language": "fr",
+      "verifiedText": "hacher",
+      "topic": "kitchen",
+      "alignmentVerified": true
+    },
+    "mélanger": {
+      "src": "audio/3f693ac7daed5d4692e3.mp3",
+      "voice": "male",
+      "voiceName": "Roger",
+      "model": "eleven_flash_v2_5",
+      "language": "fr",
+      "verifiedText": "mélanger",
+      "topic": "kitchen",
+      "alignmentVerified": true
+    },
+    "une poêle": {
+      "src": "audio/da036642fe306719fe18.mp3",
+      "voice": "male",
+      "voiceName": "Roger",
+      "model": "eleven_flash_v2_5",
+      "language": "fr",
+      "verifiedText": "une poêle",
+      "topic": "kitchen",
+      "alignmentVerified": true
+    },
+    "une casserole": {
+      "src": "audio/d46a3cc8ff1bc422c3db.mp3",
+      "voice": "male",
+      "voiceName": "Roger",
+      "model": "eleven_flash_v2_5",
+      "language": "fr",
+      "verifiedText": "une casserole",
+      "topic": "kitchen",
+      "alignmentVerified": true
+    },
+    "un couteau": {
+      "src": "audio/08d9c4f46636350202b2.mp3",
+      "voice": "male",
+      "voiceName": "Roger",
+      "model": "eleven_flash_v2_5",
+      "language": "fr",
+      "verifiedText": "un couteau",
+      "topic": "kitchen",
+      "alignmentVerified": true
+    },
+    "une planche à découper": {
+      "src": "audio/2a784f08694ae1ac801d.mp3",
+      "voice": "male",
+      "voiceName": "Roger",
+      "model": "eleven_flash_v2_5",
+      "language": "fr",
+      "verifiedText": "une planche à découper",
+      "topic": "kitchen",
+      "alignmentVerified": true
+    },
+    "une spatule": {
+      "src": "audio/9ef867514295cc646d07.mp3",
+      "voice": "male",
+      "voiceName": "Roger",
+      "model": "eleven_flash_v2_5",
+      "language": "fr",
+      "verifiedText": "une spatule",
+      "topic": "kitchen",
+      "alignmentVerified": true
+    },
+    "une passoire": {
+      "src": "audio/96875cff4d370e776ce5.mp3",
+      "voice": "male",
+      "voiceName": "Roger",
+      "model": "eleven_flash_v2_5",
+      "language": "fr",
+      "verifiedText": "une passoire",
+      "topic": "kitchen",
+      "alignmentVerified": true
+    },
+    "un four": {
+      "src": "audio/339ca96bd53b340bf713.mp3",
+      "voice": "male",
+      "voiceName": "Roger",
+      "model": "eleven_flash_v2_5",
+      "language": "fr",
+      "verifiedText": "un four",
+      "topic": "kitchen",
+      "alignmentVerified": true
+    },
+    "un évier": {
+      "src": "audio/698aa0f2e810d2e46154.mp3",
+      "voice": "male",
+      "voiceName": "Roger",
+      "model": "eleven_flash_v2_5",
+      "language": "fr",
+      "verifiedText": "un évier",
+      "topic": "kitchen",
+      "alignmentVerified": true
+    },
+    "un réfrigérateur": {
+      "src": "audio/feb616ba8bc434ff694a.mp3",
+      "voice": "male",
+      "voiceName": "Roger",
+      "model": "eleven_flash_v2_5",
+      "language": "fr",
+      "verifiedText": "un réfrigérateur",
+      "topic": "kitchen",
+      "alignmentVerified": true
+    },
+    "une plaque de cuisson": {
+      "src": "audio/a56fcdb73c0d5a8f2606.mp3",
+      "voice": "male",
+      "voiceName": "Roger",
+      "model": "eleven_flash_v2_5",
+      "language": "fr",
+      "verifiedText": "une plaque de cuisson",
+      "topic": "kitchen",
+      "alignmentVerified": true
+    }
+  }
+}

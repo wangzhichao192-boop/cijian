@@ -59,10 +59,15 @@ const phraseRules=[
  ['ne…plus',/\bne\b[^.!?;]*?\bplus\b|\bn['’][^.!?;]*?\bplus\b/giu,'不再……'],
  ['ne…pas',/\bne\b[^.!?;]*?\bpas\b|\bn['’][^.!?;]*?\bpas\b/giu,'不……'],
 ];
-export function makeContextEngine(data,glossary={},lexicon={},curated={}){
- const byId=new Map(data.words.map(w=>[w.id,w])),byLemma=new Map();
- for(const w of data.words){const key=bare(w.word);if(!byLemma.has(key))byLemma.set(key,[]);byLemma.get(key).push(w);}
- const find=(lemma,pos)=>{const list=byLemma.get(bare(lemma))||[],filters={'动词':/动|verbe|^v\b/i,'名词':/名|^n\b/i,'代词':/代|pron/i,'介词':/介|prép/i,'形容词':/形容|adj/i,'副词':/副|adv/i,'限定词':/形容|限定|冠/i,'冠词':/冠|article/i,'连接词':/连|conj/i};return filters[pos]?list.find(w=>filters[pos].test(w.pos)):list[0];};
+export function makeWordIndex(words){
+ const byId=new Map(words.map(w=>[w.id,w])),byLemma=new Map();
+ const filters={'动词':/动|verbe|^v\b/i,'名词':/名|^n\b/i,'代词':/代|pron/i,'介词':/介|prép/i,'形容词':/形容|adj/i,'副词':/副|adv/i,'限定词':/形容|限定|冠/i,'冠词':/冠|article/i,'连接词':/连|conj/i};
+ for(const w of words){const key=bare(w.word);if(!byLemma.has(key))byLemma.set(key,[]);byLemma.get(key).push(w);}
+ function find(lemma,pos){const list=byLemma.get(bare(lemma))||[];return filters[pos]?list.find(w=>filters[pos].test(w.pos)):list[0];}
+ return {byId,byLemma,find};
+}
+export function makeContextEngine(data,glossary={},lexicon={},curated={},index=makeWordIndex(data.words)){
+ const {byId,byLemma,find}=index;
  const formMap=new Map();for(const [lemma,list] of Object.entries(forms))for(const f of list){if(!formMap.has(f))formMap.set(f,[]);formMap.get(f).push(lemma);}
  const cardContexts=new Map();for(const c of data.cards){
   const at=targetStart(c.example,c.target);
@@ -89,7 +94,13 @@ export function makeContextEngine(data,glossary={},lexicon={},curated={}){
   if(!lemma&&surface==='suis'){const followsObject=/^\s+(?:ce|cette|ces|le|la|les|un|une|mon|ma|mes|son|sa|ses)\s+(?:chemin|route|cours|conseil|guide|personne|ami|amie|professeur)/.test(after);lemma=followsObject?'suivre':'être';pos='动词';meaning=followsObject?'沿着；跟随':'是；处于某种状态';reason='suis 在这里是 '+lemma+' 的直陈式现在时第一人称单数。';sense=lemma;}
   if(!lemma&&surface==='marché'){const verb=/\b(?:ai|as|a|avons|avez|ont|avait|avais|avaient|ayant)(?:\s+(?:déjà|beaucoup|bien|longtemps|encore|souvent|vite|trop|peu)){0,4}\s*$/.test(before);lemma=verb?'marcher':'marché';pos=verb?'动词':'名词';meaning=verb?'走路':'市场';reason=verb?'前面有 avoir 助动词；marché 是 marcher 的过去分词。':'这里指可以买卖东西的市场：le marché。';sense=lemma;}
   if(!lemma&&/^dispos(?:e|es|ons|ez|ent|er|ait|aient|é)$/.test(surface)){lemma='disposer';pos='动词';meaning='摆放；布置；安排';sense='arrange';reason='这里未使用 disposer de，先按直接安排或摆放的结构理解。';}
-  if(!lemma&&surface==='est'&&(elision?.[1]==='l'||/(?:l'|à l'|vers l'|plein )$/.test(before))){lemma='est';pos='名词';meaning='东；东方';sense='direction';reason='这里是方向名词 l’est。';}
+  if(!lemma&&surface==='est'){
+   const direction=elision?.[1]==='l'||/(?:l'|à l'|vers l'|plein )$/.test(before);
+   lemma=direction?'est':'être';pos=direction?'名词':'动词';
+   meaning=direction?'东；东方':'是；处于；作助动词';
+   sense=direction?'direction':'être';
+   reason=direction?'这里是方向名词 l’est。':'这里的 est 来自动词 être。';
+  }
   if(!lemma&&surface==='frais'){if(/\b(?:les|des|ces|aux|de)\s*$/.test(before)&&/(?:\s+(?:de|d'|sont|supplémentaires)|[.,!?]|$)/.test(after)){lemma='frais';pos='名词';meaning='费用；开支（复数）';sense='cost';}else{lemma='frais';pos='形容词';meaning=/\b(?:faire|fait|faisait)\s*$/.test(before)?'凉爽的':'新鲜的；清凉的';sense='adjective';}}
   if(!lemma&&surface==='en'){lemma='en';pos=/\b(?:y|ou|pouvez|veux|peut|peux|je|tu|il|elle|on|nous|vous|ils|elles|n')\s*$/.test(before)||/^(?:\s+(?:ai|as|a|ont|laisser|prendre|reste|faut|veux|veut))/.test(after)?'代词':'介词';meaning=pos==='代词'?'代替前面提到的事物或数量中的一部分':'在……中；以……方式／材料';sense=pos;}
   if(!lemma&&['que','qu'].includes(surface)||!lemma&&elision?.[1]==='qu'){

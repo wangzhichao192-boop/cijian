@@ -82,6 +82,17 @@ add('Le lundi suivant, elle prend son vélo pour aller en cours.',['en','cours']
  reason:'en cours 在 aller 后表示去参加课程，不是 être en cours 的正在进行。'
 });
 
+for (const sentence of [
+ 'Lundi soir, Léa rentre chez elle et voit un nouvel avis à l’entrée de son immeuble.',
+ 'Merci de prévenir les voisins qui ne peuvent pas lire cet avis. »',
+ 'Paul n’a pas vu l’avis : lundi soir, il est rentré très tard.',
+ 'La gardienne affiche un nouvel avis.',
+ 'Cette fois, Paul lit l’avis avant de rentrer chez lui.'
+]) add(sentence, sentence.includes('l’avis') ? 'l’avis' : 'avis', {
+ lemma:'avis',pos:'名词·阳性',meaning:'通知、公告；指楼里张贴的书面通知',
+ reason:'afficher un avis 表示张贴通知。文中的第一张通知预告停水，后来新贴的通知告知供水恢复。'
+});
+
 add('La gardienne a affiché ce document : il va y avoir une coupure d’eau.','a',{
  lemma:'avoir',pos:'动词',meaning:'助动词；与 affiché 组成复合过去时',
  reason:'a affiché 表示管理员已经张贴了这份文件，a 不单独译成有。'
@@ -185,3 +196,35 @@ add("Ils décident de laisser la boîte sur la table et de regarder chaque samed
 add("Elle demande à Nora si elle peut aussi laisser des livres en anglais.","en",{"lemma": "en", "pos": "介词", "meaning": "用英语，指书的语言", "reason": "en anglais是介词短语，不是代指数量的en。"});
 add("Elle se rend compte que ce livre n’est pas à elle.","elle",{"lemma": "elle", "pos": "代词", "meaning": "她（介词à后的重读形式）", "reason": "elle的重读形式仍是elle；à elle表示属于她，阴性主语和重读形式同形。"});
 add("Nora lui répond : « Oui, s’ils sont propres. »","lui",{"lemma": "lui", "pos": "代词", "meaning": "对她，指问问题的女邻居", "reason": "répondre à quelqu’un；lui是动词前间接宾语，既可指他也可指她，不是重读形式。"});
+
+// Verified vocabulary from the bicycle repair reading and its independent practice examples.
+add('Ses freins ont un problème et elle ne sait pas les réparer.','freins',{wordId:'V1352',lemma:'frein',pos:'名词·阳性',meaning:'刹车、制动器'});
+add('Jeudi, elle lit sur son téléphone qu’un atelier gratuit pour apprendre à réparer son vélo va avoir lieu samedi matin.','atelier',{wordId:'V1353',lemma:'atelier',pos:'名词·阳性',meaning:'工作坊（动手学习的活动）'});
+add('Les outils sont à votre disposition, mais nous allons travailler ensemble. »','outils',{wordId:'V1354',lemma:'outil',pos:'名词·阳性',meaning:'工具'});
+add('Ensuite, elle prend une pompe et apprend à gonfler les pneus.','gonfler',{wordId:'V1355',lemma:'gonfler',pos:'动词',meaning:'给……充气'});
+add('Ensuite, elle prend une pompe et apprend à gonfler les pneus.','pneus',{wordId:'V1356',lemma:'pneu',pos:'名词·阳性',meaning:'轮胎'});
+add('Amina explique encore une fois, mais laisse Inès essayer.','laisse',{wordId:'V0444',lemma:'laisser',pos:'动词',meaning:'让（某人做某事）'});
+add('Le frein arrière ne fonctionne plus.','arrière',{lemma:'arrière',pos:'形容词',meaning:'后部的'});
+add('La médiathèque propose un atelier d’écriture pour les adolescents.','d’écriture',{lemma:'écriture',pos:'名词·阴性',meaning:'写作（de 在元音前省音）'});
+add('La médiathèque propose un atelier d’écriture pour les adolescents.','adolescents',{lemma:'adolescent',pos:'名词·阳性',meaning:'青少年（复数）'});
+add('J’ai besoin d’un outil pour serrer cette vis.','serrer',{lemma:'serrer',pos:'动词',meaning:'拧紧'});
+add('Avant la répétition, le technicien règle le volume des micros.','répétition',{lemma:'répétition',pos:'名词·阴性',meaning:'排练'});
+add('Avant la répétition, le technicien règle le volume des micros.','volume',{lemma:'volume',pos:'名词·阳性',meaning:'音量'});
+add('Avant la répétition, le technicien règle le volume des micros.','micros',{lemma:'micro',pos:'名词·阳性',meaning:'麦克风（复数）'});
+add('Il faut gonfler le matelas avant de dormir dessus.','matelas',{lemma:'matelas',pos:'名词·阳性',meaning:'床垫，此处指气垫'});
+add('Le garagiste a changé le pneu crevé de la voiture.','garagiste',{lemma:'garagiste',pos:'名词',meaning:'修车师傅'});
+add('Le garagiste a changé le pneu crevé de la voiture.','crevé',{lemma:'crevé',pos:'形容词',meaning:'扎破的'});
+// Reviewed senses in “Une partie dans le hall”.
+add('Mais actuellement, la salle est fermée : on repeint les murs.','repeint',{lemma:'repeindre',pos:'动词',meaning:'重新粉刷；重画',reason:'repeint 是 repeindre 的直陈式现在时第三人称单数。这里说的是墙壁正在重新刷漆。'});
+add('Nina remonte chez elle chercher une petite table pliante.','pliante',{lemma:'pliant',pos:'形容词',meaning:'可折叠的',reason:'pliante 与阴性单数名词 table 配合，表示桌子可以折起来。'});
+add('La salle rouvre jeudi prochain, mais Monsieur Vidal a déjà une autre idée : « S’il fait beau, on joue dans la cour ! »','rouvre',{lemma:'rouvrir',wordId:'V1210',pos:'动词',meaning:'重新开放',reason:'rouvre 是现在时，配合 jeudi prochain 表示已确定的开门安排。'});
+add('Pendant ce temps, Karim accroche un mot à la porte de la salle pour indiquer où ils jouent.','mot',{lemma:'mot',pos:'名词·阳性',meaning:'字条；简短的书面留言',reason:'un mot 在这里指整张写着地点的纸条。'});
+add('Tous les jeudis, Nina et Karim se retrouvent dans la petite salle de leur immeuble pour jouer aux cartes.','jouer',{lemma:'jouer',pos:'动词',meaning:'玩',reason:'jouer aux cartes 表示打牌。aux 是 à + les 的缩合。'});
+
+add('Mais actuellement, la salle est fermée : on repeint les murs.','actuellement',{lemma:'actuellement',wordId:'V1245',pos:'副词',meaning:'目前；现在',reason:'说的是活动室目前的状态，相当于英语 currently。'});
+add('Mais actuellement, la salle est fermée : on repeint les murs.','murs',{lemma:'mur',pos:'名词·阳性',meaning:'墙（阳性）',reason:'les murs 是阳性名词 mur 的复数，指活动室的墙壁。'});
+add('Nina a prévenu tout le monde, sauf Monsieur Vidal, qui n’a pas de téléphone portable.','prévenu',{lemma:'prévenir',pos:'动词',meaning:'通知；告知',reason:'a prévenu 是 prévenir 的复合过去时。后面直接跟被通知的人。'});
+for (const fr of ['Il propose de jouer au fond du hall.','Une partie dans le hall']) add(fr,'hall',{lemma:'hall',pos:'名词·阳性',meaning:'门厅；大厅',reason:'指进到公寓楼以后经过的大厅。'});
+add('Pendant ce temps, Karim accroche un mot à la porte de la salle pour indiquer où ils jouent.','indiquer',{lemma:'indiquer',pos:'动词',meaning:'指示；显示',reason:'indiquer où… 表示告诉别人在哪里。'});
+add('Deux voisins sont venus après avoir lu le mot.','venus',{lemma:'venir',wordId:'V0839',pos:'动词',meaning:'来',reason:'sont venus 是 venir 的复合过去时，过去分词与阳性复数主语 deux voisins 配合。'});
+add('Deux voisins sont venus après avoir lu le mot.','mot',{lemma:'mot',pos:'名词·阳性',meaning:'字条；简短的书面留言',reason:'le mot 指卡里姆先前挂在活动室门上的字条。'});

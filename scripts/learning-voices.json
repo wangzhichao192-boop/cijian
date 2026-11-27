@@ -1,0 +1,47 @@
+{
+  "updated": "2026-11-27",
+  "source": "User-selected voices",
+  "rotation": [
+    {
+      "id": "DbbNuBL7lf62XwY7arQb",
+      "name": "Hugo"
+    },
+    {
+      "id": "yG4Uc56cLYQyZFnWaYv2",
+      "name": "Kael"
+    }
+  ],
+  "reserve": [
+    {
+      "id": "69ujSsYIBOGW4duCBBSW",
+      "name": "Bastien",
+      "condition": "Use only after clean-background check; user dislikes dirty background"
+    }
+  ],
+  "rejected": [
+    {
+      "id": "dY1Qa8xkWbp1fM5ny2Lo",
+      "name": "Eliott",
+      "reason": "User found pitch too low"
+    },
+    {
+      "id": "5Qfm4RqcAer0xoyWtoHC",
+      "name": "Maxime",
+      "reason": "User found the voice muffled"
+    }
+  ],
+  "requirements": [
+    "One continuous performance and one published rendition per short reading",
+    "Natural, lively delivery and clear French",
+    "Use subtle scene sounds only when they support the reading and leave speech clear",
+    "Reuse matching audio; no bulk re-recording",
+    "Existing credits only; no overage or top-up"
+  ],
+  "settings": {
+    "stability": 0.42,
+    "similarity_boost": 0.75,
+    "style": 0.2,
+    "speed": 1.0,
+    "use_speaker_boost": true
+  }
+}

@@ -82,3 +82,18 @@ test('after retirement, another sense still fills one slot and completed work ne
  assert.equal(after.completedCount,1);assert.equal(after.items.length,99);
  assert.deepEqual(after.items.map(r=>r.card.id),opening.items.filter(r=>r.card.id!==card.id).map(r=>r.card.id));
 });
+
+test('early reading success starts the next wait on the Shanghai completion day',()=>{
+ const prior=answer('2026-11-18'),read={id:'early-read',type:'reading-review',wordId:word.id,senseId:card.id,at:'2026-11-18T16:00:00Z',outcome:'understood'};
+ assert.equal(reviewSchedule(card,word,[prior]).due,'2026-11-21');
+ for(const early of [read,{...read,reviewAhead:true}]){
+  const result=reviewSchedule(card,word,[prior,early]);
+  assert.equal(result.stage,1);assert.equal(result.due,'2026-11-26');
+ }
+ const quiz=answer('2026-11-19'),laterRead={...read,at:'2026-11-19T05:00:00Z'};
+ assert.equal(reviewSchedule(card,word,[prior,quiz,laterRead]).stage,1);
+ assert.equal(reviewSchedule(card,word,[prior,read,quiz,laterRead]).stage,1);
+ assert.equal(reviewSchedule(card,word,[prior,{...quiz,correct:false},laterRead]).due,'2026-11-20');
+ const legacy=reviewSchedule(card,word,[answer('2026-11-17'),{...read,at:'2026-11-18T04:00:00Z'}]);
+ assert.equal(legacy.stage,0);assert.equal(legacy.due,'2026-11-20');
+});

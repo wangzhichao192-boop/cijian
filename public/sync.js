@@ -1,9 +1,10 @@
 import {showSyncStatus} from './ui.js?v=20261023-visual';
-import {validateBackup,validateFavoriteOps,mergeBackup,mergeFavoriteOps} from './core.js?v=20261105-books-reference-4';
-// mergeBackup has already checked immutable event IDs for conflicts. Equal
-// event counts therefore mean no new evidence; compare preference tombstones too.
+import {validateBackup,validateFavoriteOps,mergeBackup,mergeFavoriteOps} from './core.js?v=20261123-sync';
+// A merge can add a missing early-review flag without adding an event.
 export function progressChanged(previous,merged){
  if(previous.events.length!==merged.events.length)return true;
+ const earlyCount=events=>events.filter(e=>e.reviewAhead===true).length;
+ if(earlyCount(previous.events)!==earlyCount(merged.events))return true;
  for(const key of ['favoriteOps','masteredOps']){
   const left=previous[key]||[],right=merged[key]||[];
   if(left.length!==right.length)return true;
@@ -17,7 +18,14 @@ export function connectSync({key,data,history,getState,apply,enabled=true,onRead
  let busy=false,dirty=false,timer,meta={account:null,cursor:0,accepted:[]},message='正在连接云端…';
  try{const m=JSON.parse(localStorage.getItem(key+'.cloud')||'null');if(m&&Array.isArray(m.accepted)&&Number.isSafeInteger(m.cursor))meta=m;}catch{}
  const accepted=new Set(meta.accepted);
- const status=(text,bad=false)=>{message=text;const el=document.querySelector('#sync-status');if(el){showSyncStatus(el,text,bad);}};
+ const button=document.querySelector('#sync-status');
+ const notice=document.querySelector('#sync-warning');
+ const status=(text,bad=false)=>{
+  message=text;
+  showSyncStatus(button,text,bad);
+  notice.hidden=!bad;
+  notice.textContent=bad?text:'';
+ };
  const keepMeta=()=>{meta.accepted=[...accepted];try{localStorage.setItem(key+'.cloud',JSON.stringify(meta));}catch{}};
  async function request(path,options){const r=await fetch(path,{...options,cache:'no-store',signal:AbortSignal.timeout(20000)});const body=await r.json().catch(()=>({error:r.status===401?'请登录后同步。':'云端暂时无法连接。'}));if(r.status===401)document.querySelector('#sync-login').hidden=false;if(!r.ok)throw Error(body.error||'同步暂不可用。');document.querySelector('#sync-login').hidden=true;return body;}
  async function run(){
@@ -49,7 +57,7 @@ export function connectSync({key,data,history,getState,apply,enabled=true,onRead
   finally{busy=false;readyOnce();if(dirty)schedule();}
  }
  function schedule(){if(busy){dirty=true;return;}if(!busy){clearTimeout(timer);timer=setTimeout(run,1000);}}
- document.querySelector('#sync-status').onclick=run;
+ button.onclick=run;
  window.addEventListener('online',run);
  document.addEventListener('visibilitychange',()=>{if(!document.hidden)run();});
  setInterval(()=>{if(!document.hidden)run();},60000);
