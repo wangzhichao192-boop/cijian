@@ -2011,3 +2011,169 @@ main {
   }
 }
 
+/* ==========================================================================
+   GitHub Private Sync Auth Dialog
+   ========================================================================== */
+.gh-auth-dialog {
+  width: min(500px, calc(100vw - 24px));
+  max-height: min(86vh, 680px);
+  padding: 24px 26px;
+  border: 1px solid var(--line);
+  border-radius: 20px;
+  background: var(--paper);
+  color: var(--ink);
+  box-shadow: 0 24px 64px rgba(24, 38, 30, 0.18);
+}
+.gh-auth-dialog::backdrop {
+  background: rgba(24, 38, 30, 0.36);
+  backdrop-filter: blur(4px);
+}
+.gh-auth-dialog .dialog-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding-bottom: 12px;
+  margin-bottom: 16px;
+  border-bottom: 1px solid var(--line);
+}
+.gh-intro {
+  font-size: 14px;
+  line-height: 1.75;
+  color: var(--ink-secondary);
+  margin: 0 0 16px;
+}
+.gh-form {
+  display: grid;
+  gap: 14px;
+}
+.gh-field {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  font-size: 13px;
+  font-weight: 500;
+  color: var(--ink);
+}
+.gh-field input {
+  width: 100%;
+  box-sizing: border-box;
+  border: 1px solid var(--line-strong);
+  border-radius: 10px;
+  padding: 10px 12px;
+  font-size: 14px;
+  font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+  background: #FCFBF8;
+  color: var(--ink);
+}
+.gh-field input:focus {
+  outline: none;
+  border-color: var(--green);
+  background: var(--paper);
+  box-shadow: 0 0 0 3px var(--green-light);
+}
+.gh-token-row {
+  display: flex;
+  gap: 8px;
+}
+.gh-token-row input {
+  flex: 1;
+  min-width: 0;
+}
+.gh-toggle-vis {
+  flex-shrink: 0;
+  padding: 0 14px;
+  min-height: 40px;
+  font-size: 12px;
+}
+.gh-connected-card {
+  padding: 16px 18px;
+  border-radius: 14px;
+  background: var(--surface-tint);
+  border: 1px solid var(--green-border);
+  margin-bottom: 14px;
+}
+.gh-connected-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+.gh-connected-head strong {
+  font-size: 16px;
+  color: var(--ink);
+  font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+}
+.gh-badge {
+  font-size: 11px;
+  font-weight: 600;
+  padding: 3px 9px;
+  border-radius: 999px;
+}
+.gh-badge.is-private {
+  background: var(--green);
+  color: #FFFFFF;
+}
+.gh-badge.is-warn {
+  background: var(--amber-light);
+  color: var(--amber);
+}
+.gh-connected-meta {
+  font-size: 12px;
+  color: var(--ink-secondary);
+  margin: 8px 0 0;
+}
+.gh-live-status {
+  font-size: 13px;
+  color: var(--green);
+  font-weight: 500;
+  margin: 8px 0 0;
+}
+.gh-feedback {
+  margin: 4px 0 0;
+  padding: 10px 12px;
+  border-radius: 10px;
+  font-size: 13px;
+  line-height: 1.6;
+  background: var(--green-light);
+  color: var(--green);
+}
+.gh-feedback.is-error {
+  background: var(--red-light);
+  color: var(--red);
+}
+.gh-actions {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin-top: 4px;
+}
+.gh-logout-btn {
+  color: var(--red);
+}
+.gh-guide {
+  margin-top: 18px;
+  padding-top: 14px;
+  border-top: 1px solid var(--line);
+  font-size: 13px;
+  color: var(--ink-secondary);
+}
+.gh-guide > summary {
+  cursor: pointer;
+  color: var(--green);
+  font-weight: 500;
+}
+.gh-guide ol {
+  margin: 10px 0 0;
+  padding-left: 20px;
+  line-height: 1.8;
+}
+.gh-guide code {
+  background: var(--surface-subtle);
+  padding: 1px 5px;
+  border-radius: 4px;
+  font-size: 12px;
+}
+
+

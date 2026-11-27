@@ -47,6 +47,7 @@ next-env.d.ts
 !/build/sites-worker.ts
 
 /dist/
+/_site/
 /public/word-help/
 /public/sentence-help/
 /public/article-help/

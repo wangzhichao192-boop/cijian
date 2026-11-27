@@ -24,7 +24,7 @@
   <header class="site-header">
     <a class="brand" href="#review" aria-label="词间首页"><span class="brand-icon" aria-hidden="true">词</span><span>词间<small>MON CARNET FRANÇAIS</small></span></a>
     <nav class="desktop-nav" aria-label="主要导航"><button data-view="review" class="nav active" aria-current="page">复习</button><button data-view="reading" class="nav">阅读</button><button data-view="library" class="nav">词库</button><button data-view="relax" class="nav">歇一会儿</button><button data-view="journal" class="nav">足迹</button></nav>
-    <div class="header-tools"><button id="sync-status" class="sync-status" type="button" aria-label="正在连接云端" title="正在连接云端"></button><a id="sync-login" class="text-btn" href="/signin-with-chatgpt?return_to=/" target="_top" hidden>登录同步</a></div>
+    <div class="header-tools"><button id="sync-status" class="sync-status" type="button" aria-label="正在连接云端" title="正在连接云端"></button><button id="sync-login" class="text-btn" type="button" hidden>登录同步</button></div>
   </header>
   <main id="main">
     <div id="load-state" role="status">正在打开你的法语词库…</div>
@@ -63,7 +63,7 @@
     <section id="journal-view" hidden aria-labelledby="journal-title">
       <div class="intro intro-compact"><div><p class="eyebrow">CHAQUE PETIT PAS COMPTE</p><h1 id="journal-title">一点一点，<em>留下足迹。</em></h1></div><button id="refresh-learning" class="secondary">同步刷新 ↻</button></div>
       <div id="journal-stats" class="journal-stats"></div>
-      <div class="journal-grid"><section class="panel"><h2>最近 14 天</h2><p class="muted">按北京时间统计，每天通过阅读或选择题复习的不同词。</p><div id="activity" class="activity"></div></section><section class="panel backup-panel"><h2>多端同步与备份</h2><p>同一账号下，手机和电脑自动共享作答、阅读确认、收藏与已学会状态。也可以随时导出本地 JSON 备份，重复导入完全幂等。</p><div class="button-row"><button id="export" class="primary">导出记录 ↓</button><button id="import" class="secondary">导入备份 ↑</button><input type="file" id="import-file" accept="application/json,.json" hidden></div></section></div>
+      <div class="journal-grid"><section class="panel"><h2>最近 14 天</h2><p class="muted">按北京时间统计，每天通过阅读或选择题复习的不同词。</p><div id="activity" class="activity"></div></section><section class="panel backup-panel"><h2>多端同步与备份</h2><p>通过你的私有 GitHub 同步仓库在手机和电脑间同步作答、阅读确认、收藏与已学会状态，只有持有你本人 Token 的设备可修改。也可以随时导出本地 JSON 备份，重复导入完全幂等。</p><div class="button-row"><button id="github-sync-manage" class="primary" type="button">GitHub 同步设置</button><button id="export" class="secondary">导出记录 ↓</button><button id="import" class="secondary">导入备份 ↑</button><input type="file" id="import-file" accept="application/json,.json" hidden></div></section></div>
       <section class="panel recent-panel">
         <div class="section-heading">
           <h2>最近记录</h2>
@@ -94,5 +94,6 @@
   </nav>
   <div id="toast" class="toast" role="status" hidden></div>
   <dialog id="word-dialog" aria-labelledby="detail-title"><div class="dialog-head"><span class="eyebrow">DANS MON CARNET</span><button id="close-dialog" class="icon-btn" aria-label="关闭词条">×</button></div><div id="word-detail"></div></dialog>
+  <dialog id="github-auth-dialog" class="gh-auth-dialog" aria-labelledby="github-auth-title"><div class="dialog-head"><span class="eyebrow" id="github-auth-title">GITHUB 私人同步</span><button id="close-github-auth" class="icon-btn" type="button" aria-label="关闭同步设置">×</button></div><div id="github-auth-body"></div></dialog>
 </body>
 </html>

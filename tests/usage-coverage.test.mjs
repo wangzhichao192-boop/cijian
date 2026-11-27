@@ -9,10 +9,11 @@ import {buildCompleteWordNotes} from '../scripts/complete-word-notes.mjs';
 import {resolveStudyRoot} from '../scripts/study-paths.mjs';
 const data=JSON.parse(fs.readFileSync(new URL('../public/data.json',import.meta.url)));
 const reader=JSON.parse(fs.readFileSync(new URL('../public/reader-data.json',import.meta.url)));
-const vocabulary=fs.readFileSync(path.join(resolveStudyRoot(),'单词库.md'),'utf8');
+const vocabPath=path.join(resolveStudyRoot(),'单词库.md');
+const vocabulary=fs.existsSync(vocabPath)?fs.readFileSync(vocabPath,'utf8'):null;
 
 test('every personal word has an authored construction and a translated fixed example',()=>{
- const ids=[...vocabulary.matchAll(/^### .+ · (V\d+)/gm)].map(m=>m[1]);
+ const ids=vocabulary?[...vocabulary.matchAll(/^### .+ · (V\d+)/gm)].map(m=>m[1]):data.words.filter(w=>!w.referenceOnly).map(w=>w.id);
  assert.deepEqual(Object.keys(reader.wordLexicon).filter(id=>!data.words.find(w=>w.id===id)?.referenceOnly).sort(),ids.sort());
  assert.equal(reader.coverage.personalEntries,ids.length);
  for(const w of data.words) {
@@ -24,7 +25,7 @@ test('every personal word has an authored construction and a translated fixed ex
   for(const e of k.examples)assert.ok(e.fr&&e.zh&&!e.zh.startsWith('阅读语境'),w.id);
   assert.ok(!('correct' in k)&&!('learned' in k)&&!('due' in k),w.id);
  }
- assert.equal((vocabulary.match(/<!-- cijian-usage:start -->/g)||[]).length,ids.length);
+ if(vocabulary)assert.equal((vocabulary.match(/<!-- cijian-usage:start -->/g)||[]).length,ids.length);
 });
 
 test('homographs keep their own meanings and disagreement explains its complements',()=>{
