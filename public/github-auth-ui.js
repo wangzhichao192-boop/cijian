@@ -46,7 +46,7 @@ export function initGithubAuthDialog({onSyncNow = () => {}, getStatus = () => ''
    return;
   }
 
-  const prefillRepo = auth ? `${auth.owner}/${auth.repo}` : '';
+  const prefillRepo = auth ? `${auth.owner}/${auth.repo}` : 'wangzhichao192-boop/cijian-sync';
   body.innerHTML = `
    <p class="gh-intro">词间页面公开只读，但云端同步仓库<strong>只有你自己凭 Token 才能修改</strong>。Token 仅保存在当前浏览器本地，不进代码、不经过第三方服务器。</p>
    <form id="gh-auth-form" class="gh-form" autocomplete="off">
