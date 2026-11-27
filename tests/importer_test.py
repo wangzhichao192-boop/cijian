@@ -85,4 +85,16 @@ class ImportTests(unittest.TestCase):
    learning=(root/'学习记录.md').read_text()
    self.assertIn('| évier | 水槽',learning)
    self.assertIn('0 次真实作答；1 次本人报告没记住',learning)
+ def test_review_ahead_flag_is_preserved_on_import(self):
+  with tempfile.TemporaryDirectory() as td:
+   root=Path(td)
+   (root/'单词库.md').write_text('### mot · V0001\n\n- 原有记录不变。\n')
+   (root/'学习记录.md').write_text('# 学习\n\n| 编号 | 日期 |\n|---|---|\n| H001 | 未知 |\n\n历史。\n')
+   c={'id':'V0001-01','wordId':'V0001','answer':'意思','example':'Un mot.','distractors':['错1','错2','错3']}
+   event={'id':'ahead:0','sessionId':'ahead','cardId':c['id'],'wordId':c['wordId'],'choice':'意思','correct':True,'reviewAhead':True,'at':'2026-11-16T02:00:00Z'}
+   self.assertEqual(module.run(root,{'version':1,'events':[event]},[c])['added'],1)
+   ledger=json.loads((root/'网站/网站作答导入索引.json').read_text())
+   self.assertIs(ledger['events'][0].get('reviewAhead'),True)
+   with self.assertRaises(ValueError):
+    module.run(root,{'version':1,'events':[{**event,'id':'ahead:bad','reviewAhead':'yes'}]},[c])
 if __name__=='__main__':unittest.main()

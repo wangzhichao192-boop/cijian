@@ -39,7 +39,10 @@ def read_context_cards(path):
         assert wid in by_id, wid
         assert target.lower() in example.lower(), (wid, target)
         assert len({correct, a, b, c}) == 4, wid
-        card=dict(id=cid, revision=int(fields[9]) if len(fields)==10 else 1, wordId=wid, group=group, target=target, example=example, translation=translation, answer=correct, distractors=[a,b,c])
+        rev = int(fields[9]) if len(fields)==10 else 1
+        card=dict(id=cid, revision=rev, wordId=wid, group=group, target=target, example=example, translation=translation, answer=correct, distractors=[a,b,c])
+        if rev > 1:
+            card['scheduleRevisions'] = list(range(1, rev + 1))
         cards.append(card)
 
 read_context_cards(root / 'scripts/cards.tsv')

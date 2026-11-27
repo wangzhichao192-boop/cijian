@@ -1,4 +1,4 @@
-import {senseKey} from './core.js';
+import {senseKey} from './core.js?v=20261127-p1';
 
 export function reviewSensesByWord(cards) {
  const byWord=new Map();

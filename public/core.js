@@ -1,5 +1,5 @@
-import {REVIEW_CLEANUP} from './review-cleanup.js';
-import {FIXED_REVIEW_BATCH} from './review-fixed.js';
+import {REVIEW_CLEANUP} from './review-cleanup.js?v=20261127-p1';
+import {FIXED_REVIEW_BATCH} from './review-fixed.js?v=20261127-p1';
 // Sentence and standalone meaning choices remain recognition, not free recall.
 export const choiceType = card => card.kind==='word'?'word-meaning-choice':'contextual-meaning-choice';
 export const isReading = event => event.type==='reading-review';

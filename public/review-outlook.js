@@ -1,5 +1,5 @@
-import {addDays, escapeHtml as esc} from './core.js';
-import {bare} from './context.js';
+import {addDays, escapeHtml as esc} from './core.js?v=20261127-p1';
+import {bare} from './context.js?v=20261127-p1';
 
 const nextDays = 7;
 const weekdays = new Intl.DateTimeFormat('zh-CN', {weekday:'short', timeZone:'Asia/Shanghai'});

@@ -1,4 +1,4 @@
-import {bare} from './context.js';
+import {bare} from './context.js?v=20261127-p1';
 
 // Compounds written as one word need explicit classification unless tagged in the lexicon.
 const closedCompounds = new Set([

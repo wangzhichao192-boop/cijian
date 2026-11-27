@@ -15,6 +15,7 @@ import {buildSiteWordDetails} from './site-word-details.mjs';
 import {buildWordGuides} from './word-guides.mjs';
 import {buildCompleteWordNotes} from './complete-word-notes.mjs';
 import {buildWordHelpShards} from './word-help-shards.mjs';
+import {buildArticleHelp,buildTopicHelp} from './article-help.mjs';
 import {wordHelpShard,wordHelpShardCount} from '../public/word-help-data.js';
 const curatedContexts={...relaxContexts,...readingContexts,...bookContexts};
 import {notes,cats,shop,relaxLines} from '../public/relax.js';
@@ -172,6 +173,28 @@ for(const [fr,records] of Object.entries(contexts)){
 }
 fs.mkdirSync('public/sentence-help',{recursive:true});
 sentenceShards.forEach((shard,index)=>fs.writeFileSync(`public/sentence-help/${index}.json`,JSON.stringify(shard)));
+fs.mkdirSync('public/article-help',{recursive:true});
+for(const a of data.articles){
+ const artHelp=buildArticleHelp(a,{articles,contexts,translations,notes:specific,lexicon,engine});
+ fs.writeFileSync(`public/article-help/${a.id}.json`,JSON.stringify(artHelp));
+}
+const bodyTopic=JSON.parse(fs.readFileSync('public/topics/body-parts.json','utf8'));
+fs.writeFileSync('public/article-help/topic-body.json',JSON.stringify(buildTopicHelp(bodyTopic,{data,bundle:result})));
+const kitchenTopic=JSON.parse(fs.readFileSync('public/topics/kitchen.json','utf8'));
+const kitchenExtraTexts=[];
+for(const r of kitchenTopic.readings||[]){
+ kitchenExtraTexts.push(r.title,r.text,...(r.paragraphs||[]));
+ for(const q of r.questions||[])kitchenExtraTexts.push(q.fr,q.answer,...(q.options||[]));
+}
+fs.writeFileSync('public/article-help/topic-kitchen.json',JSON.stringify(buildTopicHelp(kitchenTopic,{data,bundle:result,extraTexts:kitchenExtraTexts})));
+const buildHash=crypto.createHash('sha256')
+ .update(result.sourceHash)
+ .update(data.sourceHash||'')
+ .update(fs.readFileSync('public/audio-index.json'))
+ .update(fs.readFileSync('public/topics/body-parts.json'))
+ .update(fs.readFileSync('public/topics/kitchen.json'))
+ .digest('hex').slice(0,12);
+fs.writeFileSync('public/build-meta.json',JSON.stringify({version:buildHash}));
 fs.writeFileSync('public/library-index.json',JSON.stringify(index));
 fs.mkdirSync('work',{recursive:true});fs.writeFileSync('work/lookup-unresolved.txt',[...missing].sort().join('\n'));
 const exampleTexts=new Set([...Object.values(lexicon),...Object.values(wordLexicon)].flatMap(k=>k.examples.map(e=>e.fr)));

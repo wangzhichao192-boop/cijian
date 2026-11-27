@@ -1,10 +1,10 @@
-import {escapeHtml as esc,studiedWordIds,studyKey,senseKey} from './core.js?v=20261119-direct-study';
-import {bare,tokens} from './context.js';
-import {bindWordPages} from './word-pages.js?v=20261119-topic-pages-study';
-import {recordingFor,pauseForHelp,leaveHelp,stopAudio} from './audio.js?v=20261105-books-reference-4';
-import {feedbackCard} from './sense-feedback.js?v=20261126';
-import {renderSenseHistory} from './sense-history.js?v=20261126';
-import {renderEncounters} from './encounters.js?v=20261119-direct-study';
+import {escapeHtml as esc,studiedWordIds,studyKey,senseKey} from './core.js?v=20261127-p1';
+import {bare,tokens} from './context.js?v=20261127-p1';
+import {bindWordPages} from './word-pages.js?v=20261127-p1';
+import {recordingFor,pauseForHelp,leaveHelp,stopAudio} from './audio.js?v=20261127-p1';
+import {feedbackCard} from './sense-feedback.js?v=20261127-p1';
+import {renderSenseHistory} from './sense-history.js?v=20261127-p1';
+import {renderEncounters} from './encounters.js?v=20261127-p1';
 export function createWordHelp({data,bundle,engine,text,getState,onLookup,starButton,masteryButton,audioButton,announce,onForgotten,onEnroll,wordPages,prepareWord,prepareSentence,reviewSenses,historyFor}){
  const dialog=document.querySelector('#word-dialog'),host=document.querySelector('#word-detail');let stack=[],pageY=0,opener=null,restoreOnClose=true,openingHash='';
  const head=dialog.querySelector('.dialog-head');head.innerHTML='<button class="help-back text-btn" data-help-back aria-label="返回上一个解释">← 返回</button><span class="help-location">随手查词</span><button id="close-dialog" class="icon-btn" aria-label="关闭词条">×</button>';

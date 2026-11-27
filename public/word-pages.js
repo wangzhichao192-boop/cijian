@@ -1,7 +1,7 @@
-import {escapeHtml as esc} from './core.js?v=20261119-gloss-forgot';
-import {bare,sentences} from './context.js';
-import {showsWordOrigin} from './word-entry.js';
-import {makeWordUsage,splitWordFamily,redundantText} from './word-card-content.js?v=20261125-editorial';
+import {escapeHtml as esc} from './core.js?v=20261127-p1';
+import {bare,sentences} from './context.js?v=20261127-p1';
+import {showsWordOrigin} from './word-entry.js?v=20261127-p1';
+import {makeWordUsage,splitWordFamily,redundantText} from './word-card-content.js?v=20261127-p1';
 
 // The word dialog and the two in-page topic cards share the same knowledge pages.
 export function createWordPages({data,bundle,engine,text,audio,hasRelatedEntry=()=>false}) {

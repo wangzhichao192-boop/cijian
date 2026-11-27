@@ -135,6 +135,9 @@ def run(workspace,payload,cards):
             if not isinstance(raw.get('correct'),bool) or raw['correct']!=(raw['choice']==c['answer']):raise ValueError('正误不符')
             e={k:raw[k] for k in ['id','sessionId','cardId','wordId','choice','correct']}
             if raw.get('lookupUsed') is not None and not isinstance(raw.get('lookupUsed'),bool):raise ValueError('无效查词标记')
+            if raw.get('reviewAhead') is not None:
+                if not isinstance(raw.get('reviewAhead'),bool):raise ValueError('无效提前复习标记')
+                if raw['reviewAhead']:e['reviewAhead']=True
             if raw.get('senseId') is not None:
                 if raw['senseId']!=c.get('senseId',c['id']):raise ValueError('作答义项不符')
                 e['senseId']=raw['senseId']

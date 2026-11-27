@@ -1,18 +1,19 @@
-import {createSleepTimer} from './sleep-timer.js';
-let recordings={},active=null,sequence=0,stopTimer,frame,reader=null,helpOpen=false,resumeAfterHelp=false,player;
-export async function loadRecordings(){try{const r=await fetch('audio-index.json',{cache:'no-store'});if(r.ok)recordings=(await r.json()).recordings||{};}catch{}}
+import {createSleepTimer} from './sleep-timer.js?v=20261127-p1';
+let recordings={},active=null,sequence=0,stopTimer,frame,reader=null,helpOpen=false,resumeAfterHelp=false,pausedExtraAudios=[],player;
+export async function loadRecordings(version=''){try{const url=version?`audio-index.json?v=${encodeURIComponent(version)}`:'audio-index.json';const r=await fetch(url,version?undefined:{cache:'no-store'});if(r.ok)recordings=(await r.json()).recordings||{};}catch{}}
 export const recordingFor=text=>recordings[text];
 function stopInline(){sequence++;clearTimeout(stopTimer);cancelAnimationFrame(frame);if(active){active.pause();active.remove();active=null;}if('speechSynthesis'in window)speechSynthesis.cancel();}
 let playIntent=0;
-export function stopAudio(){playIntent++;stopInline();resumeAfterHelp=false;reader?.pause();document.querySelectorAll('[data-reader-audio]').forEach(a=>a.pause());}
-export function pauseForHelp(){if(helpOpen)return;helpOpen=true;resumeAfterHelp=!!reader&&!reader.paused;playIntent++;reader?.pause();player?.closePanel();}
-export function leaveHelp(){if(!helpOpen)return;helpOpen=false;if(resumeAfterHelp){resumeAfterHelp=false;player?.play({automatic:true});}}
+function playingExtraAudios(){return typeof document==='undefined'?[]:[...document.querySelectorAll('[data-reader-audio]')].filter(a=>!a.paused);}
+export function stopAudio(){playIntent++;stopInline();resumeAfterHelp=false;pausedExtraAudios=[];reader?.pause();if(typeof document!=='undefined')document.querySelectorAll('[data-reader-audio]').forEach(a=>a.pause());}
+export function pauseForHelp(){if(helpOpen)return;helpOpen=true;resumeAfterHelp=!!reader&&!reader.paused;pausedExtraAudios=playingExtraAudios();playIntent++;reader?.pause();pausedExtraAudios.forEach(a=>a.pause());player?.closePanel();}
+export function leaveHelp(){if(!helpOpen)return;helpOpen=false;if(resumeAfterHelp){resumeAfterHelp=false;player?.play({automatic:true});}if(pausedExtraAudios.length){const list=pausedExtraAudios;pausedExtraAudios=[];list.forEach(a=>{if(a.isConnected)a.play().catch(()=>{});});}}
 export async function playRecording(text,onError,onEnded){
  const record=recordingFor(text);if(!record)return false;
- const resume=!!reader&&!reader.paused;playIntent++;reader?.pause();stopInline();const ticket=sequence;
+ const resume=!!reader&&!reader.paused;const resumeExtra=playingExtraAudios();playIntent++;reader?.pause();resumeExtra.forEach(a=>a.pause());stopInline();const ticket=sequence;
  const audio=new Audio(record.src);audio.id='inline-recording';audio.hidden=true;audio.setAttribute('aria-hidden','true');document.body.append(audio);active=audio;audio.preservesPitch=true;if(record.clipKind==='book-sentence')audio.playbackRate=[.8,.9].includes(reader?.playbackRate)?reader.playbackRate:.9;
  let finished=false;
- const finish=(success=false)=>{if(sequence!==ticket||finished)return;finished=true;audio.pause();clearTimeout(stopTimer);cancelAnimationFrame(frame);if(success&&onEnded)onEnded();else if(resume&&!helpOpen)player?.play({automatic:true});};
+ const finish=(success=false)=>{if(sequence!==ticket||finished)return;finished=true;audio.pause();clearTimeout(stopTimer);cancelAnimationFrame(frame);if(success&&onEnded)onEnded();else if(!helpOpen){if(resume)player?.play({automatic:true});resumeExtra.forEach(a=>{if(a.isConnected)a.play().catch(()=>{});});}};
  try{
   if(record.start)audio.addEventListener('loadedmetadata',()=>{if(sequence===ticket)audio.currentTime=record.start;},{once:true});
   audio.addEventListener('ended',()=>finish(true),{once:true});

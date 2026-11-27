@@ -1,4 +1,4 @@
-import {normalize} from './core.js';
+import {normalize} from './core.js?v=20261127-p1';
 
 export const libraryQuery = text => normalize(text).replace(/\s+/g,' ').trim();
 

@@ -1,4 +1,4 @@
-import {RELEASE_DATE,shopEpisodes,catEpisodes} from './relax-content.js';
+import {RELEASE_DATE,shopEpisodes,catEpisodes} from './relax-content.js?v=20261127-p1';
 export const RELAX_KEY='cijian.relax.v1';
 export const todayKey=(date=new Date())=>new Intl.DateTimeFormat('en-CA',{timeZone:'Asia/Shanghai',year:'numeric',month:'2-digit',day:'2-digit'}).format(date);
 export function dayIndex(date=todayKey()){return Math.max(0,Math.floor((Date.parse(date+'T00:00:00+08:00')-Date.parse(RELEASE_DATE+'T00:00:00+08:00'))/86400000));}

@@ -1,4 +1,4 @@
-import {dayKey, escapeHtml as esc, isQuiz, isReading, reviewEvents, senseKey} from './core.js';
+import {dayKey, escapeHtml as esc, isQuiz, isReading, reviewEvents, senseKey} from './core.js?v=20261127-p1';
 
 export function senseReviewHistory(card, events, versions=[]) {
  const sense=senseKey(card);

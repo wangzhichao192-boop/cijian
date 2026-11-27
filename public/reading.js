@@ -1,38 +1,78 @@
-import {createTopicHub as createTopics} from './topic-hub.js?v=20261119-topic-pages';
-import {createReaderPlayer,paragraphStart,recordingFor} from './audio.js?v=20261105-books-reference-4';
-import {translateIcon} from './ui.js?v=20261023-visual';
-import {escapeHtml as esc,isReading,isPlan,isEnrollment,readingAssignments,senseKey,dayKey,reviewSchedule,studyKey,isShortReading} from './core.js?v=20261119-reading-hold';
-import {bare,makeContextEngine,makeWordIndex,tokens,sentences,targetStart} from './context.js?v=20261124-word-speed';
-import {feedbackCard,reviewSensesByWord} from './sense-feedback.js?v=20261126';
-import {createWordHelp} from './word-help.js?v=20261126-sense-feedback';
-import {createWordPages} from './word-pages.js?v=20261125-editorial';
-import {emptyWordHelpData,wordHelpFields,wordHelpShard} from './word-help-data.js?v=20261124-word-speed';
-export function createReading({data,setView,getState,announce,onLookup,starButton,masteryButton,audioButton,onForgotten,onEnroll,onComplete,onPlan,allEvents=()=>getState().events,currentQuizCard=()=>null,historyFor=()=>[],canRecord=()=>true}){
+import {createTopicHub as createTopics} from './topic-hub.js?v=20261127-p1';
+import {createReaderPlayer,paragraphStart,recordingFor} from './audio.js?v=20261127-p1';
+import {translateIcon} from './ui.js?v=20261127-p1';
+import {escapeHtml as esc,isReading,isPlan,isEnrollment,readingAssignments,senseKey,dayKey,reviewSchedule,studyKey,isShortReading} from './core.js?v=20261127-p1';
+import {bare,makeContextEngine,makeWordIndex,tokens,sentences,targetStart} from './context.js?v=20261127-p1';
+import {feedbackCard,reviewSensesByWord} from './sense-feedback.js?v=20261127-p1';
+import {createWordHelp} from './word-help.js?v=20261127-p1';
+import {createWordPages} from './word-pages.js?v=20261127-p1';
+import {emptyWordHelpData,wordHelpFields,wordHelpShard} from './word-help-data.js?v=20261127-p1';
+
+export function buildWeakIndex(events,masteredOps=[]){
+ const mastered=new Set();
+ for(const op of masteredOps)if(op.saved)mastered.add(op.wordId);
+ const legacyForgot=new Map(),senseForgot=new Map(),readingByCtx=new Map(),quizByExample=new Map();
+ for(let i=0;i<events.length;i++){
+  const e=events[i];
+  if(isPlan(e)||isEnrollment(e))continue;
+  const entry={seq:i,event:e};
+  if(e.type==='self-reported-forgot'){
+   if(!e.senseId)legacyForgot.set(e.wordId,entry);
+   else senseForgot.set(e.wordId+'\0'+e.senseId,entry);
+  }else if(isReading(e)){
+   if(e.context)readingByCtx.set(e.wordId+'\0'+e.context,entry);
+  }else{
+   if(e.example)quizByExample.set(e.wordId+'\0'+e.example,entry);
+  }
+ }
+ return {mastered,legacyForgot,senseForgot,readingByCtx,quizByExample};
+}
+
+export function latestWeakEvent(idx,wordId,senseId,context){
+ let best=idx.legacyForgot.get(wordId);
+ if(senseId){
+  const sf=idx.senseForgot.get(wordId+'\0'+senseId);
+  if(sf&&(!best||sf.seq>best.seq))best=sf;
+ }
+ if(context){
+  const rd=idx.readingByCtx.get(wordId+'\0'+context);
+  if(rd&&(!best||rd.seq>best.seq))best=rd;
+  const qz=idx.quizByExample.get(wordId+'\0'+context);
+  if(qz&&(!best||qz.seq>best.seq))best=qz;
+ }
+ return best?.event||null;
+}
+
+export function createReading({data,assetVersion='',setView,getState,announce,onLookup,starButton,masteryButton,audioButton,onForgotten,onEnroll,onComplete,onPlan,allEvents=()=>getState().events,currentQuizCard=()=>null,historyFor=()=>[],canRecord=()=>true}){
  let selected=null,selectedBook=null,section=(new URLSearchParams(location.search).has('body')||new URLSearchParams(location.search).has('topic'))?'topics':'shorts',marks=true,sourceWord=null,sourceParagraph=null,rendered=null,startedAt=new Date().toISOString();
  const byId=new Map(data.words.map(w=>[w.id,w])),player=createReaderPlayer(announce),expanded=new Set();
  const reviewSenses=reviewSensesByWord(data.cards);
- const bundle={...emptyWordHelpData(),contexts:Object.create(null),notes:Object.create(null),components:Object.create(null)};
- const shards=new Map(),relatedEntries=new Set(),words=data.words.filter(w=>!w.studyCatalog);
+ const bundle={...emptyWordHelpData(),articles:Object.create(null),contexts:Object.create(null),notes:Object.create(null),components:Object.create(null)};
+ const shards=new Map(),relatedEntries=new Set(),lexiconWithUses=new Set(),words=data.words.filter(w=>!w.studyCatalog);
+ const loadedArticles=new Set(),articleRequests=new Map(),loadedTopics=new Set(),topicRequests=new Map();
  const index=makeWordIndex(words);
  let contextEngine,helpRequest,contextRequest,fullHelp=false,fullContexts=false;
+ let weakCache={key:null,index:null};
  const engine={...index,resolve(...args){
   contextEngine??=makeContextEngine({words,cards:data.cards.filter(c=>!byId.get(c.wordId)?.studyCatalog)},bundle.glossary,bundle.lexicon,bundle.curated,index);
   return contextEngine.resolve(...args);
  }};
+ const versioned=file=>assetVersion?`${file}${file.includes('?')?'&':'?'}v=${encodeURIComponent(assetVersion)}`:file;
  const wordPages=createWordPages({data,bundle,engine,text,hasRelatedEntry:key=>relatedEntries.has(key),audio:(fr,label='听这句')=>recordingFor(fr)?audioButton(fr,label):''});
- const topics=createTopics({translation,wordPages:()=>wordPages});
+ const topics=createTopics({translation,wordPages:()=>wordPages,prepareTopic,assetVersion});
  const help=createWordHelp({data,bundle,engine,text,getState,onLookup,starButton,masteryButton,audioButton,announce,prepareWord,prepareSentence,reviewSenses,historyFor,onForgotten:(id,details)=>{
   const article=data.articles.find(a=>a.id===selected);
   const articleId=details.context&&article&&(article.title===details.context||article.paragraphs.some(p=>p.includes(details.context)))?article.id:undefined;
   return onForgotten?.(id,{...details,articleId});
  },onEnroll,wordPages});
- async function fetchJson(file){
-  const response=await fetch(file,{cache:'no-store'});
+ async function fetchJson(file,noStore=false){
+  const url=noStore?file:versioned(file);
+  const response=await fetch(url,noStore?{cache:'no-store'}:undefined);
   if(!response.ok)throw Error(file);
   return response.json();
  }
  async function loadBundle(file){
-  const next=await fetchJson(file);
+  const next=await fetchJson(file,true);
   if(!fullHelp){Object.assign(bundle,next);contextEngine=null;}
   else if(next.contexts)bundle.contexts=next.contexts;
   if(next.contexts)fullContexts=true;
@@ -49,14 +89,53 @@ export function createReading({data,setView,getState,announce,onLookup,starButto
   }
   return shards.get(file);
  }
+ function mergeWordHelp(shard){
+  if(fullHelp)return;
+  for(const field of wordHelpFields)if(shard[field])Object.assign(bundle[field],shard[field]);
+  for(const key of shard.relatedEntries||[])relatedEntries.add(key);
+ }
+ function prepareArticle(id){
+  if(fullContexts||loadedArticles.has(id))return Promise.resolve(true);
+  if(!articleRequests.has(id)){
+   articleRequests.set(id,fetchJson(`article-help/${id}.json`).then(part=>{
+    if(part.article)bundle.articles[id]=part.article;
+    if(part.contexts)Object.assign(bundle.contexts,part.contexts);
+    if(part.translations)Object.assign(bundle.translations,part.translations);
+    if(part.notes)Object.assign(bundle.notes,part.notes);
+    if(part.components)Object.assign(bundle.components,part.components);
+    for(const lemma of part.lexiconWithUses||[])lexiconWithUses.add(lemma);
+    loadedArticles.add(id);
+    articleRequests.delete(id);
+    return true;
+   }).catch(()=>{
+    articleRequests.delete(id);
+    announce('这篇文章暂时没加载出来，可以再点一次。',true);
+    return false;
+   }));
+  }
+  return articleRequests.get(id);
+ }
+ function prepareTopic(kind='body'){
+  const key=kind==='kitchen'?'kitchen':'body';
+  if(fullHelp||loadedTopics.has(key))return Promise.resolve(true);
+  if(!topicRequests.has(key)){
+   topicRequests.set(key,fetchJson(`article-help/topic-${key}.json`).then(part=>{
+    mergeWordHelp(part);
+    loadedTopics.add(key);
+    topicRequests.delete(key);
+    return true;
+   }).catch(()=>{
+    topicRequests.delete(key);
+    announce('专题词条暂时没加载出来，可以再点一次。',true);
+    return false;
+   }));
+  }
+  return topicRequests.get(key);
+ }
  function prepareWord(lemma,word){
   if(fullHelp)return;
   const ids=[...new Set([lemma,word?.word].filter(Boolean).map(wordHelpShard))];
-  const pending=ids.map(id=>loadShard('word-help',id,shard=>{
-   if(fullHelp)return;
-   for(const field of wordHelpFields)Object.assign(bundle[field],shard[field]);
-   for(const key of shard.relatedEntries)relatedEntries.add(key);
-  })).filter(Boolean);
+  const pending=ids.map(id=>loadShard('word-help',id,mergeWordHelp)).filter(Boolean);
   if(pending.length)return Promise.all(pending).catch(async error=>{if(!await prepareHelp())throw error;});
  }
  async function prepareSentence(fr){
@@ -73,7 +152,7 @@ export function createReading({data,setView,getState,announce,onLookup,starButto
    });
    if(Object.hasOwn(bundle.contexts,fr))return true;
   }catch{return prepareContexts();}
-  return prepareHelp();
+  return true;
  }
  function prepareHelp(){
   if(fullHelp)return Promise.resolve(true);
@@ -97,15 +176,26 @@ export function createReading({data,setView,getState,announce,onLookup,starButto
   return `<details class="exercise-option-translations"><summary>查看选项译文</summary><ol type="A">${options.map(o=>`<li>${esc(translation(o))}</li>`).join('')}</ol></details>`;
  }
  function resolution(fr,t){return bundle.contexts[fr]?.find(r=>r.start===t.start&&r.token===t.text)||engine.resolve(fr,t.text,t.start);}
+ function currentWeakIndex(){
+  const events=allEvents(),masteredOps=getState().masteredOps||[];
+  const lastEv=events.at(-1),lastOp=masteredOps.at(-1);
+  const key=`${events.length}:${lastEv?.id||''}:${lastEv?.at||''}|${masteredOps.length}:${lastOp?.operationId||''}:${lastOp?.saved||''}`;
+  if(weakCache.key!==key){
+   weakCache={key,index:buildWeakIndex(events,masteredOps)};
+  }
+  return weakCache.index;
+ }
+ function hasLexiconUses(lemma){
+  return !!(lemma&&(lexiconWithUses.has(lemma)||lexiconWithUses.has(bare(lemma))||bundle.lexicon[lemma]?.uses?.length));
+ }
  function weak(r,fr){
   if(r?.known&&!r.wordId&&r.lemma){const id=studyKey(bare(r.lemma));if(byId.has(id))r={...r,wordId:id};}
-  if(!marks||!r?.wordId||r.ambiguous||getState().masteredOps?.some(o=>o.wordId===r.wordId&&o.saved))return false;
+  if(!marks||!r?.wordId||r.ambiguous)return false;
+  const idx=currentWeakIndex();
+  if(idx.mastered.has(r.wordId))return false;
   const card=feedbackCard(reviewSenses.get(r.wordId),{meaning:r.meaning,context:fr});
-  const events=allEvents().filter(e=>!isPlan(e)&&!isEnrollment(e)&&e.wordId===r.wordId&&(
-   e.type==='self-reported-forgot'?(!e.senseId||card&&e.senseId===senseKey(card)):
-   isReading(e)?e.context===fr:e.example===fr));
-  const last=events.at(-1);
-  return last?(isReading(last)?last.outcome!=='understood':!last.correct):!!byId.get(r.wordId)?.needsPractice&&!bundle.lexicon[r.lemma]?.uses?.length;
+  const last=latestWeakEvent(idx,r.wordId,card?senseKey(card):null,fr);
+  return last?(isReading(last)?last.outcome!=='understood':!last.correct):!!byId.get(r.wordId)?.needsPractice&&!hasLexiconUses(r.lemma);
  }
  function text(fr,markWeak=true,options={}){
   let html='',cursor=0;const units=sentences(fr);const wanted=options.target?targetStart(fr,options.target):-1;
@@ -118,12 +208,16 @@ export function createReading({data,setView,getState,announce,onLookup,starButto
  const books=data.books||[];
  const bookFor=a=>books.find(b=>b.id===a?.bookId);
  const chapterDone=id=>allEvents().some(e=>isReading(e)&&e.articleId===id);
- const cover=b=>`<div class="book-cover" aria-hidden="true"><span>UNE PETITE HISTOIRE</span><strong lang="fr">Minuit mène<br>une double vie</strong><svg viewBox="0 0 180 125"><path d="M45 93V44l23 14q22-9 43 0l23-14v49q-4 24-45 24T45 93" fill="#82917e"/><path d="M31 115q-32-20-11-42" fill="none" stroke="#82917e" stroke-width="12" stroke-linecap="round"/><path d="M60 84h15m30 0h15" stroke="#fff4d8" stroke-width="4" stroke-linecap="round"/><path d="m84 94 6 5 6-5" fill="none" stroke="#fff4d8" stroke-width="3"/><path d="M60 111q30 8 60 0" stroke="#b56a52" stroke-width="6"/><circle cx="90" cy="116" r="5" fill="#d4b568"/></svg><small>一只猫的秘密生活 · ${b.chapterIds.length} 章</small></div>`;
+ const cover=b=>{
+  const catArt=b.id==='b01'?`<svg viewBox="0 0 180 125"><path d="M45 93V44l23 14q22-9 43 0l23-14v49q-4 24-45 24T45 93" fill="#82917e"/><path d="M31 115q-32-20-11-42" fill="none" stroke="#82917e" stroke-width="12" stroke-linecap="round"/><path d="M60 84h15m30 0h15" stroke="#fff4d8" stroke-width="4" stroke-linecap="round"/><path d="m84 94 6 5 6-5" fill="none" stroke="#fff4d8" stroke-width="3"/><path d="M60 111q30 8 60 0" stroke="#b56a52" stroke-width="6"/><circle cx="90" cy="116" r="5" fill="#d4b568"/></svg>`:'';
+  return `<div class="book-cover" aria-hidden="true"><span>UNE PETITE HISTOIRE</span><strong lang="fr">${esc(b.title)}</strong>${catArt}<small>${esc(b.titleZh)} · ${b.chapterIds.length} 章</small></div>`;
+ };
  function sections(){return `<nav class="reading-sections" aria-label="阅读分区"><button data-reading-section="shorts" aria-pressed="${section==='shorts'}">短文<span>读一小篇</span></button><button data-reading-section="books" aria-pressed="${section==='books'}">读书<span>跟着故事走</span></button><button data-reading-section="topics" aria-pressed="${section==='topics'}">专题<span>把词连起来</span></button></nav>`;}
  function renderBooks(host){
   if(!selectedBook){host.innerHTML=sections()+`<div class="books-intro"><h2>书架</h2><p>读到哪里都可以停，下次再接着看。</p></div><div class="books-grid">${books.map(b=>`<button class="book-tile" data-book="${b.id}">${cover(b)}<div class="book-tile-copy"><span class="eyebrow">${esc(b.level)} · 原创故事 · ${b.chapterIds.length} 章</span><h3>${esc(b.titleZh)}</h3><p lang="fr">${esc(b.title)}</p><p>${esc(b.description)}</p><span class="book-open-label">打开目录 <span>→</span></span></div></button>`).join('')}</div>`;return;}
   const b=books.find(b=>b.id===selectedBook);let last;try{last=localStorage.getItem('cijian.books.last.'+b.id);}catch{}const done=b.chapterIds.filter(chapterDone).length;const resume=b.chapterIds.includes(last)?last:b.chapterIds.find(id=>!chapterDone(id))||b.chapterIds[0];
-  host.innerHTML=`<nav class="book-breadcrumb" aria-label="阅读位置"><button data-book-shelf>读书</button><span>／</span><span>${esc(b.titleZh)}</span></nav><section class="book-overview">${cover(b)}<div><p class="eyebrow">${esc(b.level)} · 六章完结</p><h2>${esc(b.titleZh)}</h2><p class="book-french-title" lang="fr">${esc(b.title)}</p><p>${esc(b.description)}</p><p class="fine">${esc(b.author)} · 每章不到 400 词 · ${b.audioStatus==='partial'?'Roger 男声 · 第一章已配音，其余待补':b.audioStatus==='changing-voice'?'配音换声中':'第一章 Roger · 后五章 Charlie'}</p><button class="primary" data-article="${resume}">${last?'接着读':'开始第一章'} →</button><p class="book-gentle-note">只读故事也很好。查词、译文和小解随手可用。</p></div></section><section class="book-chapters"><div class="book-contents-heading"><h3>全书目录</h3><span>${done?done+' 章已读':'6 个短章节'}</span></div><ol>${b.chapterIds.map(id=>{const a=data.articles.find(a=>a.id===id);return `<li><button data-article="${a.id}"><span class="chapter-number">${a.number}</span><span class="chapter-title"><strong>${esc(a.titleZh)}</strong><span lang="fr">${esc(a.title)}</span></span><span class="chapter-meta">${a.wordCount} 词${a.audioStatus==='ready'?' · '+(a.chapter===1?'Roger':'Charlie'):''}${a.audioStatus==='pending'?' · 待配音':''}${chapterDone(id)?' · 已读':''}<span aria-hidden="true">→</span></span></button></li>`;}).join('')}</ol></section>`;
+  const chapterCount=b.chapterIds.length;
+  host.innerHTML=`<nav class="book-breadcrumb" aria-label="阅读位置"><button data-book-shelf>读书</button><span>／</span><span>${esc(b.titleZh)}</span></nav><section class="book-overview">${cover(b)}<div><p class="eyebrow">${esc(b.level)} · ${chapterCount} 章完结</p><h2>${esc(b.titleZh)}</h2><p class="book-french-title" lang="fr">${esc(b.title)}</p><p>${esc(b.description)}</p><p class="fine">${esc(b.author)} · 每章约 300–400 词 · ${b.audioStatus==='partial'?'部分章节已配音':b.audioStatus==='changing-voice'?'配音换声中':'全书配音已就绪'}</p><button class="primary" data-article="${resume}">${last?'接着读':'开始第一章'} →</button><p class="book-gentle-note">只读故事也很好。查词、译文和小解随手可用。</p></div></section><section class="book-chapters"><div class="book-contents-heading"><h3>全书目录</h3><span>${done?done+' 章已读':`${chapterCount} 个短章节`}</span></div><ol>${b.chapterIds.map(id=>{const a=data.articles.find(a=>a.id===id);const rec=recordingFor(a.paragraphs.join('\n\n'));const voice=rec?.voiceName||(a.chapter===1?'Roger':'Charlie');return `<li><button data-article="${a.id}"><span class="chapter-number">${a.number}</span><span class="chapter-title"><strong>${esc(a.titleZh)}</strong><span lang="fr">${esc(a.title)}</span></span><span class="chapter-meta">${a.wordCount} 词${a.audioStatus==='ready'?' · '+esc(voice):''}${a.audioStatus==='pending'?' · 待配音':''}${chapterDone(id)?' · 已读':''}<span aria-hidden="true">→</span></span></button></li>`;}).join('')}</ol></section>`;
  }
  const articleStatus=a=>allEvents().some(e=>isReading(e)&&e.articleId===a.id)?'已完成阅读':a.status;
  function exercisePanel(a){
@@ -138,8 +232,9 @@ export function createReading({data,setView,getState,announce,onLookup,starButto
   if(!selected){rendered=null;player.hide();if(section==='topics'){
    host.innerHTML=sections()+'<div id="topics-content"><p class="fine">正在打开专题…</p></div>';
    const pane=host.querySelector('#topics-content');
-   if(fullHelp)topics.render(pane);
-   else prepareHelp().then(ready=>{
+   const activeTopic=new URLSearchParams(location.search).get('topic')==='kitchen'?'kitchen':'body';
+   if(fullHelp||loadedTopics.has(activeTopic))topics.render(pane);
+   else prepareTopic(activeTopic).then(ready=>{
     if(!pane.isConnected)return;
     if(ready)topics.render(pane);
     else pane.innerHTML='<button class="secondary" data-reading-section="topics">重新打开专题</button>';
@@ -147,13 +242,15 @@ export function createReading({data,setView,getState,announce,onLookup,starButto
    return;
   }if(section==='books'){renderBooks(host);return;}host.innerHTML=sections()+`<div class="reading-grid">${data.articles.filter(a=>!a.bookId).map(a=>`<button class="reading-tile" data-article="${a.id}"><span class="reading-number">${a.number}</span><span class="eyebrow">${a.kind} · ${a.level} · ${a.wordCount} 词</span><h2 lang="fr">${esc(a.title)}</h2><p>${esc(a.paragraphs[0].slice(0,100))}…</p><span class="reading-status">${articleStatus(a)}<span>阅读 →</span></span></button>`).join('')}</div>`;return;}
   const a=data.articles.find(x=>x.id===selected);const book=bookFor(a);if(book){selectedBook=book.id;section='books';try{localStorage.setItem('cijian.books.last.'+book.id,a.id);}catch{}}player.show(a);if(rendered===selected){renderProgress(a);return;}rendered=selected;expanded.clear();
-  host.innerHTML=`${sourceWord?`<button class="text-btn source-return" data-source-return="${sourceWord}">← 返回词条 ${esc(byId.get(sourceWord)?.word||'')}</button>`:''}<div class="reader-toolbar"><button class="text-btn" data-reading-back>← ${book?'全书目录':'全部短文'}</button>${book?`<span class="book-reader-location">${esc(book.titleZh)} · 第 ${a.chapter} / ${book.chapterIds.length} 章</span>`:''}</div><article class="reader"><div class="reader-title-block"><p class="eyebrow">${a.kind} · ${a.level} · ${a.wordCount} 词</p><h2 lang="fr">${esc(a.title)}</h2>${book?`<p class="chapter-chinese-title">${esc(a.titleZh)}</p>`:''}<p class="reader-caption">${articleStatus(a)}${a.audioStatus==='pending'?(book?' · Roger 配音待补':' · 配音待补'):''}</p>${book?'':`<label class="check-label"><input id="reading-marks" type="checkbox" ${marks?'checked':''}>标记待巩固词</label>`}</div><div class="reader-body">${a.paragraphs.map((p,i)=>`<section class="reader-paragraph ${sourceParagraph===i?'source-highlight':''}" id="reading-paragraph-${i}" tabindex="-1">${paragraphStart(a,i)!==null?`<button class="paragraph-play quiet-icon" data-paragraph-play="${i}" aria-label="从本段开始播放" title="从本段开始播放"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 9 6-9 6Z" fill="currentColor"/></svg></button>`:''}<button class="paragraph-translate quiet-icon" data-paragraph-translation="${i}" aria-label="查看本段译文" title="查看本段译文" aria-expanded="false" aria-controls="paragraph-zh-${i}">${translateIcon}</button><div class="paragraph-text-pair"><p class="paragraph-original" lang="fr">${text(p,!book)}</p></div>${book?`<details class="paragraph-sentence-help"><summary>句子小解 <span>${bundle.articles[a.id][i].sentences.length} 句</span></summary><div>${bundle.articles[a.id][i].sentences.map(row=>`<button data-explain-text="${esc(row.fr)}"><span lang="fr">${esc(row.fr)}</span><span aria-hidden="true">↗</span></button>`).join('')}</div></details>`:''}<div class="paragraph-translation" data-translation-block="${i}" hidden><p>${esc(a.translation[i]||'这段译文还未整理。')}</p></div></section>`).join('')}</div>${exercisePanel(a)}<section class="reader-extra reading-completion" id="reading-completion"></section><details class="reader-extra"><summary>表达小记 · ${a.notes.length} 条</summary>${a.notes.map(n=>`<p>${esc(n)}</p>`).join('')||'<p>可以点击正文中的词查询。</p>'}</details>${book?`<nav class="chapter-turns" aria-label="章节翻页">${a.chapter>1?`<button class="secondary" data-article="${book.chapterIds[a.chapter-2]}">← 上一章</button>`:'<span></span>'}${a.chapter<book.chapterIds.length?`<button class="primary" data-article="${book.chapterIds[a.chapter]}">下一章 →</button>`:'<button class="primary" data-reading-back>全书读完，回到目录 →</button>'}</nav>`:''}</article>`;
+  const bookSentences=i=>bundle.articles[a.id]?.[i]?.sentences||sentences(a.paragraphs[i]).map(s=>({fr:s.text}));
+  host.innerHTML=`${sourceWord?`<button class="text-btn source-return" data-source-return="${sourceWord}">← 返回词条 ${esc(byId.get(sourceWord)?.word||'')}</button>`:''}<div class="reader-toolbar"><button class="text-btn" data-reading-back>← ${book?'全书目录':'全部短文'}</button>${book?`<span class="book-reader-location">${esc(book.titleZh)} · 第 ${a.chapter} / ${book.chapterIds.length} 章</span>`:''}</div><article class="reader"><div class="reader-title-block"><p class="eyebrow">${a.kind} · ${a.level} · ${a.wordCount} 词</p><h2 lang="fr">${esc(a.title)}</h2>${book?`<p class="chapter-chinese-title">${esc(a.titleZh)}</p>`:''}<p class="reader-caption">${articleStatus(a)}${a.audioStatus==='pending'?(book?' · 配音待补':' · 配音待补'):''}</p>${book?'':`<label class="check-label"><input id="reading-marks" type="checkbox" ${marks?'checked':''}>标记待巩固词</label>`}</div><div class="reader-body">${a.paragraphs.map((p,i)=>{const sents=book?bookSentences(i):[];return `<section class="reader-paragraph ${sourceParagraph===i?'source-highlight':''}" id="reading-paragraph-${i}" tabindex="-1">${paragraphStart(a,i)!==null?`<button class="paragraph-play quiet-icon" data-paragraph-play="${i}" aria-label="从本段开始播放" title="从本段开始播放"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 9 6-9 6Z" fill="currentColor"/></svg></button>`:''}<button class="paragraph-translate quiet-icon" data-paragraph-translation="${i}" aria-label="查看本段译文" title="查看本段译文" aria-expanded="false" aria-controls="paragraph-zh-${i}">${translateIcon}</button><div class="paragraph-text-pair"><p class="paragraph-original" lang="fr">${text(p,!book)}</p></div>${book&&sents.length?`<details class="paragraph-sentence-help"><summary>句子小解 <span>${sents.length} 句</span></summary><div>${sents.map(row=>`<button data-explain-text="${esc(row.fr)}"><span lang="fr">${esc(row.fr)}</span><span aria-hidden="true">↗</span></button>`).join('')}</div></details>`:''}<div class="paragraph-translation" data-translation-block="${i}" hidden><p>${esc(a.translation[i]||'这段译文还未整理。')}</p></div></section>`;}).join('')}</div>${exercisePanel(a)}<section class="reader-extra reading-completion" id="reading-completion"></section><details class="reader-extra"><summary>表达小记 · ${a.notes.length} 条</summary>${a.notes.map(n=>`<p>${esc(n)}</p>`).join('')||'<p>可以点击正文中的词查询。</p>'}</details>${book?`<nav class="chapter-turns" aria-label="章节翻页">${a.chapter>1?`<button class="secondary" data-article="${book.chapterIds[a.chapter-2]}">← 上一章</button>`:'<span></span>'}${a.chapter<book.chapterIds.length?`<button class="primary" data-article="${book.chapterIds[a.chapter]}">下一章 →</button>`:'<button class="primary" data-reading-back>全书读完，回到目录 →</button>'}</nav>`:''}</article>`;
   renderProgress(a);host.querySelectorAll('[data-translation-block]').forEach(el=>el.id='paragraph-zh-'+el.dataset.translationBlock);applyMode();
  }
  function renderProgress(a){
   const host=document.querySelector('#reading-completion');if(!host)return;
-  const assigned=[...readingAssignments(allEvents()).values()].filter(p=>p.articleId===a.id),done=a.completedDate===dayKey()||allEvents().some(e=>isReading(e)&&e.articleId===a.id&&dayKey(new Date(e.at))===dayKey());
-  const finalUnits=assigned.filter(u=>{const c=data.cards.find(c=>senseKey(c)===u.senseId&&c.wordId===u.wordId);if(!c)return false;const r=reviewSchedule(c,byId.get(u.wordId),allEvents());return r.finalRound&&r.lastStageChangeDay!==dayKey();});
+  const events=allEvents();
+  const assigned=[...readingAssignments(events).values()].filter(p=>p.articleId===a.id),done=a.completedDate===dayKey()||events.some(e=>isReading(e)&&e.articleId===a.id&&dayKey(new Date(e.at))===dayKey());
+  const finalUnits=assigned.filter(u=>{const c=data.cards.find(c=>senseKey(c)===u.senseId&&c.wordId===u.wordId);if(!c)return false;const r=reviewSchedule(c,byId.get(u.wordId),events);return r.finalRound&&r.lastStageChangeDay!==dayKey();});
   const finalNote=!done&&finalUnits.length?`<p class="review-milestone">最后一轮：${finalUnits.map(u=>esc(byId.get(u.wordId)?.word||u.wordId)+'（'+esc(u.meaning)+'）').join('、')}。本次读懂且没有遗忘或求助后，这些用法结束自动复习。</p>`:'';
   host.innerHTML=`<p><strong>${done?'今天的阅读已记录':a.bookId?'本章读完，愿意的话记下这次阅读':assigned.length?`本篇有 ${assigned.length} 个义项待阅读复习`:'读完后记录这次阅读'}</strong></p><p class="fine">没记住的词请点词后选择“这次没记住”；其余按约定记本次读懂。${assigned.length?'这些待阅读义项读完后才更新排期。':'读完后记一次阅读复习，选择题照常安排。'}</p>${!done&&isShortReading(a.id)&&a.studyEnrollments?.length?'<p class="fine">读完后，本文尚未加入学习的拓展词会加入个人词库。</p>':''}${finalNote}<div class="button-row"><button class="primary" data-reading-complete ${done||!canRecord()?'disabled':''}>${done?'今天已记录':a.bookId?'我已读完本章':'我已读完本篇'}</button>${assigned.length?'<button class="text-btn" data-reading-release>改做选择题</button>':''}</div>`;
  }
@@ -164,7 +261,7 @@ export function createReading({data,setView,getState,announce,onLookup,starButto
   if(b.dataset.readingSection){section=b.dataset.readingSection;selected=null;selectedBook=null;render();return;}
   if(b.dataset.book){section='books';selectedBook=b.dataset.book;selected=null;render();window.scrollTo({top:0,behavior:'instant'});return;}
   if(b.hasAttribute('data-book-shelf')){section='books';selectedBook=null;selected=null;render();return;}
-  if(b.dataset.article){if(!await prepareContexts())return;startedAt=new Date().toISOString();selected=b.dataset.article;sourceWord=null;sourceParagraph=null;render();window.scrollTo({top:0,behavior:'instant'});}
+  if(b.dataset.article){const id=b.dataset.article;if(!await prepareArticle(id))return;startedAt=new Date().toISOString();selected=id;sourceWord=null;sourceParagraph=null;render();window.scrollTo({top:0,behavior:'instant'});return;}
   if(b.hasAttribute('data-reading-back')){selected=null;render();window.scrollTo({top:0,behavior:'instant'});}
   if(b.dataset.lookup){
    const context=b.dataset.sentence||b.closest('[lang="fr"]')?.textContent||b.dataset.lookup;
@@ -184,6 +281,6 @@ export function createReading({data,setView,getState,announce,onLookup,starButto
  });
  function refreshMarks(){document.querySelectorAll('#reading-content [data-lookup]').forEach(b=>{const fr=b.dataset.sentence,t={text:b.dataset.lookup,start:Number(b.dataset.tokenStart)};b.classList.toggle('unfamiliar',weak(resolution(fr,t),fr));});}
  document.addEventListener('change',e=>{if(e.target.id==='reading-marks'){marks=e.target.checked;refreshMarks();}});
- async function openArticle(id,paragraph,wordId){const a=data.articles.find(a=>a.id===id);if(!a||!Number.isInteger(paragraph)||paragraph<0||paragraph>=a.paragraphs.length||!await prepareContexts())return;startedAt=new Date().toISOString();selected=id;sourceParagraph=paragraph;sourceWord=wordId;rendered=null;setView('reading');const target=document.getElementById('reading-paragraph-'+paragraph);target?.scrollIntoView({block:'center'});target?.focus({preventScroll:true});}
+ async function openArticle(id,paragraph,wordId){const a=data.articles.find(a=>a.id===id);if(!a||!Number.isInteger(paragraph)||paragraph<0||paragraph>=a.paragraphs.length||!await prepareArticle(id))return;startedAt=new Date().toISOString();selected=id;sourceParagraph=paragraph;sourceWord=wordId;rendered=null;setView('reading');const target=document.getElementById('reading-paragraph-'+paragraph);target?.scrollIntoView({block:'center'});target?.focus({preventScroll:true});}
  return{render,journal,text,openArticle,refreshMarks,openWord:help.openWord,openLemma:help.openLemma,refreshHelp:help.refresh,leave(){player.hide();help.close();}};
 }

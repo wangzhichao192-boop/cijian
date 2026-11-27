@@ -1,16 +1,16 @@
-import {migrateQuestionOrders,roundCounter,resumeReviewRound} from './quiz-round.js?v=20261109-cat-daily-1';
-import {loadRecordings,playRecording,stopAudio,recordingFor as recordingForText} from './audio.js?v=20261109-cat-daily-1';
-import {STORAGE_KEY,normalize,dayKey,escapeHtml as esc,shuffle,emptyState,firstToday,makeRound,validateBackup,mergeBackup,mergeFavoriteOps,validateFavoriteOps,masteredIds,reviewQueue,reviewSchedule,choiceType,isForgotten,isGlossaryWordId,isQuiz,isReading,isPlan,isEnrollment,withStudyCatalog,pausedReviewSense,completedSenses,reviewEvents,readingAssignments,isShortReading,scheduledReadingCandidates,dailyReviewPlan,senseKey,studiedWordIds,reviewStageLabel,SCHEDULE_VERSION,studyEnrollment,readingEnrollments} from './core.js?v=20261126-sense-feedback';
-import {installInlineLookup} from './inline-lookup.js?v=20261119-library-fast';
-import {initRelax} from './relax.js?v=20261109-cat-daily-1';
-import {showSyncStatus} from './ui.js?v=20261023-visual';
-import {createReading} from './reading.js?v=20261126-sense-feedback';
-import {connectSync} from './sync.js?v=20261123-sync';
-import {libraryQuery, searchLibrary} from './library-search.js?v=20261119-library-fast';
-import {createReviewOutlook} from './review-outlook.js?v=20261126';
-import {senseReviewHistory} from './sense-history.js?v=20261126';
-let sync,reading,relax,cardHistory=[];
-let catalog=null,catalogRequest,libraryFrame=0,quizWords;
+import {migrateQuestionOrders,roundCounter,resumeReviewRound} from './quiz-round.js?v=20261127-p1';
+import {loadRecordings,playRecording,stopAudio,recordingFor as recordingForText} from './audio.js?v=20261127-p1';
+import {STORAGE_KEY,normalize,dayKey,escapeHtml as esc,shuffle,emptyState,firstToday,makeRound,validateBackup,mergeBackup,mergeFavoriteOps,validateFavoriteOps,masteredIds,reviewQueue,reviewSchedule,choiceType,isForgotten,isGlossaryWordId,isQuiz,isReading,isPlan,isEnrollment,withStudyCatalog,pausedReviewSense,completedSenses,reviewEvents,readingAssignments,isShortReading,scheduledReadingCandidates,dailyReviewPlan,senseKey,studiedWordIds,reviewStageLabel,SCHEDULE_VERSION,studyEnrollment,readingEnrollments} from './core.js?v=20261127-p1';
+import {installInlineLookup} from './inline-lookup.js?v=20261127-p1';
+import {initRelax} from './relax.js?v=20261127-p1';
+import {showSyncStatus} from './ui.js?v=20261127-p1';
+import {createReading} from './reading.js?v=20261127-p1';
+import {connectSync} from './sync.js?v=20261127-p1';
+import {libraryQuery, searchLibrary} from './library-search.js?v=20261127-p1';
+import {createReviewOutlook} from './review-outlook.js?v=20261127-p1';
+import {senseReviewHistory} from './sense-history.js?v=20261127-p1';
+let sync,reading,relax,cardHistory=[],assetVersion='';
+let catalog=null,catalogRequest,libraryFrame=0,quizWords,lastWrittenJson=null;
 const $=s=>document.querySelector(s);
 const qaMode=['127.0.0.1','localhost'].includes(location.hostname)&&new URLSearchParams(location.search).has('qa');
 const storageKey=qaMode?STORAGE_KEY+'.qa':STORAGE_KEY;
@@ -18,7 +18,30 @@ let data, wordMap, cardMap, state=emptyState(), view='review', visibleWords=40, 
 let loadError=false,syncReady=qaMode;
 const updateReviewOutlook=createReviewOutlook($('#review-outlook'));
 const uid=()=>crypto.randomUUID();
-const allEvents=()=>reviewEvents(data?.reviewEvents||[],state.events);
+let eventsCache={key:null,value:[]};
+let planCache=new Map();
+function stateSignature(){
+ const rev=data?.reviewEvents||[],ev=state.events||[],m=state.masteredOps||[];
+ const lastEv=ev.at(-1),lastM=m.at(-1);
+ return `${rev.length}:${ev.length}:${lastEv?.id||''}:${lastEv?.at||''}:${ev.filter(e=>e.reviewAhead===true).length}|${m.length}:${lastM?.operationId||''}:${lastM?.saved||''}`;
+}
+const allEvents=()=>{
+ const sig=stateSignature();
+ if(eventsCache.key!==sig){
+  eventsCache={key:sig,value:reviewEvents(data?.reviewEvents||[],state.events)};
+  planCache.clear();
+ }
+ return eventsCache.value;
+};
+function cachedDailyPlan(today=dayKey(),includeFuture=false){
+ const events=allEvents();
+ const key=`${today}|${includeFuture?1:0}|${eventsCache.key}`;
+ if(!planCache.has(key)){
+  if(planCache.size>8)planCache.clear();
+  planCache.set(key,dailyReviewPlan(data.cards,{words:data.words,events,masteredOps:state.masteredOps,today,includeFuture}));
+ }
+ return planCache.get(key);
+}
 function displayedQuizCard(round,current){
  const answer=round.answers[round.index];
  return answer?cardHistory.find(c=>c.id===current.id&&(c.revision||1)===(answer.revision||1))||current:current;
@@ -29,7 +52,25 @@ function currentQuizCard(){
  return displayedQuizCard(round,current);
 }
 const announce=(message,error=false)=>{clearTimeout(toastTimer);const el=$('#toast');el.textContent=message;el.classList.toggle('error',error);el.hidden=false;toastTimer=setTimeout(()=>el.hidden=true,4500);};
-const persist=(skipSync=false)=>{try{if(loadError)throw Error('Preserve unreadable original');const stored=localStorage.getItem(storageKey);if(stored){const previous=validateBackup(JSON.parse(stored),data.cards,data.words,cardHistory);state=mergeBackup(state,{events:previous.events,favorites:[],masteredOps:previous.masteredOps});const saved=JSON.parse(stored);state.favoriteOps=mergeFavoriteOps(state.favoriteOps,validateFavoriteOps(saved.favoriteOps||[],data.words));state.favorites=state.favoriteOps.filter(o=>o.saved).map(o=>o.wordId);}localStorage.setItem(storageKey,JSON.stringify(state));if(!skipSync)sync?.schedule();}catch{memoryOnly=true;$('#storage-warning').hidden=false;}};
+const persist=(skipSync=false)=>{
+ try{
+  if(loadError)throw Error('Preserve unreadable original');
+  const stored=localStorage.getItem(storageKey);
+  if(stored&&stored!==lastWrittenJson){
+   const saved=JSON.parse(stored);
+   const previous=validateBackup(saved,data.cards,data.words,cardHistory);
+   state=mergeBackup(state,{events:previous.events,favorites:[],masteredOps:previous.masteredOps});
+   state.favoriteOps=mergeFavoriteOps(state.favoriteOps,validateFavoriteOps(saved.favoriteOps||[],data.words));
+   state.favorites=state.favoriteOps.filter(o=>o.saved).map(o=>o.wordId);
+  }
+  const serialized=JSON.stringify(state);
+  localStorage.setItem(storageKey,serialized);
+  lastWrittenJson=serialized;
+ }catch{
+  memoryOnly=true;$('#storage-warning').hidden=false;
+ }
+ if(!skipSync)sync?.schedule();
+};
 const favorite=id=>state.favorites.includes(id);
 const learned=id=>masteredIds(state).has(id);
 const masteryButton=(id,saved=learned(id))=>`<button class="mastery-btn ${saved?'is-learned':''}" data-mastered="${esc(id)}" aria-label="${saved?'取消已学会':'标记已学会'}" aria-pressed="${saved}" title="${saved?'取消后重新参加复习':'不再主动安排这个词'}">${saved?'✓ 已学会':'○ 已学会'}</button>`;
@@ -72,13 +113,14 @@ function reconcileRound(){
  if(!resumeReviewRound(r,dayKey()))return;
  if(r.mode==='daily'){
   const boundary=r.index+(r.answers[r.index]?1:0),prefix=r.ids.slice(0,boundary),prior=new Set(prefix.map(id=>senseKey(cardMap.get(id))));
-  const available=makeRound(data.cards,{mode:'daily',topic:r.topic,words:data.words,events:allEvents(),masteredOps:state.masteredOps}).filter(id=>!prior.has(senseKey(cardMap.get(id))));
+  const plan=cachedDailyPlan(dayKey(),false);
+  const available=plan.items.filter(row=>r.topic==='all'||row.card.group===r.topic).map(row=>row.card.id).filter(id=>!prior.has(senseKey(cardMap.get(id))));
   const pending=available,orders=new Map(r.ids.map((id,i)=>[id,r.orders[i]])),current=r.ids[r.index];
   r.ids=[...prefix,...pending];r.orders=r.ids.map(id=>orders.get(id)||shuffle([cardMap.get(id).answer,...cardMap.get(id).distractors]));r.answers=[...r.answers.slice(0,boundary),...pending.map(()=>undefined)];r.scheduleVersion=SCHEDULE_VERSION;r.bankSize=data.cards.length;
   if(r.ids[r.index]!==current){r.revealed=false;r.lookupUsed=false;}return;
  }
 
- if(['daily','free'].includes(r.mode)&&(r.bankSize!==data.cards.length||r.scheduleVersion!==SCHEDULE_VERSION||r.date!==dayKey())){
+ if(r.mode==='free'&&(r.bankSize!==data.cards.length||r.scheduleVersion!==SCHEDULE_VERSION||r.date!==dayKey())){
   // Extend the unattempted part when the bank grows; immutable attempts and the
   // current card keep their positions, session IDs and original choice order.
   const boundary=r.index+(r.answers[r.index]?1:0),prefix=r.ids.slice(0,boundary);
@@ -127,7 +169,7 @@ function planReading(article,units,action='assign'){
  if(!syncReady||loadError){announce('先等待进度同步；原记录会保留。',true);return;}
  if(action==='assign'){
   if(!isShortReading(article.id))return;
-  const active=new Set(dailyReviewPlan(data.cards,{words:data.words,events:allEvents(),masteredOps:state.masteredOps}).items.map(r=>senseKey(r.card)));
+  const active=new Set(cachedDailyPlan(dayKey(),false).items.map(r=>senseKey(r.card)));
   units=units.filter(u=>active.has(u.senseId));if(!units.length){announce('这些词已完成或仍在排队，请从今日队列选择。');return;}
  }
  const at=new Date().toISOString(),sessionId='plan:'+uid();
@@ -164,7 +206,7 @@ function renderReadingSuggestions(){
 }
 function renderStats(){
   const date=dayKey(),today=firstToday(state.events,date),events=allEvents();
-  const plan=dailyReviewPlan(data.cards,{words:data.words,events,masteredOps:state.masteredOps,today:date,includeFuture:syncReady});
+  const plan=cachedDailyPlan(date,syncReady);
   if(syncReady)updateReviewOutlook(plan,wordMap,date);
   const completed=plan.completedCount,active=new Set(plan.items.map(r=>senseKey(r.card))),assignments=new Map([...readingAssignments(events,date)].filter(([id,p])=>p.hold||active.has(id))),correct=today.filter(e=>e.correct).length,days=new Set(state.events.filter(isQuiz).map(e=>dayKey(new Date(e.at))));
   const left=plan.items.filter(r=>!assignments.has(senseKey(r.card))).length,total=completed+left+assignments.size;
@@ -207,7 +249,8 @@ function renderCard(){
   document.querySelectorAll('[data-mode]').forEach(b=>b.classList.toggle('selected',b.dataset.mode===round.mode));
   $('#favorite-mode').style.color=round.mode==='favorites'?'var(--green)':'';
   $('#toggle-delayed').setAttribute('aria-pressed',state.delayed);$('#toggle-delayed').textContent=state.delayed?'已开启「先想再选」':'开启「先想再选」';
-  $('#queue-intro').textContent=round.mode==='free'?'随心练 · 先做今天未完成和到期候补，再按明天、后天往后复习。想停就停。':dailyReviewPlan(data.cards,{words:data.words,events:allEvents(),masteredOps:state.masteredOps}).cleanup.remainingAtDayStart?'本轮存货暂按简单词优先，清过一次后恢复原顺序；每日最多100个义项。':'今日阅读与选择题共用最多100个义项，按原复习顺序安排。';
+  const todayPlan=cachedDailyPlan(dayKey(),false);
+  $('#queue-intro').textContent=round.mode==='free'?'随心练 · 先做今天未完成和到期候补，再按明天、后天往后复习。想停就停。':todayPlan.cleanup.remainingAtDayStart?'本轮存货暂按简单词优先，清过一次后恢复原顺序；每日最多100个义项。':'今日阅读与选择题共用最多100个义项，按原复习顺序安排。';
   if(!round.ids.length){const daily=round.mode==='daily',free=round.mode==='free',text=daily?'这会儿，没有待复习的题。':free?'这个主题暂时没有已排期的词可练。':round.mode==='mistakes'?'这里没有需要重练的词。':'这里没有可练习的收藏词。';$('#quiz-card').innerHTML=`<div class="empty"><p class="eyebrow">ON PREND SON TEMPS</p><h2>${text}</h2><p>${daily?'可以继续任意复习，或去读一个故事。':free?'可以换个主题，或到词库选一个词。':'已学会的词已排除。你也可以从词条里手动选择一个用法练习。'}</p><div class="button-row">${daily?'<button class="primary" data-mode="free">继续任意复习 →</button>':''}<button class="${daily?'secondary':'primary'}" data-go="reading">去读一个故事 →</button><button class="secondary" data-action="all">查看全部主题</button></div></div>`;return;}
   if(round.index>=round.ids.length){const answers=round.answers.filter(Boolean),correct=answers.filter(e=>e.correct).length;$('#quiz-card').innerHTML=`<div class="round-end"><p class="eyebrow">BIEN JOUÉ !</p><h2>这次练了 ${answers.length} 个词。</h2><div class="round-score">${correct}<small> / ${answers.length}</small></div><p>${correct===answers.length?'这次很顺利。还想练，可以看看是否还有待复习的义项。':'还不熟的词会按复习间隔继续安排；也可以现在主动再练。'}</p><div class="button-row"><button class="primary" data-mode="free">${round.mode==='free'?'再来一轮任意复习':'继续任意复习'} →</button><button class="secondary" data-go="reading">去阅读 →</button><button class="secondary" data-mode="daily">查看今日待复习</button>${correct<answers.length?'<button class="secondary" data-action="retry">重练这次错词</button>':''}</div><p class="fine">${memoryOnly?'请到足迹导出当前进度。':'作答已保存。'}</p></div>`;return;}
 
@@ -216,7 +259,7 @@ function renderCard(){
   const reveal=!state.delayed||round.revealed||answer,wordOnly=card.kind==='word';
   const counter=roundCounter(round),schedule=reviewSchedule(current,word,allEvents()),stageLabel=reviewStageLabel(schedule);
   $('#quiz-card').innerHTML=`<div class="card-meta"><span class="badge">${wordOnly?'历史词义题 · 已作答':esc(card.group)+' · 例句'}</span><span class="counter"><span class="progress-dots" aria-hidden="true">${!['daily','free'].includes(round.mode)&&round.ids.length<=12?round.ids.map((_,i)=>`<i class="${i<round.index?'done':i===round.index?'now':''}"></i>`).join(''):''}</span>${esc(counter)}</span></div>
-  <div class="word-area"><div class="word-line"><h2 class="word-title ${word.word.length>20?'long':''}" lang="fr">${esc(word.word)}</h2><div class="word-actions">${recordingForText(card.example)?audioButton(card.example,wordOnly?'朗读词语':'朗读例句'):''}${starButton(word.id)}${masteryButton(word.id)}</div></div><p class="word-pos">${esc(word.pos)} <span aria-hidden="true">·</span> ${round.mode==='daily'?esc(dailyReviewPlan(data.cards,{words:data.words,events:allEvents(),masteredOps:state.masteredOps}).items.find(r=>senseKey(r.card)===senseKey(card))?.reason||reviewSchedule(card,word,allEvents()).reason):'自主选择练习'}</p>${stageLabel?`<p class="review-milestone" role="status">${esc(stageLabel)}</p>`:''}${wordOnly?'':`<p class="example" lang="fr">${highlight(card)}</p><button class="text-btn quiz-sentence-help" data-explain-text="${esc(card.example)}">看整句 · 会显示译文 ↗</button>`}<p class="question">${wordOnly?(reveal?'这个词或表达，是什么意思？':'先在心里想一想，这个词或表达是什么意思？'):(reveal?'这个词在这句话里，是什么意思？':'先在心里想一想，这个词在句中是什么意思？')}</p></div>
+  <div class="word-area"><div class="word-line"><h2 class="word-title ${word.word.length>20?'long':''}" lang="fr">${esc(word.word)}</h2><div class="word-actions">${recordingForText(card.example)?audioButton(card.example,wordOnly?'朗读词语':'朗读例句'):''}${starButton(word.id)}${masteryButton(word.id)}</div></div><p class="word-pos">${esc(word.pos)} <span aria-hidden="true">·</span> ${round.mode==='daily'?esc(todayPlan.items.find(r=>senseKey(r.card)===senseKey(card))?.reason||schedule.reason):'自主选择练习'}</p>${stageLabel?`<p class="review-milestone" role="status">${esc(stageLabel)}</p>`:''}${wordOnly?'':`<p class="example" lang="fr">${highlight(card)}</p><button class="text-btn quiz-sentence-help" data-explain-text="${esc(card.example)}">看整句 · 会显示译文 ↗</button>`}<p class="question">${wordOnly?(reveal?'这个词或表达，是什么意思？':'先在心里想一想，这个词或表达是什么意思？'):(reveal?'这个词在这句话里，是什么意思？':'先在心里想一想，这个词在句中是什么意思？')}</p></div>
   ${reveal?`<div class="options">${round.orders[round.index].map((choice,i)=>`<button class="option ${answer?(choice===card.answer?'correct':choice===answer.choice?'wrong':'dim'):''}" data-choice="${i}" ${answer?'disabled':''}><span class="option-letter">${answer&&choice===card.answer?'✓':answer&&choice===answer.choice?'×':String.fromCharCode(65+i)}</span><span>${esc(choice)}</span></button>`).join('')}</div>`:'<div class="reveal-wrap"><button class="secondary" data-action="reveal">想好了，看看选项</button></div>'}
   ${answer?`<div class="feedback ${answer.correct?'':'incorrect'}" role="status"><div class="feedback-head">${answer.correct?'✓ 选对了。':answer.choice==='__unknown__'?'先记住这个意思，再遇见它。':'差一点，'+(wordOnly?'这个词或表达的意思是：':'这句话里是：')+esc(card.answer)}</div>${wordOnly?'':`<p>${esc(card.translation)}</p>`}<p>${wordOnly?'词义':'本句词义'}：${esc(card.answer)}${card.target!==word.word?' · 句中形式：<span lang="fr">'+esc(card.target)+'</span>':''}</p><button class="primary" data-action="next"><span>${round.index+1===round.ids.length?'看看本轮结果':'下一个词'}</span><span>→</span></button></div>`:'<div style="padding:0 32px 18px;text-align:center"><button class="text-btn" data-action="unknown">还想不起来，看看意思</button></div>'}`;
 }
@@ -229,7 +272,7 @@ function answerQuestion(choice){
    return;
   }
   if(![card.answer,...card.distractors,'__unknown__'].includes(choice))return;
-  const plan=dailyReviewPlan(data.cards,{words:data.words,events:allEvents(),masteredOps:state.masteredOps,includeFuture:round.mode==='free'});
+  const plan=cachedDailyPlan(dayKey(),round.mode==='free');
   const sense=senseKey(card);
   const ahead=plan.items.some(r=>r.advanced&&senseKey(r.card)===sense)||plan.future.some(r=>senseKey(r.card)===sense);
   const event={...(ahead?{reviewAhead:true}:{}),id:round.sessionId+':'+round.index,sessionId:round.sessionId,cardId:card.id,revision:card.revision||1,wordId:card.wordId,answer:card.answer,example:card.example,at:new Date().toISOString(),choice,correct:choice===card.answer,lookupUsed:!!round.lookupUsed,type:choiceType(card),senseId:senseKey(card)};
@@ -238,7 +281,8 @@ function answerQuestion(choice){
 }
 function prepareLibrary(){
  if(catalog||catalogRequest)return;
- catalogRequest=fetch('library-index.json',{cache:'no-store'}).then(response=>{
+ const url=assetVersion?`library-index.json?v=${encodeURIComponent(assetVersion)}`:'library-index.json';
+ catalogRequest=fetch(url,assetVersion?undefined:{cache:'no-store'}).then(response=>{
   if(!response.ok)throw Error('library-index');
   return response.json();
  }).then(rows=>{
@@ -306,12 +350,29 @@ function restoreActive(value){
   const orders=migrateQuestionOrders(value.ids,value.orders,answers,data.cards,cardHistory);if(!orders)return null;
   return {...value,orders,answers,revealed:!!value.revealed};
 }
+function populateTopicOptions(){
+ const preferred=['生活日常','表达辨析','出行通知','分类环保','新语境','读书词汇','新义辨析','阅读05补充','时间空间'];
+ const groups=[...new Set(data.cards.map(c=>c.group).filter(Boolean))];
+ groups.sort((a,b)=>{
+  const ia=preferred.indexOf(a),ib=preferred.indexOf(b);
+  if(ia!==-1||ib!==-1)return (ia===-1?999:ia)-(ib===-1?999:ib);
+  return a.localeCompare(b,'zh-CN');
+ });
+ const select=$('#topic');
+ select.innerHTML='<option value="all">全部主题</option>'+groups.map(g=>`<option value="${esc(g)}">${esc(g)}</option>`).join('');
+ return groups;
+}
 async function init(){
   const initialView=new URLSearchParams(location.search).has('topic')||new URLSearchParams(location.search).has('body')?'reading':location.hash.slice(1);
-  if(initialView==='library')prepareLibrary();
-  const recordings=loadRecordings();
   try{
-   const [response,archive,study]=await Promise.all(['data.json','card-history.json','study-data.json'].map(path=>fetch(path,{cache:'no-store'})));
+   const metaResp=await fetch('build-meta.json',{cache:'no-store'});
+   if(metaResp.ok)assetVersion=(await metaResp.json()).version||'';
+  }catch{}
+  if(initialView==='library')prepareLibrary();
+  const recordings=loadRecordings(assetVersion);
+  try{
+   const ver=assetVersion?`?v=${encodeURIComponent(assetVersion)}`:'';
+   const [response,archive,study]=await Promise.all(['data.json','card-history.json','study-data.json'].map(path=>fetch(path+ver,ver?undefined:{cache:'no-store'})));
    if(!response.ok||!archive.ok||!study.ok)throw Error();
    const [base,history,studyCatalog]=await Promise.all([response.json(),archive.json(),study.json()]);
    data=withStudyCatalog(base,studyCatalog);
@@ -319,12 +380,13 @@ async function init(){
    if(!data.words?.length||!data.cards?.length)throw Error();
   }catch{$('#load-state').innerHTML='词库暂时没有加载成功。请检查网络后刷新页面。<br><button class="secondary" onclick="location.reload()">重新加载</button>';return;}
   wordMap=new Map(data.words.map(w=>[w.id,w]));cardMap=new Map(data.cards.map(c=>[c.id,c]));quizWords=new Set(data.cards.map(c=>c.wordId));
-  try{const stored=localStorage.getItem(storageKey);if(stored){const parsed=JSON.parse(stored);const checked=validateBackup(parsed,data.cards,data.words,cardHistory);state={...emptyState(),...checked,delayed:!!parsed.delayed};state.favoriteOps=parsed.favoriteOps?validateFavoriteOps(parsed.favoriteOps,data.words):state.favorites.map(wordId=>({wordId,saved:true,changedAt:'2000-01-01T00:00:00.000Z',operationId:'legacy:'+wordId}));state.active=restoreActive(parsed.active);}}catch{loadError=true;memoryOnly=true;$('#storage-warning').hidden=false;$('#storage-warning').textContent='现有记录暂时无法读取，原始数据已保留。这次可以继续练习，离开前请导出新记录。';}
+  const topicGroups=populateTopicOptions();
+  try{const stored=localStorage.getItem(storageKey);if(stored){const parsed=JSON.parse(stored);const checked=validateBackup(parsed,data.cards,data.words,cardHistory);state={...emptyState(),...checked,delayed:!!parsed.delayed};state.favoriteOps=parsed.favoriteOps?validateFavoriteOps(parsed.favoriteOps,data.words):state.favorites.map(wordId=>({wordId,saved:true,changedAt:'2000-01-01T00:00:00.000Z',operationId:'legacy:'+wordId}));state.active=restoreActive(parsed.active);lastWrittenJson=stored;}}catch{loadError=true;memoryOnly=true;$('#storage-warning').hidden=false;$('#storage-warning').textContent='现有记录暂时无法读取，原始数据已保留。这次可以继续练习，离开前请导出新记录。';}
   state.favoriteOps??=[];
   $('#load-state').hidden=true;if(qaMode){const note=document.createElement('p');note.className='notice qa-notice';note.textContent='界面测试模式：测试作答与个人学习进度分开保存。';$('#main').prepend(note);}$('#date-label').textContent=new Intl.DateTimeFormat('fr-FR',{timeZone:'Asia/Shanghai',day:'numeric',month:'long',year:'numeric'}).format(new Date());
-  if(state.active){$('#topic').value=['all','生活日常','表达辨析','出行通知','分类环保','新语境'].includes(state.active.topic)?state.active.topic:'all';}
+  if(state.active){$('#topic').value=['all',...topicGroups].includes(state.active.topic)?state.active.topic:'all';}
   await recordings;
-  reading=createReading({data,setView,getState:()=>state,starButton,masteryButton,audioButton,announce,onForgotten:reportForgotten,onEnroll:enrollStudy,onComplete:completeReading,onPlan:planReading,allEvents,currentQuizCard,historyFor:card=>senseReviewHistory(card,allEvents(),cardHistory),canRecord:()=>syncReady&&!loadError,onLookup:()=>{if(view==='review'&&state.active&&!state.active.answers[state.active.index]){state.active.lookupUsed=true;persist();}}});
+  reading=createReading({data,assetVersion,setView,getState:()=>state,starButton,masteryButton,audioButton,announce,onForgotten:reportForgotten,onEnroll:enrollStudy,onComplete:completeReading,onPlan:planReading,allEvents,currentQuizCard,historyFor:card=>senseReviewHistory(card,allEvents(),cardHistory),canRecord:()=>syncReady&&!loadError,onLookup:()=>{if(view==='review'&&state.active&&!state.active.answers[state.active.index]){state.active.lookupUsed=true;persist();}}});
   showSyncStatus($('#sync-status'),qaMode?'本机预览':'正在连接云端');setView(initialView||'review');installInlineLookup(reading);if(view==='review')renderStats();
   sync=connectSync({key:storageKey,data,history:cardHistory,enabled:!qaMode&&!loadError,getState:()=>state,apply:merged=>{
    state=merged;persist(true);
@@ -378,7 +440,7 @@ async function init(){
   $('#refresh-learning').onclick=()=>{persist();if(memoryOnly||loadError){announce('当前进度暂未保存，请先导出备份，再刷新页面。',true);return;}location.reload();};
   $('#import-file').onchange=async event=>{const file=event.target.files[0];if(!file)return;try{if(file.size>8*1024*1024)throw Error('备份文件过大，请选择 8 MB 以内的词间备份。');const backup=JSON.parse(await file.text());const incoming=validateBackup(backup,data.cards,data.words,cardHistory);const importedOps=backup.favoriteOps?validateFavoriteOps(backup.favoriteOps,data.words):incoming.favorites.map(wordId=>({wordId,saved:true,changedAt:'2000-01-01T00:00:00.000Z',operationId:'legacy:'+wordId}));const before=state.events.length;const merged=mergeBackup(state,incoming);state=merged;state.favoriteOps=mergeFavoriteOps(state.favoriteOps,importedOps);state.favorites=state.favoriteOps.filter(o=>o.saved).map(o=>o.wordId);state.active=null;persist();startRound('daily');setView('journal');renderStats();announce(`导入完成，新增 ${state.events.length-before} 次作答。`);}catch(error){announce(error instanceof SyntaxError?'文件不是有效的 JSON 备份，原记录未改动。':error.message,true);}finally{event.target.value='';}};
   window.addEventListener('hashchange',()=>setView(location.hash.slice(1)));
-  window.addEventListener('storage',event=>{if(event.key!==storageKey||!event.newValue)return;try{const incoming=validateBackup(JSON.parse(event.newValue),data.cards,data.words,cardHistory);state=mergeBackup(state,{events:incoming.events,favorites:[],masteredOps:incoming.masteredOps});const other=JSON.parse(event.newValue);state.favoriteOps=mergeFavoriteOps(state.favoriteOps,validateFavoriteOps(other.favoriteOps||[],data.words));state.favorites=state.favoriteOps.filter(o=>o.saved).map(o=>o.wordId);sync?.schedule();renderStats();if(view==='journal')renderJournal();if(view==='library')renderLibrary();if(view==='review')renderCard();}catch{announce('另一个页面的记录暂时无法合并，请先导出当前进度。',true);}});
+  window.addEventListener('storage',event=>{if(event.key!==storageKey||!event.newValue)return;try{const other=JSON.parse(event.newValue);const incoming=validateBackup(other,data.cards,data.words,cardHistory);state=mergeBackup(state,{events:incoming.events,favorites:[],masteredOps:incoming.masteredOps});state.favoriteOps=mergeFavoriteOps(state.favoriteOps,validateFavoriteOps(other.favoriteOps||[],data.words));state.favorites=state.favoriteOps.filter(o=>o.saved).map(o=>o.wordId);lastWrittenJson=event.newValue;sync?.schedule();renderStats();if(view==='journal')renderJournal();if(view==='library')renderLibrary();if(view==='review')renderCard();}catch{announce('另一个页面的记录暂时无法合并，请先导出当前进度。',true);}});
   document.addEventListener('visibilitychange',()=>{if(!document.hidden&&dayKey()!==lastDay){lastDay=dayKey();if(view==='review'){if(['daily','free'].includes(state.active?.mode))startRound('daily');renderStats();}if(view==='journal')renderJournal();}});
   document.addEventListener('keydown',event=>{if(view!=='review'||document.querySelector('dialog[open]')||event.repeat||event.altKey||event.ctrlKey||event.metaKey||/INPUT|TEXTAREA|SELECT/.test(event.target.tagName))return;const n=Number(event.key)-1;if(n>=0&&n<4&&(!state.delayed||state.active.revealed))$('#quiz-card [data-choice="'+n+'"]')?.click();});
 }
