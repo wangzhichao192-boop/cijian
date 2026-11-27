@@ -2,27 +2,28 @@
 <html lang="zh-CN">
 <head>
   <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <meta name="theme-color" content="#f5f4ee">
-  <meta name="description" content="词间：在一句自然的法语里，遇见熟悉的词。例句选义、错词重练、个人词库与学习足迹。">
+  <meta name="theme-color" content="#F9F8F4">
+  <meta name="description" content="词间：在一句自然的法语里，遇见熟悉的词。阅读训练、例句选义、错词重练、个人词库与学习足迹。">
   <title>词间 · Mon carnet français</title>
   <link rel="icon" href="icon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="fonts.css?v=20261112-kitchen-2">
-  <link rel="stylesheet" href="style.css?v=20261112-exercises-2">
-  <link rel="stylesheet" href="relax.css?v=20261105-relax">
-  <link rel="stylesheet" href="reader.css?v=20261119-details">
-  <link rel="stylesheet" href="refinements.css">
-  <link rel="stylesheet" href="books.css?v=20261105-books-reference-4">
-  <link rel="stylesheet" href="visual.css?v=20261105-books-reference-4">
-  <link rel="stylesheet" href="topics.css?v=20261127-p1">
+  <link rel="stylesheet" href="fonts.css?v=20261127-p3">
+  <link rel="stylesheet" href="style.css?v=20261127-p3">
+  <link rel="stylesheet" href="relax.css?v=20261127-p3">
+  <link rel="stylesheet" href="reader.css?v=20261127-p3">
+  <link rel="stylesheet" href="refinements.css?v=20261127-p3">
+  <link rel="stylesheet" href="books.css?v=20261127-p3">
+  <link rel="stylesheet" href="visual.css?v=20261127-p3">
+  <link rel="stylesheet" href="topics.css?v=20261127-p3">
+  <link rel="stylesheet" href="kitchen.css?v=20261127-p3">
+  <link rel="stylesheet" href="word-preview.css?v=20261127-p3">
+  <link rel="stylesheet" href="review-outlook.css?v=20261127-p3">
+  <link rel="stylesheet" href="editorial.css?v=20261127-p3">
   <script type="module" src="app.js?v=20261127-p1"></script>
-  <link rel="stylesheet" href="kitchen.css?v=20261112-kitchen-2">
-  <link rel="stylesheet" href="word-preview.css?v=20261126-sense-feedback">
-  <link rel="stylesheet" href="review-outlook.css?v=20261126">
 </head>
 <body>
   <header class="site-header">
     <a class="brand" href="#review" aria-label="词间首页"><span class="brand-icon" aria-hidden="true">词</span><span>词间<small>MON CARNET FRANÇAIS</small></span></a>
-    <nav aria-label="主要导航"><button data-view="review" class="nav active" aria-current="page">复习</button><button data-view="reading" class="nav">阅读</button><button data-view="library" class="nav">词库</button><button data-view="relax" class="nav">歇一会儿</button><button data-view="journal" class="nav">足迹</button></nav>
+    <nav class="desktop-nav" aria-label="主要导航"><button data-view="review" class="nav active" aria-current="page">复习</button><button data-view="reading" class="nav">阅读</button><button data-view="library" class="nav">词库</button><button data-view="relax" class="nav">歇一会儿</button><button data-view="journal" class="nav">足迹</button></nav>
     <div class="header-tools"><button id="sync-status" class="sync-status" type="button" aria-label="正在连接云端" title="正在连接云端"></button><a id="sync-login" class="text-btn" href="/signin-with-chatgpt?return_to=/" target="_top" hidden>登录同步</a></div>
   </header>
   <main id="main">
@@ -30,42 +31,67 @@
     <div id="sync-warning" class="notice" role="status" hidden></div>
     <div id="storage-warning" class="notice" hidden>当前浏览器无法保存进度。可以继续练习；离开前请到“足迹”导出记录。</div>
     <section id="review-view" hidden aria-labelledby="review-title">
-      <div class="intro"><div><p class="eyebrow">UN PETIT MOMENT DE FRANÇAIS</p><h1 id="review-title">让熟悉的词，<em>再见一面。</em></h1><p class="subtitle">每天最多100个复习义项，读一篇短文，再做剩下的选择题。</p></div><span class="date-label" id="date-label"></span></div>
+      <div class="intro intro-compact"><div><p class="eyebrow">UN PETIT MOMENT DE FRANÇAIS</p><h1 id="review-title">让熟悉的词，<em>再见一面。</em></h1></div><span class="date-label" id="date-label"></span></div>
       <details id="review-outlook" class="review-outlook">
         <summary><span>复习安排</span><span data-outlook-count>正在同步</span></summary>
         <div class="outlook-body" data-outlook-body></div>
       </details>
       <div class="workspace">
         <div class="practice-column">
-          <div class="toolbar"><div class="mode-tabs" aria-label="复习方式"><button data-mode="daily" class="selected">每日复习</button><button data-mode="mistakes">错词重练 <span id="mistake-badge">0</span></button></div><button id="favorite-mode" class="text-btn">☆ 收藏复习</button></div>
-          <div class="filter-row"><label for="topic">这次练什么</label><select id="topic"><option value="all">全部主题</option><option>生活日常</option><option>表达辨析</option><option>出行通知</option><option>分类环保</option><option>新语境</option></select><button id="new-round" class="text-btn">先歇一会儿</button></div>
+          <div class="practice-controls">
+            <div class="toolbar"><div class="mode-tabs" aria-label="复习方式"><button data-mode="daily" class="selected">每日复习</button><button data-mode="mistakes">错词重练 <span id="mistake-badge">0</span></button><button id="favorite-mode" data-mode-fav>☆ 收藏</button></div></div>
+            <div class="filter-row"><label for="topic">主题</label><select id="topic"><option value="all">全部主题</option></select><button id="new-round" class="text-btn">去读一篇 →</button></div>
+          </div>
           <p id="queue-intro" class="queue-intro">先看最该复习的词，做到哪里都可以停。</p><article class="quiz-card" id="quiz-card" aria-live="polite"></article>
-          <div class="practice-bottom"><span><span class="small-dot"></span> 先想一想，再做选择</span><button class="text-btn" id="toggle-delayed" aria-pressed="false">开启「先想再选」</button></div>
+          <div class="practice-bottom"><span><span class="small-dot"></span> 快捷键：<kbd>Space</kbd> 揭晓/下一题 · <kbd>1-4</kbd> 选义 · <kbd>R</kbd> 听音 · <kbd>S</kbd> 放7天</span><button class="text-btn" id="toggle-delayed" aria-pressed="true">已开启「先想再选」</button></div>
         </div>
         <aside class="sidebar">
-          <section class="daily-panel"><p class="eyebrow">PETIT À PETIT</p><h2>今天的小进步</h2><div class="daily-number"><strong id="today-count">0</strong><span id="today-total">已练</span><span class="leaf" aria-hidden="true">❧</span></div><div class="meter"><span id="today-meter"></span></div><p id="today-message">从一个词开始，就很好。</p><div class="mini-stats"><div><strong id="today-correct">—</strong><span>今日首次答对</span></div><div><strong id="days-count">0</strong><span>有练习的日子</span></div></div></section>
-          <section class="note-panel"><span class="note-number">01 / LE CARNET</span><h2>你的词库，<br>有了一个小花园。</h2><p><strong id="word-count">—</strong> 个已学习词条可随时查找。<br><strong id="card-count">—</strong> 道选择题，覆盖词义与例句。</p><button data-go="library" class="arrow-link">去词库逛逛 <span>↗</span></button></section>
-          <details class="schedule-explainer"><summary>今天的词是怎么选的？</summary><p>阅读和选择题共享每天最多100个不同义项。复习文章（纯复习／正常／学习）中精确命中今日或积压队列的义项，确认读懂后同步抵扣今日任务并推进排期；轻松阅读和读书只记足迹，不改动排期。</p><p>6 档柔和间隔为 3 → 7 → 14 → 30 → 60 → 60 天。高档位（14 天及以上）答错或点“这次没记住”会软着陆退 2 档并先巩固一次（正常次日，积压 >200 为 3 天，>500 为 6 天），巩固成功后直接恢复目标档位；查目标词或整句译文后答对仅降 1 档，不再清零。点击听发音、看复习记录或查例句配角词均不计提示。</p><p>随时可以点“先放 7 天”（不计错不掉档）、答对后点“很熟 · 跳一档”，或在最后一轮点“还没稳，再留一轮”。已学会的词不再主动安排，不同义项独立记录。</p><p id="waiting-note"></p><p id="coverage-note"></p></details>
+          <section class="daily-panel"><p class="eyebrow">PETIT À PETIT</p><h2>今天的小进步</h2><div class="daily-number"><strong id="today-count">0</strong><span id="today-total">已练</span><span class="leaf" aria-hidden="true">❧</span></div><div class="meter"><span id="today-meter"></span></div><p id="today-message">从一个词开始，就很好。</p><div class="mini-stats"><div><strong id="today-correct">—</strong><span>今日首次答对</span></div><div><strong id="days-count">0</strong><span>有学习的日子</span></div></div></section>
+          <section class="note-panel"><span class="note-number">LE CARNET</span><h2>个人词库</h2><p><strong id="word-count">—</strong> 个已学习词条 · <strong id="card-count">—</strong> 道语境题。</p><button data-go="library" class="arrow-link">去词库查阅 <span>↗</span></button></section>
+          <details class="schedule-explainer"><summary>复习规则说明</summary><p>阅读和选择题共享每天最多100个不同义项。复习文章（纯复习／正常／学习）中精确命中今日或积压队列的义项，确认读懂后同步抵扣今日任务并推进排期；轻松阅读和读书只记足迹，不改动排期。</p><p>6 档柔和间隔为 3 → 7 → 14 → 30 → 60 → 60 天。高档位（14 天及以上）答错或点“这次没记住”会软着陆退 2 档并先巩固一次（正常次日，积压 >200 为 3 天，>500 为 6 天），巩固成功后直接恢复目标档位；查目标词或整句译文后答对仅降 1 档，不再清零。点击听发音、看复习记录或查例句配角词均不计提示。</p><p>随时可以点“先放 7 天”（不计错不掉档）、答对后点“很熟 · 跳一档”，或在最后一轮点“还没稳，再留一轮”。已学会的词不再主动安排，不同义项独立记录。</p><p id="waiting-note"></p><p id="coverage-note"></p></details>
         </aside>
       </div>
     </section>
-    <section id="reading-view" hidden><div class="intro"><div><p class="eyebrow">QUELQUES PAGES POUR SOI</p><h1>读一个故事，<em>遇见一些词。</em></h1><p class="subtitle">释义藏在词里，轻点即可。</p></div></div><div id="reading-content"></div></section>
+    <section id="reading-view" hidden><div class="intro intro-compact"><div><p class="eyebrow">QUELQUES PAGES POUR SOI</p><h1>在语境里，<em>自然记住法语。</em></h1><p class="subtitle">点词即查，读完一键确认收工，命中待复习词同步抵扣今日任务。</p></div></div><div id="reading-content"></div></section>
     <section id="library-view" hidden aria-labelledby="library-title">
-      <div class="intro"><div><p class="eyebrow">LES MOTS À GARDER</p><h1 id="library-title">每个词，都有<em>来处。</em></h1><p class="subtitle">查词义，也读懂用法。支持中文、法语和句中变形。</p></div></div>
-      <div class="library-controls"><label class="search-wrap"><span aria-hidden="true">⌕</span><input id="search" type="search" placeholder="搜索一个词或中文意思…" aria-label="搜索词库" autocomplete="off"></label><label class="check-label"><input type="checkbox" id="only-favorites">只看收藏</label><label class="check-label"><input type="checkbox" id="only-quizzes">有练习题</label><label class="mastery-filter-label">学习标记 <select id="mastery-filter"><option value="all">全部词条</option><option value="learning">尚未标记学会</option><option value="learned">已学会</option></select></label></div>
+      <div class="intro intro-compact"><div><p class="eyebrow">LES MOTS À GARDER</p><h1 id="library-title">每个词，都有<em>来处。</em></h1><p class="subtitle">查词义、词源与搭配，支持中文、法语和句中变形检索。</p></div></div>
+      <div class="library-controls"><label class="search-wrap"><span aria-hidden="true">⌕</span><input id="search" type="search" placeholder="搜索法语词、变形或中文意思…" aria-label="搜索词库" autocomplete="off"></label><label class="check-label"><input type="checkbox" id="only-favorites">只看收藏</label><label class="check-label"><input type="checkbox" id="only-quizzes">有练习题</label><label class="mastery-filter-label">状态 <select id="mastery-filter"><option value="all">全部词条</option><option value="learning">学习中</option><option value="learned">已学会</option></select></label></div>
       <div class="list-heading"><span id="search-count" role="status"></span><span class="snapshot-caption">更新于 <span id="snapshot-date"></span></span></div>
-<div id="word-list" class="word-list"></div><button id="load-more" class="secondary center-btn" hidden>再看 40 个词</button>
+      <div id="word-list" class="word-list"></div><button id="load-more" class="secondary center-btn" hidden>再看 40 个词</button>
     </section>
-    <section id="relax-view" hidden aria-labelledby="relax-title"><div class="intro"><div><p class="eyebrow">UNE PETITE PAUSE</p><h1 id="relax-title">歇一会儿，<em>法语也可以很轻。</em></h1><p class="subtitle">抽张纸条，逛逛小店，和小猫聊个小故事。</p></div></div><div id="relax-content"></div></section>
+    <section id="relax-view" hidden aria-labelledby="relax-title"><div class="intro intro-compact"><div><p class="eyebrow">UNE PETITE PAUSE</p><h1 id="relax-title">歇一会儿，<em>法语也可以很轻。</em></h1><p class="subtitle">听段广播剧、逛逛法国文化奇趣，或翻翻收藏的小纸条。</p></div></div><div id="relax-content"></div></section>
     <section id="journal-view" hidden aria-labelledby="journal-title">
-      <div class="intro"><div><p class="eyebrow">CHAQUE PETIT PAS COMPTE</p><h1 id="journal-title">一点一点，<em>留下足迹。</em></h1><p class="subtitle">记录每一次真实作答，也给还不熟的词一点时间。</p></div></div>
-      <section class="panel learning-panel"><div class="section-heading"><h2>我的学习记录</h2><button id="refresh-learning" class="secondary">更新学习记录 ↻</button></div><p id="learning-snapshot" class="fine" role="status"></p><div id="learning-timeline"></div></section><div id="journal-stats" class="journal-stats"></div>
-      <div class="journal-grid"><section class="panel"><h2>最近 14 天</h2><p class="muted">按北京时间统计，每天通过阅读或选择题复习的不同词。</p><div id="activity" class="activity"></div></section><section class="panel backup-panel"><h2>把进步带在身边</h2><p>使用同一账号，手机和电脑共享作答、阅读安排与完成记录、收藏及已学会标记。也可以保留一份文件备份，重复导入不会增加相同作答。</p><div class="button-row"><button id="export" class="primary">导出记录 ↓</button><button id="import" class="secondary">导入备份 ↑</button><input type="file" id="import-file" accept="application/json,.json" hidden></div></section></div>
-      <section class="panel recent-panel"><div class="section-heading"><h2>最近记录</h2><span class="muted">选择题 · 阅读 · 本人反馈</span></div><div id="recent-list"></div></section>
-      <details class="about"><summary>关于练习与记录</summary><p>每道选择题都有例句，判断词语在句中的含义；历史题目仍按原版本和题型保存。答对不会被标成“已经会拼写、发音或主动使用”，也不代表这个词的所有意思都已掌握。相同词在另一次练习中可以再次作答；今日首次答对只统计每个词今天的第一次作答。</p><p>词库快照日期见「词库」页面。助手维护电脑词库后，会同步发布网站。每个学习词条都配有选择题，并按复习安排进入练习；已学会标记会暂停主动安排。已有内容使用保存的 ElevenLabs AI 配音。新补题使用不同于阅读原文的例句，不复用阅读配音；句子可以暂时没有配音，不影响作答。</p></details>
+      <div class="intro intro-compact"><div><p class="eyebrow">CHAQUE PETIT PAS COMPTE</p><h1 id="journal-title">一点一点，<em>留下足迹。</em></h1></div><button id="refresh-learning" class="secondary">同步刷新 ↻</button></div>
+      <div id="journal-stats" class="journal-stats"></div>
+      <div class="journal-grid"><section class="panel"><h2>最近 14 天</h2><p class="muted">按北京时间统计，每天通过阅读或选择题复习的不同词。</p><div id="activity" class="activity"></div></section><section class="panel backup-panel"><h2>多端同步与备份</h2><p>同一账号下，手机和电脑自动共享作答、阅读确认、收藏与已学会状态。也可以随时导出本地 JSON 备份，重复导入完全幂等。</p><div class="button-row"><button id="export" class="primary">导出记录 ↓</button><button id="import" class="secondary">导入备份 ↑</button><input type="file" id="import-file" accept="application/json,.json" hidden></div></section></div>
+      <section class="panel recent-panel">
+        <div class="section-heading">
+          <h2>最近记录</h2>
+          <div class="recent-filters" role="group" aria-label="筛选记录类型">
+            <button type="button" class="pill-filter is-active" data-recent-filter="all">全部</button>
+            <button type="button" class="pill-filter" data-recent-filter="reading">阅读</button>
+            <button type="button" class="pill-filter" data-recent-filter="quiz">选择题</button>
+            <button type="button" class="pill-filter" data-recent-filter="forgot">待巩固</button>
+          </div>
+        </div>
+        <div id="recent-list"></div>
+        <button type="button" id="recent-more" class="secondary center-btn" hidden>查看更多记录</button>
+      </section>
+      <details class="panel learning-panel learning-archive">
+        <summary><div class="archive-summary-copy"><h2>历史学习档案</h2><p id="learning-snapshot" class="fine" role="status"></p></div></summary>
+        <div id="learning-timeline"></div>
+      </details>
+      <details class="about"><summary>关于练习与记录</summary><p>每道选择题都配有语境例句，历史题目按原版本和题型不可变保存。阅读确认与选择题各自独立记录，不互相冒充。已有音频采用 ElevenLabs 法语配音，支持语速切换与断点续播。</p></details>
     </section>
   </main>
   <footer><span>词间 <span class="footer-fr">· Un mot à la fois.</span></span><span>不赶进度，只让每次相遇有一点收获。</span></footer>
+  <nav class="mobile-tabbar" aria-label="底部导航">
+    <button data-view="review" class="tab-item active" aria-current="page"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="5" width="16" height="14" rx="3" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="M8 10h8M8 14h5" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg><span>复习</span></button>
+    <button data-view="reading" class="tab-item"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6.5A2.5 2.5 0 0 1 6.5 4H12v16H6.5A2.5 2.5 0 0 0 4 21.5V6.5Zm16 0A2.5 2.5 0 0 0 17.5 4H12v16h5.5a2.5 2.5 0 0 1 2.5 1.5V6.5Z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/></svg><span>阅读</span></button>
+    <button data-view="library" class="tab-item"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="m16 16 4 4" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg><span>词库</span></button>
+    <button data-view="relax" class="tab-item"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 10h11v4a5 5 0 0 1-5 5h-1a5 5 0 0 1-5-5v-4Zm11 1h2a2 2 0 0 1 0 4h-2" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/><path d="M8 6.5c0-1 .8-1.5.8-2.5M12 6.5c0-1 .8-1.5.8-2.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg><span>歇一会</span></button>
+    <button data-view="journal" class="tab-item"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19V9m5 10V5m5 14v-7m5 7v-4" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"/></svg><span>足迹</span></button>
+  </nav>
   <div id="toast" class="toast" role="status" hidden></div>
   <dialog id="word-dialog" aria-labelledby="detail-title"><div class="dialog-head"><span class="eyebrow">DANS MON CARNET</span><button id="close-dialog" class="icon-btn" aria-label="关闭词条">×</button></div><div id="word-detail"></div></dialog>
 </body>
