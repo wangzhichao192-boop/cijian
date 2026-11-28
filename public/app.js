@@ -350,15 +350,42 @@ function answerQuestion(choice){
   if(!state.events.some(e=>e.id===event.id))state.events.push(event);round.answers[round.index]=event;persist();renderCard();renderStats();
   $('#quiz-card [data-action="next"]')?.focus({preventScroll:true});
 }
+function mergeReferenceCatalog(rows,wk){
+ if(!wk?.references)return rows;
+ const seen=new Set(rows.map(r=>r.key||libraryQuery(r.lemma)));
+ const extra=[];
+ for(const [key,ref] of Object.entries(wk.references)){
+  const normKey=libraryQuery(key);
+  if(seen.has(normKey))continue;
+  seen.add(normKey);
+  const head=libraryQuery(ref.lemma);
+  extra.push({
+   id:null,
+   lemma:ref.lemma,
+   pos:ref.pos||'',
+   summary:ref.summary||ref.meaning||'',
+   head,
+   key:normKey,
+   aliases:[],
+   search:libraryQuery(`${ref.lemma} ${ref.summary||ref.meaning||''}`),
+   siteReference:true,
+  });
+ }
+ return extra.length?[...rows,...extra]:rows;
+}
 function prepareLibrary(){
  if(catalog||catalogRequest)return;
  const url=assetVersion?`library-index.json?v=${encodeURIComponent(assetVersion)}`:'library-index.json';
- catalogRequest=fetch(url,assetVersion?undefined:{cache:'no-store'}).then(response=>{
-  if(!response.ok)throw Error('library-index');
-  return response.json();
- }).then(rows=>{
+ catalogRequest=Promise.all([
+  fetch(url,assetVersion?undefined:{cache:'no-store'}).then(response=>{
+   if(!response.ok)throw Error('library-index');
+   return response.json();
+  }),
+  reading?.prepareKnowledge?.().catch(()=>null)||Promise.resolve(null),
+ ]).then(([rows,wk])=>{
   if(!Array.isArray(rows)||!rows.length)throw Error('library-index');
-  catalog=rows.map(row=>row.studyId?{...row,id:row.studyId}:row);
+  const base=rows.map(row=>row.studyId?{...row,id:row.studyId}:row);
+  catalog=mergeReferenceCatalog(base,wk||reading?.getKnowledge?.());
   if(view==='library')renderLibrary();
  }).catch(()=>{
   catalogRequest=null;
@@ -384,7 +411,7 @@ function renderLibrary(){
  }else if(matches.length){
   list.innerHTML=matches.slice(0,visibleWords).map(({entry:w,outside})=>{
    const hasStudied=studied.has(w.id);
-   const label=outside?'筛选范围外':!w.id?'拓展词':!hasStudied?'仅供查阅':quizWords.has(w.id)?'可练习':'';
+   const label=outside?'筛选范围外':w.siteReference?'参考词条':!w.id?'拓展词':!hasStudied?'仅供查阅':quizWords.has(w.id)?'可练习':'';
    return `<article class="word-item">
     <button class="word-open" ${w.id?`data-word="${esc(w.id)}"`:`data-lexicon="${esc(w.lemma)}"`} aria-label="查看 ${esc(w.lemma)}">
      <strong class="word-preview-name" lang="fr">${esc(w.lemma)}</strong>
@@ -470,6 +497,7 @@ async function init(){
   if(state.active){$('#topic').value=['all',...topicGroups].includes(state.active.topic)?state.active.topic:'all';}
   await recordings;
   reading=createReading({data,assetVersion,setView,getState:()=>state,starButton,masteryButton,audioButton,announce,onForgotten:reportForgotten,onEnroll:enrollStudy,onComplete:completeReading,onPlan:planReading,allEvents,getDueSenses:()=>{const p=cachedDailyPlan(dayKey(),false);return new Set([...p.items,...p.overflow].map(r=>senseKey(r.card)));},currentQuizCard,historyFor:card=>senseReviewHistory(card,allEvents(),cardHistory),canRecord:()=>syncReady&&!loadError,onLookup:()=>{if(view==='review'&&state.active&&!state.active.answers[state.active.index]){state.active.lookupUsed=true;persist();}}});
+  reading.prepareKnowledge?.().then(wk=>{if(wk&&catalog){catalog=mergeReferenceCatalog(catalog,wk);if(view==='library')renderLibrary();}});
   showSyncStatus($('#sync-status'),qaMode?'本机预览':'正在连接云端');setView(initialView||'review');installInlineLookup(reading);if(view==='review')renderStats();
   sync=connectSync({key:storageKey,data,history:cardHistory,enabled:!qaMode&&!loadError,getState:()=>state,apply:merged=>{
    state=merged;persist(true);

@@ -57,6 +57,7 @@ const required = [
  'data.json',
  'audio-index.json',
  'build-meta.json',
+ 'word-knowledge.json',
  'article-help/topic-body.json',
  'audio/drama-ep01-part1.mp3',
 ];

@@ -2624,11 +2624,503 @@ main {
     margin: auto 0 0 !important;
     width: 100% !important;
     max-width: 100% !important;
-    max-height: 78vh !important;
+    max-height: 82vh !important;
     border-radius: 20px 20px 0 0 !important;
     border-bottom: 0 !important;
     padding-bottom: calc(16px + env(safe-area-inset-bottom, 0px)) !important;
   }
 }
+
+/* ============================================================================
+   Word Knowledge Upgrade — Morpheme Breakdowns, English Bridges, Faux-Amis,
+   Clickable Root-Family & Contrast Tables, Derived Collocations, Conjugation
+   ============================================================================ */
+
+.ref-only-badge {
+  display: inline-flex;
+  align-items: center;
+  vertical-align: middle;
+  margin-left: 6px;
+  padding: 2px 8px;
+  border-radius: 999px;
+  font-size: 11px;
+  font-weight: 500;
+  letter-spacing: 0.02em;
+  background: var(--surface-subtle);
+  color: var(--ink-secondary);
+  border: 1px solid var(--line);
+}
+
+.wk-card {
+  background: var(--surface-tint);
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  padding: 16px 18px;
+  margin: 14px 0;
+}
+
+.wk-card h3 {
+  margin: 4px 0 6px;
+  font-size: 16px;
+  font-weight: 600;
+  color: var(--ink);
+  line-height: 1.4;
+}
+
+.wk-card-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin-bottom: 10px;
+}
+
+.wk-card-head .section-kicker {
+  margin: 0;
+}
+
+.wk-pattern-pill {
+  font-size: 11px;
+  padding: 3px 9px;
+  border-radius: 999px;
+  background: var(--green-light);
+  color: var(--green);
+  font-weight: 500;
+}
+
+/* Morpheme Breakdown */
+.wk-breakdown-card {
+  background: linear-gradient(180deg, #F4F7F2 0%, var(--paper) 100%);
+  border-color: var(--green-border);
+}
+
+.wk-formula {
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 19px;
+  font-weight: 600;
+  color: var(--green);
+  margin: 6px 0 4px;
+  line-height: 1.4;
+  overflow-wrap: anywhere;
+}
+
+.wk-latin {
+  margin: 0 0 12px;
+  font-size: 13px;
+  color: var(--ink-secondary);
+  line-height: 1.55;
+}
+
+.wk-morphemes {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(135px, 1fr));
+  gap: 8px;
+  margin-top: 10px;
+}
+
+.wk-morpheme {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  padding: 10px 12px;
+  border-radius: 10px;
+  background: var(--paper);
+  border: 1px solid var(--line);
+}
+
+.wk-piece {
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 16px;
+  color: var(--ink);
+}
+
+.wk-piece-zh {
+  font-size: 12.5px;
+  color: var(--ink-secondary);
+  line-height: 1.45;
+}
+
+.wk-piece-en {
+  align-self: flex-start;
+  margin-top: 2px;
+  padding: 1px 7px;
+  border-radius: 999px;
+  font-size: 11px;
+  font-weight: 500;
+  background: var(--green-light);
+  color: var(--green);
+}
+
+/* English Cognate & Faux-Ami Bridges */
+.wk-english-card.has-faux {
+  border-color: rgba(180, 114, 34, 0.35);
+}
+
+.wk-en-list {
+  list-style: none;
+  margin: 8px 0 0;
+  padding: 0;
+  display: grid;
+  gap: 8px;
+}
+
+.wk-en-list li {
+  padding: 10px 12px;
+  border-radius: 10px;
+  background: var(--paper);
+  border: 1px solid var(--line);
+}
+
+.wk-en-list li.is-faux {
+  background: #FDF7EC;
+  border-color: rgba(180, 114, 34, 0.35);
+}
+
+.wk-en-head {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin-bottom: 3px;
+}
+
+.wk-en-head strong {
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 15.5px;
+  color: var(--ink);
+}
+
+.wk-faux-badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 2px 7px;
+  border-radius: 999px;
+  font-size: 10.5px;
+  font-weight: 600;
+  background: rgba(180, 114, 34, 0.14);
+  color: #9A5510;
+}
+
+.wk-en-list p {
+  margin: 0;
+  font-size: 13px;
+  line-height: 1.6;
+  color: var(--ink-secondary);
+}
+
+/* Memory Image & Simple Takeaway */
+.wk-memory-card {
+  background: #F4F7F2;
+  border-color: var(--green-border);
+  display: grid;
+  gap: 10px;
+}
+
+.wk-memory-card p {
+  margin: 4px 0 0;
+  font-size: 13.5px;
+  line-height: 1.72;
+  color: var(--ink);
+}
+
+.wk-tip-block {
+  padding-top: 10px;
+  border-top: 1px dashed var(--green-border);
+}
+
+/* Conjugation Grid */
+.wk-conj-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 7px;
+}
+
+.wk-conj-cell {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 7px 11px;
+  border-radius: 9px;
+  background: var(--paper);
+  border: 1px solid var(--line);
+}
+
+.wk-conj-pron {
+  font-size: 11px;
+  color: var(--muted);
+  flex-shrink: 0;
+}
+
+.wk-conj-cell strong {
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 14.5px;
+  font-weight: 600;
+  color: var(--ink);
+  text-align: right;
+  overflow-wrap: anywhere;
+}
+
+.wk-conj-foot {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 10px;
+  padding-top: 10px;
+  border-top: 1px solid var(--line);
+  font-size: 12.5px;
+  color: var(--ink-secondary);
+}
+
+.wk-conj-foot strong {
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 14px;
+  color: var(--green);
+}
+
+/* Root Family, Contrast & Derived Collocation Tables */
+.wk-root-tip {
+  margin: 8px 0 12px;
+  padding: 9px 12px;
+  border-radius: 9px;
+  background: var(--green-light);
+  color: var(--green);
+  font-size: 12.5px;
+  line-height: 1.6;
+}
+
+.wk-table-wrap {
+  margin-top: 10px;
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  background: var(--paper);
+}
+
+.wk-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+.wk-table th {
+  text-align: left;
+  font-size: 11px;
+  font-weight: 600;
+  color: var(--muted);
+  padding: 8px 10px;
+  background: var(--surface-subtle);
+  border-bottom: 1px solid var(--line);
+  white-space: nowrap;
+}
+
+.wk-table td {
+  padding: 8px 10px;
+  border-top: 1px solid var(--line);
+  vertical-align: top;
+  color: var(--ink-secondary);
+}
+
+.wk-table tbody tr:first-child td {
+  border-top: 0;
+}
+
+.wk-table tbody tr.is-current {
+  background: var(--green-light);
+}
+
+.wk-table tbody tr.is-current td {
+  color: var(--ink);
+}
+
+.wk-col-word {
+  white-space: nowrap;
+}
+
+.wk-current-word {
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 14.5px;
+  color: var(--green);
+}
+
+.wk-word-link {
+  border: 0;
+  background: transparent;
+  padding: 0;
+  margin: 0;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 14.5px;
+  font-weight: 600;
+  color: var(--green);
+  text-align: left;
+  text-decoration: underline;
+  text-decoration-color: rgba(31, 81, 63, 0.3);
+  text-underline-offset: 3px;
+}
+
+.wk-word-link:hover {
+  text-decoration-color: var(--green);
+}
+
+.wk-word-link span {
+  font-size: 11px;
+  opacity: 0.7;
+}
+
+.wk-col-en {
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 12.5px;
+  color: var(--ink);
+  white-space: nowrap;
+}
+
+.wk-col-logic {
+  min-width: 150px;
+}
+
+.wk-logic-zh {
+  display: block;
+  color: var(--ink);
+  font-weight: 500;
+}
+
+.wk-col-logic small {
+  display: block;
+  margin-top: 2px;
+  font-size: 11.5px;
+  color: var(--muted);
+  line-height: 1.45;
+}
+
+.wk-col-zh {
+  white-space: nowrap;
+  color: var(--ink);
+  font-weight: 500;
+}
+
+.wk-col-diff {
+  min-width: 150px;
+}
+
+.wk-pos-tag {
+  font-size: 11.5px;
+  font-weight: 500;
+  color: var(--muted);
+  margin-left: 6px;
+}
+
+.wk-derived-intro {
+  margin: 2px 0 8px;
+  font-size: 13px;
+  color: var(--ink-secondary);
+}
+
+.wk-colloc-table td:first-child {
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 14px;
+  color: var(--ink);
+}
+
+/* Dark Moka Theme Compatibility */
+[data-theme="moka"] .wk-breakdown-card,
+[data-theme="moka"] .wk-memory-card {
+  background: rgba(114, 179, 145, 0.08);
+  border-color: rgba(114, 179, 145, 0.25);
+}
+
+[data-theme="moka"] .wk-en-list li.is-faux {
+  background: rgba(217, 152, 68, 0.12);
+  border-color: rgba(217, 152, 68, 0.32);
+}
+
+[data-theme="moka"] .wk-faux-badge {
+  background: rgba(217, 152, 68, 0.22);
+  color: #F3C37A;
+}
+
+@media (min-width: 721px) {
+  #word-dialog.full-word-help {
+    width: min(680px, calc(100vw - 32px));
+  }
+}
+
+/* Mobile Compact Polishing */
+@media (max-width: 600px) {
+  .wk-card {
+    padding: 13px 13px;
+    margin: 10px 0;
+  }
+  .wk-formula {
+    font-size: 16.5px;
+  }
+  .wk-morphemes {
+    grid-template-columns: 1fr;
+  }
+  .wk-conj-grid {
+    grid-template-columns: 1fr 1fr;
+    gap: 5px;
+  }
+  .wk-conj-cell {
+    padding: 6px 8px;
+  }
+  .wk-conj-cell strong {
+    font-size: 13.5px;
+  }
+  .wk-table {
+    font-size: 12px;
+    table-layout: fixed;
+    width: 100%;
+  }
+  .wk-table th,
+  .wk-table td {
+    padding: 7px 6px;
+    white-space: normal;
+    overflow-wrap: anywhere;
+    word-break: break-word;
+  }
+  .wk-col-word,
+  .wk-col-en,
+  .wk-col-zh {
+    white-space: normal;
+  }
+  .wk-col-logic,
+  .wk-col-diff {
+    min-width: 0;
+  }
+  .wk-family-table th:nth-child(1),
+  .wk-family-table td:nth-child(1) {
+    width: 29%;
+  }
+  .wk-family-table th:nth-child(2),
+  .wk-family-table td:nth-child(2) {
+    width: 25%;
+  }
+  .wk-family-table th:nth-child(3),
+  .wk-family-table td:nth-child(3) {
+    width: 46%;
+  }
+  .wk-contrast-table th:nth-child(1),
+  .wk-contrast-table td:nth-child(1) {
+    width: 27%;
+  }
+  .wk-contrast-table th:nth-child(2),
+  .wk-contrast-table td:nth-child(2) {
+    width: 25%;
+  }
+  .wk-contrast-table th:nth-child(3),
+  .wk-contrast-table td:nth-child(3) {
+    width: 48%;
+  }
+  .wk-word-link,
+  .wk-current-word {
+    font-size: 13px;
+  }
+}
+
 
 

@@ -36,9 +36,9 @@ export function createWordHelp({data,bundle,engine,text,getState,onLookup,starBu
   </div>`:'';
   return `<div class="word-feedback"><button type="button" class="text-btn forgotten-btn" data-forgotten-word="${esc(w.id)}" ${card?'':`aria-expanded="${!!item.pickingSense}"`}>${esc(label)}</button>${picker}</div>`;
  }
- function title(w,k){
+ function title(w,k,refOnly=false){
   const name=w?.word||k?.lemma||'',active=!pending(w);
-  return `<div class="lexicon-heading"><div><h2 id="detail-title" lang="fr">${esc(name)}</h2><p class="lexicon-meta">${esc(k?.pos||w?.pos||'')}${k?.ipa?' <span class="ipa">/'+esc(k.ipa)+'/</span>':''}</p></div><div class="lexicon-tools">${audio(name,'听单词')}${active?starButton(w.id)+masteryButton(w.id):''}</div></div>${active?feedbackControl(w,stack.at(-1)):''}`;
+  return `<div class="lexicon-heading"><div><h2 id="detail-title" lang="fr">${esc(name)}</h2><p class="lexicon-meta">${esc(k?.pos||w?.pos||'')}${k?.ipa?' <span class="ipa">/'+esc(k.ipa)+'/</span>':''}${refOnly?' <span class="ref-only-badge">参考词条 · 未加入复习</span>':''}</p></div><div class="lexicon-tools">${audio(name,'听单词')}${active?starButton(w.id)+masteryButton(w.id):''}</div></div>${active?feedbackControl(w,stack.at(-1)):''}`;
  }
  function open(item,push=true){
   if(!dialog.open){stack=[];pageY=window.scrollY;opener=document.activeElement;restoreOnClose=true;openingHash=location.hash;pauseForHelp();document.documentElement.classList.add('help-is-open');}
@@ -59,8 +59,9 @@ export function createWordHelp({data,bundle,engine,text,getState,onLookup,starBu
  }
  function contextCard(r,sentence){return `<section class="current-meaning"><span class="section-kicker">${r.precise?'这句话里':r.ambiguous?'候选解释':'词义参考'}</span><strong>${esc(r.meaning)}</strong>${r.reason?`<p>${esc(r.reason)}</p>`:''}${r.elision?`<p class="fine">${esc(r.elision)}</p>`:''}<blockquote lang="fr">${text(sentence,false,{target:r.phrase?.text||r.token})}</blockquote>${r.ambiguous?'<p class="fine">这个词有多个词性，下面可分别查看；这里的释义仅作候选参考。</p>':''}</section>`;}
  function renderQuick(item){const {r,sentence}=item,w=wordFor(r.lemma,r.wordId),k=bundle.wordLexicon?.[w?.id]||bundle.lexicon[bare(r.lemma)];
-  const footnote=item.countsAsHint?'查询不记作已学会 · 本题记为看过提示后作答（答对仅降 1 档）':item.fromQuiz?'查询配角词不计提示，也不记作已学会':'查询不记作已学会';
-  host.innerHTML=`${title(w||{word:r.lemma,pos:r.pos},k)}${r.token!==r.lemma?`<p class="surface-form">句中形式 <span lang="fr">${esc(r.token)}</span></p>`:''}${contextCard(r,sentence)}${item.quizCard?renderSenseHistory({card:item.quizCard,records:historyFor(item.quizCard)}):''}${enrollment(r)}<div class="help-primary-actions"><button class="primary" data-help-full>了解这个词 <span>→</span></button><button class="secondary" data-help-sentence>${item.fromQuiz?'看整句译文（计为提示）':'看整句'}</button></div>${r.ambiguous&&r.options.length>1?`<div class="candidate-entries">${r.options.map(w=>`<button class="text-btn" data-help-word="${w.id}">${esc(w.word)} · ${esc(w.pos)}</button>`).join('')}</div>`:''}<p class="help-footnote">${footnote}</p>`;
+  const refOnly=!w&&Boolean(r.referenceOnly||bundle.knowledge?.references?.[bare(r.lemma)]);
+  const footnote=item.countsAsHint?'查询不记作已学会 · 本题记为看过提示后作答（答对仅降 1 档）':item.fromQuiz?'查询配角词不计提示，也不记作已学会':refOnly?'参考词条仅供理解，不自动加入复习计划':'查询不记作已学会';
+  host.innerHTML=`${title(w||{word:r.lemma,pos:r.pos},k,refOnly)}${r.token!==r.lemma?`<p class="surface-form">句中形式 <span lang="fr">${esc(r.token)}</span></p>`:''}${contextCard(r,sentence)}${item.quizCard?renderSenseHistory({card:item.quizCard,records:historyFor(item.quizCard)}):''}${enrollment(r)}<div class="help-primary-actions"><button class="primary" data-help-full>了解这个词 <span>→</span></button><button class="secondary" data-help-sentence>${item.fromQuiz?'看整句译文（计为提示）':'看整句'}</button></div>${r.ambiguous&&r.options.length>1?`<div class="candidate-entries">${r.options.map(w=>`<button class="text-btn" data-help-word="${w.id}">${esc(w.word)} · ${esc(w.pos)}</button>`).join('')}</div>`:''}<p class="help-footnote">${footnote}</p>`;
   const parts=r.phrase?tokens(r.phrase.text):[];
   if(parts.length>1){
    const pieces=item.related=bundle.components[sentence]?.[`${r.phrase.start}:${r.phrase.end}`]||parts.slice(0,5).map(t=>engine.resolve(sentence,t.text,r.phrase.start+t.start,{components:true}));
@@ -76,9 +77,10 @@ export function createWordHelp({data,bundle,engine,text,getState,onLookup,starBu
    return;
   }
   const state={...item,word,includePractice:!pending(word)};
-  const {w,k,topic,entry,lemma,meaning,pos,ipa,cards,html}=wordPages.render(state);
+  const {w,k,topic,entry,refEntry,lemma,meaning,pos,ipa,cards,html}=wordPages.render(state);
+  const refOnly=!w&&Boolean(refEntry||!k&&!topic&&!entry);
   item.panel=state.panel;
-  host.innerHTML=`${title(w||{word:topic?.name||k?.lemma||entry?.lemma||lemma,pos},k||(topic&&{ipa}))}
+  host.innerHTML=`${title(w||{word:topic?.name||k?.lemma||entry?.lemma||refEntry?.lemma||lemma,pos},k||(topic&&{ipa}),refOnly)}
    ${enrollment({wordId:w?.id,lemma:k?.lemma||w?.word||lemma,meaning})}
    ${html}
    ${cards.length?`<section class="lexicon-section word-detail-footer"><h3>练习用法</h3><div class="practice-links">${cards.map(c=>`<button class="secondary" data-practice="${esc(c.id)}">${esc(c.answer)} →</button>`).join('')}</div></section>`:''}
@@ -146,10 +148,16 @@ export function createWordHelp({data,bundle,engine,text,getState,onLookup,starBu
    meaning:card.answer,precise:true,
    ...(resolved.wordId===card.wordId&&resolved.meaning===card.answer?{reason:resolved.reason,elision:resolved.elision,phrase:resolved.phrase}:{})
   }:resolved;
-  const item={type:'quick',r,sentence,fromQuiz,quizCard,countsAsHint};
+  const item={type:'quick',r,sentence,start,fromQuiz,quizCard,countsAsHint};
   open(item);
   prepareWord(r.lemma,wordFor(r.lemma,r.wordId))?.then(()=>{
-   if(dialog.open&&stack.at(-1)===item)render(item);
+   if(dialog.open&&stack.at(-1)===item){
+    if(!item.r.known){
+     const refreshed=engine.resolve(item.sentence,item.r.token,item.start);
+     if(refreshed.known)item.r=refreshed;
+    }
+    render(item);
+   }
   },()=>{});
  }
  return {openWord,openLemma:lemma=>openFull({type:'full',lemma}),openQuick,openSenseHistory,sentence,paragraph:p=>open({type:'paragraph',paragraph:p}),close,refresh(){if(dialog.open&&stack.at(-1))render(stack.at(-1));}};

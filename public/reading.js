@@ -2,7 +2,7 @@ import {createTopicHub as createTopics} from './topic-hub.js?v=20261127-p1';
 import {createReaderPlayer,paragraphStart,recordingFor} from './audio.js?v=20261127-p1';
 import {translateIcon} from './ui.js?v=20261127-p1';
 import {escapeHtml as esc,isReading,isPlan,isEnrollment,isForgotten,isReviewAction,isReviewArticle,readingAssignments,senseKey,dayKey,reviewSchedule,studyKey,isShortReading,completedSenses} from './core.js?v=20261127-p1';
-import {bare,makeContextEngine,makeWordIndex,tokens,sentences,targetStart} from './context.js?v=20261127-p1';
+import {bare,normalizeForm,makeContextEngine,makeWordIndex,tokens,sentences,targetStart} from './context.js?v=20261127-p1';
 import {feedbackCard,reviewSensesByWord} from './sense-feedback.js?v=20261127-p1';
 import {createWordHelp} from './word-help.js?v=20261127-p1';
 import {createWordPages} from './word-pages.js?v=20261127-p1';
@@ -84,18 +84,33 @@ export function createReading({data,assetVersion='',setView,getState,announce,on
  let selected=null,selectedBook=null,section=(new URLSearchParams(location.search).has('body')||new URLSearchParams(location.search).has('topic'))?'topics':'shorts',marks=true,sourceWord=null,sourceParagraph=null,rendered=null,startedAt=new Date().toISOString();
  const byId=new Map(data.words.map(w=>[w.id,w])),player=createReaderPlayer(announce),expanded=new Set();
  const reviewSenses=reviewSensesByWord(data.cards);
- const bundle={...emptyWordHelpData(),articles:Object.create(null),contexts:Object.create(null),notes:Object.create(null),components:Object.create(null)};
+ const bundle={...emptyWordHelpData(),articles:Object.create(null),contexts:Object.create(null),notes:Object.create(null),components:Object.create(null),knowledge:null};
  const shards=new Map(),relatedEntries=new Set(),lexiconWithUses=new Set(),words=data.words.filter(w=>!w.studyCatalog);
  const loadedArticles=new Set(),articleRequests=new Map(),loadedTopics=new Set(),topicRequests=new Map();
  const exerciseStateByArticle=new Map();
  const completionStateByArticle=new Map();
  const sceneDoneByArticle=new Map();
  const index=makeWordIndex(words);
- let contextEngine,helpRequest,contextRequest,fullHelp=false,fullContexts=false;
+ let contextEngine,helpRequest,contextRequest,knowledgeRequest,fullHelp=false,fullContexts=false;
  let weakCache={key:null,index:null};
- const engine={...index,resolve(...args){
+ const engine={...index,resolve(sentence,token,start,settings){
   contextEngine??=makeContextEngine({words,cards:data.cards.filter(c=>!byId.get(c.wordId)?.studyCatalog)},bundle.glossary,bundle.lexicon,bundle.curated,index);
-  return contextEngine.resolve(...args);
+  const r=contextEngine.resolve(sentence,token,start,settings);
+  if(!r.known&&bundle.knowledge){
+   const norm=normalizeForm(token||'');
+   const elided=norm.match(/^(?:l|d|j|t|m|s|n|c|qu)['’](.+)$/);
+   const surface=elided?elided[1]:norm;
+   const mapped=bundle.knowledge.surfaceMap?.[norm]||bundle.knowledge.surfaceMap?.[surface];
+   if(mapped){
+    const w=index.find(mapped.lemma);
+    return {...r,lemma:mapped.lemma,pos:mapped.pos||w?.pos||r.pos,meaning:mapped.meaning,reason:mapped.reason||r.reason,wordId:w?.id||null,known:true,precise:true,referenceOnly:!w};
+   }
+   const ref=bundle.knowledge.references?.[bare(surface)]||bundle.knowledge.references?.[bare(norm)];
+   if(ref){
+    return {...r,lemma:ref.lemma,pos:ref.pos||r.pos,meaning:ref.meaning,known:true,precise:true,referenceOnly:true};
+   }
+  }
+  return r;
  }};
  const versioned=file=>assetVersion?`${file}${file.includes('?')?'&':'?'}v=${encodeURIComponent(assetVersion)}`:file;
  const wordPages=createWordPages({data,bundle,engine,text,hasRelatedEntry:key=>relatedEntries.has(key),audio:(fr,label='听这句')=>recordingFor(fr)?audioButton(fr,label):''});
@@ -190,10 +205,32 @@ export function createReading({data,assetVersion='',setView,getState,announce,on
   }
   return topicRequests.get(key);
  }
+ function prepareKnowledge(){
+  if(bundle.knowledge)return Promise.resolve(bundle.knowledge);
+  if(!knowledgeRequest){
+   knowledgeRequest=fetchJson('word-knowledge.json').then(wk=>{
+    bundle.knowledge=wk;
+    for(const key of Object.keys(wk.references||{}))relatedEntries.add(key);
+    for(const key of Object.keys(wk.entries||{}))relatedEntries.add(key);
+    return wk;
+   }).catch(()=>{
+    knowledgeRequest=null;
+    return null;
+   });
+  }
+  return knowledgeRequest;
+ }
+ prepareKnowledge();
  function prepareWord(lemma,word){
-  if(fullHelp)return;
-  const ids=[...new Set([lemma,word?.word].filter(Boolean).map(wordHelpShard))];
-  const pending=ids.map(id=>loadShard('word-help',id,mergeWordHelp)).filter(Boolean);
+  const pending=[];
+  if(!bundle.knowledge)pending.push(prepareKnowledge());
+  if(!fullHelp){
+   const ids=[...new Set([lemma,word?.word].filter(Boolean).map(wordHelpShard))];
+   for(const id of ids){
+    const req=loadShard('word-help',id,mergeWordHelp);
+    if(req)pending.push(req);
+   }
+  }
   if(pending.length)return Promise.all(pending).catch(async error=>{if(!await prepareHelp())throw error;});
  }
  async function prepareSentence(fr){
@@ -498,5 +535,5 @@ export function createReading({data,assetVersion='',setView,getState,announce,on
  function refreshProgress(){if(selected){const a=data.articles.find(x=>x.id===selected);if(a)renderProgress(a);}}
  document.addEventListener('change',e=>{if(e.target.id==='reading-marks'){marks=e.target.checked;refreshMarks();}});
  async function openArticle(id,paragraph,wordId){const a=data.articles.find(a=>a.id===id);if(!a||!Number.isInteger(paragraph)||paragraph<0||paragraph>=a.paragraphs.length||!await prepareArticle(id))return;startedAt=new Date().toISOString();selected=id;sourceParagraph=paragraph;sourceWord=wordId;rendered=null;setView('reading');const target=document.getElementById('reading-paragraph-'+paragraph);target?.scrollIntoView({block:'center'});target?.focus({preventScroll:true});}
- return{render,journal,text,openArticle,refreshMarks,refreshProgress,openWord:help.openWord,openLemma:help.openLemma,openSenseHistory:help.openSenseHistory,refreshHelp:help.refresh,leave(){player.hide();help.close();}};
+ return{render,journal,text,openArticle,refreshMarks,refreshProgress,prepareKnowledge,getKnowledge:()=>bundle.knowledge,openWord:help.openWord,openLemma:help.openLemma,openSenseHistory:help.openSenseHistory,refreshHelp:help.refresh,leave(){player.hide();help.close();}};
 }

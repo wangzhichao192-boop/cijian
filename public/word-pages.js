@@ -3,6 +3,11 @@ import {bare,sentences} from './context.js?v=20261127-p1';
 import {showsWordOrigin} from './word-entry.js?v=20261127-p1';
 import {makeWordUsage,splitWordFamily,redundantText} from './word-card-content.js?v=20261127-p1';
 
+function formatJe(form=''){
+ if(/^[aeiouyàâäéèêëîïôöùûüœ]/i.test(form)||/^h(?:abit|ésit|onor|éberg|ypoth|umid|url|ygi)/i.test(form))return `j’${form}`;
+ return `je ${form}`;
+}
+
 // The word dialog and the two in-page topic cards share the same knowledge pages.
 export function createWordPages({data,bundle,engine,text,audio,hasRelatedEntry=()=>false}) {
  const cardsByWord=new Map();
@@ -10,12 +15,147 @@ export function createWordPages({data,bundle,engine,text,audio,hasRelatedEntry=(
   if(!cardsByWord.has(card.wordId))cardsByWord.set(card.wordId,[]);
   cardsByWord.get(card.wordId).push(card);
  }
+ function entryExists(lemma){
+  const key=bare(lemma);
+  return Boolean(
+   hasRelatedEntry(key)||engine.find(lemma)||bundle.lexicon[key]||bundle.details?.[key]||
+   bundle.topicDetails?.[key]||bundle.knowledge?.references?.[key]||bundle.knowledge?.entries?.[key]
+  );
+ }
+ function renderWordLink(lemma,link,currentKey){
+  const key=bare(lemma);
+  if(key===currentKey)return `<strong class="wk-current-word" lang="fr" data-no-lookup>${esc(lemma)}</strong>`;
+  if(entryExists(lemma))return `<button type="button" class="wk-word-link" ${link}="${esc(lemma)}" lang="fr">${esc(lemma)} <span aria-hidden="true">↗</span></button>`;
+  return `<span lang="fr" data-no-lookup>${esc(lemma)}</span>`;
+ }
+ function conjugationPanel(conj){
+  if(!conj?.present?.length)return '';
+  const rows=[
+   ['je',formatJe(conj.present[0])],
+   ['tu',`tu ${conj.present[1]}`],
+   ['il / elle',`il ${conj.present[2]}`],
+   ['nous',`nous ${conj.present[3]}`],
+   ['vous',`vous ${conj.present[4]}`],
+   ['ils / elles',`ils ${conj.present[5]}`],
+  ];
+  return `<section class="wk-card wk-conj-card">
+   <div class="wk-card-head">
+    <span class="section-kicker">动词变位</span>
+    <span class="wk-pattern-pill">${esc(conj.pattern)}</span>
+   </div>
+   <div class="wk-conj-grid" lang="fr" data-no-lookup>
+    ${rows.map(([pron,form])=>`<div class="wk-conj-cell"><span class="wk-conj-pron">${esc(pron)}</span><strong>${esc(form)}</strong></div>`).join('')}
+   </div>
+   <div class="wk-conj-foot">
+    <span>过去分词：<strong lang="fr" data-no-lookup>${esc(conj.pastParticiple)}</strong></span>
+    <span>复合时态助动词：<strong lang="fr" data-no-lookup>${esc(conj.auxiliary)}</strong></span>
+   </div>
+  </section>`;
+ }
+ function contrastPanel(contrast,currentKey,link){
+  if(!contrast?.items?.length)return '';
+  return `<section class="wk-card wk-contrast-card">
+   <span class="section-kicker">相关词辨析</span>
+   <h3>${esc(contrast.title)}</h3>
+   <div class="wk-table-wrap">
+    <table class="wk-table wk-contrast-table">
+     <thead><tr><th scope="col">单词</th><th scope="col">含义</th><th scope="col">核心区别</th></tr></thead>
+     <tbody>
+      ${contrast.items.map(it=>{
+       const isCur=bare(it.fr)===currentKey;
+       return `<tr class="${isCur?'is-current':''}">
+        <td class="wk-col-word">${renderWordLink(it.fr,link,currentKey)}</td>
+        <td class="wk-col-zh">${esc(it.zh)}</td>
+        <td class="wk-col-diff">${esc(it.diff)}</td>
+       </tr>`;
+      }).join('')}
+     </tbody>
+    </table>
+   </div>
+  </section>`;
+ }
+ function breakdownPanel(breakdown){
+  if(!breakdown)return '';
+  return `<section class="wk-card wk-breakdown-card">
+   <span class="section-kicker">构词拆解</span>
+   <p class="wk-formula" lang="fr" data-no-lookup>${esc(breakdown.formula)}</p>
+   ${breakdown.latin?`<p class="wk-latin">${esc(breakdown.latin)}</p>`:''}
+   ${breakdown.parts?.length?`<div class="wk-morphemes">${breakdown.parts.map(p=>`<div class="wk-morpheme">
+    <strong class="wk-piece" lang="fr" data-no-lookup>${esc(p.piece)}</strong>
+    <span class="wk-piece-zh">${esc(p.meaning)}</span>
+    ${p.en?`<span class="wk-piece-en" lang="en" data-no-lookup>EN · ${esc(p.en)}</span>`:''}
+   </div>`).join('')}</div>`:''}
+  </section>`;
+ }
+ function englishPanel(links){
+  if(!links?.length)return '';
+  const hasFaux=links.some(l=>l.falseFriend);
+  return `<section class="wk-card wk-english-card ${hasFaux?'has-faux':''}">
+   <span class="section-kicker">${hasFaux?'英语联系 · 注意假朋友':'英语同源联系'}</span>
+   <ul class="wk-en-list">
+    ${links.map(l=>`<li class="${l.falseFriend?'is-faux':''}">
+     <div class="wk-en-head">
+      <strong lang="en" data-no-lookup>${esc(l.en)}</strong>
+      ${l.falseFriend?'<span class="wk-faux-badge">假朋友 Faux-ami</span>':''}
+     </div>
+     <p>${esc(l.note)}</p>
+    </li>`).join('')}
+   </ul>
+  </section>`;
+ }
+ function imageryPanel(memoryImage,simpleTip){
+  if(!memoryImage&&!simpleTip)return '';
+  return `<section class="wk-card wk-memory-card">
+   ${memoryImage?`<div class="wk-memory-block"><span class="section-kicker">记忆画面</span><p>${esc(memoryImage)}</p></div>`:''}
+   ${simpleTip?`<div class="wk-tip-block"><span class="section-kicker">简单记忆</span><p><strong>${esc(simpleTip)}</strong></p></div>`:''}
+  </section>`;
+ }
+ function rootFamilyPanel(rootFamily,currentKey,link){
+  if(!rootFamily?.members?.length)return '';
+  return `<section class="wk-card wk-root-card">
+   <span class="section-kicker">同源词族</span>
+   <h3>${esc(rootFamily.title)}</h3>
+   ${rootFamily.latin?`<p class="wk-latin">${esc(rootFamily.latin)}</p>`:''}
+   ${rootFamily.rootTip?`<p class="wk-root-tip">${esc(rootFamily.rootTip)}</p>`:''}
+   <div class="wk-table-wrap">
+    <table class="wk-table wk-family-table">
+     <thead><tr><th scope="col">法语</th><th scope="col">英语同源 / 对应</th><th scope="col">构词与含义</th></tr></thead>
+     <tbody>
+      ${rootFamily.members.map(m=>{
+       const isCur=bare(m.fr)===currentKey;
+       return `<tr class="${isCur?'is-current':''}">
+        <td class="wk-col-word">${renderWordLink(m.fr,link,currentKey)}</td>
+        <td class="wk-col-en" lang="en" data-no-lookup>${esc(m.en||'—')}</td>
+        <td class="wk-col-logic"><span class="wk-logic-zh">${esc(m.zh)}</span>${m.logic?`<small>${esc(m.logic)}</small>`:''}</td>
+       </tr>`;
+      }).join('')}
+     </tbody>
+    </table>
+   </div>
+  </section>`;
+ }
+ function derivedCollocationsPanel(collocs){
+  if(!collocs?.length)return '';
+  return collocs.map(c=>`<section class="wk-card wk-derived-card">
+   <span class="section-kicker">常用衍生词与搭配</span>
+   <h3><span lang="fr" data-no-lookup>${esc(c.word)}</span>${c.pos?` <small class="wk-pos-tag">${esc(c.pos)}</small>`:''}</h3>
+   ${c.intro?`<p class="wk-derived-intro">${esc(c.intro)}</p>`:''}
+   <div class="wk-table-wrap">
+    <table class="wk-table wk-colloc-table">
+     <thead><tr><th scope="col">搭配</th><th scope="col">含义</th></tr></thead>
+     <tbody>
+      ${c.items.map(it=>`<tr><td lang="fr">${text(it.fr,false)}</td><td>${esc(it.zh)}</td></tr>`).join('')}
+     </tbody>
+    </table>
+   </div>
+  </section>`).join('');
+ }
  function familyPanel(family,heading,link){
   if(!family.length)return '';
   return `<section class="lexicon-section">${heading?`<h3>${esc(heading)}</h3>`:''}<ul class="word-related-list">
    ${family.map(f=>{
     const lemma=f.fr||f.word,key=bare(lemma);
-    const exists=hasRelatedEntry(key)||engine.find(lemma)||bundle.lexicon[key]||bundle.details?.[key]||bundle.topicDetails?.[key];
+    const exists=entryExists(lemma);
     return `<li>
      ${exists?`<button class="text-btn" ${link}="${esc(lemma)}" lang="fr">${esc(lemma)} <span aria-hidden="true">↗</span></button>`:`<span lang="fr" data-no-lookup>${esc(lemma)}</span>`}
      ${f.zh?`<p>${f.relation?`<span class="fine">${esc(f.relation)} · </span>`:''}${esc(f.zh)}</p>`:''}
@@ -24,22 +164,24 @@ export function createWordPages({data,bundle,engine,text,audio,hasRelatedEntry=(
    }).join('')}
   </ul></section>`;
  }
- function originPanel(topic,k,complete,common){
+ function originPanel(topic,k,complete,common,wk){
   const explanation=complete?.explanation;
   const origin=explanation?.origin||complete?.authoredOrigin||topic?.origin||(topic?.label?topic.explanation:'')||k?.etym?.summary;
   const notes=explanation?[explanation.memory]:[common?.connection,topic?.memory||k?.memory,topic?.english].filter(Boolean);
-  if(!origin&&!notes.length)return '';
+  const wkMarkup=breakdownPanel(wk?.breakdown)+englishPanel(wk?.englishLinks)+imageryPanel(wk?.memoryImage,wk?.simpleTip);
+  if(!wkMarkup&&!origin&&!notes.length)return '';
   const sourceLinks=explanation?.references||[
    ...(k?.etym?[{label:k.etym.label,url:k.etym.url}]:[]),...(topic?.references||[]),...(k?.references||[]),
    ...(common?.source?[{label:'CNRTL · 词源与历史',url:common.source}]:[]),
    ...(complete?.sourceUrl?[{label:'核对词典出处',url:complete.sourceUrl}]:[])
   ];
   const links=[...new Map(sourceLinks.filter(source=>source?.url).map(source=>[source.url,source])).values()];
-  return `<section class="lexicon-section word-origin-block">
+  const legacyBlock=(origin||notes.length||links.length)?`<section class="lexicon-section word-origin-block">
    ${notes.length?`<h3>怎么记</h3>${notes.map(note=>`<p>${esc(note)}</p>`).join('')}`:''}
    ${origin?`<h3>词形和来历</h3><p class="word-origin-statement">${esc(origin)}</p>`:''}
    ${links.length?`<h3>出处</h3><div class="word-source-links">${links.map(r=>`<a class="reference-link" href="${esc(r.url)}" target="_blank" rel="noopener noreferrer">${esc(r.label)}</a>`).join('')}</div>`:''}
-  </section>`;
+  </section>`:'';
+  return wkMarkup+legacyBlock;
  }
  function exampleCard(e,label=''){
   const zh=bundle.translations[e.fr]||(e.zh?.startsWith('阅读语境')?'':e.zh);
@@ -48,7 +190,7 @@ export function createWordPages({data,bundle,engine,text,audio,hasRelatedEntry=(
  function disclosure(title,content){
   return content?`<details class="word-disclosure"><summary>${esc(title)}</summary>${content}</details>`:'';
  }
- function usagePage({item,meaning,sample,topic,k,entry,examples,forms,common,dictionary,key}){
+ function usagePage({item,meaning,sample,topic,k,entry,examples,forms,common,dictionary,key,wk,contrastGroup,familyLink}){
   const {uses,other,patterns}=makeWordUsage({
    topic:common ? {...topic,senses:common.senses} : topic,k,entry,examples,summary:meaning||'这个词的详细讲解还未整理。',
    hasTranslation:e=>Boolean(bundle.translations[e.fr]||e.zh&&!e.zh.startsWith('阅读语境'))
@@ -77,6 +219,8 @@ export function createWordPages({data,bundle,engine,text,audio,hasRelatedEntry=(
   }).join('');
   return `<div class="word-sense-pages">${cards}</div>
    ${context}
+   ${contrastPanel(contrastGroup,key,familyLink)}
+   ${conjugationPanel(wk?.conjugation)}
    ${definitions?disclosure('同一拼写的词典释义（英）',definitions+`<p class="fine"><a href="https://en.wiktionary.org/wiki/${encodeURIComponent(key)}#French" target="_blank" rel="noopener">Wiktionary</a> · Kaikki · <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></p>`):''}
    ${disclosure('更多例句',remaining.map(e=>exampleCard(e,e.meaning)).join(''))}
    ${disclosure('搭配与辨析',supplementary)}
@@ -85,26 +229,32 @@ export function createWordPages({data,bundle,engine,text,audio,hasRelatedEntry=(
  function render(item,scope='word'){
   const w=item.word||engine.byId.get(item.id)||engine.find(item.lemma);
   const lemma=item.lemma||bare(w?.word||''),key=bare(lemma);
+  const refEntry=bundle.knowledge?.references?.[key]||null;
+  const wk=bundle.knowledge?.entries?.[key]||null;
+  const rootFamily=wk?.rootFamilyId?bundle.knowledge?.roots?.[wk.rootFamilyId]||null:null;
+  const contrastGroup=wk?.contrastId?bundle.knowledge?.contrasts?.[wk.contrastId]||null:null;
   const k=bundle.wordLexicon?.[w?.id]||bundle.lexicon[key]||bundle.lexicon[bare(w?.word||'')];
   const topic=bundle.topicDetails?.[key],entry=bundle.details?.[key];
   const complete=bundle.wordNotes?.[w?.studyCatalog?key:w?.id||key];
   const common=bundle.commonSenses?.[key],dictionary=bundle.dictionarySenses?.[key];
-  const meaning=common?common.senses.map(s=>s.meaning).join('；'):topic?.origin?topic.summary:k?.summary||w?.meaning||topic?.summary||entry?.summary||item.r?.meaning||bundle.glossary[key]?.meaning;
-  const pos=topic?.pos||item.r?.pos||entry?.meanings?.find(r=>r.pos)?.pos||'';
+  const meaning=common?common.senses.map(s=>s.meaning).join('；'):topic?.origin?topic.summary:k?.summary||w?.meaning||topic?.summary||entry?.summary||refEntry?.summary||refEntry?.meaning||item.r?.meaning||bundle.glossary[key]?.meaning;
+  const pos=topic?.pos||item.r?.pos||refEntry?.pos||entry?.meanings?.find(r=>r.pos)?.pos||'';
   const ipa=topic?.ipa?.replaceAll('/','');
   const sample=item.sentence?{fr:item.sentence,form:item.r?.phrase?.text||item.r?.token}:null;
   const cards=w&&item.includePractice!==false?cardsByWord.get(w.id)||[]:[];
   const quizExamples=cards.filter(c=>c.kind!=='word'&&!c.quizOnly).map(c=>({fr:c.example,zh:c.translation}));
-  const examples=[...(topic?.senses||[]),...(topic?.examples||[]),...(k?.examples||[]),...(w?.examples||[]),...(entry?.examples||[]),...quizExamples]
+  const examples=[...(topic?.senses||[]),...(topic?.examples||[]),...(k?.examples||[]),...(w?.examples||[]),...(entry?.examples||[]),...(refEntry?.examples||[]),...quizExamples]
    .filter((e,i,list)=>e.fr!==sample?.fr&&list.findIndex(other=>other.fr===e.fr)===i);
   const usable = w?.studyCatalog ? examples.filter(e=>sentences(e.fr).length===1) : examples;
   const usages = w?.studyCatalog&&entry ? {...entry,contexts:entry.contexts.filter(e=>sentences(e.fr).length===1)} : entry;
-  const forms=[...new Set([topic?.forms,...(k?.forms||[]),...(w?.forms||[]),...(w?.usage||[]),...(!topic?.forms?(entry?.forms||[]):[])].filter(Boolean))];
-  const usage=usagePage({item,meaning,sample,topic,k,entry:usages,examples:usable,forms,common,dictionary,key});
-  if(!showsWordOrigin(w?.word||lemma,w?.pos||k?.pos||topic?.pos||entry?.pos||pos)){
+  const forms=[...new Set([topic?.forms,...(k?.forms||[]),...(w?.forms||[]),...(w?.usage||[]),...(refEntry?.forms||[]),...(!topic?.forms?(entry?.forms||[]):[])].filter(Boolean))];
+  const familyLink=scope==='word'?'data-help-lemma':'data-lexicon';
+  const usage=usagePage({item,meaning,sample,topic,k,entry:usages,examples:usable,forms,common,dictionary,key,wk,contrastGroup,familyLink});
+  const hasRichKnowledge=Boolean(wk?.breakdown||wk?.englishLinks?.length||wk?.memoryImage||rootFamily||wk?.derivedCollocations?.length);
+  if(!showsWordOrigin(w?.word||lemma,w?.pos||k?.pos||topic?.pos||entry?.pos||pos)&&!hasRichKnowledge){
    item.panel='meaning';
    const html=`<div class="word-detail-layout word-detail-layout--single" data-word-pages><div class="word-detail-panels">${usage}</div></div>`;
-   return {w,k,topic,entry,lemma,meaning,pos,ipa,cards,html};
+   return {w,k,topic,entry,refEntry,lemma:refEntry?.lemma||lemma,meaning,pos,ipa,cards,html};
   }
   const authoredFamily=complete?.explanation?.family||[];
   const authoredKeys=new Set(authoredFamily.map(f=>bare(f.word)));
@@ -112,16 +262,22 @@ export function createWordPages({data,bundle,engine,text,audio,hasRelatedEntry=(
    ...(common?.family||[]),...(topic?.family||[]),
    ...(!complete?.explanation?(k?.family||[]):[])
   ].map(f=>[bare(f.fr||f.word),f])).values()];
-  const family=[...authoredFamily,...supplementalFamily.filter(f=>!authoredKeys.has(bare(f.fr||f.word)))];
-  const familyLink=scope==='word'?'data-help-lemma':'data-lexicon';
+  const rootKeys=new Set((rootFamily?.members||[]).map(m=>bare(m.fr)));
+  const family=[...authoredFamily,...supplementalFamily.filter(f=>!authoredKeys.has(bare(f.fr||f.word)))]
+   .filter(f=>!rootKeys.has(bare(f.fr||f.word)));
   const related=splitWordFamily(family.filter(f=>f.zh||f.note),[]);
-  const familyPage=familyPanel(related.family,'同族与衍生',familyLink)+
+  const familyPage=rootFamilyPanel(rootFamily,key,familyLink)+
+   derivedCollocationsPanel(wk?.derivedCollocations)+
+   familyPanel(related.family,rootFamily?'更多同族与衍生':'同族与衍生',familyLink)+
    familyPanel(related.forms,'词形与用法',familyLink)+familyPanel(related.components,'组成词',familyLink)+
    familyPanel(related.related,'其他关联与表达',familyLink);
+  const originBody=originPanel(topic,k,complete,common,wk);
+  const originLabel=wk&&(wk.breakdown||wk.englishLinks?.length)?'词源与英语':(complete?.explanation?.origin||complete?.authoredOrigin||topic?.origin||topic?.label||k?.etym||common?.source?'词源与助记':'助记');
+  const familyLabel=rootFamily?'词族与衍生':(related.family.length||wk?.derivedCollocations?.length?'衍生词':'相关词');
   const panels=[
    ['meaning','用法与例句',usage],
-   ['origin',complete?.explanation?.origin||complete?.authoredOrigin||topic?.origin||topic?.label||k?.etym||common?.source?'词源与助记':'助记',originPanel(topic,k,complete,common)],
-   ['family',related.family.length?'衍生词':'相关词',familyPage]
+   ['origin',originLabel,originBody],
+   ['family',familyLabel,familyPage]
   ].filter(([, ,body])=>body);
   const active=panels.some(([id])=>id===item.panel)?item.panel:'meaning';item.panel=active;
   const html=`
@@ -134,7 +290,7 @@ export function createWordPages({data,bundle,engine,text,audio,hasRelatedEntry=(
     </div>
    </div>
    `;
-  return {w,k,topic,entry,lemma,meaning,pos,ipa,cards,html};
+  return {w,k,topic,entry,refEntry,lemma:refEntry?.lemma||lemma,meaning,pos,ipa,cards,html};
  }
  return {render};
 }

@@ -16,6 +16,7 @@ import {buildWordGuides} from './word-guides.mjs';
 import {buildCompleteWordNotes} from './complete-word-notes.mjs';
 import {buildWordHelpShards} from './word-help-shards.mjs';
 import {buildArticleHelp,buildTopicHelp} from './article-help.mjs';
+import {buildWordKnowledge} from './build-word-knowledge.mjs';
 import {wordHelpShard,wordHelpShardCount} from '../public/word-help-data.js';
 const curatedContexts={...relaxContexts,...readingContexts,...bookContexts};
 import {notes,cats,shop,relaxLines} from '../public/relax.js';
@@ -187,16 +188,20 @@ for(const r of kitchenTopic.readings||[]){
  for(const q of r.questions||[])kitchenExtraTexts.push(q.fr,q.answer,...(q.options||[]));
 }
 fs.writeFileSync('public/article-help/topic-kitchen.json',JSON.stringify(buildTopicHelp(kitchenTopic,{data,bundle:result,extraTexts:kitchenExtraTexts})));
+const wordKnowledge=buildWordKnowledge({data,reader:result,engine});
+const wordKnowledgeJson=JSON.stringify(wordKnowledge.payload);
+fs.writeFileSync('public/word-knowledge.json',wordKnowledgeJson);
 const buildHash=crypto.createHash('sha256')
  .update(result.sourceHash)
  .update(data.sourceHash||'')
  .update(fs.readFileSync('public/audio-index.json'))
  .update(fs.readFileSync('public/topics/body-parts.json'))
  .update(fs.readFileSync('public/topics/kitchen.json'))
+ .update(wordKnowledgeJson)
  .digest('hex').slice(0,12);
 fs.writeFileSync('public/build-meta.json',JSON.stringify({version:buildHash}));
 fs.writeFileSync('public/library-index.json',JSON.stringify(index));
 fs.mkdirSync('work',{recursive:true});fs.writeFileSync('work/lookup-unresolved.txt',[...missing].sort().join('\n'));
 const exampleTexts=new Set([...Object.values(lexicon),...Object.values(wordLexicon)].flatMap(k=>k.examples.map(e=>e.fr)));
 const missingAudio=[...exampleTexts].filter(t=>!recordings[t]);fs.writeFileSync('work/reader-audio-missing.json',JSON.stringify(missingAudio));
-console.log(JSON.stringify({...result.coverage,missingExampleAudio:missingAudio.length,missingAudioCharacters:missingAudio.reduce((n,t)=>n+t.length,0)}));
+console.log(JSON.stringify({...result.coverage,wordKnowledge:wordKnowledge.stats,missingExampleAudio:missingAudio.length,missingAudioCharacters:missingAudio.reduce((n,t)=>n+t.length,0)}));
