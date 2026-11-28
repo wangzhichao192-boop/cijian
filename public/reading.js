@@ -85,17 +85,19 @@ export function createReading({data,assetVersion='',setView,getState,announce,on
  const byId=new Map(data.words.map(w=>[w.id,w])),player=createReaderPlayer(announce),expanded=new Set();
  const reviewSenses=reviewSensesByWord(data.cards);
  const bundle={...emptyWordHelpData(),articles:Object.create(null),contexts:Object.create(null),notes:Object.create(null),components:Object.create(null),knowledge:null};
- const shards=new Map(),relatedEntries=new Set(),lexiconWithUses=new Set(),words=data.words.filter(w=>!w.studyCatalog);
+ const shards=new Map(),relatedEntries=new Set(),shardRelatedEntries=new Set(),lexiconWithUses=new Set(),words=data.words.filter(w=>!w.studyCatalog);
  const loadedArticles=new Set(),articleRequests=new Map(),loadedTopics=new Set(),topicRequests=new Map();
  const exerciseStateByArticle=new Map();
  const completionStateByArticle=new Map();
  const sceneDoneByArticle=new Map();
  const index=makeWordIndex(words);
- let contextEngine,helpRequest,contextRequest,knowledgeRequest,fullHelp=false,fullContexts=false;
+ let contextEngine,helpRequest,contextRequest,knowledgeRequest,glossaryRequest,glossaryLoaded=false,fullHelp=false,fullContexts=false;
  let weakCache={key:null,index:null};
+ function ensureContextEngine(){
+  return contextEngine??=makeContextEngine({words,cards:data.cards.filter(c=>!byId.get(c.wordId)?.studyCatalog)},bundle.glossary,bundle.lexicon,bundle.curated,index);
+ }
  const engine={...index,resolve(sentence,token,start,settings){
-  contextEngine??=makeContextEngine({words,cards:data.cards.filter(c=>!byId.get(c.wordId)?.studyCatalog)},bundle.glossary,bundle.lexicon,bundle.curated,index);
-  const r=contextEngine.resolve(sentence,token,start,settings);
+  const r=ensureContextEngine().resolve(sentence,token,start,settings);
   if(!r.known&&bundle.knowledge){
    const norm=normalizeForm(token||'');
    const elided=norm.match(/^(?:l|d|j|t|m|s|n|c|qu)['’](.+)$/);
@@ -112,6 +114,7 @@ export function createReading({data,assetVersion='',setView,getState,announce,on
   }
   return r;
  }};
+ (globalThis.requestIdleCallback||(fn=>setTimeout(fn,60)))(()=>{ensureContextEngine();});
  const versioned=file=>assetVersion?`${file}${file.includes('?')?'&':'?'}v=${encodeURIComponent(assetVersion)}`:file;
  const wordPages=createWordPages({data,bundle,engine,text,hasRelatedEntry:key=>relatedEntries.has(key),audio:(fr,label='听这句')=>recordingFor(fr)?audioButton(fr,label):''});
  const topics=createTopics({translation,wordPages:()=>wordPages,prepareTopic,assetVersion});
@@ -165,7 +168,7 @@ export function createReading({data,assetVersion='',setView,getState,announce,on
  function mergeWordHelp(shard){
   if(fullHelp)return;
   for(const field of wordHelpFields)if(shard[field])Object.assign(bundle[field],shard[field]);
-  for(const key of shard.relatedEntries||[])relatedEntries.add(key);
+  for(const key of shard.relatedEntries||[]){relatedEntries.add(key);shardRelatedEntries.add(key);}
  }
  function prepareArticle(id){
   if(fullContexts||loadedArticles.has(id))return Promise.resolve(true);
@@ -220,11 +223,28 @@ export function createReading({data,assetVersion='',setView,getState,announce,on
   }
   return knowledgeRequest;
  }
+ function prepareGlossary(){
+  if(glossaryLoaded)return Promise.resolve(true);
+  if(!glossaryRequest){
+   glossaryRequest=fetchJson('glossary.json').then(g=>{
+    for(const [k,v] of Object.entries(g))if(!bundle.glossary[k])bundle.glossary[k]=v;
+    glossaryLoaded=true;
+    return true;
+   }).catch(()=>{
+    glossaryRequest=null;
+    return false;
+   });
+  }
+  return glossaryRequest;
+ }
  prepareKnowledge();
+ prepareGlossary();
  function prepareWord(lemma,word){
   const pending=[];
   if(!bundle.knowledge)pending.push(prepareKnowledge());
-  if(!fullHelp){
+  const key=bare(lemma||'');
+  const pureRef=!word&&key&&bundle.knowledge?.references?.[key]&&!bundle.details?.[key]&&!bundle.topicDetails?.[key]&&!bundle.lexicon[key]&&!shardRelatedEntries.has(key);
+  if(!fullHelp&&!pureRef){
    const ids=[...new Set([lemma,word?.word].filter(Boolean).map(wordHelpShard))];
    for(const id of ids){
     const req=loadShard('word-help',id,mergeWordHelp);
@@ -232,6 +252,15 @@ export function createReading({data,assetVersion='',setView,getState,announce,on
    }
   }
   if(pending.length)return Promise.all(pending).catch(async error=>{if(!await prepareHelp())throw error;});
+ }
+ function prefetchQuizCard(card,word){
+  if(!card)return;
+  if(card.kind!=='word'&&card.example&&!Object.hasOwn(bundle.contexts,card.example)){
+   prepareSentence(card.example).catch(()=>{});
+  }
+  if(word?.word){
+   prepareWord(word.word,word)?.catch(()=>{});
+  }
  }
  async function prepareSentence(fr){
   if(Object.hasOwn(bundle.contexts,fr))return true;
@@ -506,15 +535,14 @@ export function createReading({data,assetVersion='',setView,getState,announce,on
   if(b.hasAttribute('data-reading-back')){selected=null;render();window.scrollTo({top:0,behavior:'instant'});}
   if(b.dataset.lookup){
    const context=b.dataset.sentence||b.closest('[lang="fr"]')?.textContent||b.dataset.lookup;
-   const dialog=b.closest('#word-dialog');
-   if(await prepareSentence(context)&&b.isConnected&&!b.closest('[hidden]')&&(!dialog||dialog.open)){
-    const fromQuiz=!!b.closest('#quiz-card');
-    const quizHeading=fromQuiz&&!!b.closest('.word-title');
-    const isTarget=fromQuiz&&(quizHeading||b.classList.contains('target-lexeme'));
-    const quizCard=isTarget?currentQuizCard():null;
-    const sentence=quizHeading&&quizCard?quizCard.example:context;
-    help.openQuick(sentence,b.dataset.lookup,Number(b.dataset.tokenStart)||0,fromQuiz,quizCard,isTarget);
-   }
+   const fromQuiz=!!b.closest('#quiz-card');
+   const quizHeading=fromQuiz&&!!b.closest('.word-title');
+   const isTarget=fromQuiz&&(quizHeading||b.classList.contains('target-lexeme'));
+   const quizCard=isTarget?currentQuizCard():null;
+   const sentence=quizHeading&&quizCard?quizCard.example:context;
+   const skipSentenceShard=!!b.closest('#relax-content');
+   help.openQuick(sentence,b.dataset.lookup,Number(b.dataset.tokenStart)||0,fromQuiz,quizCard,isTarget,{skipSentenceShard});
+   return;
   }
   if(b.dataset.explainText&&!b.closest('#word-dialog')&&await prepareSentence(b.dataset.explainText)&&b.isConnected)help.sentence(b.dataset.explainText,!!b.closest('#quiz-card'));
   if(b.dataset.paragraphPlay!==undefined){const a=data.articles.find(x=>x.id===selected);player.seekParagraph(a,Number(b.dataset.paragraphPlay));return;}
@@ -535,5 +563,5 @@ export function createReading({data,assetVersion='',setView,getState,announce,on
  function refreshProgress(){if(selected){const a=data.articles.find(x=>x.id===selected);if(a)renderProgress(a);}}
  document.addEventListener('change',e=>{if(e.target.id==='reading-marks'){marks=e.target.checked;refreshMarks();}});
  async function openArticle(id,paragraph,wordId){const a=data.articles.find(a=>a.id===id);if(!a||!Number.isInteger(paragraph)||paragraph<0||paragraph>=a.paragraphs.length||!await prepareArticle(id))return;startedAt=new Date().toISOString();selected=id;sourceParagraph=paragraph;sourceWord=wordId;rendered=null;setView('reading');const target=document.getElementById('reading-paragraph-'+paragraph);target?.scrollIntoView({block:'center'});target?.focus({preventScroll:true});}
- return{render,journal,text,openArticle,refreshMarks,refreshProgress,prepareKnowledge,getKnowledge:()=>bundle.knowledge,openWord:help.openWord,openLemma:help.openLemma,openSenseHistory:help.openSenseHistory,refreshHelp:help.refresh,leave(){player.hide();help.close();}};
+ return{render,journal,text,openArticle,refreshMarks,refreshProgress,prepareKnowledge,prefetchQuizCard,getKnowledge:()=>bundle.knowledge,openWord:help.openWord,openLemma:help.openLemma,openSenseHistory:help.openSenseHistory,refreshHelp:help.refresh,leave(){player.hide();help.close();}};
 }

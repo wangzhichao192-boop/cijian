@@ -55,6 +55,7 @@ const required = [
  'github-sync.js',
  'github-auth-ui.js',
  'data.json',
+ 'glossary.json',
  'audio-index.json',
  'build-meta.json',
  'word-knowledge.json',

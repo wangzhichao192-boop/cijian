@@ -8,6 +8,7 @@ export function installInlineLookup({text}) {
   for(const host of hosts){
    if(!host.isConnected)continue;
    if(host.closest(skip))continue;
+   if(host.childElementCount===1&&host.firstElementChild.hasAttribute('data-context-ready'))continue;
    const walker=document.createTreeWalker(host,NodeFilter.SHOW_TEXT);
    const nodes=[];while(walker.nextNode())nodes.push(walker.currentNode);
    for(const node of nodes){

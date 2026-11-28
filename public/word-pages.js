@@ -38,7 +38,7 @@ export function createWordPages({data,bundle,engine,text,audio,hasRelatedEntry=(
    ['vous',`vous ${conj.present[4]}`],
    ['ils / elles',`ils ${conj.present[5]}`],
   ];
-  return `<section class="wk-card wk-conj-card">
+  return `<section class="wk-card wk-conj-card" data-no-lookup>
    <div class="wk-card-head">
     <span class="section-kicker">动词变位</span>
     <span class="wk-pattern-pill">${esc(conj.pattern)}</span>
@@ -54,7 +54,7 @@ export function createWordPages({data,bundle,engine,text,audio,hasRelatedEntry=(
  }
  function contrastPanel(contrast,currentKey,link){
   if(!contrast?.items?.length)return '';
-  return `<section class="wk-card wk-contrast-card">
+  return `<section class="wk-card wk-contrast-card" data-no-lookup>
    <span class="section-kicker">相关词辨析</span>
    <h3>${esc(contrast.title)}</h3>
    <div class="wk-table-wrap">
@@ -76,7 +76,7 @@ export function createWordPages({data,bundle,engine,text,audio,hasRelatedEntry=(
  }
  function breakdownPanel(breakdown){
   if(!breakdown)return '';
-  return `<section class="wk-card wk-breakdown-card">
+  return `<section class="wk-card wk-breakdown-card" data-no-lookup>
    <span class="section-kicker">构词拆解</span>
    <p class="wk-formula" lang="fr" data-no-lookup>${esc(breakdown.formula)}</p>
    ${breakdown.latin?`<p class="wk-latin">${esc(breakdown.latin)}</p>`:''}
@@ -90,7 +90,7 @@ export function createWordPages({data,bundle,engine,text,audio,hasRelatedEntry=(
  function englishPanel(links){
   if(!links?.length)return '';
   const hasFaux=links.some(l=>l.falseFriend);
-  return `<section class="wk-card wk-english-card ${hasFaux?'has-faux':''}">
+  return `<section class="wk-card wk-english-card ${hasFaux?'has-faux':''}" data-no-lookup>
    <span class="section-kicker">${hasFaux?'英语联系 · 注意假朋友':'英语同源联系'}</span>
    <ul class="wk-en-list">
     ${links.map(l=>`<li class="${l.falseFriend?'is-faux':''}">
@@ -112,7 +112,7 @@ export function createWordPages({data,bundle,engine,text,audio,hasRelatedEntry=(
  }
  function rootFamilyPanel(rootFamily,currentKey,link){
   if(!rootFamily?.members?.length)return '';
-  return `<section class="wk-card wk-root-card">
+  return `<section class="wk-card wk-root-card" data-no-lookup>
    <span class="section-kicker">同源词族</span>
    <h3>${esc(rootFamily.title)}</h3>
    ${rootFamily.latin?`<p class="wk-latin">${esc(rootFamily.latin)}</p>`:''}
