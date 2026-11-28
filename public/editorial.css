@@ -2223,4 +2223,412 @@ main {
   }
 }
 
+/* ==========================================================================
+   Mobile One-Handed Zero-Scroll Ergonomics (<= 760px; desktop untouched)
+   ========================================================================== */
+.mobile-tools-btn {
+  display: none;
+}
+
+@media (max-width: 760px) {
+  main {
+    padding: 10px 12px 86px !important;
+  }
+  /* 1. Review Page: Collapse secondary chrome so entire Quiz Card + 4 Options + Next fit on ONE screen! */
+  #review-view:not(.show-mobile-tools) #review-outlook,
+  #review-view:not(.show-mobile-tools) .filter-row,
+  #review-view #queue-intro {
+    display: none;
+  }
+  #review-view .practice-controls {
+    margin-bottom: 8px;
+    gap: 8px;
+  }
+  #review-view .toolbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 6px;
+    width: 100%;
+  }
+  #review-view .mode-tabs {
+    flex: 1;
+    min-width: 0;
+    padding: 3px;
+    gap: 2px;
+  }
+  #review-view .mode-tabs button {
+    padding: 6px 8px;
+    min-height: 32px;
+    font-size: 12px;
+    white-space: nowrap;
+  }
+  .mobile-tools-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    min-height: 36px;
+    padding: 0 10px;
+    border-radius: 10px;
+    border: 1px solid var(--line-strong);
+    background: var(--paper);
+    color: var(--ink-secondary);
+    font-size: 12px;
+    font-weight: 500;
+    white-space: nowrap;
+  }
+  #review-view.show-mobile-tools .mobile-tools-btn {
+    border-color: var(--green);
+    background: var(--green-light);
+    color: var(--green);
+  }
+  #review-view.show-mobile-tools #review-outlook {
+    margin-bottom: 8px;
+  }
+  #review-view.show-mobile-tools .filter-row {
+    margin-top: 2px;
+  }
+
+  /* Slim 1-line pending reading banner on mobile (36px instead of 84px!) */
+  .review-reading-banner {
+    padding: 7px 10px !important;
+    margin-bottom: 8px !important;
+    border-radius: 11px !important;
+    flex-wrap: nowrap !important;
+    gap: 8px !important;
+  }
+  .review-reading-banner .banner-copy {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    font-size: 12px;
+    white-space: nowrap;
+    overflow: hidden;
+    min-width: 0;
+    flex: 1;
+  }
+  .review-reading-banner .banner-copy [lang="fr"] {
+    overflow: hidden;
+    text-overflow: ellipsis;
+    min-width: 0;
+  }
+  .review-reading-banner .banner-copy em {
+    flex-shrink: 0;
+  }
+  .review-reading-banner .banner-actions {
+    flex-shrink: 0;
+    gap: 4px;
+    flex-wrap: nowrap;
+  }
+  .review-reading-banner .banner-btn {
+    padding: 4px 10px !important;
+    min-height: 28px !important;
+    font-size: 12px !important;
+    white-space: nowrap;
+  }
+  .review-reading-banner [data-release-reading] {
+    font-size: 11px;
+    padding: 4px 4px;
+    min-height: 28px;
+    white-space: nowrap;
+  }
+
+  /* Ultra-crisp compact Quiz Card: fits Word + Example + ALL 4 Options + Next with ZERO vertical scroll! */
+  #quiz-card {
+    padding: 14px 14px 12px !important;
+    border-radius: 16px !important;
+  }
+  #quiz-card .card-meta {
+    margin-bottom: 8px !important;
+    gap: 6px;
+    flex-wrap: nowrap !important;
+    align-items: center;
+  }
+  #quiz-card .badge {
+    font-size: 11px;
+    padding: 2px 8px;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    min-width: 0;
+  }
+  #quiz-card .counter,
+  #quiz-card .history-peek-btn {
+    font-size: 12px;
+    white-space: nowrap;
+    flex-shrink: 0;
+  }
+  #quiz-card .word-line {
+    gap: 8px;
+    margin-bottom: 2px;
+  }
+  #quiz-card .word-title {
+    font-size: 26px !important;
+    line-height: 1.2 !important;
+  }
+  #quiz-card .word-title.long {
+    font-size: 21px !important;
+  }
+  #quiz-card .word-actions {
+    gap: 4px;
+  }
+  #quiz-card .word-actions .icon-btn,
+  #quiz-card .word-actions .star-btn {
+    width: 34px;
+    height: 34px;
+    min-width: 34px;
+    min-height: 34px;
+  }
+  #quiz-card .word-actions .mastery-btn {
+    min-height: 34px;
+    padding: 4px 10px;
+    font-size: 12px;
+  }
+  #quiz-card .word-pos {
+    font-size: 12px !important;
+    margin: 2px 0 8px !important;
+  }
+  #quiz-card .review-milestone {
+    font-size: 12px;
+    padding: 5px 10px;
+    margin: 0 0 8px;
+  }
+  #quiz-card .example-row {
+    gap: 6px;
+    margin-bottom: 4px;
+  }
+  #quiz-card .example {
+    font-size: 16px !important;
+    line-height: 1.5 !important;
+    padding: 9px 11px !important;
+    margin: 0 !important;
+  }
+  #quiz-card .quiz-sentence-help {
+    font-size: 12px !important;
+    padding: 3px 0 !important;
+    margin: 2px 0 6px !important;
+    min-height: 26px;
+  }
+  #quiz-card .question {
+    font-size: 12px !important;
+    margin: 4px 0 8px !important;
+    color: var(--muted);
+  }
+  #quiz-card.is-revealed .question,
+  #quiz-card.is-answered .question,
+  #quiz-card.is-answered .quiz-sentence-help {
+    display: none;
+  }
+  #quiz-card .reveal-wrap {
+    margin: 6px 0 4px;
+  }
+  #quiz-card .reveal-wrap button {
+    width: 100%;
+    min-height: 46px;
+    font-size: 15px;
+  }
+  #quiz-card .kbd-hint {
+    display: none;
+  }
+  #quiz-card .options {
+    gap: 7px !important;
+    margin-top: 6px !important;
+  }
+  #quiz-card .option {
+    min-height: 44px !important;
+    padding: 9px 12px !important;
+    font-size: 14px !important;
+    line-height: 1.35 !important;
+    border-radius: 11px !important;
+  }
+  #quiz-card .option-letter {
+    width: 24px !important;
+    height: 24px !important;
+    font-size: 12px !important;
+  }
+  #quiz-card .pre-answer-actions {
+    margin-top: 10px !important;
+    padding-top: 8px !important;
+    gap: 10px;
+  }
+  #quiz-card .pre-answer-actions button {
+    font-size: 13px;
+    min-height: 32px;
+  }
+
+  /* After answering: hide the 2 irrelevant dimmed options so Feedback + "下一个词" stay right in thumb zone! */
+  #quiz-card.is-answered .option.dim {
+    display: none !important;
+  }
+  #quiz-card.is-answered .feedback {
+    margin-top: 10px !important;
+    padding: 12px 13px !important;
+    border-radius: 12px !important;
+  }
+  #quiz-card.is-answered .feedback-head {
+    font-size: 14px !important;
+    margin-bottom: 4px !important;
+  }
+  #quiz-card.is-answered .feedback p {
+    font-size: 13px !important;
+    line-height: 1.5 !important;
+    margin: 2px 0 !important;
+  }
+  #quiz-card.is-answered .feedback-actions {
+    margin-top: 10px !important;
+    display: flex;
+    gap: 8px;
+    flex-wrap: nowrap;
+  }
+  #quiz-card.is-answered .feedback-actions [data-action="next"] {
+    flex: 1;
+    min-height: 44px;
+    font-size: 14px;
+    justify-content: center;
+    box-shadow: 0 4px 14px rgba(31, 81, 63, 0.22);
+    white-space: nowrap;
+  }
+  #quiz-card.is-answered .feedback-actions .secondary {
+    min-height: 44px;
+    padding: 0 12px;
+    font-size: 13px;
+    white-space: nowrap;
+    flex-shrink: 0;
+  }
+
+  /* Hide desktop keyboard hints on phone; keep only a slim delayed-mode toggle */
+  .practice-bottom {
+    margin-top: 8px !important;
+    justify-content: flex-end !important;
+  }
+  .practice-bottom > span {
+    display: none !important;
+  }
+  #toggle-delayed {
+    font-size: 12px;
+    min-height: 30px;
+  }
+
+  /* 2. Radio Drama (#relax): Sticky compact player bar while scrolling the script! */
+  #relax-view .intro {
+    display: none;
+  }
+  .pause-navigation {
+    margin-bottom: 10px;
+  }
+  .drama-card {
+    padding: 14px 14px !important;
+  }
+  .drama-hero h2 {
+    font-size: 24px;
+  }
+  .drama-premise {
+    font-size: 13px;
+    line-height: 1.65;
+    margin-bottom: 10px;
+  }
+  .drama-cast {
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+    padding-bottom: 4px;
+    scrollbar-width: none;
+  }
+  .drama-cast::-webkit-scrollbar {
+    display: none;
+  }
+  .cast-chip {
+    flex-shrink: 0;
+    padding: 4px 10px;
+    font-size: 11px;
+  }
+  .drama-player-bar {
+    position: sticky;
+    top: 54px;
+    z-index: 15;
+    margin: 12px -4px !important;
+    padding: 10px 12px !important;
+    background: rgba(238, 244, 240, 0.96);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    box-shadow: 0 6px 18px rgba(24, 38, 30, 0.08);
+  }
+  .drama-track-head {
+    margin-bottom: 6px;
+    gap: 6px;
+  }
+  .drama-now-playing {
+    display: none;
+  }
+  .drama-track-pills {
+    width: 100%;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 5px;
+  }
+  .drama-track-pills .pill-opt {
+    min-height: 30px;
+    padding: 4px 6px;
+    font-size: 12px;
+    text-align: center;
+    justify-content: center;
+  }
+  .drama-player-bar audio {
+    height: 36px;
+    margin-bottom: 6px;
+  }
+  .drama-controls-row {
+    gap: 6px;
+  }
+  .drama-rate-group .pill-opt {
+    min-height: 30px;
+    padding: 4px 8px;
+    font-size: 11px;
+  }
+  .drama-zh-btn {
+    min-height: 30px !important;
+    padding: 4px 10px !important;
+    font-size: 11px !important;
+  }
+
+  /* 3. Reading & Library: Compact mobile headers so content starts immediately */
+  #reading-view .intro .eyebrow,
+  #reading-view .intro .subtitle,
+  #library-view .intro .eyebrow,
+  #library-view .intro .subtitle {
+    display: none;
+  }
+  #reading-view .intro,
+  #library-view .intro {
+    margin-bottom: 10px !important;
+  }
+  #reading-view .intro h1,
+  #library-view .intro h1 {
+    font-size: 22px !important;
+  }
+  .reader {
+    padding: 18px 14px !important;
+    border-radius: 16px !important;
+  }
+  .reader-title-block h2 {
+    font-size: 24px !important;
+  }
+  .paragraph-original {
+    font-size: 18px !important;
+    line-height: 1.8 !important;
+  }
+
+  /* 4. Word Lookup Dialog: Smooth Bottom Sheet on Mobile for effortless 1-thumb reach */
+  #word-dialog {
+    margin: auto 0 0 !important;
+    width: 100% !important;
+    max-width: 100% !important;
+    max-height: 78vh !important;
+    border-radius: 20px 20px 0 0 !important;
+    border-bottom: 0 !important;
+    padding-bottom: calc(16px + env(safe-area-inset-bottom, 0px)) !important;
+  }
+}
+
 
