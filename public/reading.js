@@ -243,7 +243,7 @@ export function createReading({data,assetVersion='',setView,getState,announce,on
   const pending=[];
   if(!bundle.knowledge)pending.push(prepareKnowledge());
   const key=bare(lemma||'');
-  const pureRef=!word&&key&&bundle.knowledge?.references?.[key]&&!bundle.details?.[key]&&!bundle.topicDetails?.[key]&&!bundle.lexicon[key]&&!shardRelatedEntries.has(key);
+  const pureRef=(!word||word.studyCatalog)&&key&&bundle.knowledge?.references?.[key]&&!bundle.details?.[key]&&!bundle.topicDetails?.[key]&&!bundle.lexicon[key]&&!shardRelatedEntries.has(key);
   if(!fullHelp&&!pureRef){
    const ids=[...new Set([lemma,word?.word].filter(Boolean).map(wordHelpShard))];
    for(const id of ids){

@@ -2636,6 +2636,30 @@ main {
    Clickable Root-Family & Contrast Tables, Derived Collocations, Conjugation
    ============================================================================ */
 
+.enroll-study-row {
+  margin: 4px 0 14px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.enroll-study-btn {
+  border-color: var(--green-border) !important;
+  background: var(--green-light) !important;
+  color: var(--green) !important;
+  font-weight: 600;
+  padding: 7px 14px !important;
+  border-radius: 999px !important;
+  font-size: 13px !important;
+  min-height: 36px !important;
+}
+
+.enroll-study-btn:hover {
+  background: var(--green) !important;
+  border-color: var(--green) !important;
+  color: #FFFFFF !important;
+}
+
 .ref-only-badge {
   display: inline-flex;
   align-items: center;

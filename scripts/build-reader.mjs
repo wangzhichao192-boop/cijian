@@ -148,8 +148,11 @@ result.wordGuides=study.guides;
 const complete=buildCompleteWordNotes(index,result,study.guides);
 result.wordNotes=complete.notes;
 Object.assign(result.coverage,study.coverage,complete.coverage);
+const wordKnowledge=buildWordKnowledge({data,reader:result,engine});
+const wordKnowledgeJson=JSON.stringify(wordKnowledge.payload);
+fs.writeFileSync('public/word-knowledge.json',wordKnowledgeJson);
 const studyPath='public/study-data.json';
-const studyCatalog=buildStudyCatalog(index,result,data.articles,fs.existsSync(studyPath)?JSON.parse(fs.readFileSync(studyPath)):{});
+const studyCatalog=buildStudyCatalog(index,result,data.articles,fs.existsSync(studyPath)?JSON.parse(fs.readFileSync(studyPath)):{},wordKnowledge.payload.references);
 if(studyCatalog.gaps.length)throw Error('Missing independent study examples: '+studyCatalog.gaps.join(', '));
 fs.writeFileSync(studyPath,JSON.stringify(studyCatalog));
 Object.assign(result.coverage,{enrollableEntries:studyCatalog.cards.length,studyGaps:studyCatalog.gaps.length});
@@ -188,9 +191,6 @@ for(const r of kitchenTopic.readings||[]){
  for(const q of r.questions||[])kitchenExtraTexts.push(q.fr,q.answer,...(q.options||[]));
 }
 fs.writeFileSync('public/article-help/topic-kitchen.json',JSON.stringify(buildTopicHelp(kitchenTopic,{data,bundle:result,extraTexts:kitchenExtraTexts})));
-const wordKnowledge=buildWordKnowledge({data,reader:result,engine});
-const wordKnowledgeJson=JSON.stringify(wordKnowledge.payload);
-fs.writeFileSync('public/word-knowledge.json',wordKnowledgeJson);
 const buildHash=crypto.createHash('sha256')
  .update(result.sourceHash)
  .update(data.sourceHash||'')

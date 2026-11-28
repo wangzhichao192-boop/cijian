@@ -26,7 +26,7 @@ export function createWordHelp({data,bundle,engine,text,getState,onLookup,starBu
  function enrollment({wordId,lemma}){
   const word=wordFor(lemma,wordId);
   if(!word||!pending(word)||!quizWords.has(word.id))return '';
-  return '<button class="secondary" data-enroll-study>加入学习</button>';
+  return '<button class="secondary enroll-study-btn" data-enroll-study>+ 加入学习</button>';
  }
  function feedbackFor(wordId,item) {
   const senses=reviewSenses.get(wordId);
@@ -77,8 +77,8 @@ export function createWordHelp({data,bundle,engine,text,getState,onLookup,starBu
  }
  function contextCard(r,sentence){return `<section class="current-meaning"><span class="section-kicker">${r.precise?'这句话里':r.ambiguous?'候选解释':'词义参考'}</span><strong>${esc(r.meaning)}</strong>${r.reason?`<p>${esc(r.reason)}</p>`:''}${r.elision?`<p class="fine">${esc(r.elision)}</p>`:''}<blockquote lang="fr">${text(sentence,false,{target:r.phrase?.text||r.token})}</blockquote>${r.ambiguous?'<p class="fine">这个词有多个词性，下面可分别查看；这里的释义仅作候选参考。</p>':''}</section>`;}
  function renderQuick(item){const {r,sentence}=item,w=wordFor(r.lemma,r.wordId),k=bundle.wordLexicon?.[w?.id]||bundle.lexicon[bare(r.lemma)];
-  const refOnly=!w&&Boolean(r.referenceOnly||bundle.knowledge?.references?.[bare(r.lemma)]);
-  const footnote=item.countsAsHint?'查询不记作已学会 · 本题记为看过提示后作答（答对仅降 1 档）':item.fromQuiz?'查询配角词不计提示，也不记作已学会':refOnly?'参考词条仅供理解，不自动加入复习计划':'查询不记作已学会';
+  const refOnly=pending(w)&&Boolean(r.referenceOnly||w?.referenceOnly||bundle.knowledge?.references?.[bare(r.lemma)]);
+  const footnote=item.countsAsHint?'查询不记作已学会 · 本题记为看过提示后作答（答对仅降 1 档）':item.fromQuiz?'查询配角词不计提示，也不记作已学会':refOnly?'参考词条默认不加入复习；想学时点「+ 加入学习」即可':'查询不记作已学会';
   host.innerHTML=`${title(w||{word:r.lemma,pos:r.pos},k,refOnly)}${r.token!==r.lemma?`<p class="surface-form">句中形式 <span lang="fr">${esc(r.token)}</span></p>`:''}${contextCard(r,sentence)}${item.quizCard?renderSenseHistory({card:item.quizCard,records:historyFor(item.quizCard)}):''}${enrollment(r)}<div class="help-primary-actions"><button class="primary" data-help-full>了解这个词 <span>→</span></button><button class="secondary" data-help-sentence>${item.fromQuiz?'看整句译文（计为提示）':'看整句'}</button></div>${r.ambiguous&&r.options.length>1?`<div class="candidate-entries">${r.options.map(w=>`<button class="text-btn" data-help-word="${w.id}">${esc(w.word)} · ${esc(w.pos)}</button>`).join('')}</div>`:''}<p class="help-footnote">${footnote}</p>`;
   const parts=r.phrase?tokens(r.phrase.text):[];
   if(parts.length>1){
@@ -96,10 +96,11 @@ export function createWordHelp({data,bundle,engine,text,getState,onLookup,starBu
   }
   const state={...item,word,includePractice:!pending(word)};
   const {w,k,topic,entry,refEntry,lemma,meaning,pos,ipa,cards,html}=wordPages.render(state);
-  const refOnly=!w&&Boolean(refEntry||!k&&!topic&&!entry);
+  const refOnly=pending(w)&&Boolean(refEntry||w?.referenceOnly||!k&&!topic&&!entry);
   item.panel=state.panel;
+  const enrollBtn=enrollment({wordId:w?.id,lemma:k?.lemma||w?.word||lemma,meaning});
   host.innerHTML=`${title(w||{word:topic?.name||k?.lemma||entry?.lemma||refEntry?.lemma||lemma,pos},k||(topic&&{ipa}),refOnly)}
-   ${enrollment({wordId:w?.id,lemma:k?.lemma||w?.word||lemma,meaning})}
+   ${enrollBtn?`<div class="enroll-study-row">${enrollBtn}</div>`:''}
    ${html}
    ${cards.length?`<section class="lexicon-section word-detail-footer"><h3>练习用法</h3><div class="practice-links">${cards.map(c=>`<button class="secondary" data-practice="${esc(c.id)}">${esc(c.answer)} →</button>`).join('')}</div></section>`:''}
    ${!pending(w)?`<button class="learning-trail-link" data-help-trail="${esc(w.id)}"><span>我的学习足迹</span><span>我在哪见过这个词 ↗</span></button>`:''}`;

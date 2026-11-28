@@ -1,6 +1,6 @@
 import {migrateQuestionOrders,roundCounter,resumeReviewRound} from './quiz-round.js?v=20261127-p1';
 import {loadRecordings,playRecording,stopAudio,recordingFor as recordingForText} from './audio.js?v=20261127-p1';
-import {STORAGE_KEY,normalize,dayKey,escapeHtml as esc,shuffle,emptyState,firstToday,dayActivity,activeStudyDays,makeRound,validateBackup,mergeBackup,mergeFavoriteOps,validateFavoriteOps,masteredIds,reviewQueue,reviewSchedule,choiceType,isForgotten,isGlossaryWordId,isQuiz,isReading,isPlan,isEnrollment,isSnooze,isBoost,isKeepFinal,isReviewAction,isReviewArticle,withStudyCatalog,pausedReviewSense,completedSenses,reviewEvents,readingAssignments,isShortReading,scheduledReadingCandidates,dailyReviewPlan,senseKey,studiedWordIds,reviewStageLabel,SCHEDULE_VERSION,REVIEW_INTERVALS,studyEnrollment,readingEnrollments} from './core.js?v=20261127-p1';
+import {STORAGE_KEY,normalize,dayKey,escapeHtml as esc,shuffle,emptyState,firstToday,dayActivity,activeStudyDays,makeRound,validateBackup,mergeBackup,mergeFavoriteOps,validateFavoriteOps,masteredIds,reviewQueue,reviewSchedule,choiceType,isForgotten,isGlossaryWordId,isQuiz,isReading,isPlan,isEnrollment,isSnooze,isBoost,isKeepFinal,isReviewAction,isReviewArticle,withStudyCatalog,pausedReviewSense,completedSenses,reviewEvents,readingAssignments,isShortReading,scheduledReadingCandidates,dailyReviewPlan,senseKey,studiedWordIds,reviewStageLabel,SCHEDULE_VERSION,REVIEW_INTERVALS,studyEnrollment,readingEnrollments,studyKey} from './core.js?v=20261127-p1';
 import {installInlineLookup} from './inline-lookup.js?v=20261127-p1';
 import {initRelax} from './relax.js?v=20261127-p1';
 import {showSyncStatus} from './ui.js?v=20261127-p1';
@@ -360,8 +360,9 @@ function mergeReferenceCatalog(rows,wk){
   if(seen.has(normKey))continue;
   seen.add(normKey);
   const head=libraryQuery(ref.lemma);
+  const studyId=wordMap?.get(studyKey(key))?.id||null;
   extra.push({
-   id:null,
+   id:studyId,
    lemma:ref.lemma,
    pos:ref.pos||'',
    summary:ref.summary||ref.meaning||'',
@@ -412,7 +413,7 @@ function renderLibrary(){
  }else if(matches.length){
   list.innerHTML=matches.slice(0,visibleWords).map(({entry:w,outside})=>{
    const hasStudied=studied.has(w.id);
-   const label=outside?'筛选范围外':w.siteReference?'参考词条':!w.id?'拓展词':!hasStudied?'仅供查阅':quizWords.has(w.id)?'可练习':'';
+   const label=outside?'筛选范围外':!w.id?'拓展词':!hasStudied?(w.siteReference?'参考词条':'仅供查阅'):quizWords.has(w.id)?'可练习':'';
    return `<article class="word-item">
     <button class="word-open" ${w.id?`data-word="${esc(w.id)}"`:`data-lexicon="${esc(w.lemma)}"`} aria-label="查看 ${esc(w.lemma)}">
      <strong class="word-preview-name" lang="fr">${esc(w.lemma)}</strong>

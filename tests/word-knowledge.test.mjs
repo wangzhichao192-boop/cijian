@@ -175,3 +175,25 @@ test('wordPages renders rich breakdown, English cognates, contrast, family table
  assert.match(ino, /noyer/);
  assert.match(ino, /水像波浪一样/);
 });
+
+test('all new reference words are optional enroll-on-demand in study-data without auto-enrolling', async () => {
+ const {withStudyCatalog, studiedWordIds, validateBackup, studyEnrollment, studyKey} = await import('../public/core.js');
+ const study = JSON.parse(fs.readFileSync(new URL('../public/study-data.json', import.meta.url), 'utf8'));
+ const merged = withStudyCatalog(data, study);
+ const baseStudied = studiedWordIds(merged.words, []);
+
+ for (const lemma of ['onde', 'entretenir', 'maintenir', 'mélomane', 'noyer', 'submerger', 'vacarme', 'pâte', 'honnête']) {
+  const id = studyKey(lemma);
+  const w = merged.words.find(x => x.id === id);
+  const c = merged.cards.find(x => x.wordId === id);
+  assert.ok(w && w.referenceOnly && w.studyCatalog, `missing studyCatalog entry for ${lemma}`);
+  assert.ok(c && c.example && c.translation && c.distractors.length === 3, `missing quiz card for ${lemma}`);
+  assert.equal(baseStudied.has(id), false, `${lemma} must NOT auto-enroll before user clicks 加入学习`);
+
+  const ev = studyEnrollment({wordId: id, lemma, meaning: w.meaning}, {id: 'enr:' + lemma, sessionId: 'study:' + lemma, at: '2026-11-28T14:00:00.000Z'});
+  const checked = validateBackup({version: 1, events: [ev], favorites: []}, merged.cards, merged.words, study.history);
+  assert.equal(checked.events.length, 1, `enrollment event failed validation for ${lemma}`);
+  assert.equal(studiedWordIds(merged.words, checked.events).has(id), true, `${lemma} must join studied words after enrollment`);
+ }
+});
+
