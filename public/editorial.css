@@ -1646,36 +1646,48 @@ main {
 .cast-chip small {
   color: var(--muted);
 }
-.drama-player-bar {
-  margin: 20px 0;
-  padding: 16px 18px;
-  background: var(--surface-tint);
-  border: 1px solid var(--green-border);
-  border-radius: 14px;
-}
-.drama-track-head {
+.drama-toolbar {
   display: flex;
   align-items: center;
   justify-content: space-between;
   gap: 10px;
   flex-wrap: wrap;
-  margin-bottom: 10px;
+  margin: 18px 0;
+  padding: 14px 0 0;
+  border-top: 1px solid var(--line);
 }
-.drama-now-playing {
-  font-size: 12px;
-  color: var(--ink-secondary);
-}
-.drama-now-playing strong {
-  color: var(--green);
+.drama-toolbar-pending {
+  padding: 14px 16px;
+  background: var(--surface-tint);
+  border: 1px solid var(--green-border);
+  border-radius: 14px;
 }
 .drama-track-pills {
   display: flex;
   gap: 6px;
   flex-wrap: wrap;
 }
-.drama-player-bar audio {
-  width: 100%;
-  margin-bottom: 10px;
+.player-tracks {
+  display: flex;
+  gap: 8px;
+  margin: 14px 0 0;
+}
+.player-tracks button {
+  flex: 1;
+  border: 1px solid var(--line);
+  background: transparent;
+  border-radius: 10px;
+  min-height: 40px;
+  padding: 6px 8px;
+  font-size: 12px;
+  font-weight: 500;
+  color: var(--muted);
+  white-space: nowrap;
+}
+.player-tracks button[aria-pressed="true"] {
+  border-color: var(--green);
+  background: #edf1e7;
+  color: var(--green);
 }
 .drama-warmups {
   margin: 0 0 18px;
@@ -1769,10 +1781,17 @@ main {
 .drama-sfx {
   padding: 8px 14px;
   border-radius: 10px;
+  border: 1px solid transparent;
   background: var(--surface-subtle);
   color: var(--muted);
   font-size: 12px;
   font-style: italic;
+  transition: background 0.15s, border-color 0.15s, color 0.15s;
+}
+.drama-sfx.is-speaking {
+  background: var(--surface-tint);
+  border-color: var(--green-border);
+  color: var(--green);
 }
 .drama-line {
   display: grid;
@@ -2234,6 +2253,9 @@ main {
   main {
     padding: 10px 12px 86px !important;
   }
+  body.has-reader-player main {
+    padding-bottom: calc(164px + env(safe-area-inset-bottom)) !important;
+  }
   /* 1. Review Page: Collapse secondary chrome so entire Quiz Card + 4 Options + Next fit on ONE screen! */
   #review-view:not(.show-mobile-tools) #review-outlook,
   #review-view:not(.show-mobile-tools) .filter-row,
@@ -2510,7 +2532,7 @@ main {
     min-height: 30px;
   }
 
-  /* 2. Radio Drama (#relax): Sticky compact player bar while scrolling the script! */
+  /* 2. Radio Drama (#relax): Clean non-sticky toolbar; playback uses the shared floating dock & popup! */
   #relax-view .intro {
     display: none;
   }
@@ -2543,53 +2565,30 @@ main {
     padding: 4px 10px;
     font-size: 11px;
   }
-  .drama-player-bar {
-    position: sticky;
-    top: 54px;
-    z-index: 15;
-    margin: 12px -4px !important;
-    padding: 10px 12px !important;
-    background: #EEF4F0;
-    backdrop-filter: none;
-    -webkit-backdrop-filter: none;
-    box-shadow: 0 6px 18px rgba(24, 38, 30, 0.08);
-  }
-  .drama-track-head {
-    margin-bottom: 6px;
-    gap: 6px;
-  }
-  .drama-now-playing {
-    display: none;
+  .drama-toolbar {
+    margin: 12px 0 14px;
+    padding-top: 12px;
+    gap: 8px;
   }
   .drama-track-pills {
-    width: 100%;
+    flex: 1;
     display: grid;
-    grid-template-columns: repeat(3, 1fr);
+    grid-template-columns: repeat(3, minmax(0, 1fr));
     gap: 5px;
+    min-width: 180px;
   }
   .drama-track-pills .pill-opt {
-    min-height: 30px;
+    min-height: 32px;
     padding: 4px 6px;
     font-size: 12px;
     text-align: center;
     justify-content: center;
   }
-  .drama-player-bar audio {
-    height: 36px;
-    margin-bottom: 6px;
-  }
-  .drama-controls-row {
-    gap: 6px;
-  }
-  .drama-rate-group .pill-opt {
-    min-height: 30px;
-    padding: 4px 8px;
-    font-size: 11px;
-  }
   .drama-zh-btn {
-    min-height: 30px !important;
+    min-height: 32px !important;
     padding: 4px 10px !important;
-    font-size: 11px !important;
+    font-size: 12px !important;
+    margin-left: auto;
   }
 
   /* 3. Reading & Library: Compact mobile headers so content starts immediately */
@@ -3169,7 +3168,7 @@ dialog::backdrop,
   -webkit-backdrop-filter: none !important;
 }
 
-[data-theme="moka"] .drama-player-bar {
+[data-theme="moka"] .drama-toolbar-pending {
   background: var(--surface-tint);
 }
 

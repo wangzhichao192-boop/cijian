@@ -6,7 +6,7 @@ import {catContext,catAdventure,catDialogueLines} from './relax-dialogue.js?v=20
 import {literaryCards} from './relax-literature.js?v=20261127-p1';
 import {RELAX_KEY,todayKey,dailyContent,chooseEpisode,catPath,valuesOf,choosePaper,storyState} from './relax-state.js?v=20261127-p1';
 import {createRelaxStore} from './relax-sync.js?v=20261127-p1';
-import {recordingFor,playRecordings,stopAudio} from './audio.js?v=20261127-p1';
+import {createReaderPlayer,recordingFor,playRecordings,stopAudio} from './audio.js?v=20261129-drama1';
 import {translateIcon,audioIcon,showSyncStatus} from './ui.js?v=20261127-p1';
 import {DRAMA_EPISODES} from './relax-drama.js?v=20261127-p1';
 import {SUBTEXT_CARDS,PARIS_TRIVIA,CINEMA_CHANSON} from './relax-flanerie.js?v=20261127-p1';
@@ -18,6 +18,7 @@ const labels={joke:'一点小幽默',dialogue:'迷你对话',gentle:'温柔一�
 
 export function initRelax({qa=false,announce=()=>{}}={}){
  const host=document.querySelector('#relax-content');if(!host)return;
+ const player=createReaderPlayer(announce);
  let pane='drama',cornerTab='paper',flanerieTab='subtext',dramaEnding=null,dramaTrack='part1',dramaShowZh=false,dramaRate=1.0,dramaActiveLineId=null;
  const revealedSubtext=new Set();
  let category='all',paper=null,savedOnly=false,catId=null,storyId=null,store,ready=false,currentDate=todayKey(),rendering=false,paintAgain=false,context=catContext(),meta={status:'正在连接…',ready:false,ops:[]};
@@ -66,7 +67,12 @@ export function initRelax({qa=false,announce=()=>{}}={}){
 
  /* ---------------- Tab 1: Mini Radio Drama ---------------- */
  const ep=DRAMA_EPISODES[0];
+ const DRAMA_RATES=[
+  {value:1,label:'原速 · 1.0×',shortLabel:'原速'},
+  {value:.85,label:'慢速 · 0.85×',shortLabel:'慢速'},
+ ];
  const speakerMeta=id=>ep.cast.find(c=>c.id===id)||{name:'音效',role:'',color:'#7C8A81'};
+ function isDramaVisible(){return !document.querySelector('#relax-view')?.hidden&&pane==='drama';}
  function dramaSrcFor(track){
   if(track==='A'&&ep.audio.endingASrc)return ep.audio.endingASrc;
   if(track==='B'&&ep.audio.endingBSrc)return ep.audio.endingBSrc;
@@ -85,57 +91,88 @@ export function initRelax({qa=false,announce=()=>{}}={}){
   if(dramaTrack==='B')return '结局 B · 歌剧与逃跑小猫';
   return '第一幕 · 楼上的怪声';
  }
+ function dramaTracks(){
+  return [
+   {id:'part1',label:'第一幕',active:dramaTrack==='part1'},
+   ...(ep.audio.endingASrc?[{id:'A',label:'结局 A',active:dramaTrack==='A'}]:[]),
+   ...(ep.audio.endingBSrc?[{id:'B',label:'结局 B',active:dramaTrack==='B'}]:[]),
+  ];
+ }
+ function updateDramaSpeakingLine(t){
+  const root=host.querySelector('#pause-drama');
+  if(!root)return;
+  const lines=activeDramaLines();
+  const hit=lines.find(l=>t>=l.start&&t<l.end);
+  if(!hit||hit.id===dramaActiveLineId)return;
+  dramaActiveLineId=hit.id;
+  const dialogOpen=!!document.querySelector('dialog[open]');
+  root.querySelectorAll('[data-drama-line]').forEach(el=>{
+   const isNow=el.dataset.dramaLine===hit.id;
+   el.classList.toggle('is-speaking',isNow);
+   if(isNow&&!dialogOpen)el.scrollIntoView({block:'nearest',behavior:'smooth'});
+  });
+ }
+ function dramaTrackSpec(){
+  const src=activeDramaTrackSrc();
+  if(!src)return null;
+  return {
+   id:`drama:${ep.id}:${dramaTrack}`,
+   owner:'drama',
+   src,
+   title:dramaTrackLabel(),
+   panelTitle:dramaTrackLabel(),
+   kicker:`微型广播剧 · ${ep.number}`,
+   status:`${ep.title} · 多角色情境配音`,
+   subject:'广播剧',
+   rates:DRAMA_RATES,
+   defaultRate:dramaRate,
+   tracks:dramaTracks(),
+   onSelectTrack:track=>switchDramaTrack(track),
+   onRateChange:nextRate=>{dramaRate=nextRate;},
+   onTimeUpdate:t=>updateDramaSpeakingLine(t),
+   onEnded:()=>{
+    if(dramaTrack==='part1'&&!document.querySelector('dialog[open]')){
+     host.querySelector('.drama-choice-box')?.scrollIntoView({block:'center',behavior:'smooth'});
+    }
+   },
+  };
+ }
+ function syncDramaPlayer(options){
+  if(!isDramaVisible())return;
+  const spec=dramaTrackSpec();
+  if(spec)player.showTrack(spec,options);
+  else player.hide('drama');
+ }
+ function switchDramaTrack(track,{scrollEnding=false}={}){
+  const prevTrack=dramaTrack,prevEnding=dramaEnding;
+  dramaTrack=track;
+  if(track==='A'||track==='B')dramaEnding=track;
+  if(prevTrack!==dramaTrack)dramaActiveLineId=null;
+  if(prevTrack!==dramaTrack||prevEnding!==dramaEnding)renderDrama();
+  else syncDramaPlayer();
+  if(scrollEnding&&!document.querySelector('dialog[open]')){
+   host.querySelector('.drama-ending-script')?.scrollIntoView({block:'nearest',behavior:'smooth'});
+  }
+ }
  function playDramaAt(track,seekSec){
-  const changed=dramaTrack!==track;
+  const changed=dramaTrack!==track||((track==='A'||track==='B')&&dramaEnding!==track);
   if(changed){
    dramaTrack=track;
-   if((track==='A'||track==='B')&&dramaEnding!==track)dramaEnding=track;
+   if(track==='A'||track==='B')dramaEnding=track;
    dramaActiveLineId=null;
-   renderDrama();
+   renderDrama(false);
   }
-  const audio=host.querySelector('#drama-track');
-  if(!audio||!activeDramaTrackSrc())return;
-  stopAudio();
-  const startAt=()=>{
-   audio.currentTime=Math.max(0,Number(seekSec)||0);
-   audio.defaultPlaybackRate=dramaRate;audio.playbackRate=dramaRate;audio.preservesPitch=true;
-   audio.play().catch(()=>{});
-  };
-  if(audio.readyState>=1)startAt();
-  else{audio.addEventListener('loadedmetadata',startAt,{once:true});audio.load();}
+  const spec=dramaTrackSpec();
+  if(!spec)return;
+  player.showTrack(spec,{seek:Math.max(0,Number(seekSec)||0),autoplay:true});
  }
- function bindDramaAudio(container){
-  const audio=container.querySelector('#drama-track');
-  if(!audio)return;
-  audio.defaultPlaybackRate=dramaRate;
-  audio.playbackRate=dramaRate;
-  audio.preservesPitch=true;
-  audio.addEventListener('timeupdate',()=>{
-   const t=audio.currentTime;
-   const lines=activeDramaLines();
-   const hit=lines.find(l=>t>=l.start&&t<l.end);
-   if(hit&&hit.id!==dramaActiveLineId){
-    dramaActiveLineId=hit.id;
-    container.querySelectorAll('[data-drama-line]').forEach(el=>{
-     const isNow=el.dataset.dramaLine===hit.id;
-     el.classList.toggle('is-speaking',isNow);
-     if(isNow)el.scrollIntoView({block:'nearest',behavior:'smooth'});
-    });
-   }
-  });
-  audio.addEventListener('ended',()=>{
-   if(dramaTrack==='part1'){
-    container.querySelector('.drama-choice-box')?.scrollIntoView({block:'center',behavior:'smooth'});
-   }
-  });
- }
- function renderDrama(){
+ function renderDrama(syncPlayer=true){
   const root=host.querySelector('#pause-drama');if(!root)return;
   const ending=ep.endings.find(e=>e.id===dramaEnding);
   const src=activeDramaTrackSrc();
   const renderScriptLines=(lines,partTag)=>lines.map(l=>{
    if(l.speaker==='sfx'){
-    return `<div class="drama-sfx" data-drama-line="${esc(l.id)}" data-drama-seek="${l.start}" data-drama-part="${partTag}"><span>♪ 音效 · ${esc(l.text)}</span></div>`;
+    return `<div class="drama-sfx ${dramaActiveLineId===l.id?'is-speaking':''}" data-drama-line="${esc(l.id)}" data-drama-seek="${l.start}" data-drama-part="${partTag}"><span>♪ 音效 · ${esc(l.text)}</span></div>`;
    }
    const sp=speakerMeta(l.speaker);
    return `<div class="drama-line ${dramaActiveLineId===l.id?'is-speaking':''}" data-drama-line="${esc(l.id)}" data-drama-part="${partTag}">
@@ -165,15 +202,9 @@ export function initRelax({qa=false,announce=()=>{}}={}){
      <p class="drama-premise">${esc(ep.premise)}</p>
      <div class="drama-cast">${ep.cast.map(c=>`<span class="cast-chip" style="--spk:${c.color}"><i></i><strong>${esc(c.name)}</strong><small>${esc(c.role)}</small></span>`).join('')}</div>
     </header>
-    <div class="drama-player-bar">
-     ${src?`<div class="drama-track-head"><span class="drama-now-playing">当前音轨 · <strong>${esc(dramaTrackLabel())}</strong></span><div class="drama-track-pills" role="group" aria-label="切换音轨"><button type="button" class="pill-opt ${dramaTrack==='part1'?'is-active':''}" data-drama-track="part1">第一幕</button>${ep.audio.endingASrc?`<button type="button" class="pill-opt ${dramaTrack==='A'?'is-active':''}" data-drama-track="A">结局 A</button>`:''}${ep.audio.endingBSrc?`<button type="button" class="pill-opt ${dramaTrack==='B'?'is-active':''}" data-drama-track="B">结局 B</button>`:''}</div></div><audio id="drama-track" data-reader-audio controls preload="metadata" src="${esc(src)}"></audio>`:`<div class="drama-audio-pending"><strong>🎙️ 广播剧多角色配音＋音效混音待确认</strong><span>已就绪试听脚本；现在可以先读脚本、点词查义并体验双结局！</span></div>`}
-     <div class="drama-controls-row">
-      <div class="drama-rate-group" role="group" aria-label="播放语速">
-       <button type="button" class="pill-opt ${dramaRate===1?'is-active':''}" data-drama-rate="1">1.0× 舒适原速</button>
-       <button type="button" class="pill-opt ${dramaRate===0.85?'is-active':''}" data-drama-rate="0.85">0.85× 慢速精听</button>
-      </div>
-      <button type="button" class="secondary drama-zh-btn" data-drama-toggle-zh aria-pressed="${dramaShowZh}">${dramaShowZh?'隐藏中文译文':'显示中文译文'}</button>
-     </div>
+    <div class="drama-toolbar ${src?'':'drama-toolbar-pending'}">
+     ${src?`<div class="drama-track-pills" role="group" aria-label="切换音轨"><button type="button" class="pill-opt ${dramaTrack==='part1'?'is-active':''}" data-drama-track="part1">第一幕</button>${ep.audio.endingASrc?`<button type="button" class="pill-opt ${dramaTrack==='A'?'is-active':''}" data-drama-track="A">结局 A</button>`:''}${ep.audio.endingBSrc?`<button type="button" class="pill-opt ${dramaTrack==='B'?'is-active':''}" data-drama-track="B">结局 B</button>`:''}</div>`:`<div class="drama-audio-pending"><strong>🎙️ 广播剧多角色配音＋音效混音待确认</strong><span>已就绪试听脚本；现在可以先读脚本、点词查义并体验双结局！</span></div>`}
+     <button type="button" class="secondary drama-zh-btn" data-drama-toggle-zh aria-pressed="${dramaShowZh}">${dramaShowZh?'隐藏中文译文':'显示中文译文'}</button>
     </div>
     ${warmupsHtml}
     <section class="drama-script" aria-label="第一幕脚本">
@@ -192,7 +223,7 @@ export function initRelax({qa=false,announce=()=>{}}={}){
      ${renderScriptLines(ending.lines,ending.id)}
     </section>`:''}
    </article>`;
-  bindDramaAudio(root);
+  if(syncPlayer)syncDramaPlayer();
  }
 
  /* ---------------- Tab 2: French Culture Flânerie ---------------- */
@@ -279,6 +310,7 @@ export function initRelax({qa=false,announce=()=>{}}={}){
   if(name==='paper'){if(!paper&&ready)draw();else rememberPaper();}
  }
  function select(name){
+  if(name!=='drama')player.hide('drama');
   stopAudio();pane=name;
   for(const p of ['drama','flanerie','corner'])host.querySelector('#pause-'+p).hidden=p!==name;
   host.querySelectorAll('[data-pause]').forEach(b=>{b.classList.toggle('selected',b.dataset.pause===name);b.setAttribute('aria-pressed',String(b.dataset.pause===name));});
@@ -293,9 +325,8 @@ export function initRelax({qa=false,announce=()=>{}}={}){
   else if(b.dataset.flanerieTab){flanerieTab=b.dataset.flanerieTab;renderFlanerie();}
   else if(b.dataset.subtextToggle){const id=b.dataset.subtextToggle;if(revealedSubtext.has(id))revealedSubtext.delete(id);else revealedSubtext.add(id);renderFlanerie();}
   else if(b.dataset.dramaToggleZh!==undefined){dramaShowZh=!dramaShowZh;host.querySelectorAll('#pause-drama .drama-zh').forEach(p=>{p.hidden=!dramaShowZh;});b.setAttribute('aria-pressed',String(dramaShowZh));b.textContent=dramaShowZh?'隐藏中文译文':'显示中文译文';}
-  else if(b.dataset.dramaRate){dramaRate=Number(b.dataset.dramaRate);const audio=host.querySelector('#drama-track');if(audio){audio.defaultPlaybackRate=dramaRate;audio.playbackRate=dramaRate;audio.preservesPitch=true;}host.querySelectorAll('[data-drama-rate]').forEach(x=>x.classList.toggle('is-active',Number(x.dataset.dramaRate)===dramaRate));}
-  else if(b.dataset.dramaTrack){stopAudio();dramaTrack=b.dataset.dramaTrack;if(dramaTrack==='A'||dramaTrack==='B')dramaEnding=dramaTrack;dramaActiveLineId=null;renderDrama();}
-  else if(b.dataset.dramaEnding){stopAudio();dramaEnding=b.dataset.dramaEnding;dramaTrack=b.dataset.dramaEnding;dramaActiveLineId=null;renderDrama();host.querySelector('.drama-ending-script')?.scrollIntoView({block:'nearest',behavior:'smooth'});}
+  else if(b.dataset.dramaTrack){switchDramaTrack(b.dataset.dramaTrack);}
+  else if(b.dataset.dramaEnding){switchDramaTrack(b.dataset.dramaEnding,{scrollEnding:true});}
   else if(b.dataset.dramaSeek!==undefined){playDramaAt(b.dataset.dramaPart||dramaTrack,b.dataset.dramaSeek);}
   else if(b.hasAttribute('data-next-story')){stopAudio();activateCorner('shop',true);say(currentStory().intro.fr);}
   else if(b.hasAttribute('data-next-cat')){stopAudio();activateCorner('cat',true);sayCat();}
@@ -317,9 +348,10 @@ export function initRelax({qa=false,announce=()=>{}}={}){
  host.querySelector('#shop-archive').onchange=e=>{if(!ready)return;storyId=e.target.value;stopAudio();renderShop();markVisit('shop');say(currentStory().intro.fr);};host.querySelector('#cat-archive').onchange=e=>{if(!ready)return;catId=e.target.value;stopAudio();context=catContext();renderCat();markVisit('cat');sayCat();};
  store=createRelaxStore({key:RELAX_KEY+(qa?'.qa':''),enabled:!qa,onChange:s=>{const before=valuesOf(meta.ops),after=valuesOf(s.ops),changed=s.ops.filter(o=>JSON.stringify(before[o.key])!==JSON.stringify(after[o.key])).map(o=>o.key);meta=s;showSyncStatus(host.querySelector('#relax-sync-status'),s.status,/失败|离线|保留|无法/.test(s.status));const first=!ready&&s.ready;ready=s.ready;if(first){if(canSee()&&pane==='corner')activateCorner(cornerTab);repaint();}else{if(changed.some(k=>k.startsWith('paper:saved:')))renderPaper();if(changed.some(k=>k.startsWith('shop:')||k.startsWith('decor:')))renderShop();if(changed.some(k=>k.startsWith('cat:')||k.startsWith('catpath:')||k==='decor:cat'))renderCat();}if(first&&canSee()&&pane==='corner'&&cornerTab==='paper'&&!paper)draw();}});
  repaint();
- function enter(){if(currentDate!==todayKey()){currentDate=todayKey();catId=null;storyId=null;renderCat();renderShop();}if(pane==='corner'){if(cornerTab==='paper'){if(ready&&!paper)draw();else if(ready)rememberPaper();}else activateCorner(cornerTab);}}
+ function enter(){if(currentDate!==todayKey()){currentDate=todayKey();catId=null;storyId=null;renderCat();renderShop();}if(pane==='drama')syncDramaPlayer();else if(pane==='corner'){if(cornerTab==='paper'){if(ready&&!paper)draw();else if(ready)rememberPaper();}else activateCorner(cornerTab);}}
+ function leave(){player.hide('drama');}
  window.addEventListener('hashchange',()=>{if(location.hash==='#relax')enter();});document.addEventListener('visibilitychange',()=>{if(canSee())enter();});
- let wasVisible=false;const viewObserver=new MutationObserver(()=>{const visible=canSee();if(visible&&!wasVisible){enter();}if(!visible&&wasVisible)stopAudio();wasVisible=visible;});viewObserver.observe(document.querySelector('#relax-view'),{attributes:true,attributeFilter:['hidden']});
+ let wasVisible=false;const viewObserver=new MutationObserver(()=>{const visible=!document.querySelector('#relax-view')?.hidden;if(visible&&!wasVisible){enter();}if(!visible&&wasVisible)leave();wasVisible=visible;});viewObserver.observe(document.querySelector('#relax-view'),{attributes:true,attributeFilter:['hidden']});
  setInterval(()=>{if(canSee()&&todayKey()!==currentDate)enter();},30000);
- return {enter};
+ return {enter,leave};
 }

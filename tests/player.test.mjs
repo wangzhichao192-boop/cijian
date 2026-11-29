@@ -28,17 +28,30 @@ class Element extends EventTarget {
   remove() {}
   set innerHTML(value) {
     this.html = value;
+    if (this.tagName === 'rates-host') {
+      this.parentContainer.rates = [...value.matchAll(/data-player-rate="([^"]+)"/g)].map(([, rate]) => new Element('button', {'data-player-rate': rate}));
+      return;
+    }
+    if (this.tagName === 'tracks-host') {
+      this.parentContainer.tracks = [...value.matchAll(/data-player-track="([^"]+)"[^>]*aria-pressed="([^"]+)"/g)].map(([, track, pressed]) => new Element('button', {'data-player-track': track, 'aria-pressed': pressed}));
+      return;
+    }
     this.nodes = new Map([['audio', new FakeAudio()], ['dialog', new Element('dialog')]]);
-    for (const selector of ['#reader-seek', '#reader-sleep', '.player-caption', '.player-elapsed', '.player-duration', '.player-line i', '.player-sleep-status', '.player-status', '.player-title', '#player-panel-title']) {
+    for (const selector of ['#reader-seek', '#reader-sleep', '.player-caption', '.player-elapsed', '.player-duration', '.player-line i', '.player-sleep-status', '.player-status', '.player-title', '#player-panel-title', '.player-kicker', '.player-open']) {
       this.nodes.set(selector, new Element());
     }
+    const ratesHost = new Element('rates-host'); ratesHost.parentContainer = this;
+    const tracksHost = new Element('tracks-host'); tracksHost.parentContainer = this;
+    this.nodes.set('.player-rates', ratesHost);
+    this.nodes.set('.player-tracks', tracksHost);
     this.nodes.set('[data-player-loop]', new Element('button', {'data-player-loop': ''}));
     this.toggles = [new Element('button', {'data-player-toggle': ''}), new Element('button', {'data-player-toggle': ''})];
     this.rates = ['0.9', '0.8'].map(rate => new Element('button', {'data-player-rate': rate}));
+    this.tracks = [];
   }
   querySelector(selector) { return this.nodes.get(selector); }
   querySelectorAll(selector) {
-    return selector === '[data-player-toggle]' ? this.toggles : selector === '[data-player-rate]' ? this.rates : [];
+    return selector === '[data-player-toggle]' ? this.toggles : selector === '[data-player-rate]' ? this.rates : selector === '[data-player-track]' ? this.tracks : [];
   }
 }
 
@@ -221,4 +234,72 @@ test('cancel leaves playback running and hide clears the timer, stops playback a
   await player.play();
   assert.equal(reader.playCalls, playCalls);
   assert.equal(state.announcements.filter(message => message === '定时已结束，播放已暂停。').length, 0);
+});
+
+test('mini radio drama shares the floating dock & popup player with custom rates, track switcher, sync callbacks and owner-scoped hide', async t => {
+  const state = await setup(t);
+  const {player, reader, container} = state;
+  const selectedTracks = [], timeTicks = [], rateChanges = [];
+  let endedCount = 0;
+  const dramaRates = [
+    {value: 1, label: '原速 · 1.0×', shortLabel: '原速'},
+    {value: 0.85, label: '慢速 · 0.85×', shortLabel: '慢速'},
+  ];
+  player.showTrack({
+    id: 'drama:ep01-voisin:part1',
+    owner: 'drama',
+    src: 'audio/drama-ep01-part1.mp3',
+    title: '第一幕 · 楼上的怪声',
+    kicker: '微型广播剧 · EP 01',
+    status: 'Le voisin du cinquième · 多角色情境配音',
+    subject: '广播剧',
+    rates: dramaRates,
+    defaultRate: 1,
+    tracks: [
+      {id: 'part1', label: '第一幕', active: true},
+      {id: 'A', label: '结局 A', active: false},
+      {id: 'B', label: '结局 B', active: false},
+    ],
+    onSelectTrack: id => selectedTracks.push(id),
+    onRateChange: r => rateChanges.push(r),
+    onTimeUpdate: sec => timeTicks.push(sec),
+    onEnded: () => { endedCount += 1; },
+  }, {seek: 10.5, autoplay: true});
+  await flushPlayback();
+  assert.equal(container.hidden, false);
+  assert.equal(reader.src, 'audio/drama-ep01-part1.mp3');
+  assert.equal(reader.playbackRate, 1);
+  assert.equal(reader.paused, false);
+  assert.equal(container.querySelector('.player-kicker').textContent, '微型广播剧 · EP 01');
+  assert.equal(container.querySelector('.player-title').textContent, '第一幕 · 楼上的怪声');
+  assert.match(container.querySelector('.player-caption').textContent, /原速 1\.0×/);
+  assert.equal(container.querySelector('.player-tracks').hidden, false);
+  assert.equal(container.querySelectorAll('[data-player-track]').length, 3);
+  assert.equal(container.querySelectorAll('[data-player-rate]').length, 2);
+  // Explicit seek applied on loadedmetadata and forwarded to onTimeUpdate
+  reader.dispatchEvent(new Event('loadedmetadata'));
+  assert.equal(reader.currentTime, 10.5);
+  assert.ok(timeTicks.includes(10.5));
+  // Rate switch inside popup updates rate & notifies drama
+  state.click(container.querySelectorAll('[data-player-rate]')[1]);
+  assert.equal(reader.playbackRate, 0.85);
+  assert.deepEqual(rateChanges, [0.85]);
+  assert.match(container.querySelector('.player-caption').textContent, /慢速 0\.85×/);
+  // Track button inside popup triggers onSelectTrack
+  state.click(container.querySelectorAll('[data-player-track]')[1]);
+  assert.deepEqual(selectedTracks, ['A']);
+  // Ending event notifies onEnded when not looping
+  reader.finish();
+  assert.equal(endedCount, 1);
+  // Owner-scoped hide('reading') cannot hide an active drama player
+  player.hide('reading');
+  assert.equal(container.hidden, false);
+  // Switching back to a short article restores 0.9/0.8 rates and hides track switcher
+  player.show({id: 'test-article', title: 'Test', paragraphs: ['Le texte.']});
+  assert.equal(container.querySelector('.player-tracks').hidden, true);
+  assert.equal(reader.playbackRate, 0.9);
+  assert.match(container.querySelector('.player-caption').textContent, /正常 0\.9×/);
+  // Stale hide('drama') cannot hide the newly active article player
+  player.hide('drama');
+  assert.equal(container.hidden, false);
 });

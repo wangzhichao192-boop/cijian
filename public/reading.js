@@ -1,10 +1,10 @@
-import {createTopicHub as createTopics} from './topic-hub.js?v=20261127-p1';
-import {createReaderPlayer,paragraphStart,recordingFor} from './audio.js?v=20261127-p1';
+import {createTopicHub as createTopics} from './topic-hub.js?v=20261129-drama1';
+import {createReaderPlayer,paragraphStart,recordingFor} from './audio.js?v=20261129-drama1';
 import {translateIcon} from './ui.js?v=20261127-p1';
 import {escapeHtml as esc,isReading,isPlan,isEnrollment,isForgotten,isReviewAction,isReviewArticle,readingAssignments,senseKey,dayKey,reviewSchedule,studyKey,isShortReading,completedSenses} from './core.js?v=20261127-p1';
 import {bare,normalizeForm,makeContextEngine,makeWordIndex,tokens,sentences,targetStart} from './context.js?v=20261129-comp1';
 import {feedbackCard,reviewSensesByWord} from './sense-feedback.js?v=20261127-p1';
-import {createWordHelp} from './word-help.js?v=20261129-comp1';
+import {createWordHelp} from './word-help.js?v=20261129-drama1';
 import {createWordPages} from './word-pages.js?v=20261127-p1';
 import {emptyWordHelpData,wordHelpFields,wordHelpShard} from './word-help-data.js?v=20261127-p1';
 import {renderExercisePanel,formatExercisesForCopy,saveExerciseDraft,parseOrderExercise} from './reading-exercises.js?v=20261127-p1';
@@ -372,7 +372,7 @@ export function createReading({data,assetVersion='',setView,getState,announce,on
  }
  function render(){
   const host=document.querySelector('#reading-content');document.querySelector('#reading-view').classList.toggle('article-open',!!selected);
-  if(!selected){rendered=null;player.hide();if(section==='topics'){
+  if(!selected){rendered=null;player.hide('reading');if(section==='topics'){
    host.innerHTML=sections()+'<div id="topics-content"><p class="fine">正在打开专题…</p></div>';
    const pane=host.querySelector('#topics-content');
    const activeTopic=new URLSearchParams(location.search).get('topic')==='kitchen'?'kitchen':'body';
@@ -563,5 +563,5 @@ export function createReading({data,assetVersion='',setView,getState,announce,on
  function refreshProgress(){if(selected){const a=data.articles.find(x=>x.id===selected);if(a)renderProgress(a);}}
  document.addEventListener('change',e=>{if(e.target.id==='reading-marks'){marks=e.target.checked;refreshMarks();}});
  async function openArticle(id,paragraph,wordId){const a=data.articles.find(a=>a.id===id);if(!a||!Number.isInteger(paragraph)||paragraph<0||paragraph>=a.paragraphs.length||!await prepareArticle(id))return;startedAt=new Date().toISOString();selected=id;sourceParagraph=paragraph;sourceWord=wordId;rendered=null;setView('reading');const target=document.getElementById('reading-paragraph-'+paragraph);target?.scrollIntoView({block:'center'});target?.focus({preventScroll:true});}
- return{render,journal,text,openArticle,refreshMarks,refreshProgress,prepareKnowledge,prefetchQuizCard,getKnowledge:()=>bundle.knowledge,openWord:help.openWord,openLemma:help.openLemma,openSenseHistory:help.openSenseHistory,refreshHelp:help.refresh,leave(){player.hide();help.close();}};
+ return{render,journal,text,openArticle,refreshMarks,refreshProgress,prepareKnowledge,prefetchQuizCard,getKnowledge:()=>bundle.knowledge,openWord:help.openWord,openLemma:help.openLemma,openSenseHistory:help.openSenseHistory,refreshHelp:help.refresh,leave(){player.hide('reading');help.close();}};
 }

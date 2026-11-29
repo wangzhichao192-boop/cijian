@@ -1,10 +1,10 @@
 import {migrateQuestionOrders,roundCounter,resumeReviewRound} from './quiz-round.js?v=20261127-p1';
-import {loadRecordings,playRecording,stopAudio,recordingFor as recordingForText} from './audio.js?v=20261127-p1';
+import {loadRecordings,playRecording,stopAudio,recordingFor as recordingForText} from './audio.js?v=20261129-drama1';
 import {STORAGE_KEY,normalize,dayKey,escapeHtml as esc,shuffle,emptyState,firstToday,dayActivity,activeStudyDays,makeRound,validateBackup,mergeBackup,mergeFavoriteOps,validateFavoriteOps,masteredIds,reviewQueue,reviewSchedule,choiceType,isForgotten,isGlossaryWordId,isQuiz,isReading,isPlan,isEnrollment,isSnooze,isBoost,isKeepFinal,isReviewAction,isReviewArticle,withStudyCatalog,pausedReviewSense,completedSenses,reviewEvents,readingAssignments,isShortReading,scheduledReadingCandidates,dailyReviewPlan,senseKey,studiedWordIds,reviewStageLabel,SCHEDULE_VERSION,REVIEW_INTERVALS,studyEnrollment,readingEnrollments,studyKey} from './core.js?v=20261127-p1';
 import {installInlineLookup} from './inline-lookup.js?v=20261127-p1';
-import {initRelax} from './relax.js?v=20261127-p1';
+import {initRelax} from './relax.js?v=20261129-drama1';
 import {showSyncStatus} from './ui.js?v=20261127-p1';
-import {createReading} from './reading.js?v=20261129-comp1';
+import {createReading} from './reading.js?v=20261129-drama1';
 import {connectSync} from './sync.js?v=20261127-p1';
 import {libraryQuery, searchLibrary} from './library-search.js?v=20261127-p1';
 import {createReviewOutlook} from './review-outlook.js?v=20261127-p1';
@@ -285,12 +285,12 @@ function renderStats(){
 }
 
 function setView(next){
-  if(!['review','reading','library','relax','journal'].includes(next))next='review';const changed=next!==view;if(changed){reading?.leave();stopAudio();}view=next;
+  if(!['review','reading','library','relax','journal'].includes(next))next='review';const changed=next!==view;if(changed){reading?.leave();relax?.leave?.();stopAudio();}view=next;
   for(const name of ['review','reading','library','relax','journal'])$(`#${name}-view`).hidden=name!==next;
   document.querySelectorAll('[data-view]').forEach(b=>{b.classList.toggle('active',b.dataset.view===next);if(b.dataset.view===next)b.setAttribute('aria-current','page');else b.removeAttribute('aria-current');});
   if(next==='reading')reading?.render();
   if(next==='library'){prepareLibrary();renderLibrary();}
-  if(next==='relax'&&!relax)relax=initRelax({qa:qaMode,announce});
+  if(next==='relax'){if(!relax)relax=initRelax({qa:qaMode,announce});else relax.enter();}
   if(next==='journal')renderJournal();
   if(next==='review'){renderCard();if(changed)renderStats();}
   history.replaceState(null,'','#'+next);if(changed)window.scrollTo({top:0,behavior:'instant'});
