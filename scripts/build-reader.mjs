@@ -20,7 +20,7 @@ import {buildWordKnowledge} from './build-word-knowledge.mjs';
 import {wordHelpShard,wordHelpShardCount} from '../public/word-help-data.js';
 const curatedContexts={...relaxContexts,...readingContexts,...bookContexts};
 import {notes,cats,shop,relaxLines} from '../public/relax.js';
-import {makeContextEngine,tokens,sentences,bare,normalizeForm} from '../public/context.js';
+import {makeContextEngine,tokens,sentences,bare,normalizeForm,resolvePhraseComponents} from '../public/context.js';
 const data=JSON.parse(fs.readFileSync('public/data.json','utf8'));
 const wordLexicon=loadWordUsage(data.words,lexicon);
 const glossary=JSON.parse(fs.readFileSync('public/glossary.json','utf8'));
@@ -170,8 +170,8 @@ for(const [fr,records] of Object.entries(contexts)){
   if(!phrase)continue;
   const key=`${phrase.start}:${phrase.end}`;
   if(components[key])continue;
-  const words=tokens(phrase.text);
-  if(words.length>1)components[key]=words.slice(0,5).map(token=>engine.resolve(fr,token.text,phrase.start+token.start,{components:true}));
+  const pieces=resolvePhraseComponents(engine,fr,phrase);
+  if(pieces.length)components[key]=pieces;
  }
  sentenceShards[wordHelpShard(fr)][fr]={records,zh:translations[fr],notes:specific[fr],...(Object.keys(components).length?{components}:{})};
 }
@@ -194,6 +194,7 @@ fs.writeFileSync('public/article-help/topic-kitchen.json',JSON.stringify(buildTo
 const buildHash=crypto.createHash('sha256')
  .update(result.sourceHash)
  .update(data.sourceHash||'')
+ .update(fs.readFileSync('public/context.js'))
  .update(fs.readFileSync('public/audio-index.json'))
  .update(fs.readFileSync('public/topics/body-parts.json'))
  .update(fs.readFileSync('public/topics/kitchen.json'))

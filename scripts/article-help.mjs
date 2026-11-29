@@ -1,4 +1,4 @@
-import {bare,sentences,tokens} from '../public/context.js';
+import {bare,sentences,tokens,resolvePhraseComponents} from '../public/context.js';
 import {emptyWordHelpData} from '../public/word-help-data.js';
 
 function collectTexts(list,contextTarget,metaTarget=contextTarget){
@@ -23,8 +23,8 @@ function phraseComponents(fr,records,engine){
   if(!phrase)continue;
   const key=`${phrase.start}:${phrase.end}`;
   if(components[key])continue;
-  const words=tokens(phrase.text);
-  if(words.length>1)components[key]=words.slice(0,5).map(token=>engine.resolve(fr,token.text,phrase.start+token.start,{components:true}));
+  const pieces=resolvePhraseComponents(engine,fr,phrase);
+  if(pieces.length)components[key]=pieces;
  }
  return Object.keys(components).length?components:null;
 }

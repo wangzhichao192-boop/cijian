@@ -1,5 +1,5 @@
 import {escapeHtml as esc,studiedWordIds,studyKey,senseKey} from './core.js?v=20261127-p1';
-import {bare,tokens} from './context.js?v=20261127-p1';
+import {bare,tokens,cleanComponentLemma,resolvePhraseComponents} from './context.js?v=20261129-comp1';
 import {bindWordPages} from './word-pages.js?v=20261127-p1';
 import {recordingFor,pauseForHelp,leaveHelp,stopAudio} from './audio.js?v=20261127-p1';
 import {feedbackCard} from './sense-feedback.js?v=20261127-p1';
@@ -80,10 +80,22 @@ export function createWordHelp({data,bundle,engine,text,getState,onLookup,starBu
   const refOnly=pending(w)&&Boolean(r.referenceOnly||w?.referenceOnly||bundle.knowledge?.references?.[bare(r.lemma)]);
   const footnote=item.countsAsHint?'查询不记作已学会 · 本题记为看过提示后作答（答对仅降 1 档）':item.fromQuiz?'查询配角词不计提示，也不记作已学会':refOnly?'参考词条默认不加入复习；想学时点「+ 加入学习」即可':'查询不记作已学会';
   host.innerHTML=`${title(w||{word:r.lemma,pos:r.pos},k,refOnly)}${r.token!==r.lemma?`<p class="surface-form">句中形式 <span lang="fr">${esc(r.token)}</span></p>`:''}${contextCard(r,sentence)}${item.quizCard?renderSenseHistory({card:item.quizCard,records:historyFor(item.quizCard)}):''}${enrollment(r)}<div class="help-primary-actions"><button class="primary" data-help-full>了解这个词 <span>→</span></button><button class="secondary" data-help-sentence>${item.fromQuiz?'看整句译文（计为提示）':'看整句'}</button></div>${r.ambiguous&&r.options.length>1?`<div class="candidate-entries">${r.options.map(w=>`<button class="text-btn" data-help-word="${w.id}">${esc(w.word)} · ${esc(w.pos)}</button>`).join('')}</div>`:''}<p class="help-footnote">${footnote}</p>`;
-  const parts=r.phrase?tokens(r.phrase.text):[];
+  const parts=r.phrase&&!r.phrase.text?.includes('/')&&!r.phrase.lemma?.includes('/')?tokens(r.phrase.text):[];
   if(parts.length>1){
-   const pieces=item.related=bundle.components[sentence]?.[`${r.phrase.start}:${r.phrase.end}`]||parts.slice(0,5).map(t=>engine.resolve(sentence,t.text,r.phrase.start+t.start,{components:true}));
-   host.insertAdjacentHTML('beforeend',`<div class="phrase-components"><span>看组成词</span>${pieces.map(c=>`<button class="text-btn" data-help-lemma="${esc(c.lemma)}" lang="fr">${esc(c.lemma)}</button>`).join('')}</div>`);
+   const rawPieces=bundle.components[sentence]?.[`${r.phrase.start}:${r.phrase.end}`]||resolvePhraseComponents(engine,sentence,r.phrase);
+   const phraseNorm=bare(r.phrase.lemma||'').replace(/…|\.\.\./g,' ').replace(/\s+/g,' ').trim();
+   const seen=new Set(),pieces=[];
+   for(const c of rawPieces){
+    const lemma=cleanComponentLemma(c.lemma||c.token||'');
+    const norm=lemma.replace(/…|\.\.\./g,' ').replace(/\s+/g,' ').trim();
+    if(!norm||norm===phraseNorm||seen.has(norm))continue;
+    seen.add(norm);
+    pieces.push(lemma===c.lemma?c:{...c,lemma});
+   }
+   if(pieces.length){
+    item.related=pieces;
+    host.insertAdjacentHTML('beforeend',`<div class="phrase-components"><span>看组成词</span>${pieces.map(c=>`<button class="text-btn" data-help-lemma="${esc(c.lemma)}" lang="fr">${esc(c.lemma)}</button>`).join('')}</div>`);
+   }
   }
  }
  function renderFull(item){

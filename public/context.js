@@ -1,6 +1,27 @@
 // Shared by the publishing checks and the browser. Offsets always refer to exact source text.
 export const normalizeForm=s=>s.normalize('NFC').toLocaleLowerCase('fr').replaceAll('’',"'");
 export const bare=s=>normalizeForm(s).replace(/^(?:un |une |le |la |les |l')/,'').trim();
+export function cleanComponentLemma(lemma=''){
+ return bare(lemma).replace(/^\/\s*(?:un|une|le|la|les|l')\s+/u,'').split(/\s*\/\s*/)[0].trim();
+}
+export function resolvePhraseComponents(engine,sentence,phrase){
+ if(!phrase?.text||phrase.text.includes('/')||phrase.lemma?.includes('/'))return [];
+ const parts=tokens(phrase.text);
+ if(parts.length<2)return [];
+ const phraseNorm=bare(phrase.lemma||'').replace(/…|\.\.\./g,' ').replace(/\s+/g,' ').trim();
+ const seen=new Set(),out=[];
+ for(const t of parts){
+  const piece=engine.resolve(sentence,t.text,phrase.start+t.start,{components:true});
+  const lemma=cleanComponentLemma(piece.lemma||t.text);
+  if(!lemma)continue;
+  const norm=lemma.replace(/…|\.\.\./g,' ').replace(/\s+/g,' ').trim();
+  if(norm===phraseNorm||seen.has(norm))continue;
+  seen.add(norm);
+  out.push(lemma===piece.lemma?piece:{...piece,lemma});
+  if(out.length>=5)break;
+ }
+ return out;
+}
 export function targetStart(text,target){
  const source=normalizeForm(text),needle=normalizeForm(target);if(!needle)return -1;
  for(let at=source.indexOf(needle);at>=0;at=source.indexOf(needle,at+1)){
@@ -141,13 +162,19 @@ export function makeContextEngine(data,glossary={},lexicon={},curated={},index=m
   if(!lemma){const g=glossary[surface]||glossary[raw];const explicit=g?.meaning?.includes('｜')?g.meaning.split('｜')[0]:null;
    lemma=g?.lemma||(formMap.get(surface)||[])[0]||explicit||surface;const word=g?.wordId?byId.get(g.wordId):find(lemma);
    if(explicit&&explicit.includes('：'))lemma=surface;
-   if(word&&!formMap.has(surface)&&!explicit)lemma=bare(word.word);
+   const multiWord=word&&!word.word.includes('/')&&/[\s…]|\.\.\./.test(bare(word.word));
+   if(word&&!formMap.has(surface)&&!explicit&&!(settings.components&&multiWord))lemma=bare(word.word);
+   if(settings.components&&!lemma.includes('/')&&/[\s…]|\.\.\./.test(bare(lemma))){
+    const stripped=bare(lemma).replace(/^(?:se |s')/,'');
+    lemma=/[\s…]|\.\.\./.test(stripped)?surface:stripped;
+   }
+   if(word&&word.word.includes('/'))preferredWordId=word.id;
    meaning=g?.meaning?.split('｜').slice(1).join('｜')||g?.meaning||word?.meaning;
    pos=word?.pos||g?.pos;
   }
   // Authored quiz definitions identify the target sense, never a user's score.
   let cardWordId=null;
-  for(const c of cardContexts.get(sentence)||[]){const at=targetStart(sentence,c.target);if(at>=0&&start<at+c.target.length&&start+token.length>at){const w=byId.get(c.wordId);cardWordId=w.id;lemma=bare(w.word);pos=w.pos;meaning=c.answer;sense='card:'+c.id;reason='这里采用这条例句明确对应的用法。';break;}}
+  if(!settings.components)for(const c of cardContexts.get(sentence)||[]){const at=targetStart(sentence,c.target);if(at>=0&&start<at+c.target.length&&start+token.length>at){const w=byId.get(c.wordId);cardWordId=w.id;lemma=bare(w.word);pos=w.pos;meaning=c.answer;sense='card:'+c.id;reason='这里采用这条例句明确对应的用法。';break;}}
   if(!phrase&&!cardWordId){
    let exact;
    if(lemma==='mettre')exact=/^\s+(?:une?|la|le|mon|ma|son|sa)\s+(?:veste|manteau|pull|robe|chemise|chaussures?)/.test(after)?'穿上；戴上':/\b(?:se|me|te)\s*$/.test(before)&&/^\s+à\b/.test(after)?'开始做……':'放；放入／放在';
@@ -172,7 +199,7 @@ export function makeContextEngine(data,glossary={},lexicon={},curated={},index=m
   const options=(byLemma.get(bare(lemma))||[]).map(w=>({id:w.id,word:w.word,pos:w.pos,meaning:w.meaning}));
   const ambiguous=!reason&&!sense&&options.length>1;
   const morph=surface!==bare(lemma)&&!phrase?'句中形式 '+original+' → '+lemma:'';
-  const override=curated[sentence]?.[start];if(override){lemma=override.lemma;meaning=override.meaning;pos=override.pos;reason=override.reason;phrase=null;word=override.wordId?byId.get(override.wordId):find(lemma,pos);sense='curated:'+lemma;}
+  const override=curated[sentence]?.[start];if(override&&(!settings.components||!/[\s…]|\.\.\./.test(bare(override.lemma||'')))){lemma=override.lemma;meaning=override.meaning;pos=override.pos;reason=override.reason;phrase=null;word=override.wordId?byId.get(override.wordId):find(lemma,pos);sense='curated:'+lemma;}
   return {token:original,lemma,meaning:meaning||'这个形式还没有可靠释义。',pos:pos||knowledge?.pos||word?.pos||'',wordId:word?.id||null,sense:sense||null,precise:!!sense,reason:reason||morph,phrase,elision:elision?elision[1]+"’ 是省音形式":null,ambiguous,options,known:!!meaning};
  }
  return {resolve,find,byId,byLemma,aliases(lemma){return [...formMap].filter(([,list])=>list.some(x=>bare(x)===bare(lemma))).map(([form])=>form).join(' ');}};

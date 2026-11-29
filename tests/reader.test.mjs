@@ -1,7 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
-import {makeContextEngine,tokens,sentences} from '../public/context.js';
+import {makeContextEngine,resolvePhraseComponents,tokens,sentences} from '../public/context.js';
 const data=JSON.parse(fs.readFileSync(new URL('../public/data.json',import.meta.url)));
 const reader=JSON.parse(fs.readFileSync(new URL('../public/reader-data.json',import.meta.url)));
 const engine=makeContextEngine(data,reader.glossary,reader.lexicon);
@@ -85,5 +85,48 @@ test('new readings distinguish contextual senses without inventing learning',()=
   assert.equal(a.status,event.pending?'待学习':'已完成阅读');
   assert.equal(a.kind,'我的阅读');
   assert.equal(a.questions.length,6);
+ }
+});
+
+test('phrase components resolve individual words instead of repeating quiz targets or phrases',()=>{
+ const checked=makeContextEngine(data,reader.glossary,reader.lexicon,reader.curated);
+ const compsFor=(fr,token)=>{
+  const t=tokens(fr).find(x=>x.text===token);
+  const r=checked.resolve(fr,t.text,t.start);
+  assert.ok(r.phrase,`Expected phrase for ${token} in ${fr}`);
+  return resolvePhraseComponents(checked,fr,r.phrase);
+ };
+ const moyen=compsFor('Quel moyen de transport utilises-tu pour venir à l’université ?','moyen');
+ assert.deepEqual(moyen.map(c=>c.lemma),['moyen','de','transport']);
+ assert.deepEqual(moyen.map(c=>c.wordId),['V1360','V0203','V0875']);
+ assert.deepEqual(compsFor('Le trafic est interrompu suite à une panne.','suite').map(c=>c.lemma),['suite','à']);
+ assert.deepEqual(compsFor('Dans ce récit, le personnage cherche à se guérir d\'une maladie inconnue.','guérir').map(c=>c.lemma),['se','guérir']);
+ assert.deepEqual(compsFor('Le repas n\'est pas encore prêt.','n\'est').map(c=>c.lemma),['être','pas']);
+ assert.deepEqual(compsFor('La situation s’améliore peu à peu.','peu').map(c=>c.lemma),['peu','à']);
+ assert.deepEqual(compsFor('Il reste près de la casserole et mélange de temps en temps.','temps').map(c=>c.lemma),['de','temps','en']);
+ const apresMidi=compsFor('Je reviens cet après-midi.','après-midi');
+ assert.deepEqual(apresMidi.map(c=>c.lemma),['cet','après-midi']);
+ assert.equal(apresMidi[1].wordId,'V0044');
+ for(const dir of ['../public/sentence-help','../public/article-help']){
+  const folder=new URL(dir+'/',import.meta.url);
+  for(const file of fs.readdirSync(folder).filter(f=>f.endsWith('.json'))){
+   const obj=JSON.parse(fs.readFileSync(new URL(file,folder),'utf8'));
+   const entries=dir.includes('sentence-help')
+    ?Object.entries(obj).map(([fr,v])=>[fr,v.components,v.records])
+    :Object.entries(obj.components||{}).map(([fr,c])=>[fr,c,obj.contexts?.[fr]]);
+   for(const [fr,comps,records] of entries){
+    if(!comps)continue;
+    for(const [span,pieces] of Object.entries(comps)){
+     const rec=(records||[]).find(r=>r.phrase&&`${r.phrase.start}:${r.phrase.end}`===span);
+     const phraseNorm=(rec?.phrase?.lemma||'').toLowerCase().replace(/…|\.\.\./g,' ').replace(/\s+/g,' ').trim();
+     const lemmas=pieces.map(p=>p.lemma);
+     assert.equal(new Set(lemmas.map(l=>l.toLowerCase())).size,lemmas.length,`duplicate components in ${fr} (${span}): ${lemmas.join(', ')}`);
+     for(const l of lemmas){
+      assert.notEqual(l.toLowerCase(),phraseNorm,`self-referential component in ${fr} (${span}): ${l}`);
+      assert.ok(!/[\s…/]|\.\.\./.test(l),`non-component lemma in ${fr} (${span}): ${l}`);
+     }
+    }
+   }
+  }
  }
 });

@@ -4,7 +4,7 @@ import {STORAGE_KEY,normalize,dayKey,escapeHtml as esc,shuffle,emptyState,firstT
 import {installInlineLookup} from './inline-lookup.js?v=20261127-p1';
 import {initRelax} from './relax.js?v=20261127-p1';
 import {showSyncStatus} from './ui.js?v=20261127-p1';
-import {createReading} from './reading.js?v=20261127-p1';
+import {createReading} from './reading.js?v=20261129-comp1';
 import {connectSync} from './sync.js?v=20261127-p1';
 import {libraryQuery, searchLibrary} from './library-search.js?v=20261127-p1';
 import {createReviewOutlook} from './review-outlook.js?v=20261127-p1';

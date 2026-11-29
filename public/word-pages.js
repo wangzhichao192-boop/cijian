@@ -1,5 +1,5 @@
 import {escapeHtml as esc} from './core.js?v=20261127-p1';
-import {bare,sentences} from './context.js?v=20261127-p1';
+import {bare,sentences} from './context.js?v=20261129-comp1';
 import {showsWordOrigin} from './word-entry.js?v=20261127-p1';
 import {makeWordUsage,splitWordFamily,redundantText} from './word-card-content.js?v=20261127-p1';
 
