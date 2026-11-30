@@ -1773,6 +1773,11 @@ main {
   padding: 6px 14px;
   font-size: 12px;
 }
+.drama-zh-btn.is-active {
+  background: var(--green-light);
+  border-color: var(--green-border);
+  color: var(--green);
+}
 .drama-script {
   margin-top: 20px;
   display: grid;
@@ -1786,6 +1791,8 @@ main {
   color: var(--muted);
   font-size: 12px;
   font-style: italic;
+  scroll-margin-top: 84px;
+  scroll-margin-bottom: 112px;
   transition: background 0.15s, border-color 0.15s, color 0.15s;
 }
 .drama-sfx.is-speaking {
@@ -1801,6 +1808,8 @@ main {
   padding: 10px 12px;
   border-radius: 12px;
   border: 1px solid transparent;
+  scroll-margin-top: 84px;
+  scroll-margin-bottom: 112px;
   transition: background 0.15s, border-color 0.15s;
 }
 .drama-line:hover {
@@ -1828,10 +1837,22 @@ main {
   color: var(--ink);
 }
 .drama-zh {
-  margin: 4px 0 0;
-  font-size: 13px;
-  line-height: 1.65;
+  margin: 5px 0 0;
+  font-size: 13.5px;
+  line-height: 1.7;
   color: var(--muted);
+  animation: drama-zh-in 0.18s ease-out;
+}
+.drama-line.is-speaking .drama-zh {
+  color: var(--ink-secondary);
+  font-size: 14px;
+}
+@keyframes drama-zh-in {
+  from { opacity: 0; transform: translateY(-2px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .drama-zh { animation: none; }
 }
 .drama-choice-box {
   margin-top: 24px;
@@ -2589,6 +2610,11 @@ main {
     padding: 4px 10px !important;
     font-size: 12px !important;
     margin-left: auto;
+  }
+  .drama-line,
+  .drama-sfx {
+    scroll-margin-top: 70px;
+    scroll-margin-bottom: 164px;
   }
 
   /* 3. Reading & Library: Compact mobile headers so content starts immediately */

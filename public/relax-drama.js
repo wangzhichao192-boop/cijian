@@ -1,6 +1,19 @@
 // Mini French Radio Drama · Episode 01: 《Le voisin du cinquième》 (A2–B1)
 // Supports synced scrolling subtitles, dual endings, click-to-seek, warm-up expressions, and inline word lookup.
 
+export function resolveDramaLineId(lines, t) {
+ if (!Array.isArray(lines) || !lines.length || !Number.isFinite(t)) return null;
+ if (t < lines[0].start) return null;
+ const exact = lines.find(l => t >= l.start && t < l.end);
+ if (exact) return exact.id;
+ let latest = null;
+ for (const l of lines) {
+  if (t >= l.start) latest = l.id;
+  else break;
+ }
+ return latest;
+}
+
 export const DRAMA_EPISODES = [
  {
   id: 'ep01-voisin',

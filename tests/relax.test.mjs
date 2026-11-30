@@ -90,7 +90,7 @@ test('cats advance after a read across Shanghai days without requiring replies, 
  assert.equal(dailyContent('2026-11-09',[current,seen,op('catpath:cat-01',{path:['a']})]).cat.id,'cat-02');
 });
 
-import {DRAMA_EPISODES} from '../public/relax-drama.js';
+import {DRAMA_EPISODES,resolveDramaLineId} from '../public/relax-drama.js';
 import {SUBTEXT_CARDS,PARIS_TRIVIA,CINEMA_CHANSON} from '../public/relax-flanerie.js';
 test('mini radio drama episode has valid cast, dual endings, audio files, warmups and ordered timings',()=>{
  assert.ok(DRAMA_EPISODES.length>=1);
@@ -111,6 +111,13 @@ test('mini radio drama episode has valid cast, dual endings, audio files, warmup
    if(l.speaker!=='sfx')assert.ok(l.fr&&l.zh,`Missing bilingual text in ${l.id}`);
   }
  }
+ // Follow-along subtitle line resolution: null before start, exact inside line, steady across brief inter-line pauses
+ assert.equal(resolveDramaLineId(ep.part1, 0), null);
+ assert.equal(resolveDramaLineId(ep.part1, 0.5), 'p1-0');
+ assert.equal(resolveDramaLineId(ep.part1, 4.1), 'p1-1');
+ assert.equal(resolveDramaLineId(ep.part1, 6.9), 'p1-1');
+ assert.equal(resolveDramaLineId(ep.part1, 7.3), 'p1-2');
+ assert.equal(resolveDramaLineId(ep.part1, 67.5), 'p1-10');
 });
 test('flanerie culture cards have unique IDs and bilingual French/Chinese content',()=>{
  const all=[...SUBTEXT_CARDS,...PARIS_TRIVIA,...CINEMA_CHANSON];

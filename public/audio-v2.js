@@ -121,8 +121,8 @@ export function createReaderPlayer(announce){
  panel.addEventListener('click',e=>{if(e.target===panel){const r=panel.getBoundingClientRect();if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)closePanel();}});
  seek.addEventListener('input',()=>{if(Number.isFinite(reader.duration)){reader.currentTime=reader.duration*Number(seek.value)/1000;update();current?.onTimeUpdate?.(reader.currentTime,reader.duration);}});
  reader.addEventListener('loadedmetadata',()=>{const position=pendingSeek,explicit=pendingSeekExplicit;pendingSeek=null;pendingSeekExplicit=false;if(Number.isFinite(position)){const limit=explicit?reader.duration-.1:reader.duration-1;if(position<=Math.max(0,limit))reader.currentTime=Math.max(0,position);}update();current?.onTimeUpdate?.(reader.currentTime||0,reader.duration);});
- reader.addEventListener('timeupdate',()=>{if(sleep.check())return;update();current?.onTimeUpdate?.(reader.currentTime||0,reader.duration);if(Date.now()-lastSave>2000){save();lastSave=Date.now();}});
- reader.addEventListener('seeked',()=>{update();current?.onTimeUpdate?.(reader.currentTime||0,reader.duration);});
+ reader.addEventListener('timeupdate',()=>{if(sleep.check())return;update();if(pendingSeek===null)current?.onTimeUpdate?.(reader.currentTime||0,reader.duration);if(Date.now()-lastSave>2000){save();lastSave=Date.now();}});
+ reader.addEventListener('seeked',()=>{update();if(pendingSeek===null)current?.onTimeUpdate?.(reader.currentTime||0,reader.duration);});
  reader.addEventListener('playing',()=>{if(sleep.check()||sleepExpired)reader.pause();});
  reader.addEventListener('ended',()=>{
   if(sleep.check())return;
@@ -173,6 +173,7 @@ export function createReaderPlayer(announce){
   reader.src=next.src;reader.defaultPlaybackRate=rate;reader.playbackRate=rate;reader.preservesPitch=true;
   applyHeader(current);
   update();
+  if(hasExplicitSeek)current.onTimeUpdate?.(pendingSeek,reader.duration);
   if(autoplay)play();
  }
  player={play,openPanel,closePanel,showTrack,seekParagraph(article,index){

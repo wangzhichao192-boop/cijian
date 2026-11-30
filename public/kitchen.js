@@ -1,7 +1,7 @@
 import {bindWordPages} from './word-pages.js?v=20261127-p1';
-import {topicWordDetail} from './topics.js?v=20261129-drama1';
+import {topicWordDetail} from './topics.js?v=20261129-drama2';
 import {escapeHtml as esc} from './core.js?v=20261127-p1';
-import {playRecording,recordingFor,stopAudio} from './audio.js?v=20261129-drama1';
+import {playRecording,recordingFor,stopAudio} from './audio.js?v=20261129-drama2';
 const groups={methods:'烹饪方法',prep:'备菜动作',tools:'常用厨具',equipment:'厨房设备'};
 const phases={text:'读文章',notes:'词语整理',mixed:'理解',recall:'表达'};
 const speaker='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9h4l5-4v14l-5-4H4zM16 8q4 4 0 8m3-11q7 7 0 14" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>';
