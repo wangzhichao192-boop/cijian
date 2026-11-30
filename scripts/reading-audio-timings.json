@@ -333,5 +333,29 @@
     "method": "ElevenLabs exact character timestamps; local denoise preserves timeline",
     "voiceId": "yG4Uc56cLYQyZFnWaYv2",
     "voiceName": "Kael"
+  },
+  "r12": {
+    "src": "audio/8ee365ba3923f4ca4e46.mp3",
+    "voice": "Kael",
+    "model": "eleven_v3",
+    "paragraphs": [
+      "Samedi matin, Alice retrouve son cousin Victor devant la gare. Il vient voir le centre historique et les environs du fleuve. La ville vient de mettre en service une navette électrique. Alice sort un plan en papier, mais Victor sourit : « Garde ton papier ! Avec l’application numérique, ce moyen de transport est bien plus simple. »",
+      "À l’arrêt, Victor ouvre son téléphone pour consulter les horaires et essayer le paiement. Aussitôt, l’écran se bloque. Alice lit en riant : « Mémoire pleine ! Tu as encore trois cents photos de ton chat ? » Victor devient tout rouge : « Bon… je dois changer de téléphone. » Alice paie les deux billets et lui passe le plan.",
+      "Victor veut quand même faire le guide : « Ne t’inquiète pas, je sais lire un plan ! » Une navette bleue arrive. « C’est celle-là ! » Ils se hâtent de monter. Comme il y a du bruit, Alice hausse la voix : « On va bien au musée ? » Victor montre une ligne bleue : « Bien sûr ! Dans trois arrêts. »",
+      "Dix minutes plus tard, Alice regarde par la fenêtre : « Dis donc, on n’est pas déjà passés devant cette boulangerie ? » Victor tourne le plan, puis lit enfin la légende en bas. Silence. Il rit doucement : « Euh… la ligne bleue est une boucle. Elle fait le tour du vieux quartier et revient devant la gare ! »",
+      "Le chauffeur sourit dans son rétroviseur : « Ne vous inquiétez pas, vous n’êtes pas les premiers ! » Devant la gare, Alice descend et dit à son cousin : « Au moins, tu as vu les environs sans marcher, toi qui détestes ça ! » Victor plie le plan : « Tu as gagné. La prochaine fois, je lis la légende avant de monter… et j’efface la moitié des photos de mon chat. Pas toutes, quand même ! »"
+    ],
+    "paragraphStarts": [
+      0.0,
+      21.154,
+      41.68,
+      59.559,
+      80.044
+    ],
+    "duration": 103.36,
+    "normalPlaybackRate": 0.9,
+    "slowPlaybackRate": 0.8,
+    "preservesPitch": true,
+    "method": "ElevenLabs eleven_v3 continuous alignment + direct auditory verification"
   }
 }

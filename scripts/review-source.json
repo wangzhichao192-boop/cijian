@@ -4069,6 +4069,110 @@
       "meaning": "手",
       "action": "assign",
       "hold": true
+    },
+    {
+      "id": "9c1ecd6d-0a20-4049-ac55-c7a5e8c0fbf8",
+      "sessionId": "R013-20261129-plan",
+      "wordId": "V1604",
+      "senseId": "V1604-01",
+      "articleId": "r12",
+      "at": "2026-11-29T10:12:00.000Z",
+      "type": "reading-plan",
+      "context": "La ville vient de mettre en service une navette électrique.",
+      "meaning": "启用",
+      "action": "assign",
+      "hold": true
+    },
+    {
+      "id": "2b761268-04e2-4c33-ba4c-7df1f18e1672",
+      "sessionId": "R013-20261129-plan",
+      "wordId": "V1546",
+      "senseId": "V1546-01",
+      "articleId": "r12",
+      "at": "2026-11-29T10:12:00.000Z",
+      "type": "reading-plan",
+      "context": "Avec l’application numérique, ce moyen de transport est bien plus simple. »",
+      "meaning": "出行方式",
+      "action": "assign",
+      "hold": true
+    },
+    {
+      "id": "c25a3c47-887d-486f-b6f4-b5b9cb4d4cf9",
+      "sessionId": "R013-20261129-plan",
+      "wordId": "V1540",
+      "senseId": "V1540-01",
+      "articleId": "r12",
+      "at": "2026-11-29T10:12:00.000Z",
+      "type": "reading-plan",
+      "context": "À l’arrêt, Victor ouvre son téléphone pour consulter les horaires et essayer le paiement.",
+      "meaning": "查阅",
+      "action": "assign",
+      "hold": true
+    },
+    {
+      "id": "482402e7-13b8-4db3-9283-9df99c226bc2",
+      "sessionId": "R013-20261129-plan",
+      "wordId": "V1598",
+      "senseId": "V1598-01",
+      "articleId": "r12",
+      "at": "2026-11-29T10:12:00.000Z",
+      "type": "reading-plan",
+      "context": "Alice lit en riant : « Mémoire pleine ! Tu as encore trois cents photos de ton chat ? »",
+      "meaning": "内存",
+      "action": "assign",
+      "hold": true
+    },
+    {
+      "id": "44f8317f-0cac-455d-9beb-10a64fff0706",
+      "sessionId": "R013-20261129-plan",
+      "wordId": "V1492",
+      "senseId": "V1492-01",
+      "articleId": "r12",
+      "at": "2026-11-29T10:12:00.000Z",
+      "type": "reading-plan",
+      "context": "Alice paie les deux billets et lui passe le plan.",
+      "meaning": "平面图",
+      "action": "assign",
+      "hold": true
+    },
+    {
+      "id": "07bd4fcf-3d91-49f5-9f1b-ff4065120970",
+      "sessionId": "R013-20261129-plan",
+      "wordId": "V1399",
+      "senseId": "V1399-01",
+      "articleId": "r12",
+      "at": "2026-11-29T10:12:00.000Z",
+      "type": "reading-plan",
+      "context": "Victor tourne le plan, puis lit enfin la légende en bas.",
+      "meaning": "图例",
+      "action": "assign",
+      "hold": true
+    },
+    {
+      "id": "a5599425-42a8-4351-a411-9e081de308be",
+      "sessionId": "R013-20261129-plan",
+      "wordId": "V1393",
+      "senseId": "V1393-01",
+      "articleId": "r12",
+      "at": "2026-11-29T10:12:00.000Z",
+      "type": "reading-plan",
+      "context": "Ils se hâtent de monter.",
+      "meaning": "赶紧",
+      "action": "assign",
+      "hold": true
+    },
+    {
+      "id": "f3c00f60-b84c-4c52-88a8-1b8fc64de319",
+      "sessionId": "R013-20261129-plan",
+      "wordId": "V1377",
+      "senseId": "V1377-01",
+      "articleId": "r12",
+      "at": "2026-11-29T10:12:00.000Z",
+      "type": "reading-plan",
+      "context": "Comme il y a du bruit, Alice hausse la voix : « On va bien au musée ? »",
+      "meaning": "提高",
+      "action": "assign",
+      "hold": true
     }
   ],
   "readingUnits": {
@@ -4656,6 +4760,140 @@
         "senseId": "V1356-meaning-01",
         "meaning": "轮胎",
         "context": "Ensuite, elle prend une pompe et apprend à gonfler les pneus."
+      }
+    ],
+    "r12": [
+      {
+        "wordId": "V1604",
+        "senseId": "V1604-01",
+        "meaning": "启用",
+        "context": "La ville vient de mettre en service une navette électrique."
+      },
+      {
+        "wordId": "V1546",
+        "senseId": "V1546-01",
+        "meaning": "出行方式",
+        "context": "Avec l’application numérique, ce moyen de transport est bien plus simple. »"
+      },
+      {
+        "wordId": "V1540",
+        "senseId": "V1540-01",
+        "meaning": "查阅",
+        "context": "À l’arrêt, Victor ouvre son téléphone pour consulter les horaires et essayer le paiement."
+      },
+      {
+        "wordId": "V1598",
+        "senseId": "V1598-01",
+        "meaning": "内存",
+        "context": "Alice lit en riant : « Mémoire pleine ! Tu as encore trois cents photos de ton chat ? »"
+      },
+      {
+        "wordId": "V1492",
+        "senseId": "V1492-01",
+        "meaning": "平面图",
+        "context": "Alice paie les deux billets et lui passe le plan."
+      },
+      {
+        "wordId": "V1399",
+        "senseId": "V1399-01",
+        "meaning": "图例",
+        "context": "Victor tourne le plan, puis lit enfin la légende en bas."
+      },
+      {
+        "wordId": "V1393",
+        "senseId": "V1393-01",
+        "meaning": "赶紧",
+        "context": "Ils se hâtent de monter."
+      },
+      {
+        "wordId": "V1377",
+        "senseId": "V1377-01",
+        "meaning": "提高",
+        "context": "Comme il y a du bruit, Alice hausse la voix : « On va bien au musée ? »"
+      },
+      {
+        "wordId": "V1409",
+        "senseId": "V1409-01",
+        "meaning": "堂表兄弟",
+        "context": "Samedi matin, Alice retrouve son cousin Victor devant la gare."
+      },
+      {
+        "wordId": "V1504",
+        "senseId": "V1504-01",
+        "meaning": "历史的",
+        "context": "Il vient voir le centre historique et les environs du fleuve."
+      },
+      {
+        "wordId": "V1450",
+        "senseId": "V1450-01",
+        "meaning": "周边",
+        "context": "Il vient voir le centre historique et les environs du fleuve."
+      },
+      {
+        "wordId": "V1486",
+        "senseId": "V1486-01",
+        "meaning": "入海河流",
+        "context": "Il vient voir le centre historique et les environs du fleuve."
+      },
+      {
+        "wordId": "V1564",
+        "senseId": "V1564-01",
+        "meaning": "数字的",
+        "context": "Avec l’application numérique, ce moyen de transport est bien plus simple. »"
+      },
+      {
+        "wordId": "V1403",
+        "senseId": "V1403-01",
+        "meaning": "车站、站点",
+        "context": "À l’arrêt, Victor ouvre son téléphone pour consulter les horaires et essayer le paiement."
+      },
+      {
+        "wordId": "V1558",
+        "senseId": "V1558-01",
+        "meaning": "付款",
+        "context": "À l’arrêt, Victor ouvre son téléphone pour consulter les horaires et essayer le paiement."
+      },
+      {
+        "wordId": "V1018",
+        "senseId": "V1018-meaning-01",
+        "meaning": "立即、立刻",
+        "context": "Aussitôt, l’écran se bloque."
+      },
+      {
+        "wordId": "V1382",
+        "senseId": "V1382-01",
+        "meaning": "变得",
+        "context": "Victor devient tout rouge : « Bon… je dois changer de téléphone. »"
+      },
+      {
+        "wordId": "V1592",
+        "senseId": "V1592-01",
+        "meaning": "换一部",
+        "context": "Victor devient tout rouge : « Bon… je dois changer de téléphone. »"
+      },
+      {
+        "wordId": "V1427",
+        "senseId": "V1427-01",
+        "meaning": "付钱",
+        "context": "Alice paie les deux billets et lui passe le plan."
+      },
+      {
+        "wordId": "V1438",
+        "senseId": "V1438-02",
+        "meaning": "一圈",
+        "context": "Elle fait le tour du vieux quartier et revient devant la gare ! »"
+      },
+      {
+        "wordId": "V1365",
+        "senseId": "V1365-01",
+        "meaning": "回来",
+        "context": "Elle fait le tour du vieux quartier et revient devant la gare ! »"
+      },
+      {
+        "wordId": "V1498",
+        "senseId": "V1498-01",
+        "meaning": "讨厌",
+        "context": "Devant la gare, Alice descend et dit à son cousin : « Au moins, tu as vu les environs sans marcher, toi qui détestes ça ! »"
       }
     ]
   }

@@ -59666,5 +59666,239 @@
         "note": "le formatage d’une clé USB 指对 U 盘进行格式化操作。"
       }
     ]
+  },
+  "navette": {
+    "origin": "Navette 原本来自古法语 nef（船，拉丁语 navis）加指小后缀 -ette，字面是“小船”。织布机里两头尖尖、左右来回穿梭的梭子外形像小船，于是叫 navette；现代法语再引申成两点之间往返运行的接驳车、班车，以及航天飞机（navette spatiale）。",
+    "memory": "抓住“像小船一样来回穿梭”的画面：做公交时 une navette 是往返接驳小巴，固定搭配 faire la navette entre A et B 表示在两地之间频繁往返。英语里同源的 navy、navigate（航行）都共享“船”的词根 nav-。",
+    "references": [
+      {
+        "label": "CNRTL · navette",
+        "url": "https://www.cnrtl.fr/etymologie/navette"
+      }
+    ],
+    "family": [
+      {
+        "word": "faire la navette",
+        "zh": "往返通勤、来回奔波",
+        "relation": "常用搭配",
+        "note": "Il fait la navette entre Lyon et Paris. 指在两座城市间来回往返。"
+      },
+      {
+        "word": "naviguer",
+        "zh": "航行、浏览网页",
+        "relation": "同词根关联",
+        "note": "共享拉丁词根 navis（船），英语 navigate 与它同源。"
+      },
+      {
+        "word": "un navire",
+        "zh": "大船、轮船",
+        "relation": "同词根名词",
+        "note": "偏正式的“船只”，和 navette 里的“小船”形象呼应。"
+      }
+    ]
+  },
+  "boucle": {
+    "origin": "Boucle 来自拉丁语 buccula（面颊或盾牌中央的凸起、金属扣环），进入法语后指扣环、圆环，再自然引申为耳环（boucle d’oreille）、卷发的一缕卷儿，以及路线兜一圈回到起点的“环线”。英语 buckle（皮带扣）就是从古法语借过去的同源词。",
+    "memory": "记住一个“绕成闭合圆环”的动作：公交路线 faire une boucle 是绕一圈回到原点；皮带扣是 une boucle de ceinture；戴在耳朵上的小环是 une boucle d’oreille；音乐或视频单曲循环叫 en boucle。",
+    "references": [
+      {
+        "label": "CNRTL · boucle",
+        "url": "https://www.cnrtl.fr/etymologie/boucle"
+      }
+    ],
+    "family": [
+      {
+        "word": "boucler",
+        "zh": "扣上、绕完、搞定",
+        "relation": "同族动词",
+        "note": "Bouclez votre ceinture. 飞机或车上提示“请系好安全带”。"
+      },
+      {
+        "word": "une boucle d’oreille",
+        "zh": "耳环",
+        "relation": "常见复合词",
+        "note": "耳朵上的小环，复数常说 des boucles d’oreilles。"
+      },
+      {
+        "word": "en boucle",
+        "zh": "循环不停地",
+        "relation": "常用短语",
+        "note": "Elle écoute cette chanson en boucle. 指把一首歌单曲循环。"
+      }
+    ]
+  },
+  "chauffeur": {
+    "origin": "Chauffeur 由动词 chauffer（加热、烧热，来自拉丁语 calere 热＋facere 做）加表示人的后缀 -eur 构成。最早指给蒸汽机车或轮船锅炉添煤烧火的司炉工，后来随着汽车普及，转指开车的司机；英语也直接借用了 chauffeur（专职司机）。",
+    "memory": "顺着 chaud（热的）→ chauffer（加热）→ un chauffeur（早期烧锅炉开动机器的人 → 现在的司机）一条线就串起来了。日常搭公交或出租车都常用 le chauffeur，开私家车强调“驾驶人”时常说 le conducteur。",
+    "references": [
+      {
+        "label": "CNRTL · chauffeur",
+        "url": "https://www.cnrtl.fr/etymologie/chauffeur"
+      }
+    ],
+    "family": [
+      {
+        "word": "chauffer",
+        "zh": "加热、供暖",
+        "relation": "基础动词",
+        "note": "Je chauffe la soupe. 指把汤热一热，是 chauffeur 的直接来源。"
+      },
+      {
+        "word": "le chauffage",
+        "zh": "暖气、供暖设备",
+        "relation": "同族名词",
+        "note": "Allumer le chauffage 是把房间暖气打开。"
+      },
+      {
+        "word": "chaud",
+        "zh": "热的、暖和的",
+        "relation": "同词根形容词",
+        "note": "核心词义“热”，把 chaud、chauffer、chauffeur 一起记。"
+      }
+    ]
+  },
+  "rétroviseur": {
+    "origin": "Rétroviseur 是现代构词，由前缀 rétro-（向后，拉丁语 retro，和英语 retro 同源）加上 viseur（观察器，来自 viser 瞄准、看，同源词根与 voir 看相连）拼成，字面意思就是“向后看的镜子”。",
+    "memory": "拆成 rétro-（往后）＋ viseur（看的装置）一眼就懂：开车时看车后的镜子就是 un rétroviseur。英语里 rearview mirror 讲的是同样逻辑，而法语和英语共享 retro-（复古、回溯）和 vision / visible（视觉、可见）。",
+    "references": [
+      {
+        "label": "CNRTL · rétroviseur",
+        "url": "https://www.cnrtl.fr/etymologie/r%C3%A9troviseur"
+      }
+    ],
+    "family": [
+      {
+        "word": "voir",
+        "zh": "看见",
+        "relation": "同词根关联",
+        "note": "与 viseur 共享“看”的拉丁词根 videre。"
+      },
+      {
+        "word": "viser",
+        "zh": "瞄准、以……为目标",
+        "relation": "派生基础动词",
+        "note": "加上工具后缀 -eur 变成 viseur（取景器、观察镜）。"
+      },
+      {
+        "word": "une vision",
+        "zh": "视力、视野、看法",
+        "relation": "同词根名词",
+        "note": "和英语 vision 同形同源，帮记 vis- 表示“看”。"
+      }
+    ]
+  },
+  "effacer": {
+    "origin": "Effacer 由前缀 é- / ef-（表示向外、去掉，来自拉丁语 ex-）加上名词 face（表面、脸、写字的一面）构成，字面意思是“把表面上的东西抹掉”。英语里的 efface（抹去、消除）就是直接借自法语。",
+    "memory": "把画面想象成“把 face（表面）上的字迹抹干净”：黑板上的字、铅笔错字、电脑或手机里的照片与文件，删掉抹去都用 effacer。注意在字母 a、o 前要写 ç（nous effaçons）以保持 /s/ 的读音。",
+    "references": [
+      {
+        "label": "CNRTL · effacer",
+        "url": "https://www.cnrtl.fr/etymologie/effacer"
+      }
+    ],
+    "family": [
+      {
+        "word": "une face",
+        "zh": "面、表面、正面",
+        "relation": "构成基础词",
+        "note": "en face de 表示“在……对面”，记住 face 就能推出 effacer 是“抹去表面”。"
+      },
+      {
+        "word": "s’effacer",
+        "zh": "渐渐消退、退让",
+        "relation": "代词式动词",
+        "note": "Les traces s’effacent sous la pluie. 指痕迹在雨中慢慢消失。"
+      },
+      {
+        "word": "effaçable",
+        "zh": "可擦除的",
+        "relation": "派生形容词",
+        "note": "un stylo effaçable 指可擦笔。"
+      }
+    ]
+  },
+  "moitié": {
+    "origin": "Moitié 来自通俗拉丁语 medietas（正中、一半，源自 medius 中间的）。拉丁语里“中间”这一词根在现代法语里还留在了 moyen（平均的、手段）和 midi（正午）里，英语里的 medium 和 middle 也同出一源。",
+    "memory": "记住“从正中间切开就是一半”：la moitié de + 名词（……的一半），比如 la moitié des photos（一半照片）、à moitié（一半地、半……，如 un verre à moitié plein 半满的杯子）。注意 moitié 永远是阴性名词。",
+    "references": [
+      {
+        "label": "CNRTL · moitié",
+        "url": "https://www.cnrtl.fr/etymologie/moiti%C3%A9"
+      }
+    ],
+    "family": [
+      {
+        "word": "à moitié",
+        "zh": "一半地、半……",
+        "relation": "高频搭配",
+        "note": "Le travail est à moitié fait. 指活儿已经干了一半。"
+      },
+      {
+        "word": "moyen",
+        "zh": "中等的、平均的",
+        "relation": "同词根关联",
+        "note": "同样来自拉丁语 medius（中间），帮助串联词义。"
+      },
+      {
+        "word": "midi",
+        "zh": "中午十二点",
+        "relation": "同词根关联",
+        "note": "字面是“一天的正中间”（mi- + di），和 moitié 共享“中间、一半”的来源。"
+      }
+    ]
+  },
+  "euh": {
+    "origin": "Euh 是现代法语口语里常见的拟声语气词，用来模拟人在思考、犹豫或轻微不好意思时发出的央元音停顿声，本身没有拉丁语实词来源。",
+    "memory": "就像中文的“呃……”或英语的 “uh / um”。在法语日常对话里，开口前先说一句 Euh… 能争取一两秒组织句子，非常自然，也能体现说话人略微尴尬或拿不准主意的语气。",
+    "references": [
+      {
+        "label": "CNRTL · euh",
+        "url": "https://www.cnrtl.fr/etymologie/euh"
+      }
+    ],
+    "family": [
+      {
+        "word": "ben",
+        "zh": "嗯、那（口语语气词）",
+        "relation": "同类口语词",
+        "note": "Eh ben / Ben oui 是法语日常口语里常见的接话方式。"
+      },
+      {
+        "word": "hein",
+        "zh": "嗯？对吧？（口语语气词）",
+        "relation": "同类口语词",
+        "note": "放在句尾表示反问或求认同，如 C’est drôle, hein ?"
+      }
+    ]
+  },
+  "se tromper": {
+    "origin": "Se tromper 是动词 tromper（欺骗、误导）的代词式，字面意思是“把自己搞糊涂了”，现代法语中是极高频的“弄错、搞错”。动词 tromper 的早期来源有不同说法（CNRTL 提到可能与古法语 trompe“号角”及其“吹嘘、戏弄”的引申义有关，但词源尚无定论）。",
+    "memory": "记住“欺骗自己＝自己弄错了”：单独用 Je me suis trompé(e). 表示“我弄错了”；搭配 se tromper de + 不带冠词的名词，表示“搞错／拿错／坐错／走错某样东西”，如 se tromper de navette（坐错接驳车）、se tromper de numéro（拨错号码）。",
+    "references": [
+      {
+        "label": "CNRTL · tromper",
+        "url": "https://www.cnrtl.fr/etymologie/tromper"
+      }
+    ],
+    "family": [
+      {
+        "word": "tromper",
+        "zh": "欺骗、误导",
+        "relation": "基础动词",
+        "note": "Ce panneau trompe les touristes. 指这块牌子会误导游客。"
+      },
+      {
+        "word": "une tromperie",
+        "zh": "欺骗行为、骗局",
+        "relation": "派生名词",
+        "note": "比 erreur 严重，特指故意的欺瞒。"
+      },
+      {
+        "word": "trompeur",
+        "zh": "容易让人误解的、骗人的",
+        "relation": "派生形容词",
+        "note": "Les apparences sont parfois trompeuses. 指表象有时会骗人。"
+      }
+    ]
   }
 }

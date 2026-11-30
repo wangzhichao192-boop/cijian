@@ -1895,5 +1895,112 @@
         "options": []
       }
     ]
+  },
+  "r12": {
+    "revision": 1,
+    "paragraphs": [
+      "Samedi matin, Alice retrouve son cousin Victor devant la gare. Il vient voir le centre historique et les environs du fleuve. La ville vient de mettre en service une navette électrique. Alice sort un plan en papier, mais Victor sourit : « Garde ton papier ! Avec l’application numérique, ce moyen de transport est bien plus simple. »",
+      "À l’arrêt, Victor ouvre son téléphone pour consulter les horaires et essayer le paiement. Aussitôt, l’écran se bloque. Alice lit en riant : « Mémoire pleine ! Tu as encore trois cents photos de ton chat ? » Victor devient tout rouge : « Bon… je dois changer de téléphone. » Alice paie les deux billets et lui passe le plan.",
+      "Victor veut quand même faire le guide : « Ne t’inquiète pas, je sais lire un plan ! » Une navette bleue arrive. « C’est celle-là ! » Ils se hâtent de monter. Comme il y a du bruit, Alice hausse la voix : « On va bien au musée ? » Victor montre une ligne bleue : « Bien sûr ! Dans trois arrêts. »",
+      "Dix minutes plus tard, Alice regarde par la fenêtre : « Dis donc, on n’est pas déjà passés devant cette boulangerie ? » Victor tourne le plan, puis lit enfin la légende en bas. Silence. Il rit doucement : « Euh… la ligne bleue est une boucle. Elle fait le tour du vieux quartier et revient devant la gare ! »",
+      "Le chauffeur sourit dans son rétroviseur : « Ne vous inquiétez pas, vous n’êtes pas les premiers ! » Devant la gare, Alice descend et dit à son cousin : « Au moins, tu as vu les environs sans marcher, toi qui détestes ça ! » Victor plie le plan : « Tu as gagné. La prochaine fois, je lis la légende avant de monter… et j’efface la moitié des photos de mon chat. Pas toutes, quand même ! »"
+    ],
+    "items": [
+      {
+        "id": "r12-v1-m1",
+        "group": "mixed",
+        "type": "choice",
+        "fr": "Pourquoi Victor ne peut-il pas utiliser son téléphone à l’arrêt ?",
+        "zh": "为什么维克多在车站用不了手机？",
+        "options": [
+          "Il a oublié son téléphone à la maison.",
+          "La mémoire de son téléphone est pleine.",
+          "La navette n’accepte pas le paiement numérique."
+        ],
+        "answer": {
+          "fr": "B. La mémoire de son téléphone est pleine.",
+          "zh": "因为手机内存满了，屏幕卡住了。",
+          "evidence": "Aussitôt, l’écran se bloque. Alice lit en riant : « Mémoire pleine ! Tu as encore trois cents photos de ton chat ? »"
+        }
+      },
+      {
+        "id": "r12-v1-m2",
+        "group": "mixed",
+        "type": "true-false",
+        "fr": "Vrai ou faux ? C’est Victor qui achète les deux billets. Corrigez si nécessaire.",
+        "zh": "判断正误，必要时改正。是维克多买了两张票。",
+        "options": [],
+        "answer": {
+          "fr": "Faux. C’est Alice qui paie les deux billets.",
+          "zh": "错。是爱丽丝付了两张票的钱。",
+          "evidence": "Alice paie les deux billets et lui passe le plan."
+        }
+      },
+      {
+        "id": "r12-v1-m3",
+        "group": "mixed",
+        "type": "order",
+        "fr": "Remettez ces moments dans l’ordre : A. Le chauffeur sourit dans son rétroviseur ; B. L’écran du téléphone se bloque à l’arrêt ; C. Ils se hâtent de monter dans la navette bleue.",
+        "zh": "按文章先后顺序排列以下三个情节：A 司机看着后视镜微笑；B 手机屏幕在车站卡住了；C 两人赶紧上了蓝色小巴。",
+        "options": [],
+        "answer": {
+          "fr": "B → C → A.",
+          "zh": "先是在车站手机卡住（B），接着两人赶紧上了蓝色小巴（C），最后司机在后视镜里笑了（A）。",
+          "evidence": "Aussitôt, l’écran se bloque."
+        }
+      },
+      {
+        "id": "r12-v1-m4",
+        "group": "mixed",
+        "type": "short-answer",
+        "fr": "Comment Alice comprend-elle qu’ils ne vont pas au musée ?",
+        "zh": "爱丽丝是怎么发现他们并不是在去博物馆？",
+        "options": [],
+        "answer": {
+          "fr": "Elle regarde par la fenêtre et voit qu’ils passent déjà une deuxième fois devant la même boulangerie.",
+          "zh": "她望向窗外，发现他们又一次经过了同一家面包店。",
+          "evidence": "Dix minutes plus tard, Alice regarde par la fenêtre : « Dis donc, on n’est pas déjà passés devant cette boulangerie ? »"
+        }
+      },
+      {
+        "id": "r12-v1-e1",
+        "group": "expression",
+        "type": "recall",
+        "fr": "Expliquez en une ou deux phrases pourquoi Victor se trompe de navette.",
+        "zh": "用一两句话说说，为什么维克多坐错了接驳小巴。",
+        "options": [],
+        "answer": {
+          "fr": "Victor regarde seulement la ligne bleue sur le plan. Il ne lit pas la légende avant de monter.",
+          "zh": "维克多只看了平面图上的蓝线，上车前没有读图例。",
+          "evidence": "Victor tourne le plan, puis lit enfin la légende en bas. Silence. Il rit doucement : « Euh… la ligne bleue est une boucle. Elle fait le tour du vieux quartier et revient devant la gare ! »"
+        }
+      },
+      {
+        "id": "r12-v1-e2",
+        "group": "expression",
+        "type": "recall",
+        "fr": "Qu’est-ce que Victor décide de faire la prochaine fois ?",
+        "zh": "维克多决定下次怎么做？",
+        "options": [],
+        "answer": {
+          "fr": "Il décide de lire la légende avant de monter et d’effacer la moitié des photos de son chat.",
+          "zh": "他决定下次上车前先读图例，并删掉一半猫的照片。",
+          "evidence": "La prochaine fois, je lis la légende avant de monter… et j’efface la moitié des photos de mon chat. Pas toutes, quand même ! »"
+        }
+      },
+      {
+        "id": "r12-v1-e3",
+        "group": "expression",
+        "type": "retell",
+        "fr": "Racontez cette sortie en trois ou quatre phrases, du départ devant la gare jusqu’au retour.",
+        "zh": "用三到四句话复述这次出门，从火车站前出发一直说到回到原点。",
+        "options": [],
+        "answer": {
+          "fr": "Alice retrouve son cousin Victor devant la gare pour visiter le centre historique. Le téléphone de Victor se bloque parce que sa mémoire est pleine, alors Alice lui passe un plan en papier. Ils montent dans une navette bleue, mais elle fait seulement une boucle autour du vieux quartier et revient devant la gare. Victor reconnaît son erreur et décide de lire la légende la prochaine fois.",
+          "zh": "爱丽丝在火车站前接表弟维克多去逛老城区。维克多的手机因为内存满了卡住，爱丽丝便把纸质平面图递给他。两人坐上一辆蓝色接驳小巴，结果它只是绕着老城区转一圈又回到火车站。维克多承认自己看错了，决定下次一定先看图例。",
+          "evidence": "Devant la gare, Alice descend et dit à son cousin : « Au moins, tu as vu les environs sans marcher, toi qui détestes ça ! »"
+        }
+      }
+    ]
   }
 }

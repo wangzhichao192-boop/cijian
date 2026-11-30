@@ -1474,5 +1474,144 @@
         }
       ]
     }
+  ],
+  "r12": [
+    {
+      "text": "Samedi matin, Alice retrouve son cousin Victor devant la gare. Il vient voir le centre historique et les environs du fleuve. La ville vient de mettre en service une navette électrique. Alice sort un plan en papier, mais Victor sourit : « Garde ton papier ! Avec l’application numérique, ce moyen de transport est bien plus simple. »",
+      "sentences": [
+        {
+          "fr": "Samedi matin, Alice retrouve son cousin Victor devant la gare.",
+          "zh": "星期六上午，爱丽丝在火车站前见到了表弟维克多。"
+        },
+        {
+          "fr": "Il vient voir le centre historique et les environs du fleuve.",
+          "zh": "他来逛老城区和河边周边一带。"
+        },
+        {
+          "fr": "La ville vient de mettre en service une navette électrique.",
+          "zh": "市政府刚刚启用了一辆电动接驳小巴。"
+        },
+        {
+          "fr": "Alice sort un plan en papier, mais Victor sourit : « Garde ton papier !",
+          "zh": "爱丽丝拿出了一张纸质平面图，维克多却笑着说：“留着你的纸吧！"
+        },
+        {
+          "fr": "Avec l’application numérique, ce moyen de transport est bien plus simple. »",
+          "zh": "有了数字应用，这种出行方式简单多了。”"
+        }
+      ]
+    },
+    {
+      "text": "À l’arrêt, Victor ouvre son téléphone pour consulter les horaires et essayer le paiement. Aussitôt, l’écran se bloque. Alice lit en riant : « Mémoire pleine ! Tu as encore trois cents photos de ton chat ? » Victor devient tout rouge : « Bon… je dois changer de téléphone. » Alice paie les deux billets et lui passe le plan.",
+      "sentences": [
+        {
+          "fr": "À l’arrêt, Victor ouvre son téléphone pour consulter les horaires et essayer le paiement.",
+          "zh": "到了车站，维克多打开手机，想查一下时刻表再试试付款。"
+        },
+        {
+          "fr": "Aussitôt, l’écran se bloque.",
+          "zh": "屏幕立刻就卡住了。"
+        },
+        {
+          "fr": "Alice lit en riant : « Mémoire pleine !",
+          "zh": "爱丽丝笑着念道：“内存已满！"
+        },
+        {
+          "fr": "Tu as encore trois cents photos de ton chat ? »",
+          "zh": "你手机里还留着三百张猫的照片呢？”"
+        },
+        {
+          "fr": "Victor devient tout rouge : « Bon… je dois changer de téléphone. »",
+          "zh": "维克多涨红了脸：“好吧……我真该换一部手机了。”"
+        },
+        {
+          "fr": "Alice paie les deux billets et lui passe le plan.",
+          "zh": "爱丽丝付了两张票的钱，把平面图递给了他。"
+        }
+      ]
+    },
+    {
+      "text": "Victor veut quand même faire le guide : « Ne t’inquiète pas, je sais lire un plan ! » Une navette bleue arrive. « C’est celle-là ! » Ils se hâtent de monter. Comme il y a du bruit, Alice hausse la voix : « On va bien au musée ? » Victor montre une ligne bleue : « Bien sûr ! Dans trois arrêts. »",
+      "sentences": [
+        {
+          "fr": "Victor veut quand même faire le guide : « Ne t’inquiète pas, je sais lire un plan ! »",
+          "zh": "维克多还是想当向导：“别担心，平面图我还是会看的！”"
+        },
+        {
+          "fr": "Une navette bleue arrive.",
+          "zh": "一辆蓝色小巴开了过来。"
+        },
+        {
+          "fr": "« C’est celle-là ! »",
+          "zh": "“就是那辆！”"
+        },
+        {
+          "fr": "Ils se hâtent de monter.",
+          "zh": "两人赶紧上车。"
+        },
+        {
+          "fr": "Comme il y a du bruit, Alice hausse la voix : « On va bien au musée ? »",
+          "zh": "因为车里有点吵，爱丽丝提高声音问：“咱们确实是去博物馆吧？”"
+        },
+        {
+          "fr": "Victor montre une ligne bleue : « Bien sûr !",
+          "zh": "维克多指着一条蓝线说：“当然！"
+        },
+        {
+          "fr": "Dans trois arrêts. »",
+          "zh": "坐三站就下。”"
+        }
+      ]
+    },
+    {
+      "text": "Dix minutes plus tard, Alice regarde par la fenêtre : « Dis donc, on n’est pas déjà passés devant cette boulangerie ? » Victor tourne le plan, puis lit enfin la légende en bas. Silence. Il rit doucement : « Euh… la ligne bleue est une boucle. Elle fait le tour du vieux quartier et revient devant la gare ! »",
+      "sentences": [
+        {
+          "fr": "Dix minutes plus tard, Alice regarde par la fenêtre : « Dis donc, on n’est pas déjà passés devant cette boulangerie ? »",
+          "zh": "十分钟后，爱丽丝望向窗外：“喂，咱们刚才是不是已经路过这家面包店了？”"
+        },
+        {
+          "fr": "Victor tourne le plan, puis lit enfin la légende en bas.",
+          "zh": "维克多把平面图转了转，终于读起了底下的图例。"
+        },
+        {
+          "fr": "Silence.",
+          "zh": "一阵沉默。"
+        },
+        {
+          "fr": "Il rit doucement : « Euh… la ligne bleue est une boucle.",
+          "zh": "他轻轻笑了起来：“呃……蓝线是条环线。"
+        },
+        {
+          "fr": "Elle fait le tour du vieux quartier et revient devant la gare ! »",
+          "zh": "它只是绕着老城区转一圈，然后又回到火车站前！”"
+        }
+      ]
+    },
+    {
+      "text": "Le chauffeur sourit dans son rétroviseur : « Ne vous inquiétez pas, vous n’êtes pas les premiers ! » Devant la gare, Alice descend et dit à son cousin : « Au moins, tu as vu les environs sans marcher, toi qui détestes ça ! » Victor plie le plan : « Tu as gagné. La prochaine fois, je lis la légende avant de monter… et j’efface la moitié des photos de mon chat. Pas toutes, quand même ! »",
+      "sentences": [
+        {
+          "fr": "Le chauffeur sourit dans son rétroviseur : « Ne vous inquiétez pas, vous n’êtes pas les premiers ! »",
+          "zh": "司机在后视镜里笑了：“别担心，你们可不是头一回坐错的！”"
+        },
+        {
+          "fr": "Devant la gare, Alice descend et dit à son cousin : « Au moins, tu as vu les environs sans marcher, toi qui détestes ça ! »",
+          "zh": "回到火车站前，爱丽丝下了车，对表弟说：“至少你没走路就逛了一圈周边，你最讨厌走路了！”"
+        },
+        {
+          "fr": "Victor plie le plan : « Tu as gagné.",
+          "zh": "维克多把平面图折好：“算你赢了。"
+        },
+        {
+          "fr": "La prochaine fois, je lis la légende avant de monter… et j’efface la moitié des photos de mon chat.",
+          "zh": "下次上车前我一定先看图例……再把猫的照片删掉一半。"
+        },
+        {
+          "fr": "Pas toutes, quand même ! »",
+          "zh": "不过可不能全删啊！”"
+        }
+      ]
+    }
   ]
 }

@@ -228,3 +228,23 @@ for (const fr of ['Il propose de jouer au fond du hall.','Une partie dans le hal
 add('Pendant ce temps, Karim accroche un mot à la porte de la salle pour indiquer où ils jouent.','indiquer',{lemma:'indiquer',pos:'动词',meaning:'指示；显示',reason:'indiquer où… 表示告诉别人在哪里。'});
 add('Deux voisins sont venus après avoir lu le mot.','venus',{lemma:'venir',wordId:'V0839',pos:'动词',meaning:'来',reason:'sont venus 是 venir 的复合过去时，过去分词与阳性复数主语 deux voisins 配合。'});
 add('Deux voisins sont venus après avoir lu le mot.','mot',{lemma:'mot',pos:'名词·阳性',meaning:'字条；简短的书面留言',reason:'le mot 指卡里姆先前挂在活动室门上的字条。'});
+
+// Reviewed senses in “Le plan de Victor”.
+add('La ville vient de mettre en service une navette électrique.','vient',{wordId:'V0839',lemma:'venir',pos:'动词',meaning:'刚刚……（venir de + 不定式：最近过去时）',reason:'venir de + 不定式表示“刚刚做完某事”，这里的 vient 不是“来”的实义。'});
+add('La ville vient de mettre en service une navette électrique.','navette',{lemma:'navette',pos:'名词·阴性',meaning:'接驳车、短途往返小巴',reason:'指在固定路段之间往返运行的短途小巴。'});
+add('Alice sort un plan en papier, mais Victor sourit : « Garde ton papier !','plan',{wordId:'V1492',lemma:'plan',pos:'名词·阳性',meaning:'平面图',reason:'un plan en papier 指纸质的城市或路线平面图。'});
+add('À l’arrêt, Victor ouvre son téléphone pour consulter les horaires et essayer le paiement.','l’arrêt',{wordId:'V1403',lemma:'arrêt',pos:'名词·阳性',meaning:'车站、站点',reason:'à l’arrêt 指公交或接驳小巴的停靠站点。'});
+add('Alice lit en riant : « Mémoire pleine !','Mémoire',{wordId:'V1598',lemma:'mémoire',pos:'名词·阴性',meaning:'内存',reason:'手机提示里的 mémoire 指设备存储空间（内存）。'});
+add('Victor devient tout rouge : « Bon… je dois changer de téléphone. »','changer',{wordId:'V1592',lemma:'changer',pos:'动词',meaning:'换一部',reason:'changer de + 无冠词名词表示更换某样东西（换一部手机）。'});
+add('Alice paie les deux billets et lui passe le plan.','paie',{wordId:'V1427',lemma:'payer',pos:'动词',meaning:'付钱',reason:'paie 是 payer 的直陈式现在时第三人称单数（也可拼作 paye）。'});
+add('Alice paie les deux billets et lui passe le plan.','plan',{wordId:'V1492',lemma:'plan',pos:'名词·阳性',meaning:'平面图',reason:'指爱丽丝刚才拿出的纸质平面图。'});
+add('Victor veut quand même faire le guide : « Ne t’inquiète pas, je sais lire un plan ! »','plan',{wordId:'V1492',lemma:'plan',pos:'名词·阳性',meaning:'平面图',reason:'lire un plan 指看懂平面图／地图。'});
+add('Ils se hâtent de monter.','hâtent',{wordId:'V1393',lemma:'se hâter',pos:'动词·代词式',meaning:'赶紧',reason:'se hâtent 是代词式动词 se hâter 的第三人称复数现在时，后接 de + 不定式。'});
+add('Comme il y a du bruit, Alice hausse la voix : « On va bien au musée ? »','hausse',{wordId:'V1377',lemma:'hausser',pos:'动词',meaning:'提高',reason:'hausse 是动词 hausser 的第三人称单数，hausser la voix 表示提高嗓门，不是名词“上涨”。'});
+add('Victor tourne le plan, puis lit enfin la légende en bas.','plan',{wordId:'V1492',lemma:'plan',pos:'名词·阳性',meaning:'平面图',reason:'指维克多手里拿着的路线平面图。'});
+add('Victor tourne le plan, puis lit enfin la légende en bas.','légende',{wordId:'V1399',lemma:'légende',pos:'名词·阴性',meaning:'图例',reason:'在地图或平面图底部解释线条和符号含义的说明叫 la légende。'});
+add('Victor tourne le plan, puis lit enfin la légende en bas.','bas',{wordId:'V1083',lemma:'bas',pos:'名词·阳性',meaning:'下方、底部（en bas 在下面）',reason:'en bas 是固定方位表达，指平面图的下方／底部。'});
+add('Elle fait le tour du vieux quartier et revient devant la gare ! »','tour',{wordId:'V1438',lemma:'tour',pos:'名词·阳性',meaning:'一圈',reason:'le tour（阳性）表示一圈，faire le tour de 表示绕……转一圈；注意与阴性 une tour（塔）区分。'});
+add('Devant la gare, Alice descend et dit à son cousin : « Au moins, tu as vu les environs sans marcher, toi qui détestes ça ! »','détestes',{wordId:'V1498',lemma:'détester',pos:'动词',meaning:'讨厌',reason:'détestes 是 détester 的第二人称单数现在时，与前面的 toi qui 呼应。'});
+add('Victor plie le plan : « Tu as gagné.','plan',{wordId:'V1492',lemma:'plan',pos:'名词·阳性',meaning:'平面图',reason:'把纸质平面图折起来。'});
+add('La prochaine fois, je lis la légende avant de monter… et j’efface la moitié des photos de mon chat.','légende',{wordId:'V1399',lemma:'légende',pos:'名词·阴性',meaning:'图例',reason:'指地图／路线平面图上的图例。'});

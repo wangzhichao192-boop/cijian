@@ -22,7 +22,7 @@ overview={}
 for line in record.split('## 学习事件总览',1)[1].split('<a id=',1)[0].splitlines():
  cells=[x.strip() for x in line.split('|')[1:-1]]
  if len(cells)==5:overview[cells[0]]=cells
-article_events={'01':'S001','02':'R002','03':'W001','04':'R004','05':'R005','06':'R006','08':'R008','09':'R009','10':'R010','11':'R012'}
+article_events={'01':'S001','02':'R002','03':'W001','04':'R004','05':'R005','06':'R006','08':'R008','09':'R009','10':'R010','11':'R012','12':'R013'}
 def completed(eid):
  cells=overview.get(eid,[])
  return bool(cells and ('全文已完成' in cells[3] or '已完成阅读' in cells[3]))
@@ -78,8 +78,8 @@ for file in sorted((workspace/'阅读文本').glob('*.md')):
   assert reference['paragraphs']==article['paragraphs'] and reference['questions']==article['questions'], 'Recheck answers after article edits: '+article['id']
   assert len(reference['answers'])==len(article['questions']) and all(x['fr'] and x['zh'] for x in reference['answers'])
   article['answers']=reference['answers']
- if num=='11':
-  article['titleZh']='大厅里的一局牌'
+ if num in ('11','12'):
+  article['titleZh']={'11':'大厅里的一局牌','12':'维克多的平面图'}[num]
   audio_index=json.loads((root/'public/audio-index.json').read_text())['recordings']
   article['audioStatus']='ready' if '\n\n'.join(article['paragraphs']) in audio_index else 'pending'
  article['eventId']=article_events.get(num)
