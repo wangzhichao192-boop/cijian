@@ -8,7 +8,7 @@ import {RELAX_KEY,todayKey,dailyContent,chooseEpisode,catPath,valuesOf,choosePap
 import {createRelaxStore} from './relax-sync.js?v=20261127-p1';
 import {createReaderPlayer,recordingFor,playRecordings,stopAudio} from './audio.js?v=20261129-drama2';
 import {translateIcon,audioIcon,showSyncStatus} from './ui.js?v=20261127-p1';
-import {DRAMA_EPISODES,resolveDramaLineId} from './relax-drama.js?v=20261129-drama2';
+import {DRAMA_EPISODES,resolveDramaLineId} from './relax-drama.js?v=20261201-ep02';
 import {SUBTEXT_CARDS,PARIS_TRIVIA,CINEMA_CHANSON} from './relax-flanerie.js?v=20261127-p1';
 
 export {notes,cats,shop};
@@ -20,6 +20,7 @@ export function initRelax({qa=false,announce=()=>{}}={}){
  const host=document.querySelector('#relax-content');if(!host)return;
  const player=createReaderPlayer(announce);
  let pane='drama',cornerTab='paper',flanerieTab='subtext',dramaEnding=null,dramaTrack='part1',dramaZhMode='follow',dramaRate=1.0,dramaActiveLineId=null;
+ let ep=DRAMA_EPISODES.at(-1);
  const revealedSubtext=new Set();
  let category='all',paper=null,savedOnly=false,catId=null,storyId=null,store,ready=false,currentDate=todayKey(),rendering=false,paintAgain=false,context=catContext(),meta={status:'正在连接…',ready:false,ops:[]};
  const V=()=>valuesOf(store?.get()||meta.ops);
@@ -35,7 +36,10 @@ export function initRelax({qa=false,announce=()=>{}}={}){
    </div>
    <button id="relax-sync-status" class="sync-status" aria-label="休息区同步状态"></button>
   </div>
-  <section id="pause-drama" class="pause-pane"></section>
+  <section id="pause-drama" class="pause-pane">
+   <div class="relax-day-heading"><label class="archive-label">选集<select data-drama-episode aria-label="选择广播剧">${[...DRAMA_EPISODES].reverse().map(episode=>`<option value="${esc(episode.id)}">${esc(episode.number)} · ${esc(episode.titleZh)}</option>`).join('')}</select></label></div>
+   <div data-drama-body></div>
+  </section>
   <section id="pause-flanerie" class="pause-pane" hidden></section>
   <section id="pause-corner" class="pause-pane" hidden>
    <div class="corner-subtabs" role="tablist" aria-label="收藏角分区">
@@ -66,7 +70,6 @@ export function initRelax({qa=false,announce=()=>{}}={}){
  function canSee(){return !document.querySelector('#relax-view')?.hidden&&!document.hidden;}
 
  /* ---------------- Tab 1: Mini Radio Drama ---------------- */
- const ep=DRAMA_EPISODES[0];
  const DRAMA_RATES=[
   {value:1,label:'原速 · 1.0×',shortLabel:'原速'},
   {value:.85,label:'慢速 · 0.85×',shortLabel:'慢速'},
@@ -87,9 +90,7 @@ export function initRelax({qa=false,announce=()=>{}}={}){
   return ep.part1;
  }
  function dramaTrackLabel(){
-  if(dramaTrack==='A')return '结局 A · 深夜甜点派';
-  if(dramaTrack==='B')return '结局 B · 歌剧与逃跑小猫';
-  return '第一幕 · 楼上的怪声';
+  return ep.endings.find(ending=>ending.id===dramaTrack)?.badge || `第一幕 · ${ep.part1Title}`;
  }
  function dramaTracks(){
   return [
@@ -198,7 +199,7 @@ export function initRelax({qa=false,announce=()=>{}}={}){
   player.showTrack(spec,{seek:Math.max(0,Number(seekSec)||0),autoplay:true});
  }
  function renderDrama(syncPlayer=true){
-  const root=host.querySelector('#pause-drama');if(!root)return;
+  const root=host.querySelector('[data-drama-body]');if(!root)return;
   const ending=ep.endings.find(e=>e.id===dramaEnding);
   const src=activeDramaTrackSrc();
   const renderScriptLines=(lines,partTag)=>lines.map(l=>{
@@ -239,7 +240,7 @@ export function initRelax({qa=false,announce=()=>{}}={}){
     </div>
     ${warmupsHtml}
     <section class="drama-script" aria-label="第一幕脚本">
-     <p class="section-kicker">ACTE I · 楼上的怪声（播放时读到哪句翻哪句，点角色名可单句重播，点词直接查义）</p>
+     <p class="section-kicker">ACTE I · ${esc(ep.part1Title)}（播放时读到哪句翻哪句，点角色名可单句重播，点词直接查义）</p>
      ${renderScriptLines(ep.part1,'part1')}
     </section>
     <section class="drama-choice-box" aria-label="选择你的结局">
@@ -350,6 +351,16 @@ export function initRelax({qa=false,announce=()=>{}}={}){
   else if(name==='corner'){activateCorner(cornerTab);if(cornerTab==='paper'){if(!paper&&ready)draw();else rememberPaper();}}
  }
 
+ host.querySelector('[data-drama-episode]').addEventListener('change',event=>{
+  const next=DRAMA_EPISODES.find(episode=>episode.id===event.target.value);
+  if(!next||next===ep)return;
+  player.hide('drama');
+  ep=next;
+  dramaTrack='part1';
+  dramaEnding=null;
+  dramaActiveLineId=null;
+  renderDrama();
+ });
  host.addEventListener('click',e=>{const b=e.target.closest('button');if(!b||b.matches('[data-lookup]'))return;
   if(b.dataset.pause)select(b.dataset.pause);
   else if(b.dataset.cornerTab)selectCornerTab(b.dataset.cornerTab);
