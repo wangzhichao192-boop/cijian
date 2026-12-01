@@ -357,5 +357,55 @@
     "slowPlaybackRate": 0.8,
     "preservesPitch": true,
     "method": "ElevenLabs eleven_v3 continuous alignment + direct auditory verification"
+  },
+  "r13": {
+    "src": "audio/82f5cfa95ee7e1341752.mp3",
+    "paragraphs": [
+      "Dans la petite commune de Valmont, les intempéries ont réveillé tout le quartier. Suite à de fortes précipitations, la rivière a débordé et a inondé la place. Plusieurs foyers ont subi une coupure d’eau. À huit heures, la mairie a prévenu les habitants : un plombier travaillait déjà pour rétablir l’eau courante.",
+      "Une équipe de bénévoles est venue aider au nettoyage. Camille, qui tient le journal du quartier, voulait prendre une photo pour remercier les bénévoles. Le maire lui a prêté une chaise pliante pour qu’elle puisse se placer un peu plus haut. Puis il a pris un balai. « Attendez, je vais me mettre au premier rang ! »",
+      "Au moment de la photo, un chien est passé en courant entre les jambes du maire. Il avait un gant de ménage dans la gueule. Tout le monde a éclaté de rire et Camille a bougé. Sur l’écran, le maire et son balai étaient flous. Pourtant, on voyait très bien le chien : lui, il s’était arrêté juste devant l’objectif.",
+      "De retour chez elle, Camille a demandé l’avis de sa sœur. « Tu veux un tirage de celle-ci ? Le maire est tout flou ! » Sa sœur a regardé la photo de plus près. « À mon avis, c’est la meilleure. Regarde le chien : on dirait qu’il vient de finir le nettoyage ! »",
+      "Le lendemain, Camille a affiché le tirage à la mairie. Sous la photo, elle a écrit : « Un grand merci à toute l’équipe. Le gant a été retrouvé. » Le maire est venu voir la photo et a aussitôt demandé un deuxième tirage. « Pour votre bureau ? » a demandé Camille. « Non, pour le chien. Il a bien mérité sa photo officielle. »"
+    ],
+    "paragraphStarts": [
+      0,
+      17.54,
+      33.3,
+      50.74,
+      64.62
+    ],
+    "duration": 83.331,
+    "voice": "Hugo from Paris",
+    "model": "eleven_v4",
+    "normalPlaybackRate": 0.9,
+    "slowPlaybackRate": 0.8,
+    "preservesPitch": true,
+    "sha256": "82f5cfa95ee7e134175249917be4f7c0d6ad8d971956f90fe800f7f2c9da8303",
+    "method": "Word timestamps from alignment against the recorded French audio"
+  },
+  "r14": {
+    "src": "audio/ebf085c501ab872d042c.mp3",
+    "paragraphs": [
+      "Samedi, Lina trouve un avis dans le hall de son immeuble : « Déjeuner dans la cour à midi. Nous disposons de deux grandes tables et d’une seule prise électrique. » Lina habite au deuxième étage. Elle a hâte de déjeuner avec ses voisins : d’habitude, ils se disent seulement bonjour dans l’escalier.",
+      "Lina descend dans la cour avec des légumes et un couteau. Sur une des tables, un petit panneau indique : « Ces assiettes sont à votre disposition. » Mais la seule prise est déjà occupée par la machine à café de Monsieur Moreau. « Je peux préparer la soupe chez moi, dit Lina. Prévenez-moi quand les voisins seront là. »",
+      "Chez elle, Lina fait bouillir l’eau, ajoute les légumes, puis baisse le feu. La soupe mijote doucement. Pendant ce temps, dans la cour, les voisins crient toutes les deux minutes : « Alors, la soupe ? » Ça commence à agacer Lina. Elle ouvre la fenêtre : « Si vous lui parlez moins fort, elle arrivera peut-être plus vite. »",
+      "À midi, quelqu’un crie : « Tout le monde est là ! » Lina descend enfin avec sa casserole. Un voisin jette les épluchures à la poubelle et met deux bouteilles vides dans le bac à verre. Monsieur Moreau apporte un café sans sucre à Lina. « Merci de m’avoir prévenue que tout le monde était là », lui dit-elle. « Euh… ce n’était pas moi », répond-il.",
+      "À ce moment-là, une voix crie de nouveau : « Alors, la soupe ? » Tout le monde lève la tête. C’est une petite fille au premier étage. Elle est encore en pyjama. « C’est moi qui ai crié ! Je peux descendre ? Depuis ce matin, j’entends parler de cette soupe. » Lina prend une assiette de plus. « Oui, mais en passant devant chez moi, tu peux fermer ma fenêtre ? Tout l’immeuble connaît déjà le menu. »"
+    ],
+    "paragraphStarts": [
+      0,
+      16.98,
+      33.54,
+      52.14,
+      71.36
+    ],
+    "duration": 93.153,
+    "voice": "Hugo from Paris",
+    "model": "eleven_v4",
+    "normalPlaybackRate": 0.9,
+    "slowPlaybackRate": 0.8,
+    "preservesPitch": true,
+    "sha256": "ebf085c501ab872d042c355b351c998af04861f133818572c46c0fedc4555b93",
+    "method": "Word timestamps from alignment against the recorded French audio"
   }
 }
