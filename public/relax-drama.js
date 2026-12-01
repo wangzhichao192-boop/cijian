@@ -1,4 +1,4 @@
-// Mini French Radio Drama · Episode 01: 《Le voisin du cinquième》 (A2–B1)
+// Mini French radio dramas, in release order.
 // Supports synced scrolling subtitles, dual endings, click-to-seek, warm-up expressions, and inline word lookup.
 
 export function resolveDramaLineId(lines, t) {
@@ -20,6 +20,7 @@ export const DRAMA_EPISODES = [
   number: 'EP 01',
   title: 'Le voisin du cinquième',
   titleZh: '五楼的邻居',
+  part1Title: '楼上的怪声',
   level: 'A2–B1',
   durationLabel: '第一幕 1 分 08 秒 · 双结局各 47 秒',
   premise: '晚上十点半，巴黎老式公寓四楼。头顶传来奇怪的敲击声、歌剧哼唱和一阵锅盖哐当声——楼上那位从不在电梯里说话的神秘先生，到底在忙什么？',
@@ -86,6 +87,73 @@ export const DRAMA_EPISODES = [
      {id: 'eb-5', speaker: 'leo', fr: 'Bon, au moins on sait que ce n’est pas un éléphant au cinquième… juste un chat mélomane.', zh: '行吧，至少现在确认了，五楼养的不是大象……是一只热爱音乐的小猫。', start: 34.377, end: 39.898},
      {id: 'eb-6', speaker: 'bernard', fr: 'Si vous voulez un thé pour vous remettre de vos émotions, Chopin vous invite volontiers !', zh: '要是你们想喝杯茶压压惊，肖邦非常乐意请客哦！', start: 40.478, end: 45.486}
     ]
+   }
+  ]
+ },
+ {
+  id: "ep02-silence",
+  number: "EP 02",
+  title: "Silence, Moka !",
+  titleZh: "嘘，Moka！",
+  level: "A2",
+  part1Title: "勺子落地",
+  durationLabel: "第一幕 30 秒 · 结局 A 18 秒 / B 17 秒",
+  premise: "社区电台来咖啡馆录一段安静。Moka 自告奋勇当主持，妮娜刚按下录音键，一把小勺就从柜台边滑了下去。",
+  cast: [
+    {"id": "moka", "name": "Moka", "role": "咖啡馆的猫，头一次当主持", "color": "#205440"},
+    {"id": "nina", "name": "Nina", "role": "电台录音师", "color": "#73502F"}
+   ],
+  warmups: [
+    {"fr": "faire tomber", "zh": "把东西弄掉", "tip": "Le serveur a fait tomber une cuillère. 是服务员失手把勺子弄掉了。"},
+    {"fr": "de l’autre côté de", "zh": "在……的另一边", "tip": "Moka 对雨也有要求：最好待在窗户另一边。"},
+    {"fr": "je m’en doutais", "zh": "我就猜到了", "tip": "事情一出，Moka 就摆出一副早知道的样子。"}
+   ],
+  audio: {"status": "ready", "part1Src": "audio/drama-ep02-part1.mp3", "endingASrc": "audio/drama-ep02-ending-a.mp3", "endingBSrc": "audio/drama-ep02-ending-b.mp3"},
+  part1: [
+    {"id": "ep02-part1-0", "speaker": "sfx", "fr": "", "zh": "", "start": 0.08, "end": 1.68, "text": "三个音的台标响过，录音键咔哒一声。"},
+    {"id": "ep02-part1-1", "speaker": "moka", "fr": "Aujourd’hui, j’écoute le silence. Il raconte des choses intéressantes.", "zh": "今天我要听听安静。它讲的东西可有意思了。", "start": 1.94, "end": 6.336},
+    {"id": "ep02-part1-2", "speaker": "nina", "fr": "C’est vrai ?", "zh": "真的？", "start": 6.566, "end": 7.296},
+    {"id": "ep02-part1-3", "speaker": "moka", "fr": "Chut. Voilà la meilleure partie.", "zh": "嘘。最精彩的地方来了。", "start": 7.626, "end": 9.664},
+    {"id": "ep02-part1-4", "speaker": "sfx", "fr": "", "zh": "", "start": 10.444, "end": 12.744, "text": "一把勺子砸在地上，弹了好几下。"},
+    {"id": "ep02-part1-5", "speaker": "nina", "fr": "Que s’est-il passé exactement ?", "zh": "到底出什么事了？", "start": 12.864, "end": 14.713},
+    {"id": "ep02-part1-6", "speaker": "moka", "fr": "Le serveur a fait tomber une cuillère. J’ai organisé une inspection.", "zh": "服务员把勺子掉地上了。我已经组织检查了。", "start": 14.933, "end": 18.945},
+    {"id": "ep02-part1-7", "speaker": "moka", "fr": "La cuillère va bien. Le serveur aussi.", "zh": "勺子没事。服务员也没事。", "start": 19.425, "end": 21.79},
+    {"id": "ep02-part1-8", "speaker": "nina", "fr": "Ouvre la fenêtre. Écoute un instant.", "zh": "推开窗户。听一会儿。", "start": 22.19, "end": 24.476},
+    {"id": "ep02-part1-9", "speaker": "sfx", "fr": "", "zh": "", "start": 24.556, "end": 26.906, "text": "窗闩弹开。左边一只鸟先叫，另一只从远处应了一声。"},
+    {"id": "ep02-part1-10", "speaker": "moka", "fr": "Les oiseaux ont une autorisation spéciale.", "zh": "鸟有特别许可。", "start": 27.056, "end": 29.596}
+   ],
+  choicePrompt: "你接过妮娜的话筒。把它放在哪儿？",
+  endings: [
+   {
+    id: "A",
+    label: "把话筒伸出窗外",
+    labelFr: "Écouter à la fenêtre",
+    badge: "结局 A · 窗外来客",
+    lines: [
+    {"id": "ep02-a-0", "speaker": "sfx", "fr": "", "zh": "", "start": 0.08, "end": 2.16, "text": "话筒探出窗外。鸟叫近了，细雨落在窗台上。"},
+    {"id": "ep02-a-1", "speaker": "nina", "fr": "Il commence à pleuvoir !", "zh": "开始下雨了！", "start": 2.36, "end": 3.68},
+    {"id": "ep02-a-2", "speaker": "moka", "fr": "J’aime la pluie quand elle reste de l’autre côté de la fenêtre.", "zh": "我喜欢下雨，前提是雨待在窗户另一边。", "start": 3.9, "end": 7.016},
+    {"id": "ep02-a-3", "speaker": "sfx", "fr": "", "zh": "", "start": 7.196, "end": 8.246, "text": "啪嗒。又一滴，这回近得出奇。"},
+    {"id": "ep02-a-4", "speaker": "moka", "fr": "Une goutte est tombée sur mon nez. Je demande une explication.", "zh": "有滴雨落在我鼻子上了。我要求一个解释。", "start": 8.406, "end": 11.844},
+    {"id": "ep02-a-5", "speaker": "sfx", "fr": "", "zh": "", "start": 12.024, "end": 12.924, "text": "窗户赶紧拉上，窗闩扣紧。"},
+    {"id": "ep02-a-6", "speaker": "moka", "fr": "Je m’en doutais. Une erreur humaine.", "zh": "我就猜到了。人为失误。", "start": 13.074, "end": 15.636},
+    {"id": "ep02-a-7", "speaker": "sfx", "fr": "", "zh": "", "start": 16.036, "end": 17.836, "text": "屋里又响起两滴水声。录音键弹起。"}
+   ]
+   },
+   {
+    id: "B",
+    label: "把话筒放在 Moka 身边",
+    labelFr: "Écouter près de Moka",
+    badge: "结局 B · 坐垫上的独家采访",
+    lines: [
+    {"id": "ep02-b-0", "speaker": "sfx", "fr": "", "zh": "", "start": 0.08, "end": 1.38, "text": "话筒移到坐垫边，布面轻轻一响。"},
+    {"id": "ep02-b-1", "speaker": "moka", "fr": "La boutique est calme. J’entends presque le pain refroidir.", "zh": "店里真安静。我都快听见面包在变凉了。", "start": 1.66, "end": 5.498},
+    {"id": "ep02-b-2", "speaker": "moka", "fr": "Il faut de très bonnes oreilles.", "zh": "这得有一双特别灵的耳朵。", "start": 5.788, "end": 7.33},
+    {"id": "ep02-b-3", "speaker": "sfx", "fr": "", "zh": "", "start": 7.68, "end": 9.53, "text": "话筒前传来一阵有起有伏的低响。"},
+    {"id": "ep02-b-4", "speaker": "nina", "fr": "Tu es malade ?", "zh": "你病了吗？", "start": 9.59, "end": 10.46},
+    {"id": "ep02-b-5", "speaker": "moka", "fr": "Très bien. Je ne ronronne pas. Tu n’entends rien.", "zh": "好吧。我没在打呼噜。你什么都没听见。", "start": 10.86, "end": 13.932},
+    {"id": "ep02-b-6", "speaker": "sfx", "fr": "", "zh": "", "start": 14.062, "end": 16.532, "text": "呼噜声又大了一点。咔哒，收音。"}
+   ]
    }
   ]
  }
