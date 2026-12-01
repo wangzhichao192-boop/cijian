@@ -972,5 +972,113 @@
         "evidence": "« Oui, mais en passant devant chez moi, tu peux fermer ma fenêtre ?"
       }
     ]
+  },
+  "r15": {
+    "paragraphs": [
+      "Au début, Hugo pense qu’il connaît bien son vélo. Mais samedi, en descendant la rue, il serre le frein et entend un bruit de canard. En plus, le pneu arrière est presque à plat. La boutique près de la gare est fermée, alors il pousse son vélo jusqu’à un atelier en face du marché.",
+      "À l’atelier, une bénévole lui montre quel outil utiliser pour régler le frein. Elle lui prête aussi une pompe pour gonfler le pneu. Hugo demande combien ça coûte. La bénévole lui explique qu’il n’y a pas de frais et qu’il peut rendre les outils en partant.",
+      "Au moment de repartir, Hugo essaie le frein. Cette fois, aucun bruit. Il appuie ensuite sur la sonnette : « Merci ! » Hugo regarde sa sonnette, puis la bénévole. Elle sourit.",
+      "« C’est un cadeau de mon fils. Il l’a mise sur ton vélo pendant que tu cherchais la pompe. Il a trouvé que le canard faisait trop de bruit. » Hugo lui propose de garder la sonnette, mais elle secoue la tête : « Garde-la. Ça lui fera plaisir d’entendre un merci qui roule. »"
+    ],
+    "questions": [
+      "Pourquoi Hugo pousse-t-il son vélo jusqu’à un atelier ?",
+      "Vrai ou faux ? Hugo doit payer pour utiliser les outils. Justifiez.",
+      "Remettez ces événements dans l’ordre : A. Hugo entend la sonnette ; B. Hugo pousse son vélo jusqu’à l’atelier ; C. La bénévole prête une pompe à Hugo.",
+      "Qui a mis la sonnette sur le vélo et à quel moment ?",
+      "Quels sont les deux problèmes du vélo au début ?",
+      "Comment la bénévole aide-t-elle Hugo à réparer son vélo ?",
+      "Racontez en trois phrases la surprise à la fin de la réparation."
+    ],
+    "answers": [
+      {
+        "fr": "A. La boutique est fermée et son vélo a besoin d’être réparé.",
+        "zh": "刹车有异响，后胎没气，平常去的店又关着。",
+        "evidence": "La boutique près de la gare est fermée, alors il pousse son vélo jusqu’à un atelier en face du marché."
+      },
+      {
+        "fr": "Faux. Il n’y a pas de frais. Il rend les outils en partant.",
+        "zh": "借工具免费，用完归还。",
+        "evidence": "La bénévole lui explique qu’il n’y a pas de frais et qu’il peut rendre les outils en partant."
+      },
+      {
+        "fr": "B → C → A.",
+        "zh": "先到工坊，借打气筒修车，临走试车时才听到车铃。",
+        "evidence": "Il appuie ensuite sur la sonnette : « Merci ! »"
+      },
+      {
+        "fr": "Le fils de la bénévole l’a mise sur le vélo pendant que Hugo cherchait la pompe.",
+        "zh": "是志愿者的儿子，趁于戈在找打气筒时装上的。",
+        "evidence": "Il l’a mise sur ton vélo pendant que tu cherchais la pompe."
+      },
+      {
+        "fr": "Le frein fait un bruit de canard et le pneu arrière est presque à plat.",
+        "zh": "一个是刹车怪响，一个是后胎快没气。",
+        "evidence": "En plus, le pneu arrière est presque à plat."
+      },
+      {
+        "fr": "Elle lui montre quel outil utiliser pour régler le frein. Elle lui prête aussi une pompe pour gonfler le pneu.",
+        "zh": "说清楚工具对刹车、打气筒对轮胎。",
+        "evidence": "Elle lui prête aussi une pompe pour gonfler le pneu."
+      },
+      {
+        "fr": "Le frein ne fait plus de bruit. Quand Hugo essaie la sonnette, elle dit « Merci ! ». Le fils de la bénévole l’a mise sur son vélo.",
+        "zh": "先说怪声消失，再讲车铃的声音和它的来历。",
+        "evidence": "Il appuie ensuite sur la sonnette : « Merci ! »"
+      }
+    ]
+  },
+  "r16": {
+    "paragraphs": [
+      "Zoé a prévu de retrouver son frère Sami au musée à quatre heures. L’entrée se trouve en face d’une boulangerie. En attendant son frère, elle sent une bonne odeur de gâteau et hésite devant la porte. Finalement, elle entre et commande deux parts pour le goûter.",
+      "À quatre heures, Sami arrive avec deux billets dans une main et une boîte dans l’autre. Il a lui aussi acheté du gâteau. Avant de rejoindre sa sœur, il a déjà goûté un petit morceau. « C’est pour vérifier la qualité », explique-t-il très sérieusement.",
+      "Ils voudraient manger sur la terrasse du musée, mais un agent leur montre un panneau près de l’entrée : « Merci de ne pas manger dans le musée. » Zoé ouvre sa boîte pour la refermer correctement. À côté d’eux, un petit garçon regarde les gâteaux et demande à son père : « Ils sont dans quelle salle, ceux-là ? »",
+      "Zoé rit et propose à Sami de faire une promenade après la visite. Ils trouveront bien un banc pour partager leurs quatre parts. Deux heures plus tard, ils ouvrent enfin les boîtes. Nouvelle découverte : il ne reste que trois parts entières. Sami montre celle à laquelle il manque un coin : « L’œuvre que j’ai étudiée en détail, c’est celle-ci. »"
+    ],
+    "questions": [
+      "Pourquoi Zoé entre-t-elle dans la boulangerie ?",
+      "Vrai ou faux ? Sami attend la fin de la visite pour goûter le gâteau. Justifiez.",
+      "Remettez ces événements dans l’ordre : A. Les deux ouvrent enfin les boîtes ; B. Zoé achète deux parts ; C. Un garçon prend les gâteaux pour des objets du musée.",
+      "Pourquoi Zoé et Sami ne mangent-ils pas sur la terrasse ?",
+      "Qu’est-ce que Zoé et Sami ont apporté chacun ?",
+      "Qu’est-ce que le petit garçon demande à son père ? Pourquoi est-ce drôle ?",
+      "Racontez la fin en trois phrases. Expliquez pourquoi il ne reste que trois parts entières."
+    ],
+    "answers": [
+      {
+        "fr": "B. Elle sent une bonne odeur de gâteau et décide d’acheter un goûter.",
+        "zh": "她闻到蛋糕香，犹豫后决定买两块。",
+        "evidence": "En attendant son frère, elle sent une bonne odeur de gâteau et hésite devant la porte."
+      },
+      {
+        "fr": "Faux. Il en goûte un morceau avant de rejoindre sa sœur.",
+        "zh": "见面之前他已经尝了一小块。",
+        "evidence": "Avant de rejoindre sa sœur, il a déjà goûté un petit morceau."
+      },
+      {
+        "fr": "B → C → A.",
+        "zh": "先买，入口处遇见误会，参观完才开盒。",
+        "evidence": "À côté d’eux, un petit garçon regarde les gâteaux et demande à son père : « Ils sont dans quelle salle, ceux-là ? »"
+      },
+      {
+        "fr": "Un panneau indique qu’on ne peut pas manger dans le musée.",
+        "zh": "工作人员指给他们看禁食告示。",
+        "evidence": "Ils voudraient manger sur la terrasse du musée, mais un agent leur montre un panneau près de l’entrée : « Merci de ne pas manger dans le musée. »"
+      },
+      {
+        "fr": "Zoé a apporté deux parts de gâteau. Sami est arrivé avec du gâteau et deux billets pour le musée.",
+        "zh": "两人都带了蛋糕。萨米还拿着两张票。",
+        "evidence": "À quatre heures, Sami arrive avec deux billets dans une main et une boîte dans l’autre."
+      },
+      {
+        "fr": "Il demande dans quelle salle sont les gâteaux. Il pense qu’ils font partie de l’exposition.",
+        "zh": "他把盒子里的蛋糕误当作博物馆里的展品。",
+        "evidence": "À côté d’eux, un petit garçon regarde les gâteaux et demande à son père : « Ils sont dans quelle salle, ceux-là ? »"
+      },
+      {
+        "fr": "Après la visite, ils ouvrent les boîtes. Trois parts sont entières, mais il manque un coin à la quatrième. Sami en a goûté un morceau avant la visite.",
+        "zh": "第四块依然在，只是萨米先尝掉了一个角。",
+        "evidence": "Nouvelle découverte : il ne reste que trois parts entières."
+      }
+    ]
   }
 }

@@ -4957,6 +4957,106 @@
         "meaning": "不加糖",
         "context": "Monsieur Moreau apporte un café sans sucre à Lina."
       }
+    ],
+    "r15": [
+      {
+        "wordId": "V0365",
+        "senseId": "V0365-meaning-01",
+        "meaning": "费用",
+        "context": "La bénévole lui explique qu’il n’y a pas de frais et qu’il peut rendre les outils en partant."
+      },
+      {
+        "wordId": "V1292",
+        "senseId": "V1292-01",
+        "meaning": "关着的",
+        "context": "La boutique près de la gare est fermée, alors il pousse son vélo jusqu’à un atelier en face du marché."
+      },
+      {
+        "wordId": "V1352",
+        "senseId": "V1352-meaning-01",
+        "meaning": "刹车、制动器",
+        "context": "Mais samedi, en descendant la rue, il serre le frein et entend un bruit de canard."
+      },
+      {
+        "wordId": "V1353",
+        "senseId": "V1353-meaning-01",
+        "meaning": "工作坊（动手学习的活动）",
+        "context": "La boutique près de la gare est fermée, alors il pousse son vélo jusqu’à un atelier en face du marché."
+      },
+      {
+        "wordId": "V1354",
+        "senseId": "V1354-meaning-01",
+        "meaning": "工具",
+        "context": "À l’atelier, une bénévole lui montre quel outil utiliser pour régler le frein."
+      },
+      {
+        "wordId": "V1355",
+        "senseId": "V1355-meaning-01",
+        "meaning": "给……充气",
+        "context": "Elle lui prête aussi une pompe pour gonfler le pneu."
+      },
+      {
+        "wordId": "V1356",
+        "senseId": "V1356-meaning-01",
+        "meaning": "轮胎",
+        "context": "En plus, le pneu arrière est presque à plat."
+      },
+      {
+        "wordId": "V0683",
+        "senseId": "V0683-01",
+        "meaning": "归还",
+        "context": "La bénévole lui explique qu’il n’y a pas de frais et qu’il peut rendre les outils en partant."
+      }
+    ],
+    "r16": [
+      {
+        "wordId": "V0648",
+        "senseId": "V0648-01",
+        "meaning": "计划",
+        "context": "Zoé a prévu de retrouver son frère Sami au musée à quatre heures."
+      },
+      {
+        "wordId": "V0740",
+        "senseId": "V0740-meaning-01",
+        "meaning": "位于",
+        "context": "L’entrée se trouve en face d’une boulangerie."
+      },
+      {
+        "wordId": "V0550",
+        "senseId": "V0550-meaning-01",
+        "meaning": "气味",
+        "context": "En attendant son frère, elle sent une bonne odeur de gâteau et hésite devant la porte."
+      },
+      {
+        "wordId": "V0404",
+        "senseId": "V0404-meaning-01",
+        "meaning": "犹豫",
+        "context": "En attendant son frère, elle sent une bonne odeur de gâteau et hésite devant la porte."
+      },
+      {
+        "wordId": "V0388",
+        "senseId": "V0388-meaning-01",
+        "meaning": "下午点心",
+        "context": "Finalement, elle entre et commande deux parts pour le goûter."
+      },
+      {
+        "wordId": "V0387",
+        "senseId": "V0387-meaning-01",
+        "meaning": "品尝",
+        "context": "Avant de rejoindre sa sœur, il a déjà goûté un petit morceau."
+      },
+      {
+        "wordId": "V0795",
+        "senseId": "V0795-meaning-01",
+        "meaning": "露台",
+        "context": "Ils voudraient manger sur la terrasse du musée, mais un agent leur montre un panneau près de l’entrée : « Merci de ne pas manger dans le musée. »"
+      },
+      {
+        "wordId": "V0210",
+        "senseId": "V0210-meaning-01",
+        "meaning": "发现；新发现的事物",
+        "context": "Nouvelle découverte : il ne reste que trois parts entières."
+      }
     ]
   }
 }
