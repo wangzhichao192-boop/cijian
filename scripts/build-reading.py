@@ -22,7 +22,7 @@ overview={}
 for line in record.split('## 学习事件总览',1)[1].split('<a id=',1)[0].splitlines():
  cells=[x.strip() for x in line.split('|')[1:-1]]
  if len(cells)==5:overview[cells[0]]=cells
-article_events={'01':'S001','02':'R002','03':'W001','04':'R004','05':'R005','06':'R006','08':'R008','09':'R009','10':'R010','11':'R012','12':'R013'}
+article_events={'01':'S001','02':'R002','03':'W001','04':'R004','05':'R005','06':'R006','08':'R008','09':'R009','10':'R010','11':'R012','12':'R013','13':'R014','14':'R015'}
 def completed(eid):
  cells=overview.get(eid,[])
  return bool(cells and ('全文已完成' in cells[3] or '已完成阅读' in cells[3]))
@@ -68,18 +68,23 @@ for file in sorted((workspace/'阅读文本').glob('*.md')):
  category,category_label,fmt=parse_article_meta(raw,num)
  scenes,paragraphs=parse_scenes(body)
  if scenes and fmt=='standard':fmt='micro-scenes'
- questions=next((v for k,v in sections.items() if k.startswith('Questions')),'')
+ questions='\n'.join(v for k,v in sections.items() if k.startswith('Questions'))
  translation=next((v for k,v in sections.items() if '译文' in k),'')
  notes=[clean(l[2:]) for k,v in sections.items() if any(x in k for x in (['词汇','表达','新词','复现'] if int(num)>=8 else ['词汇','表达','新词'])) for l in v.splitlines() if l.startswith('- ')]
  article={'id':'r'+num,'number':num,'title':title,'level':'A2','kind':'趣味拓展' if num in ('06','07') else '我的阅读','category':category,'categoryLabel':category_label,'format':fmt,'status':'已完成阅读' if completed(article_events.get(num)) else '已提交写作' if num=='03' else '待学习','paragraphs':paragraphs,'questions':[clean(x) for x in re.findall(r'^\d\. (.+)$',questions,re.M)],'translation':[clean(x) for x in translation.strip().split('\n\n') if x.strip()], 'notes':notes}
  if scenes:article['scenes']=scenes
  if article['questions']:
   reference=answer_source[article['id']]
+  if num in ('13','14'):
+   order='Remettez ces événements dans l’ordre.'
+   order_block=questions.split(order,1)[1].split('<details>',1)[0]
+   steps=re.findall(r'^   ([A-D]\. .+?)\.[ \t]*$',order_block,re.M)
+   article['questions']=[order[:-1]+' : '+' ; '.join(steps)+'.' if q==order else q for q in article['questions']]
   assert reference['paragraphs']==article['paragraphs'] and reference['questions']==article['questions'], 'Recheck answers after article edits: '+article['id']
   assert len(reference['answers'])==len(article['questions']) and all(x['fr'] and x['zh'] for x in reference['answers'])
   article['answers']=reference['answers']
- if num in ('11','12'):
-  article['titleZh']={'11':'大厅里的一局牌','12':'维克多的平面图'}[num]
+ if num in ('11','12','13','14'):
+  article['titleZh']={'11':'大厅里的一局牌','12':'维克多的平面图','13':'正式照','14':'隔着两层楼煮汤'}[num]
   audio_index=json.loads((root/'public/audio-index.json').read_text())['recordings']
   article['audioStatus']='ready' if '\n\n'.join(article['paragraphs']) in audio_index else 'pending'
  article['eventId']=article_events.get(num)

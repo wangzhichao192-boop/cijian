@@ -16,7 +16,7 @@ const hand = new Map(read('word-family-notes.tsv').trim().split('\n').map(line=>
 }));
 const names = new Set(`djibouti lucas emma sami lina karim nora paul amina samir lucie nicolas victor shanghai oscar valentine chamfort maya tom`.split(' '));
 const knownNoDerivation = {
- b:'大写 B 在这里是选项编号，按 A、B、C、D 顺序标记。', c:'C 在选项中是字母编号。', n:'字母 n 也可出现在 n’ 的省音形式里，需要看后面有没有动词。',
+ b:'大写 B 在这里是选项编号，按 A、B、C、D 顺序标记。', c:'C 在选项中是字母编号。', d:'D 在排序题中是事件编号。', n:'字母 n 也可出现在 n’ 的省音形式里，需要看后面有没有动词。',
  'aimer的条件式':'这个索引项指 aimer 的时态形式。条件式用 aimer- 加未完成过去时词尾，常用来委婉表达愿望。', sncf:'法国国营铁路公司的名称缩写，展开是 Société nationale des chemins de fer français。',
 };
 const grammatical = /^([dslnmtjc])'(.+)$/u;

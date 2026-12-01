@@ -63,6 +63,7 @@ appris
 approche
 apprécie
 armoire
+arrivera
 arrives
 arrivé
 arrivée
@@ -81,6 +82,7 @@ assoie
 assoit
 atlantique
 attache
+attendez
 attendons
 attendrons
 attends
@@ -95,6 +97,7 @@ aînée
 bains
 baisse
 baissé
+balai
 balcon
 bandes
 banque
@@ -132,6 +135,7 @@ calcul
 calendrier
 calmes
 camarade
+camille
 canal
 candidat
 carafe
@@ -141,6 +145,7 @@ cartes
 case
 casse
 cassée
+celle-ci
 celle-là
 celui
 censé
@@ -234,6 +239,9 @@ couvert
 coût
 crayons
 crevé
+crie
+crient
+crié
 croûte
 crue
 crème
@@ -265,6 +273,7 @@ devons
 dictionnaire
 difficultés
 différente
+dirait
 directement
 directrice
 dirigent
@@ -284,6 +293,7 @@ drôle
 duré
 dès
 débat
+débordé
 débutants
 décide
 décision
@@ -386,7 +396,9 @@ fini
 finissons
 finit
 florence
+flou
 floue
+flous
 fonctionne
 fonctions
 fond
@@ -410,6 +422,7 @@ fêtes
 gagner
 gagneras
 gagné
+gant
 garage
 garagiste
 gardien
@@ -434,6 +447,7 @@ grosse
 groupes
 grâce
 grèce
+gueule
 guichet
 guide
 guidée
@@ -482,6 +496,7 @@ invitation
 invités
 ira
 irons
+jambes
 janvier
 jardins
 jeu
@@ -535,6 +550,7 @@ madrid
 magasins
 mai
 mains
+maire
 maisons
 majorité
 maladie
@@ -565,6 +581,7 @@ meubles
 micros
 miel
 mien
+mijote
 minuit
 miroir
 mission
@@ -577,6 +594,7 @@ montre
 montrez
 montré
 morceaux
+moreau
 mouillé
 mozart
 mur
@@ -587,6 +605,8 @@ mène
 mètres
 médecine
 médicale
+ménage
+mérité
 nage
 nager
 naissance
@@ -615,8 +635,11 @@ novembre
 nuits
 numériques
 nécessaire
+objectif
 oblige
+occupée
 océan
+officielle
 offrent
 oiseaux
 opérations
@@ -640,6 +663,7 @@ paquet
 parce
 parking
 parles-tu
+parlez
 parmi
 parole
 pars-tu
@@ -759,14 +783,19 @@ préparons
 préparé
 présente
 présentons
+prévenez-moi
 prévenir
 prévenu
+prévenue
 prévue
 prête-moi
 prêtes
 prêts
+prêté
 publie
+puisse
 pull
+pyjama
 python
 pâtes
 pèse
@@ -782,6 +811,7 @@ ralentissent
 ramassons
 ramassées
 randonnée
+rang
 range
 rangé
 rangée
@@ -870,6 +900,7 @@ réparer
 réparti
 réparé
 réparée
+répond-il
 répondre
 réponse
 répète
@@ -968,6 +999,7 @@ territoires
 tes
 texte
 tien
+tirage
 tirages
 tirer
 toit
@@ -979,6 +1011,7 @@ traditions
 traiter
 trajets
 transports
+travaillait
 travaille
 travaillent
 travaillé
@@ -999,12 +1032,14 @@ utiliser
 utilises-tu
 valise
 vallée
+valmont
 vapeur
 vase
 vend
 vendeuse
 venez
 ventes
+venue
 venus
 verbe
 version
@@ -1012,6 +1047,7 @@ veux-tu
 victor
 vidal
 vider
+vides
 villes
 vingt-trois
 virage
@@ -1039,6 +1075,7 @@ voyageons
 voyager
 voyages
 voyageurs
+voyait
 voyelles
 voyons
 vu
@@ -1052,6 +1089,7 @@ yeux
 zone
 échanges
 écharpe
+éclaté
 écoles
 écris
 écrit
@@ -1066,6 +1104,7 @@ zone
 électricité
 élèves
 émission
+épluchures
 époque-là
 épuisée
 équipements
