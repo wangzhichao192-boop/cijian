@@ -407,5 +407,51 @@
     "preservesPitch": true,
     "sha256": "ebf085c501ab872d042c355b351c998af04861f133818572c46c0fedc4555b93",
     "method": "Word timestamps from alignment against the recorded French audio"
+  },
+  "r15": {
+    "src": "audio/a76e0cc6f28e65f0c250.mp3",
+    "paragraphs": [
+      "Au début, Hugo pense qu’il connaît bien son vélo. Mais samedi, en descendant la rue, il serre le frein et entend un bruit de canard. En plus, le pneu arrière est presque à plat. La boutique près de la gare est fermée, alors il pousse son vélo jusqu’à un atelier en face du marché.",
+      "À l’atelier, une bénévole lui montre quel outil utiliser pour régler le frein. Elle lui prête aussi une pompe pour gonfler le pneu. Hugo demande combien ça coûte. La bénévole lui explique qu’il n’y a pas de frais et qu’il peut rendre les outils en partant.",
+      "Au moment de repartir, Hugo essaie le frein. Cette fois, aucun bruit. Il appuie ensuite sur la sonnette : « Merci ! » Hugo regarde sa sonnette, puis la bénévole. Elle sourit.",
+      "« C’est un cadeau de mon fils. Il l’a mise sur ton vélo pendant que tu cherchais la pompe. Il a trouvé que le canard faisait trop de bruit. » Hugo lui propose de garder la sonnette, mais elle secoue la tête : « Garde-la. Ça lui fera plaisir d’entendre un merci qui roule. »"
+    ],
+    "paragraphStarts": [
+      0,
+      16.56,
+      29.3,
+      40.78
+    ],
+    "duration": 54.204,
+    "voice": "Hugo from Paris",
+    "model": "eleven_v4",
+    "normalPlaybackRate": 0.9,
+    "slowPlaybackRate": 0.8,
+    "preservesPitch": true,
+    "sha256": "a76e0cc6f28e65f0c250d6e5ebe12962bb4b4751552823b10a77854a05e61d87",
+    "method": "Word timestamps matched to the full French recording"
+  },
+  "r16": {
+    "src": "audio/373ba3a447ebed25daeb.mp3",
+    "paragraphs": [
+      "Zoé a prévu de retrouver son frère Sami au musée à quatre heures. L’entrée se trouve en face d’une boulangerie. En attendant son frère, elle sent une bonne odeur de gâteau et hésite devant la porte. Finalement, elle entre et commande deux parts pour le goûter.",
+      "À quatre heures, Sami arrive avec deux billets dans une main et une boîte dans l’autre. Il a lui aussi acheté du gâteau. Avant de rejoindre sa sœur, il a déjà goûté un petit morceau. « C’est pour vérifier la qualité », explique-t-il très sérieusement.",
+      "Ils voudraient manger sur la terrasse du musée, mais un agent leur montre un panneau près de l’entrée : « Merci de ne pas manger dans le musée. » Zoé ouvre sa boîte pour la refermer correctement. À côté d’eux, un petit garçon regarde les gâteaux et demande à son père : « Ils sont dans quelle salle, ceux-là ? »",
+      "Zoé rit et propose à Sami de faire une promenade après la visite. Ils trouveront bien un banc pour partager leurs quatre parts. Deux heures plus tard, ils ouvrent enfin les boîtes. Nouvelle découverte : il ne reste que trois parts entières. Sami montre celle à laquelle il manque un coin : « L’œuvre que j’ai étudiée en détail, c’est celle-ci. »"
+    ],
+    "paragraphStarts": [
+      0,
+      14.8,
+      28.12,
+      44.66
+    ],
+    "duration": 63.007,
+    "voice": "Hugo from Paris",
+    "model": "eleven_v4",
+    "normalPlaybackRate": 0.9,
+    "slowPlaybackRate": 0.8,
+    "preservesPitch": true,
+    "sha256": "373ba3a447ebed25daebc947b88b5407c29bf4ff7b142ba29a9667a52f88c796",
+    "method": "Word timestamps matched to the full French recording"
   }
 }
