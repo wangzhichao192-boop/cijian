@@ -2002,5 +2002,219 @@
         }
       }
     ]
+  },
+  "r13": {
+    "revision": 1,
+    "paragraphs": [
+      "Dans la petite commune de Valmont, les intempéries ont réveillé tout le quartier. Suite à de fortes précipitations, la rivière a débordé et a inondé la place. Plusieurs foyers ont subi une coupure d’eau. À huit heures, la mairie a prévenu les habitants : un plombier travaillait déjà pour rétablir l’eau courante.",
+      "Une équipe de bénévoles est venue aider au nettoyage. Camille, qui tient le journal du quartier, voulait prendre une photo pour remercier les bénévoles. Le maire lui a prêté une chaise pliante pour qu’elle puisse se placer un peu plus haut. Puis il a pris un balai. « Attendez, je vais me mettre au premier rang ! »",
+      "Au moment de la photo, un chien est passé en courant entre les jambes du maire. Il avait un gant de ménage dans la gueule. Tout le monde a éclaté de rire et Camille a bougé. Sur l’écran, le maire et son balai étaient flous. Pourtant, on voyait très bien le chien : lui, il s’était arrêté juste devant l’objectif.",
+      "De retour chez elle, Camille a demandé l’avis de sa sœur. « Tu veux un tirage de celle-ci ? Le maire est tout flou ! » Sa sœur a regardé la photo de plus près. « À mon avis, c’est la meilleure. Regarde le chien : on dirait qu’il vient de finir le nettoyage ! »",
+      "Le lendemain, Camille a affiché le tirage à la mairie. Sous la photo, elle a écrit : « Un grand merci à toute l’équipe. Le gant a été retrouvé. » Le maire est venu voir la photo et a aussitôt demandé un deuxième tirage. « Pour votre bureau ? » a demandé Camille. « Non, pour le chien. Il a bien mérité sa photo officielle. »"
+    ],
+    "items": [
+      {
+        "id": "r13-v1-m1",
+        "group": "mixed",
+        "type": "choice",
+        "fr": "Pourquoi Camille veut-elle prendre une photo ?",
+        "zh": "卡米耶为什么想拍照？",
+        "options": [
+          "Pour remercier les bénévoles.",
+          "Pour annoncer la coupure d’eau.",
+          "Pour retrouver le propriétaire du chien."
+        ],
+        "answer": {
+          "fr": "A. Pour remercier les bénévoles.",
+          "zh": "她想通过照片向志愿者道谢。第二段的 pour remercier les bénévoles 直接说明了拍照目的。",
+          "evidence": "Camille, qui tient le journal du quartier, voulait prendre une photo pour remercier les bénévoles."
+        }
+      },
+      {
+        "id": "r13-v1-m2",
+        "group": "mixed",
+        "type": "true-false",
+        "fr": "Vrai ou faux ? Sur la photo, on voit mieux le maire que le chien. Corrigez si nécessaire.",
+        "zh": "判断并纠正：照片上的镇长比狗清楚。",
+        "options": [],
+        "answer": {
+          "fr": "Faux. On voit mieux le chien.",
+          "zh": "第三段写到镇长和扫帚都模糊，但狗在镜头前停下来，拍得很清楚。",
+          "evidence": "Pourtant, on voyait très bien le chien"
+        }
+      },
+      {
+        "id": "r13-v1-m3",
+        "group": "mixed",
+        "type": "order",
+        "fr": "Remettez ces événements dans l’ordre : A. Camille montre la photo à sa sœur ; B. La mairie prévient les habitants ; C. Le maire demande un deuxième tirage ; D. Le chien passe entre les jambes du maire.",
+        "zh": "按时间排序：A 卡米耶给姐姐看照片；B 镇政府通知居民；C 镇长要第二份照片；D 狗从镇长两腿之间跑过。",
+        "options": [],
+        "answer": {
+          "fr": "B → D → A → C.",
+          "zh": "镇政府先通知居民。狗在拍照时跑过。卡米耶回家问姐姐的意见。第二天镇长要了第二张冲印照。",
+          "evidence": "De retour chez elle, Camille a demandé l’avis de sa sœur."
+        }
+      },
+      {
+        "id": "r13-v1-m4",
+        "group": "mixed",
+        "type": "short-answer",
+        "fr": "Pourquoi la sœur de Camille préfère-t-elle cette photo ?",
+        "zh": "卡米耶的姐姐为什么更喜欢这张照片？",
+        "options": [],
+        "answer": {
+          "fr": "Parce que le chien, avec le gant dans la gueule, a l’air d’avoir participé au nettoyage.",
+          "zh": "狗叼着手套，仿佛也帮忙打扫了。第四段她说 on dirait qu’il vient de finir le nettoyage。",
+          "evidence": "on dirait qu’il vient de finir le nettoyage !"
+        }
+      },
+      {
+        "id": "r13-v1-e1",
+        "group": "expression",
+        "type": "recall",
+        "fr": "Qu’est-ce qui s’est passé à Valmont avant l’arrivée des bénévoles ?",
+        "zh": "志愿者到来之前，瓦尔蒙发生了什么？",
+        "options": [],
+        "answer": {
+          "fr": "Il a beaucoup plu. La rivière a inondé la place et plusieurs foyers ont été privés d’eau. La mairie a prévenu les habitants.",
+          "zh": "可以按「暴雨 → 广场被淹、一些住户停水 → 镇政府通知」的顺序说。依据第 1 段。",
+          "evidence": "Suite à de fortes précipitations, la rivière a débordé et a inondé la place."
+        }
+      },
+      {
+        "id": "r13-v1-e2",
+        "group": "expression",
+        "type": "recall",
+        "fr": "Racontez ce qui se passe au moment où Camille prend la photo.",
+        "zh": "讲讲卡米耶按下快门时发生了什么。",
+        "options": [],
+        "answer": {
+          "fr": "Un chien est passé entre les jambes du maire avec un gant dans la gueule. Tout le monde a ri et Camille a bougé. Le maire était flou, mais le chien était bien net.",
+          "zh": "说出狗的动作、卡米耶的反应和照片的效果即可。依据第 3 段。",
+          "evidence": "Tout le monde a éclaté de rire et Camille a bougé."
+        }
+      },
+      {
+        "id": "r13-v1-e3",
+        "group": "expression",
+        "type": "retell",
+        "fr": "Racontez l’histoire en trois ou quatre phrases, jusqu’à la dernière réponse du maire.",
+        "zh": "用三四句复述故事，讲到镇长最后那句回答。",
+        "options": [],
+        "answer": {
+          "fr": "Après l’inondation, des bénévoles ont nettoyé la place. Camille a voulu les prendre en photo, mais un chien est arrivé avec un gant dans la gueule. Elle a affiché la photo à la mairie. Le maire a demandé un deuxième tirage pour le chien.",
+          "zh": "说清拍照的缘由、狗的插曲和第二张照片送给谁。依据第 1、2、3、5 段。",
+          "evidence": "Non, pour le chien. Il a bien mérité sa photo officielle."
+        }
+      }
+    ]
+  },
+  "r14": {
+    "revision": 1,
+    "paragraphs": [
+      "Samedi, Lina trouve un avis dans le hall de son immeuble : « Déjeuner dans la cour à midi. Nous disposons de deux grandes tables et d’une seule prise électrique. » Lina habite au deuxième étage. Elle a hâte de déjeuner avec ses voisins : d’habitude, ils se disent seulement bonjour dans l’escalier.",
+      "Lina descend dans la cour avec des légumes et un couteau. Sur une des tables, un petit panneau indique : « Ces assiettes sont à votre disposition. » Mais la seule prise est déjà occupée par la machine à café de Monsieur Moreau. « Je peux préparer la soupe chez moi, dit Lina. Prévenez-moi quand les voisins seront là. »",
+      "Chez elle, Lina fait bouillir l’eau, ajoute les légumes, puis baisse le feu. La soupe mijote doucement. Pendant ce temps, dans la cour, les voisins crient toutes les deux minutes : « Alors, la soupe ? » Ça commence à agacer Lina. Elle ouvre la fenêtre : « Si vous lui parlez moins fort, elle arrivera peut-être plus vite. »",
+      "À midi, quelqu’un crie : « Tout le monde est là ! » Lina descend enfin avec sa casserole. Un voisin jette les épluchures à la poubelle et met deux bouteilles vides dans le bac à verre. Monsieur Moreau apporte un café sans sucre à Lina. « Merci de m’avoir prévenue que tout le monde était là », lui dit-elle. « Euh… ce n’était pas moi », répond-il.",
+      "À ce moment-là, une voix crie de nouveau : « Alors, la soupe ? » Tout le monde lève la tête. C’est une petite fille au premier étage. Elle est encore en pyjama. « C’est moi qui ai crié ! Je peux descendre ? Depuis ce matin, j’entends parler de cette soupe. » Lina prend une assiette de plus. « Oui, mais en passant devant chez moi, tu peux fermer ma fenêtre ? Tout l’immeuble connaît déjà le menu. »"
+    ],
+    "items": [
+      {
+        "id": "r14-v1-m1",
+        "group": "mixed",
+        "type": "choice",
+        "fr": "Pourquoi Lina prépare-t-elle la soupe chez elle ?",
+        "zh": "莉娜为什么回家煮汤？",
+        "options": [
+          "Elle veut déjeuner dans son appartement.",
+          "La machine à café utilise déjà la seule prise de la cour.",
+          "Les voisins lui demandent de libérer une table."
+        ],
+        "answer": {
+          "fr": "B. La machine à café utilise déjà la seule prise de la cour.",
+          "zh": "第 2 段交代，院子唯一的插座已经被咖啡机占用，所以她提出回家做汤。",
+          "evidence": "Mais la seule prise est déjà occupée par la machine à café de Monsieur Moreau."
+        }
+      },
+      {
+        "id": "r14-v1-m2",
+        "group": "mixed",
+        "type": "true-false",
+        "fr": "Vrai ou faux ? Lina garde le feu fort après avoir ajouté les légumes. Justifiez.",
+        "zh": "莉娜加完蔬菜后一直用大火。判断并说明理由。",
+        "options": [],
+        "answer": {
+          "fr": "Faux. Elle baisse le feu, puis la soupe mijote doucement.",
+          "zh": "第 3 段先烧开水，加菜后调小火慢煮。",
+          "evidence": "La soupe mijote doucement."
+        }
+      },
+      {
+        "id": "r14-v1-m3",
+        "group": "mixed",
+        "type": "order",
+        "fr": "Remettez ces événements dans l’ordre : A. Un voisin range les bouteilles vides ; B. Lina lit un message dans le hall ; C. Lina répond aux voisins par la fenêtre.",
+        "zh": "按故事中的先后顺序排列。",
+        "options": [],
+        "answer": {
+          "fr": "B → C → A.",
+          "zh": "先看门厅的通知，接着在窗边回应邻居，最后开饭时有人收拾空瓶。见第 1、3、4 段。",
+          "evidence": "Un voisin jette les épluchures à la poubelle et met deux bouteilles vides dans le bac à verre."
+        }
+      },
+      {
+        "id": "r14-v1-m4",
+        "group": "mixed",
+        "type": "short-answer",
+        "fr": "Pourquoi la petite fille a-t-elle envie de descendre ?",
+        "zh": "小女孩为什么想下楼？",
+        "options": [],
+        "answer": {
+          "fr": "Elle entend parler de la soupe depuis le matin et a envie de se joindre aux voisins.",
+          "zh": "第 5 段里，她说自己从早上就一直听到大家谈这锅汤，随后问能不能下楼。",
+          "evidence": "Depuis ce matin, j’entends parler de cette soupe. »"
+        }
+      },
+      {
+        "id": "r14-v1-e1",
+        "group": "expression",
+        "type": "recall",
+        "fr": "Qu’est-ce que les voisins peuvent utiliser dans la cour pour le déjeuner ?",
+        "zh": "邻居们在院子里有哪些东西可以用来吃午饭？",
+        "options": [],
+        "answer": {
+          "fr": "Ils disposent de deux grandes tables. Il y a aussi des assiettes à leur disposition.",
+          "zh": "可以分别用 *disposer de* 和 *à la disposition de* 说出桌子和盘子。见第 1、2 段。",
+          "evidence": "Sur une des tables, un petit panneau indique : « Ces assiettes sont à votre disposition. »"
+        }
+      },
+      {
+        "id": "r14-v1-e2",
+        "group": "expression",
+        "type": "recall",
+        "fr": "Comment Lina prépare-t-elle sa soupe ? Qu’est-ce qui l’agace pendant ce temps ?",
+        "zh": "莉娜怎么煮汤？这期间什么事让她心烦？",
+        "options": [],
+        "answer": {
+          "fr": "Elle fait bouillir l’eau, ajoute les légumes et laisse mijoter la soupe à feu doux. Les voisins l’agacent parce qu’ils lui demandent sans arrêt si la soupe est prête.",
+          "zh": "记住「烧开、加菜、小火慢煮」，再说邻居一直催她。见第 3 段。",
+          "evidence": "Pendant ce temps, dans la cour, les voisins crient toutes les deux minutes : « Alors, la soupe ? »"
+        }
+      },
+      {
+        "id": "r14-v1-e3",
+        "group": "expression",
+        "type": "retell",
+        "fr": "Racontez en trois ou quatre phrases comment le déjeuner a réuni les voisins.",
+        "zh": "用三四句讲讲这顿午饭怎么把邻居们聚到了一起。",
+        "options": [],
+        "answer": {
+          "fr": "Lina a lu un avis dans le hall de son immeuble. Comme la seule prise dans la cour était occupée, elle a préparé la soupe chez elle. Les voisins lui ont parlé par la fenêtre pendant qu’elle faisait la cuisine. À midi, même une petite fille en pyjama a demandé à les rejoindre.",
+          "zh": "交代聚餐、回家做汤的原因、窗边的对话和小女孩加入即可。见第 1–3、5 段。",
+          "evidence": "« Oui, mais en passant devant chez moi, tu peux fermer ma fenêtre ?"
+        }
+      }
+    ]
   }
 }

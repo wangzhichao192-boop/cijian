@@ -4895,6 +4895,68 @@
         "meaning": "讨厌",
         "context": "Devant la gare, Alice descend et dit à son cousin : « Au moins, tu as vu les environs sans marcher, toi qui détestes ça ! »"
       }
+    ],
+    "r14": [
+      {
+        "wordId": "V0986",
+        "senseId": "V0986-01",
+        "meaning": "公寓楼",
+        "context": "Samedi, Lina trouve un avis dans le hall de son immeuble : « Déjeuner dans la cour à midi."
+      },
+      {
+        "wordId": "V0955",
+        "senseId": "V0955-01",
+        "meaning": "有……可供使用",
+        "context": "Nous disposons de deux grandes tables et d’une seule prise électrique. »"
+      },
+      {
+        "wordId": "V0071",
+        "senseId": "V0071-meaning-01",
+        "meaning": "期待、迫不及待做……",
+        "context": "Elle a hâte de déjeuner avec ses voisins : d’habitude, ils se disent seulement bonjour dans l’escalier."
+      },
+      {
+        "wordId": "V0957",
+        "senseId": "V0957-01",
+        "meaning": "可供你们使用",
+        "context": "Sur une des tables, un petit panneau indique : « Ces assiettes sont à votre disposition. »"
+      },
+      {
+        "wordId": "V0097",
+        "senseId": "V0097-meaning-01",
+        "meaning": "煮沸",
+        "context": "Chez elle, Lina fait bouillir l’eau, ajoute les légumes, puis baisse le feu."
+      },
+      {
+        "wordId": "V0509",
+        "senseId": "V0509-meaning-01",
+        "meaning": "小火慢炖",
+        "context": "La soupe mijote doucement."
+      },
+      {
+        "wordId": "V1238",
+        "senseId": "V1238-meaning-01",
+        "meaning": "惹恼、使烦躁",
+        "context": "Ça commence à agacer Lina."
+      },
+      {
+        "wordId": "V1003",
+        "senseId": "V1003-01",
+        "meaning": "垃圾桶",
+        "context": "Un voisin jette les épluchures à la poubelle et met deux bouteilles vides dans le bac à verre."
+      },
+      {
+        "wordId": "V1001",
+        "senseId": "V1001-meaning-01",
+        "meaning": "回收桶",
+        "context": "Un voisin jette les épluchures à la poubelle et met deux bouteilles vides dans le bac à verre."
+      },
+      {
+        "wordId": "V0723",
+        "senseId": "V0723-meaning-01",
+        "meaning": "不加糖",
+        "context": "Monsieur Moreau apporte un café sans sucre à Lina."
+      }
     ]
   }
 }

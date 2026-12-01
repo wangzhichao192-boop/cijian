@@ -1613,5 +1613,291 @@
         }
       ]
     }
+  ],
+  "r13": [
+    {
+      "text": "Dans la petite commune de Valmont, les intempéries ont réveillé tout le quartier. Suite à de fortes précipitations, la rivière a débordé et a inondé la place. Plusieurs foyers ont subi une coupure d’eau. À huit heures, la mairie a prévenu les habitants : un plombier travaillait déjà pour rétablir l’eau courante.",
+      "sentences": [
+        {
+          "fr": "Dans la petite commune de Valmont, les intempéries ont réveillé tout le quartier.",
+          "zh": "瓦尔蒙是个小镇，恶劣天气把整个街区的人都吵醒了。"
+        },
+        {
+          "fr": "Suite à de fortes précipitations, la rivière a débordé et a inondé la place.",
+          "zh": "一场大雨过后，河水漫出河岸，淹了广场。"
+        },
+        {
+          "fr": "Plusieurs foyers ont subi une coupure d’eau.",
+          "zh": "好几户人家遇到了停水。"
+        },
+        {
+          "fr": "À huit heures, la mairie a prévenu les habitants : un plombier travaillait déjà pour rétablir l’eau courante.",
+          "zh": "八点，镇政府通知居民：水管工已经在抢修，准备恢复自来水供应。"
+        }
+      ]
+    },
+    {
+      "text": "Une équipe de bénévoles est venue aider au nettoyage. Camille, qui tient le journal du quartier, voulait prendre une photo pour remercier les bénévoles. Le maire lui a prêté une chaise pliante pour qu’elle puisse se placer un peu plus haut. Puis il a pris un balai. « Attendez, je vais me mettre au premier rang ! »",
+      "sentences": [
+        {
+          "fr": "Une équipe de bénévoles est venue aider au nettoyage.",
+          "zh": "一队志愿者来帮忙清理。"
+        },
+        {
+          "fr": "Camille, qui tient le journal du quartier, voulait prendre une photo pour remercier les bénévoles.",
+          "zh": "负责街区小报的卡米耶想拍张照片，向志愿者道谢。"
+        },
+        {
+          "fr": "Le maire lui a prêté une chaise pliante pour qu’elle puisse se placer un peu plus haut.",
+          "zh": "镇长借给她一张折叠椅，好让她站得高一点。"
+        },
+        {
+          "fr": "Puis il a pris un balai.",
+          "zh": "然后他拿起一把扫帚。"
+        },
+        {
+          "fr": "« Attendez, je vais me mettre au premier rang ! »",
+          "zh": "“等等，我要站第一排！”"
+        }
+      ]
+    },
+    {
+      "text": "Au moment de la photo, un chien est passé en courant entre les jambes du maire. Il avait un gant de ménage dans la gueule. Tout le monde a éclaté de rire et Camille a bougé. Sur l’écran, le maire et son balai étaient flous. Pourtant, on voyait très bien le chien : lui, il s’était arrêté juste devant l’objectif.",
+      "sentences": [
+        {
+          "fr": "Au moment de la photo, un chien est passé en courant entre les jambes du maire.",
+          "zh": "就在拍照的一瞬间，一只狗从镇长两腿之间跑了过去。"
+        },
+        {
+          "fr": "Il avait un gant de ménage dans la gueule.",
+          "zh": "它嘴里叼着一只家务手套。"
+        },
+        {
+          "fr": "Tout le monde a éclaté de rire et Camille a bougé.",
+          "zh": "大家一下子笑了出来，卡米耶的手也动了。"
+        },
+        {
+          "fr": "Sur l’écran, le maire et son balai étaient flous.",
+          "zh": "屏幕上，镇长和扫帚都拍糊了。"
+        },
+        {
+          "fr": "Pourtant, on voyait très bien le chien : lui, il s’était arrêté juste devant l’objectif.",
+          "zh": "可狗却看得清清楚楚，因为它正好在镜头前停了下来。"
+        }
+      ]
+    },
+    {
+      "text": "De retour chez elle, Camille a demandé l’avis de sa sœur. « Tu veux un tirage de celle-ci ? Le maire est tout flou ! » Sa sœur a regardé la photo de plus près. « À mon avis, c’est la meilleure. Regarde le chien : on dirait qu’il vient de finir le nettoyage ! »",
+      "sentences": [
+        {
+          "fr": "De retour chez elle, Camille a demandé l’avis de sa sœur.",
+          "zh": "回到家，卡米耶问姐姐怎么看。"
+        },
+        {
+          "fr": "« Tu veux un tirage de celle-ci ?",
+          "zh": "“你想把这张印出来？"
+        },
+        {
+          "fr": "Le maire est tout flou ! »",
+          "zh": "镇长整个人都糊了！”"
+        },
+        {
+          "fr": "Sa sœur a regardé la photo de plus près.",
+          "zh": "姐姐凑近看了看照片。"
+        },
+        {
+          "fr": "« À mon avis, c’est la meilleure.",
+          "zh": "“我觉得这张最好。"
+        },
+        {
+          "fr": "Regarde le chien : on dirait qu’il vient de finir le nettoyage ! »",
+          "zh": "你看那条狗，简直像刚打扫完！”"
+        }
+      ]
+    },
+    {
+      "text": "Le lendemain, Camille a affiché le tirage à la mairie. Sous la photo, elle a écrit : « Un grand merci à toute l’équipe. Le gant a été retrouvé. » Le maire est venu voir la photo et a aussitôt demandé un deuxième tirage. « Pour votre bureau ? » a demandé Camille. « Non, pour le chien. Il a bien mérité sa photo officielle. »",
+      "sentences": [
+        {
+          "fr": "Le lendemain, Camille a affiché le tirage à la mairie.",
+          "zh": "第二天，卡米耶把冲印好的照片贴在镇政府办公楼里。"
+        },
+        {
+          "fr": "Sous la photo, elle a écrit : « Un grand merci à toute l’équipe.",
+          "zh": "她在照片下面写道：“谢谢全体队员。"
+        },
+        {
+          "fr": "Le gant a été retrouvé. »",
+          "zh": "手套已经找到。”"
+        },
+        {
+          "fr": "Le maire est venu voir la photo et a aussitôt demandé un deuxième tirage.",
+          "zh": "镇长来看照片，马上要再印一张。"
+        },
+        {
+          "fr": "« Pour votre bureau ? »",
+          "zh": "“放您办公室吗？”"
+        },
+        {
+          "fr": "a demandé Camille.",
+          "zh": "卡米耶问。"
+        },
+        {
+          "fr": "« Non, pour le chien.",
+          "zh": "“不，给狗。"
+        },
+        {
+          "fr": "Il a bien mérité sa photo officielle. »",
+          "zh": "它配得上这张正式照。”"
+        }
+      ]
+    }
+  ],
+  "r14": [
+    {
+      "text": "Samedi, Lina trouve un avis dans le hall de son immeuble : « Déjeuner dans la cour à midi. Nous disposons de deux grandes tables et d’une seule prise électrique. » Lina habite au deuxième étage. Elle a hâte de déjeuner avec ses voisins : d’habitude, ils se disent seulement bonjour dans l’escalier.",
+      "sentences": [
+        {
+          "fr": "Samedi, Lina trouve un avis dans le hall de son immeuble : « Déjeuner dans la cour à midi.",
+          "zh": "星期六，莉娜在公寓楼的门厅看到一则通知。「中午在院子里聚餐。"
+        },
+        {
+          "fr": "Nous disposons de deux grandes tables et d’une seule prise électrique. »",
+          "zh": "我们有两张大桌子可用，插座只有一个。」"
+        },
+        {
+          "fr": "Lina habite au deuxième étage.",
+          "zh": "莉娜住在三楼。"
+        },
+        {
+          "fr": "Elle a hâte de déjeuner avec ses voisins : d’habitude, ils se disent seulement bonjour dans l’escalier.",
+          "zh": "她迫不及待想和邻居一起吃饭，平时大家在楼梯上碰见，只是打个招呼。"
+        }
+      ]
+    },
+    {
+      "text": "Lina descend dans la cour avec des légumes et un couteau. Sur une des tables, un petit panneau indique : « Ces assiettes sont à votre disposition. » Mais la seule prise est déjà occupée par la machine à café de Monsieur Moreau. « Je peux préparer la soupe chez moi, dit Lina. Prévenez-moi quand les voisins seront là. »",
+      "sentences": [
+        {
+          "fr": "Lina descend dans la cour avec des légumes et un couteau.",
+          "zh": "莉娜带着蔬菜和一把刀下到院子里。"
+        },
+        {
+          "fr": "Sur une des tables, un petit panneau indique : « Ces assiettes sont à votre disposition. »",
+          "zh": "一张桌上的小牌子写着「这些盘子大家可以用」。"
+        },
+        {
+          "fr": "Mais la seule prise est déjà occupée par la machine à café de Monsieur Moreau.",
+          "zh": "唯一的插座已经被莫罗先生的咖啡机占了。"
+        },
+        {
+          "fr": "« Je peux préparer la soupe chez moi, dit Lina.",
+          "zh": "「我可以回家煮汤，」莉娜说。"
+        },
+        {
+          "fr": "Prévenez-moi quand les voisins seront là. »",
+          "zh": "「邻居们到了就告诉我。」"
+        }
+      ]
+    },
+    {
+      "text": "Chez elle, Lina fait bouillir l’eau, ajoute les légumes, puis baisse le feu. La soupe mijote doucement. Pendant ce temps, dans la cour, les voisins crient toutes les deux minutes : « Alors, la soupe ? » Ça commence à agacer Lina. Elle ouvre la fenêtre : « Si vous lui parlez moins fort, elle arrivera peut-être plus vite. »",
+      "sentences": [
+        {
+          "fr": "Chez elle, Lina fait bouillir l’eau, ajoute les légumes, puis baisse le feu.",
+          "zh": "莉娜回家把水烧开，加了蔬菜，然后把火调小。"
+        },
+        {
+          "fr": "La soupe mijote doucement.",
+          "zh": "汤慢慢炖着。"
+        },
+        {
+          "fr": "Pendant ce temps, dans la cour, les voisins crient toutes les deux minutes : « Alors, la soupe ? »",
+          "zh": "这时，院子里的邻居每隔两分钟就喊一声「汤好了没？」"
+        },
+        {
+          "fr": "Ça commence à agacer Lina.",
+          "zh": "莉娜开始觉得有点烦。"
+        },
+        {
+          "fr": "Elle ouvre la fenêtre : « Si vous lui parlez moins fort, elle arrivera peut-être plus vite. »",
+          "zh": "她打开窗户说「你们跟汤说话小声点，它说不定还能来得快一点。」"
+        }
+      ]
+    },
+    {
+      "text": "À midi, quelqu’un crie : « Tout le monde est là ! » Lina descend enfin avec sa casserole. Un voisin jette les épluchures à la poubelle et met deux bouteilles vides dans le bac à verre. Monsieur Moreau apporte un café sans sucre à Lina. « Merci de m’avoir prévenue que tout le monde était là », lui dit-elle. « Euh… ce n’était pas moi », répond-il.",
+      "sentences": [
+        {
+          "fr": "À midi, quelqu’un crie : « Tout le monde est là ! »",
+          "zh": "中午，有人喊「人都到齐啦！」"
+        },
+        {
+          "fr": "Lina descend enfin avec sa casserole.",
+          "zh": "莉娜终于端着锅下楼。"
+        },
+        {
+          "fr": "Un voisin jette les épluchures à la poubelle et met deux bouteilles vides dans le bac à verre.",
+          "zh": "一个邻居把菜皮扔进垃圾桶，又把两个空瓶放进玻璃回收桶。"
+        },
+        {
+          "fr": "Monsieur Moreau apporte un café sans sucre à Lina.",
+          "zh": "莫罗先生给莉娜端来一杯不加糖的咖啡。"
+        },
+        {
+          "fr": "« Merci de m’avoir prévenue que tout le monde était là », lui dit-elle.",
+          "zh": "莉娜对他说「谢谢你告诉我人都到齐了。」"
+        },
+        {
+          "fr": "« Euh… ce n’était pas moi », répond-il.",
+          "zh": "「呃……不是我。」他回答。"
+        }
+      ]
+    },
+    {
+      "text": "À ce moment-là, une voix crie de nouveau : « Alors, la soupe ? » Tout le monde lève la tête. C’est une petite fille au premier étage. Elle est encore en pyjama. « C’est moi qui ai crié ! Je peux descendre ? Depuis ce matin, j’entends parler de cette soupe. » Lina prend une assiette de plus. « Oui, mais en passant devant chez moi, tu peux fermer ma fenêtre ? Tout l’immeuble connaît déjà le menu. »",
+      "sentences": [
+        {
+          "fr": "À ce moment-là, une voix crie de nouveau : « Alors, la soupe ? »",
+          "zh": "这时又有个声音喊「汤好了没？」"
+        },
+        {
+          "fr": "Tout le monde lève la tête.",
+          "zh": "大家抬头一看。"
+        },
+        {
+          "fr": "C’est une petite fille au premier étage.",
+          "zh": "原来是楼上一个小女孩。"
+        },
+        {
+          "fr": "Elle est encore en pyjama.",
+          "zh": "她还穿着睡衣。"
+        },
+        {
+          "fr": "« C’est moi qui ai crié !",
+          "zh": "「刚才是我喊的！"
+        },
+        {
+          "fr": "Je peux descendre ?",
+          "zh": "我能下来吗？"
+        },
+        {
+          "fr": "Depuis ce matin, j’entends parler de cette soupe. »",
+          "zh": "我从早上就一直听你们说这锅汤。」"
+        },
+        {
+          "fr": "Lina prend une assiette de plus.",
+          "zh": "莉娜又拿了一个盘子。"
+        },
+        {
+          "fr": "« Oui, mais en passant devant chez moi, tu peux fermer ma fenêtre ?",
+          "zh": "「来吧。不过路过我家时，能帮我关一下窗吗？"
+        },
+        {
+          "fr": "Tout l’immeuble connaît déjà le menu. »",
+          "zh": "整栋楼都知道今天吃什么了。」"
+        }
+      ]
+    }
   ]
 }
