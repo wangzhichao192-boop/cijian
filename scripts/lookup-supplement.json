@@ -1246,5 +1246,118 @@
     "lemma": "étape",
     "meaning": "步骤、阶段（复数）",
     "pos": "阅读题辅助知识"
+  },
+  "descendant": {
+    "lemma": "descendre",
+    "meaning": "下行、往下走；en descendant 表示一边下坡一边……"
+  },
+  "serre": {
+    "lemma": "serrer",
+    "meaning": "捏紧；serrer le frein 表示捏刹车"
+  },
+  "canard": {
+    "lemma": "canard",
+    "meaning": "鸭子"
+  },
+  "arrière": {
+    "lemma": "arrière",
+    "meaning": "后部、后方；le pneu arrière 指后轮轮胎"
+  },
+  "bénévole": {
+    "lemma": "bénévole",
+    "meaning": "志愿者，无偿提供帮助的人"
+  },
+  "appuie": {
+    "lemma": "appuyer",
+    "meaning": "按、压；appuyer sur 指按下"
+  },
+  "sonnette": {
+    "lemma": "sonnette",
+    "meaning": "铃；这里指自行车车铃"
+  },
+  "cherchais": {
+    "lemma": "chercher",
+    "meaning": "找，搜寻；未完成过去时"
+  },
+  "cherchait": {
+    "lemma": "chercher",
+    "meaning": "找，搜寻；未完成过去时"
+  },
+  "garde-la": {
+    "lemma": "garder",
+    "meaning": "把它留着；garde 是命令式，la 代指车铃"
+  },
+  "pousse-t-il": {
+    "lemma": "pousser",
+    "meaning": "他推；主谓倒装，t 用来连读"
+  },
+  "aide-t-elle": {
+    "lemma": "aider",
+    "meaning": "她帮助；主谓倒装，t 用来连读"
+  },
+  "zoé": {
+    "lemma": "Zoé",
+    "meaning": "佐伊；人名",
+    "pos": "专名"
+  },
+  "attendant": {
+    "lemma": "attendre",
+    "meaning": "等待；en attendant 表示在等待的时候"
+  },
+  "explique-t-il": {
+    "lemma": "expliquer",
+    "meaning": "他解释说；主谓倒装，t 用来连读"
+  },
+  "sérieusement": {
+    "lemma": "sérieusement",
+    "meaning": "认真地、严肃地"
+  },
+  "voudraient": {
+    "lemma": "vouloir",
+    "meaning": "他们想要；条件式，语气比较委婉"
+  },
+  "refermer": {
+    "lemma": "refermer",
+    "meaning": "重新关上、盖上"
+  },
+  "correctement": {
+    "lemma": "correctement",
+    "meaning": "正确地、妥当地"
+  },
+  "ceux-là": {
+    "lemma": "ceux-là",
+    "meaning": "那些；阳性复数指示代词"
+  },
+  "trouveront": {
+    "lemma": "trouver",
+    "meaning": "将会找到；简单将来时"
+  },
+  "banc": {
+    "lemma": "banc",
+    "meaning": "长椅"
+  },
+  "partager": {
+    "lemma": "partager",
+    "meaning": "分享；分着吃"
+  },
+  "entières": {
+    "lemma": "entier",
+    "meaning": "完整的；阴性复数形式"
+  },
+  "laquelle": {
+    "lemma": "laquelle",
+    "meaning": "关系代词阴性单数；à laquelle 回指前面的那块蛋糕"
+  },
+  "étudiée": {
+    "lemma": "étudier",
+    "meaning": "研究了；这里过去分词与前置的阴性直接宾语 l’œuvre 配合"
+  },
+  "mangent-ils": {
+    "lemma": "manger",
+    "meaning": "他们吃；主谓倒装"
+  },
+  "quatrième": {
+    "lemma": "quatrième",
+    "meaning": "第四；la quatrième 指第四块蛋糕"
   }
 }
