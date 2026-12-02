@@ -329,5 +329,162 @@
         "zh": "她从尼斯寄出一张明信片。"
       }
     ]
+  },
+  "descendre": {
+    "pos": "动词",
+    "connection": "所有常见义项都从「从高处往下走」生发：人走下楼梯是下楼，迈下车厢踏板是下车，气温和价格往下掉是下降；后面直接跟物品名词时转为及物用法「把东西搬下来」。特别记住复合时态分界线：自己往下走／下车用 être（je suis descendu），把东西搬下来用 avoir（j’ai descendu les cartons）。",
+    "senses": [
+      {
+        "meaning": "下来、下楼",
+        "pattern": "descendre au rez-de-chaussée / descendre à pied",
+        "form": "descend",
+        "fr": "Elle descend au rez-de-chaussée pour prendre son courrier.",
+        "zh": "她下到一楼取信。"
+      },
+      {
+        "meaning": "下车、下船、下飞机",
+        "pattern": "descendre du bus / du train / de voiture",
+        "form": "descends",
+        "fr": "Je descends du bus au prochain arrêt.",
+        "zh": "我在下一站下公交车。"
+      },
+      {
+        "meaning": "（气温、价格、水平）下降、降低",
+        "pattern": "descendre à + 数值 / descendre sous zéro",
+        "form": "descendue",
+        "fr": "La température est descendue à deux degrés cette nuit.",
+        "zh": "昨晚气温降到了两度。"
+      },
+      {
+        "meaning": "把……搬下来、拿下来（及物，复合时态用 avoir）",
+        "pattern": "descendre quelque chose à la cave / dans la rue",
+        "form": "descendu",
+        "fr": "J’ai descendu les cartons à la cave ce matin.",
+        "zh": "我今天早上把纸箱搬到地下室了。"
+      },
+      {
+        "meaning": "下榻、住进（旅馆或亲友家）；源自、出身于",
+        "pattern": "descendre à l’hôtel / descendre d’une famille",
+        "form": "descendu",
+        "fr": "Lors de son séjour à Lyon, il est descendu dans un petit hôtel.",
+        "zh": "在里昂停留期间，他下榻在一家小旅馆里。"
+      }
+    ]
+  },
+  "empêcher": {
+    "pos": "动词",
+    "connection": "核心画面是「把脚绊住，让动作进行不下去」：拦住别人做某事是 empêcher quelqu’un de faire，拦住某事发生是 empêcher quelque chose；换成反身形式 s’empêcher de 则是「拦住自己不去做什么（克制）」，口语里最常见于否定式 ne pas pouvoir s’empêcher de（忍不住……）。",
+    "senses": [
+      {
+        "meaning": "阻止、妨碍（某人做某事）",
+        "pattern": "empêcher quelqu’un de + 不定式",
+        "form": "empêche",
+        "fr": "La pluie nous empêche de pique-niquer dans le parc.",
+        "zh": "这场雨让我们没法在公园野餐。"
+      },
+      {
+        "meaning": "防止、阻挡（某事发生）",
+        "pattern": "empêcher quelque chose / empêcher que + 虚拟式",
+        "form": "empêche",
+        "fr": "Ce mur empêche l’eau d’entrer dans la maison.",
+        "zh": "这堵墙挡住了水，不让它流进屋里。"
+      },
+      {
+        "meaning": "克制住自己；忍不住（常用于否定式）",
+        "pattern": "ne pas pouvoir s’empêcher de + 不定式",
+        "form": "empêcher",
+        "fr": "En lisant son message, je n’ai pas pu m’empêcher de sourire.",
+        "zh": "读到她的消息时，我忍不住笑了。"
+      }
+    ]
+  },
+  "rendre": {
+    "pos": "动词",
+    "connection": "rendre 的核心画面是「把东西交回去，或把某种结果交出来」：把书交回原主是「归还」，把多余的钱交回顾客手里是「找零」，让某人进入某种状态是「使……变得」，把自己交到某地去（se rendre à）是「前往」，给自己交一份明白账（se rendre compte）则是「意识到」。",
+    "senses": [
+      {
+        "meaning": "归还、交还；交作业／交卷",
+        "pattern": "rendre quelque chose à quelqu’un",
+        "form": "rendre",
+        "fr": "Je dois rendre ce livre à la bibliothèque avant samedi.",
+        "zh": "我得在周六之前把这本书还给图书馆。"
+      },
+      {
+        "meaning": "找零钱",
+        "pattern": "rendre la monnaie",
+        "form": "rendu",
+        "fr": "Le caissier m’a rendu trois euros de monnaie.",
+        "zh": "收银员找了我三欧元零钱。"
+      },
+      {
+        "meaning": "使……变得……（后接形容词，不用 faire）",
+        "pattern": "rendre quelqu’un / quelque chose + 形容词",
+        "form": "rend",
+        "fr": "Cette bonne nouvelle me rend très heureux.",
+        "zh": "这个好消息让我非常开心。"
+      },
+      {
+        "meaning": "前往、去往（反身动词，较书面）",
+        "pattern": "se rendre à / dans / chez + 地点",
+        "form": "rendus",
+        "fr": "Nous nous sommes rendus à la gare très tôt.",
+        "zh": "我们一大早就赶去了火车站。"
+      },
+      {
+        "meaning": "意识到；帮个忙；拜访（高频固定搭配）",
+        "pattern": "se rendre compte de / rendre service / rendre visite à",
+        "form": "rendu",
+        "fr": "Elle s’est rendu compte de son erreur aussitôt.",
+        "zh": "她立刻意识到了自己的错误。"
+      },
+      {
+        "meaning": "呈现、传达、翻译（效果或文意）；投降（se rendre）",
+        "pattern": "rendre une idée / rendre un texte / se rendre",
+        "form": "rend",
+        "fr": "Cette photo rend bien la lumière du matin.",
+        "zh": "这张照片把清晨的光线呈现得很好。"
+      }
+    ]
+  },
+  "toucher": {
+    "pos": "动词",
+    "connection": "从「手指轻轻碰到」这一具体触感出发，往三个方向自然延展：① 碰到人或物 → 触摸、击中、波及；② 碰到人的心坎 → 打动、使感动；③ 手终于摸到钱款 → 领取、拿到（工资、补助、奖金）。带介词 à 的 toucher à 常表示「动别人东西、篡改或临近终点」。",
+    "senses": [
+      {
+        "meaning": "触摸、碰（加 à 常表乱动或触及）",
+        "pattern": "toucher quelque chose / ne pas toucher à",
+        "form": "touche",
+        "fr": "Ne touche pas au four, il est encore très chaud.",
+        "zh": "别碰烤箱，它还很烫。"
+      },
+      {
+        "meaning": "领取、拿到（工资、补助、奖金等钱款）",
+        "pattern": "toucher un salaire / une bourse / une prime",
+        "form": "touche",
+        "fr": "Elle touche son salaire à la fin du mois.",
+        "zh": "她在月底领工资。"
+      },
+      {
+        "meaning": "打动、触动、使感动",
+        "pattern": "toucher quelqu’un / être touché par",
+        "form": "touché",
+        "fr": "Ton petit mot m’a beaucoup touché.",
+        "zh": "你的那张小纸条让我非常感动。"
+      },
+      {
+        "meaning": "波及、影响、击中（灾害、疾病、问题）",
+        "pattern": "être touché par + 事件 / 灾害",
+        "form": "touchés",
+        "fr": "Plusieurs quartiers ont été touchés par la coupure d’électricité.",
+        "zh": "好几个街区都受到了停电影响。"
+      },
+      {
+        "meaning": "触及、涉及（话题）；临近终点",
+        "pattern": "toucher un sujet / toucher à sa fin",
+        "form": "touchent",
+        "fr": "Les vacances touchent bientôt à leur fin.",
+        "zh": "假期很快就要结束了。"
+      }
+    ]
   }
 }

@@ -773,4 +773,124 @@ export const WORD_SPOTLIGHTS = {
   memoryImage: '人来人往穿过去（passer）的地方（-age）就是 un passage——巴黎 19 世纪带玻璃顶的「拱廊街」就叫 les passages couverts。',
   simpleTip: '规律：-age 结尾的法语名词绝大多数是阳性（un passage，un voyage，un village；少数例外如 une page / une image / une plage）。',
  },
+ descendre: {
+  breakdown: {
+   formula: 'descendre ← 拉丁语 dēscendere = dē- + scandere',
+   latin: '拉丁语 dēscendere（向下攀走、下来）',
+   parts: [
+    {piece: 'de-', meaning: '向下、离开高处', en: 'de-'},
+    {piece: '-scendre', meaning: '攀登、一步步跨（拉丁 scandere）', en: 'ascend / scale'},
+   ],
+  },
+  englishLinks: [
+   {en: 'descend', note: '完全同源：de-（向下）+ scend（攀）→ 走下来、下降'},
+   {en: 'descendant', note: '顺着族谱往下走的人 → 后代、子孙（法语 un descendant）'},
+   {en: 'ascend / escalator', note: '共享拉丁词根 scandere（攀登）：往上攀就是法语 ascenseur（电梯）、escalier（楼梯）、escalader（攀登）'},
+  ],
+  memoryImage: '拉丁语 scandere 是「一步步跨着攀爬」：往上跨（ad-）得到电梯 ascenseur，往下跨（de-）就是 descendre。法语把「下车」也说成 descendre du bus，就像早年坐马车要一步步踩踏板「走下来」。再把「人往下走」引申成温度、价格往下走，或手把箱子搬下来，全部义项就一脉打通。',
+  simpleTip: '助动词铁律：自己往下走／下车（不及物）用 être（je suis descendu du train）；把东西搬下来（及物带直宾）改用 avoir（j’ai descendu les cartons）。',
+  derivedCollocations: [
+   {
+    word: 'une descente',
+    pos: '阴性名词',
+    intro: 'descendre 的常用派生名词，指下坡路段、下降过程或下车：',
+    items: [
+     {fr: 'en descente', zh: '在下坡路段'},
+     {fr: 'une descente rapide', zh: '迅速下降／俯冲'},
+     {fr: 'la descente du train', zh: '下火车'},
+     {fr: 'descendre du bus au prochain arrêt', zh: '下一站下公交车'},
+    ],
+   },
+  ],
+ },
+ 'empêcher': {
+  breakdown: {
+   formula: 'empêcher ← 拉丁语 impedicāre = in- + pedica',
+   latin: '晚期拉丁语 impedicāre（用脚镣绊住）← pēs / pedis（脚）',
+   parts: [
+    {piece: 'em- (in-)', meaning: '套进、加在……上', en: 'im- / in-'},
+    {piece: '-pêcher (pedica)', meaning: '脚镣、捕兽脚套（绝不是钓鱼 pêcher！）', en: 'impede / pedal'},
+   ],
+  },
+  englishLinks: [
+   {en: 'impede / impediment', note: '正宗同源亲兄弟！拉丁语 in- + ped-（绊住脚）→ 妨碍、阻碍（直接对应法语 empêcher / un empêchement）'},
+   {en: 'pedal / pedestrian', note: '共享拉丁词根 pēs / ped-（脚）：脚踩的踏板、步行的行人'},
+   {en: 'dispatch', note: '源自反义同根法语词 dépêcher（dé- 解开脚镣 → 赶快、迅速派出）！'},
+  ],
+  memoryImage: '先避开最大拼写陷阱：empêcher 跟「钓鱼 pêcher」（拉丁语 piscis 鱼）毫无关系！它真正的画面是给脚套上脚镣（in- + pedica）让人迈不开步——「阻止、妨碍」。把前缀 em- 换成相反的 dé-（解开），就立刻得到超高频反义亲兄弟 se dépêcher（解开脚镣 → 赶快）！',
+  simpleTip: '一对亲兄弟打包背：empêcher = 套脚镣（阻止，必配 empêcher qn de faire）；se dépêcher = 解脚镣（赶快）！口语高频句：je ne peux pas m’empêcher de…（我忍不住……）。',
+  derivedCollocations: [
+   {
+    word: 'un empêchement',
+    pos: '阳性名词',
+    intro: '法语请假、改约最地道的词——指突发阻碍或「临时有事」：',
+    items: [
+     {fr: 'avoir un empêchement', zh: '临时有事／抽不开身'},
+     {fr: 'en cas d’empêchement', zh: '如因故不能出席'},
+     {fr: 'empêcher quelqu’un de dormir', zh: '吵得某人睡不着'},
+     {fr: 'ne pas pouvoir s’empêcher de rire', zh: '忍不住笑出声'},
+    ],
+   },
+  ],
+ },
+ rendre: {
+  breakdown: {
+   formula: 'rendre ← 通俗拉丁语 *rendere（由 reddere 受 prendre 影响演变）',
+   latin: '拉丁语 reddere = re-（回、还）+ dare（给、交出）',
+   parts: [
+    {piece: 're-', meaning: '交回、回报、反过来', en: 're-'},
+    {piece: '-dre (dare)', meaning: '给、交付（鼻音 n 受 prendre 牵引加入）', en: 'render / data'},
+   ],
+  },
+  englishLinks: [
+   {en: 'render', note: '几乎一一对应！英语 render（render useless 使无用、3D render 渲染呈现、render a service 提供帮助）正是从法语 rendre 借去的'},
+   {en: 'surrender', note: 'sur-（交出）+ render → 把自己交出去，即「投降」（对应法语 se rendre）'},
+   {en: 'rendezvous', note: '直接借自法语命令式 rendez-vous（字面「把你们自己交到那里去」→ 约会、预约）'},
+  ],
+  memoryImage: '抓住两个核心画面就能通吃 90% 的高频用法：①「交回原处」→ 还书（rendre un livre）、找零（rendre la monnaie）、交卷（rendre sa copie）、帮忙（rendre service）；②「交出结果（= 英语 render）」→ 使人开心（rendre heureux）、呈现画面效果（un rendu）。',
+  simpleTip: '避坑两条：①「使某人 + 形容词」用法语 rendre（rendre triste 让人难过），不能直译成 faire triste；② se rendre 后接地点是「前往」（se rendre à la gare），不接地点则是「投降」。',
+  derivedCollocations: [
+   {
+    word: 'un rendu',
+    pos: '阳性名词',
+    intro: 'rendre 的过去分词名词化，指最终呈现出的效果、渲染图或汇报纪要：',
+    items: [
+     {fr: 'un compte rendu', zh: '会议纪要、报告、书评'},
+     {fr: 'le rendu des couleurs', zh: '色彩呈现效果'},
+     {fr: 'rendre la monnaie', zh: '找零钱'},
+     {fr: 'rendre visite à quelqu’un', zh: '拜访／看望某人'},
+    ],
+   },
+  ],
+ },
+ toucher: {
+  breakdown: {
+   formula: 'toucher ← 古法语 tochier（轻敲、触碰）',
+   latin: '源自通俗拉丁语／拟声词根 *tokk-（轻轻一叩）',
+   parts: [
+    {piece: 'touch-', meaning: '轻敲、触及、落到身上', en: 'touch'},
+    {piece: '-er', meaning: '第一组规则动词后缀', en: '(verb)'},
+   ],
+  },
+  englishLinks: [
+   {en: 'touch', note: '英语 touch 直接借自古法语 tochier！两门语言共享「触摸、打动、涉及」等绝大多数引申义'},
+   {en: 'touché', note: '英语原样借用法语过去分词 touché——原是击剑喊「击中了！」，日常用来承认「被你说中了、一针见血」'},
+   {en: 'retouch / untouchable', note: '分别对应法语 retoucher（修图、微调润色）和 intouchable（不可触碰的）'},
+  ],
+  memoryImage: '一根手指轻轻一碰（touch）：碰到物体表面是「触摸」，碰到人的心坎是「打动（être touché）」，手摸到钞票是「领取工资／补助（toucher un salaire）」，被风暴或停电碰到是「波及（être touché par）」。只要有「触到／落到身上」的感觉，就能顺理成章用 toucher。',
+  simpleTip: '辨清加不加 à：toucher un salaire（不加 à）＝ 领工资；ne touche pas à ça（加 à）＝ 别乱动那样东西；toucher à sa fin ＝ 接近尾声。',
+  derivedCollocations: [
+   {
+    word: 'une touche',
+    pos: '阴性名词',
+    intro: '从「手指轻按一下」引申出键盘按键、画作一笔、风格的一抹韵味：',
+    items: [
+     {fr: 'appuyer sur une touche', zh: '按一个按键'},
+     {fr: 'une touche d’humour', zh: '一丝幽默感'},
+     {fr: 'toucher un salaire', zh: '领工资'},
+     {fr: 'toucher à sa fin', zh: '接近尾声'},
+    ],
+   },
+  ],
+ },
 };

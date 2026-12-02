@@ -2,11 +2,11 @@ import {createTopicHub as createTopics} from './topic-hub.js?v=20261129-drama2';
 import {createReaderPlayer,paragraphStart,recordingFor} from './audio.js?v=20261129-drama2';
 import {translateIcon} from './ui.js?v=20261127-p1';
 import {escapeHtml as esc,isReading,isPlan,isEnrollment,isForgotten,isReviewAction,isReviewArticle,readingAssignments,senseKey,dayKey,reviewSchedule,studyKey,isShortReading,completedSenses} from './core.js?v=20261127-p1';
-import {bare,normalizeForm,makeContextEngine,makeWordIndex,tokens,sentences,targetStart} from './context.js?v=20261129-comp1';
+import {bare,normalizeForm,cleanComponentLemma,makeContextEngine,makeWordIndex,tokens,sentences,targetStart} from './context.js?v=20261129-comp1';
 import {feedbackCard,reviewSensesByWord} from './sense-feedback.js?v=20261127-p1';
-import {createWordHelp} from './word-help.js?v=20261129-drama2';
-import {createWordPages} from './word-pages.js?v=20261127-p1';
-import {emptyWordHelpData,wordHelpFields,wordHelpShard} from './word-help-data.js?v=20261127-p1';
+import {createWordHelp} from './word-help.js?v=20261202-s1';
+import {createWordPages} from './word-pages.js?v=20261202-s1';
+import {emptyWordHelpData,emptyKnowledgeBundle,expandLookupIndex,wordHelpFields,wordHelpShard} from './word-help-data.js?v=20261202-s1';
 import {renderExercisePanel,formatExercisesForCopy,saveExerciseDraft,parseOrderExercise} from './reading-exercises.js?v=20261127-p1';
 
 export function buildWeakIndex(events,masteredOps=[]){
@@ -84,14 +84,14 @@ export function createReading({data,assetVersion='',setView,getState,announce,on
  let selected=null,selectedBook=null,section=(new URLSearchParams(location.search).has('body')||new URLSearchParams(location.search).has('topic'))?'topics':'shorts',marks=true,sourceWord=null,sourceParagraph=null,rendered=null,startedAt=new Date().toISOString();
  const byId=new Map(data.words.map(w=>[w.id,w])),player=createReaderPlayer(announce),expanded=new Set();
  const reviewSenses=reviewSensesByWord(data.cards);
- const bundle={...emptyWordHelpData(),articles:Object.create(null),contexts:Object.create(null),notes:Object.create(null),components:Object.create(null),knowledge:null};
+ const bundle={...emptyWordHelpData(),articles:Object.create(null),contexts:Object.create(null),notes:Object.create(null),components:Object.create(null),knowledge:emptyKnowledgeBundle()};
  const shards=new Map(),relatedEntries=new Set(),shardRelatedEntries=new Set(),lexiconWithUses=new Set(),words=data.words.filter(w=>!w.studyCatalog);
  const loadedArticles=new Set(),articleRequests=new Map(),loadedTopics=new Set(),topicRequests=new Map();
  const exerciseStateByArticle=new Map();
  const completionStateByArticle=new Map();
  const sceneDoneByArticle=new Map();
  const index=makeWordIndex(words);
- let contextEngine,helpRequest,contextRequest,knowledgeRequest,glossaryRequest,glossaryLoaded=false,fullHelp=false,fullContexts=false;
+ let contextEngine,helpRequest,contextRequest,knowledgeRequest,glossaryRequest,knowledgeLoaded=false,glossaryLoaded=false,fullHelp=false,fullContexts=false;
  let weakCache={key:null,index:null};
  function ensureContextEngine(){
   return contextEngine??=makeContextEngine({words,cards:data.cards.filter(c=>!byId.get(c.wordId)?.studyCatalog)},bundle.glossary,bundle.lexicon,bundle.curated,index);
@@ -100,16 +100,22 @@ export function createReading({data,assetVersion='',setView,getState,announce,on
   const r=ensureContextEngine().resolve(sentence,token,start,settings);
   if(!r.known&&bundle.knowledge){
    const norm=normalizeForm(token||'');
-   const elided=norm.match(/^(?:l|d|j|t|m|s|n|c|qu)['’](.+)$/);
+   const elided=norm.match(/^(?:l|d|j|t|m|s|n|c|qu|jusqu)['’](.+)$/);
    const surface=elided?elided[1]:norm;
-   const mapped=bundle.knowledge.surfaceMap?.[norm]||bundle.knowledge.surfaceMap?.[surface];
+   const clitic=surface.replace(/-(?:le|la|les|moi|toi|lui|nous|vous|leur|en|y|il|elle|on|t-il|t-elle|t-on|ci|là)$/,'');
+   const mapped=bundle.knowledge.surfaceMap?.[norm]||bundle.knowledge.surfaceMap?.[surface]||(clitic!==surface?bundle.knowledge.surfaceMap?.[clitic]:null);
    if(mapped){
     const w=index.find(mapped.lemma);
     return {...r,lemma:mapped.lemma,pos:mapped.pos||w?.pos||r.pos,meaning:mapped.meaning,reason:mapped.reason||r.reason,wordId:w?.id||null,known:true,precise:true,referenceOnly:!w};
    }
-   const ref=bundle.knowledge.references?.[bare(surface)]||bundle.knowledge.references?.[bare(norm)];
+   const refFor=k=>bundle.knowledge.references?.[k]||bundle.knowledge.refStubs?.[k];
+   const ref=refFor(bare(surface))||refFor(bare(norm))||(clitic!==surface?refFor(bare(clitic)):null);
    if(ref){
     return {...r,lemma:ref.lemma,pos:ref.pos||r.pos,meaning:ref.meaning,known:true,precise:true,referenceOnly:true};
+   }
+   if(clitic!==surface){
+    const base=ensureContextEngine().resolve(sentence,clitic,start,{...settings,components:true});
+    if(base.known)return {...base,token,reason:base.reason||`句中形式 ${token} → ${base.lemma}`};
    }
   }
   return r;
@@ -168,6 +174,11 @@ export function createReading({data,assetVersion='',setView,getState,announce,on
  function mergeWordHelp(shard){
   if(fullHelp)return;
   for(const field of wordHelpFields)if(shard[field])Object.assign(bundle[field],shard[field]);
+  if(shard.knowledge){
+   for(const section of ['entries','references','roots','contrasts']){
+    if(shard.knowledge[section])Object.assign(bundle.knowledge[section],shard.knowledge[section]);
+   }
+  }
   for(const key of shard.relatedEntries||[]){relatedEntries.add(key);shardRelatedEntries.add(key);}
  }
  function prepareArticle(id){
@@ -209,14 +220,25 @@ export function createReading({data,assetVersion='',setView,getState,announce,on
   return topicRequests.get(key);
  }
  function prepareKnowledge(){
-  if(bundle.knowledge)return Promise.resolve(bundle.knowledge);
+  if(knowledgeLoaded)return Promise.resolve(bundle.knowledge);
   if(!knowledgeRequest){
-   knowledgeRequest=fetchJson('word-knowledge.json').then(wk=>{
-    bundle.knowledge=wk;
+   knowledgeRequest=fetchJson('lookup-index.json').then(compact=>{
+    const {knowledge,knownKeys}=expandLookupIndex(compact);
+    Object.assign(bundle.knowledge.surfaceMap,knowledge.surfaceMap);
+    Object.assign(bundle.knowledge.refStubs,knowledge.refStubs);
+    for(const key of knowledge.enrollable)bundle.knowledge.enrollable.add(key);
+    for(const key of knownKeys)relatedEntries.add(key);
+    knowledgeLoaded=true;
+    return bundle.knowledge;
+   }).catch(()=>fetchJson('word-knowledge.json').then(wk=>{
+    for(const section of ['entries','references','roots','contrasts','surfaceMap']){
+     if(wk[section])Object.assign(bundle.knowledge[section],wk[section]);
+    }
     for(const key of Object.keys(wk.references||{}))relatedEntries.add(key);
     for(const key of Object.keys(wk.entries||{}))relatedEntries.add(key);
-    return wk;
-   }).catch(()=>{
+    knowledgeLoaded=true;
+    return bundle.knowledge;
+   })).catch(()=>{
     knowledgeRequest=null;
     return null;
    });
@@ -241,11 +263,11 @@ export function createReading({data,assetVersion='',setView,getState,announce,on
  prepareGlossary();
  function prepareWord(lemma,word){
   const pending=[];
-  if(!bundle.knowledge)pending.push(prepareKnowledge());
-  const key=bare(lemma||'');
-  const pureRef=(!word||word.studyCatalog)&&key&&bundle.knowledge?.references?.[key]&&!bundle.details?.[key]&&!bundle.topicDetails?.[key]&&!bundle.lexicon[key]&&!shardRelatedEntries.has(key);
-  if(!fullHelp&&!pureRef){
-   const ids=[...new Set([lemma,word?.word].filter(Boolean).map(wordHelpShard))];
+  if(!knowledgeLoaded)pending.push(prepareKnowledge());
+  if(!fullHelp){
+   const clean=cleanComponentLemma(lemma||'');
+   const stem=(clean||bare(lemma||'')).replace(/\s+(?:à|de)$/,'');
+   const ids=[...new Set([lemma,word?.word,clean,stem].filter(Boolean).map(wordHelpShard))];
    for(const id of ids){
     const req=loadShard('word-help',id,mergeWordHelp);
     if(req)pending.push(req);
@@ -563,5 +585,14 @@ export function createReading({data,assetVersion='',setView,getState,announce,on
  function refreshProgress(){if(selected){const a=data.articles.find(x=>x.id===selected);if(a)renderProgress(a);}}
  document.addEventListener('change',e=>{if(e.target.id==='reading-marks'){marks=e.target.checked;refreshMarks();}});
  async function openArticle(id,paragraph,wordId){const a=data.articles.find(a=>a.id===id);if(!a||!Number.isInteger(paragraph)||paragraph<0||paragraph>=a.paragraphs.length||!await prepareArticle(id))return;startedAt=new Date().toISOString();selected=id;sourceParagraph=paragraph;sourceWord=wordId;rendered=null;setView('reading');const target=document.getElementById('reading-paragraph-'+paragraph);target?.scrollIntoView({block:'center'});target?.focus({preventScroll:true});}
- return{render,journal,text,openArticle,refreshMarks,refreshProgress,prepareKnowledge,prefetchQuizCard,getKnowledge:()=>bundle.knowledge,openWord:help.openWord,openLemma:help.openLemma,openSenseHistory:help.openSenseHistory,refreshHelp:help.refresh,leave(){player.hide('reading');help.close();}};
+ function syncStudyCatalog(newWords=[],newCards=[]){
+  for(const w of newWords)byId.set(w.id,w);
+  for(const c of newCards){
+   if(!reviewSenses.has(c.wordId))reviewSenses.set(c.wordId,new Map());
+   reviewSenses.get(c.wordId).set(senseKey(c),c);
+  }
+  help.syncCatalog(newWords,newCards);
+  wordPages.syncCatalog(newCards);
+ }
+ return{render,journal,text,openArticle,refreshMarks,refreshProgress,prepareKnowledge,prefetchQuizCard,syncStudyCatalog,getKnowledge:()=>bundle.knowledge,openWord:help.openWord,openLemma:help.openLemma,openSenseHistory:help.openSenseHistory,refreshHelp:help.refresh,leave(){player.hide('reading');help.close();}};
 }

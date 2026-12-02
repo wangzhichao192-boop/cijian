@@ -14,6 +14,11 @@
     "meaning": "靠着、倚着",
     "pos": "过去分词"
   },
+  "caissier": {
+    "lemma": "caissier",
+    "meaning": "收银员",
+    "pos": "阳性名词"
+  },
   "cassé": {
     "lemma": "casser",
     "meaning": "断了、坏了",
@@ -38,6 +43,11 @@
     "lemma": "convenir",
     "meaning": "合适、适合",
     "pos": "动词"
+  },
+  "degrés": {
+    "lemma": "degré",
+    "meaning": "度、度数",
+    "pos": "阳性名词复数"
   },
   "dragon": {
     "lemma": "dragon",
@@ -69,9 +79,19 @@
     "meaning": "燕子",
     "pos": "阴性名词复数"
   },
+  "lisant": {
+    "lemma": "lire",
+    "meaning": "阅读、读（现在分词）",
+    "pos": "动词"
+  },
   "observons": {
     "lemma": "observer",
     "meaning": "我们观察",
+    "pos": "动词"
+  },
+  "pique-niquer": {
+    "lemma": "pique-niquer",
+    "meaning": "野餐",
     "pos": "动词"
   },
   "points": {

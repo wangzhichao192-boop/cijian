@@ -5,8 +5,8 @@ import {progressChanged,opsDigest} from '../public/sync.js';
 import {readFileSync,readdirSync} from 'node:fs';
 import {bare,makeWordIndex,sentences} from '../public/context.js';
 import {createWordPages} from '../public/word-pages.js';
-import {withStudyCatalog,escapeHtml} from '../public/core.js';
-import {wordHelpShard} from '../public/word-help-data.js';
+import {withStudyCatalog,escapeHtml,validateBackup,studyEnrollment,studyKey,studiedWordIds} from '../public/core.js';
+import {wordHelpShard,studyShardId,expandLookupIndex} from '../public/word-help-data.js';
 import {buildWordHelpShards} from '../scripts/word-help-shards.mjs';
 import {buildWeakIndex,latestWeakEvent} from '../public/reading.js';
 
@@ -62,12 +62,12 @@ test('exact guide entries remain findable under filters and aliases do not hide 
 
 test('word pages render identical content from the selected shard without loading the full dictionary',()=>{
  const read=file=>JSON.parse(readFileSync(new URL(`../public/${file}.json`,import.meta.url),'utf8'));
- const base=read('data'),bundle=read('reader-help');
+ const base=read('data'),wk=read('word-knowledge'),bundle={...read('reader-help'),knowledge:wk};
  const data=withStudyCatalog(base,read('study-data'));
  const engine=makeWordIndex(base.words);
  const services={data,engine,text:escapeHtml,audio:()=>''};
  const full=createWordPages({...services,bundle});
- const shards=buildWordHelpShards(base,bundle);
+ const shards=buildWordHelpShards(base,bundle,wk);
  const pages=shards.map(shard=>{
   const known=new Set(shard.relatedEntries);
   return createWordPages({...services,bundle:shard,hasRelatedEntry:key=>known.has(key)});
@@ -105,7 +105,7 @@ test('per-article help bundles match full reader-data contexts and stay tiny',()
 
 test('per-topic help bundles match full reader-help for every body and kitchen word',()=>{
  const read=file=>JSON.parse(readFileSync(new URL(`../public/${file}`,import.meta.url),'utf8'));
- const base=read('data.json'),bundle=read('reader-help.json');
+ const base=read('data.json'),wk=read('word-knowledge.json'),bundle={...read('reader-help.json'),knowledge:wk};
  const data=withStudyCatalog(base,read('study-data.json'));
  const engine=makeWordIndex(base.words);
  const services={data,engine,text:escapeHtml,audio:()=>''};
@@ -164,4 +164,41 @@ test('opsDigest is order-independent and detects preference changes',()=>{
  const b={wordId:'V0002',saved:false,changedAt:'2026-11-26T00:00:00Z',operationId:'op2'};
  assert.equal(opsDigest({favoriteOps:[a,b],masteredOps:[]}),opsDigest({favoriteOps:[b,a],masteredOps:[]}));
  assert.notEqual(opsDigest({favoriteOps:[a],masteredOps:[]}),opsDigest({favoriteOps:[{...a,saved:false}],masteredOps:[]}));
+});
+
+test('sharded lookup-index and study-core stay lean while hydrating any enrolled reference word on demand',()=>{
+ const readRaw=rel=>readFileSync(new URL(`../public/${rel}`,import.meta.url),'utf8');
+ const studyCoreRaw=readRaw('study-core.json');
+ const lookupIndexRaw=readRaw('lookup-index.json');
+ assert.ok(Buffer.byteLength(studyCoreRaw)<200*1024,`study-core.json too large: ${Buffer.byteLength(studyCoreRaw)}`);
+ assert.ok(Buffer.byteLength(lookupIndexRaw)<750*1024,`lookup-index.json too large: ${Buffer.byteLength(lookupIndexRaw)}`);
+
+ const wk=JSON.parse(readRaw('word-knowledge.json'));
+ const {knowledge,knownKeys}=expandLookupIndex(JSON.parse(lookupIndexRaw));
+ assert.equal(Object.keys(knowledge.refStubs).length,Object.keys(wk.references).length);
+ assert.equal(Object.keys(knowledge.surfaceMap).length,Object.keys(wk.surfaceMap).length);
+ assert.ok(knownKeys.length>=Object.keys(wk.references).length);
+
+ const base=JSON.parse(readRaw('data.json'));
+ const core=JSON.parse(studyCoreRaw);
+ const fullStudy=JSON.parse(readRaw('study-data.json'));
+ assert.equal(core.totalCatalogWords,fullStudy.words.length);
+ const data=withStudyCatalog(base,core);
+ const history=[...JSON.parse(readRaw('card-history.json')),...core.history];
+
+ for(const lemma of ['empêcher','escalader','touchant','intouchable','onde']){
+  const id=studyKey(lemma);
+  assert.ok(knowledge.enrollable.has(lemma),`lookup-index missing enrollable key: ${lemma}`);
+  const shard=JSON.parse(readRaw(`study-shards/${studyShardId(id)}.json`));
+  const w=shard.words.find(x=>x.id===id);
+  const c=shard.cards.find(x=>x.wordId===id);
+  assert.ok(w&&c,`missing word/card in study-shard for ${lemma}`);
+  const hydratedWords=[...data.words,w];
+  const hydratedCards=[...data.cards,c];
+  const hydratedHistory=[...history,...shard.history];
+  const ev=studyEnrollment({wordId:id,lemma,meaning:w.meaning},{id:'sharded:'+lemma,sessionId:'study:'+lemma,at:'2026-12-02T10:00:00.000Z'});
+  const checked=validateBackup({version:1,events:[ev],favorites:[]},hydratedCards,hydratedWords,hydratedHistory);
+  assert.equal(checked.events.length,1);
+  assert.equal(studiedWordIds(hydratedWords,checked.events).has(id),true);
+ }
 });

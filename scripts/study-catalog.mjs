@@ -105,8 +105,8 @@ export function buildStudyCatalog(index, reader, articles, previous = {}, extraR
   if (activeIds.has(id)) continue;
   const ex = ref.examples?.[0];
   if (!ex?.fr || !chinese(ex.zh)) continue;
-  const cands = referenceCandidateForms(key, ref);
-  const hit = cands.find(form => targetStart(ex.fr, form) >= 0);
+  const cands = [...(ex.form ? [ex.form] : []), ...referenceCandidateForms(key, ref)];
+  const hit = cands.find(form => form && targetStart(ex.fr, form) >= 0);
   if (!hit) { gaps.push(ref.lemma); continue; }
   const at = targetStart(ex.fr, hit);
   const target = ex.fr.slice(at, at + hit.length);

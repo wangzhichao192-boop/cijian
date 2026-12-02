@@ -12,7 +12,7 @@ import {execFileSync} from 'node:child_process';
 const ROOT = path.resolve(new URL('..', import.meta.url).pathname);
 const PUBLIC_DIR = path.join(ROOT, 'public');
 const OUT_DIR = path.join(ROOT, '_site');
-const EXCLUDE_TOP = new Set(['reader-data.json', 'reader-help.json', '.DS_Store']);
+const EXCLUDE_TOP = new Set(['reader-data.json', 'reader-help.json', 'word-knowledge.json', 'study-data.json', '.DS_Store']);
 
 if (!process.argv.includes('--skip-reader-build')) {
  execFileSync(process.execPath, [path.join(ROOT, 'scripts/build-reader.mjs')], {
@@ -55,10 +55,13 @@ const required = [
  'github-sync.js',
  'github-auth-ui.js',
  'data.json',
+ 'study-core.json',
+ 'study-shards/0.json',
+ 'lookup-index.json',
+ 'word-help/0.json',
  'glossary.json',
  'audio-index.json',
  'build-meta.json',
- 'word-knowledge.json',
  'article-help/topic-body.json',
  'audio/drama-ep01-part1.mp3',
 ];
@@ -72,5 +75,5 @@ console.log(JSON.stringify({
  outDir: '_site',
  files: fileCount,
  sizeMB: Number((totalBytes / (1024 * 1024)).toFixed(2)),
- excludedLegacyBundles: ['reader-data.json', 'reader-help.json'],
+ excludedLegacyBundles: ['reader-data.json', 'reader-help.json', 'word-knowledge.json', 'study-data.json'],
 }));

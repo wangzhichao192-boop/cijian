@@ -1,4 +1,4 @@
-import {bare,sentences,tokens,resolvePhraseComponents} from '../public/context.js';
+import {bare,cleanComponentLemma,sentences,tokens,resolvePhraseComponents} from '../public/context.js';
 import {emptyWordHelpData} from '../public/word-help-data.js';
 
 function collectTexts(list,contextTarget,metaTarget=contextTarget){
@@ -65,8 +65,10 @@ export function buildArticleHelp(article,{articles,contexts,translations,notes,l
  };
 }
 
-export function buildTopicHelp(topicData,{data,bundle,extraTexts=[]}){
+export function buildTopicHelp(topicData,{data,bundle,wordKnowledge=null,extraTexts=[]}){
+ const wk=wordKnowledge||bundle.knowledge||null;
  const out=emptyWordHelpData();
+ if(wk)out.knowledge={entries:Object.create(null),references:Object.create(null),roots:Object.create(null),contrasts:Object.create(null)};
  const targetLemmas=new Set((topicData.words||[]).map(w=>bare(w.fr)));
  const words=new Map(data.words.map(word=>[word.id,word]));
  const targetWordIds=new Set(data.words.filter(w=>targetLemmas.has(bare(w.word))).map(w=>w.id));
@@ -89,6 +91,21 @@ export function buildTopicHelp(topicData,{data,bundle,extraTexts=[]}){
    if(field!=='wordNotes')addTranslations(value);
   }
  }
+ if(wk){
+  for(const lemma of targetLemmas){
+   const entry=wk.entries?.[lemma];
+   if(entry){
+    out.knowledge.entries[lemma]=entry;
+    if(entry.rootFamilyId&&wk.roots?.[entry.rootFamilyId])out.knowledge.roots[entry.rootFamilyId]=wk.roots[entry.rootFamilyId];
+    if(entry.contrastId&&wk.contrasts?.[entry.contrastId])out.knowledge.contrasts[entry.contrastId]=wk.contrasts[entry.contrastId];
+   }
+   const ref=wk.references?.[lemma];
+   if(ref){
+    out.knowledge.references[lemma]=ref;
+    addTranslations(ref.examples);
+   }
+  }
+ }
  for(const word of data.words){
   if(targetWordIds.has(word.id))addTranslations(word.examples);
  }
@@ -104,8 +121,23 @@ export function buildTopicHelp(topicData,{data,bundle,extraTexts=[]}){
  }
  const families=[
   ...['lexicon','wordLexicon','topicDetails','commonSenses'].flatMap(field=>Object.values(out[field]).flatMap(value=>value.family||[])),
-  ...Object.values(out.wordNotes).flatMap(value=>value.explanation?.family||[])
+  ...Object.values(out.wordNotes).flatMap(value=>value.explanation?.family||[]),
+  ...(out.knowledge?[
+   ...Object.values(out.knowledge.roots).flatMap(r=>r.members||[]),
+   ...Object.values(out.knowledge.contrasts).flatMap(c=>c.items||[]),
+   ...Object.values(out.knowledge.references).flatMap(r=>r.related||[]),
+   ...Object.values(out.knowledge.entries).flatMap(e=>(e.derivedCollocations||[]).map(c=>({word:c.word}))),
+  ]:[])
  ];
- out.relatedEntries=[...new Set(families.map(word=>bare(word.fr||word.word)))].filter(key=>bundle.lexicon[key]||bundle.details[key]||bundle.topicDetails[key]);
+ const relatedKeysFor=raw=>{
+  const stripped=(raw||'').trim().replace(/\s*[（(][^）)]*[）)]\s*$/,'').replace(/\s*\+\s*(?:不定式|名词|从句|动词|infinitif|inf\.?|n\.?).*$/i,'').trim();
+  const cleaned=cleanComponentLemma(stripped);
+  const stem=(cleaned||bare(stripped)).replace(/\s+(?:à|de)$/,'');
+  const out=[bare(raw||''),bare(stripped),cleaned,stem].filter(Boolean);
+  if(stripped.includes('/'))for(const p of stripped.split(/\s*\/\s*/))if(bare(p))out.push(bare(p));
+  if(/^[a-zà-ÿœ'-]+,\s*[a-zà-ÿœ'-]+$/i.test(stripped))out.push(bare(stripped.split(/,\s*/)[0]));
+  return out;
+ };
+ out.relatedEntries=[...new Set(families.flatMap(word=>relatedKeysFor(word.fr||word.word)))].filter(key=>bundle.lexicon[key]||bundle.details[key]||bundle.topicDetails[key]||wk?.references?.[key]||wk?.entries?.[key]);
  return out;
 }

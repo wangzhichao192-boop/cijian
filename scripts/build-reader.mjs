@@ -14,7 +14,8 @@ import {buildStudyCatalog} from './study-catalog.mjs';
 import {buildSiteWordDetails} from './site-word-details.mjs';
 import {buildWordGuides} from './word-guides.mjs';
 import {buildCompleteWordNotes} from './complete-word-notes.mjs';
-import {buildWordHelpShards} from './word-help-shards.mjs';
+import {buildWordHelpShards,buildLookupIndex} from './word-help-shards.mjs';
+import {buildStudyShards} from './study-shards.mjs';
 import {buildArticleHelp,buildTopicHelp} from './article-help.mjs';
 import {buildWordKnowledge} from './build-word-knowledge.mjs';
 import {wordHelpShard,wordHelpShardCount} from '../public/word-help-data.js';
@@ -127,12 +128,19 @@ result.dictionarySenses=JSON.parse(fs.readFileSync('scripts/dictionary-senses.js
 // Dictionary examples have their own target sense and do not create study entries.
 const exampleGlosses=JSON.parse(fs.readFileSync('scripts/sense-example-glosses.json','utf8'));
 for(const [lemma,word] of Object.entries(commonSenses)){
+ const defaultPos=word.pos||'名词';
  for(const sense of word.senses){
   translations[sense.fr]=sense.zh;
-  const matches=tokens(sense.fr).filter(t=>[lemma,lemma+'s'].includes(bare(t.text)));
+  const formTarget=sense.form?normalizeForm(sense.form):null;
+  const baseForms=[lemma,lemma+'s',lemma+'x',lemma+'e',lemma+'es'].map(bare);
+  const matches=tokens(sense.fr).filter(t=>{
+   const nt=normalizeForm(t.text),bt=bare(t.text);
+   if(formTarget)return nt===formTarget||bt===bare(formTarget)||nt.endsWith("'"+formTarget);
+   return baseForms.includes(bt);
+  });
   if(!matches.length)throw Error('Missing '+lemma+' in '+sense.fr);
   for(const token of matches){
-   (curatedContexts[sense.fr]??={})[token.start]={lemma,pos:'名词',meaning:sense.meaning,reason:sense.pattern};
+   (curatedContexts[sense.fr]??={})[token.start]={lemma,pos:sense.pos||defaultPos,meaning:sense.meaning,reason:sense.pattern};
   }
   for(const token of tokens(sense.fr)){
    const extra=exampleGlosses[token.text];
@@ -155,14 +163,47 @@ const studyPath='public/study-data.json';
 const studyCatalog=buildStudyCatalog(index,result,data.articles,fs.existsSync(studyPath)?JSON.parse(fs.readFileSync(studyPath)):{},wordKnowledge.payload.references);
 if(studyCatalog.gaps.length)throw Error('Missing independent study examples: '+studyCatalog.gaps.join(', '));
 fs.writeFileSync(studyPath,JSON.stringify(studyCatalog));
+const studyShards=buildStudyShards(studyCatalog,data);
+const studyCoreJson=JSON.stringify(studyShards.core);
+fs.writeFileSync('public/study-core.json',studyCoreJson);
+fs.mkdirSync('public/study-shards',{recursive:true});
+studyShards.shards.forEach((shard,i)=>{
+ fs.writeFileSync(`public/study-shards/${i}.json`,JSON.stringify(shard));
+});
+const lookupIndexJson=JSON.stringify(buildLookupIndex({data,bundle:result,wordKnowledge:wordKnowledge.payload,enrollableKeys:studyShards.enrollableKeys}));
+fs.writeFileSync('public/lookup-index.json',lookupIndexJson);
 Object.assign(result.coverage,{enrollableEntries:studyCatalog.cards.length,studyGaps:studyCatalog.gaps.length});
 fs.writeFileSync('public/reader-data.json',JSON.stringify(result));
 const {contexts:fullContexts,...helpData}=result;
 fs.writeFileSync('public/reader-help.json',JSON.stringify(helpData));
 fs.mkdirSync('public/word-help',{recursive:true});
-buildWordHelpShards(data,result).forEach((shard,index)=>{
+buildWordHelpShards(data,result,wordKnowledge.payload).forEach((shard,index)=>{
  fs.writeFileSync(`public/word-help/${index}.json`,JSON.stringify(shard));
 });
+const wkPayload=wordKnowledge.payload;
+const fullEngine={...engine,resolve(sentence,token,start,settings){
+ const r=engine.resolve(sentence,token,start,settings);
+ if(!r.known&&wkPayload){
+  const norm=normalizeForm(token||'');
+  const elided=norm.match(/^(?:l|d|j|t|m|s|n|c|qu|jusqu)['’](.+)$/);
+  const surface=elided?elided[1]:norm;
+  const clitic=surface.replace(/-(?:le|la|les|moi|toi|lui|nous|vous|leur|en|y|il|elle|on|t-il|t-elle|t-on|ci|là)$/,'');
+  const mapped=wkPayload.surfaceMap?.[norm]||wkPayload.surfaceMap?.[surface]||(clitic!==surface?wkPayload.surfaceMap?.[clitic]:null);
+  if(mapped){
+   const w=engine.find(mapped.lemma);
+   return {...r,lemma:mapped.lemma,pos:mapped.pos||w?.pos||r.pos,meaning:mapped.meaning,reason:mapped.reason||r.reason,wordId:w?.id||null,known:true,precise:true,referenceOnly:!w};
+  }
+  const ref=wkPayload.references?.[bare(surface)]||wkPayload.references?.[bare(norm)]||(clitic!==surface?wkPayload.references?.[bare(clitic)]:null);
+  if(ref){
+   return {...r,lemma:ref.lemma,pos:ref.pos||r.pos,meaning:ref.meaning,known:true,precise:true,referenceOnly:true};
+  }
+  if(clitic!==surface){
+   const base=engine.resolve(sentence,clitic,start,{...settings,components:true});
+   if(base.known)return {...base,token,reason:base.reason||`句中形式 ${token} → ${base.lemma}`};
+  }
+ }
+ return r;
+}};
 const sentenceShards=Array.from({length:wordHelpShardCount},()=>({}));
 for(const [fr,records] of Object.entries(contexts)){
  const components={};
@@ -170,7 +211,7 @@ for(const [fr,records] of Object.entries(contexts)){
   if(!phrase)continue;
   const key=`${phrase.start}:${phrase.end}`;
   if(components[key])continue;
-  const pieces=resolvePhraseComponents(engine,fr,phrase);
+  const pieces=resolvePhraseComponents(fullEngine,fr,phrase);
   if(pieces.length)components[key]=pieces;
  }
  sentenceShards[wordHelpShard(fr)][fr]={records,zh:translations[fr],notes:specific[fr],...(Object.keys(components).length?{components}:{})};
@@ -179,18 +220,18 @@ fs.mkdirSync('public/sentence-help',{recursive:true});
 sentenceShards.forEach((shard,index)=>fs.writeFileSync(`public/sentence-help/${index}.json`,JSON.stringify(shard)));
 fs.mkdirSync('public/article-help',{recursive:true});
 for(const a of data.articles){
- const artHelp=buildArticleHelp(a,{articles,contexts,translations,notes:specific,lexicon,engine});
+ const artHelp=buildArticleHelp(a,{articles,contexts,translations,notes:specific,lexicon,engine:fullEngine});
  fs.writeFileSync(`public/article-help/${a.id}.json`,JSON.stringify(artHelp));
 }
 const bodyTopic=JSON.parse(fs.readFileSync('public/topics/body-parts.json','utf8'));
-fs.writeFileSync('public/article-help/topic-body.json',JSON.stringify(buildTopicHelp(bodyTopic,{data,bundle:result})));
+fs.writeFileSync('public/article-help/topic-body.json',JSON.stringify(buildTopicHelp(bodyTopic,{data,bundle:result,wordKnowledge:wkPayload})));
 const kitchenTopic=JSON.parse(fs.readFileSync('public/topics/kitchen.json','utf8'));
 const kitchenExtraTexts=[];
 for(const r of kitchenTopic.readings||[]){
  kitchenExtraTexts.push(r.title,r.text,...(r.paragraphs||[]));
  for(const q of r.questions||[])kitchenExtraTexts.push(q.fr,q.answer,...(q.options||[]));
 }
-fs.writeFileSync('public/article-help/topic-kitchen.json',JSON.stringify(buildTopicHelp(kitchenTopic,{data,bundle:result,extraTexts:kitchenExtraTexts})));
+fs.writeFileSync('public/article-help/topic-kitchen.json',JSON.stringify(buildTopicHelp(kitchenTopic,{data,bundle:result,wordKnowledge:wkPayload,extraTexts:kitchenExtraTexts})));
 const buildHash=crypto.createHash('sha256')
  .update(result.sourceHash)
  .update(data.sourceHash||'')
@@ -199,6 +240,8 @@ const buildHash=crypto.createHash('sha256')
  .update(fs.readFileSync('public/topics/body-parts.json'))
  .update(fs.readFileSync('public/topics/kitchen.json'))
  .update(wordKnowledgeJson)
+ .update(studyCoreJson)
+ .update(lookupIndexJson)
  .digest('hex').slice(0,12);
 fs.writeFileSync('public/build-meta.json',JSON.stringify({version:buildHash}));
 fs.writeFileSync('public/library-index.json',JSON.stringify(index));

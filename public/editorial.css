@@ -3198,6 +3198,17 @@ dialog::backdrop,
   background: var(--surface-tint);
 }
 
+.word-sense-bridge {
+  margin: 0 0 0.85rem;
+  padding: 0.7rem 0.9rem;
+  border-radius: 10px;
+  border-left: 3px solid var(--accent, #2e5945);
+  background: var(--surface-tint, rgba(46, 89, 69, 0.06));
+  font-size: 0.92rem;
+  line-height: 1.6;
+  color: var(--ink-soft, #3f4a44);
+}
+
 
 
 

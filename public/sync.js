@@ -6,7 +6,7 @@ import {
  isStaticHosting,
  resolveGithubApiBase,
  createGithubRepoClient,
-} from './github-sync.js?v=20261127-p1';
+} from './github-sync.js?v=20261202-s1';
 import {initGithubAuthDialog,openGithubAuthDialog,refreshGithubAuthDialog} from './github-auth-ui.js?v=20261127-p1';
 
 // A merge can add a missing early-review flag without adding an event.
@@ -31,7 +31,7 @@ export function progressPayloadDigest(state){
  return ev+'||'+opsDigest(state);
 }
 
-export function connectSync({key,data,history,getState,apply,enabled=true,onReady=()=>{}}) {
+export function connectSync({key,data,history,getState,apply,enabled=true,onReady=()=>{},beforeValidate=null}) {
  let notified=false;const readyOnce=()=>{if(!notified){notified=true;onReady();}};
  let mode=(loadGithubAuth()||isStaticHosting())?'github':'api';
  let busy=false,dirty=false,timer,meta={account:null,cursor:0,accepted:[],opsDigest:'',ghDigest:'',ghEtag:null},message='正在连接云端…';
@@ -100,8 +100,9 @@ export function connectSync({key,data,history,getState,apply,enabled=true,onRead
    path:'progress.json',
    etag:full?null:meta.ghEtag,
    commitMessage:`sync progress (${new Date().toISOString().slice(0,16)}Z)`,
-   mergeRemote:remote=>{
+   mergeRemote:async remote=>{
     if(!remote){remoteNormalized=null;return getState();}
+    if(beforeValidate)await beforeValidate(remote);
     const incoming=validateBackup({...remote,favorites:[]},data.cards,data.words,history);
     const ops=validateFavoriteOps(remote.favoriteOps||[],data.words);
     remoteNormalized={events:incoming.events,favoriteOps:ops,masteredOps:incoming.masteredOps};
@@ -139,6 +140,7 @@ export function connectSync({key,data,history,getState,apply,enabled=true,onRead
    const page=await requestApi('/api/progress?cursor='+cursor);
    if(meta.account&&!meta.account.startsWith('github:')&&meta.account!==page.account)throw Error('当前账号与本机记录不同，请先导出备份并切回原账号。');
    meta.account=page.account;
+   if(beforeValidate)await beforeValidate(page);
    const incoming=validateBackup({...page,favorites:[]},data.cards,data.words,history);
    const ops=validateFavoriteOps(page.favoriteOps,data.words);
    const merged=mergeBackup(getState(),incoming);merged.favoriteOps=mergeFavoriteOps(getState().favoriteOps,ops);merged.favorites=merged.favoriteOps.filter(o=>o.saved).map(o=>o.wordId);

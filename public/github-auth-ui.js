@@ -6,7 +6,7 @@ import {
  parseRepoSlug,
  createGithubRepoClient,
  resolveGithubApiBase,
-} from './github-sync.js?v=20261127-p1';
+} from './github-sync.js?v=20261202-s1';
 
 let controller = null;
 

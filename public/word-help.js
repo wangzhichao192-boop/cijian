@@ -1,6 +1,6 @@
 import {escapeHtml as esc,studiedWordIds,studyKey,senseKey} from './core.js?v=20261127-p1';
 import {bare,tokens,cleanComponentLemma,resolvePhraseComponents} from './context.js?v=20261129-comp1';
-import {bindWordPages} from './word-pages.js?v=20261127-p1';
+import {bindWordPages} from './word-pages.js?v=20261202-s1';
 import {recordingFor,pauseForHelp,leaveHelp,stopAudio} from './audio.js?v=20261129-drama2';
 import {feedbackCard} from './sense-feedback.js?v=20261127-p1';
 import {renderSenseHistory} from './sense-history.js?v=20261127-p1';
@@ -12,7 +12,21 @@ export function createWordHelp({data,bundle,engine,text,getState,onLookup,starBu
  const audio=(fr,label='听这句')=>recordingFor(fr)?audioButton(fr,label):'';
  const wordsById=new Map(data.words.map(w=>[w.id,w]));
  const quizWords=new Set(data.cards.map(c=>c.wordId));
- const wordFor=(lemma='',id)=>wordsById.get(id)||engine.find(lemma)||wordsById.get(studyKey(bare(lemma)));
+ const wordFor=(lemma='',id)=>{
+  if(id&&wordsById.has(id))return wordsById.get(id);
+  const exact=engine.find(lemma);
+  if(exact)return exact;
+  const key=bare(lemma);
+  if(wordsById.has(studyKey(key)))return wordsById.get(studyKey(key));
+  const clean=cleanComponentLemma(lemma);
+  if(clean&&clean!==key){
+   const hit=engine.find(clean)||wordsById.get(studyKey(clean));
+   if(hit)return hit;
+  }
+  const stem=(clean||key).replace(/\s+(?:à|de)$/,'');
+  if(stem&&stem!==key&&stem!==clean)return engine.find(stem)||wordsById.get(studyKey(stem));
+  return undefined;
+ };
  let studiedCache={key:null,set:null};
  function getStudiedSet(){
   const evs=getState().events||[];
@@ -23,10 +37,28 @@ export function createWordHelp({data,bundle,engine,text,getState,onLookup,starBu
   return studiedCache.set;
  }
  function pending(w){return !w?.id||w.referenceOnly&&!getStudiedSet().has(w.id);}
+ function resolveEnrollKey(lemma='',wordId=''){
+  const set=bundle.knowledge?.enrollable;
+  if(!set?.size)return null;
+  if(typeof wordId==='string'&&wordId.startsWith('gloss:')){
+   const k=wordId.slice(6);
+   if(set.has(k))return k;
+  }
+  const key=bare(lemma);
+  if(key&&set.has(key))return key;
+  const clean=cleanComponentLemma(lemma);
+  if(clean&&set.has(clean))return clean;
+  const stem=(clean||key).replace(/\s+(?:à|de)$/,'');
+  if(stem&&set.has(stem))return stem;
+  return null;
+ }
  function enrollment({wordId,lemma}){
   const word=wordFor(lemma,wordId);
-  if(!word||!pending(word)||!quizWords.has(word.id))return '';
-  return '<button class="secondary enroll-study-btn" data-enroll-study>+ 加入学习</button>';
+  if(word&&!pending(word))return '';
+  if(word&&quizWords.has(word.id))return '<button class="secondary enroll-study-btn" data-enroll-study>+ 加入学习</button>';
+  const ek=resolveEnrollKey(lemma,wordId);
+  if(ek&&!getStudiedSet().has(studyKey(ek)))return '<button class="secondary enroll-study-btn" data-enroll-study>+ 加入学习</button>';
+  return '';
  }
  function feedbackFor(wordId,item) {
   const senses=reviewSenses.get(wordId);
@@ -56,8 +88,8 @@ export function createWordHelp({data,bundle,engine,text,getState,onLookup,starBu
   render(item);if(!dialog.open)dialog.showModal();dialog.scrollTop=item.scroll||0;
  }
  function hasImmediateFullData(lemma,word){
-  const key=bare(lemma||word?.word||'');
-  return Boolean(word||bundle.knowledge?.references?.[key]||bundle.knowledge?.entries?.[key]||bundle.lexicon[key]||bundle.details?.[key]||bundle.topicDetails?.[key]);
+  const key=bare(lemma||word?.word||''),clean=cleanComponentLemma(lemma||word?.word||''),stem=(clean||key).replace(/\s+(?:à|de)$/,'');
+  return Boolean(word||bundle.knowledge?.references?.[key]||bundle.knowledge?.references?.[clean]||bundle.knowledge?.references?.[stem]||bundle.knowledge?.entries?.[key]||bundle.knowledge?.entries?.[clean]||bundle.knowledge?.entries?.[stem]||bundle.lexicon[key]||bundle.details?.[key]||bundle.topicDetails?.[key]);
  }
  function openFull(item,push=true){
   const word=wordFor(item.lemma,item.id);
@@ -77,7 +109,7 @@ export function createWordHelp({data,bundle,engine,text,getState,onLookup,starBu
  }
  function contextCard(r,sentence){return `<section class="current-meaning"><span class="section-kicker">${r.precise?'这句话里':r.ambiguous?'候选解释':'词义参考'}</span><strong>${esc(r.meaning)}</strong>${r.reason?`<p>${esc(r.reason)}</p>`:''}${r.elision?`<p class="fine">${esc(r.elision)}</p>`:''}<blockquote lang="fr">${text(sentence,false,{target:r.phrase?.text||r.token})}</blockquote>${r.ambiguous?'<p class="fine">这个词有多个词性，下面可分别查看；这里的释义仅作候选参考。</p>':''}</section>`;}
  function renderQuick(item){const {r,sentence}=item,w=wordFor(r.lemma,r.wordId),k=bundle.wordLexicon?.[w?.id]||bundle.lexicon[bare(r.lemma)];
-  const refOnly=pending(w)&&Boolean(r.referenceOnly||w?.referenceOnly||bundle.knowledge?.references?.[bare(r.lemma)]);
+  const refOnly=pending(w)&&Boolean(r.referenceOnly||w?.referenceOnly||bundle.knowledge?.references?.[bare(r.lemma)]||bundle.knowledge?.refStubs?.[bare(r.lemma)]);
   const footnote=item.countsAsHint?'查询不记作已学会 · 本题记为看过提示后作答（答对仅降 1 档）':item.fromQuiz?'查询配角词不计提示，也不记作已学会':refOnly?'参考词条默认不加入复习；想学时点「+ 加入学习」即可':'查询不记作已学会';
   host.innerHTML=`${title(w||{word:r.lemma,pos:r.pos},k,refOnly)}${r.token!==r.lemma?`<p class="surface-form">句中形式 <span lang="fr">${esc(r.token)}</span></p>`:''}${contextCard(r,sentence)}${item.quizCard?renderSenseHistory({card:item.quizCard,records:historyFor(item.quizCard)}):''}${enrollment(r)}<div class="help-primary-actions"><button class="primary" data-help-full>了解这个词 <span>→</span></button><button class="secondary" data-help-sentence>${item.fromQuiz?'看整句译文（计为提示）':'看整句'}</button></div>${r.ambiguous&&r.options.length>1?`<div class="candidate-entries">${r.options.map(w=>`<button class="text-btn" data-help-word="${w.id}">${esc(w.word)} · ${esc(w.pos)}</button>`).join('')}</div>`:''}<p class="help-footnote">${footnote}</p>`;
   const parts=r.phrase&&!r.phrase.text?.includes('/')&&!r.phrase.lemma?.includes('/')?tokens(r.phrase.text):[];
@@ -131,13 +163,18 @@ export function createWordHelp({data,bundle,engine,text,getState,onLookup,starBu
   const current=stack.at(-1);if(b.matches('[data-source-article],[data-source-event],[data-practice]')){restoreOnClose=false;stopAudio();}
   if(b.hasAttribute('data-enroll-study')){
    const r=current.r;
-   const word=wordFor(r?.lemma||current.lemma,r?.wordId||current.id);
-   if(!word)return;
-   const lemma=word.studyCatalog?bare(word.word):word.word;
-   const meaning=r?.meaning||word?.meaning||bundle.lexicon[bare(lemma)]?.summary||bundle.topicDetails?.[bare(lemma)]?.summary||bundle.details?.[bare(lemma)]?.summary||bundle.glossary[bare(lemma)]?.meaning;
+   const rawLemma=r?.lemma||current.lemma||'',rawId=r?.wordId||current.id;
+   const word=wordFor(rawLemma,rawId);
+   const ek=resolveEnrollKey(rawLemma,rawId);
+   const targetId=word?.id||(ek?studyKey(ek):null);
+   if(!targetId)return;
+   const lemma=targetId.startsWith('gloss:')?targetId.slice(6):(word?.word||rawLemma);
+   const key=bare(lemma);
+   const meaning=r?.meaning||word?.meaning||bundle.knowledge?.references?.[key]?.meaning||bundle.knowledge?.refStubs?.[key]?.meaning||bundle.lexicon[key]?.summary||bundle.topicDetails?.[key]?.summary||bundle.details?.[key]?.summary||bundle.glossary[key]?.meaning;
    if(lemma&&meaning){
-    onEnroll?.({wordId:word.id,lemma,meaning,context:current.sentence});
-    if(current.type==='quick')openFull({type:'full',id:word.id,lemma:current.r.lemma,r:current.r,sentence:current.sentence,fromQuiz:current.fromQuiz});
+    await onEnroll?.({wordId:targetId,lemma,meaning,context:current.sentence});
+    studiedCache={key:null,set:null};
+    if(current.type==='quick')openFull({type:'full',id:targetId,lemma:current.r.lemma,r:current.r,sentence:current.sentence,fromQuiz:current.fromQuiz});
     else{dialog.scrollTop=0;render(current);}
    }
    return;
@@ -168,7 +205,12 @@ export function createWordHelp({data,bundle,engine,text,getState,onLookup,starBu
   if(b.hasAttribute('data-copy-sentence')){try{await navigator.clipboard.writeText(current.sentence+'\n我的问题：');announce('原句已复制，可以粘贴到 GPT。');}catch{announce('暂时无法复制，可以手动选择原句。',true);}}
  });
  function sentence(fr,fromQuiz=false,translation){if(fromQuiz)onLookup();open({type:'sentence',sentence:fr,fromQuiz,translation});}
- function openWord(id,context){openFull({type:'full',id,...(context?{fromQuiz:context.fromQuiz}:{})});}
+ function openWord(id,context){const lemma=wordsById.get(id)?.word||(typeof id==='string'&&id.startsWith('gloss:')?id.slice(6):undefined);openFull({type:'full',id,...(lemma?{lemma}:{}),...(context?{fromQuiz:context.fromQuiz}:{})});}
+ function syncCatalog(newWords=[],newCards=[]){
+  for(const w of newWords)wordsById.set(w.id,w);
+  for(const c of newCards)quizWords.add(c.wordId);
+  studiedCache={key:null,set:null};
+ }
  function openSenseHistory(card,hideMeaning=false){if(!card)return;open({type:'history',card,hideMeaning});}
  function openQuick(sentence,token,start,fromQuiz,quizCard,countsAsHint=Boolean(fromQuiz&&quizCard),opts={}){
   if(countsAsHint)onLookup();
@@ -200,5 +242,5 @@ export function createWordHelp({data,bundle,engine,text,getState,onLookup,starBu
   }
   prepareWord(r.lemma,wordFor(r.lemma,r.wordId))?.then(maybeRefresh,()=>{});
  }
- return {openWord,openLemma:lemma=>openFull({type:'full',lemma}),openQuick,openSenseHistory,sentence,paragraph:p=>open({type:'paragraph',paragraph:p}),close,refresh(){if(dialog.open&&stack.at(-1))render(stack.at(-1));}};
+ return {openWord,openLemma:lemma=>openFull({type:'full',lemma}),openQuick,openSenseHistory,sentence,paragraph:p=>open({type:'paragraph',paragraph:p}),close,syncCatalog,refresh(){if(dialog.open&&stack.at(-1))render(stack.at(-1));}};
 }

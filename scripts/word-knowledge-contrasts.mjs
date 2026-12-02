@@ -535,4 +535,22 @@ export const CONTRAST_GROUPS = [
    {fr: 'tomber', zh: '掉落、摔倒', diff: '不及物动词：物体或人自己掉下去'},
   ],
  },
+ {
+  id: 'empecher-gener-interdire',
+  title: '「阻止／妨碍／禁止」相关词辨析',
+  items: [
+   {fr: 'empêcher', zh: '阻止、使无法进行', diff: '结果导向：直接把行动拦住，事情因此做不成（empêcher qn de faire）'},
+   {fr: 'gêner', zh: '妨碍、打扰、让人别扭', diff: '程度较轻：造成不便或尴尬，但未必完全做不了'},
+   {fr: 'interdire', zh: '禁止、明令不许', diff: '规则／权威导向：由法律、规定或权威下令不准做（interdire de fumer）'},
+  ],
+ },
+ {
+  id: 'toucher-recevoir-gagner',
+  title: '「领工资／挣钱／收到」收入场景辨析',
+  items: [
+   {fr: 'toucher', zh: '领取、拿到（款项）', diff: '强调按期领到手里的钱款：toucher un salaire / une bourse / une prime'},
+   {fr: 'gagner', zh: '挣得、赚取；赢得', diff: '强调靠劳动挣钱或凭竞赛/运气赢取：gagner sa vie / gagner 2000 euros'},
+   {fr: 'recevoir', zh: '收到、接收（中性）', diff: '范围最广：信件、礼物、消息、汇款、招待客人都可用 recevoir'},
+  ],
+ },
 ];

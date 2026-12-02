@@ -4,12 +4,15 @@ import {STORAGE_KEY,normalize,dayKey,escapeHtml as esc,shuffle,emptyState,firstT
 import {installInlineLookup} from './inline-lookup.js?v=20261127-p1';
 import {initRelax} from './relax.js?v=20261201-ep02';
 import {showSyncStatus} from './ui.js?v=20261127-p1';
-import {createReading} from './reading.js?v=20261129-drama2';
-import {connectSync} from './sync.js?v=20261127-p1';
+import {createReading} from './reading.js?v=20261202-s1';
+import {connectSync} from './sync.js?v=20261202-s1';
 import {libraryQuery, searchLibrary} from './library-search.js?v=20261127-p1';
 import {createReviewOutlook} from './review-outlook.js?v=20261127-p1';
 import {senseReviewHistory} from './sense-history.js?v=20261127-p1';
-let sync,reading,relax,cardHistory=[],assetVersion='';
+import {studyShardId} from './word-help-data.js?v=20261202-s1';
+let sync,reading,relax,cardHistory=[],historyKeys=new Set(),assetVersion='';
+let studyMeta={sharded:false,totalCatalogWords:0};
+const loadedStudyShards=new Set(),studyShardRequests=new Map();
 let catalog=null,catalogRequest,libraryFrame=0,quizWords,lastWrittenJson=null;
 const $=s=>document.querySelector(s);
 const qaMode=['127.0.0.1','localhost'].includes(location.hostname)&&new URLSearchParams(location.search).has('qa');
@@ -74,7 +77,65 @@ const persist=(skipSync=false)=>{
 const favorite=id=>state.favorites.includes(id);
 const learned=id=>masteredIds(state).has(id);
 const masteryButton=(id,saved=learned(id))=>`<button class="mastery-btn ${saved?'is-learned':''}" data-mastered="${esc(id)}" aria-label="${saved?'取消已学会':'标记已学会'}" aria-pressed="${saved}" title="${saved?'取消后重新参加复习':'不再主动安排这个词'}">${saved?'✓ 已学会':'○ 已学会'}</button>`;
-function enrollStudy({wordId,lemma,context='',meaning}){
+function extractGlossIds(payload){
+ if(!payload||typeof payload!=='object')return [];
+ const ids=new Set();
+ const add=id=>{if(isGlossaryWordId(id))ids.add(id);};
+ const addCard=cid=>{if(typeof cid==='string'&&cid.startsWith('gloss:'))ids.add(cid.replace(/-meaning-\d+$/,''));};
+ for(const e of payload.events||[]){add(e?.wordId);addCard(e?.cardId);}
+ for(const id of payload.favorites||[])add(id);
+ for(const op of payload.favoriteOps||[])add(op?.wordId);
+ for(const op of payload.masteredOps||[])add(op?.wordId);
+ for(const cid of payload.active?.ids||[])addCard(cid);
+ return [...ids];
+}
+async function ensureStudyWords(wordIds=[]){
+ if(!studyMeta.sharded||!wordIds?.length)return;
+ const needed=new Set();
+ for(const id of wordIds){
+  if(!isGlossaryWordId(id)||wordMap?.has(id))continue;
+  const sid=studyShardId(id);
+  if(!loadedStudyShards.has(sid))needed.add(sid);
+ }
+ if(!needed.size)return;
+ const ver=assetVersion?`?v=${encodeURIComponent(assetVersion)}`:'';
+ const shards=await Promise.all([...needed].map(sid=>{
+  if(!studyShardRequests.has(sid)){
+   studyShardRequests.set(sid,fetch(`study-shards/${sid}.json${ver}`,ver?undefined:{cache:'no-store'}).then(r=>{
+    if(!r.ok)throw Error('study-shard');
+    return r.json();
+   }).then(shard=>{
+    loadedStudyShards.add(sid);
+    studyShardRequests.delete(sid);
+    return shard;
+   }).catch(err=>{
+    studyShardRequests.delete(sid);
+    throw err;
+   }));
+  }
+  return studyShardRequests.get(sid);
+ }));
+ const newWords=[],newCards=[];
+ for(const shard of shards){
+  for(const w of shard.words||[]){
+   if(!wordMap.has(w.id)){data.words.push(w);wordMap.set(w.id,w);newWords.push(w);}
+  }
+  for(const c of shard.cards||[]){
+   if(!cardMap.has(c.id)){data.cards.push(c);cardMap.set(c.id,c);quizWords.add(c.wordId);newCards.push(c);}
+  }
+  for(const h of shard.history||[]){
+   const hk=h.id+':'+(h.revision||1);
+   if(!historyKeys.has(hk)){cardHistory.push(h);historyKeys.add(hk);}
+  }
+ }
+ if(newWords.length||newCards.length){
+  eventsCache={key:null,value:[]};
+  planCache.clear();
+  reading?.syncStudyCatalog?.(newWords,newCards);
+ }
+}
+async function enrollStudy({wordId,lemma,context='',meaning}){
+ await ensureStudyWords([wordId]);
  const word=wordMap.get(wordId);
  if(!word || !quizWords.has(wordId) || studiedWordIds(data.words,allEvents()).has(wordId))return;
  const id=uid();
@@ -211,8 +272,10 @@ function planReading(article,units,action='assign'){
  persist();reconcileRound();renderStats();if(view==='review')renderCard();if(view==='reading')reading.render();
  announce(action==='assign'?`已将 ${units.length} 个义项加入短文阅读，读完后安排下次复习。`:'已转回选择题，复习日期保持不变。');
 }
-function completeReading(article,startedAt,unitPlan=null){
+async function completeReading(article,startedAt,unitPlan=null){
  if(!syncReady||loadError){announce('请等待进度同步后再保存阅读。',true);return;}
+ const enrollIds=(article.studyEnrollments||[]).map(e=>e.wordId);
+ if(enrollIds.length){try{await ensureStudyWords(enrollIds);}catch{}}
  const events=allEvents(),assigned=[...readingAssignments(events).values()].filter(p=>p.articleId===article.id&&isShortReading(p.articleId)),start=[startedAt,...assigned.map(p=>p.at)].sort()[0];
  const reviewable=isReviewArticle(article);
  const focusUnits=unitPlan?.focusUnits||assigned;
@@ -281,7 +344,11 @@ function renderStats(){
   $('#word-count').textContent=studied.size;$('#card-count').textContent=data.cards.filter(c=>studied.has(c.wordId)).length;
   const quizIds=new Set(data.cards.map(c=>c.wordId));
   const unquizzed=data.words.filter(w=>!quizIds.has(w.id)&&!learned(w.id)&&w.review?.suggestedDate&&w.review.suggestedDate<=dayKey()).length;
-  $('#coverage-note').textContent=`当前 ${[...quizIds].filter(id=>studied.has(id)).length} / ${studied.size} 个已学习词可练习。另备有 ${data.words.filter(w=>!studied.has(w.id)).length} 个未学习词的资料，查词不加入复习。${unquizzed?`另有 ${unquizzed} 个到期词待补题。`:''}`;
+  const studiedGloss=[...studied].filter(isGlossaryWordId).length;
+  const unstudiedCount=studyMeta.sharded
+   ?data.words.filter(w=>!w.studyCatalog&&!studied.has(w.id)).length+Math.max(0,studyMeta.totalCatalogWords-studiedGloss)
+   :data.words.filter(w=>!studied.has(w.id)).length;
+  $('#coverage-note').textContent=`当前 ${[...quizIds].filter(id=>studied.has(id)).length} / ${studied.size} 个已学习词可练习。另备有 ${unstudiedCount} 个未学习词的资料，查词不加入复习。${unquizzed?`另有 ${unquizzed} 个到期词待补题。`:''}`;
 }
 
 function setView(next){
@@ -352,15 +419,17 @@ function answerQuestion(choice){
   $('#quiz-card [data-action="next"]')?.focus({preventScroll:true});
 }
 function mergeReferenceCatalog(rows,wk){
- if(!wk?.references)return rows;
+ const source=wk?.refStubs&&Object.keys(wk.refStubs).length?wk.refStubs:wk?.references;
+ if(!source)return rows;
  const seen=new Set(rows.map(r=>r.key||libraryQuery(r.lemma)));
  const extra=[];
- for(const [key,ref] of Object.entries(wk.references)){
+ for(const [key,ref] of Object.entries(source)){
   const normKey=libraryQuery(key);
   if(seen.has(normKey))continue;
   seen.add(normKey);
   const head=libraryQuery(ref.lemma);
-  const studyId=wordMap?.get(studyKey(key))?.id||null;
+  const sid=studyKey(key);
+  const studyId=wordMap?.get(sid)?.id||(wk?.enrollable?.has(key)?sid:null);
   extra.push({
    id:studyId,
    lemma:ref.lemma,
@@ -484,16 +553,32 @@ async function init(){
   const recordings=loadRecordings(assetVersion);
   try{
    const ver=assetVersion?`?v=${encodeURIComponent(assetVersion)}`:'';
-   const [response,archive,study]=await Promise.all(['data.json','card-history.json','study-data.json'].map(path=>fetch(path+ver,ver?undefined:{cache:'no-store'})));
+   const fetchOpt=ver?undefined:{cache:'no-store'};
+   const fetchStudy=()=>fetch('study-core.json'+ver,fetchOpt).then(r=>r.ok?r:fetch('study-data.json'+ver,fetchOpt));
+   const [response,archive,study]=await Promise.all([fetch('data.json'+ver,fetchOpt),fetch('card-history.json'+ver,fetchOpt),fetchStudy()]);
    if(!response.ok||!archive.ok||!study.ok)throw Error();
    const [base,history,studyCatalog]=await Promise.all([response.json(),archive.json(),study.json()]);
+   studyMeta={sharded:!!studyCatalog.sharded,totalCatalogWords:studyCatalog.totalCatalogWords||studyCatalog.words?.length||0};
    data=withStudyCatalog(base,studyCatalog);
-   cardHistory=[...history,...studyCatalog.history];
+   cardHistory=[...history,...(studyCatalog.history||[])];
+   historyKeys=new Set(cardHistory.map(c=>c.id+':'+(c.revision||1)));
    if(!data.words?.length||!data.cards?.length)throw Error();
   }catch{$('#load-state').innerHTML='词库暂时没有加载成功。请检查网络后刷新页面。<br><button class="secondary" onclick="location.reload()">重新加载</button>';return;}
   wordMap=new Map(data.words.map(w=>[w.id,w]));cardMap=new Map(data.cards.map(c=>[c.id,c]));quizWords=new Set(data.cards.map(c=>c.wordId));
   const topicGroups=populateTopicOptions();
-  try{const stored=localStorage.getItem(storageKey);if(stored){const parsed=JSON.parse(stored);const checked=validateBackup(parsed,data.cards,data.words,cardHistory);const delayed=parsed.delayedPrefV2?!!parsed.delayed:true;state={...emptyState(),...checked,delayed,delayedPrefV2:true};state.favoriteOps=parsed.favoriteOps?validateFavoriteOps(parsed.favoriteOps,data.words):state.favorites.map(wordId=>({wordId,saved:true,changedAt:'2000-01-01T00:00:00.000Z',operationId:'legacy:'+wordId}));state.active=restoreActive(parsed.active);lastWrittenJson=stored;}}catch{loadError=true;memoryOnly=true;$('#storage-warning').hidden=false;$('#storage-warning').textContent='现有记录暂时无法读取，原始数据已保留。这次可以继续练习，离开前请导出新记录。';}
+  try{
+   const stored=localStorage.getItem(storageKey);
+   if(stored){
+    const parsed=JSON.parse(stored);
+    await ensureStudyWords(extractGlossIds(parsed));
+    const checked=validateBackup(parsed,data.cards,data.words,cardHistory);
+    const delayed=parsed.delayedPrefV2?!!parsed.delayed:true;
+    state={...emptyState(),...checked,delayed,delayedPrefV2:true};
+    state.favoriteOps=parsed.favoriteOps?validateFavoriteOps(parsed.favoriteOps,data.words):state.favorites.map(wordId=>({wordId,saved:true,changedAt:'2000-01-01T00:00:00.000Z',operationId:'legacy:'+wordId}));
+    state.active=restoreActive(parsed.active);
+    lastWrittenJson=stored;
+   }
+  }catch{loadError=true;memoryOnly=true;$('#storage-warning').hidden=false;$('#storage-warning').textContent='现有记录暂时无法读取，原始数据已保留。这次可以继续练习，离开前请导出新记录。';}
   state.favoriteOps??=[];
   $('#load-state').hidden=true;if(qaMode){const note=document.createElement('p');note.className='notice qa-notice';note.textContent='界面测试模式：测试作答与个人学习进度分开保存。';$('#main').prepend(note);}$('#date-label').textContent=new Intl.DateTimeFormat('fr-FR',{timeZone:'Asia/Shanghai',day:'numeric',month:'long',year:'numeric'}).format(new Date());
   if(state.active){$('#topic').value=['all',...topicGroups].includes(state.active.topic)?state.active.topic:'all';}
@@ -501,7 +586,7 @@ async function init(){
   reading=createReading({data,assetVersion,setView,getState:()=>state,starButton,masteryButton,audioButton,announce,onForgotten:reportForgotten,onEnroll:enrollStudy,onComplete:completeReading,onPlan:planReading,allEvents,getDueSenses:()=>{const p=cachedDailyPlan(dayKey(),false);return new Set([...p.items,...p.overflow].map(r=>senseKey(r.card)));},currentQuizCard,historyFor:card=>senseReviewHistory(card,allEvents(),cardHistory),canRecord:()=>syncReady&&!loadError,onLookup:()=>{if(view==='review'&&state.active&&!state.active.answers[state.active.index]){state.active.lookupUsed=true;persist();}}});
   reading.prepareKnowledge?.().then(wk=>{if(wk&&catalog){catalog=mergeReferenceCatalog(catalog,wk);if(view==='library')renderLibrary();}});
   showSyncStatus($('#sync-status'),qaMode?'本机预览':'正在连接云端');setView(initialView||'review');installInlineLookup(reading);if(view==='review')renderStats();
-  sync=connectSync({key:storageKey,data,history:cardHistory,enabled:!qaMode&&!loadError,getState:()=>state,apply:merged=>{
+  sync=connectSync({key:storageKey,data,history:cardHistory,enabled:!qaMode&&!loadError,getState:()=>state,beforeValidate:payload=>ensureStudyWords(extractGlossIds(payload)),apply:merged=>{
    state=merged;persist(true);
    if(view==='journal')renderJournal();
    if(view==='library')renderLibrary();
@@ -558,9 +643,9 @@ async function init(){
   $('#word-dialog').addEventListener('click',e=>{if(e.target===$('#word-dialog')){const r=$('#word-dialog').getBoundingClientRect();if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)$('#word-dialog').close();}});
   $('#export').onclick=exportProgress;$('#import').onclick=()=>$('#import-file').click();
   $('#refresh-learning').onclick=()=>{persist();if(memoryOnly||loadError){announce('当前进度暂未保存，请先导出备份，再刷新页面。',true);return;}location.reload();};
-  $('#import-file').onchange=async event=>{const file=event.target.files[0];if(!file)return;try{if(file.size>8*1024*1024)throw Error('备份文件过大，请选择 8 MB 以内的词间备份。');const backup=JSON.parse(await file.text());const incoming=validateBackup(backup,data.cards,data.words,cardHistory);const importedOps=backup.favoriteOps?validateFavoriteOps(backup.favoriteOps,data.words):incoming.favorites.map(wordId=>({wordId,saved:true,changedAt:'2000-01-01T00:00:00.000Z',operationId:'legacy:'+wordId}));const before=state.events.length;const merged=mergeBackup(state,incoming);state=merged;state.favoriteOps=mergeFavoriteOps(state.favoriteOps,importedOps);state.favorites=state.favoriteOps.filter(o=>o.saved).map(o=>o.wordId);state.active=null;persist();startRound('daily');setView('journal');renderStats();announce(`导入完成，新增 ${state.events.length-before} 次作答。`);}catch(error){announce(error instanceof SyntaxError?'文件不是有效的 JSON 备份，原记录未改动。':error.message,true);}finally{event.target.value='';}};
+  $('#import-file').onchange=async event=>{const file=event.target.files[0];if(!file)return;try{if(file.size>8*1024*1024)throw Error('备份文件过大，请选择 8 MB 以内的词间备份。');const backup=JSON.parse(await file.text());await ensureStudyWords(extractGlossIds(backup));const incoming=validateBackup(backup,data.cards,data.words,cardHistory);const importedOps=backup.favoriteOps?validateFavoriteOps(backup.favoriteOps,data.words):incoming.favorites.map(wordId=>({wordId,saved:true,changedAt:'2000-01-01T00:00:00.000Z',operationId:'legacy:'+wordId}));const before=state.events.length;const merged=mergeBackup(state,incoming);state=merged;state.favoriteOps=mergeFavoriteOps(state.favoriteOps,importedOps);state.favorites=state.favoriteOps.filter(o=>o.saved).map(o=>o.wordId);state.active=null;persist();startRound('daily');setView('journal');renderStats();announce(`导入完成，新增 ${state.events.length-before} 次作答。`);}catch(error){announce(error instanceof SyntaxError?'文件不是有效的 JSON 备份，原记录未改动。':error.message,true);}finally{event.target.value='';}};
   window.addEventListener('hashchange',()=>setView(location.hash.slice(1)));
-  window.addEventListener('storage',event=>{if(event.key!==storageKey||!event.newValue)return;try{const other=JSON.parse(event.newValue);const incoming=validateBackup(other,data.cards,data.words,cardHistory);state=mergeBackup(state,{events:incoming.events,favorites:[],masteredOps:incoming.masteredOps});state.favoriteOps=mergeFavoriteOps(state.favoriteOps,validateFavoriteOps(other.favoriteOps||[],data.words));state.favorites=state.favoriteOps.filter(o=>o.saved).map(o=>o.wordId);lastWrittenJson=event.newValue;sync?.schedule();renderStats();if(view==='journal')renderJournal();if(view==='library')renderLibrary();if(view==='review')renderCard();}catch{announce('另一个页面的记录暂时无法合并，请先导出当前进度。',true);}});
+  window.addEventListener('storage',async event=>{if(event.key!==storageKey||!event.newValue)return;try{const other=JSON.parse(event.newValue);await ensureStudyWords(extractGlossIds(other));const incoming=validateBackup(other,data.cards,data.words,cardHistory);state=mergeBackup(state,{events:incoming.events,favorites:[],masteredOps:incoming.masteredOps});state.favoriteOps=mergeFavoriteOps(state.favoriteOps,validateFavoriteOps(other.favoriteOps||[],data.words));state.favorites=state.favoriteOps.filter(o=>o.saved).map(o=>o.wordId);lastWrittenJson=event.newValue;sync?.schedule();renderStats();if(view==='journal')renderJournal();if(view==='library')renderLibrary();if(view==='review')renderCard();}catch{announce('另一个页面的记录暂时无法合并，请先导出当前进度。',true);}});
   document.addEventListener('visibilitychange',()=>{if(!document.hidden&&dayKey()!==lastDay){lastDay=dayKey();if(view==='review'){if(['daily','free'].includes(state.active?.mode))startRound('daily');renderStats();}if(view==='journal')renderJournal();}});
   document.addEventListener('keydown',event=>{
    if(view!=='review'||document.querySelector('dialog[open]')||event.repeat||event.altKey||event.ctrlKey||event.metaKey||/INPUT|TEXTAREA|SELECT/.test(event.target.tagName))return;

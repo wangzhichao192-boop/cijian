@@ -243,7 +243,7 @@ export function createGithubRepoClient({owner, repo, branch = 'main', token, api
     currentEtag = null;
     continue;
    }
-   const merged = mergeRemote(fetched.data);
+   const merged = await mergeRemote(fetched.data);
    if (!remoteNeedsWrite(fetched.data, false, merged)) {
     return {skipped: false, wrote: false, sha: fetched.sha, etag: fetched.etag, merged};
    }

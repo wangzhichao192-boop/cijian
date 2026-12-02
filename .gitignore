@@ -51,6 +51,7 @@ next-env.d.ts
 /public/word-help/
 /public/sentence-help/
 /public/article-help/
+/public/study-shards/
 /.wrangler/
 # Checkout-local execution profile and tool state; never publish them.
 /.sites-runtime/

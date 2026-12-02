@@ -197,3 +197,28 @@ test('all new reference words are optional enroll-on-demand in study-data withou
  }
 });
 
+test('2026-12-02 gold-standard exemplars (descendre, empêcher, rendre, toucher) render full multi-sense dictionary and AI-grade etymology', () => {
+ const pages = createWordPages({
+  data,
+  bundle: {...reader, knowledge: wk},
+  engine,
+  text: escapeHtml,
+  audio: () => '',
+ });
+
+ for (const [lemma, minSenses, expectedPattern] of [
+  ['descendre', 5, /scandere|être.*avoir/s],
+  ['empêcher', 3, /pedica.*se dépêcher/s],
+  ['rendre', 6, /render.*surrender/s],
+  ['toucher', 5, /touché.*toucher un salaire/s],
+ ]) {
+  const cs = reader.commonSenses?.[lemma];
+  assert.ok(cs?.connection && cs.senses.length >= minSenses, `incomplete commonSenses for ${lemma}`);
+  const entry = wk.entries[lemma];
+  assert.ok(entry?.breakdown?.parts?.length >= 2 && entry.englishLinks?.length >= 3 && entry.memoryImage && entry.simpleTip && entry.rootFamilyId && entry.conjugation, `incomplete spotlight for ${lemma}`);
+  const html = pages.render({lemma}).html;
+  assert.match(html, /word-sense-bridge/, `missing sense bridge for ${lemma}`);
+  assert.match(html, expectedPattern, `missing deep etymology details for ${lemma}`);
+ }
+});
+

@@ -5,7 +5,7 @@ import {
  isStaticHosting,
  resolveGithubApiBase,
  createGithubRepoClient,
-} from './github-sync.js?v=20261127-p1';
+} from './github-sync.js?v=20261202-s1';
 
 function relaxDigest(list){
  return [...(list||[])].sort((a,b)=>a.key.localeCompare(b.key)).map(o=>`${o.key}:${o.changedAt}:${o.operationId}:${JSON.stringify(o.value)}`).join('|');

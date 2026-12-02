@@ -30,6 +30,7 @@ import {
  inferMorphemeBreakdown,
 } from './word-knowledge-cognates.mjs';
 import {SITE_SURFACE_MAP, SITE_REFERENCE_ENTRIES} from './site-reference-words.mjs';
+import {loadExtraReferenceEntries, buildAutoSurfaceMap} from './site-extra-loader.mjs';
 import {DRAMA_EPISODES} from '../public/relax-drama.js';
 import {CINEMA_CHANSON, PARIS_TRIVIA, SUBTEXT_CARDS} from '../public/relax-flanerie.js';
 
@@ -285,6 +286,8 @@ export function buildWordKnowledge({data, reader, engine}) {
  }
 
  // 2. Collect ALL words across the entire site (existing + reference entries)
+ const {extraReferences, extraSurfaceHints} = loadExtraReferenceEntries();
+ const allReferenceEntries = {...extraReferences, ...SITE_REFERENCE_ENTRIES};
  const existingFullKeys = new Set([
   ...data.words.map(w => bare(w.word)),
   ...Object.keys(reader.details || {}),
@@ -316,7 +319,7 @@ export function buildWordKnowledge({data, reader, engine}) {
  for (const [k, t] of Object.entries(reader.topicDetails || {})) {
   registerStem(t.name || k, t.pos || '', t.summary || '', '');
  }
- for (const [k, ref] of Object.entries(SITE_REFERENCE_ENTRIES)) {
+ for (const [k, ref] of Object.entries(allReferenceEntries)) {
   const en = rootMemberMeta.get(k)?.en?.split(/[（(]/)[0]?.trim() || CURATED_ENGLISH_BRIDGES[k]?.[0]?.en?.split('/')[0]?.trim() || '';
   registerStem(ref.lemma, ref.pos, ref.meaning, en);
  }
@@ -326,7 +329,7 @@ export function buildWordKnowledge({data, reader, engine}) {
  for (const fam of ROOT_FAMILIES) {
   for (const m of fam.members) {
    const k = bare(m.fr);
-   if (!existingFullKeys.has(k) && !SITE_REFERENCE_ENTRIES[k]) {
+   if (!existingFullKeys.has(k) && !allReferenceEntries[k]) {
     missingRefMembers.push(`root:${fam.id} -> ${m.fr}`);
    }
   }
@@ -334,7 +337,7 @@ export function buildWordKnowledge({data, reader, engine}) {
  for (const grp of CONTRAST_GROUPS) {
   for (const it of grp.items) {
    const k = bare(it.fr);
-   if (!existingFullKeys.has(k) && !SITE_REFERENCE_ENTRIES[k]) {
+   if (!existingFullKeys.has(k) && !allReferenceEntries[k]) {
     missingRefMembers.push(`contrast:${grp.id} -> ${it.fr}`);
    }
   }
@@ -409,7 +412,7 @@ export function buildWordKnowledge({data, reader, engine}) {
   const pos = d.meanings?.map(m => m.pos).filter(Boolean).join(' / ') || '';
   addMeta(k, d.lemma || k, pos, d.summary);
  }
- for (const [k, ref] of Object.entries(SITE_REFERENCE_ENTRIES)) {
+ for (const [k, ref] of Object.entries(allReferenceEntries)) {
   addMeta(k, ref.lemma, ref.pos, ref.meaning);
  }
 
@@ -548,12 +551,65 @@ export function buildWordKnowledge({data, reader, engine}) {
 
  // Build clean reference-only entries (only for words not already in existingFullKeys,
  // PLUS keep Drama/Flânerie resolved-but-unindexed words like argent/construire/parole)
- const references = Object.create(null);
- for (const [k, ref] of Object.entries(SITE_REFERENCE_ENTRIES)) {
-  if (!existingFullKeys.has(k)) {
-   references[k] = ref;
+ const parentBackLinks = new Map();
+ const wordsById = new Map(data.words.map(w => [w.id, w]));
+ const addParentLink = (childRaw, parentLemma, parentZh) => {
+  if (!childRaw || !parentLemma || !parentZh) return;
+  const clean = childRaw.includes('/') ? childRaw.split('/')[0].trim() : childRaw.trim();
+  const ck = bare(clean);
+  if (!ck || ck === bare(parentLemma)) return;
+  if (!parentBackLinks.has(ck)) parentBackLinks.set(ck, []);
+  const list = parentBackLinks.get(ck);
+  if (list.length < 2 && !list.some(x => bare(x.word) === bare(parentLemma))) {
+   list.push({word: parentLemma, zh: shortGloss(parentZh) || parentZh, relation: '相关母词'});
+  }
+ };
+ for (const [pk, note] of Object.entries(reader.wordNotes || {})) {
+  const pw = wordsById.get(pk);
+  const pLemma = pw?.word || reader.details?.[pk]?.lemma || reader.topicDetails?.[pk]?.name || reader.lexicon?.[pk]?.lemma || pk;
+  const pZh = pw?.meaning || reader.details?.[pk]?.summary || reader.topicDetails?.[pk]?.summary || reader.lexicon?.[pk]?.summary || '';
+  for (const f of note.explanation?.family || []) addParentLink(f.word || f.fr, pLemma, pZh);
+ }
+ for (const obj of [reader.lexicon, reader.topicDetails, reader.commonSenses]) {
+  for (const [pk, rec] of Object.entries(obj || {})) {
+   const pLemma = rec.lemma || rec.name || pk;
+   const pZh = rec.summary || rec.senses?.[0]?.meaning || '';
+   for (const f of rec.family || []) addParentLink(f.word || f.fr, pLemma, pZh);
   }
  }
+
+ const references = Object.create(null);
+ for (const [k, ref] of Object.entries(allReferenceEntries)) {
+  if (!existingFullKeys.has(k)) {
+   const related = parentBackLinks.get(k);
+   const compact = {
+    lemma: ref.lemma,
+    pos: ref.pos || '',
+    meaning: ref.meaning,
+    examples: ref.examples,
+    ...(ref.forms?.length ? {forms: ref.forms} : {}),
+    ...(related?.length ? {related} : {}),
+   };
+   references[k] = compact;
+  }
+ }
+
+ const textsToScan = [
+  ...dramaAndFlanerieTexts,
+  ...Object.keys(reader.contexts || {}),
+  ...Object.values(entries).flatMap(e => (e.derivedCollocations || []).flatMap(c => (c.items || []).map(i => i.fr))),
+  ...Object.values(references).flatMap(r => (r.examples || []).map(e => e.fr)),
+ ];
+ const surfaceMap = buildAutoSurfaceMap({
+  allWordMeta,
+  baseSurfaceMap: SITE_SURFACE_MAP,
+  extraSurfaceHints,
+  textsToScan,
+  engine,
+  references,
+ });
+ stats.referenceEntries = Object.keys(allReferenceEntries).length;
+ stats.surfaceMappings = Object.keys(surfaceMap).length;
 
  return {
   payload: {
@@ -562,7 +618,7 @@ export function buildWordKnowledge({data, reader, engine}) {
    contrasts: contrastsMap,
    entries,
    references,
-   surfaceMap: SITE_SURFACE_MAP,
+   surfaceMap,
   },
   stats: {
    ...stats,
