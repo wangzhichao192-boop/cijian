@@ -2,7 +2,7 @@ import {migrateQuestionOrders,roundCounter,resumeReviewRound} from './quiz-round
 import {loadRecordings,playRecording,stopAudio,recordingFor as recordingForText} from './audio.js?v=20261129-drama2';
 import {STORAGE_KEY,normalize,dayKey,escapeHtml as esc,shuffle,emptyState,firstToday,dayActivity,activeStudyDays,makeRound,validateBackup,mergeBackup,mergeFavoriteOps,validateFavoriteOps,masteredIds,reviewQueue,reviewSchedule,choiceType,isForgotten,isGlossaryWordId,isQuiz,isReading,isPlan,isEnrollment,isSnooze,isBoost,isKeepFinal,isReviewAction,isReviewArticle,withStudyCatalog,pausedReviewSense,completedSenses,reviewEvents,readingAssignments,isShortReading,scheduledReadingCandidates,dailyReviewPlan,senseKey,studiedWordIds,reviewStageLabel,SCHEDULE_VERSION,REVIEW_INTERVALS,studyEnrollment,readingEnrollments,studyKey} from './core.js?v=20261127-p1';
 import {installInlineLookup} from './inline-lookup.js?v=20261127-p1';
-import {initRelax} from './relax.js?v=20261201-ep02';
+import {initRelax} from './relax.js?v=20261203-holmes';
 import {showSyncStatus} from './ui.js?v=20261127-p1';
 import {createReading} from './reading.js?v=20261202-s1';
 import {connectSync} from './sync.js?v=20261202-s1';

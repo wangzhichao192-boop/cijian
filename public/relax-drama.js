@@ -1,3 +1,4 @@
+import {holmesEpisode} from './relax-holmes.js';
 // Mini French radio dramas, in release order.
 // Supports synced scrolling subtitles, dual endings, click-to-seek, warm-up expressions, and inline word lookup.
 
@@ -156,5 +157,6 @@ export const DRAMA_EPISODES = [
    ]
    }
   ]
- }
+ },
+ holmesEpisode,
 ];
