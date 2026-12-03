@@ -5057,6 +5057,100 @@
         "meaning": "发现；新发现的事物",
         "context": "Nouvelle découverte : il ne reste que trois parts entières."
       }
+    ],
+    "r17": [
+      {
+        "wordId": "V0066",
+        "senseId": "V0066-01",
+        "meaning": "通知",
+        "context": "À la mairie, un avis annonce que la petite bibliothèque de la commune est fermée à cause des intempéries."
+      },
+      {
+        "wordId": "V1213",
+        "senseId": "V1213-meaning-01",
+        "meaning": "市镇政府、市政厅",
+        "context": "À la mairie, un avis annonce que la petite bibliothèque de la commune est fermée à cause des intempéries."
+      },
+      {
+        "wordId": "V1206",
+        "senseId": "V1206-meaning-01",
+        "meaning": "市镇",
+        "context": "À la mairie, un avis annonce que la petite bibliothèque de la commune est fermée à cause des intempéries."
+      },
+      {
+        "wordId": "V1196",
+        "senseId": "V1196-meaning-01",
+        "meaning": "恶劣天气、风雨灾害",
+        "context": "À la mairie, un avis annonce que la petite bibliothèque de la commune est fermée à cause des intempéries."
+      },
+      {
+        "wordId": "V1209",
+        "senseId": "V1209-meaning-01",
+        "meaning": "淹没",
+        "context": "L’eau a inondé l’entrée, mais les livres sont encore secs."
+      },
+      {
+        "wordId": "V1172",
+        "senseId": "V1172-meaning-01",
+        "meaning": "团队、队伍",
+        "context": "Elle aide l’équipe à nettoyer l’entrée."
+      },
+      {
+        "wordId": "V1210",
+        "senseId": "V1210-meaning-01",
+        "meaning": "重新开放",
+        "context": "L’après-midi, la bibliothèque peut rouvrir."
+      },
+      {
+        "wordId": "V1018",
+        "senseId": "V1018-meaning-01",
+        "meaning": "立即、立刻",
+        "context": "Le garçon revient aussitôt avec un livre sous le bras."
+      }
+    ],
+    "r18": [
+      {
+        "wordId": "V1180",
+        "senseId": "V1180-meaning-01",
+        "meaning": "法国高中毕业会考及相应文凭",
+        "context": "Clara a le baccalauréat et prépare une licence."
+      },
+      {
+        "wordId": "V1080",
+        "senseId": "V1080-meaning-01",
+        "meaning": "法国大学学士学位",
+        "context": "Clara a le baccalauréat et prépare une licence."
+      },
+      {
+        "wordId": "V1185",
+        "senseId": "V1185-meaning-01",
+        "meaning": "面谈",
+        "context": "À neuf heures, elle a un entretien dans un petit café."
+      },
+      {
+        "wordId": "V1252",
+        "senseId": "V1252-meaning-01",
+        "meaning": "老板",
+        "context": "Le patron est derrière le comptoir."
+      },
+      {
+        "wordId": "V1289",
+        "senseId": "V1289-01",
+        "meaning": "配送、送货",
+        "context": "Il attend une livraison et parle au téléphone."
+      },
+      {
+        "wordId": "V1560",
+        "senseId": "V1560-01",
+        "meaning": "用现金",
+        "context": "Il montre un croissant et demande s’il peut payer en espèces."
+      },
+      {
+        "wordId": "V1234",
+        "senseId": "V1234-meaning-01",
+        "meaning": "带走、拿走物品",
+        "context": "Elle demande : « Je peux les emporter ? »"
+      }
     ]
   }
 }

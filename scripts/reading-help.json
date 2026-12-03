@@ -2079,5 +2079,233 @@
         }
       ]
     }
+  ],
+  "r17": [
+    {
+      "text": "Samedi matin, la pluie s’arrête enfin. Il a plu toute la nuit. Nina habite juste derrière la bibliothèque. D’habitude, le samedi, elle y va avec son père pour choisir un livre. Ce matin, quand elle ouvre sa fenêtre, elle voit de l’eau devant la porte de la bibliothèque.",
+      "sentences": [
+        {
+          "fr": "Samedi matin, la pluie s’arrête enfin.",
+          "zh": "周六早上，雨终于停了。"
+        },
+        {
+          "fr": "Il a plu toute la nuit.",
+          "zh": "雨下了一整夜。"
+        },
+        {
+          "fr": "Nina habite juste derrière la bibliothèque.",
+          "zh": "妮娜就住在图书馆后面。"
+        },
+        {
+          "fr": "D’habitude, le samedi, elle y va avec son père pour choisir un livre.",
+          "zh": "平时周六，她会和爸爸一起到那里挑一本书。"
+        },
+        {
+          "fr": "Ce matin, quand elle ouvre sa fenêtre, elle voit de l’eau devant la porte de la bibliothèque.",
+          "zh": "今天早上，她打开窗户，看见图书馆门前有水。"
+        }
+      ]
+    },
+    {
+      "text": "À la mairie, un avis annonce que la petite bibliothèque de la commune est fermée à cause des intempéries. L’eau a inondé l’entrée, mais les livres sont encore secs. Nina arrive avec un balai et des gants. Elle aide l’équipe à nettoyer l’entrée.",
+      "sentences": [
+        {
+          "fr": "À la mairie, un avis annonce que la petite bibliothèque de la commune est fermée à cause des intempéries.",
+          "zh": "市政厅贴出一则通知，说镇上的小图书馆因恶劣天气关门。"
+        },
+        {
+          "fr": "L’eau a inondé l’entrée, mais les livres sont encore secs.",
+          "zh": "水淹了入口，书倒还是干的。"
+        },
+        {
+          "fr": "Nina arrive avec un balai et des gants.",
+          "zh": "妮娜带着扫帚和手套来了。"
+        },
+        {
+          "fr": "Elle aide l’équipe à nettoyer l’entrée.",
+          "zh": "她帮大家清理入口。"
+        }
+      ]
+    },
+    {
+      "text": "Un garçon arrive à vélo et veut aider, lui aussi. Nina lui donne un petit balai. Ensemble, ils poussent l’eau vers la rue. Près de la porte, le garçon lui montre une grande flaque. Le garçon demande : « On peut pêcher ici ? » Nina répond : « Bien sûr, mais il faut apporter ses propres poissons. »",
+      "sentences": [
+        {
+          "fr": "Un garçon arrive à vélo et veut aider, lui aussi.",
+          "zh": "一个男孩骑着自行车来了，他也想帮忙。"
+        },
+        {
+          "fr": "Nina lui donne un petit balai.",
+          "zh": "妮娜给了他一把小扫帚。"
+        },
+        {
+          "fr": "Ensemble, ils poussent l’eau vers la rue.",
+          "zh": "他们一起把水扫到街上。"
+        },
+        {
+          "fr": "Près de la porte, le garçon lui montre une grande flaque.",
+          "zh": "门边，男孩指给她看一大摊水。"
+        },
+        {
+          "fr": "Le garçon demande : « On peut pêcher ici ? »",
+          "zh": "男孩问：“这里能钓鱼吗？”"
+        },
+        {
+          "fr": "Nina répond : « Bien sûr, mais il faut apporter ses propres poissons. »",
+          "zh": "妮娜回答：“当然，不过你得自带鱼。”"
+        }
+      ]
+    },
+    {
+      "text": "L’après-midi, la bibliothèque peut rouvrir. Le garçon revient aussitôt avec un livre sous le bras. « Je peux le rendre ? C’est un livre sur les poissons. Il y a eu assez d’eau pour aujourd’hui. » Nina ouvre le livre. Sur la première page, il y a une photo d’un poisson presque aussi grand que le garçon. Nina regarde la flaque : « Ah oui, elle est trop petite pour ce poisson ! »",
+      "sentences": [
+        {
+          "fr": "L’après-midi, la bibliothèque peut rouvrir.",
+          "zh": "下午，图书馆可以重新开放了。"
+        },
+        {
+          "fr": "Le garçon revient aussitôt avec un livre sous le bras.",
+          "zh": "男孩立刻夹着一本书回来了。"
+        },
+        {
+          "fr": "« Je peux le rendre ?",
+          "zh": "“我能还这本书吗？"
+        },
+        {
+          "fr": "C’est un livre sur les poissons.",
+          "zh": "它讲的是鱼。"
+        },
+        {
+          "fr": "Il y a eu assez d’eau pour aujourd’hui. »",
+          "zh": "今天见的水已经够多了。”"
+        },
+        {
+          "fr": "Nina ouvre le livre.",
+          "zh": "妮娜翻开书。"
+        },
+        {
+          "fr": "Sur la première page, il y a une photo d’un poisson presque aussi grand que le garçon.",
+          "zh": "第一页上有一张照片，里面的鱼几乎和男孩一样大。"
+        },
+        {
+          "fr": "Nina regarde la flaque : « Ah oui, elle est trop petite pour ce poisson ! »",
+          "zh": "妮娜看看水坑：“啊，对，这个水坑太小，放不下这条鱼！”"
+        }
+      ]
+    }
+  ],
+  "r18": [
+    {
+      "text": "Clara a le baccalauréat et prépare une licence. Elle a cours du lundi au vendredi. Elle cherche un travail pour le samedi. À neuf heures, elle a un entretien dans un petit café. Elle connaît déjà l’endroit : elle y va parfois avec son frère après les cours.",
+      "sentences": [
+        {
+          "fr": "Clara a le baccalauréat et prépare une licence.",
+          "zh": "克拉拉拿到了法国高中毕业文凭，正在读大学本科。"
+        },
+        {
+          "fr": "Elle a cours du lundi au vendredi.",
+          "zh": "她周一到周五都有课。"
+        },
+        {
+          "fr": "Elle cherche un travail pour le samedi.",
+          "zh": "她想找一份周六做的工作。"
+        },
+        {
+          "fr": "À neuf heures, elle a un entretien dans un petit café.",
+          "zh": "九点，她要在一家小咖啡馆面试。"
+        },
+        {
+          "fr": "Elle connaît déjà l’endroit : elle y va parfois avec son frère après les cours.",
+          "zh": "她已经熟悉这个地方，有时下课后会和弟弟一起来。"
+        }
+      ]
+    },
+    {
+      "text": "Elle arrive dix minutes trop tôt. Le patron est derrière le comptoir. Il attend une livraison et parle au téléphone. Clara pose son sac sur une chaise près de la porte. Elle pense qu’elle peut attendre là, mais un client se tourne vers elle. Il montre un croissant et demande s’il peut payer en espèces.",
+      "sentences": [
+        {
+          "fr": "Elle arrive dix minutes trop tôt.",
+          "zh": "她早到了十分钟。"
+        },
+        {
+          "fr": "Le patron est derrière le comptoir.",
+          "zh": "老板在柜台后面。"
+        },
+        {
+          "fr": "Il attend une livraison et parle au téléphone.",
+          "zh": "他在等送货，正打着电话。"
+        },
+        {
+          "fr": "Clara pose son sac sur une chaise près de la porte.",
+          "zh": "克拉拉把包放在门边的一把椅子上。"
+        },
+        {
+          "fr": "Elle pense qu’elle peut attendre là, mais un client se tourne vers elle.",
+          "zh": "她想着可以在这里等一会儿，可有位顾客转过身来看她。"
+        },
+        {
+          "fr": "Il montre un croissant et demande s’il peut payer en espèces.",
+          "zh": "他指着一个可颂，问能不能用现金付。"
+        }
+      ]
+    },
+    {
+      "text": "Clara lui répond : « Je crois que oui, mais je ne travaille pas encore ici. » Le client rit et sort deux euros de sa poche. Le patron raccroche et sourit. « Alors, l’entretien a déjà commencé. » Il sert le client, puis il s’assoit avec Clara. Elle lui explique qu’elle aime parler avec les gens et qu’elle peut venir tôt le samedi.",
+      "sentences": [
+        {
+          "fr": "Clara lui répond : « Je crois que oui, mais je ne travaille pas encore ici. »",
+          "zh": "克拉拉回答：“我想可以吧，不过我还没在这儿上班呢。”"
+        },
+        {
+          "fr": "Le client rit et sort deux euros de sa poche.",
+          "zh": "顾客笑了，从口袋里掏出两欧元。"
+        },
+        {
+          "fr": "Le patron raccroche et sourit.",
+          "zh": "老板挂断电话，笑了。"
+        },
+        {
+          "fr": "« Alors, l’entretien a déjà commencé. »",
+          "zh": "“那面试已经开始了。”"
+        },
+        {
+          "fr": "Il sert le client, puis il s’assoit avec Clara.",
+          "zh": "他先招呼完顾客，然后和克拉拉坐下来。"
+        },
+        {
+          "fr": "Elle lui explique qu’elle aime parler avec les gens et qu’elle peut venir tôt le samedi.",
+          "zh": "她告诉老板，自己喜欢和人打交道，周六可以早点来。"
+        }
+      ]
+    },
+    {
+      "text": "À la fin de l’entretien, le patron offre deux croissants à Clara. Elle demande : « Je peux les emporter ? » « Bien sûr. Et samedi prochain, vous pourrez passer derrière le comptoir. » Clara demande : « À neuf heures ? » Le patron rit : « Oui, et vous pouvez arriver à neuf heures, cette fois. »",
+      "sentences": [
+        {
+          "fr": "À la fin de l’entretien, le patron offre deux croissants à Clara.",
+          "zh": "面试结束时，老板送给克拉拉两个可颂。"
+        },
+        {
+          "fr": "Elle demande : « Je peux les emporter ? »",
+          "zh": "她问：“我可以带走吗？”"
+        },
+        {
+          "fr": "« Bien sûr.",
+          "zh": "“当然。"
+        },
+        {
+          "fr": "Et samedi prochain, vous pourrez passer derrière le comptoir. »",
+          "zh": "下周六，你就可以到柜台后面来了。”"
+        },
+        {
+          "fr": "Clara demande : « À neuf heures ? »",
+          "zh": "“九点吗？”克拉拉问。"
+        },
+        {
+          "fr": "Le patron rit : « Oui, et vous pouvez arriver à neuf heures, cette fois. »",
+          "zh": "老板笑着说：“对，这回你可以九点整到。”"
+        }
+      ]
+    }
   ]
 }
