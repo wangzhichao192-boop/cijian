@@ -1,0 +1,2137 @@
+{
+  "à": {
+    "breakdown": {
+      "formula": "à ← 拉丁语 ad（朝向、在旁）",
+      "latin": "直接继承自拉丁语介词 ad（向、至、在……旁）；头顶的闭音/重音符（accent grave）专门用来在书面语中与动词 avoir 的第三人称单数 a 区分",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "at / to",
+        "note": "功能上覆盖英语的 at（地点、钟点）与 to（方向、对象），是最核心的定向介词"
+      },
+      {
+        "en": "ad- (advance / arrive / address)",
+        "note": "英语大量以 ad- 开头的拉丁源词都来自同一介词，保留了「朝向某一点」的核心意象"
+      }
+    ],
+    "memoryImage": "把 à 头顶那道向左下撇的重音符想象成一只扎在地图上的小图钉：它把「去哪儿（à Paris）」「几点钟（à 8 h）」「给谁（à Paul）」「什么口味或方式（à la fraise / à pied）」精准钉在目标点上，顺便把介词 à 和动词 a（有）一眼切开。",
+    "simpleTip": "遇上阳性单数定冠词 le 必须缩合为 au，遇上复数 les 必须缩合为 aux，但遇上 la 或 l’ 绝不缩合（à la, à l’）。",
+    "family": [
+      {
+        "word": "au",
+        "zh": "在、到（à + le 的缩合形式）",
+        "relation": "缩合形式",
+        "note": "阳性单数辅音开头名词前必用，如 au cinéma、au bureau。"
+      },
+      {
+        "word": "aux",
+        "zh": "在、到（à + les 的缩合形式）",
+        "relation": "缩合形式",
+        "note": "所有复数定冠词前必用，如 aux États-Unis、une tarte aux pommes。"
+      },
+      {
+        "word": "jusqu’à",
+        "zh": "直到……（时间或地点）",
+        "relation": "复合词",
+        "note": "与 jusque 组合成终点介词，如 jusqu’à demain（直到明天）。"
+      }
+    ],
+    "contrast": {
+      "title": "「à vs a」同音重音符辨析",
+      "items": [
+        {
+          "fr": "à",
+          "zh": "在、到、给（介词）",
+          "diff": "带重音符，后面接地点、时间、人物或不定式，如 Je vais à Lyon。"
+        },
+        {
+          "fr": "avoir",
+          "zh": "有（第三人称单数变位为 a）",
+          "diff": "不带重音符，可换成未完成过去时 avait 来检验：Il a faim → Il avait faim。"
+        }
+      ]
+    }
+  },
+  "accord": {
+    "breakdown": {
+      "formula": "accord ← 动词 accorder ← 拉丁语 ad-（朝向）+ cor / cordis（心）",
+      "latin": "由动词 accorder（源自通俗拉丁语 *accordāre「使心意相通」）逆生而来，核心词根为拉丁语 cor, cordis（心脏）",
+      "parts": [
+        {
+          "piece": "ac- (ad-)",
+          "meaning": "朝向、趋于一致",
+          "en": "ac- / ad-"
+        },
+        {
+          "piece": "cord",
+          "meaning": "心（同 cœur）",
+          "en": "cordial / core"
+        }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "accord",
+        "note": "拼写与核心含义完全相同：一致、协议（in accord with = en accord avec）"
+      },
+      {
+        "en": "chord",
+        "note": "音乐「和弦」正是同源词，英语后来受希腊语词形影响补上了字母 h"
+      },
+      {
+        "en": "cordial",
+        "note": "共享拉丁词根 cor/cord-「心」，意为「发自内心的、诚挚友好的」"
+      }
+    ],
+    "memoryImage": "两颗心（cord）被调到同一节拍上（ac-）同步跳动：人与人意见合拍就是「同意」和「协议」，几根琴弦共鸣悦耳就是「和弦」，法语形容词跟着名词变性数就是语法上的「配合」。",
+    "simpleTip": "词尾 d 不发音（读 /a.kɔʁ/）；日常高频短语 d’accord 永远不变性数，谈合作说 trouver / signer un accord。",
+    "family": [
+      {
+        "word": "accorder",
+        "zh": "给予、准予；使一致；调音",
+        "relation": "同源动词",
+        "note": "名词 accord 的直接母词，常用 accorder sa confiance（给予信任）。"
+      },
+      {
+        "word": "cordial",
+        "zh": "诚挚的、友好的",
+        "relation": "同根词",
+        "note": "同源于拉丁语 cor（心），法语正式邮件落款最常用的 Cordialement 就从它派生。"
+      },
+      {
+        "word": "un accordéon",
+        "zh": "手风琴",
+        "relation": "派生名词",
+        "note": "一按键盘就能奏出饱满「和弦（accord）」的街头代表乐器。"
+      }
+    ],
+    "derivedCollocations": [
+      {
+        "word": "accorder",
+        "pos": "动词",
+        "intro": "围绕「使一致 / 批准给予」衍生出大量 B1 高频表达：",
+        "items": [
+          {
+            "fr": "accorder sa confiance à quelqu’un",
+            "zh": "信任某人、把信任托付给某人"
+          },
+          {
+            "fr": "accorder du temps à un projet",
+            "zh": "为一个项目拨出时间"
+          },
+          {
+            "fr": "accorder un adjectif",
+            "zh": "使形容词做性数配合"
+          },
+          {
+            "fr": "s’accorder une pause",
+            "zh": "给自己放个小假、歇一会儿"
+          }
+        ]
+      }
+    ]
+  },
+  "accumulation": {
+    "breakdown": {
+      "formula": "accumulation ← 拉丁语 accumulātiō = ac- (ad-) + cumulus（土堆、积云）+ -ātiō",
+      "latin": "借自拉丁语 accumulātiōnem（堆砌、积聚），源自 accumulāre（堆成小丘），词根为 cumulus（堆、积云）",
+      "parts": [
+        {
+          "piece": "ac- (ad-)",
+          "meaning": "向上、不断叠加",
+          "en": "ac- / ad-"
+        },
+        {
+          "piece": "cumul",
+          "meaning": "堆积、堆叠",
+          "en": "cumulus / cumulative"
+        },
+        {
+          "piece": "-ation",
+          "meaning": "过程或结果名词后缀",
+          "en": "-ation"
+        }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "accumulation",
+        "note": "拼写与含义完全一致：积累、堆积、集中积聚"
+      },
+      {
+        "en": "cumulus",
+        "note": "气象学术语「积云」直接保留了拉丁词根 cumulus（堆成一团的小山）"
+      }
+    ],
+    "memoryImage": "想象夏日天边越堆越厚的积云（cumulus），一团摞着一团往上加码（ac-）：抽屉里的杂物、拖延的工作、连环小故障越攒越高，就是 une accumulation。",
+    "simpleTip": "法语中以 -tion 结尾的名词几乎清一色为阴性（une accumulation）；动词去掉 -ation 换成 -er 即为 accumuler。",
+    "family": [
+      {
+        "word": "accumuler",
+        "zh": "积累、囤积、接连遭遇",
+        "relation": "同源动词",
+        "note": "既可指攒经验（accumuler de l’expérience），也可指连着迟到（accumuler les retards）。"
+      },
+      {
+        "word": "cumuler",
+        "zh": "兼任、同时享有、叠加",
+        "relation": "同根词",
+        "note": "职场高频词，如 cumuler deux emplois（同时打两份工）或 cumuler des points（积分累加）。"
+      },
+      {
+        "word": "un cumul",
+        "zh": "叠加总额、兼职",
+        "relation": "同根词",
+        "note": "天气预报常说 le cumul de pluie（累计降雨量）。"
+      }
+    ]
+  },
+  "achat": {
+    "breakdown": {
+      "formula": "achat ← 动词 acheter（买）逆生 ← 通俗拉丁语 *accaptāre = ad- + captāre（抓取）",
+      "latin": "古法语 achat，由动词 acheter（源自通俗拉丁语 *accaptāre，意为「力图抓到手」，词根为拉丁语 capere 拿取）逆生而成",
+      "parts": [
+        {
+          "piece": "a- (ad-)",
+          "meaning": "朝向自己",
+          "en": "ad-"
+        },
+        {
+          "piece": "-chat (← capt-)",
+          "meaning": "抓取、收入囊中",
+          "en": "catch / capture"
+        }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "catch",
+        "note": "共享拉丁词根 captāre「抓取」——古人眼中「买下」就是掏钱把东西抓归己有"
+      },
+      {
+        "en": "capture",
+        "note": "同源于拉丁语 capere/captāre（拿取、捕获）"
+      }
+    ],
+    "memoryImage": "把 achat 看成「往自己怀里一抓（a- + catch）」：刷卡把看中的商品捞进购物车，单数多指「购买行为」（le pouvoir d’achat 购买力），复数 les achats 则指你满载而归的「一袋袋战利品」。",
+    "simpleTip": "词尾 t 绝不发音（读 /a.ʃa/）；新闻与生活最高频的两个固定搭配是 le pouvoir d’achat（购买力）和 faire des achats（购物）。",
+    "family": [
+      {
+        "word": "acheter",
+        "zh": "购买、买下",
+        "relation": "同源动词",
+        "note": "achat 的直接动词来源，日常买东西最核心的动词。"
+      },
+      {
+        "word": "un acheteur",
+        "zh": "买家、采购员",
+        "relation": "派生名词",
+        "note": "阴性为 une acheteuse，买卖二手房或谈生意时很常用。"
+      },
+      {
+        "word": "un rachat",
+        "zh": "收购、回购、赎回",
+        "relation": "派生名词",
+        "note": "商业新闻高频词，如 le rachat d’une entreprise（企业收购）。"
+      }
+    ]
+  },
+  "actuel": {
+    "breakdown": {
+      "formula": "actuel ← 晚期拉丁语 āctuālis = āctus（行动中）+ -ālis",
+      "latin": "借自晚期拉丁语 āctuālis（正在进行的、现实生效的），源自拉丁语 agere（行动、执行）的过去分词 āctus",
+      "parts": [
+        {
+          "piece": "act-",
+          "meaning": "行动、正在上演的事",
+          "en": "act / active"
+        },
+        {
+          "piece": "-uel",
+          "meaning": "……的（形容词后缀）",
+          "en": "-ual"
+        }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "actual",
+        "note": "超级头号假朋友！英语 actual 意为「实际的、真实的」，而法语 actuel 意为「目前的、当前的」，千万不能直译！",
+        "falseFriend": true
+      },
+      {
+        "en": "current",
+        "note": "法语 actuel 在现代英语中最精准的对应词（如 le président actuel = the current president）"
+      }
+    ],
+    "memoryImage": "拉丁本义是「正在行动（act）中的」——想象舞台大幕正拉开、此时此刻正在上演的戏码，所以法语 actuel 牢牢锁死了「眼下的、现任的、当前的」；而英语则走偏成了「实打实发生的→真实的」。",
+    "simpleTip": "永远记住 actuel = current（目前的）；想表达英语的 actual（真实的）请用法语 réel 或 véritable；阴性双写 l 为 actuelle。",
+    "family": [
+      {
+        "word": "actuellement",
+        "zh": "目前、现阶段",
+        "relation": "派生副词",
+        "note": "同样是经典假朋友，意思是 currently 而非 actually。"
+      },
+      {
+        "word": "une actualité",
+        "zh": "时事、新闻热点",
+        "relation": "派生名词",
+        "note": "复数 les actualités 就是「新闻报道/时事资讯」，帮你牢牢记住 actuel = 当下。"
+      },
+      {
+        "word": "actualiser",
+        "zh": "更新、使跟上最新情况",
+        "relation": "派生动词",
+        "note": "刷新网页或更新数据时常用，如 actualiser la page。"
+      },
+      {
+        "word": "un acte",
+        "zh": "行为、法令、戏剧的一幕",
+        "relation": "同根词",
+        "note": "共享拉丁词根 āctus（行动），如 passer à l’acte（付诸行动）。"
+      }
+    ],
+    "contrast": {
+      "title": "「actuel vs réel vs courant」假朋友辨析",
+      "items": [
+        {
+          "fr": "actuel",
+          "zh": "目前的、当前的",
+          "diff": "对应英语 current，强调「此时此刻的」，如 la situation actuelle（当前局势）。"
+        },
+        {
+          "fr": "réel",
+          "zh": "真实的、实际的",
+          "diff": "对应英语 real / actual，强调「非虚构、真正存在的」，如 un problème réel。"
+        },
+        {
+          "fr": "courant",
+          "zh": "常见的、日常的；流利的",
+          "diff": "不要因为长得像 current 就当「目前的」用！它多指「普遍常见的」，如 un mot courant（常用词）。"
+        }
+      ]
+    }
+  },
+  "actuellement": {
+    "breakdown": {
+      "formula": "actuellement = actuelle（actuel 的阴性）+ -ment",
+      "latin": "由形容词 actuel 的阴性形式 actuelle 加上副词后缀 -ment（源自拉丁语 mente「以……方式」）构成",
+      "parts": [
+        {
+          "piece": "actuelle",
+          "meaning": "目前的（阴性形）",
+          "en": "current"
+        },
+        {
+          "piece": "-ment",
+          "meaning": "副词后缀（……地）",
+          "en": "-ly"
+        }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "actually",
+        "note": "法语学习者最常踩坑的假朋友！英语 actually 是「其实、实际上」（法语用 en fait），法语 actuellement 则是「目前、现在」！",
+        "falseFriend": true
+      },
+      {
+        "en": "currently",
+        "note": "语义上的精准英语对应词：目前、眼下"
+      }
+    ],
+    "memoryImage": "把它和每天更新的新闻播报 les actualités 绑在一起：新闻永远只播「当下正在发生的事」，所以 actuellement 就像给句子盖上一枚「截至此刻」的实时时间章。",
+    "simpleTip": "背死这条铁律：actuellement = currently（目前），想说英语的 actually（其实）一律用 en fait！",
+    "family": [
+      {
+        "word": "actuel",
+        "zh": "目前的、当前的",
+        "relation": "同根词",
+        "note": "词源形容词，如 mon travail actuel（我目前的工作）。"
+      },
+      {
+        "word": "une actualité",
+        "zh": "时事、新闻动态",
+        "relation": "同根词",
+        "note": "常用 suivre l’actualité（关注时事新闻）。"
+      },
+      {
+        "word": "actualiser",
+        "zh": "更新、刷新",
+        "relation": "同根词",
+        "note": "把旧资料变成「当前最新状态」。"
+      }
+    ]
+  },
+  "addition": {
+    "breakdown": {
+      "formula": "addition ← 拉丁语 additiō = ad-（加上）+ dare（给）+ -tiō",
+      "latin": "借自拉丁语 additiōnem（追加、相加），源自复合动词 addere（ad- 加上 + dare 给、放入）",
+      "parts": [
+        {
+          "piece": "ad-",
+          "meaning": "朝向、添上去",
+          "en": "ad-"
+        },
+        {
+          "piece": "-dit- (← dare)",
+          "meaning": "给予、放进",
+          "en": "add / data"
+        },
+        {
+          "piece": "-ion",
+          "meaning": "动作或结果名词后缀",
+          "en": "-ion"
+        }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "addition",
+        "note": "半假朋友提醒：拼写完全相同，数学上都是「加法」，但在法国餐厅里 l’addition 专门指「账单」，英语餐厅只说 bill / check！",
+        "falseFriend": true
+      },
+      {
+        "en": "add",
+        "note": "共享拉丁词源 addere：把一项项加在一起"
+      }
+    ],
+    "memoryImage": "在巴黎小馆吃完饭，服务员把你点的前菜、主菜、甜点和咖啡一道道「做加法」汇总起来，最后递到桌上的那张小票自然就叫 l’addition！",
+    "simpleTip": "去法语国家吃饭必背金句：« L’addition, s’il vous plaît ! »（麻烦买单！）；注意是阴性名词 une addition。",
+    "family": [
+      {
+        "word": "additionner",
+        "zh": "把……相加、做加法",
+        "relation": "派生动词",
+        "note": "对应名词 addition 的动词，如 additionner deux nombres。"
+      },
+      {
+        "word": "additionnel",
+        "zh": "附加的、额外的",
+        "relation": "派生形容词",
+        "note": "如 des frais additionnels（额外费用），阴性双写 l 为 additionnelle。"
+      },
+      {
+        "word": "un additif",
+        "zh": "添加剂",
+        "relation": "同根词",
+        "note": "食品包装配料表常见 un additif alimentaire（食品添加剂）。"
+      }
+    ]
+  },
+  "adresse": {
+    "breakdown": {
+      "formula": "adresse ← 动词 adresser = a- (← ad-) + dresser（拉直、对准，← 拉丁语 dīrēctus）",
+      "latin": "由动词 adresser（古法语 adrecier「导向正途、精准瞄准」，源自通俗拉丁语 *addīrēctiāre，词根 dīrēctus「笔直的」）派生而来",
+      "parts": [
+        {
+          "piece": "a- (ad-)",
+          "meaning": "朝向、对准",
+          "en": "ad-"
+        },
+        {
+          "piece": "dress-",
+          "meaning": "笔直、竖起、指向",
+          "en": "direct / dress"
+        }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "address",
+        "note": "英语借自法语，注意拼写陷阱：英语双 d（address），法语只有单 d（adresse）！"
+      },
+      {
+        "en": "direct",
+        "note": "共享拉丁词根 dīrēctus「直的」：笔直指向收件人的是「地址」，出手精准不偏的是「灵巧」"
+      },
+      {
+        "en": "adroit",
+        "note": "英语「灵巧的」借自法语 à droit，与 adresse 的「娴熟灵巧」义血脉相通"
+      }
+    ],
+    "memoryImage": "想象拉弓搭箭时把箭「笔直对准（a- + direct）」靶心：让一封信笔直投进收件人手里靠的是「地址」，手里干活精准利落不打滑靠的正是「灵巧（faire preuve d’adresse）」。",
+    "simpleTip": "拼写必考：法语 adresse 单 d 双 s；阴性名词 une adresse，但元音开头配物主形容词必须用 mon adresse（不用 *ma adresse）。",
+    "family": [
+      {
+        "word": "adresser",
+        "zh": "寄给、致以；s’adresser à 向……咨询/说话",
+        "relation": "同源动词",
+        "note": "办事问路超高频：À qui dois-je m’adresser ?（我该找谁咨询？）"
+      },
+      {
+        "word": "une maladresse",
+        "zh": "笨拙、失言、操作失误",
+        "relation": "反义同根词",
+        "note": "加上前缀 mal-，指手脚笨拙或说话不小心得罪人。"
+      },
+      {
+        "word": "adroit",
+        "zh": "灵巧的、手巧的、机敏的",
+        "relation": "同根词",
+        "note": "共享词根 droit「直、右」，形容手艺熟练或应对得体。"
+      },
+      {
+        "word": "dresser",
+        "zh": "竖起、摆好、起草清单",
+        "relation": "同根词",
+        "note": "常见搭配 dresser la table（摆好餐桌）、dresser une liste（列清单）。"
+      }
+    ]
+  },
+  "agacer": {
+    "breakdown": {
+      "formula": "agacer ← 古法语 aacier（使牙齿发酸、挑动刺激）",
+      "latin": "古法语 aacier，词源学界主流认为源自日耳曼语词根 *hatjan（挑衅、激怒）或拉丁语 *adaciāre（磨尖、刺痛），本义指吃酸果后「倒牙（agacer les dents）」",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "annoy / irritate",
+        "note": "无直接英语同源词，语义最贴近 annoy / irritate，强调被小事或反复举动弄得心烦意乱"
+      }
+    ],
+    "memoryImage": "回想一口咬下极酸青柠檬时那种「倒牙发酸（原义 agacer les dents）」的抓狂感——agacer 捕捉的正是这种挥之不去、让人牙根发痒的烦躁，比如水龙头一直滴水或有人不停按圆珠笔（Ça m’agace !）。",
+    "simpleTip": "拼写注意：-cer 动词在 o 和 a 前要变 ç 保持 /s/ 音（nous agaçons, il agaça）；日常最顺口的抱怨就是 Ça m’agace !（真让人烦！）。",
+    "family": [
+      {
+        "word": "un agacement",
+        "zh": "烦躁、恼火",
+        "relation": "派生名词",
+        "note": "描述憋不住的烦躁情绪，如 montrer son agacement。"
+      },
+      {
+        "word": "agaçant",
+        "zh": "讨厌的、令人烦躁的",
+        "relation": "派生形容词",
+        "note": "形容声音、习惯或人很招人烦，如 une habitude agaçante。"
+      },
+      {
+        "word": "agacé",
+        "zh": "感到烦躁的、不耐烦的",
+        "relation": "派生形容词",
+        "note": "描述人的当下状态，如 répondre d’un ton agacé（不耐烦地回答）。"
+      }
+    ],
+    "contrast": {
+      "title": "「agacer vs énerver vs ennuyer」烦躁情绪辨析",
+      "items": [
+        {
+          "fr": "agacer",
+          "zh": "惹烦、使不耐烦",
+          "diff": "常由具体细节、琐事或反复小动作触发，带「让人看得心烦牙痒」的画面（不与 énerver 强行划固定强弱等级）。"
+        },
+        {
+          "fr": "énerver",
+          "zh": "使烦躁、惹火、刺激神经",
+          "diff": "词根是 nerf（神经），侧重神经紧绷、情绪被点燃或发火，如 Il m’énerve !"
+        },
+        {
+          "fr": "ennuyer",
+          "zh": "使无聊；使发愁、打扰",
+          "diff": "既指乏味无趣（Je m’ennuie 我好无聊），也常委婉表示「添麻烦、过意不去」（Désolé de vous ennuyer）。"
+        }
+      ]
+    }
+  },
+  "âge": {
+    "breakdown": {
+      "formula": "âge ← 古法语 aage / eage ← 通俗拉丁语 *aetāticum ← 拉丁语 aetās（生命、年代）",
+      "latin": "源自拉丁语 aetās（寿命、时代，归于 aevum「漫长时间」），古法语演化为 eage → aage，后来两个重复的 a 合并成一个带长音符的 â",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "age",
+        "note": "英语直接借自古法语 aage！拼写几乎完全一致，只是法语头顶多了纪念历史双字母的长音帽 ^"
+      },
+      {
+        "en": "eternal",
+        "note": "共享远古拉丁词根 aevum「世代、时间」，法语 éternel 也是它的远亲"
+      }
+    ],
+    "memoryImage": "古法语原本拼着两个 a（aage），后来两个 a 合并成一个戴尖顶帽的 â——像把层层叠叠的年轮压进一个音节里：小到个人的「岁数（âge）」，大到整段历史「时代（le Moyen Âge 中世纪）」。",
+    "simpleTip": "阳性名词 un âge（法语中以 -age 结尾的名词绝大多数是阳性）；问年龄必须配动词 avoir（Quel âge as-tu ?），绝不能用 être。",
+    "family": [
+      {
+        "word": "âgé",
+        "zh": "年长的、上了年纪的；……岁的",
+        "relation": "派生形容词",
+        "note": "既可委婉指老人（une personne âgée），也可正式报年龄（âgé de vingt ans）。"
+      },
+      {
+        "word": "le Moyen Âge",
+        "zh": "中世纪",
+        "relation": "复合词",
+        "note": "保留了 âge「历史时代」的经典义项，专名常大写。"
+      },
+      {
+        "word": "éternel",
+        "zh": "永恒的、没完没了的",
+        "relation": "同根词",
+        "note": "与 âge 共享远古拉丁词根 aevum（漫长岁月）。"
+      }
+    ]
+  },
+  "agence": {
+    "breakdown": {
+      "formula": "agence ← 中世纪拉丁语 agentia = agēns（办事的人）+ -ia",
+      "latin": "源自拉丁语 agere（行动、办理）的现在分词 agēns（代理人）加后缀 -ia，经中世纪拉丁语或意大利语 agenzia 进入法语",
+      "parts": [
+        {
+          "piece": "ag-",
+          "meaning": "行动、代为办理",
+          "en": "act / agent"
+        },
+        {
+          "piece": "-ence",
+          "meaning": "机构或职能后缀",
+          "en": "-ency / -ence"
+        }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "agency",
+        "note": "完全同源，法语名词后缀 -ence 常与英语 -ency 一一对应"
+      },
+      {
+        "en": "agent",
+        "note": "同源名词：具体跑腿办事的「代理人/职员」，汇集他们对外办事的窗口就是 agence"
+      }
+    ],
+    "memoryImage": "agent 是替你跑腿办事的人，加上表场所和职能的 -ence 就成了 agence——大到国家专门机构和通讯社（agence de presse），小到街角随处可见的旅行社、房产中介和银行营业网点。",
+    "simpleTip": "阴性名词 une agence；在法国生活最常打交道的三家：agence immobilière（房产中介）、agence de voyages（旅行社）、agence bancaire（银行网点）。",
+    "family": [
+      {
+        "word": "un agent",
+        "zh": "代理人、职员、工作人员、特工",
+        "relation": "同根词",
+        "note": "如 un agent immobilier（房产经纪人）、un agent de sécurité（保安）。"
+      },
+      {
+        "word": "agir",
+        "zh": "行动、起作用",
+        "relation": "同根词",
+        "note": "直接继承自拉丁语 agere，常用 il s’agit de（涉及、关于）。"
+      },
+      {
+        "word": "une action",
+        "zh": "行动、举措、股票",
+        "relation": "同根词",
+        "note": "同一词根，从「动手去做」衍生出行动、电影动作片和金融股票。"
+      }
+    ]
+  },
+  "agréable": {
+    "breakdown": {
+      "formula": "agréable = agréer（合心意，← à gré）+ -able",
+      "latin": "由古法语动词 agréer（来自短语 à gré「合乎心意」，其中 gré 源自拉丁语 grātus「受欢迎的、欣喜的」）加后缀 -able 构成",
+      "parts": [
+        {
+          "piece": "a- (à)",
+          "meaning": "符合、顺着",
+          "en": "to"
+        },
+        {
+          "piece": "gré",
+          "meaning": "心意、意愿（← 拉丁语 grātus）",
+          "en": "grace / grateful"
+        },
+        {
+          "piece": "-able",
+          "meaning": "令人……的、能够……的",
+          "en": "-able"
+        }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "agreeable",
+        "note": "直接同源但用法有偏：英语 agreeable 多指人「随和、愿意同意」，法语 agréable 则使用极广，相当于英语的 pleasant / nice！",
+        "falseFriend": true
+      },
+      {
+        "en": "grateful",
+        "note": "共享拉丁词根 grātus（合意、欣喜、感恩）"
+      }
+    ],
+    "memoryImage": "拆成 à gré（合我心意）+ -able（能够让人……的）：不管是微风拂面的天气、明亮舒适的房间，还是说话温柔让人如沐春风的人，只要「顺心舒坦」，都可以夸一句 agréable。",
+    "simpleTip": "阴阳性同形（un moment agréable / une voix agréable）；反义词直接加前缀 dés- 变成 désagréable（令人不快的）。",
+    "family": [
+      {
+        "word": "désagréable",
+        "zh": "令人不快的、难受的、态度生硬的",
+        "relation": "反义同根词",
+        "note": "如 une odeur désagréable（难闻的气味）、une surprise désagréable（糟糕的意外）。"
+      },
+      {
+        "word": "un agrément",
+        "zh": "惬意、乐趣；官方核准",
+        "relation": "派生名词",
+        "note": "既有生活上的舒适乐趣，也有行政上的「许可/资质批准」。"
+      },
+      {
+        "word": "malgré",
+        "zh": "尽管、不顾",
+        "relation": "同根词",
+        "note": "竟然由 mal（违背）+ gré（心意）合成！字面就是「违背心意地」，记住它能同时锁死 agréable 的词根。"
+      }
+    ]
+  },
+  "agricole": {
+    "breakdown": {
+      "formula": "agricole ← 拉丁语 agricola（农夫）= ager（田地）+ colere（耕种）",
+      "latin": "借自拉丁语 agricola（耕田者），由 ager, agrī（农田）与 colere（耕作、培育）复合而成，在法语中用作形容词",
+      "parts": [
+        {
+          "piece": "agri-",
+          "meaning": "田地、农田",
+          "en": "acre / agriculture"
+        },
+        {
+          "piece": "-cole",
+          "meaning": "耕种的、培育的",
+          "en": "cultivate / culture"
+        }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "agricultural",
+        "note": "同源于同一组拉丁词根（农田 ager + 耕作 colere），法语形更简短精练"
+      },
+      {
+        "en": "acre",
+        "note": "英语「英亩」与拉丁语 ager 源自同一古老词根，原意就是「开阔的田野」"
+      }
+    ],
+    "memoryImage": "agri- 是连绵的农田，-cole 是弯腰耕耘（与 culture「种植/文化」同根）：只要和种地、畜牧、农村生产搭边的事物——农产品、农用机械、农业合作社——全用 agricole 来修饰。",
+    "simpleTip": "阴阳性同形（un produit agricole / une région agricole）；注意它只是形容词，说「农业」是 l’agriculture，「农民」是 un agriculteur。",
+    "family": [
+      {
+        "word": "une agriculture",
+        "zh": "农业",
+        "relation": "同根词",
+        "note": "如 l’agriculture biologique（有机农业）。"
+      },
+      {
+        "word": "un agriculteur",
+        "zh": "农民、农业经营者",
+        "relation": "同根词",
+        "note": "阴性为 une agricultrice，现代法语中比 paysan 更中性正式。"
+      },
+      {
+        "word": "viticole",
+        "zh": "葡萄种植业的",
+        "relation": "同根词",
+        "note": "共享后缀 -cole（培育某物的），去法国酒庄旅行常见 une région viticole。"
+      }
+    ]
+  },
+  "ah": {
+    "breakdown": {
+      "formula": "ah ← 古法语 a!（人类自然开口发出的拟声感叹词）",
+      "latin": "来自人类惊讶或叹气时脱口而出的拟声发声，古法语写作 a，后来加上不发音的 h 标志感叹语气并区别于动词 a",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "ah",
+        "note": "拼写与核心功能高度一致，靠语调起伏表达惊喜、恍然大悟或惋惜"
+      }
+    ],
+    "memoryImage": "张大嘴吐出一口长气发出的「啊」，末尾那个哑音 h 就像画在声音尾巴上的一缕轻烟——语调往上挑是惊讶追问（Ah bon ? 真的吗？），往下落则是叹气可惜（Ah, quel dommage !）。",
+    "simpleTip": "法语口语三大高频反应：Ah bon ?（真的吗？/原来如此？）、Ah oui !（哦对！）、Ah non !（哎呀不行！）。",
+    "family": []
+  },
+  "ailleurs": {
+    "breakdown": {
+      "formula": "ailleurs ← 古法语 aillors ← 晚期拉丁语 aliōrsus = alius（其他的）+ versus（朝向）",
+      "latin": "源自拉丁语 aliōrsus（朝向另一边），由 alius（其他的、另外的）与 versus（转向）合并演变而来",
+      "parts": [
+        {
+          "piece": "aill- (← alius)",
+          "meaning": "其他的、另外的",
+          "en": "alias / alien"
+        },
+        {
+          "piece": "-eurs (← versus)",
+          "meaning": "朝向、方向",
+          "en": "versus / -ward"
+        }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "alibi",
+        "note": "共享拉丁词根 alius「其他的」——「不在场证明」的拉丁字面意思正是「当时在别处」！"
+      },
+      {
+        "en": "alias / alien",
+        "note": "同样来自 alius：「另一个名字」是化名，「来自他方的」是异乡人/外星人"
+      }
+    ],
+    "memoryImage": "把头转向「另一个方向（alius + versus）」：目光移开、搬去别的地方居住，就是 ailleurs（在别处）。聊天时把思路轻巧拨向「另一边」顺口补一句，就生出了 d’ailleurs（顺便一提/而且）和 par ailleurs（此外）。",
+    "simpleTip": "词尾 s 永远不发音（读 /a.jœʁ/）；务必分清三兄弟：ailleurs（别处）、d’ailleurs（顺便说/再说，口语极高频）、par ailleurs（此外，偏书面）。",
+    "family": [
+      {
+        "word": "d’ailleurs",
+        "zh": "顺便一提、再说、而且",
+        "relation": "复合词",
+        "note": "法语口语衔接神器，用来自然引出补充理由或顺带话题。"
+      },
+      {
+        "word": "par ailleurs",
+        "zh": "此外、另一方面",
+        "relation": "复合词",
+        "note": "议论文和新闻报道最爱的过渡表达，用于补充并列信息。"
+      },
+      {
+        "word": "un alibi",
+        "zh": "不在场证明、托词",
+        "relation": "同根词",
+        "note": "拉丁语字面正是「在别处」，和 ailleurs 是一对跨时代双胞胎。"
+      }
+    ]
+  },
+  "aîné": {
+    "breakdown": {
+      "formula": "aîné ← 古法语 aisné ← 通俗拉丁语 *antenātus = ante（在先）+ nātus（出生的）",
+      "latin": "源自拉丁语 ante（早先、之前）与 nātus（出生的，法语 né），古法语拼作 aisné，长音符 î 记录了后来脱落的字母 s",
+      "parts": [
+        {
+          "piece": "aî- (← ante)",
+          "meaning": "在先、更早",
+          "en": "ante- / anterior"
+        },
+        {
+          "piece": "né (← nātus)",
+          "meaning": "出生的",
+          "en": "natal / native"
+        }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "ante- (anterior / antedate)",
+        "note": "共享拉丁前缀 ante-「在前面、时间更早」"
+      },
+      {
+        "en": "natal / native",
+        "note": "共享拉丁词根 nātus「出生」，与法语动词 naître 同一家族"
+      }
+    ],
+    "memoryImage": "一刀拆开瞬间透亮：aî- 是「更早（ante）」，né 是「出生」——字面意思就是「先出生的那一个」！在家里是哥哥姐姐、长子长女，放到社会上用复数 les aînés 就是比我们早来到世上的「长辈、前辈」。",
+    "simpleTip": "头顶的 î 别漏写（古法语 aisné 藏着 s）；家里排行较小的反义词是 cadet / cadette（老二、弟弟妹妹），最小的是 benjamin / benjamine。",
+    "family": [
+      {
+        "word": "naître",
+        "zh": "出生、诞生",
+        "relation": "同根词",
+        "note": "过去分词正是 né，aîné 的后半截就藏着它。"
+      },
+      {
+        "word": "une naissance",
+        "zh": "出生、诞生、起源",
+        "relation": "同根词",
+        "note": "填表必见 la date de naissance（出生日期）。"
+      },
+      {
+        "word": "une aînesse",
+        "zh": "长子/长女身份、排行居长",
+        "relation": "派生名词",
+        "note": "历史与法律常见 le droit d’aînesse（长子继承权）。"
+      }
+    ]
+  },
+  "alentours": {
+    "breakdown": {
+      "formula": "alentours = à + l’ + entour（周围、一圈，← en + tour）",
+      "latin": "由古法语短语 à l’entour（在周围一圈）粘合而成，核心词根为 tour（圈、旋转，源自拉丁语 tornus）",
+      "parts": [
+        {
+          "piece": "al- (← à l’)",
+          "meaning": "在……",
+          "en": "at the"
+        },
+        {
+          "piece": "en-",
+          "meaning": "在……周边",
+          "en": "en-"
+        },
+        {
+          "piece": "tour",
+          "meaning": "圆圈、周遭",
+          "en": "turn / tour"
+        }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "tour / turn",
+        "note": "共享核心词根 tour「绕一圈」：绕着一个地点画一圈的区域就是 alentours"
+      }
+    ],
+    "memoryImage": "以一座城市或村庄为圆心，绕着它画一个大圆圈（à l’en-tour），圈里的近郊风景就是 les alentours；把这个圆圈搬到时钟或数字上，「落在这个点附近」就成了地道表达 aux alentours de（大约在……左右）。",
+    "simpleTip": "作名词几乎永远用阳性复数 les alentours；表示「大概几点/大概多少钱」时用 aux alentours de（如 aux alentours de midi），听起来特别地道。",
+    "family": [
+      {
+        "word": "autour",
+        "zh": "在周围（autour de 在……周围）",
+        "relation": "同根词",
+        "note": "同样以 tour 为词根，但 autour 是副词/介词短语，alentours 是名词。"
+      },
+      {
+        "word": "entourer",
+        "zh": "包围、环绕",
+        "relation": "同根词",
+        "note": "如 un village entouré de montagnes（群山环抱的村庄）。"
+      },
+      {
+        "word": "un entourage",
+        "zh": "身边的人、亲友圈、随行人员",
+        "relation": "同根词",
+        "note": "字面就是「围在你身边那一圈人」。"
+      },
+      {
+        "word": "un tour",
+        "zh": "一圈、散步、轮次、把戏",
+        "relation": "同根词",
+        "note": "整个家族的核心根词，如 faire un tour（去逛一圈）。"
+      }
+    ]
+  },
+  "allemagne": {
+    "breakdown": {
+      "formula": "Allemagne ← 拉丁语 Alamannia ← 日耳曼部落名 Alamanni（阿勒曼尼人）",
+      "latin": "源自古代居住在莱茵河上游的日耳曼部落「阿勒曼尼人」（拉丁语 Alamanni，日耳曼语词根 *ala-「全部」+ *mann-「人」，意为「各部联合之人」），因与高卢相邻，法语遂以该部族统称德国",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "Germany",
+        "note": "为什么英语叫 Germany、德语自称 Deutschland、法语却叫 Allemagne？因为各语言分别采用了历史上不同日耳曼部族或自称来命名德国！"
+      },
+      {
+        "en": "all + man",
+        "note": "部落名 Alamanni 的古日耳曼语本义正是「所有人/众部落联盟」，与英语 all + man 远古同源"
+      }
+    ],
+    "memoryImage": "古高卢人隔着莱茵河最先打交道的邻居叫「阿勒曼尼部落（all + men，众人联盟）」，于是干脆把整个邻国叫成了 Allemagne；国名以不发音的 -e 结尾，稳稳属于阴性 l’Allemagne。",
+    "simpleTip": "阴性国名黄金用法：「去/在德国」用 en Allemagne（不用 *à），「来自德国」用 d’Allemagne（不加冠词 la）。",
+    "family": [
+      {
+        "word": "allemand",
+        "zh": "德国的；德语；德国人（大写 Allemand）",
+        "relation": "派生形容词",
+        "note": "同源国籍与语言词，阴性 allemande。"
+      },
+      {
+        "word": "germanique",
+        "zh": "日耳曼的、德语族的",
+        "relation": "同根词",
+        "note": "与英语 German 同源，常用于语言学和历史语境，如 les langues germaniques。"
+      }
+    ]
+  },
+  "allemand": {
+    "breakdown": {
+      "formula": "allemand ← 古法语 alemant ← 拉丁语 Alamannus（阿勒曼尼人）",
+      "latin": "源自古代日耳曼部落名 Alamannus（参见 Allemagne），在法语中同时承担形容词、语言名词与人称名词三种角色",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "German",
+        "note": "与英语不同源：法语沿用了邻近高卢的阿勒曼尼部落名，英语则借自拉丁语 Germānus"
+      }
+    ],
+    "memoryImage": "牢记法语国籍词的「大小写开关」：指具体的人时自带尊严要大写首字母（un Allemand 德国人），指语言和当形容词修饰东西时统统小写（parler allemand, une chanson allemande）。",
+    "simpleTip": "parler 后面说语言常省冠词（Je parle allemand），但其他动词要带定冠词（J’étudie l’allemand）；阴性 allemande 的尾音 d 要清晰读出（/al.mɑ̃d/）。",
+    "family": [
+      {
+        "word": "l’Allemagne",
+        "zh": "德国",
+        "relation": "同根词",
+        "note": "对应的国家专名，阴性。"
+      },
+      {
+        "word": "germanique",
+        "zh": "日耳曼的",
+        "relation": "同根词",
+        "note": "指更广义的日耳曼语族或文化，如 la culture germanique。"
+      }
+    ]
+  },
+  "allô": {
+    "breakdown": {
+      "formula": "allô ← 19世纪末借自英语电话招呼语 hello / hallo",
+      "latin": "1880年前后随电话技术传入法国，借自爱迪生力推的英语电话问候语 hello，按法语不发 h 音的习惯定型为 allô",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "hello",
+        "note": "直接同源但场景分化！英语 hello 线上线下都能说，法语 allô 几乎只用来接打电话——面对面打招呼千万别说 allô！",
+        "falseFriend": true
+      }
+    ],
+    "memoryImage": "电话刚发明时，英语世界的「Hello!」顺着电话线传到法国，法国人丢掉哑音 h，再给尾音戴上一顶拉长声音的长音帽 ô，就成了专属于听筒里的 « Allô ? »。",
+    "simpleTip": "只用于接打电话（偶尔在口语里开玩笑提醒走神的朋友「喂，听见没？」）；平时见面打招呼要用 Bonjour 或 Salut。",
+    "family": []
+  },
+  "alors": {
+    "breakdown": {
+      "formula": "alors = à + lors ← 古法语 a + l’ore ← 拉丁语 ad + illā hōrā（在那个时刻）",
+      "latin": "由介词 à 与古法语 lors（源自拉丁语 illā hōrā「在那个钟点/时刻」，末尾 -s 为副词标记）融合而成",
+      "parts": [
+        {
+          "piece": "a- (à)",
+          "meaning": "在……",
+          "en": "at"
+        },
+        {
+          "piece": "lor(s) (← illā hōrā)",
+          "meaning": "那一个时刻（hōra = heure）",
+          "en": "hour"
+        }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "hour",
+        "note": "隐藏同源！lors 里藏着的正是拉丁语 hōra（小时/时刻），alors 字面原意就是「就在那个钟点」"
+      }
+    ],
+    "memoryImage": "把 alors 还原成「在那个钟点（à + heure）」：回望过去时它指「当时」；顺着时间线往下推，「到了那一刻，紧接着就……」便演变成逻辑词「于是、那么」；见面开口一声拖长的 « Alors ? » 就是亲切的「怎么样啦？」。",
+    "simpleTip": "词尾 s 不发音（读 /a.lɔʁ/）；别和连词短语 alors que（当……时 / 而、然而表转折对比）混为一谈。",
+    "family": [
+      {
+        "word": "lors",
+        "zh": "当时（高频搭配 lors de 在……期间）",
+        "relation": "同根词",
+        "note": "现代法语主要用在 lors de + 名词（在某事件期间），书面极常用。"
+      },
+      {
+        "word": "alors que",
+        "zh": "当……时候；而、然而（表对比）",
+        "relation": "复合词",
+        "note": "B1/B2 写作高频连词，尤其常用来对比两件事的反差。"
+      },
+      {
+        "word": "une heure",
+        "zh": "小时、钟点",
+        "relation": "同根词",
+        "note": "与 alors 里的 lors 源自同一个拉丁语 hōra。"
+      }
+    ]
+  },
+  "amélioration": {
+    "breakdown": {
+      "formula": "amélioration = améliorer（改善）+ -ation",
+      "latin": "由动词 améliorer（词根为拉丁语 melior「更好的」）加抽象名词后缀 -ation 派生而成",
+      "parts": [
+        {
+          "piece": "a- (ad-)",
+          "meaning": "朝向、变得",
+          "en": "ad-"
+        },
+        {
+          "piece": "mélior",
+          "meaning": "更好的（通 meilleur）",
+          "en": "ameliorate"
+        },
+        {
+          "piece": "-ation",
+          "meaning": "过程或结果后缀",
+          "en": "-ation"
+        }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "amelioration",
+        "note": "直接同源，但英语里偏书面正式，而法语 amélioration 从天气好转到工作改进都随口使用，相当于英语 improvement"
+      }
+    ],
+    "memoryImage": "一眼认出词干里的 mélior 就是 meilleur（更好的）的拉丁原貌：朝着「更好」的方向跨出一步，不管天气转晴、身体康复还是方案优化，都叫 une amélioration。",
+    "simpleTip": "阴性名词 une amélioration；高频搭配 une nette amélioration（明显改善）、apporter des améliorations（做出改进）。",
+    "family": [
+      {
+        "word": "améliorer",
+        "zh": "改善、提高",
+        "relation": "同源动词",
+        "note": "直接母词，及物表示改善某事，代动词 s’améliorer 表示自行好转。"
+      },
+      {
+        "word": "meilleur",
+        "zh": "更好的",
+        "relation": "同根词",
+        "note": "bon 的比较级，正是 mélior 在法语口语中的演化形态。"
+      },
+      {
+        "word": "mieux",
+        "zh": "更好地",
+        "relation": "同根词",
+        "note": "bien 的比较级，同样源自拉丁语 melius（更好地）。"
+      }
+    ]
+  },
+  "ami": {
+    "breakdown": {
+      "formula": "ami ← 拉丁语 amīcus（朋友）← amāre（爱、喜爱）",
+      "latin": "直接继承自拉丁语 amīcus（朋友，阴性 amīca），源自基础动词 amāre（爱、喜爱）",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "amiable",
+        "note": "同源于 amāre / amīcus：和蔼可亲的、容易交朋友的"
+      },
+      {
+        "en": "amicable",
+        "note": "直接来自拉丁语 amīcābilis：友好的、和平协商的"
+      }
+    ],
+    "memoryImage": "拉丁语 amīcus 褪去厚重词尾就成了短小亲切的 ami——字面就是「你心怀喜爱（aimer）的那个人」。前面轻轻添一个 petit 变成 petit ami / petite amie，纯洁友情瞬间升级为恋爱里的「男/女朋友」。",
+    "simpleTip": "阴性 amie 以元音开头，前面配物主形容词必须改用阳性形式防止元音撞车：说 mon amie、ton amie、son amie，绝不能说 *ma amie！",
+    "family": [
+      {
+        "word": "amical",
+        "zh": "友好的、亲切的",
+        "relation": "派生形容词",
+        "note": "朋友间写信落款常用 Amicalement（友好的问候）。"
+      },
+      {
+        "word": "un ennemi",
+        "zh": "敌人、对手",
+        "relation": "反义同根词",
+        "note": "惊喜词源：源自拉丁语 inimīcus = in-（不）+ amīcus（朋友），字面就是「非友即敌」！"
+      },
+      {
+        "word": "aimable",
+        "zh": "和蔼的、亲切的",
+        "relation": "同根词",
+        "note": "同源于拉丁语 amāre，夸人热心友善很常用。"
+      }
+    ],
+    "contrast": {
+      "title": "「ami vs copain vs connaissance」法国人际亲疏辨析",
+      "items": [
+        {
+          "fr": "ami",
+          "zh": "挚友、真正的朋友",
+          "diff": "在法国文化里份量较重，通常指深交、彼此信赖的朋友。"
+        },
+        {
+          "fr": "copain",
+          "zh": "小伙伴、哥们、日常玩伴",
+          "diff": "语气更轻松随意，同学、球友、一起喝咖啡的朋友都常叫 copain / copine（注意加 mon/ma 时口语也可指男/女朋友）。"
+        },
+        {
+          "fr": "connaissance",
+          "zh": "熟人、泛泛之交",
+          "diff": "仅仅认识打过照面、尚未深入交往的人，如 C’est juste une connaissance。"
+        }
+      ]
+    }
+  },
+  "amour": {
+    "breakdown": {
+      "formula": "amour ← 古法语 amor ← 拉丁语 amor（爱、爱神）← amāre（爱）",
+      "latin": "源自拉丁语 amor（爱慕、情爱），受中世纪法国南方奥克语游吟诗人抒情文化影响，保留了温润的 -our 词尾而非北法常规演变的 -eur",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "amorous",
+        "note": "同源于拉丁语 amor：充满爱意的、多情的（对应法语 amoureux）"
+      },
+      {
+        "en": "enamored",
+        "note": "共享词根 amor：迷恋的、深爱上的"
+      }
+    ],
+    "memoryImage": "中世纪法国南方的游吟诗人弹琴传唱骑士恋歌，把南方柔和的尾音 -our 永远留在了 amour 里。它既能承载轰轰烈烈的爱情（un grand amour），也能化作日常夸朋友贴心的一句 « Tu es un amour ! »（你真是个小天使！）。",
+    "simpleTip": "法语语法著名特例：amour 单数是阳性（un grand amour），而在文学性复数指「恋情、风流韵事」时常作阴性（les premières amours）；日常先牢记单数阳性。",
+    "family": [
+      {
+        "word": "un amour-propre",
+        "zh": "自尊心",
+        "relation": "复合词",
+        "note": "字面是「对自己的爱（amour + propre）」，如 blesser son amour-propre（伤自尊）。"
+      },
+      {
+        "word": "amical",
+        "zh": "友好的",
+        "relation": "同根词",
+        "note": "同源于拉丁语 amāre（爱），表示友善温情。"
+      },
+      {
+        "word": "aimable",
+        "zh": "和蔼可亲的",
+        "relation": "同根词",
+        "note": "从「值得被爱」引申为待人亲切和善。"
+      }
+    ]
+  },
+  "amoureux": {
+    "breakdown": {
+      "formula": "amoureux = amour（爱）+ -eux（充满……的）",
+      "latin": "由法语名词 amour 加形容词后缀 -eux（源自拉丁语 -ōsus「富含、充满……的」）派生而来",
+      "parts": [
+        {
+          "piece": "amour",
+          "meaning": "爱、爱情",
+          "en": "love / amorous"
+        },
+        {
+          "piece": "-eux / -euse",
+          "meaning": "充满……的",
+          "en": "-ous"
+        }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "amorous",
+        "note": "半假朋友提醒：拼写同源，但英语 amorous 偏书面或带情欲意味，而法语 amoureux 是纯正日常的「恋爱中的 / 爱上某人的」，相当于英语 in love！",
+        "falseFriend": true
+      }
+    ],
+    "memoryImage": "整颗心被爱情（amour）装得满满当当（-eux）就是 amoureux；一不小心「跌进爱河」叫 tomber amoureux；名词化后的 les amoureux 就像巴黎塞纳河畔牵手散步的小情侣。",
+    "simpleTip": "两大高频铁律：1）「爱上某人」必须配介词 de（être / tomber amoureux de quelqu’un）；2）阴性把 -eux 改成 -euse（amoureuse），阳性单复数同形。",
+    "family": [
+      {
+        "word": "amoureusement",
+        "zh": "充满爱意地、深情地",
+        "relation": "派生副词",
+        "note": "由阴性形 amoureuse + -ment 构成，如 regarder quelqu’un amoureusement。"
+      },
+      {
+        "word": "un amour-propre",
+        "zh": "自尊心",
+        "relation": "同根词",
+        "note": "共享词根 amour，指人的体面与自尊。"
+      }
+    ]
+  },
+  "amusant": {
+    "breakdown": {
+      "formula": "amusant = 动词 amuser（逗乐）的现在分词形容词化",
+      "latin": "源自古法语 amuser（最初意为「让人张嘴发呆、分散注意力」，由 a- + muser「发愣、闲逛」构成），后演变为「使开心、逗乐」",
+      "parts": [
+        {
+          "piece": "amus-",
+          "meaning": "逗乐、使消遣",
+          "en": "amuse"
+        },
+        {
+          "piece": "-ant",
+          "meaning": "令人……的（现在分词后缀）",
+          "en": "-ing"
+        }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "amusing",
+        "note": "完全同源且精准对应：有趣的、逗乐的"
+      },
+      {
+        "en": "amusement",
+        "note": "英语「游乐、消遣」直接借自法语 un amusement"
+      }
+    ],
+    "memoryImage": "古法语里 muser 是「呆呆看着出神」，加 a- 变成「把人注意力拉走、忘掉烦恼」，渐渐就成了「逗人发笑」。把后缀 -ant 对标英语 -ing（令人觉得好玩），过去分词 amusé 对标 -ed（人感到被逗乐）。",
+    "simpleTip": "分清主被动：故事/电影「有趣」用 amusant（un film amusant），人「玩得开心」用代动词 s’amuser（On s’est bien amusés !）。",
+    "family": [
+      {
+        "word": "s’amuser",
+        "zh": "玩得开心、自娱自乐",
+        "relation": "同源动词",
+        "note": "日常高频祝福语 Amuse-toi bien !（玩得开心！）。"
+      },
+      {
+        "word": "amuser",
+        "zh": "逗乐、使开心",
+        "relation": "同源动词",
+        "note": "及物用法，如 Cette blague a beaucoup amusé les enfants。"
+      },
+      {
+        "word": "un amusement",
+        "zh": "娱乐、消遣、乐趣",
+        "relation": "派生名词",
+        "note": "如 un parc d’amusement 或 faire quelque chose par pur amusement（纯属找乐子）。"
+      },
+      {
+        "word": "amusé",
+        "zh": "觉得好笑的、被逗乐的",
+        "relation": "派生形容词",
+        "note": "常描写人的神情，如 un sourire amusé（觉得好笑的微笑）。"
+      }
+    ]
+  },
+  "an": {
+    "breakdown": {
+      "formula": "an ← 拉丁语 annus（年，原意与「圆环、周期」相关）",
+      "latin": "直接继承自拉丁语 annus（一年、四季一轮回），语音高度精简为单音节 an",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "annual",
+        "note": "共享拉丁词根 annus「年」，对应法语 annuel（每年的）"
+      },
+      {
+        "en": "anniversary",
+        "note": "拉丁语 annus（年）+ vertere（转回来）→ 每年转回的那一天即生日/周年"
+      }
+    ],
+    "memoryImage": "an 短小利落，像一把精准的标尺，专门用来「计数」：1 年、3 年、20 岁（un an, trois ans, vingt ans）或标年份（l’an 2000）；而一旦你想细细感受这一整年里的冷暖经历，就换上更绵长的阴性词 une année！",
+    "simpleTip": "记住三大铁律：跟基数词连用（cinq ans）、报年龄（avoir trente ans）、说「每年/去年」（tous les ans / l’an dernier）都用 an；祝「新年快乐」必须用 Bonne année !。",
+    "family": [
+      {
+        "word": "une année",
+        "zh": "一整年、学年、年代",
+        "relation": "派生名词",
+        "note": "强调这一年的完整过程和体验，如 toute l’année（一整年）。"
+      },
+      {
+        "word": "annuel",
+        "zh": "每年的、年度的",
+        "relation": "派生形容词",
+        "note": "如 un bilan annuel（年度总结）、un abonnement annuel（年卡）。"
+      },
+      {
+        "word": "un anniversaire",
+        "zh": "生日、周年纪念日",
+        "relation": "同根词",
+        "note": "年复一年转回来的纪念日。"
+      }
+    ]
+  },
+  "ancien": {
+    "breakdown": {
+      "formula": "ancien ← 古法语 anciien ← 通俗拉丁语 *anteānus = ante（在……之前）+ -ānus",
+      "latin": "源自通俗拉丁语 *anteānus（属于从前的），由拉丁语介词 ante（在先、之前）加形容词后缀演变而来",
+      "parts": [
+        {
+          "piece": "anc- (← ante)",
+          "meaning": "在之前、早先",
+          "en": "ante- / ancient"
+        },
+        {
+          "piece": "-ien",
+          "meaning": "属于……的",
+          "en": "-ian / -ient"
+        }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "ancient",
+        "note": "半假朋友陷阱！英语借自古法语 ancien 后几乎只留「古老的」一义；法语把 ancien 放在名词前时其实等于英语的 former / ex-（前任的、从前的）！",
+        "falseFriend": true
+      }
+    ],
+    "memoryImage": "词根 ante 的本义其实只是「在之前」。记住法语形容词的「前后变脸术」：贴在名词前面（mon ancien voisin）意思是「以前的/前任的」（那位前邻居可能才二十岁！）；放到名词后面（un quartier ancien）才变成厚重的「古老的、历史悠久的」。",
+    "simpleTip": "黄金位置口诀：前「前任」（un ancien élève 往届生/校友），后「古老」（une église ancienne 古老教堂）；阴性双写 n 为 ancienne。",
+    "family": [
+      {
+        "word": "anciennement",
+        "zh": "从前、旧时、原名",
+        "relation": "派生副词",
+        "note": "介绍改过名的地点或机构时常用，如 anciennement appelé..."
+      },
+      {
+        "word": "une ancienneté",
+        "zh": "资历、工龄、年代久远",
+        "relation": "派生名词",
+        "note": "职场高频词，如 une prime d’ancienneté（工龄补贴）。"
+      },
+      {
+        "word": "un ancêtre",
+        "zh": "祖先、先人",
+        "relation": "同根词",
+        "note": "同样来自拉丁语 ante（在先者），字面就是「走在前面的人」。"
+      }
+    ]
+  },
+  "anglais": {
+    "breakdown": {
+      "formula": "anglais ← 古法语 engleis ← 中世纪拉丁语 Anglēnsis ← Angli（盎格鲁人）",
+      "latin": "源自移居不列颠的日耳曼部落「盎格鲁人」（拉丁语 Angli）加表示籍贯或语言的后缀 -ais（← 拉丁语 -ēnsis）",
+      "parts": [
+        {
+          "piece": "angl-",
+          "meaning": "盎格鲁人、英格兰",
+          "en": "Angle / English"
+        },
+        {
+          "piece": "-ais",
+          "meaning": "某地人/语言的后缀",
+          "en": "-ish / -ese"
+        }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "English",
+        "note": "完全同源：词根都是「盎格鲁人」，英语加后缀 -ish，法语加后缀 -ais"
+      },
+      {
+        "en": "Anglo- (Anglophone)",
+        "note": "同样源自同一部落词根，法语 anglophone（讲英语的人）也极为常用"
+      }
+    ],
+    "memoryImage": "把国名 Angleterre（英格兰 = 盎格鲁人的土地）的尾巴换成籍贯后缀 -ais，就变出 anglais。记住法语国籍词铁律：大写 un Anglais 是英国人，小写 l’anglais 才是英语或形容词「英国的」。",
+    "simpleTip": "parler anglais（说英语）常省冠词，un cours d’anglais（英语课）；注意严格区分时 anglais 偏指「英格兰的」，整个「英国的」用 britannique。",
+    "family": [
+      {
+        "word": "l’Angleterre",
+        "zh": "英格兰（日常也泛指英国）",
+        "relation": "同根词",
+        "note": "字面即 Angle（盎格鲁人）+ terre（土地），阴性专名，去英格兰用 en Angleterre。"
+      },
+      {
+        "word": "anglophone",
+        "zh": "讲英语的；英语国家人士",
+        "relation": "同根词",
+        "note": "与 francophone（讲法语的）成对，如 un pays anglophone。"
+      },
+      {
+        "word": "un anglicisme",
+        "zh": "法语中的英语借词或英语式表达",
+        "relation": "派生名词",
+        "note": "像 le week-end、le parking、le mail 都属于典型的 anglicisme。"
+      }
+    ]
+  },
+  "année": {
+    "breakdown": {
+      "formula": "année = an（年）+ -ée（完整时段/容纳量阴性后缀）",
+      "latin": "由 an（源自拉丁语 annus）加上法语极富表现力的阴性后缀 -ée（← 拉丁语 -āta）构成，与 jour→journée、matin→matinée、soir→soirée 完美平行",
+      "parts": [
+        {
+          "piece": "ann-",
+          "meaning": "年",
+          "en": "annual"
+        },
+        {
+          "piece": "-ée",
+          "meaning": "一整段完整时光（阴性后缀）",
+          "en": "-ful / duration"
+        }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "annual",
+        "note": "共享拉丁词根 ann-「年」"
+      },
+      {
+        "en": "soiree / matinee",
+        "note": "英语直接借自法语的 soirée / matinée 用的正是同一个 -ée 后缀，用来装下「一整场完整时光」"
+      }
+    ],
+    "memoryImage": "法语后缀 -ée 就像一只把时间盛满的容器：an 只是日历上干巴巴的刻度「1 年」，année 则是装满四季更迭、欢笑泪水的「一整年」（就像 une cuillère 是一把勺子，une cuillerée 是「满满一勺」）。",
+    "simpleTip": "凡是配品质形容词（une bonne année）、强调一整年（toute l’année）、说年级/学年（en deuxième année）或说某某年代（les années 90），一律用阴性 année！",
+    "family": [
+      {
+        "word": "un an",
+        "zh": "年、岁（时间计数单位）",
+        "relation": "同根词",
+        "note": "和具体数字连用，如 j’ai vingt ans、il y a trois ans。"
+      },
+      {
+        "word": "annuel",
+        "zh": "每年的、年度的",
+        "relation": "同根词",
+        "note": "如 un rapport annuel（年度报告）。"
+      },
+      {
+        "word": "une journée",
+        "zh": "一整天、白天的经历",
+        "relation": "同根词",
+        "note": "同后缀平行词，Bonne journée ! 与 Bonne année ! 逻辑一模一样。"
+      },
+      {
+        "word": "une soirée",
+        "zh": "一整个晚上、晚会",
+        "relation": "同根词",
+        "note": "同样用 -ée 把 soir（傍晚）变成了承载活动与体验的整段夜晚。"
+      }
+    ]
+  },
+  "anniversaire": {
+    "breakdown": {
+      "formula": "anniversaire ← 拉丁语 anniversārius = annus（年）+ versus（转回，← vertere）+ -ārius",
+      "latin": "借自拉丁语 anniversārius（每年循环回归的），由 annus（年）与 vertere（转动、返回）的过去分词 versus 合成",
+      "parts": [
+        {
+          "piece": "anni-",
+          "meaning": "年（同 an）",
+          "en": "annual"
+        },
+        {
+          "piece": "vers",
+          "meaning": "转动、回归",
+          "en": "reverse / version"
+        },
+        {
+          "piece": "-aire",
+          "meaning": "……的（名词/形容词后缀）",
+          "en": "-ary"
+        }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "anniversary",
+        "note": "半假朋友提醒！英语把 birthday 和 anniversary 分得很清，而法语没有「birthday」这个词，生日和结婚/建校周年统统叫 anniversaire！",
+        "falseFriend": true
+      },
+      {
+        "en": "reverse",
+        "note": "共享拉丁词根 vertere「转」——地球绕太阳转回起点就是周年"
+      }
+    ],
+    "memoryImage": "地球绕太阳公转整整一圈（anni- 年 + vers 转回来），日历指针再次停在你出生或相识的那一天——所以法语干脆把「生日」和「周年纪念」全收进了同一个词 anniversaire！",
+    "simpleTip": "阳性名词 un anniversaire；祝生日快乐最常用 Joyeux anniversaire ! 或 Bon anniversaire !；如果是结婚周年必须说全 anniversaire de mariage。",
+    "family": [
+      {
+        "word": "un an",
+        "zh": "年、岁",
+        "relation": "同根词",
+        "note": "前半截词根 anni- 对应的核心时间词。"
+      },
+      {
+        "word": "annuel",
+        "zh": "每年的",
+        "relation": "同根词",
+        "note": "共享 ann-「年」词根。"
+      },
+      {
+        "word": "inverser",
+        "zh": "颠倒、反转",
+        "relation": "同根词",
+        "note": "共享后半截词根 vers-「转动」，帮你记住 anniversaire 字面是「年复一年转回来的日子」。"
+      }
+    ]
+  },
+  "annonce": {
+    "breakdown": {
+      "formula": "annonce ← 动词 annoncer（宣布）逆生 ← 拉丁语 annūntiāre = ad- + nūntius（信使）",
+      "latin": "由动词 annoncer 逆生而成；拉丁语词根 nūntius 原意为「传信使者、报信官」",
+      "parts": [
+        {
+          "piece": "an- (ad-)",
+          "meaning": "面向、对着众人",
+          "en": "an- / ad-"
+        },
+        {
+          "piece": "nonc- (← nūntius)",
+          "meaning": "传信、报信",
+          "en": "announce / denounce"
+        }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "announcement",
+        "note": "直接同源：正式宣布、广播通知"
+      },
+      {
+        "en": "classified ad / listing",
+        "note": "在法国找房、求职、买二手物品看到的 une (petite) annonce，对应的正是英语里的分类广告/房源信息！"
+      }
+    ],
+    "memoryImage": "想象古罗马信使（nūntius）站上广场高台面向人群（ad-）大声喊出消息——放到现代，无论是车站广播通知、新闻官宣，还是租房/二手网站上贴出的一条条启事（petite annonce），全是在「向大家公开喊话」。",
+    "simpleTip": "在法国生活必认两大短语：une petite annonce（租房/求职/二手分类启事）和 une bande-annonce（电影预告片）；阴性名词 une annonce。",
+    "family": [
+      {
+        "word": "annoncer",
+        "zh": "宣布、预告、播报",
+        "relation": "同源动词",
+        "note": "annonce 的母词，如 annoncer une bonne nouvelle。"
+      },
+      {
+        "word": "une bande-annonce",
+        "zh": "电影预告片",
+        "relation": "复合词",
+        "note": "字面是「用来预告的胶片带」，去法国看电影前必刷。"
+      },
+      {
+        "word": "dénoncer",
+        "zh": "揭发、谴责",
+        "relation": "同根词",
+        "note": "共享词根 nonc-「公开发声通报」，dé- 向下揭开真相就是揭发。"
+      }
+    ]
+  },
+  "annoncer": {
+    "breakdown": {
+      "formula": "annoncer ← 古法语 anoncier ← 拉丁语 annūntiāre = ad-（向）+ nūntiāre（传信）",
+      "latin": "拉丁语 annūntiāre（向某人报信），由前缀 ad- 与 nūntius（信使）衍生的动词 nūntiāre 构成",
+      "parts": [
+        {
+          "piece": "an- (ad-)",
+          "meaning": "朝向、面向",
+          "en": "an- / ad-"
+        },
+        {
+          "piece": "nonc- (← nūntius)",
+          "meaning": "信使、传话",
+          "en": "announce / pronounce"
+        },
+        {
+          "piece": "-er",
+          "meaning": "动词后缀",
+          "en": "-"
+        }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "announce",
+        "note": "完全同源：宣布、播报、预告"
+      },
+      {
+        "en": "pronounce",
+        "note": "共享词根 nūntiāre「发声传达」：法语 prononcer（发音、宣读）"
+      },
+      {
+        "en": "denounce",
+        "note": "同根词：法语 dénoncer（公开揭发、谴责）"
+      }
+    ],
+    "memoryImage": "像一位信使（nūntius）快步跑来向大家（an-）通报消息：既可以是你亲自向亲友「官宣」喜讯，也可以是气象台提前「预报」明天有雨，或者阴云密布预示着一场风暴「看来将要到来（s’annoncer）」。",
+    "simpleTip": "拼写注意：-cer 动词在 a / o 前变 ç（nous annonçons）；夸「今天看来会很棒」最地道的法语就是 La journée s’annonce super !。",
+    "family": [
+      {
+        "word": "une annonce",
+        "zh": "公告、广播通知、分类广告",
+        "relation": "派生名词",
+        "note": "日常高频名词，如 passer une annonce（登启事）。"
+      },
+      {
+        "word": "prononcer",
+        "zh": "发音；发表演说",
+        "relation": "同根词",
+        "note": "pro-（向前吐出）+ noncer（发声）→ 念出读音或发表讲话。"
+      },
+      {
+        "word": "renoncer",
+        "zh": "放弃、弃权",
+        "relation": "同根词",
+        "note": "re-（退回）+ noncer（声明）→ 公开声明放弃，固定搭配 renoncer à。"
+      },
+      {
+        "word": "dénoncer",
+        "zh": "揭发、谴责",
+        "relation": "同根词",
+        "note": "新闻高频词，如 dénoncer une injustice（谴责不公）。"
+      }
+    ]
+  },
+  "août": {
+    "breakdown": {
+      "formula": "août ← 古法语 aost / aoust ← 拉丁语 Augustus（罗马皇帝奥古斯都之月）",
+      "latin": "源自罗马开国皇帝屋大维的尊号 Augustus（奥古斯都，意为「尊崇的」），古罗马将第八月以其命名；法语历经千年剧烈吞音缩成 août，长音符 û 精准记录了脱落的 s",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "August",
+        "note": "完全同源！对照法语长音符铁律：英语 August 里的 s 在法语 août 里爬到了 u 头顶变成小尖帽 û！"
+      },
+      {
+        "en": "august",
+        "note": "英语形容词「庄严崇高的」，保留了拉丁原义与完整拼写"
+      }
+    ],
+    "memoryImage": "从威风凛凛的罗马大帝 Augustus，一路被法国人懒洋洋地吞掉 g、吞掉 s（只留一顶长音帽 û），缩成了极短的一声 /ut/ 或 /u/——八月也恰好是全法国放暑假、躺在海滩上最懒洋洋的月份！",
+    "simpleTip": "现代法国主流读 /ut/（把尾音 t 读出），传统读 /u/ 也对，但字母 a 绝不发 /a/！记住 en août（在八月）和 le mois d’août，月份首字母小写。",
+    "family": [
+      {
+        "word": "un aoûtien",
+        "zh": "八月休暑假的人",
+        "relation": "派生名词",
+        "note": "法国暑期文化特色词，与七月休假的 un juilletiste 成对出现。"
+      },
+      {
+        "word": "auguste",
+        "zh": "庄严的、崇高的",
+        "relation": "同根词",
+        "note": "书面形容词，保留了 août 变身前原本的拉丁面貌。"
+      }
+    ]
+  },
+  "apostrophe": {
+    "breakdown": {
+      "formula": "apostrophe ← 古希腊语 apostrophḗ = apo-（离开、转向别处）+ strophḗ（转身）",
+      "latin": "经晚期拉丁语借自古希腊语 ἀποστροφή（转身离开、演讲中突然转向听众发声），既指「省去元音后转向下一字母的小记号」，也指「当众转向某人高声质问」的修辞格",
+      "parts": [
+        {
+          "piece": "apo-",
+          "meaning": "离开、移开",
+          "en": "apo- (apology)"
+        },
+        {
+          "piece": "stroph-",
+          "meaning": "转身、翻转",
+          "en": "strophe / catastrophe"
+        }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "apostrophe",
+        "note": "拼写与标点用法一致，但注意法语中没有英语的 ’s 所有格用法，法语撇号主要用于元音省音（l’école, j’aime）！"
+      },
+      {
+        "en": "catastrophe",
+        "note": "竟然共享希腊词根 stroph-「翻转」！剧情急转直下彻底翻覆就是「灾难」"
+      }
+    ],
+    "memoryImage": "在古希腊语里 stroph- 是「转身」：当法语两个元音迎面相撞时，前一个元音礼貌「转身离开（apo-strophe）」，只在半空留下一只弯弯的小撇号作标记（l’ami）；演讲人突然「转身」指着对手高声质问，正是它的第二个义项。",
+    "simpleTip": "阴性名词 une apostrophe；法语读 /a.pɔs.tʁɔf/（末尾 e 不发音，不要读成英语的四音节！）。",
+    "family": [
+      {
+        "word": "apostropher",
+        "zh": "当众招呼、厉声质问某人",
+        "relation": "派生动词",
+        "note": "新闻报道常用，如 un passant apostrophe le ministre（一名路人高声质问部长）。"
+      },
+      {
+        "word": "une catastrophe",
+        "zh": "灾难、大祸、一团糟",
+        "relation": "同根词",
+        "note": "共享希腊词根 stroph-「翻转」，日常吐槽常说 Quelle catastrophe !（真是一场灾难！）。"
+      },
+      {
+        "word": "une strophe",
+        "zh": "诗歌的节、段",
+        "relation": "同根词",
+        "note": "原指古希腊戏剧合唱团绕舞台转身走完一圈所唱的一段诗节。"
+      }
+    ]
+  },
+  "appareil": {
+    "breakdown": {
+      "formula": "appareil ← 古法语动词 apareillier（配齐、整备）← a- + pareil（相配的）",
+      "latin": "由动词 appareiller（通俗拉丁语 *appariculāre = ad- + *pariculus「配成对的」，源自拉丁语 pār「相等、成对」）逆生而成",
+      "parts": [
+        {
+          "piece": "ap- (ad-)",
+          "meaning": "使趋于、装配到一起",
+          "en": "ap- / ad-"
+        },
+        {
+          "piece": "pareil",
+          "meaning": "相配的、成套的",
+          "en": "pair / parallel"
+        }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "apparel",
+        "note": "有趣的假朋友！英语「服装、盛装」正借自古法语 apareil（把全身行头配齐装备好），而现代法语 appareil 转向了「机器、电器、装置」！",
+        "falseFriend": true
+      },
+      {
+        "en": "pair",
+        "note": "共享拉丁词根 pār「成对、相配」，所以 appareil 的底层画面是「一整套严丝合缝装配好的组件」"
+      }
+    ],
+    "memoryImage": "核心画面是「把互相匹配的零件（pareil）严丝合缝装成一套（ap-）」：家里通电的机器叫「电器设备」，旅游随身带的是「照相机」，机场跑道上准备起飞的是「飞机」，人体内协同运转的器官群叫「消化/呼吸系统」，连拿起听筒接电话都叫「在设备旁（à l’appareil）」！",
+    "simpleTip": "电话礼貌必背句：Bonjour, qui est à l’appareil ?（您好，请问哪位？）；阳性名词 un appareil，词尾 -eil 读 /ɛj/（类似英语 eye）。",
+    "family": [
+      {
+        "word": "appareiller",
+        "zh": "（船）启航；装配辅助器械；配对配齐",
+        "relation": "同源动词",
+        "note": "appareil 的源头动词，意为把一切整备齐全。"
+      },
+      {
+        "word": "pareil",
+        "zh": "同样的、类似的、相仿的",
+        "relation": "同根词",
+        "note": "日常极高频词，如 C’est pareil !（都一样！）。"
+      },
+      {
+        "word": "un appareillage",
+        "zh": "成套设备、医疗矫形辅具、船只启航",
+        "relation": "派生名词",
+        "note": "工程、航海与康复医疗领域常用。"
+      }
+    ]
+  },
+  "apparition": {
+    "breakdown": {
+      "formula": "apparition ← 晚期拉丁语 appāritiō = ap- (ad-) + pārēre（显现）+ -tiō",
+      "latin": "借自晚期拉丁语 appāritiōnem（显现、显灵），源自拉丁语动词 appārēre（出现，即法语 apparaître 的源头）",
+      "parts": [
+        {
+          "piece": "ap- (ad-)",
+          "meaning": "来到眼前",
+          "en": "ap- / ad-"
+        },
+        {
+          "piece": "parit- (← pārēre)",
+          "meaning": "显现、可见",
+          "en": "appear"
+        },
+        {
+          "piece": "-ion",
+          "meaning": "事件或现象名词后缀",
+          "en": "-ition"
+        }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "apparition",
+        "note": "半假朋友！英语 apparition 几乎专指「鬼魂、幽灵幻影」；法语 une apparition 最常见的是极其正常的「出现、问世、短暂露面」，对应英语 appearance / emergence！",
+        "falseFriend": true
+      }
+    ],
+    "memoryImage": "它就是动词 apparaître（出现）的亲生名词：历史书里讲「文字的诞生、智能手机的问世（l’apparition du smartphone）」，晚会上嘉宾「短暂露一面（faire une apparition）」，甚至传说中的「显灵幻影」，全是从无到有「跃入视野」。",
+    "simpleTip": "千万别与 apparence（外表、外观）混用！apparition 是动态的「出现/问世/露面」，常用搭配 faire son apparition（登场、出现）。",
+    "family": [
+      {
+        "word": "apparaître",
+        "zh": "出现、显得",
+        "relation": "同源动词",
+        "note": "对应的核心动词。"
+      },
+      {
+        "word": "une disparition",
+        "zh": "消失、失踪、灭绝",
+        "relation": "反义同根词",
+        "note": "前缀 dis- 反向，如 la disparition d’une espèce（物种灭绝）。"
+      },
+      {
+        "word": "une apparence",
+        "zh": "外表、外观、假象",
+        "relation": "同根词",
+        "note": "名谚 les apparences sont trompeuses（外表往往骗人）。"
+      }
+    ],
+    "contrast": {
+      "title": "「apparition vs apparence」同根易混辨析",
+      "items": [
+        {
+          "fr": "apparition",
+          "zh": "出现、问世、短暂露面；幻影",
+          "diff": "强调「从无到有显现出来」这一事件，如 l’apparition d’Internet（互联网的问世）。"
+        },
+        {
+          "fr": "apparence",
+          "zh": "外表、外观、表面印象",
+          "diff": "强调事物或人「看起来的样子」，常与本质相对，如 en apparence（表面上）。"
+        }
+      ]
+    }
+  },
+  "appartement": {
+    "breakdown": {
+      "formula": "appartement ← 意大利语 appartamento = a parte（隔开在一旁）+ -mento",
+      "latin": "16世纪借自意大利语 appartamento（隔出的独立套间），源自拉丁语 ad partem（在一旁、分出独立的一块），词根为 pars, partis（部分）",
+      "parts": [
+        {
+          "piece": "ap- (ad-)",
+          "meaning": "向、处于",
+          "en": "a- (apart)"
+        },
+        {
+          "piece": "part",
+          "meaning": "部分、隔开的一块",
+          "en": "part / apart"
+        },
+        {
+          "piece": "-ement",
+          "meaning": "场所或结果名词后缀",
+          "en": "-ment"
+        }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "apartment",
+        "note": "英语借自法语 appartement，但拼写暗藏两处坑：英语单 p 无中 e（apartment），法语双 p 且带中间的 e（appartement）！"
+      },
+      {
+        "en": "apart",
+        "note": "共享拉丁源头 ad partem「隔开在一边」——一栋大楼里隔成一套套彼此独立的家，就是公寓！"
+      }
+    ],
+    "memoryImage": "整栋公寓楼（un immeuble）被墙壁切分成一块块互不打扰的独立空间（a parte），每一套关上门自成天地的居所就是 un appartement——拼写时记得法语比英语多一个 p 和一个中间的 e。",
+    "simpleTip": "阳性名词 un appartement；拼写牢记 ap-par-te-ment（双 p + te）；法国年轻人日常口语常亲切简称 un appart。",
+    "family": [
+      {
+        "word": "à part",
+        "zh": "单独地；除……之外",
+        "relation": "同根词",
+        "note": "直接保留了 ad partem「另放一边」的原始结构，如 à part ça（除此之外）。"
+      },
+      {
+        "word": "un compartiment",
+        "zh": "隔间、火车包厢、储物格",
+        "relation": "同根词",
+        "note": "同样用 part（分开）+ -ment 造出「分隔出来的小空间」。"
+      },
+      {
+        "word": "répartir",
+        "zh": "分配、分摊、分布",
+        "relation": "同根词",
+        "note": "把整体分成若干份（part），如 répartir les tâches（分配任务）。"
+      }
+    ]
+  },
+  "après": {
+    "breakdown": {
+      "formula": "après = a- (← ad-) + près（靠近，← 拉丁语 presse「紧贴着」）",
+      "latin": "通俗拉丁语 *ad presse（紧挨着、紧随其后），由 ad- 与拉丁语副词 presse（紧紧地，源自 premere 按压）演变而来",
+      "parts": [
+        {
+          "piece": "a- (ad-)",
+          "meaning": "朝向、紧贴",
+          "en": "ad-"
+        },
+        {
+          "piece": "près",
+          "meaning": "靠近、贴近",
+          "en": "press / near"
+        }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "après-ski",
+        "note": "英语直接整词借用了法语 après！字面即「滑雪之后」的聚会与放松时光"
+      },
+      {
+        "en": "press",
+        "note": "隐藏同源！拉丁语 premere「紧压」→ 紧贴着就是 près，紧贴在某事后头排着就是 après"
+      }
+    ],
+    "memoryImage": "原始画面是「紧贴在后背上（à + près）」：排在前面建筑后头是空间上的「在……后面」，紧跟着午饭结束是时间上的「在……之后」；法国人聊天时把 Après, 放在句首，就像退后一步补充：「不过话说回来……」。",
+    "simpleTip": "必考语法雷区：说「做完某事之后」，après 后必须接过去不定式（après avoir mangé / après être sorti），绝不能接现在不定式（*après manger 是错的）！",
+    "family": [
+      {
+        "word": "près",
+        "zh": "靠近、在附近；几乎",
+        "relation": "同根词",
+        "note": "词源母词，常用 près de（在……附近）和 à peu près（差不多）。"
+      },
+      {
+        "word": "un après-midi",
+        "zh": "下午",
+        "relation": "复合词",
+        "note": "字面就是「中午（midi）之后」，复数通常不变（des après-midi）。"
+      },
+      {
+        "word": "d’après",
+        "zh": "根据、按照、在……看来",
+        "relation": "复合词",
+        "note": "高频表达 d’après la météo（根据天气预报）、d’après moi（在我看来）。"
+      },
+      {
+        "word": "après-demain",
+        "zh": "后天",
+        "relation": "复合词",
+        "note": "字面「明天之后」，与 avant-hier（前天）成对记忆。"
+      }
+    ]
+  },
+  "arbre": {
+    "breakdown": {
+      "formula": "arbre ← 拉丁语 arbor（树木）",
+      "latin": "直接继承自拉丁语 arbor（树），词中非重读元音脱落并发生辅音换位，演化为古法语与现代法语 arbre",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "arbor / arboretum",
+        "note": "英语「树荫凉亭 / 植物园」直接保留了拉丁原词 arbor（树）"
+      },
+      {
+        "en": "Arbor Day",
+        "note": "英语「植树节」同样用的是同一拉丁词根"
+      }
+    ],
+    "memoryImage": "把拉丁语 arbor 中间的 o 挤掉，再把两个 r 撑开成一双枝丫，眼前就长出了一棵法语 arbre。枝杈层层展开的样子，也让它顺理成章用来画家族的「家谱树（un arbre généalogique）」。",
+    "simpleTip": "虽然以 -e 结尾，但 arbre 是阳性名词（un grand arbre）；记住法语名谚 l’arbre qui cache la forêt（一叶障目，字面：挡住森林的那棵树）。",
+    "family": [
+      {
+        "word": "un arbuste",
+        "zh": "灌木、小树",
+        "relation": "派生名词",
+        "note": "比 arbre 矮小的木本植物，花园和公园简介里常见。"
+      },
+      {
+        "word": "arborer",
+        "zh": "高举、佩戴、自豪地展示",
+        "relation": "派生动词",
+        "note": "原意是「像树干一样高高竖起（旗帜）」，现在常说 arborer un grand sourire（挂着灿烂的笑容）。"
+      },
+      {
+        "word": "un arboretum",
+        "zh": "树木园、植物园",
+        "relation": "同根词",
+        "note": "直接保留拉丁词干 arbor-，与英语拼写完全相同。"
+      }
+    ]
+  },
+  "arrêt": {
+    "breakdown": {
+      "formula": "arrêt ← 动词 arrêter（停下）← 古法语 arester ← 通俗拉丁语 *arrestāre = ad- + restāre（站住不动）",
+      "latin": "由动词 arrêter 逆生而来；古法语拼作 arest，长音符 ê 精准记录了后来脱落的字母 s，源自拉丁语 restāre（停留在原地）",
+      "parts": [
+        {
+          "piece": "ar- (ad-)",
+          "meaning": "在原地、朝向",
+          "en": "ar- / ad-"
+        },
+        {
+          "piece": "-rêt (← rest-)",
+          "meaning": "停驻、站住（^ = 脱落的 s）",
+          "en": "rest / arrest"
+        }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "arrest",
+        "note": "直接借自古法语 arest！拼写解密：把法语 arrêt 头顶的 ^ 还原回 s，立刻变回英语 arrest！"
+      },
+      {
+        "en": "rest",
+        "note": "共享拉丁词根 restāre「停住不动、停留」"
+      }
+    ],
+    "memoryImage": "看见 ê 就把消失的 s 补回来：arrêt = arrest！让向前奔跑的一切「原地刹住」就是它：公交车刹住让人上下车的地方叫「车站」，人病倒了暂停工作叫「病假（arrêt maladie）」，法院落槌定音不再争执叫「判决裁定」。",
+    "simpleTip": "词尾 t 绝不发音（读 /a.ʁɛ/）；高频副词短语 sans arrêt 意为「不停地、没完没了地」；乘车记得公交用 arrêt、地铁用 station、火车用 gare。",
+    "family": [
+      {
+        "word": "arrêter",
+        "zh": "停止、阻止、逮捕；s’arrêter 停下来",
+        "relation": "同源动词",
+        "note": "日常高频 arrêter de faire quelque chose（停止做某事）。"
+      },
+      {
+        "word": "une arrestation",
+        "zh": "逮捕、拘留",
+        "relation": "同根词",
+        "note": "拉丁书面派生词里字母 s 完整健在，与 arrêt 形成完美词源印证！"
+      },
+      {
+        "word": "rester",
+        "zh": "留下、停留、保持",
+        "relation": "同根词",
+        "note": "直接继承自拉丁语 restāre，共享「停驻原地」词根。"
+      }
+    ],
+    "derivedCollocations": [
+      {
+        "word": "un arrêt",
+        "pos": "阳性名词",
+        "intro": "涵盖出行、日常节奏与法国职场的四大高频搭配：",
+        "items": [
+          {
+            "fr": "un arrêt de bus",
+            "zh": "公交车站"
+          },
+          {
+            "fr": "sans arrêt",
+            "zh": "不停地、接连不断地"
+          },
+          {
+            "fr": "un arrêt maladie",
+            "zh": "病假、病假条"
+          },
+          {
+            "fr": "un arrêt de travail",
+            "zh": "停工、病休假"
+          }
+        ]
+      }
+    ],
+    "contrast": {
+      "title": "「arrêt vs station vs gare」法语车站分工辨析",
+      "items": [
+        {
+          "fr": "arrêt",
+          "zh": "公交车站、有轨电车站",
+          "diff": "地面上设站牌、车辆短暂停靠的地方：un arrêt de bus / de tram。"
+        },
+        {
+          "fr": "station",
+          "zh": "地铁站、加油站、度假站",
+          "diff": "用于地铁与带固定设施的站点：une station de métro / une station-service。"
+        },
+        {
+          "fr": "gare",
+          "zh": "火车站、长途客运站",
+          "diff": "大型铁路枢纽或长途总站：la gare de Lyon / une gare routière。"
+        }
+      ]
+    }
+  },
+  "article": {
+    "breakdown": {
+      "formula": "article ← 拉丁语 articulus（小关节、分节）= artus（关节）+ -culus（指小后缀）",
+      "latin": "借自拉丁语 articulus（小关节、段落、细目），为 artus（肢体关节）的指小词，由「将整体划分成清晰独立的小节」引申出全部现代词义",
+      "parts": [
+        {
+          "piece": "art-",
+          "meaning": "关节、连接节段",
+          "en": "articulate / arthritis"
+        },
+        {
+          "piece": "-icle (← -culus)",
+          "meaning": "指小后缀（小小的……）",
+          "en": "-icle (particle)"
+        }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "article",
+        "note": "拼写与四大核心义项和英语高度同步：文章、商品/物品、条款、语法冠词"
+      },
+      {
+        "en": "articulate",
+        "note": "共享拉丁词根 articulus「关节」：说话像关节一样一节一节清晰衔接，就是「吐字清晰、条理分明」！"
+      }
+    ],
+    "memoryImage": "把拉丁原意想成竹竿或手指上的「小关节（articulus）」：把一整份报纸切成一个个独立小节是「文章」，把整部法律切成一条条是「条款」，把货架上的东西清点成一件件是「商品」，连语法里负责衔接名词的小零件也叫「冠词」！",
+    "simpleTip": "阳性名词 un article；四大场景词组一眼分辨：un article de journal（新闻文章）、un article en solde（打折商品）、un article de loi（法律条款）、un article défini（定冠词）。",
+    "family": [
+      {
+        "word": "articuler",
+        "zh": "清晰发音、咬字；把……衔接起来",
+        "relation": "同根词",
+        "note": "练法语口语时老师常说 Articule bien !（把每个音节咬清楚！）。"
+      },
+      {
+        "word": "une articulation",
+        "zh": "关节；清晰咬字；结构衔接",
+        "relation": "同根词",
+        "note": "既指膝盖手腕的生理关节，也指文章段落的逻辑衔接。"
+      },
+      {
+        "word": "articulé",
+        "zh": "有关节的、可弯折的；条理分明的",
+        "relation": "同根词",
+        "note": "如 un bus articulé（铰接式双节长公交车）。"
+      }
+    ]
+  }
+}

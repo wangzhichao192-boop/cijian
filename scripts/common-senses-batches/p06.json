@@ -1,0 +1,1023 @@
+{
+  "département": {
+    "pos": "名词·阳性",
+    "connection": "词核来自「划分出来的区块」（dé- + part）：把法国国土划成的行政区是「省」，把公司或政府按职能拆开的是「部门」，把大学按学科分设的则是「系」。",
+    "senses": [
+      {
+        "meaning": "省（法国行政区划）",
+        "pattern": "le département du Rhône / habiter dans le département",
+        "form": "département",
+        "fr": "Lyon est la ville principale du département du Rhône.",
+        "zh": "里昂是罗纳省的首府。"
+      },
+      {
+        "meaning": "部门（企业或机构）",
+        "pattern": "le département commercial / marketing",
+        "form": "département",
+        "fr": "Elle travaille au département commercial depuis trois ans.",
+        "zh": "她在商务部门工作已经三年了。"
+      },
+      {
+        "meaning": "系（大学学科单位）",
+        "pattern": "le département de français / de physique",
+        "form": "département",
+        "fr": "Le secrétariat du département de français est au deuxième étage.",
+        "zh": "法语系秘书处在二层（国内三楼）。"
+      }
+    ]
+  },
+  "déplacement": {
+    "pos": "名词·阳性",
+    "connection": "核心画面是「离开原本所处的位置」：人在城市里往来是「出行」，员工离岗去外地公干是「出差」，把物品或日期挪离原位则是「移位、调动」。",
+    "senses": [
+      {
+        "meaning": "出行、移动（日常交通）",
+        "pattern": "les déplacements quotidiens / en ville",
+        "form": "déplacements",
+        "fr": "Pour mes déplacements en ville, je préfère prendre le vélo.",
+        "zh": "在城里出行时，我更喜欢骑自行车。"
+      },
+      {
+        "meaning": "出差、公干",
+        "pattern": "être en déplacement / un déplacement professionnel",
+        "form": "déplacement",
+        "fr": "Mon collègue est en déplacement à Marseille toute la semaine.",
+        "zh": "我同事这一整周都在马赛出差。"
+      },
+      {
+        "meaning": "移位、搬动、挪移",
+        "pattern": "le déplacement d’un meuble / d’une date",
+        "form": "déplacement",
+        "fr": "Le déplacement de cette armoire lourde demande deux personnes.",
+        "zh": "挪动这个沉重的衣柜需要两个人。"
+      }
+    ]
+  },
+  "depuis": {
+    "pos": "介词／副词",
+    "connection": "核心画面是「从某个起点一直拉到眼前」：时间上同时覆盖起点（自从）和延续至今的时长（已有，主句配现在时！）；空间上指「从某处出发或望去」；后不接名词时作副词表「自那以后」。",
+    "senses": [
+      {
+        "meaning": "（介词）自从……以来（接时间点）",
+        "pos": "介词",
+        "pattern": "depuis lundi / depuis 2022",
+        "form": "depuis",
+        "fr": "Il pleut sans arrêt depuis hier soir.",
+        "zh": "从昨晚起雨就一直下个不停。"
+      },
+      {
+        "meaning": "（介词）已有……之久（接持续至今的时长，配现在时）",
+        "pos": "介词",
+        "pattern": "depuis trois ans / depuis dix minutes",
+        "form": "depuis",
+        "fr": "J’habite dans ce quartier depuis deux ans.",
+        "zh": "我在这个街区已经住了两年了。"
+      },
+      {
+        "meaning": "（介词）从……（空间起点或观察位置）",
+        "pos": "介词",
+        "pattern": "depuis la fenêtre / depuis Paris",
+        "form": "depuis",
+        "fr": "Depuis le balcon, on voit toute la montagne.",
+        "zh": "从阳台望出去，整座山都尽收眼底。"
+      },
+      {
+        "meaning": "（副词）自那以后、从那时起",
+        "pos": "副词",
+        "pattern": "ne plus revoir quelqu’un depuis",
+        "form": "depuis",
+        "fr": "Il a quitté l’entreprise en mai et je n’ai plus eu de nouvelles depuis.",
+        "zh": "他五月离开公司，打那以后我就再没收到他的消息。"
+      }
+    ]
+  },
+  "dernier": {
+    "pos": "形容词／代词",
+    "connection": "核心意象是「落在序列最末端」：数到尽头是「最后一个」（多前置）；回望时间轴刚过去的那一格是「上一个」（时间词多后置，但 la dernière fois 惯例前置）；最靠近当下的新品是「最新的」；ce dernier 则指前文靠后提到的「后者」。",
+    "senses": [
+      {
+        "meaning": "（形容词）上一个的、刚过去的",
+        "pos": "形容词",
+        "pattern": "la semaine dernière / la dernière fois",
+        "form": "dernière",
+        "fr": "Nous sommes allés au cinéma la semaine dernière.",
+        "zh": "我们上周去看了电影。"
+      },
+      {
+        "meaning": "（形容词）最后的、末位的",
+        "pos": "形容词",
+        "pattern": "le dernier train / la dernière page",
+        "form": "dernier",
+        "fr": "Dépêche-toi, le dernier métro part à minuit et demi !",
+        "zh": "快点，末班地铁零点半发车！"
+      },
+      {
+        "meaning": "（形容词）最新的、时下刚出的",
+        "pos": "形容词",
+        "pattern": "les dernières nouvelles / le dernier film",
+        "form": "dernier",
+        "fr": "As-tu vu le dernier film de ce réalisateur ?",
+        "zh": "你看这位导演的新片了吗？"
+      },
+      {
+        "meaning": "（代词 ce dernier）后者、前面刚提到的那位",
+        "pos": "代词",
+        "pattern": "ce dernier / cette dernière",
+        "form": "dernier",
+        "fr": "J’ai écrit au directeur, mais ce dernier n’a pas encore répondu.",
+        "zh": "我给经理写了信，但对方还没有回复。"
+      }
+    ]
+  },
+  "derrière": {
+    "pos": "介词／副词／名词",
+    "connection": "始终围绕空间上的「后方」展开：带宾语作介词指具体位置「在……后面」或隐喻「在……幕后」；独立作副词指「在后面」；加冠词作阳性名词则指物体的背面或口语中的「屁股」。",
+    "senses": [
+      {
+        "meaning": "（介词）在……后面（空间位置）",
+        "pos": "介词",
+        "pattern": "derrière la maison / derrière toi",
+        "form": "derrière",
+        "fr": "Il y a un petit jardin tranquille derrière l’immeuble.",
+        "zh": "这栋楼后面有一个安静的小花园。"
+      },
+      {
+        "meaning": "（介词）在……背后（暗中主导、真实缘由）",
+        "pos": "介词",
+        "pattern": "être derrière un projet / derrière ce sourire",
+        "form": "derrière",
+        "fr": "On se demande qui se cache derrière cette proposition.",
+        "zh": "大家都在猜这项提议背后究竟是谁在推动。"
+      },
+      {
+        "meaning": "（副词）在后面、在后排",
+        "pos": "副词",
+        "pattern": "regarder derrière / s’asseoir derrière",
+        "form": "derrière",
+        "fr": "Les enfants préfèrent toujours s’asseoir derrière en voiture.",
+        "zh": "坐车时孩子们总喜欢坐在后排。"
+      },
+      {
+        "meaning": "（名词·阳性）后面、后部；屁股",
+        "pos": "名词·阳性",
+        "pattern": "le derrière de la voiture / tomber sur le derrière",
+        "form": "derrière",
+        "fr": "Le derrière de la voiture a été abîmé sur le parking.",
+        "zh": "车尾在停车场被刮伤了。"
+      }
+    ]
+  },
+  "des": {
+    "pos": "冠词／缩合形式",
+    "connection": "des 承担两项完全不同的语法功能：作不定冠词复数时等于 un / une 的复数（「一些」，否定句变回 de）；当介词 de 碰到复数定冠词 les 时，也强制缩合为 des（「……的／从那些……」）。",
+    "senses": [
+      {
+        "meaning": "（不定冠词复数）一些、若干",
+        "pos": "不定冠词",
+        "pattern": "acheter des fruits / avoir des amis",
+        "form": "des",
+        "fr": "J’ai acheté des pommes et des fraises au marché.",
+        "zh": "我在集市上买了一些苹果和草莓。"
+      },
+      {
+        "meaning": "（缩合冠词 de + les）……的；关于／从那些……",
+        "pos": "缩合冠词",
+        "pattern": "la porte des voisins / parler des vacances",
+        "form": "des",
+        "fr": "Nous avons longuement parlé des vacances d’été.",
+        "zh": "我们聊了很久暑假的事情。"
+      }
+    ]
+  },
+  "design": {
+    "pos": "名词·阳性／形容词",
+    "connection": "从英语借入法语后，既作阳性名词指现代产品、平面或空间「造型设计」，又常直接放到名词后面当不变形容词用，形容家具、酒店或物品「很有设计感、摩登极简」。",
+    "senses": [
+      {
+        "meaning": "（名词·阳性）工业设计、造型设计、界面设计",
+        "pos": "名词·阳性",
+        "pattern": "le design industriel / le design d’un objet",
+        "form": "design",
+        "fr": "J’aime beaucoup le design simple de cette lampe.",
+        "zh": "我很喜欢这盏灯简约的造型设计。"
+      },
+      {
+        "meaning": "（形容词·不变）富有设计感的、现代极简风格的",
+        "pos": "形容词",
+        "pattern": "un hôtel / des meubles très design",
+        "form": "design",
+        "fr": "Ils ont ouvert un café très design près du canal.",
+        "zh": "他们在运河边开了一家很有设计感的咖啡馆。"
+      }
+    ]
+  },
+  "désolé": {
+    "pos": "形容词／感叹词",
+    "connection": "字面原意是「被夷为荒凉孤寂（sōlus）的」：描写无人荒原保留了本义；投射到人的心情就是「难过、遗憾」；日常用得最多则是礼貌的「抱歉、对不起」。",
+    "senses": [
+      {
+        "meaning": "抱歉的、对不起（常单独作感叹道歉）",
+        "pattern": "être désolé(e) de / Désolé !",
+        "form": "désolé",
+        "fr": "Je suis désolé d’arriver en retard, le métro était bloqué.",
+        "zh": "真抱歉我来晚了，刚才地铁停运了。"
+      },
+      {
+        "meaning": "难过的、深感遗憾的",
+        "pattern": "être désolé(e) pour quelqu’un / d’apprendre que",
+        "form": "désolée",
+        "fr": "Je suis vraiment désolée pour toi, j’espère que ça va aller mieux.",
+        "zh": "我真替你难过，希望情况能快点好转。"
+      },
+      {
+        "meaning": "（书面）荒凉的、凄凉的",
+        "pattern": "un paysage désolé / une région désolée",
+        "form": "désolé",
+        "fr": "En hiver, ce plateau montagneux offre un paysage désolé.",
+        "zh": "冬天时，这片山地高原呈现出一派荒凉的景象。"
+      }
+    ]
+  },
+  "dessin": {
+    "pos": "名词·阳性",
+    "connection": "核心画面是「用线条画出来的图形」：单幅作品是「图画、素描」，这门技能和课程是「绘画」，印在布料或图纸上的纹样设计则是「图案、草图」。",
+    "senses": [
+      {
+        "meaning": "图画、素描、插画作品",
+        "pattern": "faire un dessin / un dessin animé",
+        "form": "dessin",
+        "fr": "L’enfant a collé son dessin sur la porte du frigo.",
+        "zh": "孩子把自己的画贴在了冰箱门上。"
+      },
+      {
+        "meaning": "绘画艺术、美术课",
+        "pattern": "un cours de dessin / être doué en dessin",
+        "form": "dessin",
+        "fr": "Elle suit un cours de dessin tous les mercredis après-midi.",
+        "zh": "她每周三下午都上一节绘画课。"
+      },
+      {
+        "meaning": "图案、花纹、设计草图",
+        "pattern": "le dessin d’un tissu / le dessin d’un jardin",
+        "form": "dessin",
+        "fr": "J’aime le dessin géométrique de ce tapis.",
+        "zh": "我喜欢这块地毯上的几何图案。"
+      }
+    ]
+  },
+  "dessus": {
+    "pos": "副词／名词·阳性",
+    "connection": "核心画面永远是「处于上方」：作副词独立收尾，既指空间上「在它上面」，又在口语里指代话题或任务「在这件事上」；作阳性名词指「上面、表面」，并引申出「占上风」（prendre le dessus）。",
+    "senses": [
+      {
+        "meaning": "（副词）在上面、在表面上（不接名词）",
+        "pos": "副词",
+        "pattern": "poser quelque chose dessus / écrire dessus",
+        "form": "dessus",
+        "fr": "Voici la table, tu peux poser tes clés dessus.",
+        "zh": "桌子在这儿，你可以把钥匙放上面。"
+      },
+      {
+        "meaning": "（副词）在这件事上、依靠它（口语替 sur + 代词）",
+        "pos": "副词",
+        "pattern": "travailler dessus / compter dessus",
+        "form": "dessus",
+        "fr": "C’est un projet important, je travaille dessus depuis lundi.",
+        "zh": "这是个重要项目，我从周一就一直在做这件事。"
+      },
+      {
+        "meaning": "（名词·阳性）上面、顶面；上风、优势",
+        "pos": "名词·阳性",
+        "pattern": "le dessus du meuble / prendre le dessus",
+        "form": "dessus",
+        "fr": "Malgré la fatigue, notre équipe a réussi à prendre le dessus.",
+        "zh": "尽管很疲惫，我们队还是成功占了上风。"
+      }
+    ]
+  },
+  "devant": {
+    "pos": "介词／副词／名词·阳性",
+    "connection": "始终指向「正前方与正面」：作介词表具体空间「在……前面」或抽象处境「面对、当着……的面」；后无宾语作副词表「在前面」；作阳性名词指衣服或物体的「正面、前部」。",
+    "senses": [
+      {
+        "meaning": "（介词）在……前面、在……门口（空间）",
+        "pos": "介词",
+        "pattern": "devant la gare / devant l’école",
+        "form": "devant",
+        "fr": "On se retrouve à huit heures devant le cinéma.",
+        "zh": "我们八点在电影院门口碰头。"
+      },
+      {
+        "meaning": "（介词）面对、当着……的面（抽象处境）",
+        "pos": "介词",
+        "pattern": "devant une difficulté / devant tout le monde",
+        "form": "devant",
+        "fr": "Il n’aime pas parler en public devant autant de personnes.",
+        "zh": "他不喜欢当着这么多人公开讲话。"
+      },
+      {
+        "meaning": "（副词）在前面、在前排",
+        "pos": "副词",
+        "pattern": "passer devant / s’asseoir devant",
+        "form": "devant",
+        "fr": "Assieds-toi devant si tu veux mieux voir le tableau.",
+        "zh": "想看清黑板的话，你坐前排吧。"
+      },
+      {
+        "meaning": "（名词·阳性）前部、正面",
+        "pos": "名词·阳性",
+        "pattern": "le devant de la chemise / prendre les devants",
+        "form": "devant",
+        "fr": "Tu as une petite tache de café sur le devant de ton pull.",
+        "zh": "你毛衣正面沾了一小块咖啡渍。"
+      }
+    ]
+  },
+  "développé": {
+    "pos": "形容词",
+    "connection": "源自「拆开包裹充分舒展」（développer）：经济充分成长是「发达的」，感官或肌肉充分长成是「敏锐的、强健的」，文章和回答充分铺陈开则是「详尽展开的」。",
+    "senses": [
+      {
+        "meaning": "发达的（国家、经济、产业）",
+        "pattern": "un pays développé / un réseau très développé",
+        "form": "développé",
+        "fr": "Le réseau ferroviaire est très développé dans cette région.",
+        "zh": "这个地区的铁路网络非常发达。"
+      },
+      {
+        "meaning": "发达的、敏锐的、强健的（感官、能力、体格）",
+        "pattern": "un sens développé / un odorat très développé",
+        "form": "développé",
+        "fr": "Les chiens ont un odorat beaucoup plus développé que les humains.",
+        "zh": "狗的嗅觉比人类灵敏发达得多。"
+      },
+      {
+        "meaning": "详尽展开的、充分论述的",
+        "pattern": "une réponse / une explication bien développée",
+        "form": "développée",
+        "fr": "Le professeur attend une réponse claire et bien développée.",
+        "zh": "老师期待一份清晰且论述充分的答案。"
+      }
+    ]
+  },
+  "difficile": {
+    "pos": "形容词",
+    "connection": "从「不好做」（dif- + facile）衍生出三层常见意思：任务本身费脑费力是「困难的」，处境让人吃苦是「艰难的」，形容人对吃穿条件百般不满意、不好打发则是法语超地道的「挑剔的」。",
+    "senses": [
+      {
+        "meaning": "困难的、难懂的、费力的",
+        "pattern": "un exercice difficile / difficile à comprendre",
+        "form": "difficile",
+        "fr": "Cet exercice de grammaire est plus difficile que prévu.",
+        "zh": "这道语法练习比预想的更难。"
+      },
+      {
+        "meaning": "挑剔的、难伺候的（常形容饮食或品味）",
+        "pattern": "être difficile pour la nourriture / un client difficile",
+        "form": "difficile",
+        "fr": "Mon fils n’est pas difficile, il mange de tout avec plaisir.",
+        "zh": "我儿子不挑食，什么菜都吃得很开心。"
+      },
+      {
+        "meaning": "艰难的、不好过的；难相处的",
+        "pattern": "une période difficile / un caractère difficile",
+        "form": "difficile",
+        "fr": "Elle a traversé une période difficile après son déménagement.",
+        "zh": "搬家之后她度过了一段艰难的时期。"
+      }
+    ]
+  },
+  "difficulté": {
+    "pos": "名词·阴性",
+    "connection": "将 difficile 名词化后，可具体指做某件事遇到的「难处、障碍」，也可在固定短语 en difficulté 中指人或企业陷入「困境、拮据」，还可衡量题目或路线的「难度级别」。",
+    "senses": [
+      {
+        "meaning": "困难、障碍、难处",
+        "pattern": "avoir des difficultés à / sans difficulté",
+        "form": "difficultés",
+        "fr": "Au début, j’avais des difficultés à comprendre les gens au téléphone.",
+        "zh": "一开始，我在电话里听懂别人说话挺吃力的。"
+      },
+      {
+        "meaning": "困境、窘境（学业或财务）",
+        "pattern": "être en difficulté / des difficultés financières",
+        "form": "difficulté",
+        "fr": "L’école propose un soutien gratuit aux élèves en difficulté.",
+        "zh": "学校为学习有困难的学生提供免费辅导。"
+      },
+      {
+        "meaning": "难度、难易程度",
+        "pattern": "le niveau de difficulté",
+        "form": "difficulté",
+        "fr": "Dans ce jeu, tu peux choisir le niveau de difficulté.",
+        "zh": "在这个游戏里，你可以选择难度级别。"
+      }
+    ]
+  },
+  "dîner": {
+    "pos": "名词·阳性／动词",
+    "connection": "dîner 兼具名词和动词词性，无需配 manger 即可直接表达「吃晚饭」；还要特别留意法语圈地域差：法国本土指「晚餐」，而比利时、瑞士、魁北克法语里常指「午餐」！",
+    "senses": [
+      {
+        "meaning": "（名词·阳性）晚餐、晚宴（法国本土）",
+        "pos": "名词·阳性",
+        "pattern": "préparer le dîner / un dîner entre amis",
+        "form": "dîner",
+        "fr": "Nous préparons un grand dîner pour l’anniversaire de Julie.",
+        "zh": "我们正在为朱莉的生日准备一顿丰盛的晚餐。"
+      },
+      {
+        "meaning": "（动词）吃晚饭、共进晚餐",
+        "pos": "动词",
+        "pattern": "dîner au restaurant / dîner vers 20 heures",
+        "form": "dîne",
+        "fr": "Ce soir, on dîne tôt parce que je me lève à six heures demain.",
+        "zh": "今晚咱们早点吃晚饭，因为我明天六点就得起床。"
+      },
+      {
+        "meaning": "（名词·阳性·比/瑞/魁法语）午餐",
+        "pos": "名词·阳性",
+        "pattern": "la pause du dîner / le dîner de midi",
+        "form": "dîner",
+        "fr": "À Montréal, mes collègues m’ont invité pour le dîner à midi.",
+        "zh": "在蒙特利尔，同事们邀请我中午一起吃午饭。"
+      }
+    ]
+  },
+  "directeur": {
+    "pos": "名词·阳性／形容词",
+    "connection": "词根表示「把方向拉直的人或线」：作名词可指公司经理、部门主任、法国中小学校长，以及艺术/音乐总监；作形容词（阴性 directrice）则指贯穿全局、起引导作用的「指导性的、主干的」。",
+    "senses": [
+      {
+        "meaning": "（名词·阳性）主任、经理、中小学校长",
+        "pos": "名词·阳性",
+        "pattern": "le directeur d’école / le directeur général",
+        "form": "directeur",
+        "fr": "Le directeur de l’école accueille les parents à l’entrée.",
+        "zh": "校长正在门口迎接家长们。"
+      },
+      {
+        "meaning": "（名词·阳性）艺术／摄影／音乐总监",
+        "pos": "名词·阳性",
+        "pattern": "un directeur artistique / musical",
+        "form": "directeur",
+        "fr": "Ce studio cherche un nouveau directeur artistique.",
+        "zh": "这家工作室正在招聘一位新的艺术总监。"
+      },
+      {
+        "meaning": "（形容词）指导性的、主线的（阴性 directrice）",
+        "pos": "形容词",
+        "pattern": "un fil directeur / une idée directrice",
+        "form": "directrice",
+        "fr": "Tu dois garder une idée directrice claire dans ton exposé.",
+        "zh": "你在口头报告里必须保持一条清晰的指导主线。"
+      }
+    ]
+  },
+  "direction": {
+    "pos": "名词·阴性",
+    "connection": "所有义项围绕「指向与掌舵」展开：路上或地图上的朝向是「方向」；把控机构航向的动作是「领导、指挥」，行使这项权力的人集体就是「管理层」；汽车里控制车轮朝向的装置则是「转向系统」。",
+    "senses": [
+      {
+        "meaning": "方向、朝向（交通、路线）",
+        "pattern": "aller dans la bonne direction / direction Paris",
+        "form": "direction",
+        "fr": "Prenez la ligne 4, direction Porte de Clignancourt.",
+        "zh": "请乘4号线，往克利尼昂库尔门方向。"
+      },
+      {
+        "meaning": "管理层、领导部门、总务处",
+        "pattern": "la direction de l’entreprise / de l’hôtel",
+        "form": "direction",
+        "fr": "La direction a annoncé de nouveaux horaires pour l’été.",
+        "zh": "管理层公布了夏季新的工作时间。"
+      },
+      {
+        "meaning": "领导、指挥、主持",
+        "pattern": "sous la direction de / assurer la direction de",
+        "form": "direction",
+        "fr": "Ce projet de recherche a été mené sous la direction du professeur Blanc.",
+        "zh": "这项研究课题是在布朗教授的指导下完成的。"
+      },
+      {
+        "meaning": "（车辆）转向系统、方向控制",
+        "pattern": "la direction assistée / perdre le contrôle de la direction",
+        "form": "direction",
+        "fr": "Grâce à la direction assistée, cette voiture se gare très facilement.",
+        "zh": "多亏了助力转向，这辆车停起车来特别轻松。"
+      }
+    ]
+  },
+  "disponible": {
+    "pos": "形容词",
+    "connection": "核心画面是「随时空出来可供调用」：房间、门票、商品没被占满或卖空是「有货、可用」，人日程留白是「有空」，账上随时能动用的钱则是「可动用的」。",
+    "senses": [
+      {
+        "meaning": "可用的、有货的、空着的（物品、名额、房间）",
+        "pattern": "une chambre / un livre disponible",
+        "form": "disponible",
+        "fr": "Ce modèle de chaussures n’est plus disponible en taille 40.",
+        "zh": "这款鞋40码的已经没货了。"
+      },
+      {
+        "meaning": "有空的、方便的（形容人）",
+        "pattern": "être disponible demain / pour un appel",
+        "form": "disponible",
+        "fr": "Es-tu disponible jeudi après-midi pour relire le rapport ?",
+        "zh": "你周四下午有空一起审一下报告吗？"
+      },
+      {
+        "meaning": "可动用的、现成的（资金、资源）",
+        "pattern": "une somme / un budget disponible",
+        "form": "disponibles",
+        "fr": "La mairie va utiliser les fonds disponibles pour rénover le parc.",
+        "zh": "市政厅将动用现有资金来翻新这座公园。"
+      }
+    ]
+  },
+  "disposer": {
+    "pos": "动词",
+    "connection": "是否带介词 de 是语义分水岭：直接及物 disposer 保留「排布、摆放」本义；带 de 的 disposer de 变成「拥有、可支配」（切莫与英语 dispose of「扔掉」混淆！）；配情感副词或自反 se disposer à 则表「使有好感／准备做」。",
+    "senses": [
+      {
+        "meaning": "摆放、布置、排列（直接及物）",
+        "pattern": "disposer les chaises / les livres",
+        "form": "disposé",
+        "fr": "Nous avons disposé les chaises en cercle pour le débat.",
+        "zh": "为了方便辩论，我们把椅子围成了一个圈。"
+      },
+      {
+        "meaning": "拥有、享有、可支配（必配介词 de）",
+        "pattern": "disposer d’un jardin / de suffisamment de temps",
+        "form": "dispose",
+        "fr": "Chaque appartement de l’immeuble dispose d’un petit balcon.",
+        "zh": "这栋楼的每套公寓都带有一个小阳台。"
+      },
+      {
+        "meaning": "使有好感、使愿意配合；准备做（se disposer à）",
+        "pattern": "être bien disposé envers / se disposer à partir",
+        "form": "disposé",
+        "fr": "Le responsable semble bien disposé à accepter notre demande.",
+        "zh": "负责人看起来很乐意接受我们的请求。"
+      }
+    ]
+  },
+  "disposition": {
+    "pos": "名词·阴性",
+    "connection": "围绕「如何安排摆布」演化出五大高频义：把物交给你调用是「支配权」（à la disposition de），室内物件摆法是「布局」，提前作出的安排是「措施」（常用复数），人的精神准备是「心情与倾向」，写进条文里的安排则是「规定、条款」。",
+    "senses": [
+      {
+        "meaning": "支配权、使用权（供某人随时取用）",
+        "pattern": "à la disposition de / mettre à disposition",
+        "form": "disposition",
+        "fr": "Un plan gratuit de la ville est à votre disposition à l’accueil.",
+        "zh": "前台备有免费的城市地图供您取用。"
+      },
+      {
+        "meaning": "布局、排列方式",
+        "pattern": "la disposition des meubles / d’une salle",
+        "form": "disposition",
+        "fr": "J’ai changé la disposition des meubles dans mon salon.",
+        "zh": "我重新调整了客厅里家具的摆放布局。"
+      },
+      {
+        "meaning": "措施、安排（常用复数）",
+        "pattern": "prendre des dispositions / toutes les dispositions",
+        "form": "dispositions",
+        "fr": "L’école a pris toutes les dispositions nécessaires avant la sortie.",
+        "zh": "学校在郊游前做好了全部必要安排。"
+      },
+      {
+        "meaning": "心情、性情、意愿倾向",
+        "pattern": "être dans de bonnes dispositions",
+        "form": "dispositions",
+        "fr": "Aujourd’hui, il est dans de très bonnes dispositions pour négocier.",
+        "zh": "今天他心情很好，非常愿意坐下来谈。"
+      },
+      {
+        "meaning": "（法律、合同）条款、规定",
+        "pattern": "les dispositions de la loi / du contrat",
+        "form": "dispositions",
+        "fr": "Les nouvelles dispositions de la loi entrent en vigueur en janvier.",
+        "zh": "这项法律的新条款将于一月起生效。"
+      }
+    ]
+  },
+  "divers": {
+    "pos": "形容词／名词·阳性复数",
+    "connection": "源自「朝不同方向散开」：放在名词前面时不加冠词，表「若干、各种」；放在名词后面强调彼此差异，表「各不相同的、多样的」；在报刊和账目固定搭配里则专指难以归类的「杂项、社会杂闻」。",
+    "senses": [
+      {
+        "meaning": "（前置）若干、各种、种种",
+        "pattern": "pour diverses raisons / divers problèmes",
+        "form": "diverses",
+        "fr": "Le concert a été reporté pour diverses raisons techniques.",
+        "zh": "由于种种技术原因，这场音乐会被推迟了。"
+      },
+      {
+        "meaning": "（后置）各不相同的、多样的",
+        "pattern": "des opinions / des milieux très divers",
+        "form": "divers",
+        "fr": "Dans cette association, on rencontre des gens d’horizons très divers.",
+        "zh": "在这个协会里，能结识来自各种不同背景的人。"
+      },
+      {
+        "meaning": "（固定组合）杂项、社会杂闻",
+        "pattern": "un fait divers / les frais divers",
+        "form": "divers",
+        "fr": "J’ai lu un fait divers étonnant ce matin dans le journal local.",
+        "zh": "今天早上我在当地报纸上读到一则令人称奇的社会新闻。"
+      }
+    ]
+  },
+  "division": {
+    "pos": "名词·阴性",
+    "connection": "画面是「把整体切分开来」：数学里平均分份是「除法」，社会与生产中拆解职责是「划分、分工」，人心或阵营被切裂是「分裂、分歧」，而切分出的独立大单元则是企业「部门」、军队「师」或体育「联赛级别」。",
+    "senses": [
+      {
+        "meaning": "除法（数学运算）",
+        "pattern": "faire une division / apprendre les divisions",
+        "form": "divisions",
+        "fr": "En classe de CM1, les élèves apprennent à poser des divisions.",
+        "zh": "小学四年级时，学生们开始学习列竖式做除法。"
+      },
+      {
+        "meaning": "划分、分割、分工",
+        "pattern": "la division du travail / d’un terrain",
+        "form": "division",
+        "fr": "Une bonne division du travail permet à l’équipe d’avancer plus vite.",
+        "zh": "合理的分工能让团队推进得更快。"
+      },
+      {
+        "meaning": "分裂、分歧、不和",
+        "pattern": "semer la division / créer des divisions",
+        "form": "division",
+        "fr": "Cette réforme a provoqué une profonde division au sein du groupe.",
+        "zh": "这项改革在群体内部引发了严重分裂。"
+      },
+      {
+        "meaning": "（体育）联赛级别；（企业/军队）事业部、师",
+        "pattern": "en première division / une division internationale",
+        "form": "division",
+        "fr": "Le club de notre ville vient de monter en première division !",
+        "zh": "我们市的俱乐部刚刚升入甲级联赛啦！"
+      }
+    ]
+  },
+  "docteur": {
+    "pos": "名词·阳性（阴性 docteure）",
+    "connection": "拉丁原意是拥有最高学术资格的「博士」（doctor）；因为医学博士常年行医看病，在法语生活里它也成了当面呼唤医生的尊称「大夫／医生」（注意说明职业身份时通常用 médecin）。",
+    "senses": [
+      {
+        "meaning": "医生、大夫（尤作当面称呼或姓氏前头衔）",
+        "pattern": "Bonjour, docteur ! / le docteur Martin",
+        "form": "docteur",
+        "fr": "Bonjour docteur, j’ai mal à la gorge depuis deux jours.",
+        "zh": "您好大夫，我嗓子疼了两天了。"
+      },
+      {
+        "meaning": "博士（学术学位获得者）",
+        "pattern": "docteur en médecine / en droit / en physique",
+        "form": "docteur",
+        "fr": "Après sa thèse, il est devenu docteur en histoire contemporaine.",
+        "zh": "答辩完论文后，他成了当代史博士。"
+      }
+    ]
+  },
+  "document": {
+    "pos": "名词·阳性",
+    "connection": "源自拉丁语「用以证明与教导的凭证」，从盖章签字的纸质「证件、官方文件」，延伸到电脑里的「电子文档」，以及教学与研究中供参考的各类文字或音像「资料」。",
+    "senses": [
+      {
+        "meaning": "文件、证件（官方或行政凭证）",
+        "pattern": "un document officiel / des documents d’identité",
+        "form": "documents",
+        "fr": "N’oubliez pas d’apporter tous vos documents officiels au rendez-vous.",
+        "zh": "别忘了把您所有的官方证件材料都带去赴约。"
+      },
+      {
+        "meaning": "电子文档、电脑文件",
+        "pattern": "enregistrer / envoyer un document",
+        "form": "document",
+        "fr": "Pense à sauvegarder ton document avant d’éteindre l’ordinateur.",
+        "zh": "关电脑之前记得保存你的文档。"
+      },
+      {
+        "meaning": "资料、文献、素材（研究或教学用）",
+        "pattern": "un document sonore / historique",
+        "form": "document",
+        "fr": "En cours de français, nous avons écouté un document sonore très drôle.",
+        "zh": "法语课上，我们听了一段非常有趣的音频资料。"
+      }
+    ]
+  },
+  "doigt": {
+    "pos": "名词·阳性",
+    "connection": "从具体的「手指」出发：脚上的指头法语口语叫 doigt de pied（脚趾）；拿一根手指的宽度量杯中液体就成了「一小口、一指深」；而与目标只差两根指头宽的距离，就生出了高频成语 à deux doigts de（差一点儿就……）。",
+    "senses": [
+      {
+        "meaning": "手指",
+        "pattern": "se couper le doigt / montrer du doigt",
+        "form": "doigt",
+        "fr": "Fais attention avec ce couteau, tu vas te couper le doigt.",
+        "zh": "用这把刀小心点，别切到手了。"
+      },
+      {
+        "meaning": "脚趾（固定搭配 doigt de pied）",
+        "pattern": "un doigt de pied / se cogner le doigt de pied",
+        "form": "doigt",
+        "fr": "Je me suis cogné le petit doigt de pied contre le lit.",
+        "zh": "我的小脚趾撞到床角上了。"
+      },
+      {
+        "meaning": "一指深、一小口（饮品量度）",
+        "pattern": "un doigt de vin / de jus / de whisky",
+        "form": "doigt",
+        "fr": "Sers-moi juste un doigt de vin rouge, je conduis ce soir.",
+        "zh": "给我倒一小口红酒就行，今晚我要开车。"
+      },
+      {
+        "meaning": "（固定短语）差一点儿、近在咫尺",
+        "pattern": "être à deux doigts de faire quelque chose",
+        "form": "doigts",
+        "fr": "Il était à deux doigts de rater son train ce matin.",
+        "zh": "今天早上他差一点儿就错过火车了。"
+      }
+    ]
+  },
+  "domaine": {
+    "pos": "名词·阳性",
+    "connection": "源自拉丁语「领主掌管的领地」：实体空间上至今指大片的「庄园、领地、酒庄」；抽象空间上指专业活动的「领域、范围」；信息时代则进一步延伸为「域名」和「公共领域」。",
+    "senses": [
+      {
+        "meaning": "领域、专业范围",
+        "pattern": "dans le domaine de la santé / de l’informatique",
+        "form": "domaine",
+        "fr": "Elle possède une longue expérience dans le domaine de l’éducation.",
+        "zh": "她在教育领域拥有丰富经验。"
+      },
+      {
+        "meaning": "庄园、领地、葡萄酒庄",
+        "pattern": "un domaine viticole / le domaine de Versailles",
+        "form": "domaine",
+        "fr": "Pendant nos vacances en Bourgogne, nous avons visité un domaine viticole.",
+        "zh": "在勃艮第度假期间，我们参观了一座葡萄酒庄园。"
+      },
+      {
+        "meaning": "（网络）域名；（版权）公共领域",
+        "pattern": "un nom de domaine / tomber dans le domaine public",
+        "form": "domaine",
+        "fr": "L’association vient d’acheter un nouveau nom de domaine pour son site.",
+        "zh": "协会刚为自己的网站买了一个新域名。"
+      }
+    ]
+  },
+  "donc": {
+    "pos": "副词／连词",
+    "connection": "书面和议论中它是串联因果的逻辑纽带「因此、所以」；而在活生生的法国人日常对话里，放进命令句或疑问句中则化身为饱含情绪的语气助词，传达催促、惊讶或亲切劝说。",
+    "senses": [
+      {
+        "meaning": "因此、所以（引出逻辑结论）",
+        "pattern": "il pleut, donc… / je pense, donc je suis",
+        "form": "donc",
+        "fr": "Le train a trente minutes de retard, nous allons donc prendre un café.",
+        "zh": "火车晚点了三十分钟，所以我们先去喝杯咖啡吧。"
+      },
+      {
+        "meaning": "（口语加强语气）快点吧、到底、究竟、真……呀",
+        "pattern": "Viens donc ! / Dis donc ! / Qui est donc là ?",
+        "form": "donc",
+        "fr": "Entre donc, ne reste pas dehors sous la pluie !",
+        "zh": "快进来吧，别站在外面淋雨了！"
+      }
+    ]
+  },
+  "dos": {
+    "pos": "名词·阳性",
+    "connection": "从人体的「后背」出发，自然投射到所有物件相对隐蔽的背侧：明信片、照片、信封的「背面、反面」，以及书本的「书脊」和椅子的「椅背」。",
+    "senses": [
+      {
+        "meaning": "背、背部（人体或动物）",
+        "pattern": "avoir mal au dos / un sac à dos",
+        "form": "dos",
+        "fr": "J’ai mal au dos après avoir porté ces cartons toute la matinée.",
+        "zh": "搬了一上午纸箱子，我背好疼。"
+      },
+      {
+        "meaning": "背面、反面（卡片、信封、纸张）",
+        "pattern": "au dos de la photo / de la carte",
+        "form": "dos",
+        "fr": "Écris ton adresse au dos de l’enveloppe avant de la poster.",
+        "zh": "寄出之前，把你的地址写在信封背面。"
+      },
+      {
+        "meaning": "书脊、刀背、器物背侧",
+        "pattern": "le dos d’un livre / le dos de la main",
+        "form": "dos",
+        "fr": "Le titre du roman est effacé sur le dos du livre.",
+        "zh": "这本小说书脊上的书名已经磨掉了。"
+      }
+    ]
+  },
+  "doucement": {
+    "pos": "副词",
+    "connection": "源自 doux（轻柔温和），总画面是把力度、音量、速度和情绪统统调柔：动作/声音轻是「轻轻地」，节奏放缓是「慢慢地」，态度和善是「温和地」；口语寒暄答 tout doucement 则表「马马虎虎、还凑合」。",
+    "senses": [
+      {
+        "meaning": "轻轻地、小声地（力度或声音轻）",
+        "pattern": "fermer la porte doucement / parler doucement",
+        "form": "doucement",
+        "fr": "Ferme la porte doucement, le bébé vient de s’endormir.",
+        "zh": "轻点儿关门，宝宝刚睡着。"
+      },
+      {
+        "meaning": "慢慢地、悠着点（速度放缓）",
+        "pattern": "rouler doucement / Vas-y doucement !",
+        "form": "doucement",
+        "fr": "La route est mouillée, il vaut mieux rouler doucement.",
+        "zh": "路面湿滑，最好开慢一点。"
+      },
+      {
+        "meaning": "温和地、柔声地（态度缓和）",
+        "pattern": "expliquer doucement / répondre doucement",
+        "form": "doucement",
+        "fr": "Elle lui a expliqué la situation très doucement pour le rassurer.",
+        "zh": "她非常温和地向他解释了情况，好让他安心。"
+      },
+      {
+        "meaning": "（口语寒暄）马马虎虎、慢慢来、还凑合",
+        "pattern": "Ça va ? — Tout doucement.",
+        "form": "doucement",
+        "fr": "— Comment vas-tu depuis ton rhume ? — Tout doucement, ça revient.",
+        "zh": "——感冒之后你好些了吗？——马马虎虎，在慢慢恢复。"
+      }
+    ]
+  },
+  "doux": {
+    "pos": "形容词",
+    "connection": "以「舒适不刺激」横跨五种感官：触感/声音柔和是「柔软的、轻柔的」，气候/性格/价格不刺骨不严苛是「温和的、亲民的」，味觉微甜不辛辣是「甜的、不辣的」，形容河湖水质不咸则是「淡水的」。",
+    "senses": [
+      {
+        "meaning": "柔软的、轻柔的（触感、声音、光线）",
+        "pattern": "un pull doux / une voix douce",
+        "form": "doux",
+        "fr": "Ce pull en laine est vraiment très doux et agréable à porter.",
+        "zh": "这件羊毛衫摸起来非常柔软，穿着很舒服。"
+      },
+      {
+        "meaning": "温和的、宜人的、亲民的（天气、脾气、价格）",
+        "pattern": "un climat doux / un hiver doux / à prix doux",
+        "form": "doux",
+        "fr": "Cet hiver est particulièrement doux dans le sud de la France.",
+        "zh": "今年冬天法国南部格外温和。"
+      },
+      {
+        "meaning": "甜的、不辛辣的（味道、调味）",
+        "pattern": "un vin doux / un poivron doux / la patate douce",
+        "form": "douce",
+        "fr": "Pour le dîner, j’ai préparé une soupe de patate douce.",
+        "zh": "晚饭我煮了一锅红薯汤。"
+      },
+      {
+        "meaning": "淡水的（不含盐分）",
+        "pattern": "l’eau douce / un poisson d’eau douce",
+        "form": "douce",
+        "fr": "La truite est un poisson qui vit surtout en eau douce.",
+        "zh": "鳟鱼是一种主要生活在淡水里的鱼。"
+      }
+    ]
+  },
+  "droit": {
+    "pos": "名词·阳性／形容词／副词",
+    "connection": "全词源自「笔直不歪」（拉丁语 dīrēctus）：副词表「笔直往前」（tout droit，不变）；形容词指「笔直的、正直的」和顺手的「右边的」；阳性名词则从合乎正道生出「权利」与「法律、法学」。",
+    "senses": [
+      {
+        "meaning": "（名词·阳性）权利、资格、权限",
+        "pos": "名词·阳性",
+        "pattern": "avoir le droit de / les droits de l’homme",
+        "form": "droit",
+        "fr": "Est-ce qu’on a le droit de prendre des photos dans ce musée ?",
+        "zh": "在这座博物馆里允许拍照吗？"
+      },
+      {
+        "meaning": "（名词·阳性）法律、法学",
+        "pos": "名词·阳性",
+        "pattern": "étudier le droit / le droit du travail",
+        "form": "droit",
+        "fr": "Ma cousine fait des études de droit à l’université de Bordeaux.",
+        "zh": "我表姐在波尔多大学读法学专业。"
+      },
+      {
+        "meaning": "（形容词）右边的、右侧的",
+        "pos": "形容词",
+        "pattern": "la main droite / le côté droit",
+        "form": "droite",
+        "fr": "Il s’est blessé à la main droite en jouant au tennis.",
+        "zh": "他打网球时弄伤了右手。"
+      },
+      {
+        "meaning": "（形容词）笔直的、直的；正直的",
+        "pos": "形容词",
+        "pattern": "une ligne droite / un angle droit / un homme droit",
+        "form": "droits",
+        "fr": "Un carré possède quatre côtés égaux et quatre angles droits.",
+        "zh": "正方形有四条相等的边和四个直角。"
+      },
+      {
+        "meaning": "（副词·不变）笔直地、直向前",
+        "pos": "副词",
+        "pattern": "aller tout droit / se tenir droit",
+        "form": "droit",
+        "fr": "Continuez tout droit jusqu’au feu rouge, puis traversez.",
+        "zh": "一直往前走到红绿灯处，然后过马路。"
+      }
+    ]
+  },
+  "droite": {
+    "pos": "名词·阴性",
+    "connection": "由 droit 的阴性形式省略名词独立而来：省略 main（手）成为方位「右边」，由此在 1789 年法国国民议会坐席中诞生了政治「右派」；省略 ligne（线）则成为几何学里的「直线」。",
+    "senses": [
+      {
+        "meaning": "右边、右侧",
+        "pattern": "tourner à droite / sur votre droite",
+        "form": "droite",
+        "fr": "La boulangerie se trouve juste à droite après la pharmacie.",
+        "zh": "面包店就在药房往右拐的地方。"
+      },
+      {
+        "meaning": "（政治）右派、右翼阵营",
+        "pattern": "un parti de droite / la droite et la gauche",
+        "form": "droite",
+        "fr": "Le débat télévisé réunit des candidats de droite et de gauche.",
+        "zh": "这场电视辩论汇聚了右翼和左翼的候选人。"
+      },
+      {
+        "meaning": "（几何）直线",
+        "pattern": "tracer une droite / deux droites parallèles",
+        "form": "droite",
+        "fr": "Prends ta règle pour tracer une droite propre entre ces deux points.",
+        "zh": "拿尺子在这两点之间画一条工整的直线。"
+      }
+    ]
+  },
+  "du": {
+    "pos": "冠词／缩合形式",
+    "connection": "一个 du 身兼两职：在不可数阳性单数名词前充当部分冠词「一些」（否定句变 de）；在需要介词 de 且后接阳性单数定冠词 le 的结构里，它则是强制缩合形式「……的／从……」。",
+    "senses": [
+      {
+        "meaning": "（部分冠词·阳性单数）一些、若干（不可数名词前）",
+        "pos": "部分冠词",
+        "pattern": "boire du café / manger du pain / avoir du temps",
+        "form": "du",
+        "fr": "Le matin, je prends toujours du café avec du pain grillé.",
+        "zh": "早上我总是喝点咖啡配烤面包。"
+      },
+      {
+        "meaning": "（缩合冠词 de + le）……的；从……",
+        "pos": "缩合冠词",
+        "pattern": "le titre du film / revenir du travail",
+        "form": "du",
+        "fr": "Il rentre du bureau vers dix-neuf heures tous les jours.",
+        "zh": "他每天大概十九点从办公室回家。"
+      }
+    ]
+  },
+  "dur": {
+    "pos": "形容词／副词",
+    "connection": "核心触感是「坚硬、不好啃」：物体硬邦邦是「坚硬的」，生活或考题吃力难啃是「艰苦的、难熬的」，待人不留余地是「严厉的」；作不变副词修饰动词，则表示「下狠劲、拼命地」。",
+    "senses": [
+      {
+        "meaning": "（形容词）坚硬的、结实的、煮老的",
+        "pos": "形容词",
+        "pattern": "du pain dur / un matelas dur / un œuf dur",
+        "form": "dur",
+        "fr": "Ce pain date d’avant-hier, il est devenu trop dur pour être mangé.",
+        "zh": "这块面包是前天的了，硬得没法吃了。"
+      },
+      {
+        "meaning": "（形容词）艰苦的、难熬的、困难的",
+        "pos": "形容词",
+        "pattern": "une journée dure / c’est dur de…",
+        "form": "dure",
+        "fr": "La reprise du travail après les vacances est toujours un peu dure.",
+        "zh": "放完假重新回去上班总觉得有点难熬。"
+      },
+      {
+        "meaning": "（形容词）严厉的、苛刻的、冷酷的",
+        "pos": "形容词",
+        "pattern": "être dur avec quelqu’un / des paroles dures",
+        "form": "dur",
+        "fr": "Ne sois pas trop dur avec toi-même, tu as déjà beaucoup progressé.",
+        "zh": "别对自己太苛刻了，你已经进步很多了。"
+      },
+      {
+        "meaning": "（副词·不变）努力地、拼命地、狠狠地",
+        "pos": "副词",
+        "pattern": "travailler dur / s’entraîner dur",
+        "form": "dur",
+        "fr": "Elle travaille dur depuis des mois pour réussir son concours.",
+        "zh": "为了考过选拔考试，她已经拼命努力了好几个月。"
+      }
+    ]
+  }
+}

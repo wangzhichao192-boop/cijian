@@ -1,6 +1,6 @@
 import {escapeHtml as esc,studiedWordIds,studyKey,senseKey} from './core.js?v=20261127-p1';
 import {bare,tokens,cleanComponentLemma,resolvePhraseComponents} from './context.js?v=20261129-comp1';
-import {bindWordPages} from './word-pages.js?v=20261202-s1';
+import {bindWordPages} from './word-pages.js?v=20261203-s2';
 import {recordingFor,pauseForHelp,leaveHelp,stopAudio} from './audio.js?v=20261129-drama2';
 import {feedbackCard} from './sense-feedback.js?v=20261127-p1';
 import {renderSenseHistory} from './sense-history.js?v=20261127-p1';

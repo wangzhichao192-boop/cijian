@@ -1,0 +1,1401 @@
+{
+  "quitter": {
+    "pos": "动词",
+    "connection": "核心画面是「松开牵绊，彻底离开某个对象」：走出房间或城市是离开某地，结束恋爱或婚姻是离开某人，交出工牌是辞职退出，电话里让人别离开线路就是 Ne quittez pas !。记住它是及物动词，后面必须跟离开的对象。",
+    "senses": [
+      {
+        "meaning": "离开（某地、房间、城市）",
+        "pattern": "quitter + 地点名词（直接及物，不加 de）",
+        "form": "quitte",
+        "fr": "Il quitte son appartement à huit heures chaque matin.",
+        "zh": "他每天早上八点离开公寓。"
+      },
+      {
+        "meaning": "与……分手、离开某人",
+        "pattern": "quitter quelqu’un",
+        "form": "quitter",
+        "fr": "Après cinq ans de vie commune, elle a décidé de le quitter.",
+        "zh": "共同生活五年后，她决定和他分手。"
+      },
+      {
+        "meaning": "辞去（工作）、退出（学校、活动、软件）",
+        "pattern": "quitter son emploi / la réunion / une application",
+        "form": "quitté",
+        "fr": "Mon frère a quitté son travail pour ouvrir une librairie.",
+        "zh": "我哥哥辞了工作，开了一家书店。"
+      },
+      {
+        "meaning": "（电话用语）挂断、离席",
+        "pattern": "Ne quittez pas !",
+        "form": "quittez",
+        "fr": "Ne quittez pas, je vous passe le responsable.",
+        "zh": "请别挂断，我帮您转接负责人。"
+      },
+      {
+        "meaning": "脱下（外套、鞋）；移开（目光）",
+        "pattern": "quitter son manteau / ne pas quitter des yeux",
+        "form": "quitte",
+        "fr": "Entre vite et quitte ton manteau, il fait chaud ici.",
+        "zh": "快进来把外套脱了，屋里挺暖和的。"
+      }
+    ]
+  },
+  "raisonner": {
+    "pos": "动词",
+    "connection": "核心是从 raison（道理与理性）出发：自己顺着线索一步步推导结论是不及物的「推理」；对着冲动或固执的人讲清道理、帮他冷静下来是及物的「劝说」；反身形式 se raisonner 则是劝自己想开。",
+    "senses": [
+      {
+        "meaning": "推理、按逻辑思考",
+        "pattern": "raisonner logiquement / juste / par l’absurde",
+        "form": "raisonne",
+        "fr": "Dans cette enquête, elle raisonne avec beaucoup de calme et de méthode.",
+        "zh": "在这次调查中，她推理得非常冷静且有条理。"
+      },
+      {
+        "meaning": "劝说、说服（使某人讲道理、冷静下来）",
+        "pattern": "raisonner quelqu’un",
+        "form": "raisonner",
+        "fr": "Son père a essayé de le raisonner avant qu’il ne prenne cette décision.",
+        "zh": "在他做出那个决定之前，他父亲设法劝了劝他。"
+      },
+      {
+        "meaning": "劝自己想开、克制自己（代词式）",
+        "pattern": "se raisonner",
+        "form": "raisonner",
+        "fr": "J’étais très inquiet, mais j’ai fini par me raisonner.",
+        "zh": "我原本非常担心，但最后还是劝自己冷静下来了。"
+      }
+    ]
+  },
+  "rater": {
+    "pos": "动词",
+    "connection": "从早期火枪「哑火没打响」引申为「关键时刻没成、失手」：没赶上车或活动是「错过」，考试没过、菜做砸或照片拍糊是「搞砸」，主语本身是计划时作不及物动词表「落空失败」。",
+    "senses": [
+      {
+        "meaning": "错过、没赶上（车、机会、约会）",
+        "pattern": "rater le train / un rendez-vous / une occasion",
+        "form": "raté",
+        "fr": "Je suis arrivé trop tard à la gare et j’ai raté mon train.",
+        "zh": "我到火车站太晚，错过了我的那班车。"
+      },
+      {
+        "meaning": "没考过、搞砸、把……做失败",
+        "pattern": "rater un examen / un gâteau / une photo",
+        "form": "raté",
+        "fr": "Il a raté son permis de conduire la première fois.",
+        "zh": "他第一次考驾照没过。"
+      },
+      {
+        "meaning": "失败、没成功、落空（不及物）",
+        "pattern": "le projet / la surprise a raté",
+        "form": "raté",
+        "fr": "Notre surprise a complètement raté parce qu’il était déjà au courant.",
+        "zh": "我们的惊喜彻底泡汤了，因为他早就知道了。"
+      },
+      {
+        "meaning": "不容错过、绝不放过（固定搭配）",
+        "pattern": "à ne pas rater / ne pas rater une occasion de",
+        "form": "rater",
+        "fr": "Cette exposition au musée est vraiment à ne pas rater.",
+        "zh": "博物馆里的这场展览真的不容错过。"
+      }
+    ]
+  },
+  "recevoir": {
+    "pos": "动词",
+    "connection": "核心画面是「把从外面来到自己这一边的东西或人接住」：接住信件、包裹和消息是「收到」，接住上门的亲友是「款待接待」，医生或领导接见来访者是「看诊／接见」，被动式 être reçu 则指被考官接纳即「考上、录取」。",
+    "senses": [
+      {
+        "meaning": "收到、接到（信件、消息、礼物、薪水）",
+        "pattern": "recevoir une lettre / un message / un cadeau",
+        "form": "reçu",
+        "fr": "J’ai reçu ton colis ce matin, merci beaucoup !",
+        "zh": "我今天早上收到你的包裹了，非常感谢！"
+      },
+      {
+        "meaning": "接待、款待（亲友、客人来访）",
+        "pattern": "recevoir des amis / recevoir à dîner",
+        "form": "recevons",
+        "fr": "Nous recevons nos voisins à dîner samedi soir.",
+        "zh": "我们周六晚上请邻居来家里吃晚饭。"
+      },
+      {
+        "meaning": "接见、看诊（医生、负责人办公接待）",
+        "pattern": "recevoir sur rendez-vous / recevoir un patient",
+        "form": "reçoit",
+        "fr": "Le médecin reçoit uniquement sur rendez-vous l’après-midi.",
+        "zh": "这位医生下午只按预约看诊。"
+      },
+      {
+        "meaning": "接收（信号、频道）；遭受（打击、批评）",
+        "pattern": "recevoir le réseau / recevoir des critiques",
+        "form": "reçois",
+        "fr": "Dans cette vallée, je ne reçois presque pas le réseau mobile.",
+        "zh": "在这个山谷里，我手机几乎收不到信号。"
+      },
+      {
+        "meaning": "通过考试、被录取（常用被动式）",
+        "pattern": "être reçu(e) à un examen / un concours",
+        "form": "reçue",
+        "fr": "Ma sœur a été reçue au concours d’entrée avec mention.",
+        "zh": "我姐姐以优异成绩通过了入学选拔考试。"
+      }
+    ]
+  },
+  "rechercher": {
+    "pos": "动词",
+    "connection": "在 chercher（找）前加加强前缀 re-，突出「有明确目标、刻意深入地寻找」：找工作或招人是求职招聘，刻意寻觅某种氛围是追求，查资料查病因是检索调查，警方全城搜寻嫌犯则是通缉。",
+    "senses": [
+      {
+        "meaning": "寻找、寻求、招聘（工作、信息、人才、办法）",
+        "pattern": "rechercher un emploi / un candidat / une solution",
+        "form": "recherche",
+        "fr": "Cette entreprise recherche un ingénieur parlant français et anglais.",
+        "zh": "这家公司正在招聘一名会法语和英语的工程师。"
+      },
+      {
+        "meaning": "追求、刻意寻找（某种氛围、体验、品质）",
+        "pattern": "rechercher le calme / la simplicité / l’originalité",
+        "form": "recherchons",
+        "fr": "Pour nos vacances, nous recherchons surtout le calme et la nature.",
+        "zh": "度假时我们最想找的就是宁静和自然。"
+      },
+      {
+        "meaning": "检索、研究、调查（资料、原因）",
+        "pattern": "rechercher des informations / les causes de",
+        "form": "recherché",
+        "fr": "J’ai recherché cette adresse sur Internet, mais le magasin a fermé.",
+        "zh": "我在网上查了这个地址，但那家店已经关门了。"
+      },
+      {
+        "meaning": "（警方）通缉、搜寻失踪者",
+        "pattern": "être recherché(e) par la police",
+        "form": "recherché",
+        "fr": "Cet homme est recherché par la police depuis deux jours.",
+        "zh": "这名男子已经被警方通缉两天了。"
+      }
+    ]
+  },
+  "reconnaître": {
+    "pos": "动词",
+    "connection": "核心是「重新对上号并加以确认」：脑海里把眼前的人和旧记忆对上号是「认出」；心里对上事实并接受是「承认错误或真相」；官方或社会对上标准给予认证是「认可」；反身式 se reconnaître dans 则是「在他人或作品里看到自己的影子」。",
+    "senses": [
+      {
+        "meaning": "认出、辨认出（曾见过的人、声音、地方）",
+        "pattern": "reconnaître quelqu’un / une voix / un endroit",
+        "form": "reconnu",
+        "fr": "J’ai tout de suite reconnu sa voix au téléphone.",
+        "zh": "我在电话里一下子就听出了他的声音。"
+      },
+      {
+        "meaning": "承认（错误、事实、责任）",
+        "pattern": "reconnaître son erreur / reconnaître que + 陈述式",
+        "form": "reconnais",
+        "fr": "Je reconnais que j’ai eu tort de réagir si vite.",
+        "zh": "我承认自己反应太快，是我不对。"
+      },
+      {
+        "meaning": "正式认可、承认（文凭、价值、权利、亲子关系）",
+        "pattern": "reconnaître un diplôme / un droit / un talent",
+        "form": "reconnu",
+        "fr": "Son diplôme étranger est officiellement reconnu en France.",
+        "zh": "她的国外文凭在法国得到了官方认可。"
+      },
+      {
+        "meaning": "认清自己；产生共鸣、看到自己的影子（代词式）",
+        "pattern": "se reconnaître dans + 人或作品",
+        "form": "reconnais",
+        "fr": "Je me reconnais beaucoup dans le personnage principal de ce roman.",
+        "zh": "我在这部小说的主角身上看到了很多自己的影子。"
+      }
+    ]
+  },
+  "réfléchir": {
+    "pos": "动词",
+    "connection": "源自拉丁语「向后折返」：光线撞到镜面折回是物理上的「反射」，把一件事折回脑海里反复推敲权衡就是心智上的「思考、斟酌」，而透过言行把内在状态折射出来则是比喻性的「反映」。",
+    "senses": [
+      {
+        "meaning": "思考、考虑、仔细斟酌（常配 à）",
+        "pattern": "réfléchir à quelque chose / réfléchir avant de + 不定式",
+        "form": "réfléchir",
+        "fr": "Laisse-moi quelques jours pour réfléchir à ta proposition.",
+        "zh": "给我几天时间，好好考虑一下你的提议。"
+      },
+      {
+        "meaning": "反射、映照（光线、声音、镜面）",
+        "pattern": "réfléchir la lumière / le son",
+        "form": "réfléchit",
+        "fr": "L’eau calme du lac réfléchit la lumière du coucher de soleil.",
+        "zh": "平静的湖水反射着夕阳的光芒。"
+      },
+      {
+        "meaning": "折射出、映照出（状态或景象）",
+        "pattern": "se réfléchir dans un miroir / dans l’eau",
+        "form": "réfléchissent",
+        "fr": "Les lumières de la ville se réfléchissent sur le fleuve la nuit.",
+        "zh": "夜晚城市的灯光倒映在河面上。"
+      }
+    ]
+  },
+  "refuser": {
+    "pos": "动词",
+    "connection": "核心画面是「把递过来的东西或要求推回去」：回绝邀请、提议或做事是日常的「拒绝」，官方不批准申请或签证是「驳回」，反身式 se refuser à 则是「坚决不肯」，否定式 ne rien se refuser 则幽默地指「对自己毫不吝啬」。",
+    "senses": [
+      {
+        "meaning": "拒绝、回绝（提议、邀请、做某事）",
+        "pattern": "refuser quelque chose / refuser de + 不定式",
+        "form": "refusé",
+        "fr": "Elle a refusé de signer le contrat sans l’avoir relu.",
+        "zh": "她拒绝在重读之前签这份合同。"
+      },
+      {
+        "meaning": "驳回、不予批准、拒绝给予（申请、签证、入场）",
+        "pattern": "refuser quelque chose à quelqu’un",
+        "form": "refusé",
+        "fr": "Le consulat lui a refusé le visa faute de justificatif.",
+        "zh": "因为缺少证明材料，领事馆拒签了他的签证。"
+      },
+      {
+        "meaning": "坚决不肯（se refuser à）；对自己毫不亏待（ne rien se refuser）",
+        "pattern": "se refuser à + 不定式 / ne rien se refuser",
+        "form": "refuse",
+        "fr": "Je me refuse à croire qu’il n’existe aucune solution.",
+        "zh": "我绝不肯相信这里一点办法都没有。"
+      }
+    ]
+  },
+  "regarder": {
+    "pos": "动词",
+    "connection": "词根 garder 本义是「守望盯着看」，因此 regarder 始终带着主动聚焦的方向感：看影视风景是注视观看，看表看包是查看确认，窗户对着花园是朝向，把目光延伸成「谁该管这件事」就成了高频句型 ça ne te regarde pas !。",
+    "senses": [
+      {
+        "meaning": "看、注视、观看（影视、风景、人或物）",
+        "pattern": "regarder quelque chose / quelqu’un（直接及物）",
+        "form": "regardons",
+        "fr": "Le dimanche soir, nous regardons souvent un film ensemble.",
+        "zh": "周日晚上我们经常一起看部电影。"
+      },
+      {
+        "meaning": "查看、检查、留意（时间、资料、包里）",
+        "pattern": "regarder l’heure / regarder dans / regarder si",
+        "form": "regarde",
+        "fr": "Attends une seconde, je regarde si j’ai encore mes clés.",
+        "zh": "等一下，我看看钥匙还在不在。"
+      },
+      {
+        "meaning": "与……有关、关某人的事",
+        "pattern": "cela regarde quelqu’un / ça ne te regarde pas",
+        "form": "regarde",
+        "fr": "Ne t’en mêle pas, cette histoire ne te regarde pas !",
+        "zh": "别掺和了，这件事不关你的事！"
+      },
+      {
+        "meaning": "朝向、面对；照镜子、互相对视（se regarder）",
+        "pattern": "regarder vers / se regarder dans la glace",
+        "form": "regardent",
+        "fr": "Les deux amis se regardent et éclatent de rire.",
+        "zh": "两位朋友互看了一眼，突然大笑起来。"
+      }
+    ]
+  },
+  "régler": {
+    "pos": "动词",
+    "connection": "心里握着一把直尺（une règle），核心是「调准归位、拉平了结」：把乱局摆平是「解决纠纷问题」，把消费和账单拉平是礼貌的「结账付款」，把偏高偏低的机器参数拨正是「调节校准」，把生活排得井井有条则是「规范安排」。",
+    "senses": [
+      {
+        "meaning": "解决、处理、摆平（问题、纠纷、事务）",
+        "pattern": "régler un problème / un conflit / une affaire",
+        "form": "régler",
+        "fr": "Un simple coup de fil a suffi pour régler ce malentendu.",
+        "zh": "打一通电话就把这个误会解决了。"
+      },
+      {
+        "meaning": "结账、付清（账单、房租、费用，比 payer 更礼貌）",
+        "pattern": "régler l’addition / la facture / par carte",
+        "form": "régler",
+        "fr": "Excusez-moi, je voudrais régler par carte bancaire.",
+        "zh": "不好意思，我想刷银行卡结账。"
+      },
+      {
+        "meaning": "调节、校准、设定（温度、音量、闹钟、座椅）",
+        "pattern": "régler le chauffage / le volume / le réveil",
+        "form": "règle",
+        "fr": "Je règle toujours le chauffage à dix-neuf degrés en hiver.",
+        "zh": "冬天我总是把暖气调到十九度。"
+      },
+      {
+        "meaning": "规范、安排妥当（作息、流程）",
+        "pattern": "régler sa vie / être bien réglé",
+        "form": "réglée",
+        "fr": "Sa journée est réglée comme du papier à musique.",
+        "zh": "他的一天安排得井井有条，一丝不乱。"
+      }
+    ]
+  },
+  "remarquer": {
+    "pos": "动词",
+    "connection": "源自 re- + marquer（打上记号）：某个细节自己跳进你的视野是「注意到」，用 faire remarquer 把记号指给别人看是「提醒、指出」，用 se faire remarquer 让自己成为全场焦点则是「引人注目、出风头」。",
+    "senses": [
+      {
+        "meaning": "注意到、察觉、发现",
+        "pattern": "remarquer quelque chose / remarquer que + 陈述式",
+        "form": "remarqué",
+        "fr": "As-tu remarqué qu’elle a changé de coiffure ?",
+        "zh": "你注意到她换发型了吗？"
+      },
+      {
+        "meaning": "指出、顺便提醒（固定搭配 faire remarquer）",
+        "pattern": "faire remarquer quelque chose à quelqu’un / faire remarquer que",
+        "form": "remarquer",
+        "fr": "Je lui ai fait remarquer qu’il manquait une page au dossier.",
+        "zh": "我提醒他说文件里少了一页。"
+      },
+      {
+        "meaning": "引人注目、显眼、出风头（se faire remarquer）",
+        "pattern": "se faire remarquer (par quelque chose)",
+        "form": "remarquer",
+        "fr": "Il n’aime pas se faire remarquer et préfère rester discret.",
+        "zh": "他不喜欢引人注目，更愿意保持低调。"
+      }
+    ]
+  },
+  "remercier": {
+    "pos": "动词",
+    "connection": "把口头的一句 merci 变成正式的动词动作：日常主要是因某件礼物或某次帮助向人道谢；在法国职场新闻里，公司高管「被致谢多年贡献」则成了极具法式礼貌色彩的委婉辞退。",
+    "senses": [
+      {
+        "meaning": "感谢、道谢（因某物、某事或某项帮助）",
+        "pattern": "remercier quelqu’un de / pour + 名词",
+        "form": "remercie",
+        "fr": "Je vous remercie beaucoup pour votre accueil chaleureux.",
+        "zh": "非常感谢您热情的款待。"
+      },
+      {
+        "meaning": "感谢某人做了某事（必须配 de + 过去不定式）",
+        "pattern": "remercier quelqu’un d’avoir + 过去分词 / d’être + 过去分词",
+        "form": "remercions",
+        "fr": "Nous vous remercions d’être venus si nombreux ce soir.",
+        "zh": "感谢大家今晚踊跃到场。"
+      },
+      {
+        "meaning": "（职场委婉语）辞退、解雇某人",
+        "pattern": "remercier un employé / un entraîneur",
+        "form": "remercié",
+        "fr": "Après trois défaites de suite, le club a remercié son entraîneur.",
+        "zh": "三连败之后，俱乐部辞退了主教练。"
+      }
+    ]
+  },
+  "remettre": {
+    "pos": "动词",
+    "connection": "围绕 re-（回／再）+ mettre（放）展开：把东西放回原位或重新穿戴，把文件奖杯交到对方手里，把日程放到改天推迟，把机器或讨论重新摆上桌面，以及反身式把自己重新放回正轨（康复、重拾）。",
+    "senses": [
+      {
+        "meaning": "放回原处；重新穿上／戴上",
+        "pattern": "remettre quelque chose à sa place / remettre son manteau",
+        "form": "remettre",
+        "fr": "N’oublie pas de remettre les clés sur la table en rentrant.",
+        "zh": "回来时别忘了把钥匙放回桌上。"
+      },
+      {
+        "meaning": "递交、转交、颁发（文件、信件、奖项）",
+        "pattern": "remettre quelque chose à quelqu’un",
+        "form": "remis",
+        "fr": "Le facteur m’a remis une lettre recommandée en main propre.",
+        "zh": "邮递员把一封挂号信亲手交给了我。"
+      },
+      {
+        "meaning": "推迟、延期（会议、约定）",
+        "pattern": "remettre quelque chose à + 时间（à demain / à plus tard）",
+        "form": "remettre",
+        "fr": "Pouvons-nous remettre notre réunion à jeudi matin ?",
+        "zh": "我们能把会议推迟到周四上午吗？"
+      },
+      {
+        "meaning": "重新启动；质疑、重新审视（固定搭配）",
+        "pattern": "remettre en marche / remettre en question",
+        "form": "remet",
+        "fr": "Ce nouveau rapport remet en question tout le projet.",
+        "zh": "这份新报告让整个计划都受到了质疑。"
+      },
+      {
+        "meaning": "康复、恢复过来（se remettre de）；重新开始（se remettre à）",
+        "pattern": "se remettre d’une maladie / se remettre au travail",
+        "form": "remise",
+        "fr": "Elle s’est vite remise de sa grippe et a repris le sport.",
+        "zh": "她很快从流感中恢复过来，又开始运动了。"
+      }
+    ]
+  },
+  "remplacer": {
+    "pos": "动词",
+    "connection": "构词就是 re- + en- + place（重新放进这个位置）：既可以给损坏的物件换上新配件，也可以由同事顶上空出的岗位代班，还可以抽象地表示某事物能否取代另一事物的独特作用。",
+    "senses": [
+      {
+        "meaning": "更换、用新物替换旧物",
+        "pattern": "remplacer A par B",
+        "form": "remplacer",
+        "fr": "Dans cette recette, tu peux remplacer le beurre par de l’huile d’olive.",
+        "zh": "在这道菜谱里，你可以用橄榄油代替黄油。"
+      },
+      {
+        "meaning": "顶替、代班、接替（某人的职务或位置）",
+        "pattern": "remplacer quelqu’un",
+        "form": "remplace",
+        "fr": "Notre professeur est malade, un collègue le remplace aujourd’hui.",
+        "zh": "我们老师生病了，今天有一位同事代他上课。"
+      },
+      {
+        "meaning": "充当、替代某种功能",
+        "pattern": "rien ne remplace + 名词 / remplacer + 名词",
+        "form": "remplace",
+        "fr": "Pour bien récupérer, rien ne remplace une vraie nuit de sommeil.",
+        "zh": "想要好好恢复精力，没有什么能取代踏踏实实睡上一觉。"
+      }
+    ]
+  },
+  "rencontrer": {
+    "pos": "动词",
+    "connection": "词干 contre 指「迎面相对」：两条路正面相逢，在人际关系中是初次结识、街头碰见或正式会面；在抽象事件中则是迎面撞上困难阻碍，或是收获意想不到的反响与成功。",
+    "senses": [
+      {
+        "meaning": "结识、初次认识（某人）",
+        "pattern": "rencontrer quelqu’un",
+        "form": "rencontré",
+        "fr": "J’ai rencontré mon meilleur ami pendant un voyage en train.",
+        "zh": "我是在一次火车旅行中结识我最好的朋友的。"
+      },
+      {
+        "meaning": "碰见、偶遇；正式会见（客户、负责人）",
+        "pattern": "rencontrer quelqu’un par hasard / rencontrer un client",
+        "form": "rencontrer",
+        "fr": "La directrice doit rencontrer les nouveaux partenaires cet après-midi.",
+        "zh": "女主管今天下午要会见新合作伙伴。"
+      },
+      {
+        "meaning": "遇到、遭遇（困难、问题）；获得（成功、反响）",
+        "pattern": "rencontrer des difficultés / un grand succès",
+        "form": "rencontré",
+        "fr": "Son premier roman a rencontré un grand succès auprès des jeunes.",
+        "zh": "她的第一部小说在年轻人当中大获成功。"
+      },
+      {
+        "meaning": "彼此相见、会合；相交（代词式）",
+        "pattern": "se rencontrer",
+        "form": "rencontrés",
+        "fr": "Nos parents se sont rencontrés à l’université il y a trente ans.",
+        "zh": "我们父母三十年前在大学里相识。"
+      }
+    ]
+  },
+  "rentrer": {
+    "pos": "动词",
+    "connection": "核心画面是「重新跨回原本属于自己的空间」：人推开家门是回家，假期结束回到学校或单位是返校复工，东西放得进空间是装得下，把室外衣物或车收进屋里是及物的「收进来」（此时改用 avoir！），口语里一头撞进障碍物也是 rentrer dans。",
+    "senses": [
+      {
+        "meaning": "回家、回到常住处或出发地（助动词 être）",
+        "pattern": "rentrer chez soi / rentrer à la maison",
+        "form": "rentrée",
+        "fr": "Hier soir, elle est rentrée chez elle après minuit.",
+        "zh": "昨晚她过了半夜才回到家。"
+      },
+      {
+        "meaning": "返校、复工、假期结束归来",
+        "pattern": "rentrer de vacances / rentrer à l’école",
+        "form": "rentrons",
+        "fr": "Nous rentrons de vacances dimanche et reprenons le travail lundi.",
+        "zh": "我们周日度假回来，周一复工。"
+      },
+      {
+        "meaning": "进得去、装得下、塞进（不及物）",
+        "pattern": "rentrer dans + 容器／空间",
+        "form": "rentre",
+        "fr": "Cette valise est trop grande, elle ne rentre pas dans le coffre.",
+        "zh": "这个行李箱太大了，塞不进后备箱。"
+      },
+      {
+        "meaning": "把……收进室内／开进车库（及物，助动词 avoir）",
+        "pattern": "rentrer le linge / rentrer la voiture",
+        "form": "rentré",
+        "fr": "Il commence à pleuvoir, j’ai vite rentré le linge du balcon.",
+        "zh": "开始下雨了，我赶紧把阳台的衣服收了进来。"
+      },
+      {
+        "meaning": "（口语）撞上、撞进",
+        "pattern": "rentrer dans + 物体／车辆",
+        "form": "rentré",
+        "fr": "En reculant, le conducteur est rentré dans un poteau.",
+        "zh": "倒车的时候，司机撞到了一根柱子上。"
+      }
+    ]
+  },
+  "reposer": {
+    "pos": "动词",
+    "connection": "兼有「再放（re- + poser）」与「停歇（pause）」两股脉络：手把物件放回桌上、嘴把问题再问一遍；人把自己停歇下来是 se reposer（休息），面团静放是醒发；抽象事物稳稳停靠在某基石上，就是 reposer sur（基于、取决于）。",
+    "senses": [
+      {
+        "meaning": "放回、重新放下（物品）",
+        "pattern": "reposer quelque chose sur + 平面",
+        "form": "repose",
+        "fr": "Il lit la note en silence, puis repose la lettre sur le bureau.",
+        "zh": "他静静地读完便条，然后把信放回书桌上。"
+      },
+      {
+        "meaning": "再次提出（问题）",
+        "pattern": "reposer une question",
+        "form": "repose",
+        "fr": "Excusez-moi, je vous repose la question car je n’ai pas bien entendu.",
+        "zh": "不好意思，我没听清，再问您一遍这个问题。"
+      },
+      {
+        "meaning": "放置于；建立在……之上、取决于",
+        "pattern": "reposer sur quelque chose / quelqu’un",
+        "form": "repose",
+        "fr": "Une amitié durable repose sur la confiance mutuelle.",
+        "zh": "长久的友谊建立在彼此信任之上。"
+      },
+      {
+        "meaning": "使休息、使放松；静置、醒发（面团等）",
+        "pattern": "reposer les yeux / laisser reposer la pâte",
+        "form": "reposer",
+        "fr": "Couvre le bol et laisse reposer la pâte pendant une heure.",
+        "zh": "把碗盖上，让面团静置醒发一小时。"
+      },
+      {
+        "meaning": "（自己）休息、歇一会儿（代词式 se reposer）",
+        "pattern": "se reposer",
+        "form": "repose",
+        "fr": "Tu as l’air fatigué, assieds-toi et repose-toi un moment.",
+        "zh": "你看起来很累，坐下来歇一会儿吧。"
+      }
+    ]
+  },
+  "reprendre": {
+    "pos": "动词",
+    "connection": "核心画面是「把停下或松开的东西重新拿起来」：重新拿起搁置的工作是复工恢复，饭桌上再拿一份是添菜续杯，拿回行李或信心是取回重拾，把说偏的话拉回正轨是纠正改口，把老歌拿来重新演绎则是翻唱。",
+    "senses": [
+      {
+        "meaning": "重新开始、恢复、继续（工作、课程、活动）",
+        "pattern": "reprendre le travail / les cours / une conversation",
+        "form": "reprennent",
+        "fr": "Les cours reprennent lundi prochain après deux semaines de vacances.",
+        "zh": "放了两周假后，下周一重新开课。"
+      },
+      {
+        "meaning": "再来一点、再添一份（食物、饮品）",
+        "pattern": "reprendre du / de la / des + 食物饮品",
+        "form": "reprendre",
+        "fr": "Cette tarte aux pommes est délicieuse, je vais en reprendre une part.",
+        "zh": "这个苹果派真好吃，我再拿一块。"
+      },
+      {
+        "meaning": "取回、拿回；重拾、恢复（呼吸、信心、力气）",
+        "pattern": "reprendre ses affaires / son souffle / confiance",
+        "form": "reprendre",
+        "fr": "Arrêtons-nous deux minutes en haut de la côte pour reprendre notre souffle.",
+        "zh": "我们在坡顶停两分钟喘口气吧。"
+      },
+      {
+        "meaning": "纠正、指正（某人）；改口、稳住自己（se reprendre）",
+        "pattern": "reprendre quelqu’un / se reprendre",
+        "form": "reprend",
+        "fr": "Le professeur reprend doucement l’élève quand il fait une faute de prononciation.",
+        "zh": "学生读音出错时，老师会温和地纠正他。"
+      },
+      {
+        "meaning": "翻唱、重演、沿用（歌曲、想法、店铺）",
+        "pattern": "reprendre une chanson / une idée / un commerce",
+        "form": "repris",
+        "fr": "Cette jeune chanteuse a repris une célèbre chanson des années soixante.",
+        "zh": "这位年轻女歌手翻唱了一首六十年代的名曲。"
+      }
+    ]
+  },
+  "réserver": {
+    "pos": "动词",
+    "connection": "词根 servāre 是「护住留存」：提前把未来的房间、座位护下来留给自己是「预订」，把某块区域或时间专门留给某人是「预留」，把惊喜或接待提前藏在后面等着揭晓是「为……准备带来」。",
+    "senses": [
+      {
+        "meaning": "预订、预约（餐位、房间、车票、门票）",
+        "pattern": "réserver une table / une chambre / un billet",
+        "form": "réservé",
+        "fr": "J’ai réservé une table pour quatre personnes à vingt heures.",
+        "zh": "我订了一张晚上八点的四人桌。"
+      },
+      {
+        "meaning": "预留、专门留给（某人或某用途）",
+        "pattern": "réserver quelque chose à quelqu’un / être réservé aux",
+        "form": "réservée",
+        "fr": "Cette voie est strictement réservée aux bus et aux vélos.",
+        "zh": "这条车道严格专供公交车和自行车使用。"
+      },
+      {
+        "meaning": "为……准备、带来（惊喜、款待、遭遇）",
+        "pattern": "réserver une surprise / un bon accueil à quelqu’un",
+        "form": "réservé",
+        "fr": "Nos amis nous ont réservé un accueil vraiment chaleureux.",
+        "zh": "我们的朋友给了我们非常热情的接待。"
+      },
+      {
+        "meaning": "为自己保留（权利、时间，代词式）",
+        "pattern": "se réserver le droit de / se réserver du temps",
+        "form": "réserve",
+        "fr": "Je me réserve toujours le dimanche matin pour lire tranquillement.",
+        "zh": "我总是把周日上午留给自己安安静静看书。"
+      }
+    ]
+  },
+  "résoudre": {
+    "pos": "动词",
+    "connection": "源自拉丁语 resolvere（彻底解开死结）：把棘手的问题、争端或数学方程像解死结一样解开，得到清晰答案；反身形式 se résoudre à 则是反复纠结后终于解开心结，只好下定决心面对现实。",
+    "senses": [
+      {
+        "meaning": "解决、妥善化解（难题、危机、冲突）",
+        "pattern": "résoudre un problème / une crise / un conflit",
+        "form": "résolu",
+        "fr": "Nous avons finalement résolu ce problème technique avant la présentation.",
+        "zh": "我们终于在展示前解决了这个技术难题。"
+      },
+      {
+        "meaning": "解出、破解（数学题、方程、谜题）",
+        "pattern": "résoudre une équation / une énigme",
+        "form": "résoudre",
+        "fr": "Peux-tu m’aider à résoudre cet exercice de mathématiques ?",
+        "zh": "你能帮我解一下这道数学题吗？"
+      },
+      {
+        "meaning": "终于下定决心、只好接受（代词式，常带无奈色彩）",
+        "pattern": "se résoudre à + 不定式 / 名词",
+        "form": "résolu",
+        "fr": "Après des mois d’attente, il s’est résolu à vendre sa vieille voiture.",
+        "zh": "等了几个月后，他终于下定决心卖掉那辆旧车。"
+      }
+    ]
+  },
+  "rester": {
+    "pos": "动词",
+    "connection": "核心画面是拉丁语 restāre「站在原地不动」：人待在原地不离开是「停留」，状态原地不变是「保持」，取走一部分后原地还留着的是「剩下」（无人称 il reste），尚未做完的事情则是「还有待完成」。切记它绝不是英语的「休息」！",
+    "senses": [
+      {
+        "meaning": "待在、停留在（某地，复合时态用 être）",
+        "pattern": "rester à / dans / chez + 地点",
+        "form": "restés",
+        "fr": "Comme il pleuvait fort, nous sommes restés à la maison tout l’après-midi.",
+        "zh": "因为雨下得很大，我们整个下午都待在家里。"
+      },
+      {
+        "meaning": "保持、依然处于（某种状态）",
+        "pattern": "rester + 形容词 / 名词（rester calme / ouvert / amis）",
+        "form": "reste",
+        "fr": "Même sous pression, elle reste toujours calme et souriante.",
+        "zh": "哪怕在压力之下，她依然始终保持冷静和微笑。"
+      },
+      {
+        "meaning": "剩下、还有（无人称结构 il reste，动词恒单数）",
+        "pattern": "il reste + 名词 / il me reste + 名词",
+        "form": "reste",
+        "fr": "Dépêche-toi, il ne nous reste que dix minutes avant le départ !",
+        "zh": "快点，离开车只剩十分钟了！"
+      },
+      {
+        "meaning": "仍有待做（无人称结构 il reste à）",
+        "pattern": "il reste à + 不定式",
+        "form": "reste",
+        "fr": "La valise est prête, il reste seulement à vérifier nos passeports.",
+        "zh": "行李箱收拾好了，只剩核对一下护照了。"
+      }
+    ]
+  },
+  "rétablir": {
+    "pos": "动词",
+    "connection": "由 ré-（重新）+ établir（稳固建立）合成：原本正常运转的东西中断或歪曲后，把它重新扶稳立正——电力交通与秩序重回正常，真相得以澄清还原，生病的身体恢复健康（se rétablir）。",
+    "senses": [
+      {
+        "meaning": "恢复、重建（电力、交通、秩序、联系、和平）",
+        "pattern": "rétablir le courant / la circulation / l’ordre",
+        "form": "rétabli",
+        "fr": "Les techniciens ont rapidement rétabli l’électricité dans le quartier.",
+        "zh": "技术人员很快恢复了街区的电力供应。"
+      },
+      {
+        "meaning": "还原、澄清（事实、真相）",
+        "pattern": "rétablir la vérité / les faits",
+        "form": "rétablir",
+        "fr": "Il a pris la parole pour rétablir la vérité devant toute l’équipe.",
+        "zh": "他在全队面前发言，澄清了事实真相。"
+      },
+      {
+        "meaning": "康复、病愈（代词式 se rétablir）",
+        "pattern": "se rétablir (vite / complètement)",
+        "form": "rétabli",
+        "fr": "Après son opération, mon grand-père s’est très bien rétabli.",
+        "zh": "手术之后，我爷爷恢复得非常好。"
+      }
+    ]
+  },
+  "retenir": {
+    "pos": "动词",
+    "connection": "由 re-（往回）+ tenir（握住）构成，画面是「往回拉住不让溜走」：拉住人别走是挽留／耽搁，把知识扣在脑海里不让忘是记住，拉住呼吸眼泪和冲动是屏住克制，提前留住座位房间是预订，在一众候选里留下中意者则是采纳录用。",
+    "senses": [
+      {
+        "meaning": "记住、牢记（名字、要点、号码）",
+        "pattern": "retenir un nom / une leçon / une date",
+        "form": "retenir",
+        "fr": "J’ai du mal à retenir les prénoms quand je rencontre trop de monde.",
+        "zh": "一下子认识太多人时，我很难记住大家的名字。"
+      },
+      {
+        "meaning": "留住、挽留；耽搁、拖住（某人）",
+        "pattern": "retenir quelqu’un / être retenu(e) par",
+        "form": "retenue",
+        "fr": "Désolée pour le retard, j’ai été retenue au bureau par un appel urgent.",
+        "zh": "抱歉迟到了，我被一个紧急电话拖在办公室了。"
+      },
+      {
+        "meaning": "屏住、克制（呼吸、眼泪）；忍住不……（se retenir de）",
+        "pattern": "retenir son souffle / ses larmes / se retenir de + 不定式",
+        "form": "retenu",
+        "fr": "En écoutant son histoire drôle, je me suis retenu de rire.",
+        "zh": "听着他讲的趣事，我忍住了没笑出来。"
+      },
+      {
+        "meaning": "预订（房间、座位、车票）",
+        "pattern": "retenir une table / une chambre / deux places",
+        "form": "retenu",
+        "fr": "Nous avons retenu deux places au premier rang pour le concert.",
+        "zh": "我们为音乐会订了两张第一排的座位。"
+      },
+      {
+        "meaning": "采纳、录用、选中（候选人、方案）；扣除（款项）",
+        "pattern": "retenir un candidat / une proposition / une somme",
+        "form": "retenu",
+        "fr": "Le jury a retenu sa candidature parmi cinquante dossiers.",
+        "zh": "评审团从五十份申请材料中选中了他的申请。"
+      }
+    ]
+  },
+  "retourner": {
+    "pos": "动词",
+    "connection": "以 tourner（转动）为核心：人调头转回曾去过的旧地是「返回」（用 être），手把煎饼、衣物或泥土转个 180 度是「翻面翻动」（用 avoir），把货物寄回寄件方是「退回」（用 avoir），人原地转半圈回头望则是 se retourner（转身）。",
+    "senses": [
+      {
+        "meaning": "返回、再去（曾去过但说话人不在那里的地方，用 être）",
+        "pattern": "retourner à / dans / chez + 地点",
+        "form": "retournés",
+        "fr": "Nous avons adoré Lisbonne, nous y sommes retournés cet été.",
+        "zh": "我们太喜欢里斯本了，今年夏天又去了一次。"
+      },
+      {
+        "meaning": "翻转、翻面、翻动（煎饼、衣服、土壤，用 avoir）",
+        "pattern": "retourner une crêpe / un pull / la terre",
+        "form": "retourner",
+        "fr": "Il faut retourner la crêpe quand les bords deviennent dorés.",
+        "zh": "边缘变金黄的时候就要给可丽饼翻面了。"
+      },
+      {
+        "meaning": "退回、寄回（包裹、商品、信件，用 avoir）",
+        "pattern": "retourner un colis / un article à quelqu’un",
+        "form": "retourné",
+        "fr": "Les chaussures étaient trop petites, alors j’ai retourné le colis.",
+        "zh": "这双鞋太小了，所以我把包裹退回去了。"
+      },
+      {
+        "meaning": "转身、回头看；随机应变（代词式 se retourner）",
+        "pattern": "se retourner",
+        "form": "retournée",
+        "fr": "Elle s’est retournée en entendant quelqu’un appeler son prénom.",
+        "zh": "听到有人喊她的名字，她转过身来。"
+      }
+    ]
+  },
+  "réussir": {
+    "pos": "动词",
+    "connection": "源自意大利语 riuscire「顺利走出好结局」：配 à + 不定式表示克服困难「设法做到」，直接接宾语表示「考过考试／把菜或作品做得很成功」，不及物表示「事业有成」，接 à + 人 则指某种环境或生活「很养人、让人状态极佳」。",
+    "senses": [
+      {
+        "meaning": "设法做到、成功完成（配 à + 不定式）",
+        "pattern": "réussir à + 不定式",
+        "form": "réussi",
+        "fr": "Après trois essais, j’ai enfin réussi à réparer mon vélo.",
+        "zh": "试了三次之后，我终于把自行车修好了。"
+      },
+      {
+        "meaning": "通过（考试）、把……做得很成功",
+        "pattern": "réussir son examen / un plat / sa vie",
+        "form": "réussi",
+        "fr": "Bravo, tu as réussi ton examen de français du premier coup !",
+        "zh": "太棒了，你法语考试一次就通过了！"
+      },
+      {
+        "meaning": "取得成功、事业有成（不及物）",
+        "pattern": "réussir dans la vie / dans son métier",
+        "form": "réussir",
+        "fr": "Avec autant de sérieux, il va sûrement réussir dans ce domaine.",
+        "zh": "凭着这份认真劲儿，他一定能在这个领域有所成就。"
+      },
+      {
+        "meaning": "适合某人、使某人如鱼得水（配 à + 人）",
+        "pattern": "réussir à quelqu’un",
+        "form": "réussit",
+        "fr": "Tu as très bonne mine, la vie au bord de la mer te réussit !",
+        "zh": "你气色真好，海边的生活可真养你！"
+      }
+    ]
+  },
+  "réveiller": {
+    "pos": "动词",
+    "connection": "核心画面是「从沉睡转回清醒状态」：闹钟或响动把别人从梦乡拽醒是「叫醒、吵醒」，一句旧话把沉睡的往事、隐痛或热情激起是「唤醒」，加上反身代词 se réveiller 则是「自己睁眼醒来」。",
+    "senses": [
+      {
+        "meaning": "叫醒、吵醒（别人）",
+        "pattern": "réveiller quelqu’un",
+        "form": "réveillé",
+        "fr": "L’orage d’hier soir a réveillé tout le quartier.",
+        "zh": "昨晚的雷雨把整个街区都吵醒了。"
+      },
+      {
+        "meaning": "唤醒、勾起（记忆、疼痛、兴趣、情绪）",
+        "pattern": "réveiller un souvenir / une douleur / un désir",
+        "form": "réveille",
+        "fr": "L’odeur de ce pain chaud réveille en moi des souvenirs d’enfance.",
+        "zh": "这股热面包的香味勾起了我童年的回忆。"
+      },
+      {
+        "meaning": "自己醒来、睡醒；振作起来（代词式 se réveiller）",
+        "pattern": "se réveiller à + 时间 / en forme",
+        "form": "réveille",
+        "fr": "En semaine, je me réveille tous les jours à six heures et demie.",
+        "zh": "工作日我每天六点半醒来。"
+      }
+    ]
+  },
+  "revenir": {
+    "pos": "动词",
+    "connection": "原点始终是「回到说话人这边／回到原来的位置」：人重返此地、季节再来、记忆飘回脑海、收回决定回到原话、总费用算下来归结为某数额、任务最终落回某人头上，乃至烹饪里把洋葱炒香上色，都能从「转回落位」一气贯通。",
+    "senses": [
+      {
+        "meaning": "回来、重返（说话人所在之地，用 être）",
+        "pattern": "revenir à / de / chez + 地点",
+        "form": "reviens",
+        "fr": "Attends-moi ici, je reviens dans cinq minutes.",
+        "zh": "在这儿等我，我五分钟后就回来。"
+      },
+      {
+        "meaning": "重现、再次来临；突然想起来",
+        "pattern": "le printemps revient / cela me revient",
+        "form": "revenir",
+        "fr": "Son prénom m’échappe, mais ça va me revenir dans un instant.",
+        "zh": "我一时想不起她的名字，不过马上就能想起来。"
+      },
+      {
+        "meaning": "花费、合多少钱（算总账）",
+        "pattern": "revenir à + 金额 / revenir cher / moins cher",
+        "form": "revient",
+        "fr": "Prendre un abonnement annuel revient beaucoup moins cher.",
+        "zh": "办一张年卡算下来便宜多了。"
+      },
+      {
+        "meaning": "改变主意、收回决定（revenir sur）；回到正题（revenir à）",
+        "pattern": "revenir sur sa décision / revenir au sujet",
+        "form": "revient",
+        "fr": "Une fois qu’il a choisi, il ne revient jamais sur sa décision.",
+        "zh": "一旦做了选择，他从来不会反悔。"
+      },
+      {
+        "meaning": "归属于、轮到某人负责；小火煎炒上色（烹饪）",
+        "pattern": "revenir à quelqu’un / faire revenir des oignons",
+        "form": "revenir",
+        "fr": "Fais revenir les oignons à feu doux pendant quelques minutes.",
+        "zh": "把洋葱用小火炒香几分钟。"
+      }
+    ]
+  },
+  "réviser": {
+    "pos": "动词",
+    "connection": "源自拉丁语 revīsere（再回去仔细察看）：学生把课本笔记重新细看一遍是「复习功课」，技师把汽车零件彻底细查一遍是「检修保养」，立法者或个人重新审视旧文本或旧看法做出调整则是「修订」。",
+    "senses": [
+      {
+        "meaning": "复习、温习（功课、考试内容）",
+        "pattern": "réviser ses cours / pour un examen",
+        "form": "révise",
+        "fr": "Elle révise son vocabulaire à la bibliothèque toute la semaine.",
+        "zh": "她整个星期都在图书馆复习词汇。"
+      },
+      {
+        "meaning": "检修、定期保养（汽车、机器）",
+        "pattern": "faire réviser sa voiture / un appareil",
+        "form": "réviser",
+        "fr": "Avant de partir en voyage, j’ai fait réviser ma voiture au garage.",
+        "zh": "出发旅行前，我把车送到修车厂做了保养检修。"
+      },
+      {
+        "meaning": "修订、重新审视并调整（条文、计划、判断）",
+        "pattern": "réviser une loi / un plan / son jugement",
+        "form": "révisé",
+        "fr": "Après cette discussion, j’ai complètement révisé mon jugement.",
+        "zh": "这次交谈之后，我彻底修正了自己原来的看法。"
+      }
+    ]
+  },
+  "rire": {
+    "pos": "动词 / 名词",
+    "connection": "核心都是开怀发笑的动作与声响：不及物指笑出声来，配 de 指拿某人某事开玩笑或嘲笑，固定短语 pour rire 表「说着玩的」；直接名词化为阳性名词 le rire 则指「笑声」。",
+    "senses": [
+      {
+        "pos": "动词",
+        "meaning": "笑、大笑",
+        "pattern": "rire aux éclats / éclater de rire",
+        "form": "ri",
+        "fr": "Nous avons tellement ri devant cette comédie !",
+        "zh": "看这部喜剧的时候我们笑得停不下来！"
+      },
+      {
+        "pos": "动词",
+        "meaning": "嘲笑、拿……开玩笑（配 de）",
+        "pattern": "rire de quelqu’un / de quelque chose",
+        "form": "rit",
+        "fr": "Aujourd’hui, il rit lui-même de sa petite maladresse d’hier.",
+        "zh": "今天他自己都拿昨天那点小笨拙开起玩笑来了。"
+      },
+      {
+        "pos": "动词",
+        "meaning": "开玩笑、说笑（常用于 pour rire）",
+        "pattern": "dire quelque chose pour rire / tu ris ?",
+        "form": "rire",
+        "fr": "Ne te fâche pas, j’ai dit ça juste pour rire !",
+        "zh": "别生气嘛，我那么说只是开个玩笑！"
+      },
+      {
+        "pos": "名词·阳性",
+        "meaning": "笑声、大笑（名词·阳性 le rire）",
+        "pattern": "un fou rire / un rire communicatif",
+        "form": "rire",
+        "fr": "Son rire joyeux s’entendait depuis le couloir.",
+        "zh": "从走廊里就能听见她爽朗的笑声。"
+      }
+    ]
+  },
+  "rôtir": {
+    "pos": "动词",
+    "connection": "本义是像英语 roast 一样把整鸡、大块肉或蔬菜放进烤箱或明火上烘烤至外焦里嫩；口语里戏称人躺在烈日下晒得浑身滚烫，就像一块被烘烤的肉，于是引申出「暴晒」义。",
+    "senses": [
+      {
+        "meaning": "烘烤、烤制（肉类、整鸡、蔬菜、板栗）",
+        "pattern": "rôtir un poulet / des légumes au four",
+        "form": "rôtir",
+        "fr": "Le dimanche, mon père fait souvent rôtir un poulet avec des pommes de terre.",
+        "zh": "周日我爸爸经常用土豆一起烤一只鸡。"
+      },
+      {
+        "meaning": "（口语比喻）晒得滚烫、在烈日下暴晒",
+        "pattern": "rôtir au soleil / sur la plage",
+        "form": "rôtir",
+        "fr": "Ne reste pas à rôtir au soleil sans crème à midi !",
+        "zh": "大中午的别不涂防晒霜待在太阳底下暴晒！"
+      }
+    ]
+  },
+  "rouler": {
+    "pos": "动词",
+    "connection": "核心是小车轮（rotula）滴溜溜转：球在地面滚是「滚动」，汽车自行车靠轮子前进是「行驶、骑行」，把手里的薄饼或地毯滚成筒状是「卷起」；车轮顺畅运转引申出口语「进展顺利（ça roule !）」，而把人耍得团团转则是「坑骗」。",
+    "senses": [
+      {
+        "meaning": "滚动、翻滚",
+        "pattern": "rouler par terre / sur la pente",
+        "form": "roule",
+        "fr": "La balle roule doucement jusqu’au bout du jardin.",
+        "zh": "球慢慢滚到了花园尽头。"
+      },
+      {
+        "meaning": "（车辆、人）行驶、开车、骑行",
+        "pattern": "rouler vite / rouler à vélo / rouler à droite",
+        "form": "rouler",
+        "fr": "En ville, il vaut mieux rouler doucement près des écoles.",
+        "zh": "在城里，靠近学校时最好慢慢开。"
+      },
+      {
+        "meaning": "卷起、卷成筒（地毯、薄饼、纸张）",
+        "pattern": "rouler un tapis / une crêpe / une affiche",
+        "form": "roulé",
+        "fr": "J’ai roulé le tapis pour pouvoir nettoyer le sol facilement.",
+        "zh": "我把地毯卷了起来，好方便擦地。"
+      },
+      {
+        "meaning": "（口语）进展顺利（ça roule !）；坑骗、糊弄（se faire rouler）",
+        "pattern": "Ça roule ! / se faire rouler",
+        "form": "roule",
+        "fr": "On se retrouve à dix-neuf heures devant le café ? — Ça roule !",
+        "zh": "我们七点在咖啡馆门口碰头怎么样？——没问题！"
+      }
+    ]
+  },
+  "rouvrir": {
+    "pos": "动词",
+    "connection": "由 r(e)- + ouvrir 构成，始终指「关上、休业或尘封之后再次打开」：既可用于及物动作重新推开门窗或重启旧案，也可用于不及物状态表示场馆、商店和道路恢复开放。",
+    "senses": [
+      {
+        "meaning": "重新打开（门窗、书本、伤口）；重启（案卷、谈判）",
+        "pattern": "rouvrir la fenêtre / un dossier / le débat",
+        "form": "rouvert",
+        "fr": "La police a rouvert le dossier après l’apparition d’un nouveau témoin.",
+        "zh": "出现新证人后，警方重启了这起案件的调查。"
+      },
+      {
+        "meaning": "（商店、场馆、道路）重新开放、恢复营业",
+        "pattern": "rouvrir ses portes / rouvrir au public",
+        "form": "rouvre",
+        "fr": "Après six mois de travaux, la bibliothèque municipale rouvre enfin lundi.",
+        "zh": "经过六个月的修缮，市立图书馆周一终于重新开放了。"
+      }
+    ]
+  },
+  "s'améliorer": {
+    "pos": "动词·代词式",
+    "connection": "词芯是 meilleur（更好），加上 s’ 表示主语自身朝好的方向变化：用于天气、健康、交通等客观情况时是「好转、改善」，用于人或某项技能时则是「进步、水平提升」。",
+    "senses": [
+      {
+        "meaning": "（天气、健康、局势等）好转、得到改善",
+        "pattern": "le temps / la santé / la situation s’améliore",
+        "form": "améliore",
+        "fr": "Bonne nouvelle, le temps s’améliore dès demain après-midi !",
+        "zh": "好消息，明天下午起天气就会好转！"
+      },
+      {
+        "meaning": "（人、能力、成绩）进步、水平提高",
+        "pattern": "s’améliorer en + 学科／语言",
+        "form": "amélioré",
+        "fr": "En parlant un peu chaque jour, je me suis beaucoup amélioré en français.",
+        "zh": "通过每天说一点儿，我的法语进步很大。"
+      }
+    ]
+  },
+  "s'appeler": {
+    "pos": "动词·代词式",
+    "connection": "基础义是「把自己称作……」，既用来报人名、地名，也用来问物品法语叫什么；复数主语配相互代词式时，则回到 appeler「打电话」的日常高频义，表示「互相通电话」。",
+    "senses": [
+      {
+        "meaning": "（人、宠物、地点）名叫、名为",
+        "pattern": "s’appeler + 名字",
+        "form": "appelle",
+        "fr": "Bonjour, je m’appelle Claire et j’habite à Nantes.",
+        "zh": "你好，我叫克莱尔，住在南特。"
+      },
+      {
+        "meaning": "（物品、概念）叫作、称为",
+        "pattern": "Comment ça s’appelle en français ?",
+        "form": "appelle",
+        "fr": "Excuse-moi, comment s’appelle ce fruit rouge en français ?",
+        "zh": "打扰一下，这种红水果用法语叫什么？"
+      },
+      {
+        "meaning": "（相互代词式）互相打电话、通电话",
+        "pattern": "on s’appelle + 时间",
+        "form": "appelle",
+        "fr": "On s’appelle demain soir pour fixer l’heure du rendez-vous ?",
+        "zh": "咱们明晚通个电话定一下见面时间好吗？"
+      }
+    ]
+  },
+  "s'asseoir": {
+    "pos": "动词·代词式",
+    "connection": "核心动作是「弯腿落座」：日常指找把椅子坐下，或入席坐在餐桌、会议桌前；口语比喻里 s’asseoir sur quelque chose 想象把某项规则或权利「一屁股坐到身下不管了」，生动表示「置之不理、甘愿放弃」。",
+    "senses": [
+      {
+        "meaning": "坐下、就座（强调动作）",
+        "pattern": "s’asseoir sur une chaise / à côté de quelqu’un",
+        "form": "assieds",
+        "fr": "Je m’assieds sur ce banc cinq minutes pour reposer mes jambes.",
+        "zh": "我在这张长椅上坐五分钟歇歇腿。"
+      },
+      {
+        "meaning": "入席、落座用餐或开会",
+        "pattern": "s’asseoir à table / au premier rang",
+        "form": "asseyons",
+        "fr": "Le dîner est servi, nous nous asseyons tous à table.",
+        "zh": "晚饭上桌了，我们大家纷纷入席。"
+      },
+      {
+        "meaning": "（口语比喻）置之不理、放弃、甘愿吃亏",
+        "pattern": "s’asseoir sur + 规则／权利／钱款",
+        "form": "asseoir",
+        "fr": "Il refuse de s’asseoir sur ses principes juste pour gagner du temps.",
+        "zh": "他不肯只为了省时间就抛弃自己的原则。"
+      }
+    ]
+  },
+  "s'habiller": {
+    "pos": "动词·代词式",
+    "connection": "围绕「给自己穿衣打扮」展开：早上起床套上衣服是最基本的「更衣」，配副词或颜色描述日常穿衣习惯是「穿搭」，赴宴或出席正式场合前精心挑选礼服则是「盛装打扮」。注意它后面不直接跟具体衣物名词。",
+    "senses": [
+      {
+        "meaning": "穿衣服、更衣",
+        "pattern": "s’habiller vite / le matin",
+        "form": "habillent",
+        "fr": "Les enfants se lèvent, prennent leur douche et s’habillent seuls.",
+        "zh": "孩子们起床、冲完澡，自己穿衣服。"
+      },
+      {
+        "meaning": "平时穿搭、按某风格或天气穿衣",
+        "pattern": "s’habiller en + 颜色 / s’habiller chaudement / bien s’habiller",
+        "form": "habille",
+        "fr": "Il fait froid aujourd’hui, habille-toi chaudement avant de sortir.",
+        "zh": "今天很冷，出门前穿暖和点。"
+      },
+      {
+        "meaning": "换正装、盛装打扮",
+        "pattern": "s’habiller pour une soirée / un mariage",
+        "form": "habillée",
+        "fr": "Elle s’est particulièrement habillée pour la cérémonie de ce soir.",
+        "zh": "为了今晚的典礼，她特意盛装打扮了一番。"
+      }
+    ]
+  },
+  "s'inscrire": {
+    "pos": "动词·代词式",
+    "connection": "字面是「把自己的名字写进名册」：生活里最常用作给课程、考试、俱乐部或网站「报名注册」；在 B1/B2 书面与新闻表达中，一件事被「写进」更大的政策、历史或环保蓝图里，就引申出高频义「纳入、契合」。",
+    "senses": [
+      {
+        "meaning": "报名、注册、登记（课程、考试、俱乐部、网站）",
+        "pattern": "s’inscrire à un cours / à l’université / sur un site",
+        "form": "inscrit",
+        "fr": "Je me suis inscrit à un cours de natation pour le trimestre prochain.",
+        "zh": "我报名了下一个学期的游泳课。"
+      },
+      {
+        "meaning": "纳入、契合、属于（某种趋势、计划或框架之中）",
+        "pattern": "s’inscrire dans un projet / une démarche / la durée",
+        "form": "inscrit",
+        "fr": "Cette nouvelle piste cyclable s’inscrit dans un plan plus large pour la ville.",
+        "zh": "这条新建的自行车道是城市整体规划的一部分。"
+      }
+    ]
+  },
+  "sanctionner": {
+    "pos": "动词",
+    "connection": "源自拉丁语「权威方郑重定夺」，因此天生带有相反的两面：面对违规失职时盖章裁决是「处罚、制裁」；面对完成学业或培训时盖章发证则是教育与法律文本里极常见的「正式确认、以文凭印证」。务必结合语境辨明褒贬！",
+    "senses": [
+      {
+        "meaning": "处罚、制裁（违规行为、犯规、国家或个人）",
+        "pattern": "sanctionner une faute / une infraction / un comportement",
+        "form": "sanctionné",
+        "fr": "L’arbitre a immédiatement sanctionné la faute par un carton jaune.",
+        "zh": "裁判立刻出示黄牌处罚了这次犯规。"
+      },
+      {
+        "meaning": "正式确认、认证、以文凭或结果印证（教育、法律高频）",
+        "pattern": "un diplôme / un examen qui sanctionne une formation",
+        "form": "sanctionne",
+        "fr": "Un diplôme officiel sanctionne la fin de ces deux années de formation.",
+        "zh": "这两年培训结束后，将颁发正式文凭予以认证。"
+      }
+    ]
+  },
+  "sauter": {
+    "pos": "动词",
+    "connection": "核心画面是「猛然离地弹起或跨过一段」：人腾空是「跳跃」，读书吃饭直接跨过一段是「跳过省去」，眼见机会一把扑上是「抓住」，明显得扑进眼里是「一目了然」，电闸扣子突然弹崩是「跳闸崩掉」，食材在热锅里颠勺蹦起则是「快炒」。",
+    "senses": [
+      {
+        "meaning": "跳、跳跃；越过（障碍）",
+        "pattern": "sauter de joie / sauter par-dessus + 障碍",
+        "form": "saute",
+        "fr": "Le chat saute facilement par-dessus la clôture du jardin.",
+        "zh": "这只猫轻轻松松就跳过了花园围栏。"
+      },
+      {
+        "meaning": "跳过、省去（一顿饭、一行字、一个步骤）",
+        "pattern": "sauter un repas / une page / une étape",
+        "form": "sauté",
+        "fr": "J’avais trop de travail ce midi, j’ai sauté le déjeuner.",
+        "zh": "今天中午工作太多，我连午饭都没吃。"
+      },
+      {
+        "meaning": "立刻抓住机会（sauter sur）；一目了然（sauter aux yeux）",
+        "pattern": "sauter sur l’occasion / ça saute aux yeux",
+        "form": "sauté",
+        "fr": "Quand on lui a proposé ce poste à Montréal, elle a sauté sur l’occasion.",
+        "zh": "别人向她提出蒙特利尔的这个职位时，她立刻抓住了机会。"
+      },
+      {
+        "meaning": "跳闸、崩掉、爆炸（电路、扣子等）",
+        "pattern": "les plombs ont sauté / un bouton a sauté",
+        "form": "sauté",
+        "fr": "Les plombs ont sauté quand j’ai allumé le four et la bouilloire ensemble.",
+        "zh": "我同时打开烤箱和烧水壶的时候，电闸跳了。"
+      },
+      {
+        "meaning": "（烹饪）大火翻炒、煎炒",
+        "pattern": "faire sauter des légumes / des pommes de terre",
+        "form": "sauter",
+        "fr": "Je fais sauter quelques légumes frais avec de l’ail à la poêle.",
+        "zh": "我用平底锅放点蒜大火快炒了些新鲜蔬菜。"
+      }
+    ]
+  },
+  "sauver": {
+    "pos": "动词",
+    "connection": "词根 salvus 是「安然无恙」：把遇险的人或生命带离险境是「营救」，把摇摇欲坠的局面、面子或计划救回来是「挽救」；换成反身式 se sauver（把自己从现场救走），就演变成了「逃跑」以及日常赶时间道别的「我先溜了」。",
+    "senses": [
+      {
+        "meaning": "救、营救（生命、遇险的人或动物）",
+        "pattern": "sauver quelqu’un / sauver la vie à quelqu’un",
+        "form": "sauvé",
+        "fr": "Les pompiers ont sauvé le chien coincé dans l’immeuble.",
+        "zh": "消防员救出了被困在大楼里的狗。"
+      },
+      {
+        "meaning": "挽救、保住（局面、计划、颜面）",
+        "pattern": "sauver la situation / un projet / les apparences",
+        "form": "sauvé",
+        "fr": "Ton idée de dernière minute a vraiment sauvé la soirée !",
+        "zh": "你最后关头的点子真是救了整个晚会！"
+      },
+      {
+        "meaning": "逃跑；赶紧离开、先溜了（代词式 se sauver，口语高频）",
+        "pattern": "se sauver / Je me sauve !",
+        "form": "sauve",
+        "fr": "Il est déjà six heures, je me sauve sinon je vais rater mon bus !",
+        "zh": "已经六点了，我得先闪了，不然要赶不上公交车了！"
+      }
+    ]
+  },
+  "savoir": {
+    "pos": "动词 / 名词",
+    "connection": "源自拉丁语「尝出真味、辨明是非」：对事实与消息了然于胸是「知道」，对某项本领熟稔于心是「会做」，放在复合过去时定格为瞬间得知是「打听到」，固定短语 à savoir 用来引出解释；动词原形名词化为 le savoir 则是「知识、学问」。",
+    "senses": [
+      {
+        "pos": "动词",
+        "meaning": "知道、了解（事实、消息、从句）",
+        "pattern": "savoir quelque chose / savoir que / si / où",
+        "form": "sais",
+        "fr": "Est-ce que tu sais à quelle heure ferme la pharmacie ?",
+        "zh": "你知道药店几点关门吗？"
+      },
+      {
+        "pos": "动词",
+        "meaning": "会、掌握（某项技能，后接不定式）",
+        "pattern": "savoir + 不定式（savoir nager / conduire / cuisiner）",
+        "form": "sait",
+        "fr": "Mon petit frère sait déjà faire du vélo sans petites roues.",
+        "zh": "我弟弟已经会骑不带辅助轮的自行车了。"
+      },
+      {
+        "pos": "动词",
+        "meaning": "得知、打听到（多用于复合过去时）",
+        "pattern": "j’ai su que + 陈述式 / comment l’as-tu su ?",
+        "form": "su",
+        "fr": "J’ai su hier seulement qu’il déménageait à Bordeaux.",
+        "zh": "我昨天才得知他要搬去波尔多。"
+      },
+      {
+        "pos": "动词",
+        "meaning": "即、也就是（à savoir）；说不定（on ne sait jamais）",
+        "pattern": "à savoir / on ne sait jamais",
+        "form": "sait",
+        "fr": "Prends un parapluie avec toi, on ne sait jamais !",
+        "zh": "带上把伞吧，说不定会下雨呢！"
+      },
+      {
+        "pos": "名词·阳性",
+        "meaning": "知识、学问（名词·阳性 le savoir）",
+        "pattern": "transmettre son savoir / le savoir-faire",
+        "form": "savoir",
+        "fr": "Ce professeur aime partager son savoir avec les jeunes générations.",
+        "zh": "这位老师喜欢把自己的学问传授给年轻一代。"
+      }
+    ]
+  },
+  "se baisser": {
+    "pos": "动词·代词式",
+    "connection": "词根是 bas（低），加上 se 指把自己的身体高度降下来：捡地上掉落的物品时俯下上身是「弯腰」，钻过低矮门框或躲避树枝时压低头肩则是「低头、蹲低」。",
+    "senses": [
+      {
+        "meaning": "弯腰、俯身（捡物、够低处）",
+        "pattern": "se baisser pour + 不定式",
+        "form": "baissé",
+        "fr": "Il s’est baissé pour ramasser les pièces tombées par terre.",
+        "zh": "他弯下腰捡起掉在地上的硬币。"
+      },
+      {
+        "meaning": "低头、压低身体（避开障碍或穿过矮处）",
+        "pattern": "se baisser pour passer / éviter",
+        "form": "baisser",
+        "fr": "Attention, la porte de la cave est basse, il faut se baisser !",
+        "zh": "小心，地下室的门很矮，得低着头过！"
+      }
+    ]
+  },
+  "se brosser": {
+    "pos": "动词·代词式",
+    "connection": "源自 brosse（刷子），反身代词 se 表示给自己梳理刷洗：早晚最常见的是「刷牙」与「梳头」（身体部位用定冠词，不用物主限定词）；口语还派生出幽默的「tu peux te brosser !（想得美／别指望了）」。",
+    "senses": [
+      {
+        "meaning": "刷牙（身体部位配定冠词 les）",
+        "pattern": "se brosser les dents",
+        "form": "brosse",
+        "fr": "Je me brosse toujours les dents après chaque repas.",
+        "zh": "我每次吃完饭都会刷牙。"
+      },
+      {
+        "meaning": "梳头、梳理头发",
+        "pattern": "se brosser les cheveux",
+        "form": "brosse",
+        "fr": "Elle se brosse les cheveux devant le miroir avant de sortir.",
+        "zh": "她出门前在镜子前梳头发。"
+      },
+      {
+        "meaning": "（口语）别指望了、想得美",
+        "pattern": "tu peux te brosser !",
+        "form": "brosser",
+        "fr": "Si tu crois que je vais faire la vaisselle tout seul, tu peux te brosser !",
+        "zh": "要是你以为我会一个人把碗全洗了，那你可想得美！"
+      }
+    ]
+  },
+  "se coucher": {
+    "pos": "动词·代词式",
+    "connection": "源自拉丁语「放平摆妥」：晚上把自己放平在床上是「上床睡觉」，白天放平在草地或沙发上是「躺下」，傍晚太阳缓缓平沉到地平线以下就是诗意的「日落西沉」。",
+    "senses": [
+      {
+        "meaning": "上床睡觉、就寝",
+        "pattern": "se coucher tôt / tard / à + 时间",
+        "form": "couche",
+        "fr": "Je suis épuisé ce soir, je me couche tôt.",
+        "zh": "我今晚累坏了，早点上床睡了。"
+      },
+      {
+        "meaning": "躺下、平躺（在沙发、草坪等处）",
+        "pattern": "se coucher sur le canapé / dans l’herbe",
+        "form": "couché",
+        "fr": "Le chien s’est couché au soleil près de la fenêtre.",
+        "zh": "小狗在窗边晒太阳的地方躺了下来。"
+      },
+      {
+        "meaning": "（太阳、月亮）落山、西沉",
+        "pattern": "le soleil se couche",
+        "form": "couche",
+        "fr": "En été, le soleil se couche vers vingt-deux heures à Paris.",
+        "zh": "夏天巴黎的太阳要到晚上十点左右才落山。"
+      }
+    ]
+  },
+  "se demander": {
+    "pos": "动词·代词式",
+    "connection": "把 demander（询问）指向自己：没人可问或在心里暗自琢磨时，就是温和的「想知道、纳闷（= 英语 wonder）」；加上 bien 等副词，则常在口语里带出惊讶、怀疑或哭笑不得的感叹。",
+    "senses": [
+      {
+        "meaning": "心里想知道、纳闷、琢磨（后接 si 或疑问词）",
+        "pattern": "se demander si / où / pourquoi / ce que",
+        "form": "demande",
+        "fr": "Je me demande s’il va neiger pendant notre séjour à la montagne.",
+        "zh": "我不知道我们在山上待着的时候会不会下雪。"
+      },
+      {
+        "meaning": "（口语表惊讶或怀疑）真不知道、搞不懂",
+        "pattern": "se demander bien pourquoi / comment",
+        "form": "demande",
+        "fr": "Je me demande bien comment il réussit à tout faire si vite !",
+        "zh": "我真搞不懂他怎么能把所有事做得这么快！"
+      }
+    ]
+  }
+}

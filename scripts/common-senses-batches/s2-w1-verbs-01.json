@@ -1,0 +1,1075 @@
+{
+  "acheter": {
+    "pos": "动词",
+    "connection": "核心画面是「付钱把东西取到手」：日常购物消费是「购买」，换成反身式 s’acheter 是「给自己买下某物」，当花钱换取的对象变成沉默、选票或证人时，就引申为贬义的「收买、贿赂」。",
+    "senses": [
+      {
+        "meaning": "购买、买下（向某人买用 à）",
+        "pattern": "acheter quelque chose (à quelqu’un)",
+        "form": "acheté",
+        "fr": "Nous avons acheté des pommes fraîches au marché.",
+        "zh": "我们在集市上买了新鲜苹果。"
+      },
+      {
+        "meaning": "给自己买（反身动词）",
+        "pattern": "s’acheter quelque chose",
+        "form": "achète",
+        "fr": "Je m’achète un manteau chaud pour l’hiver.",
+        "zh": "我给自己买一件过冬的厚大衣。"
+      },
+      {
+        "meaning": "收买、贿赂（人或沉默）",
+        "pattern": "acheter quelqu’un / acheter le silence de quelqu’un",
+        "form": "acheter",
+        "fr": "Il a essayé d’acheter le silence du témoin.",
+        "zh": "他试图花钱收买证人保持沉默。"
+      }
+    ]
+  },
+  "admirer": {
+    "pos": "动词",
+    "connection": "核心画面是「带着惊叹久久注视」：目光停留在风景、建筑或艺术品上是「欣赏、观赏」，投向人的品格、才华或勇气则是「钦佩、佩服」；口语中还偶尔反讽地用来感叹对方的厚脸皮或荒唐举动。",
+    "senses": [
+      {
+        "meaning": "欣赏、观赏（景色、画作、建筑）",
+        "pattern": "admirer un paysage / un tableau / la vue",
+        "form": "admirons",
+        "fr": "Depuis le balcon, nous admirons le coucher de soleil.",
+        "zh": "我们站在阳台上欣赏日落。"
+      },
+      {
+        "meaning": "钦佩、佩服、仰慕（某人或某种品质）",
+        "pattern": "admirer quelqu’un (pour quelque chose) / admirer son courage",
+        "form": "admire",
+        "fr": "J’admire vraiment sa patience avec les enfants.",
+        "zh": "我真的很佩服她对孩子的耐心。"
+      },
+      {
+        "meaning": "赞叹于、惊奇地看着（有时含反讽）",
+        "pattern": "admirer que + 虚拟式 / admirer le calme de quelqu’un",
+        "form": "admirer",
+        "fr": "On ne peut qu’admirer la finesse de ce travail.",
+        "zh": "人们不禁赞叹这项工艺的精细。"
+      }
+    ]
+  },
+  "adorer": {
+    "pos": "动词",
+    "connection": "从拉丁语「对着神像祈祷敬拜」一路降温进入法国人的日常口语：宗教与历史语境里保留「崇拜、敬拜」原义，放到日常生活里则成了情感浓烈的「超爱、非常喜欢」（对食物、活动、作品或亲友都极常用）。",
+    "senses": [
+      {
+        "meaning": "非常喜欢、酷爱（事物或做某事）",
+        "pattern": "adorer quelque chose / adorer + 不定式",
+        "form": "adore",
+        "fr": "J’adore lire au café quand il pleut dehors.",
+        "zh": "我超喜欢外面下雨时待在咖啡馆里看书。"
+      },
+      {
+        "meaning": "深爱、非常疼爱（人）",
+        "pattern": "adorer quelqu’un",
+        "form": "adorent",
+        "fr": "Ses grands-parents l’adorent et la gâtent toujours.",
+        "zh": "她的外公外婆非常疼爱她，总宠着她。"
+      },
+      {
+        "meaning": "崇拜、敬拜（神灵、偶像）",
+        "pattern": "adorer un dieu / une idole",
+        "form": "adorait",
+        "fr": "Dans l’Antiquité, on adorait plusieurs dieux.",
+        "zh": "在古代，人们敬拜多位神明。"
+      }
+    ]
+  },
+  "afficher": {
+    "pos": "动词",
+    "connection": "核心画面是「钉牢在明处让众人一眼看见」：把纸质公告或海报贴到墙上是「张贴」，屏幕或网站把数字和文字呈现出来是「显示」，人把笑容、信心或态度毫不掩饰地摆在脸上则是「表露、显露」；反身式 s’afficher 多带「高调公开露面、炫耀」的意味。",
+    "senses": [
+      {
+        "meaning": "张贴、贴出（海报、通知、价目表）",
+        "pattern": "afficher une affiche / les prix / les horaires",
+        "form": "affiché",
+        "fr": "La mairie a affiché les nouveaux horaires sur la porte.",
+        "zh": "市政厅在门上贴出了新的开放时间表。"
+      },
+      {
+        "meaning": "（屏幕、网页、仪器）显示",
+        "pattern": "l’écran affiche + 信息",
+        "form": "affiche",
+        "fr": "Le panneau affiche dix minutes de retard pour le train.",
+        "zh": "电子屏显示这趟火车晚点十分钟。"
+      },
+      {
+        "meaning": "显露、表露、展现出（笑容、立场、信心）",
+        "pattern": "afficher un sourire / son soutien / sa confiance",
+        "form": "affiche",
+        "fr": "Malgré la fatigue, elle affiche un grand sourire.",
+        "zh": "尽管很累，她脸上还是挂着灿烂的笑容。"
+      },
+      {
+        "meaning": "公开露面、高调秀出（反身动词）",
+        "pattern": "s’afficher avec quelqu’un / s’afficher comme",
+        "form": "affichent",
+        "fr": "Ils s’affichent ensemble sur tous les réseaux sociaux.",
+        "zh": "他们在各大社交媒体上高调秀恩爱。"
+      }
+    ]
+  },
+  "agacer": {
+    "pos": "动词",
+    "connection": "源自早期「吃酸果子让人牙倒发涩」那种挥之不去的刺挠感：落到日常情绪上，就是小声响、小习惯或反复打断把人弄得心烦不耐烦（agacer quelqu’un）；主语自己烦起来用反身式 s’agacer，轻度逗弄某人也可说 agacer。",
+    "senses": [
+      {
+        "meaning": "惹恼、使烦躁、让人不耐烦",
+        "pattern": "agacer quelqu’un / ça m’agace de + 不定式",
+        "form": "agace",
+        "fr": "Ce bruit de goutte qui tombe m’agace vraiment.",
+        "zh": "这滴滴答答的水滴声真让我心烦。"
+      },
+      {
+        "meaning": "感到烦躁、发起不耐烦（反身动词）",
+        "pattern": "s’agacer de quelque chose",
+        "form": "agace",
+        "fr": "Il s’agace vite quand les gens arrivent en retard.",
+        "zh": "别人迟到的时候他很快就会不耐烦。"
+      },
+      {
+        "meaning": "逗弄、打趣惹人（轻微戏弄）",
+        "pattern": "agacer quelqu’un (en plaisantant)",
+        "form": "agacer",
+        "fr": "Arrête d’agacer ton petit frère pendant qu’il lit !",
+        "zh": "你弟弟看书的时候别老去逗他！"
+      }
+    ]
+  },
+  "aimer": {
+    "pos": "动词",
+    "connection": "核心围绕情感上的「喜爱与爱」展开，但对象和副词会微妙改变温度：对事物和活动表「喜欢」，对人单用 aimer 是「深爱（爱情／亲情）」，对人加上 bien 反而降温成「挺喜欢这个朋友」；放进条件式 j’aimerais 则成了法语最温柔礼貌的「我想要、我希望」。",
+    "senses": [
+      {
+        "meaning": "喜欢（事物或做某事）",
+        "pattern": "aimer quelque chose / aimer + 不定式",
+        "form": "aime",
+        "fr": "J’aime beaucoup me promener le soir au bord du canal.",
+        "zh": "我很喜欢傍晚在运河边散步。"
+      },
+      {
+        "meaning": "爱、深爱（对人单用多表爱情或挚爱）",
+        "pattern": "aimer quelqu’un",
+        "form": "aime",
+        "fr": "Il aime sa famille plus que tout au monde.",
+        "zh": "他爱自己的家人胜过世上的一切。"
+      },
+      {
+        "meaning": "挺喜欢、有好感（对人表友谊不表爱情）",
+        "pattern": "aimer bien quelqu’un / quelque chose",
+        "form": "aime",
+        "fr": "J’aime bien notre nouveau voisin, il est très serviable.",
+        "zh": "我挺喜欢我们的新邻居，他很热心肠。"
+      },
+      {
+        "meaning": "想要、希望、乐意（条件式委婉请求）",
+        "pattern": "j’aimerais + 不定式 / 名词",
+        "form": "aimerais",
+        "fr": "J’aimerais réserver une table pour deux personnes ce soir.",
+        "zh": "我想预订今晚的一张两人桌。"
+      }
+    ]
+  },
+  "aller": {
+    "pos": "动词",
+    "connection": "「往前迈步走动」的画面撑起法语最全能的动词：人往某处移动是「去」，时间往未来迈一步是「即将（最近将来时）」，身体与生活运转顺畅是「状况还好（Ça va !）」，衣物穿在身上顺眼协调是「合身、相配」，离开某地用 s’en aller；名词化后 un aller 专指「去程、单程票」。",
+    "senses": [
+      {
+        "pos": "动词",
+        "meaning": "去、前往（某地或某人处）",
+        "pattern": "aller à / en / dans + 地点；aller chez + 人",
+        "form": "vais",
+        "fr": "Demain matin, je vais chez le dentiste puis au bureau.",
+        "zh": "明天早上我先去看牙医，再去办公室。"
+      },
+      {
+        "pos": "动词",
+        "meaning": "即将、打算、快要（构成最近将来时）",
+        "pattern": "aller + 不定式",
+        "form": "va",
+        "fr": "Prends un parapluie, il va bientôt pleuvoir.",
+        "zh": "带把伞吧，很快就要下雨了。"
+      },
+      {
+        "pos": "动词",
+        "meaning": "（身体、心情、事情）状况如何、进展顺利",
+        "pattern": "Comment allez-vous ? / Ça va bien !",
+        "form": "va",
+        "fr": "Mon grand-père va beaucoup mieux depuis la semaine dernière.",
+        "zh": "我爷爷从上周起身体好多了。"
+      },
+      {
+        "pos": "动词",
+        "meaning": "（衣物、颜色、发型）适合、合身；与……相配",
+        "pattern": "aller bien à quelqu’un / aller avec quelque chose",
+        "form": "va",
+        "fr": "Cette veste bleue te va vraiment très bien !",
+        "zh": "这件蓝色外套你穿着真的非常合适！"
+      },
+      {
+        "pos": "动词",
+        "meaning": "离开、走开；来吧、加油（固定用法）",
+        "pattern": "s’en aller / Allez !",
+        "form": "allons",
+        "fr": "Il est déjà tard, nous nous en allons maintenant.",
+        "zh": "天已经晚了，我们现在就走了。"
+      },
+      {
+        "pos": "名词·阳性",
+        "meaning": "去程、单程票",
+        "pattern": "un aller simple / un aller-retour",
+        "form": "aller",
+        "fr": "Je voudrais un aller simple pour Bordeaux, s’il vous plaît.",
+        "zh": "劳驾，我要一张去波尔多的单程票。"
+      }
+    ]
+  },
+  "amener": {
+    "pos": "动词",
+    "connection": "核心画面是「领着能走动的对象到达目的地」：带人或宠物到某处是「带来、顺路送来」，把「领到某地」抽象化就成了「引起某种后果」以及高频句型「促使某人做某事（amener qn à faire）」；口语里反身式 s’amener 则是随意的「跑来、露面」。",
+    "senses": [
+      {
+        "meaning": "带来、带去、送（人或动物）到某地",
+        "pattern": "amener quelqu’un à / chez + 地点",
+        "form": "amène",
+        "fr": "Chaque matin, j’amène mes enfants à l’école avant le travail.",
+        "zh": "每天早上上班前我都送孩子去学校。"
+      },
+      {
+        "meaning": "促使、引导（某人做某事）",
+        "pattern": "amener quelqu’un à + 不定式",
+        "form": "amené",
+        "fr": "Ce voyage l’a amené à changer de métier.",
+        "zh": "这次旅行促使他换了份工作。"
+      },
+      {
+        "meaning": "引起、带来（后果、变化、问题）",
+        "pattern": "amener un changement / des problèmes",
+        "form": "amène",
+        "fr": "Le vent du nord amène souvent de la pluie dans cette région.",
+        "zh": "北风经常给这个地区带来降雨。"
+      },
+      {
+        "meaning": "（口语）到来、跑来、露面（反身动词）",
+        "pattern": "s’amener (à l’improviste / en retard)",
+        "form": "amené",
+        "fr": "Il s’est amené avec une heure de retard sans prévenir.",
+        "zh": "他连招呼都没打就晚了一个小时才跑来。"
+      }
+    ]
+  },
+  "aplatir": {
+    "pos": "动词",
+    "connection": "核心画面来自形容词 plat（平的）——「把鼓起、卷曲或立体的东西压成平片」：物理上擀面团、踩扁空纸箱是「压平、弄扁」；反身式 s’aplatir 除表物体变扁或人贴地伏低外，口语还形象地形容某人在权势面前「服软、卑躬屈膝」。",
+    "senses": [
+      {
+        "meaning": "压平、擀平、弄扁",
+        "pattern": "aplatir la pâte / un carton / une feuille",
+        "form": "aplatit",
+        "fr": "Elle aplatit la pâte avec un rouleau avant de la mettre au four.",
+        "zh": "进烤箱前她用擀面杖把面团擀平。"
+      },
+      {
+        "meaning": "变扁、贴伏在地；（口语）卑躬屈膝、服软（反身动词）",
+        "pattern": "s’aplatir sur le sol / s’aplatir devant quelqu’un",
+        "form": "aplatissent",
+        "fr": "Les cartons vides s’aplatissent facilement pour le recyclage.",
+        "zh": "空纸箱很容易压扁方便回收。"
+      }
+    ]
+  },
+  "apparaître": {
+    "pos": "动词",
+    "connection": "核心画面是「从隐蔽或无形中显露到眼前」：人、太阳或弹窗进入视线是「出现、显现」，新现象或故障冒出来是「产生、涌现」，作系动词引出客观结论或观感则是「显得、看来似乎」。",
+    "senses": [
+      {
+        "meaning": "出现、露面、显示出来",
+        "pattern": "apparaître dans / sur / derrière + 地点",
+        "form": "apparu",
+        "fr": "Un arc-en-ciel est apparu juste après l’orage.",
+        "zh": "暴风雨刚过，一道彩虹就出现了。"
+      },
+      {
+        "meaning": "（问题、现象、症状）产生、冒出、浮现",
+        "pattern": "un problème / un symptôme apparaît",
+        "form": "apparaissent",
+        "fr": "De nouvelles difficultés apparaissent dès qu’on regarde les détails.",
+        "zh": "只要细看细节，新的困难就会浮现出来。"
+      },
+      {
+        "meaning": "显得、呈现出、事实表明（较书面）",
+        "pattern": "apparaître comme + 名词/形容词；il apparaît que",
+        "form": "apparaît",
+        "fr": "Cette solution apparaît comme la plus simple pour tout le monde.",
+        "zh": "这个方案看起来对所有人来说都是最简单的。"
+      }
+    ]
+  },
+  "appareiller": {
+    "pos": "动词",
+    "connection": "核心画面是「把成套装备配齐并准备就绪」：在航海上，船只整备完帆索并解缆离港称为「启航」；在现代医疗里，为患者量身配备并安装助听器或假肢称为「装配辅具」；在传统工艺与日常中也可指「配对、配齐」。",
+    "senses": [
+      {
+        "meaning": "（船只、舰队）启航、起锚离港",
+        "pattern": "un navire / un bateau appareille (pour + 目的地)",
+        "form": "appareille",
+        "fr": "Le ferry appareille à sept heures précises du port de Marseille.",
+        "zh": "渡轮七点整从马赛港启航。"
+      },
+      {
+        "meaning": "给（病人）装配辅助医疗器械（如助听器、假肢）",
+        "pattern": "appareiller un patient / une personne malentendante",
+        "form": "appareillé",
+        "fr": "Mon grand-père a été appareillé l’an dernier et il entend beaucoup mieux.",
+        "zh": "我爷爷去年配了助听器，现在听得清楚多了。"
+      },
+      {
+        "meaning": "配对、配齐（使两件物品成套相配）",
+        "pattern": "appareiller deux objets / des couleurs",
+        "form": "appareiller",
+        "fr": "Le vendeur essaie d’appareiller ces deux tasses anciennes.",
+        "zh": "店员正试着把这两只老茶杯配成一对。"
+      }
+    ]
+  },
+  "appeler": {
+    "pos": "动词",
+    "connection": "核心画面是「用声音或名称把某人拉向你的注意力」：出声招呼或叫车是「叫、呼唤」，拨通手机找人是「打电话给」，给某人起名或称作某称谓是「称呼」，把动作收回到自己身上就是「名叫（s’appeler）」，引申到社会语境则是「呼吁、需要」。",
+    "senses": [
+      {
+        "meaning": "给……打电话（直接及物，不加 à）",
+        "pattern": "appeler quelqu’un (au téléphone)",
+        "form": "appelle",
+        "fr": "Je t’appelle dès que j’arrive à la gare.",
+        "zh": "我一到火车站就给你打电话。"
+      },
+      {
+        "meaning": "叫、呼唤、叫来（某人、出租车、医生）",
+        "pattern": "appeler quelqu’un / un taxi / les secours",
+        "form": "appelé",
+        "fr": "Il pleuvait fort, alors nous avons appelé un taxi.",
+        "zh": "雨下得很大，所以我们叫了一辆出租车。"
+      },
+      {
+        "meaning": "把……称作、给……起名",
+        "pattern": "appeler quelqu’un / quelque chose + 名称",
+        "form": "appelons",
+        "fr": "Nous appelons notre chien Caramel à cause de sa couleur.",
+        "zh": "因为毛色像焦糖，我们给小狗起名叫卡拉梅尔。"
+      },
+      {
+        "meaning": "名叫、叫做（反身动词）",
+        "pattern": "s’appeler + 名字 / Comment s’appelle… ?",
+        "form": "appelle",
+        "fr": "Comment s’appelle cette petite rue près du pont ?",
+        "zh": "桥边那条小街叫什么名字？"
+      },
+      {
+        "meaning": "呼吁、要求、引起（较书面）",
+        "pattern": "appeler à + 名词 / appeler l’attention sur",
+        "form": "appelle",
+        "fr": "La mairie appelle les habitants à économiser l’eau cet été.",
+        "zh": "市政府呼吁居民今夏节约用水。"
+      }
+    ]
+  },
+  "apporter": {
+    "pos": "动词",
+    "connection": "核心画面是「手里捧着可搬动的东西送到目的地」：提着食物、礼物去别人家是「带来、带去」，把实物换成抽象资源便是「提供（帮助、证据、解释）」，再进一步引申为「带来（变化、安慰、好处）」。",
+    "senses": [
+      {
+        "meaning": "带来、带去（可携带的物品）",
+        "pattern": "apporter quelque chose (à quelqu’un)",
+        "form": "apporté",
+        "fr": "J’ai apporté un gâteau aux pommes pour le dessert.",
+        "zh": "我带了一个苹果派当甜点。"
+      },
+      {
+        "meaning": "提供、给予（帮助、支持、证明、解释）",
+        "pattern": "apporter de l’aide / son soutien / une réponse / une preuve",
+        "form": "apporté",
+        "fr": "Ses collègues lui ont apporté un grand soutien pendant cette période.",
+        "zh": "这段时间她的同事们给了她很大支持。"
+      },
+      {
+        "meaning": "带来、引起（改变、好处、新鲜感）",
+        "pattern": "apporter un changement / de la joie / du calme",
+        "form": "apporte",
+        "fr": "Ce petit jardin apporte beaucoup de fraîcheur à la maison.",
+        "zh": "这个小花园给房子带来了不少清凉。"
+      }
+    ]
+  },
+  "apprendre": {
+    "pos": "动词",
+    "connection": "核心画面来自拉丁语「用头脑把知识抓进手里」：自己主动把本领抓进脑子里是「学习、学会」，突然从外界把一条消息抓进脑子里是「得知、听说」，如果加一个接收对象（à quelqu’un）把知识递进别人脑子里，就反转成「教、传授给某人」！",
+    "senses": [
+      {
+        "meaning": "学习、学会（知识或技能）",
+        "pattern": "apprendre quelque chose / apprendre à + 不定式",
+        "form": "apprends",
+        "fr": "J’apprends le français depuis deux ans avec beaucoup de plaisir.",
+        "zh": "我学法语两年了，学得很开心。"
+      },
+      {
+        "meaning": "得知、获悉、听说（消息）",
+        "pattern": "apprendre une nouvelle / apprendre que + 陈述式",
+        "form": "appris",
+        "fr": "J’ai appris hier qu’elle allait déménager à Nantes.",
+        "zh": "我昨天听说她要搬去南特了。"
+      },
+      {
+        "meaning": "教、教会（某人某事——注意接 à quelqu’un）",
+        "pattern": "apprendre quelque chose à quelqu’un / apprendre à quelqu’un à + 不定式",
+        "form": "appris",
+        "fr": "Mon père m’a appris à faire du vélo quand j’avais six ans.",
+        "zh": "我六岁那年爸爸教会了我骑自行车。"
+      }
+    ]
+  },
+  "arriver": {
+    "pos": "动词",
+    "connection": "核心画面是一艘船终于「靠岸（ad + rīpa）」：人或车抵近终点是「到达」，季节或时刻走近眼前是「来临」，事情落到眼前或某人头上便是「发生」，几经努力终于靠上目标之岸则是高频口语「成功做到（arriver à faire）」。",
+    "senses": [
+      {
+        "meaning": "到达、抵达（某地）；马上就来（J’arrive !）",
+        "pattern": "arriver à / dans / chez + 地点；arriver à l’heure",
+        "form": "arrivés",
+        "fr": "Nous sommes arrivés à Lyon juste avant le coucher du soleil.",
+        "zh": "我们在日落前正好抵达里昂。"
+      },
+      {
+        "meaning": "发生、降临（常用于无人称 il arrive）",
+        "pattern": "Qu’est-ce qui arrive ? / Il arrive que + 虚拟式 / arriver à quelqu’un",
+        "form": "arrive",
+        "fr": "Il m’arrive parfois d’oublier mes clés sur la table.",
+        "zh": "我有时候会把钥匙忘在桌上。"
+      },
+      {
+        "meaning": "做到、成功、设法办到（否定表做不到）",
+        "pattern": "arriver à + 不定式",
+        "form": "arrive",
+        "fr": "Avec tout ce bruit dans la rue, je n’arrive pas à dormir.",
+        "zh": "街上这么吵，我根本睡不着。"
+      },
+      {
+        "meaning": "（时刻、季节、轮次）到来、来临",
+        "pattern": "l’hiver / le printemps / son tour arrive",
+        "form": "arrivent",
+        "fr": "Les vacances d’été arrivent plus vite qu’on ne le pense.",
+        "zh": "暑假来得比大家想的要快。"
+      }
+    ]
+  },
+  "asseoir": {
+    "pos": "动词",
+    "connection": "核心画面是「安稳落座、打牢底盘」：直接接宾语是「把别人安顿坐下」，反身式 s’asseoir 是最常用的「自己坐下」，把「坐稳」引申到抽象世界就是「确立、巩固权威或声誉」。",
+    "senses": [
+      {
+        "meaning": "坐下、就座（反身动词，最常用）",
+        "pattern": "s’asseoir sur une chaise / à table / près de",
+        "form": "assieds",
+        "fr": "Je m’assieds près de la fenêtre pour profiter du soleil.",
+        "zh": "我坐到窗边晒晒太阳。"
+      },
+      {
+        "meaning": "让（某人）坐下、安顿坐好（及物）",
+        "pattern": "asseoir un enfant / un invité",
+        "form": "assied",
+        "fr": "Elle assied son bébé dans sa chaise haute avant le repas.",
+        "zh": "吃饭前她把宝宝安顿在儿童餐椅上坐好。"
+      },
+      {
+        "meaning": "确立、巩固、奠定（权威、声誉、基础）",
+        "pattern": "asseoir son autorité / sa réputation",
+        "form": "asseoir",
+        "fr": "Ce nouveau roman lui a permis d’asseoir sa réputation.",
+        "zh": "这部新小说帮她确立了文坛声誉。"
+      }
+    ]
+  },
+  "attendre": {
+    "pos": "动词",
+    "connection": "核心画面是「伸长脖子把注意力投向即将到来的人或事」：站在原地等候人或车是「等待（直接及物不加 pour）」，怀着期盼守候消息或新生命是「期待、待产」，换成反身式 s’attendre à 则是在心里提前做好准备——「预料到、指望」。",
+    "senses": [
+      {
+        "meaning": "等待、等候（人、车、机会；直接及物不加 pour）",
+        "pattern": "attendre quelqu’un / quelque chose",
+        "form": "attends",
+        "fr": "J’attends le bus depuis dix minutes sous la pluie.",
+        "zh": "我在雨里等公交车已经等了十分钟。"
+      },
+      {
+        "meaning": "期待、盼望；怀有（身孕）",
+        "pattern": "attendre une réponse / attendre un bébé",
+        "form": "attend",
+        "fr": "Ma sœur attend un bébé pour le mois de mai.",
+        "zh": "我姐姐怀了宝宝，预产期在五月。"
+      },
+      {
+        "meaning": "预料到、意料、做好心理准备（反身动词）",
+        "pattern": "s’attendre à quelque chose / à ce que + 虚拟式",
+        "form": "attendais",
+        "fr": "Je ne m’attendais pas du tout à te voir ici aujourd’hui !",
+        "zh": "我今天完全没想到会在这里遇见你！"
+      },
+      {
+        "meaning": "（任务、惊喜、命运）在前面等着某人",
+        "pattern": "quelque chose attend quelqu’un",
+        "form": "attend",
+        "fr": "Une belle surprise t’attend à la maison ce soir.",
+        "zh": "今晚家里有一个大惊喜等着你。"
+      }
+    ]
+  },
+  "attraper": {
+    "pos": "动词",
+    "connection": "核心画面是「像捕兽夹一样啪地一下抓住移动的目标」：伸手接住球或抓住小偷是「接住、捉住」，快跑两步跳上将开的列车是「赶上」，被寒风或病毒「捉个正着」是「染上感冒／流感」，口语中还常指晒伤或被抓包挨骂。",
+    "senses": [
+      {
+        "meaning": "接住、抓住、捉住",
+        "pattern": "attraper un ballon / un objet / un voleur",
+        "form": "attrapé",
+        "fr": "Le gardien a attrapé le ballon juste devant la ligne.",
+        "zh": "守门员在门线前一把接住了球。"
+      },
+      {
+        "meaning": "染上、得（感冒、流感等疾病）；晒伤",
+        "pattern": "attraper un rhume / la grippe / froid / un coup de soleil",
+        "form": "attrapé",
+        "fr": "Couvre-toi bien, j’ai attrapé un gros rhume hier.",
+        "zh": "穿暖和点，我昨天得了重感冒。"
+      },
+      {
+        "meaning": "赶上（火车、公交车等）",
+        "pattern": "attraper le train / le bus / le métro",
+        "form": "attraper",
+        "fr": "Si on court un peu, on peut encore attraper le dernier métro.",
+        "zh": "咱们跑两步的话，还能赶上末班地铁。"
+      },
+      {
+        "meaning": "（口语）拿一下；挨批评、被抓包",
+        "pattern": "attraper quelque chose / se faire attraper",
+        "form": "attraper",
+        "fr": "Tu peux m’attraper la bouteille d’eau sur la table ?",
+        "zh": "你能帮我拿一下桌上的那瓶水吗？"
+      }
+    ]
+  },
+  "avoir": {
+    "pos": "动词",
+    "connection": "法语最核心的动词，从「手里拥有」延展成三大支柱：拥有物品与人际关系，表达年龄以及饥渴冷暖等身心感受，并作绝大多数动词的复合时态助动词；另有存在句 il y a 与口语「被骗 se faire avoir」；名词化 un avoir 则指资产或退货代金券。",
+    "senses": [
+      {
+        "pos": "动词",
+        "meaning": "有、拥有（物品、亲友、特点）",
+        "pattern": "avoir quelque chose / quelqu’un",
+        "form": "avons",
+        "fr": "Nous avons un petit appartement lumineux près du parc.",
+        "zh": "我们在公园附近有一套明亮的小公寓。"
+      },
+      {
+        "pos": "动词",
+        "meaning": "感到（冷暖饥渴害怕）；……岁（年龄）",
+        "pattern": "avoir faim / froid / peur / raison / vingt ans",
+        "form": "ai",
+        "fr": "J’ai vingt-trois ans et j’ai toujours faim après le sport.",
+        "zh": "我二十三岁，每次运动完总是很饿。"
+      },
+      {
+        "pos": "动词",
+        "meaning": "（助动词）构成复合过去时等复合时态",
+        "pattern": "avoir + 过去分词",
+        "form": "as",
+        "fr": "Tu as déjà lu ce roman français ?",
+        "zh": "你已经读过这本法语小说了吗？"
+      },
+      {
+        "pos": "动词",
+        "meaning": "存在、有（il y a）；必须、有事要做（avoir à）",
+        "pattern": "il y a + 名词 / avoir à + 不定式",
+        "form": "a",
+        "fr": "Il y a une très bonne boulangerie au coin de la rue.",
+        "zh": "街角有一家很棒的面包店。"
+      },
+      {
+        "pos": "动词",
+        "meaning": "（口语）骗到、捉弄；上当被坑（se faire avoir）",
+        "pattern": "se faire avoir / avoir quelqu’un",
+        "form": "avoir",
+        "fr": "Fais attention au prix, ne te laisse pas avoir !",
+        "zh": "注意看价格，别上当被坑了！"
+      },
+      {
+        "pos": "名词·阳性",
+        "meaning": "资产、存款；商店退货代金券／抵用凭证",
+        "pattern": "un avoir en magasin / les avoirs bancaires",
+        "form": "avoir",
+        "fr": "La boutique ne rembourse pas, mais elle m’a fait un avoir.",
+        "zh": "这家店不退现金，但给我开了一张店内抵用券。"
+      }
+    ]
+  },
+  "baigner": {
+    "pos": "动词",
+    "connection": "核心画面是「整片水把对象温柔包裹起来」：人自己跳进海里或泳池玩水是反身用法 se baigner，帮婴儿或宠物洗澡是及物用法 baigner，食物浸在汤汁里或屋子洒满阳光是「浸泡、沐浴（baigner dans）」，河海紧贴着城市海岸流过则是地理上的「濒临、环绕」。",
+    "senses": [
+      {
+        "meaning": "游泳、戏水、海浴、泡澡（反身动词，最常用）",
+        "pattern": "se baigner dans la mer / à la piscine",
+        "form": "baigner",
+        "fr": "En août, l’eau est assez chaude pour se baigner tous les jours.",
+        "zh": "八月的海水足够暖和，每天都能下海游泳。"
+      },
+      {
+        "meaning": "给……洗澡（常指婴儿或小动物）",
+        "pattern": "baigner un bébé / un chien",
+        "form": "baigne",
+        "fr": "Le soir, il baigne son bébé avant de lui lire une histoire.",
+        "zh": "晚上他在给宝宝讲故事前先帮他洗个澡。"
+      },
+      {
+        "meaning": "浸泡在液体里；沐浴在（阳光、氛围中）",
+        "pattern": "baigner dans l’eau / la sauce / la lumière",
+        "form": "baigne",
+        "fr": "Le matin, toute la cuisine baigne dans la lumière du soleil.",
+        "zh": "清晨时分，整间厨房都沐浴在阳光里。"
+      },
+      {
+        "meaning": "（河、海）流经、环绕、濒临（城市或海岸）",
+        "pattern": "la mer / le fleuve baigne + 地名",
+        "form": "baigne",
+        "fr": "La mer Méditerranée baigne toute la côte sud de la France.",
+        "zh": "地中海环绕着法国整个南部海岸。"
+      }
+    ]
+  },
+  "baisser": {
+    "pos": "动词",
+    "connection": "源自形容词 bas（低的），所有义项都沿着「往下低」展开：人动手往低处压是「放低、调低（头、眼帘、音量、价格）」，事物自己往下掉是不及物「下降、减弱」，人把自己的腰弯下去就是反身式 se baisser「弯腰、俯身」。",
+    "senses": [
+      {
+        "meaning": "放低、垂下、拉下（头、眼睛、百叶窗）",
+        "pattern": "baisser la tête / les yeux / le store / les bras",
+        "form": "baissé",
+        "fr": "Elle a baissé le store pour éviter le soleil trop fort.",
+        "zh": "她拉下了遮阳帘以挡住刺眼的阳光。"
+      },
+      {
+        "meaning": "调低、降低（音量、暖气、价格、速度）",
+        "pattern": "baisser le son / le chauffage / les prix",
+        "form": "baisser",
+        "fr": "Pourrais-tu baisser un peu le son de la télévision ?",
+        "zh": "你能把电视声音调小一点吗？"
+      },
+      {
+        "meaning": "（价格、气温、风力、水平）下降、减弱（不及物）",
+        "pattern": "les prix / la température / le vent baisse",
+        "form": "baissé",
+        "fr": "Les températures ont nettement baissé depuis hier soir.",
+        "zh": "昨晚以来气温明显下降了。"
+      },
+      {
+        "meaning": "弯腰、俯身、低身（反身动词）",
+        "pattern": "se baisser pour + 不定式",
+        "form": "baisse",
+        "fr": "Il se baisse pour ramasser les pièces tombées par terre.",
+        "zh": "他弯下腰去捡掉在地上的硬币。"
+      }
+    ]
+  },
+  "bavarder": {
+    "pos": "动词",
+    "connection": "核心画面是「轻松愉快地聊个不停」：朋友聚在一起天南地北地聊是「闲聊、畅谈」，如果发生在需要安静的教室或演出厅里，则转为带点提醒意味的「说小话、交头接耳」。",
+    "senses": [
+      {
+        "meaning": "闲聊、聊天、拉家常",
+        "pattern": "bavarder avec quelqu’un (de quelque chose)",
+        "form": "bavardé",
+        "fr": "Nous avons bavardé pendant deux heures autour d’un café.",
+        "zh": "我们边喝咖啡边闲聊了两个小时。"
+      },
+      {
+        "meaning": "（课堂、会议等场合）交头接耳、说小话",
+        "pattern": "bavarder en classe / pendant le cours",
+        "form": "bavarder",
+        "fr": "Le professeur a demandé aux élèves d’arrêter de bavarder.",
+        "zh": "老师要求学生们别再说小话了。"
+      }
+    ]
+  },
+  "boire": {
+    "pos": "动词",
+    "connection": "核心动作是「把液体喝进嘴里」：最日常是「喝（水、茶、咖啡）」，在社交场合不加修饰说 boire 或 boire un verre 常特指「喝酒、聚会小酌」，敬酒用 boire à，引申到神情与物理层面还可指「全神贯注倾听」或「吸水」。",
+    "senses": [
+      {
+        "meaning": "喝、饮用（水、茶、咖啡等）",
+        "pattern": "boire de l’eau / un café / un verre de jus",
+        "form": "bois",
+        "fr": "Le matin, je bois toujours un grand verre d’eau fraîche.",
+        "zh": "每天早上我都要喝一大杯凉水。"
+      },
+      {
+        "meaning": "喝酒、小酌；嗜酒",
+        "pattern": "aller boire un verre / ne pas boire d’alcool",
+        "form": "boire",
+        "fr": "Tu veux aller boire un verre après le travail ?",
+        "zh": "下班后你想一起去喝一杯吗？"
+      },
+      {
+        "meaning": "干杯、祝酒；如饥似渴地倾听",
+        "pattern": "boire à la santé de quelqu’un / boire ses paroles",
+        "form": "buvons",
+        "fr": "Nous buvons à ta réussite et à tes nouveaux projets !",
+        "zh": "我们为你的成功和新计划干杯！"
+      }
+    ]
+  },
+  "bouillir": {
+    "pos": "动词",
+    "connection": "源自拉丁语「起泡（bulla）」：锅里的液体达到沸点咕嘟冒泡是不及物用法「沸腾、烧开」，人动手烧水通常加使役动词说 faire bouillir；把翻滚的滚水搬到人的情绪里，就形象地成了「怒火中烧、焦急难耐」。",
+    "senses": [
+      {
+        "meaning": "（水、汤、牛奶）沸腾、烧开（不及物）",
+        "pattern": "l’eau bout / à gros bouillons",
+        "form": "bout",
+        "fr": "L’eau bout déjà, tu peux y mettre les pâtes.",
+        "zh": "水已经开了，你可以把意面放进去了。"
+      },
+      {
+        "meaning": "烧开、煮沸（最常用 faire bouillir）",
+        "pattern": "faire bouillir de l’eau / du lait",
+        "form": "bouillir",
+        "fr": "Je fais bouillir de l’eau pour préparer le thé.",
+        "zh": "我烧点开水来泡茶。"
+      },
+      {
+        "meaning": "怒火中烧、焦急难耐（引申义）",
+        "pattern": "bouillir de colère / d’impatience",
+        "form": "bouillait",
+        "fr": "En attendant le résultat, il bouillait d’impatience.",
+        "zh": "等结果的时候，他急得坐立难安。"
+      }
+    ]
+  },
+  "briller": {
+    "pos": "动词",
+    "connection": "源自宝石折光闪烁的画面：日月星辰照耀是「发光、闪耀」，擦拭过的金属、水面或兴奋的眼睛泛着亮光是「发亮、炯炯有神」，人凭借才华或表现格外抢眼则是「出类拔萃、大放异彩」。",
+    "senses": [
+      {
+        "meaning": "发光、照耀、闪耀（太阳、星星、灯光）",
+        "pattern": "le soleil / les étoiles brillent",
+        "form": "brille",
+        "fr": "Aujourd’hui, le soleil brille dans un ciel tout bleu.",
+        "zh": "今天阳光灿烂，天空一片蔚蓝。"
+      },
+      {
+        "meaning": "（表面、眼睛）发亮、闪烁光芒",
+        "pattern": "ses yeux brillent de joie / le sol brille",
+        "form": "brillaient",
+        "fr": "Les yeux de l’enfant brillaient devant son cadeau.",
+        "zh": "孩子看着自己的礼物，眼睛亮晶晶的。"
+      },
+      {
+        "meaning": "出类拔萃、表现出色、引人注目",
+        "pattern": "briller par son talent / briller par son absence",
+        "form": "brillé",
+        "fr": "Cette jeune pianiste a brillé lors du concours international.",
+        "zh": "这位年轻的钢琴家在国际比赛中大放异彩。"
+      }
+    ]
+  },
+  "changer": {
+    "pos": "动词",
+    "connection": "源自古代「以物易物」的动作，分化为「换新的」与「变了样」两条主线：把旧的换成另一个用 changer de（无冠词），改造某物本身或事物自行变化是「改变、变化」，涉及钱币是「兑换」，反身式 se changer 是「换衣服」，固定表达 se changer les idées 则是「换换心情、散心」。",
+    "senses": [
+      {
+        "meaning": "更换、换乘、改换（后接 de + 无冠词名词）",
+        "pattern": "changer de train / de travail / d’avis / de vêtement",
+        "form": "changer",
+        "fr": "Pour aller à Rouen, nous devons changer de train à Paris.",
+        "zh": "去鲁昂的话，我们得在巴黎换乘火车。"
+      },
+      {
+        "meaning": "改变、改造（某人或某事本身）",
+        "pattern": "changer quelque chose / quelqu’un",
+        "form": "changé",
+        "fr": "Ce nouveau rythme de vie a complètement changé ses habitudes.",
+        "zh": "这种新的生活节奏彻底改变了他的习惯。"
+      },
+      {
+        "meaning": "变化、变样（不及物）",
+        "pattern": "le temps / le quartier / quelqu’un change",
+        "form": "changé",
+        "fr": "Ce quartier a beaucoup changé en dix ans.",
+        "zh": "这个街区十年间变化很大。"
+      },
+      {
+        "meaning": "兑换（货币、零钱）；给（婴儿）换尿布",
+        "pattern": "changer des euros / de l’argent / changer un bébé",
+        "form": "changer",
+        "fr": "Où puis-je changer des euros en francs suisses ?",
+        "zh": "请问在哪里可以把欧元兑换成瑞士法郎？"
+      },
+      {
+        "meaning": "换衣服；散心换心情（反身动词）",
+        "pattern": "se changer / se changer les idées",
+        "form": "change",
+        "fr": "Attends cinq minutes, je me change et on part dîner.",
+        "zh": "等我五分钟，我换件衣服咱们就去吃晚饭。"
+      }
+    ]
+  },
+  "choisir": {
+    "pos": "动词",
+    "connection": "源自「品尝检验后择优录取」的古老画面：在几件物品、菜品或候选人里挑出一个是最常用的「挑选、选择」，当选择的对象变成某个行动方案时，后接 de + 不定式即表示「决定做某事」。",
+    "senses": [
+      {
+        "meaning": "选择、挑选（物品、人、方案）",
+        "pattern": "choisir quelque chose / choisir entre A et B",
+        "form": "choisi",
+        "fr": "J’ai choisi le menu du jour avec une tarte aux fraises.",
+        "zh": "我选了今日套餐，配一份草莓挞。"
+      },
+      {
+        "meaning": "决定、选择做某事",
+        "pattern": "choisir de + 不定式",
+        "form": "choisi",
+        "fr": "Après ses études, elle a choisi de vivre près de la mer.",
+        "zh": "毕业后，她选择住到海边去。"
+      }
+    ]
+  },
+  "cocher": {
+    "pos": "动词",
+    "connection": "动词 cocher 来自「刻痕、记号（une coche）」：在考卷、问卷或网页表单的方框里做标记是「勾选、打钩」，引申俗语 cocher toutes les cases 指「所有条件完美达标」；另有同形异源的阳性名词 un cocher，指驾驶马车的「马车夫」。",
+    "senses": [
+      {
+        "pos": "动词",
+        "meaning": "勾选、打钩、在方框中做标记",
+        "pattern": "cocher une case / la bonne réponse",
+        "form": "cochez",
+        "fr": "Lisez attentivement la question puis cochez la bonne réponse.",
+        "zh": "请仔细阅读题目，然后勾选正确答案。"
+      },
+      {
+        "pos": "动词",
+        "meaning": "符合全部条件、样样达标（固定引申表达）",
+        "pattern": "cocher toutes les cases",
+        "form": "coche",
+        "fr": "Cet appartement lumineux et calme coche toutes les cases.",
+        "zh": "这套明亮又安静的公寓完全符合所有要求。"
+      },
+      {
+        "pos": "名词·阳性",
+        "meaning": "马车夫（同形异源词，源自 coche 驿车）",
+        "pattern": "un cocher de fiacre / de diligence",
+        "form": "cocher",
+        "fr": "Le cocher arrêta les chevaux devant la grande porte du château.",
+        "zh": "马车夫在城堡大门前勒停了马。"
+      }
+    ]
+  },
+  "commander": {
+    "pos": "动词",
+    "connection": "源自拉丁语「亲手交办任务」：在餐厅把想吃的菜交待给服务员是「点餐」，在网店或工厂提交货单是「订购、下单」，上级向部下发号施令是「指挥、统率」，机械按钮或客观原则主导某件事运转则是「操控、决定」。",
+    "senses": [
+      {
+        "meaning": "点餐、点饮料",
+        "pattern": "commander un plat / un café / un dessert",
+        "form": "commander",
+        "fr": "Nous sommes prêts à commander deux cafés et un croissant.",
+        "zh": "我们准备好了，想点两杯咖啡和一个可颂。"
+      },
+      {
+        "meaning": "订购、网购下单、定制",
+        "pattern": "commander quelque chose (en ligne / sur mesure)",
+        "form": "commandé",
+        "fr": "J’ai commandé ce dictionnaire en ligne, il arrive jeudi.",
+        "zh": "我在网上订了这本词典，周四送到。"
+      },
+      {
+        "meaning": "指挥、统率、命令",
+        "pattern": "commander une équipe / une armée / à quelqu’un de + 不定式",
+        "form": "commande",
+        "fr": "Ce capitaine commande le navire depuis plus de dix ans.",
+        "zh": "这位船长执掌这艘船已经十多年了。"
+      },
+      {
+        "meaning": "操控、控制（装置）；要求、决定（行动）",
+        "pattern": "ce bouton commande… / la prudence commande de…",
+        "form": "commande",
+        "fr": "Ce petit interrupteur commande l’éclairage du couloir.",
+        "zh": "这个小开关控制着走廊的照明。"
+      }
+    ]
+  },
+  "commencer": {
+    "pos": "动词",
+    "connection": "核心画面是「迈出第一步、开启进程」：事件或节目自身开场是不及物用法，人动手开启一本书或工作是及物用法；后接动作必须配介词 à（开始做……），强调先从哪一环下手则配介词 par（以……开场）。",
+    "senses": [
+      {
+        "meaning": "（活动、课程、电影）开始、开场（不及物）",
+        "pattern": "commencer à + 时间 / par + 名词",
+        "form": "commence",
+        "fr": "Le concert commence à vingt heures précises.",
+        "zh": "音乐会晚上八点整开始。"
+      },
+      {
+        "meaning": "开始做某事",
+        "pattern": "commencer à + 不定式",
+        "form": "commence",
+        "fr": "Je commence à mieux comprendre les émissions à la radio.",
+        "zh": "我开始越来越能听懂广播节目了。"
+      },
+      {
+        "meaning": "先从……开始、以……开场",
+        "pattern": "commencer par + 名词 / 不定式",
+        "form": "commençons",
+        "fr": "Nous commençons toujours la journée par un bon café.",
+        "zh": "我们每天总是先喝一杯好咖啡开启新的一天。"
+      },
+      {
+        "meaning": "着手、开启（工作、书本、项目）（及物）",
+        "pattern": "commencer un travail / un livre / un cours",
+        "form": "commencé",
+        "fr": "Elle a commencé un nouveau poste dans une école à Lyon.",
+        "zh": "她在里昂的一所学校开始了新工作。"
+      }
+    ]
+  },
+  "communiquer": {
+    "pos": "动词",
+    "connection": "由 commun（共同的）直接生发——「让原本各自分开的东西变成共享互通」：人与人共享想法是「交流沟通」，把具体号码、文件或结果共享给对方是「告知、提供」，把喜悦或紧张传给旁人是「感染、传达」，两间屋子有门相连则是「相通」。",
+    "senses": [
+      {
+        "meaning": "交流、沟通、联络",
+        "pattern": "communiquer avec quelqu’un (par mail / en français)",
+        "form": "communiquer",
+        "fr": "Grâce à ce stage, j’arrive à communiquer plus facilement en français.",
+        "zh": "多亏了这次实习，我现在用法语沟通顺畅多了。"
+      },
+      {
+        "meaning": "告知、通知、提供（信息、号码、结果）",
+        "pattern": "communiquer quelque chose à quelqu’un",
+        "form": "communiquer",
+        "fr": "Pouvez-vous me communiquer votre numéro de téléphone ?",
+        "zh": "您能把您的电话号码告诉我吗？"
+      },
+      {
+        "meaning": "传达、感染（情绪、热情）",
+        "pattern": "communiquer son enthousiasme / sa bonne humeur à quelqu’un",
+        "form": "communique",
+        "fr": "Son sourire communique tout de suite de la bonne humeur.",
+        "zh": "他的笑容立刻把好心情传染给了大家。"
+      },
+      {
+        "meaning": "（房间、通道）相通、连通",
+        "pattern": "deux pièces communiquent (par une porte)",
+        "form": "communiquent",
+        "fr": "Le salon et la cuisine communiquent par une grande porte vitrée.",
+        "zh": "客厅和厨房通过一扇大玻璃门相连。"
+      }
+    ]
+  },
+  "comprendre": {
+    "pos": "动词",
+    "connection": "源自拉丁语「一起抓在手里（com- + prehendere）」：头脑把一段话的各个部分抓在一起融会贯通是「理解、听懂」，把对方的处境装进心里是「体谅」，而一个价格、套房或套餐把所有项目都包在里面则是极其高频的「包含、包括」；反身式 se comprendre 指「彼此理解」或「合情合理」。",
+    "senses": [
+      {
+        "meaning": "理解、明白、听懂、看懂",
+        "pattern": "comprendre quelque chose / comprendre que + 陈述式",
+        "form": "comprends",
+        "fr": "Je comprends mieux cette règle de grammaire maintenant.",
+        "zh": "我现在更明白这条语法规则了。"
+      },
+      {
+        "meaning": "体谅、理解（某人的心情或选择）",
+        "pattern": "comprendre quelqu’un",
+        "form": "comprends",
+        "fr": "Tu as besoin de repos, je te comprends tout à fait.",
+        "zh": "你需要休息，我完全理解你。"
+      },
+      {
+        "meaning": "包含、包括、由……组成（酒店、价格、房屋高频）",
+        "pattern": "le prix / l’appartement comprend + 名词",
+        "form": "comprend",
+        "fr": "Le prix de la chambre comprend aussi le petit déjeuner.",
+        "zh": "房费里也包含早餐。"
+      },
+      {
+        "meaning": "彼此理解、合得来；可以理解、合情合理（反身动词）",
+        "pattern": "se comprendre / Ça se comprend !",
+        "form": "comprend",
+        "fr": "Il est un peu stressé avant l’examen, ça se comprend.",
+        "zh": "考试前他有点紧张，这完全可以理解。"
+      }
+    ]
+  },
+  "concerner": {
+    "pos": "动词",
+    "connection": "核心画面是「归入同一个考量范围、与之相关」，注意绝不表英语的「担心」：说明事情牵涉谁是「涉及、关系到」，公告制度写明适用对象是「针对、适用于」，过去分词 concerné 则高频形容「有关的、当事的、感同身受的」。",
+    "senses": [
+      {
+        "meaning": "涉及、关系到、与……有关",
+        "pattern": "concerner quelqu’un / quelque chose；en ce qui concerne…",
+        "form": "concerne",
+        "fr": "La protection de l’environnement concerne tout le monde.",
+        "zh": "保护环境关系到每一个人。"
+      },
+      {
+        "meaning": "针对、适用于（某类人群或情况）",
+        "pattern": "cette mesure / cette règle concerne + 人群",
+        "form": "concerne",
+        "fr": "Cette réduction de tarif concerne uniquement les étudiants.",
+        "zh": "这项票价优惠仅适用于学生。"
+      },
+      {
+        "meaning": "有关的、当事的、觉得与己相关的（过去分词用法）",
+        "pattern": "être concerné par / se sentir concerné",
+        "form": "concernées",
+        "fr": "Toutes les personnes concernées ont reçu un courriel ce matin.",
+        "zh": "所有相关人员今天早上都收到了一封电子邮件。"
+      }
+    ]
+  },
+  "conditionner": {
+    "pos": "动词",
+    "connection": "围绕名词 condition（条件、达标状态）展开四条主线：决定某事能否发生是「制约、决定」，让商品达到储运与销售标准是商业极高频义「包装、分装」，长期环境或广告塑造人的反应是「潜移默化地影响、形成条件反射」，调节室内温湿度则是「调节空气（air conditionné 空调）」。",
+    "senses": [
+      {
+        "meaning": "决定、制约、以……为先决条件",
+        "pattern": "conditionner quelque chose (la réussite / le choix)",
+        "form": "conditionne",
+        "fr": "Le climat conditionne fortement les cultures de cette région.",
+        "zh": "气候很大程度上决定了这个地区的农作物种植。"
+      },
+      {
+        "meaning": "包装、分装、装瓶（按储运和销售标准打包）",
+        "pattern": "conditionner un produit / conditionné en France",
+        "form": "conditionne",
+        "fr": "Cette usine conditionne des jus de fruits dans des bouteilles en verre.",
+        "zh": "这家工厂把果汁分装在玻璃瓶里。"
+      },
+      {
+        "meaning": "（心理／社会）塑造、潜移默化地影响、使形成条件反射",
+        "pattern": "conditionner quelqu’un / les comportements",
+        "form": "conditionne",
+        "fr": "La publicité conditionne souvent nos habitudes d’achat.",
+        "zh": "广告往往潜移默化地左右着我们的消费习惯。"
+      },
+      {
+        "meaning": "调节（空气温度与湿度）；（过去分词）装有空调的",
+        "pattern": "conditionner l’air / de l’air conditionné",
+        "form": "conditionné",
+        "fr": "En été, il fait très frais grâce à l’air conditionné du train.",
+        "zh": "夏天因为火车上有空调，车厢里非常凉爽。"
+      }
+    ]
+  }
+}

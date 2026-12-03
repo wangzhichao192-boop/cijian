@@ -1,0 +1,2366 @@
+{
+  "cheveu": {
+    "breakdown": {
+      "formula": "cheveu ← 古法语 chevel ← 拉丁语 capillus（头发）",
+      "latin": "拉丁语 capillus（头发）；c 在 a 前腭化为 ch，p 弱化为 v，词尾 -el 在辅音前元音化为 -eu，复数保留 -x 作 cheveux。",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "capillary",
+        "note": "同源拉丁语 capillus：「毛细血管」原意正是「细如发丝的管道」，对应法语 capillaire"
+      }
+    ],
+    "memoryImage": "把拉丁词根 capillus 想象成细如发丝的毛细血管（capillary）；法语中单数 un cheveu 真的只算「一根头发」，洗头、剪头、夸发色全都要用复数 les cheveux，短语 à un cheveu de 则生动画出「差一根头发丝就差点儿……」的惊险瞬间。",
+    "simpleTip": "一根头发用 un cheveu，满头头发必用复数 les cheveux；说动物皮毛或人体体毛绝不用 cheveu，要用 poil。",
+    "family": [
+      {
+        "word": "une chevelure",
+        "zh": "一头秀发、满头头发",
+        "relation": "派生名词",
+        "note": "把所有头发当成整体来描写时用，如 une longue chevelure（一头长发）"
+      },
+      {
+        "word": "capillaire",
+        "zh": "头发的、毛细的",
+        "relation": "同根词",
+        "note": "直接保留拉丁原貌 capillus，常见于 un soin capillaire（护发产品）"
+      }
+    ],
+    "contrast": {
+      "title": "「头发／毛发」易混词辨析",
+      "items": [
+        {
+          "fr": "un cheveu",
+          "zh": "（人的）头发",
+          "diff": "专指长在人类头顶上的头发，日常多用复数 les cheveux。"
+        },
+        {
+          "fr": "un poil",
+          "zh": "（人的）体毛、（动物的）毛",
+          "diff": "指猫狗皮毛或人的胡须、体毛，不能用来指人的头发。"
+        }
+      ]
+    }
+  },
+  "chez": {
+    "breakdown": {
+      "formula": "chez ← 古法语 chies / chiese ← 拉丁语 casa（小屋、家）",
+      "latin": "拉丁语 casa（茅舍、房屋）在古法语里演变为 chies，原意是「在……屋子里」，随后语法化为专接人的介词 chez。",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "chez",
+        "note": "英语直接借用，常见于法式餐馆或沙龙命名（如 Chez Paul），意思是「保罗家／保罗小馆」"
+      },
+      {
+        "en": "casa / casino",
+        "note": "同源拉丁语 casa：西班牙语和意大利语的 casa（家）与法语 chez 竟是亲兄弟，casino 原意也是「乡间小屋」"
+      }
+    ],
+    "memoryImage": "记住 chez 的老祖宗就是西班牙语的 casa（家），你就能一秒看穿它的铁律：chez 自带「家／地盘」这层意思，所以后面只能接「人、人称代词、职业或品牌机构」，绝不能再接「房子」——说出 *chez la maison 就等于说「在家的家里」！",
+    "simpleTip": "chez 后只接人、代词、店铺职业或作家名（chez moi / chez le médecin / chez Molière），绝不接具体建筑或国家名。",
+    "family": [
+      {
+        "word": "une maison",
+        "zh": "房子、家",
+        "relation": "语义关联词",
+        "note": "说「在家」常用 chez moi 或 à la maison，但二者不能混搭成 *chez la maison"
+      }
+    ],
+    "contrast": {
+      "title": "「在……处」chez 与 dans 辨析",
+      "items": [
+        {
+          "fr": "chez",
+          "zh": "在某人家／诊所／作品中",
+          "diff": "必须接人、人群或职业（chez Paul / chez le coiffeur），表「进入某人的空间或领域」。"
+        },
+        {
+          "fr": "dans",
+          "zh": "在……（物理空间）里面",
+          "diff": "接具体空间、容器或场所名词（dans la maison / dans le parc）。"
+        }
+      ]
+    }
+  },
+  "chien": {
+    "breakdown": {
+      "formula": "chien ← 古法语 chien ← 拉丁语 canis / canem（狗）",
+      "latin": "继承自拉丁语 canis（宾格 canem，狗）；拉丁词首 ca- 在法语中规律性腭化为 ch-（同源规律见 cattus → chat、campus → champ）。",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "canine",
+        "note": "直接来自同一拉丁词根 canis：犬科的、犬齿，对应法语 canin"
+      },
+      {
+        "en": "kennel",
+        "note": "「狗窝」，借自古诺曼法语 kenil（同样来自 canis），对应现代法语 chenil"
+      }
+    ],
+    "memoryImage": "用拉丁语 ca- 变法语 ch- 的语音魔术一下记穿：canis（犬，英语 canine）把 ca- 读软就成了 chien（狗）！在法语地道表达里，瓢泼大雨的鬼天气叫 un temps de chien，而大老远连狗都不愿出门的冷清则是 il n’y a pas un chat。",
+    "simpleTip": "阳性 un chien（公狗／泛指狗），阴性 une chienne（母狗），幼犬专门叫 un chiot。",
+    "family": [
+      {
+        "word": "une chienne",
+        "zh": "母狗",
+        "relation": "阴性对应词",
+        "note": "双写 n 加 e，发 /ʃjɛn/，不再发鼻化元音"
+      },
+      {
+        "word": "un chiot",
+        "zh": "小狗、幼犬",
+        "relation": "派生名词",
+        "note": "指小后缀 -ot（词尾 t 静音），专门指可爱的小奶狗"
+      },
+      {
+        "word": "canin",
+        "zh": "犬的、犬科的",
+        "relation": "同根词",
+        "note": "借自拉丁原词 canis，用于术语如 la race canine（犬种）"
+      }
+    ]
+  },
+  "chine": {
+    "breakdown": {
+      "formula": "Chine ← 葡萄牙语 China ← 波斯语 Čīn / 梵语 Cīna",
+      "latin": "16 世纪随欧洲航海与传教士经葡萄牙语 China 传入法语；学界普遍认为该名称经中亚与印度辗转源自中国「秦」朝之名。",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "China",
+        "note": "同源专名；英语小写 china 还引申为「瓷器」，而法语「瓷器」用 la porcelaine"
+      }
+    ],
+    "memoryImage": "记住法语国名阴阳性的黄金判断法：以 -e 结尾的国家名绝大多数是阴性（la Chine、la France、l’Italie）。阴性国名就像穿了一件自带隐形冠词的裙子——「去／在中国」直接用 en Chine，「从中国来」直接用 de Chine，都不再加 la！",
+    "simpleTip": "la Chine 是阴性国名：在／去中国用 en Chine，从中国来用 de Chine（不加冠词 la）。",
+    "family": [
+      {
+        "word": "chinois",
+        "zh": "中国的、中文、中国人",
+        "relation": "派生词",
+        "note": "Chine + 后缀 -ois，首字母小写指中文或形容词，大写 un Chinois 指中国人"
+      }
+    ]
+  },
+  "chinois": {
+    "breakdown": {
+      "formula": "chinois = Chine（中国）+ -ois（地域／国籍后缀）",
+      "latin": "由法语国名 Chine 加上传统地域与国籍后缀 -ois（源自拉丁语 -ēnsis）派生而成。",
+      "parts": [
+        {
+          "piece": "Chine",
+          "meaning": "中国",
+          "en": "China"
+        },
+        {
+          "piece": "-ois",
+          "meaning": "某地的、某地人（地域与语言后缀）",
+          "en": "-ese"
+        }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "Chinese",
+        "note": "完全对应，英语后缀 -ese 与法语 -ois 同源于拉丁语 -ēnsis"
+      },
+      {
+        "en": "chinois",
+        "note": "英语烹饪界直接借用法语原词，指锥形细网滤勺（因外形类似中式斗笠得名）"
+      }
+    ],
+    "memoryImage": "后缀 -ois 就像一枚地理邮戳，盖在 Chine 上变成 chinois（同系列还有 québécois、suédois、hongrois）。书写时牢记「人要戴高帽（大写），语言和形容词摘帽（小写）」：un Chinois 是中国人，parler chinois 和 un plat chinois 全小写！",
+    "simpleTip": "阳性末尾 -s 静音（/ʃinwa/），阴性 chinoise 才把 s 读成 /z/（/ʃinwaz/）；表国民大写，表语言和形容词小写。",
+    "family": [
+      {
+        "word": "Chine",
+        "zh": "中国",
+        "relation": "词根专名",
+        "note": "阴性国名 la Chine，去中国说 aller en Chine"
+      }
+    ]
+  },
+  "chocolat": {
+    "breakdown": {
+      "formula": "chocolat ← 西班牙语 chocolate ← 纳瓦特尔语（阿兹特克语）",
+      "latin": "17 世纪经西班牙语 chocolate 借入法语，源头为墨西哥中部阿兹特克人的纳瓦特尔语可可饮品名（传统与 xocolātl 相关）。",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "chocolate",
+        "note": "完全同源，比法语多一个不发音的词尾 -e；法语词尾 -t 同样静音（/ʃɔkɔla/）"
+      }
+    ],
+    "memoryImage": "巧克力在墨西哥古文明里最初并不是咬着吃的方块，而是贵族喝的热可可饮品——这股历史余韵一直留在了今天的巴黎咖啡馆里：坐下来点 un chocolat，服务员端上来的就是一杯冒热气的热巧克力！",
+    "simpleTip": "词尾 -t 不发音（读 /ʃɔkɔla/）；当颜色形容词「深棕色的」用时，永远不变阴阳性与单复数（des chaussures chocolat）。",
+    "family": [
+      {
+        "word": "chocolaté",
+        "zh": "巧克力味的、加巧克力的",
+        "relation": "派生形容词",
+        "note": "常见于 un lait chocolaté（巧克力牛奶）、un goût chocolaté（巧克力风味）"
+      },
+      {
+        "word": "un chocolatier",
+        "zh": "巧克力制作师、巧克力专卖店",
+        "relation": "派生名词",
+        "note": "后缀 -ier 表手艺人或店面，法国街头常能见到手工 chocolatier"
+      }
+    ]
+  },
+  "choix": {
+    "breakdown": {
+      "formula": "choix ← 古法语 chois ← 动词 choisir（挑选）的名词化",
+      "latin": "由古法语动词 choisir 逆构而成的阳性名词 chois，后按法语拼写习惯改词尾为静音 -x。",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "choice",
+        "note": "直接借自古法语 chois！把英语里的 -ce 换成法语静音 -x，拼写瞬间打通"
+      }
+    ],
+    "memoryImage": "把 choisir（挑选）的动词尾巴砍掉、贴上一枚静音的 -x，就成了名词 un choix！它像菜单上那句让人开心的话 au choix（任选其一）——单复数完全同形，末尾 -x 永远不发音（/ʃwa/）。",
+    "simpleTip": "单复数同形（un choix / des choix）；高频搭配：faire un choix（做选择）、avoir le choix（有得选）、au choix（任选）。",
+    "family": [
+      {
+        "word": "choisir",
+        "zh": "选择、挑选",
+        "relation": "同根动词",
+        "note": "第二组规则动词，choix 正是由它逆构而成的名词"
+      }
+    ]
+  },
+  "chômage": {
+    "breakdown": {
+      "formula": "chômage = chôm(er)（停工、歇业）+ -age（状态后缀）",
+      "latin": "派生自动词 chômer（原源自晚期拉丁语 caumāre ← 古希腊语 kaûma「酷暑」，意为「大热天中午停工歇凉」），后演变为「停工、失业」。",
+      "parts": [
+        {
+          "piece": "chôm(er)",
+          "meaning": "停工、失业（原意为天热歇凉停活）",
+          "en": "be idle / unemployed"
+        },
+        {
+          "piece": "-age",
+          "meaning": "表示状态或行为的阳性名词后缀",
+          "en": "-age"
+        }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "caustic",
+        "note": "远源同根古希腊语 kaíein（燃烧、灼热）：「炙热酷暑」让古人停工避暑，竟意外造就了法语的「失业」一词"
+      }
+    ],
+    "memoryImage": "这个词源故事看一眼就忘不掉：古代农夫和工匠在烈日酷暑（希腊语 kaûma）下不得不停工乘凉，字母 ô 头上那个小帽子 ^ 就像一顶遮阳草帽；久而久之「停工歇息」变成了没活干的「失业」，加上 -age 就成了 le chômage！",
+    "simpleTip": "以 -age 结尾的名词绝大多数为阳性（le chômage）；「处于失业状态」固定说 être au chômage，不能说 *être dans le chômage。",
+    "family": [
+      {
+        "word": "chômer",
+        "zh": "失业、停工、放假休息",
+        "relation": "词根动词",
+        "note": "保留了「放假休息」古义，如 un jour chômé（公休假日、停工日）"
+      },
+      {
+        "word": "un chômeur",
+        "zh": "失业者（阴性 une chômeuse）",
+        "relation": "派生名词",
+        "note": "动词 chômer + -eur 表示处于失业状态的人"
+      }
+    ],
+    "derivedCollocations": [
+      {
+        "word": "le chômage",
+        "pos": "阳性名词",
+        "intro": "法语新闻与职场阅读里最高频的「失业」搭配：",
+        "items": [
+          {
+            "fr": "être au chômage",
+            "zh": "处于失业状态"
+          },
+          {
+            "fr": "le taux de chômage",
+            "zh": "失业率"
+          },
+          {
+            "fr": "lutter contre le chômage",
+            "zh": "抗击失业问题"
+          },
+          {
+            "fr": "un jour chômé",
+            "zh": "法定停工休息日"
+          }
+        ]
+      }
+    ]
+  },
+  "chose": {
+    "breakdown": {
+      "formula": "chose ← 古法语 chose ← 拉丁语 causa（案件、事务、原因）",
+      "latin": "继承自拉丁语 causa 的口语自然演变（ca- 腭化为 ch-，au 单元音化为 o）；后来法语又书面借入原词 cause，二者成为「同源双生词」。",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "cause",
+        "note": "令人惊叹的同源双生词！拉丁语 causa 在日常口语里磨圆成 chose（事情、东西），在书面语里保留原貌成 cause（原因）"
+      }
+    ],
+    "memoryImage": "记住 chose 和 cause 这对失散多年的双胞胎：拉丁语里法庭上讨论的一桩「案子（causa）」，传进老百姓嘴里慢慢泛指成了世间万物的「事儿、东西（chose）」。记住它是阴性 une chose，但一戴上 quelque 变成 quelque chose（某事），后面修饰词却要变回阳性（quelque chose de bon）！",
+    "simpleTip": "单独用是阴性（une bonne chose），但 quelque chose / autre chose 视为中性，后接「de + 阳性形容词」（quelque chose de nouveau）。",
+    "family": [
+      {
+        "word": "une cause",
+        "zh": "原因、事业",
+        "relation": "同源双生词",
+        "note": "与 chose 同出自拉丁语 causa，保留书面「原因」义"
+      },
+      {
+        "word": "causer",
+        "zh": "引起、导致；闲聊",
+        "relation": "同根词",
+        "note": "源自同一词根 causa，既有正式义「导致」，又有口语义「聊天」"
+      }
+    ]
+  },
+  "chute": {
+    "breakdown": {
+      "formula": "chute ← 古法语 cheüe（掉落）← 通俗拉丁语 *cadēre ← 拉丁语 cadere（落下）",
+      "latin": "由古法语动词 cheoir（落下，拉丁语 cadere）的阴性过去分词 cheüe 演变而来，后受类推加入 -t- 定型为 chute。",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "parachute",
+        "note": "英语「降落伞」直接借自法语：para-（防御挡住）+ chute（下坠）= 挡住下坠的伞！"
+      },
+      {
+        "en": "accident / cadence",
+        "note": "同样源自拉丁语 cadere（落下）：accident 字面就是「突然落到头上的事」"
+      }
+    ],
+    "memoryImage": "一秒记住它只需想起降落伞 parachute——para- 是「防护挡住」，chute 就是「从高处往下坠」！把这一个「向下掉落」的镜头投射到不同画面：人摔倒、物价雪崩、帝国倒塌、瀑布飞泻、笑话最后「抖落」出的包袱，五大义项瞬间连成一线！",
+    "simpleTip": "阴性名词 une chute；「摔了一跤」地道搭配是 faire une chute，故事或笑话的反转结局叫 la chute de l’histoire。",
+    "family": [
+      {
+        "word": "chuter",
+        "zh": "摔倒、暴跌、骤降",
+        "relation": "派生动词",
+        "note": "由 chute 派生，常用于气温、股价或销量暴跌（les ventes chutent）"
+      }
+    ],
+    "derivedCollocations": [
+      {
+        "word": "une chute",
+        "pos": "阴性名词",
+        "intro": "从生活到新闻阅读都非常高频的搭配：",
+        "items": [
+          {
+            "fr": "faire une chute",
+            "zh": "摔倒、跌了一跤"
+          },
+          {
+            "fr": "une chute des températures",
+            "zh": "气温骤降"
+          },
+          {
+            "fr": "une chute d’eau",
+            "zh": "瀑布"
+          },
+          {
+            "fr": "la chute d’une histoire",
+            "zh": "故事的反转结尾"
+          }
+        ]
+      }
+    ]
+  },
+  "ciel": {
+    "breakdown": {
+      "formula": "ciel ← 拉丁语 caelum（天空、天穹）",
+      "latin": "继承自拉丁语 caelum（天空、苍穹），复数形式分化为不规则的 cieux 与规则的 ciels。",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "ceiling",
+        "note": "同源词！英语「天花板」原意正是「室内的天穹」"
+      },
+      {
+        "en": "celestial",
+        "note": "直接来自拉丁语 caelum 的派生形容词「天体的、天空的」，对应法语 céleste"
+      }
+    ],
+    "memoryImage": "把室外的天空（ciel）和室内的天花板（ceiling）连成同一片穹顶！特别记住它的「双面复数」：聊起诗意苍穹、宗教天堂或辽阔天际用不规则复数 les cieux；而美术馆里谈莫奈画笔下的「几片天空」、不同地区的天色或床顶棚，则用规则复数 les ciels！",
+    "simpleTip": "常见复数是 les cieux（苍穹、天堂），只在指画作里的天空或气候天色时才用 les ciels；感叹词 Ciel ! 等于「天哪！」。",
+    "family": [
+      {
+        "word": "céleste",
+        "zh": "天空的、天体的、神圣的",
+        "relation": "同根形容词",
+        "note": "保留拉丁词干 cél-，如 un corps céleste（天体）、la voûte céleste（苍穹）"
+      }
+    ]
+  },
+  "cinéma": {
+    "breakdown": {
+      "formula": "cinéma ← cinématographe 的缩写 ← 古希腊语 kínēma（运动）+ gráphein（书写记录）",
+      "latin": "19 世纪末由卢米埃尔兄弟推广的 cinématographe（活动影像放映机）口语截短而成，源自古希腊语 kínēma（运动）。",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "cinema",
+        "note": "完全同源，直接借自法语！"
+      },
+      {
+        "en": "kinetic",
+        "note": "同源于古希腊语 kínēma（运动）：电影的本质就是「动起来的画面」"
+      }
+    ],
+    "memoryImage": "卢米埃尔兄弟把「把运动画下来」的机器命名为 cinématographe，法国人嫌太长顺口砍成 cinéma（口语里甚至再砍成 le ciné）。至于口语 faire du cinéma（装模作样、大惊小怪），就像中文吐槽「别在这儿加戏演电影了」！",
+    "simpleTip": "去电影院看电影用 aller au cinéma（阳性名词）；faire du cinéma 是口语高频表达「演戏、装腔作势」。",
+    "family": [
+      {
+        "word": "un cinéaste",
+        "zh": "电影导演、电影创作者",
+        "relation": "派生名词",
+        "note": "由 ciné- 派生，法语里常用来尊称有个人风格的电影作者"
+      },
+      {
+        "word": "un cinéphile",
+        "zh": "影迷、电影爱好者",
+        "relation": "复合词",
+        "note": "ciné-（电影）+ -phile（热爱……的人），字面即「爱电影之人」"
+      }
+    ]
+  },
+  "cinq": {
+    "breakdown": {
+      "formula": "cinq ← 古法语 cinc ← 通俗拉丁语 *cīnque ← 拉丁语 quīnque（五）",
+      "latin": "继承自拉丁语数词 quīnque（五），在通俗拉丁语中因异化作用词首 qu- 简化为 c-，最终演变出法语 cinq。",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "quintet / quintuple",
+        "note": "共享拉丁语源 quīnque（五）：五重奏、五倍的"
+      }
+    ],
+    "memoryImage": "伸出五根手指记住 cinq 的「词尾 q 变色龙发音」：单独报数（cinq）、放在句尾（il y en a cinq）或在元音前（cinq euros）时，末尾的 q 响亮地发 /k/；但在辅音开头的名词前（cinq minutes），传统读法常把 /k/ 悄悄吞掉读作 /sɛ̃/（现代口语发出来也可接受）。",
+    "simpleTip": "记住 cinq 衍生序数词时要在 q 后补 u：cinquième；单独念和接元音时末尾 q 必发 /k/（cinq ans /sɛ̃kɑ̃/）。",
+    "family": [
+      {
+        "word": "cinquième",
+        "zh": "第五、五分之一、法国初二",
+        "relation": "派生序数词",
+        "note": "cinq 加保音字母 u 再加 -ième 构成"
+      },
+      {
+        "word": "cinquante",
+        "zh": "五十",
+        "relation": "同根数词",
+        "note": "继承自拉丁语 quīnquāgintā（五十），同样带 qu"
+      },
+      {
+        "word": "une cinquantaine",
+        "zh": "五十左右、五十来岁",
+        "relation": "派生名词",
+        "note": "由 cinquante + 约数后缀 -aine 构成"
+      },
+      {
+        "word": "quinze",
+        "zh": "十五",
+        "relation": "同根数词",
+        "note": "来自拉丁语 quīndecim（五加十），保留了原始词首 qu-"
+      }
+    ]
+  },
+  "cinquantaine": {
+    "breakdown": {
+      "formula": "cinquantaine = cinquant(e)（五十）+ -aine（约数／年龄段阴性后缀）",
+      "latin": "由法语基数词 cinquante（五十）加上表示「约莫数量」的阴性后缀 -aine（源自拉丁语 -ēna）构成。",
+      "parts": [
+        {
+          "piece": "cinquant(e)",
+          "meaning": "五十",
+          "en": "fifty"
+        },
+        {
+          "piece": "-aine",
+          "meaning": "「大约……个」或「……多岁」的阴性名词后缀",
+          "en": "about / -ies"
+        }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "dozen",
+        "note": "英语「一打（十二个）」正借自法语同后缀词 une douzaine，帮你秒懂 -aine 的估算功能！"
+      }
+    ],
+    "memoryImage": "法语的 -aine 就像一把带点柔焦滤镜的估算尺：贴在整十数后面一律变成阴性名词，表示「大约这个数」（une dizaine 十来个、une vingtaine 二十来个、une cinquantaine 五十来个）；用在人的年纪上，自带礼貌的模糊感，就是「五十来岁」（avoir la cinquantaine）！",
+    "simpleTip": "永远是阴性名词！表约数用 une cinquantaine de + 复数名词（动词常按后面的复数名词配合）；表年纪用定冠词 avoir la cinquantaine。",
+    "family": [
+      {
+        "word": "cinquante",
+        "zh": "五十",
+        "relation": "词根数词",
+        "note": "cinquantaine 正是由它去掉词尾 e 加 -aine 派生"
+      },
+      {
+        "word": "une dizaine",
+        "zh": "十左右",
+        "relation": "同构约数词",
+        "note": "dix + -aine，日常最常用的约数表达之一"
+      },
+      {
+        "word": "une vingtaine",
+        "zh": "二十左右、二十来岁",
+        "relation": "同构约数词",
+        "note": "vingt + -aine，与 cinquantaine 用法完全平行"
+      },
+      {
+        "word": "une centaine",
+        "zh": "一百左右",
+        "relation": "同构约数词",
+        "note": "cent + -aine，常说 des centaines de（成百上千的）"
+      }
+    ]
+  },
+  "cinquième": {
+    "breakdown": {
+      "formula": "cinquième = cinq + u（保音字母）+ -ième（序数词后缀）",
+      "latin": "由基数词 cinq 加上拉丁源序数后缀 -ième（源自 -ēsimus）构成，因法语拼写习惯在 q 与元音 i 之间插入 u。",
+      "parts": [
+        {
+          "piece": "cinq(u)",
+          "meaning": "五（插入 u 保持 /k/ 音）",
+          "en": "five"
+        },
+        {
+          "piece": "-ième",
+          "meaning": "序数词与分数后缀「第……／……分之一」",
+          "en": "-th"
+        }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "fifth",
+        "note": "功能完全平行：既可作序数词「第五」，也可作分数「五分之一」"
+      }
+    ],
+    "memoryImage": "记住两条立刻少踩大坑的规律：第一，拼写上 q 在法语里极少孤单面对元音，所以 cinq + ième 必须塞进一个 u 牵线变成 cinquième；第二，法国初中年级是倒着倒计时的（6e 初一 → 5e 初二 → 4e 初三 → 3e 初四），所以 en cinquième 其实是「初二」不是小学五年级！",
+    "simpleTip": "千万别漏掉 q 后面的 u！阴阳性同形（le cinquième jour / la cinquième page），法国学制中 en cinquième 指初中二年级。",
+    "family": [
+      {
+        "word": "cinq",
+        "zh": "五",
+        "relation": "词根数词",
+        "note": "基数词 5，加上 u 和 -ième 变为序数词"
+      },
+      {
+        "word": "cinquante",
+        "zh": "五十",
+        "relation": "同根数词",
+        "note": "同样在 q 后面保留 u 的写法"
+      }
+    ]
+  },
+  "circuit": {
+    "breakdown": {
+      "formula": "circuit ← 拉丁语 circuitus = circum-（环绕）+ īre（行走，过去分词 itus）",
+      "latin": "借自拉丁语 circuitus（绕行一圈、周长），由前缀 circum-（围绕）与动词 īre（走）构成。",
+      "parts": [
+        {
+          "piece": "circu-",
+          "meaning": "环绕、绕一圈（源自拉丁语 circum）",
+          "en": "circum- / circle"
+        },
+        {
+          "piece": "-it",
+          "meaning": "行走、路径（源自拉丁语 īre 的过去分词 itus）",
+          "en": "exit / transit"
+        }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "circuit",
+        "note": "拼写和核心义高度重合：电路、巡回赛、环线；法语中旅游环线（circuit touristique）与短供应链（circuit court）尤为高频"
+      },
+      {
+        "en": "short-circuit",
+        "note": "对应法语 un court-circuit（短路）"
+      }
+    ],
+    "memoryImage": "在纸上画一个首尾相接的闭合大圈（circum- + 走）：电流沿着它循环跑就是「电路」，游客沿着它串起几座城市就是「旅游环线」，F1 赛车一圈圈狂飙的就是「赛道」，而农产品省去层层中间商直奔餐桌就是法国近年超火的 un circuit court（短供应链）！",
+    "simpleTip": "词尾 -t 静音（读 /siʁkɥi/）；高频环保与生活词 un circuit court 指「产地直供、短供应链」。",
+    "family": [
+      {
+        "word": "circuler",
+        "zh": "通行、行驶、循环",
+        "relation": "同根动词",
+        "note": "共享「圆环／环绕」核心意象，指车流、空气或消息的流动"
+      },
+      {
+        "word": "une circulation",
+        "zh": "交通、车流、循环",
+        "relation": "同根名词",
+        "note": "最常指城市道路交通或列车运行"
+      },
+      {
+        "word": "un court-circuit",
+        "zh": "短路",
+        "relation": "复合词",
+        "note": "court（短）+ circuit（电路），电流抄近道即短路"
+      }
+    ],
+    "derivedCollocations": [
+      {
+        "word": "un circuit",
+        "pos": "阳性名词",
+        "intro": "旅游、科技与法国社会新闻里的四大高频搭配：",
+        "items": [
+          {
+            "fr": "un circuit touristique",
+            "zh": "旅游环线、游览路线"
+          },
+          {
+            "fr": "un circuit électrique",
+            "zh": "电路"
+          },
+          {
+            "fr": "un circuit court",
+            "zh": "短供应链、产地直供"
+          },
+          {
+            "fr": "en circuit fermé",
+            "zh": "闭路循环地、封闭式地"
+          }
+        ]
+      }
+    ]
+  },
+  "circulation": {
+    "breakdown": {
+      "formula": "circulation = circul(er)（绕圈流动）+ -ation（行为／过程后缀）← 拉丁语 circulātiō",
+      "latin": "借自拉丁语 circulātiō（宾格 circulātiōnem，圆周运动、循环），派生自 circulus（小圆环）。",
+      "parts": [
+        {
+          "piece": "circul(er)",
+          "meaning": "循环、通行、往来（源自拉丁语 circulus 小圆环）",
+          "en": "circulate"
+        },
+        {
+          "piece": "-ation",
+          "meaning": "动作或状态阴性名词后缀",
+          "en": "-ation"
+        }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "circulation",
+        "note": "注意高频义差！英语 circulation 多指血液循环或报刊发行量，马路交通说 traffic；而法语 la circulation 最日常的义项恰恰是「道路交通、车流和列车运行」",
+        "falseFriend": true
+      }
+    ],
+    "memoryImage": "把整个城市的公路网和铁路网想象成一座活生生的人体循环系统：汽车和火车就是流淌其中的血细胞，通畅行驶叫 circulation fluide，堵得水泄不通是 circulation difficile，而火车停运广播里你最常听见的就是 la circulation des trains est interrompue！",
+    "simpleTip": "以 -tion 结尾必为阴性（la circulation）；聊堵车或火车运行别直译 *le trafic 过头，la circulation 更地道日常。",
+    "family": [
+      {
+        "word": "circuler",
+        "zh": "通行、行驶、流传",
+        "relation": "同根动词",
+        "note": "对应动词，如 les trains circulent normalement（列车正常运行）"
+      },
+      {
+        "word": "circulaire",
+        "zh": "圆形的、环形的",
+        "relation": "同根形容词",
+        "note": "如 une place circulaire（圆形广场）、l’économie circulaire（循环经济）"
+      },
+      {
+        "word": "un circuit",
+        "zh": "环线、电路、赛道",
+        "relation": "同根名词",
+        "note": "同样源自「环绕」概念，侧重固定路线或回路"
+      }
+    ],
+    "derivedCollocations": [
+      {
+        "word": "la circulation",
+        "pos": "阴性名词",
+        "intro": "出行、广播与生活必背搭配：",
+        "items": [
+          {
+            "fr": "la circulation des trains",
+            "zh": "列车运行"
+          },
+          {
+            "fr": "un feu de circulation",
+            "zh": "交通信号灯、红绿灯"
+          },
+          {
+            "fr": "la circulation est fluide / dense",
+            "zh": "交通顺畅／拥堵"
+          },
+          {
+            "fr": "la circulation sanguine",
+            "zh": "血液循环"
+          }
+        ]
+      }
+    ]
+  },
+  "citerne": {
+    "breakdown": {
+      "formula": "citerne ← 古法语 cisterne ← 拉丁语 cisterna（地下蓄水池）",
+      "latin": "继承自拉丁语 cisterna（地下储水窖，可能与 cista「箱子、容器」有关），经古法语 cisterne 演变并脱落辅音前的 s。",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "cistern",
+        "note": "完全同源！英语忠实保留了古法语 cisterne 里的 s，现代法语则把 s 删掉并在词尾留了阴性 -e"
+      }
+    ],
+    "memoryImage": "把英语 cistern 里的 s 悄悄拿走、尾巴加上阴性 -e，就成了法语 une citerne！古代它是埋在院子地下的大型雨水蓄水窖，现代人给这个大圆罐安上四个轮子跑在公路上，就变成了 un camion-citerne（油罐车／运水罐车）！",
+    "simpleTip": "阴性名词 une citerne；新闻里常出现 une citerne d’eau（储水罐／运水罐）和 un camion-citerne（罐车）。",
+    "family": [
+      {
+        "word": "un camion-citerne",
+        "zh": "油罐车、水罐车",
+        "relation": "复合词",
+        "note": "由 camion（卡车）+ citerne（大储液罐）组合而成，复数 des camions-citernes"
+      }
+    ]
+  },
+  "civil": {
+    "breakdown": {
+      "formula": "civil ← 拉丁语 cīvīlis（公民的、城邦的）← cīvis（公民）",
+      "latin": "借自拉丁语 cīvīlis（属于公民或城邦的），词根为 cīvis（公民），与 cité、citoyen、civilisation 同出一源。",
+      "parts": [
+        {
+          "piece": "civ-",
+          "meaning": "公民、城邦（源自拉丁语 cīvis）",
+          "en": "civic / citizen"
+        },
+        {
+          "piece": "-il",
+          "meaning": "「属于……的」形容词后缀（源自拉丁语 -īlis）",
+          "en": "-il / -ile"
+        }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "civil",
+        "note": "完全同源：民事的、平民的、礼貌的；如 civil war（guerre civile 内战）、civil status（état civil 户籍）"
+      },
+      {
+        "en": "civilian",
+        "note": "对应法语名词化的 un civil（平民）与短语 en civil（穿便服）"
+      }
+    ],
+    "memoryImage": "牢牢盯住拉丁词根 cīvis（城邦里的普通公民），用两组反义词一眼划清界限：脱下军装面对的是「平民与民用（protection civile 民防、en civil 便衣）」；走出教堂面对的是「世俗民政与民事（mariage civil 市政厅结婚、état civil 个人户籍信息）」！",
+    "simpleTip": "词尾 l 要清晰发音（/sivil/），阴性加 e 写作 civile；填法国表格必见 l’état civil（姓名、出生日期、婚姻状况等户籍信息）。",
+    "family": [
+      {
+        "word": "une civilisation",
+        "zh": "文明",
+        "relation": "同根名词",
+        "note": "公民社会发展出的高度文化形态，如 la civilisation chinoise"
+      },
+      {
+        "word": "la civilité",
+        "zh": "礼貌、公德",
+        "relation": "同根名词",
+        "note": "原指城邦公民彼此相处的教养，其反义词 incivilité（不文明行为）在法国新闻中极高频"
+      }
+    ]
+  },
+  "classe": {
+    "breakdown": {
+      "formula": "classe ← 拉丁语 classis（古罗马按财产划分的公民等级、队列）",
+      "latin": "14 世纪借自拉丁语 classis（古罗马公民分等、兵团队列），最初指社会或行政级别，随后进入学校体系成为「班级」。",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "class",
+        "note": "拼写几乎相同，几乎所有核心义项（班级、社会阶层、舱位等级、优雅气派）全部同步对应！"
+      },
+      {
+        "en": "classic",
+        "note": "源自同一词根 classis：古罗马「第一等级的、最高标准的」作品就成了经典（classique）"
+      }
+    ],
+    "memoryImage": "古罗马广场上按等级排成整齐方阵的公民队列叫 classis——搬进学校就是按年龄分好的「班级（une classe）」，搬进社会学就是「阶层（la classe moyenne）」，搬进高铁飞机就是「舱位等级（première classe）」，而出类拔萃的气质就成了法国人嘴里的最高赞美 avoir la classe（真有范儿）！",
+    "simpleTip": "阴性名词 une classe；「教室」通常说 une salle de classe，「上课」可以说 en classe，而「有格调」是 avoir la classe。",
+    "family": [
+      {
+        "word": "classer",
+        "zh": "分类、整理归档、排定名次",
+        "relation": "派生动词",
+        "note": "把文件分门别类放进文件夹就是 classer des documents"
+      },
+      {
+        "word": "un classement",
+        "zh": "排名、榜单、分类",
+        "relation": "派生名词",
+        "note": "体育积分榜或大学排行榜都叫 un classement"
+      }
+    ],
+    "derivedCollocations": [
+      {
+        "word": "une classe",
+        "pos": "阴性名词",
+        "intro": "涵盖校园、旅行与口语的实用高频搭配：",
+        "items": [
+          {
+            "fr": "une salle de classe",
+            "zh": "教室"
+          },
+          {
+            "fr": "un camarade de classe",
+            "zh": "同班同学"
+          },
+          {
+            "fr": "voyager en première classe",
+            "zh": "乘头等舱／一等座旅行"
+          },
+          {
+            "fr": "avoir la classe",
+            "zh": "很有范儿、气派优雅"
+          }
+        ]
+      }
+    ]
+  },
+  "clé": {
+    "breakdown": {
+      "formula": "clé（亦作 clef）← 古法语 clef ← 拉丁语 clāvis（钥匙、门闩）",
+      "latin": "继承自拉丁语 clāvis（钥匙、门闩）；词尾 f 早已停止发音，故现代法语普遍拼作 clé，传统拼写 clef 依然有效。",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "clef",
+        "note": "英语直接借用法语旧拼写专门表示音乐「谱号」（如 treble clef 高音谱号）"
+      },
+      {
+        "en": "clavicle",
+        "note": "医学词「锁骨」，来自拉丁语 clāvicula（小钥匙），因形状类似古罗马 S 形钥匙"
+      }
+    ],
+    "memoryImage": "把一把金属钥匙插进锁眼轻轻一拧：拧开家门是日常钥匙，拧开人生难题是「关键（la clé du succès）」，拧开紧固螺母的是「扳手（une clé à molette）」，插进电脑接口读取资料的是「U 盘（une clé USB）」，解开五线谱音高密码的则是「谱号（la clé de sol）」！",
+    "simpleTip": "阴性名词 une clé；clé 与 clef 完全同义同音（都读 /kle/，f 永远不发音），现代日常优先写 clé；「锁门」说 fermer à clé。",
+    "family": [
+      {
+        "word": "un clavier",
+        "zh": "键盘（电脑或钢琴）",
+        "relation": "同根名词",
+        "note": "源自拉丁语 clāvis：最早指挂钥匙的环，后用来称呼琴键排列整齐的键盘"
+      },
+      {
+        "word": "une clef",
+        "zh": "钥匙（传统拼写）",
+        "relation": "拼写变体",
+        "note": "与 clé 完全等价且同音，文学作品或固定表达（如 mot-clef）中仍常见"
+      }
+    ],
+    "derivedCollocations": [
+      {
+        "word": "une clé",
+        "pos": "阴性名词",
+        "intro": "生活与职场高频组合：",
+        "items": [
+          {
+            "fr": "fermer à clé",
+            "zh": "用钥匙锁上"
+          },
+          {
+            "fr": "une clé USB",
+            "zh": "U盘"
+          },
+          {
+            "fr": "la clé du succès",
+            "zh": "成功的关键"
+          },
+          {
+            "fr": "un projet clé en main",
+            "zh": "拎包入住／一站式交钥匙项目"
+          }
+        ]
+      }
+    ]
+  },
+  "client": {
+    "breakdown": {
+      "formula": "client ← 拉丁语 cliēns（门客、依附者）",
+      "latin": "借自拉丁语 cliēns（受罗马贵族庇护的门客、追随者），词源学者多将其与 clināre（倾斜、依靠）联系起来。",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "client",
+        "note": "同源词，但使用面比英语更广：英语买面包说 customer、请律师才说 client；法语一个 client 统统包圆！"
+      }
+    ],
+    "memoryImage": "在古罗马，遇到官司或生计困难时靠向权贵寻求庇护的门客叫 cliēns；后来演变成委托律师、银行的「客户」，而在现代法语里，不管你是走进面包店买法棍、坐进咖啡馆点浓缩，还是去银行开户，你统统都是 un client！",
+    "simpleTip": "阳性末尾 -t 静音、-ent 发鼻音（/klijɑ̃/）；阴性 une cliente 才把 /t/ 清晰念出来（/klijɑ̃t/）。",
+    "family": [
+      {
+        "word": "une clientèle",
+        "zh": "顾客群、客源、老主顾",
+        "relation": "派生名词",
+        "note": "集合名词，指一家商店或企业的全体客源，如 fidéliser sa clientèle（留住客源）"
+      }
+    ]
+  },
+  "climat": {
+    "breakdown": {
+      "formula": "climat ← 拉丁语 clima ← 古希腊语 klíma（倾斜度、地球纬度带）",
+      "latin": "经拉丁语 clima 借自古希腊语 klíma（原指太阳光线照射大地的倾斜角与纬度区带，由此引申为当地气候）。",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "climate",
+        "note": "完全同源，法语拼写没有词尾 -e，且词尾 -t 静音（/klima/）"
+      },
+      {
+        "en": "incline / decline",
+        "note": "共享古希腊／印欧词根「倾斜」：正是阳光倾斜角的不同，造就了地球上冷暖各异的气候！"
+      }
+    ],
+    "memoryImage": "古希腊天文学家发现，太阳光照射地面的倾斜角度（klíma）决定了一个地方四季是冷是热，这就是大自然的「气候（le climat）」。把这个冷暖气象搬进公司、家庭或社会，人与人之间是温暖信任还是剑拔弩张，就自然成了「氛围（un climat de confiance）」！",
+    "simpleTip": "阳性名词 un climat，末尾 -t 不发音（/klima/）；说「今天天气好不好」用 le temps，说「某地常年气候」才用 le climat。",
+    "family": [
+      {
+        "word": "climatique",
+        "zh": "气候的",
+        "relation": "派生形容词",
+        "note": "新闻最高频搭配：le changement climatique / le réchauffement climatique（气候变化／全球变暖）"
+      }
+    ],
+    "contrast": {
+      "title": "「气候／天气／天气预报」辨析",
+      "items": [
+        {
+          "fr": "un climat",
+          "zh": "（长期）气候；氛围",
+          "diff": "指一个地区常年的天气规律，或人际与社会的整体气氛。"
+        },
+        {
+          "fr": "le temps",
+          "zh": "（当下）天气；时间",
+          "diff": "指今天此刻刮风下雨还是晴朗（Quel temps fait-il ?）。"
+        },
+        {
+          "fr": "la météo",
+          "zh": "天气预报、气象",
+          "diff": "météorologie 的口语缩写，指每天查看的天气预报（regarder la météo）。"
+        }
+      ]
+    }
+  },
+  "coiffure": {
+    "breakdown": {
+      "formula": "coiffure = coiff(er)（梳头、戴帽饰）+ -ure（结果／技艺后缀）",
+      "latin": "派生自动词 coiffer（整理头发、戴头巾），其词根 une coiffe 来自晚期拉丁语 cofea（头盔、软帽）。",
+      "parts": [
+        {
+          "piece": "coiff(er)",
+          "meaning": "梳头、做发型（原指戴头巾或帽饰）",
+          "en": "coif / style hair"
+        },
+        {
+          "piece": "-ure",
+          "meaning": "表示结果、状态或成品的阴性名词后缀",
+          "en": "-ure"
+        }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "coiffure",
+        "note": "英语直接借用法语原词，用来指代考究精致的发型"
+      },
+      {
+        "en": "coiffeur",
+        "note": "英语亦借用指美发师，对应法语 un coiffeur"
+      }
+    ],
+    "memoryImage": "中世纪的法国人出门重视头顶礼仪，要先戴好精致的头巾或软帽（une coiffe）；后来这股对头顶造型的讲究落到了头发上，整理出的漂亮发式就是 une coiffure，打理发型的理发师是 un coiffeur，街边的理发店则是 un salon de coiffure！",
+    "simpleTip": "以 -ure 结尾常为阴性（une coiffure）；去理发最地道的说法是 aller chez le coiffeur（去理发师那儿）。",
+    "family": [
+      {
+        "word": "un coiffeur",
+        "zh": "理发师、美发师（阴性 une coiffeuse）",
+        "relation": "同根名词",
+        "note": "高频实用表达：prendre rendez-vous chez le coiffeur（预约理发）"
+      }
+    ]
+  },
+  "collier": {
+    "breakdown": {
+      "formula": "collier ← 古法语 colier ← 拉丁语 collāre = coll(um)（脖子）+ -āre",
+      "latin": "继承自拉丁语 collāre（套在脖子上的圈），派生自 collum（颈部，即法语 cou 与 col）。",
+      "parts": [
+        {
+          "piece": "coll-",
+          "meaning": "脖子、颈部（源自拉丁语 collum）",
+          "en": "collar"
+        },
+        {
+          "piece": "-ier",
+          "meaning": "物品名词后缀",
+          "en": "-ar"
+        }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "collar",
+        "note": "半假朋友提醒！英语 collar 管「衬衫衣领」和「宠物项圈」，不管珠宝项链；法语 collier 管「珠宝项链」和「宠物项圈」，而衣服的领子要用 un col！",
+        "falseFriend": true
+      }
+    ],
+    "memoryImage": "锁定词根 col / cou（脖子），一幅清晰的画就出来了：凡是一圈套在脖子上的独立物件都叫 un collier——戴在人脖子上闪闪发光的是「项链」，戴在猫狗脖子上挂名牌的是「项圈」；至于缝在衬衫上的衣领，法语简短地叫 un col！",
+    "simpleTip": "记住分工：un cou（脖子）、un col（衣领）、un collier（项链／宠物项圈），全是阳性名词，三个词一串记牢！",
+    "family": [
+      {
+        "word": "un col",
+        "zh": "衣领；山口",
+        "relation": "同根名词",
+        "note": "保留了拉丁词根 collum 的原始拼写，既指衬衫领子也指两山之间如脖子般的山口"
+      },
+      {
+        "word": "un cou",
+        "zh": "脖子、颈部",
+        "relation": "同根名词",
+        "note": "拉丁语 collum 的自然口语演变，指人体或动物的脖子"
+      }
+    ]
+  },
+  "combien": {
+    "breakdown": {
+      "formula": "combien = com(me)（多么、如何）+ bien（很、相当）",
+      "latin": "继承自古法语 combien，由 comme（拉丁语 quōmodo）与 bien（拉丁语 bene）粘合而成，字面意为「多么地高／多」。",
+      "parts": [
+        {
+          "piece": "com(me)",
+          "meaning": "多么、如何",
+          "en": "how"
+        },
+        {
+          "piece": "bien",
+          "meaning": "很、非常（表程度）",
+          "en": "well / much"
+        }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "how much / how many",
+        "note": "英语要分可数不可数，法语省心得多：一个 combien 全包，接名词时统一用 combien de！"
+      }
+    ],
+    "memoryImage": "拆成 com(me)（多么）+ bien（很）就能看懂它骨子里的感叹基因——「究竟有多高／有多少」。问价钱脱口而出 C’est combien ?，问数量牢记一条铁律：combien 后面永远只接光秃秃的 de（或 d’），绝对不能出现 des、du、de la！",
+    "simpleTip": "语法铁律：combien de + 复数或不可数名词（combien de temps / combien d’amis），绝不能说 *combien des amis！",
+    "family": [
+      {
+        "word": "comme",
+        "zh": "像、作为、因为、多么",
+        "relation": "构词成分",
+        "note": "combien 的前半截，保留「如何、多么」的含义"
+      },
+      {
+        "word": "bien",
+        "zh": "好、很、相当",
+        "relation": "构词成分",
+        "note": "combien 的后半截，在古法语里常用来加强数量或程度"
+      }
+    ]
+  },
+  "commande": {
+    "breakdown": {
+      "formula": "commande ← 动词 commander（订购、下令）的阴性名词化 = com- + mand(er)",
+      "latin": "由动词 commander 派生，根源为拉丁语 commendāre / mandāre（交托到手里、委任下令）。",
+      "parts": [
+        {
+          "piece": "com-",
+          "meaning": "完全、加强语气",
+          "en": "com-"
+        },
+        {
+          "piece": "mande",
+          "meaning": "委任、下达指令（源自拉丁语 mandāre）",
+          "en": "mandate / command"
+        }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "command",
+        "note": "高频语义偏移！英语 command 多指军事或系统「命令、指挥」；法语 une commande 在日常生活中最常指网购的「订单」和餐厅的「点单」（对应英语 order）！",
+        "falseFriend": true
+      }
+    ],
+    "memoryImage": "把 commande 看成「发出去让对方执行的一纸指令」：发给电商仓库的就是「订单（passer une commande 下单）」，发给餐厅后厨的就是「点单（prendre la commande）」，而发给飞机或电视的操纵按钮就是「控制装置（les commandes）」——远程发指令的遥控器正是 une télécommande！",
+    "simpleTip": "阴性名词 une commande；网购或商店「下单」地道动词搭配不是 *faire，而是 passer une commande！",
+    "family": [
+      {
+        "word": "décommander",
+        "zh": "取消预约、退订、撤销订单",
+        "relation": "反义派生词",
+        "note": "前缀 dé- 表示撤销，常用于取消已订好的餐位、约会或货物"
+      },
+      {
+        "word": "un commandant",
+        "zh": "指挥官、机长、船长、少校",
+        "relation": "同根名词",
+        "note": "保留了 commander「统率指挥」那一支含义，民航机长叫 le commandant de bord"
+      }
+    ],
+    "derivedCollocations": [
+      {
+        "word": "une commande",
+        "pos": "阴性名词",
+        "intro": "购物、点餐与职场常用搭配：",
+        "items": [
+          {
+            "fr": "passer une commande",
+            "zh": "下单、订购"
+          },
+          {
+            "fr": "prendre la commande",
+            "zh": "（服务员）点单"
+          },
+          {
+            "fr": "annuler une commande",
+            "zh": "取消订单"
+          },
+          {
+            "fr": "être aux commandes",
+            "zh": "掌舵、全权掌控局面"
+          }
+        ]
+      }
+    ]
+  },
+  "comme": {
+    "breakdown": {
+      "formula": "comme ← 古法语 come ← 拉丁语 quōmodo（以何种方式、如何）",
+      "latin": "继承自拉丁语疑问与关系副词 quōmodo（quō「何种」+ modō「方式」），经古法语 come 简化定型为 comme。",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "like / as / since / how",
+        "note": "英语要动用四个词，法语一把瑞士军刀 comme 全部胜任，靠在句子里的位置来区分含义！"
+      }
+    ],
+    "memoryImage": "记住 comme 的「站位读心术」：它站在句中连接两个事物，是「像……一样」或「作为……（后常省冠词）」；它昂首站在句首引出整条理由，必是「因为、既然（Comme il pleut...）」；站在句首配个感叹号，则是陶醉惊呼「多么……呀（Comme c’est beau !）」！",
+    "simpleTip": "表「因为」时 comme 必须放句首（绝不放句中，句中用 parce que）；表「作为某种职业」后不加冠词（travailler comme guide）。",
+    "family": [
+      {
+        "word": "comment",
+        "zh": "怎么、如何",
+        "relation": "派生词",
+        "note": "comme + 副词后缀 -ment，专门负责提问「以何种方式」"
+      },
+      {
+        "word": "combien",
+        "zh": "多少、多么",
+        "relation": "复合词",
+        "note": "comme + bien 融合而成，专门询问数量和价格"
+      }
+    ]
+  },
+  "comment": {
+    "breakdown": {
+      "formula": "comment = com(me)（如何）+ -ment（方式副词后缀）",
+      "latin": "继承自古法语 coment，由 comme（拉丁语 quōmodo）加上方式副词后缀 -ment（拉丁语 mente「以……心态／方式」）构成。",
+      "parts": [
+        {
+          "piece": "com(me)",
+          "meaning": "如何、以何种方式",
+          "en": "how / as"
+        },
+        {
+          "piece": "-ment",
+          "meaning": "副词后缀（源自拉丁语 mente）",
+          "en": "-ly"
+        }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "comment",
+        "note": "头号拼写假朋友！英语 comment 是「评论」，对应的法语是 un commentaire / commenter；法语 comment 是疑问副词「怎么、如何」，与评论毫无关系！",
+        "falseFriend": true
+      }
+    ],
+    "memoryImage": "千万别被它与英语 comment 长得一模一样骗走——它不是「评论」，而是 comme + -ment（以什么方式）=「怎么、如何」！法语里问候、问路、问名字全靠它打头阵：Comment ça va ?（你好吗？）、Comment tu t’appelles ?（你叫什么名字？直译「你怎么称呼自己？」）。",
+    "simpleTip": "词尾 -t 静音（/kɔmɑ̃/）；看到 comment 立刻翻译成「怎么／如何」，想说「评论」必须用 commenter 或 un commentaire。",
+    "family": [
+      {
+        "word": "comme",
+        "zh": "像、作为、因为",
+        "relation": "词根连词",
+        "note": "comment 正是由 comme 加方式副词后缀 -ment 演化而来"
+      },
+      {
+        "word": "combien",
+        "zh": "多少",
+        "relation": "同根疑问词",
+        "note": "同出自 comme，combien 问数量价格，comment 问方式状况"
+      }
+    ],
+    "contrast": {
+      "title": "「comment」拼写假朋友辨析",
+      "items": [
+        {
+          "fr": "comment",
+          "zh": "怎么、如何（疑问副词）",
+          "diff": "源自 comme + -ment，用来问方式或表惊讶（Comment ?），绝不是评论。"
+        },
+        {
+          "fr": "commenter",
+          "zh": "评论、解说（动词）",
+          "diff": "源自拉丁语 commentārī，这才是英语动词 comment 的真正法语对应词。"
+        }
+      ]
+    }
+  },
+  "commerçant": {
+    "breakdown": {
+      "formula": "commerçant = commerç(er)（经商）+ -ant（现在分词／从业者与形容词后缀）",
+      "latin": "由动词 commercer（经商，源自拉丁语 commercium 贸易）的现在分词转化而来；在元音 a 前加软音符 ç 以维持 /s/ 音。",
+      "parts": [
+        {
+          "piece": "commerç-",
+          "meaning": "贸易、经商（加 ç 保持 /s/ 音）",
+          "en": "commerce"
+        },
+        {
+          "piece": "-ant",
+          "meaning": "表示从业者或特性的后缀",
+          "en": "-ant / -ing"
+        }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "merchant",
+        "note": "共享同一拉丁词根 merx（商品），对应法语 un marchand；而法语街边开店的小老板最常用 un commerçant"
+      },
+      {
+        "en": "commercial",
+        "note": "同根形容词，但注意：形容一条街道「商铺林立热闹」法语爱说 une rue commerçante，而非 *commerciale"
+      }
+    ],
+    "memoryImage": "漫步在法国小镇街头，面包店、花店、奶酪店和书店的老板们统称 les commerçants，而像这样满街铺面热闹好逛的街道就叫 une rue commerçante！记住看到 a 前必须给 c 挂上小钩子 ç，否则读音会变成刺耳的 /k/！",
+    "simpleTip": "绝别漏写软音符 ç！形容商业街用 une rue commerçante，夸老板热情周到会做生意说 il est très commerçant。",
+    "family": [
+      {
+        "word": "le commerce",
+        "zh": "商业、贸易；商铺",
+        "relation": "词根名词",
+        "note": "单数抽象表商业贸易，可数 un commerce 指一家具体门店"
+      },
+      {
+        "word": "commercer",
+        "zh": "经商、做贸易",
+        "relation": "同根动词",
+        "note": "commerçant 正是它的现在分词名词化与形容词化"
+      },
+      {
+        "word": "commercial",
+        "zh": "商业的；销售代表",
+        "relation": "同根词",
+        "note": "侧重商业制度、商场（centre commercial）或职场销售员"
+      },
+      {
+        "word": "un marchand",
+        "zh": "商贩、摊主",
+        "relation": "同根词",
+        "note": "同样源自拉丁语 merx（商品），多指菜市场或街头摊贩（marchand de glaces）"
+      }
+    ]
+  },
+  "commerce": {
+    "breakdown": {
+      "formula": "commerce ← 拉丁语 commercium = com-（互相）+ merx（商品）",
+      "latin": "借自拉丁语 commercium（贸易、互通有无），由前缀 com-（共同、互相）与名词 merx（商品、货物）构成。",
+      "parts": [
+        {
+          "piece": "com-",
+          "meaning": "互相、共同",
+          "en": "com-"
+        },
+        {
+          "piece": "merc(e)",
+          "meaning": "商品、货物（源自拉丁语 merx）",
+          "en": "merchandise / market"
+        }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "commerce",
+        "note": "拼写完全一致，表「商业、贸易」；但法语 un commerce 还能具体数出「一家商铺」，英语不能说 *a commerce"
+      },
+      {
+        "en": "market / merchandise / mercy",
+        "note": "全部共享拉丁词根 merx（商品、报酬）——连法语的 merci（谢谢）最初也来自 mercēs（报酬、恩惠）！"
+      }
+    ],
+    "memoryImage": "想象市集上两人你交货、我付钱，彼此互相（com-）交换商品（merx），这就诞生了 commerce！把它放到宏观新闻里是不可数的 le commerce（商业贸易），把它放进日常街巷里数门面就是法国人挂在嘴边的 les petits commerces（街边小店）和 un commerce de proximité（社区便利小店）！",
+    "simpleTip": "阳性名词 le commerce（千万别被词尾 -e 骗成阴性！）；在法国日常里 des commerces 极常指「各类商铺门店」。",
+    "family": [
+      {
+        "word": "un commerçant",
+        "zh": "店主、商户；商业繁华的",
+        "relation": "同根词",
+        "note": "开店做生意的个体商户，常见于 les commerçants locaux"
+      },
+      {
+        "word": "commercial",
+        "zh": "商业的；销售代表",
+        "relation": "派生词",
+        "note": "如 un centre commercial（购物中心）、un commercial（业务员）"
+      },
+      {
+        "word": "un marché",
+        "zh": "市场、露天集市",
+        "relation": "同根词",
+        "note": "同样源自拉丁语 merx（商品），指买卖货物的场所"
+      },
+      {
+        "word": "merci",
+        "zh": "谢谢",
+        "relation": "远源同根词",
+        "note": "源自拉丁语 mercēs（酬谢、恩惠），与 merx 同源"
+      }
+    ],
+    "derivedCollocations": [
+      {
+        "word": "le commerce",
+        "pos": "阳性名词",
+        "intro": "经济与法国日常生活高频搭配：",
+        "items": [
+          {
+            "fr": "un commerce de proximité",
+            "zh": "社区小店、便民商铺"
+          },
+          {
+            "fr": "le commerce équitable",
+            "zh": "公平贸易"
+          },
+          {
+            "fr": "le commerce en ligne",
+            "zh": "电子商务、网购"
+          },
+          {
+            "fr": "une école de commerce",
+            "zh": "商学院"
+          }
+        ]
+      }
+    ]
+  },
+  "commercial": {
+    "breakdown": {
+      "formula": "commercial = commerc(e)（商业）+ -ial（形容词后缀）",
+      "latin": "由法语名词 commerce（源自拉丁语 commercium）加上形容词后缀 -ial（表「属于……的」）构成。",
+      "parts": [
+        {
+          "piece": "commerc(e)",
+          "meaning": "商业、贸易",
+          "en": "commerce"
+        },
+        {
+          "piece": "-ial",
+          "meaning": "「……的」形容词后缀",
+          "en": "-ial"
+        }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "commercial",
+        "note": "名词义假朋友陷阱！英语里 a commercial 是「电视／广播广告」；法语里 un commercial 却是「销售代表、业务员」，广告法语叫 une publicité（简称 une pub）！",
+        "falseFriend": true
+      }
+    ],
+    "memoryImage": "把 commercial 的两大现代画面印在脑海：周末去逛的大型商场是 un centre commercial（购物中心），而在企业里奔波拜访客户、签下订单的销售员就是 un commercial / une commerciale！别忘了 -al 形容词阳性复数爱变身：des centres commerciaux！",
+    "simpleTip": "阳性复数变 -aux（commerciaux），阴性加 e（commerciale / commerciales）；想说「广告」千万别用 commercial，要用 une publicité。",
+    "family": [
+      {
+        "word": "le commerce",
+        "zh": "商业、贸易、商铺",
+        "relation": "词根名词",
+        "note": "commercial 的构词基础，如 une école de commerce（商学院）"
+      },
+      {
+        "word": "un commerçant",
+        "zh": "店主；商铺林立的",
+        "relation": "同根词",
+        "note": "街区零售店主与热闹商业街（rue commerçante）用它"
+      },
+      {
+        "word": "commercer",
+        "zh": "经商、通商",
+        "relation": "同根动词",
+        "note": "表从事贸易往来"
+      }
+    ]
+  },
+  "commune": {
+    "breakdown": {
+      "formula": "commune ← 拉丁语 commūnis（共同的）= com-（共同）+ mūnus（职责、公共事务）",
+      "latin": "形容词 commun（拉丁语 commūnis）的阴性形式名词化；中世纪指市民团结起来争取自治权、共同管理公共事务的自治市镇。",
+      "parts": [
+        {
+          "piece": "com-",
+          "meaning": "共同、一起",
+          "en": "com-"
+        },
+        {
+          "piece": "mun(e)",
+          "meaning": "公共职责、共有事务（源自拉丁语 mūnus）",
+          "en": "common / municipal"
+        }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "commune",
+        "note": "注意法国国情差！英语 commune 多指「公社、集体生活社区」；在法国新闻和行政体系里，une commune 是最基础的「市镇」行政区划，全法共有三万多个！",
+        "falseFriend": true
+      },
+      {
+        "en": "common / municipal",
+        "note": "同源于拉丁语 commūnis 与 mūnus（公共事务）：市政厅管辖的范围正是一个 commune"
+      }
+    ],
+    "memoryImage": "读法国新闻或地理文章时，把 une commune 从「人民公社」的中文旧印象里解放出来：它是法国地图上最细密的基本行政格子「市镇」——无论繁华的巴黎大都市，还是山谷里只有五十户人家的宁静小村，每一个 commune 都有自己的市长（le maire）和市政厅（la mairie）！",
+    "simpleTip": "看到 la / une commune 先反应为法国基层行政区「市镇」；放在阴性名词后面时（une langue commune），它则是形容词 commun 的阴性「共同的」。",
+    "family": [
+      {
+        "word": "commun",
+        "zh": "共同的、共有的、普通的",
+        "relation": "同源形容词",
+        "note": "如 les transports en commun（公共交通）、un point commun（共同点）"
+      },
+      {
+        "word": "communal",
+        "zh": "市镇的、镇属的",
+        "relation": "派生形容词",
+        "note": "常见于 l’école communale（镇立小学）、la salle communale（镇民活动室）"
+      },
+      {
+        "word": "communiquer",
+        "zh": "交流、告知、相通",
+        "relation": "同根动词",
+        "note": "字面意即「把信息变成大家共同（commun）知道的」"
+      }
+    ]
+  },
+  "complètement": {
+    "breakdown": {
+      "formula": "complètement = complète（complet 的阴性）+ -ment（副词后缀）",
+      "latin": "由形容词 complet（借自拉丁语 complētus = com- 彻底 + plēre 填满）的阴性形式 complète 加 -ment 构成。",
+      "parts": [
+        {
+          "piece": "complète",
+          "meaning": "完整的、满的（complet 的阴性）",
+          "en": "complete"
+        },
+        {
+          "piece": "-ment",
+          "meaning": "方式与程度副词后缀「……地」",
+          "en": "-ly"
+        }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "completely",
+        "note": "完全同源且用法几乎 100% 对应：完全地、彻底地"
+      }
+    ],
+    "memoryImage": "词根 plē- 和法语 plein（满的）是一家子：把一只杯子从底到顶彻彻底底（com-）灌满，一滴空隙都不留，就是 complètement！记住拼写小机关：法语副词由阴性形容词派生，complet 变阴性时 e 头上必须戴开口音符 è（complète），再贴上 -ment 就成了 complètement！",
+    "simpleTip": "千万别漏掉 è 上的抑音符（complètement）！它常紧挨在动词或形容词前加强语气：j’ai complètement oublié（我彻底忘了）。",
+    "family": [
+      {
+        "word": "complet",
+        "zh": "完整的、全套的、客满的",
+        "relation": "词根形容词",
+        "note": "酒店或火车票卖光时招牌上写的就是 COMPLET（已满）"
+      },
+      {
+        "word": "compléter",
+        "zh": "补充、填完（表格）、补齐",
+        "relation": "同根动词",
+        "note": "把欠缺的部分补满，如 compléter un formulaire（填写表格）"
+      },
+      {
+        "word": "incomplet",
+        "zh": "不完整的、残缺的",
+        "relation": "反义同根词",
+        "note": "加否定前缀 in-，如 un dossier incomplet（材料不齐的档案）"
+      }
+    ]
+  },
+  "comportement": {
+    "breakdown": {
+      "formula": "comportement = com- + porte(r)（携带、举止）+ -ment（名词后缀）",
+      "latin": "由动词 se comporter（表现、举止，源自拉丁语 comportāre = com- 一起 + portāre 携带）加名词后缀 -ment 派生。",
+      "parts": [
+        {
+          "piece": "com-",
+          "meaning": "一起、整体地",
+          "en": "com-"
+        },
+        {
+          "piece": "porte(r)",
+          "meaning": "携带、承载（引申为「如何拿捏自己的仪态」）",
+          "en": "port / deportment"
+        },
+        {
+          "piece": "-ment",
+          "meaning": "行为或方式名词后缀",
+          "en": "-ment"
+        }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "deportment",
+        "note": "同根词（仪态、举止），共享拉丁语 portāre（携带）"
+      },
+      {
+        "en": "component",
+        "note": "警惕拼写误读！comportement 意思是「行为、举止」（英语 behavior），不是「组件」（法语组件叫 un composant）！",
+        "falseFriend": true
+      }
+    ],
+    "memoryImage": "一眼认出藏在词肚子里的 porter（携带、端着）：一个人平时怎么「端着、拿捏自己（se comporter）」，呈现在旁人眼里的言谈举止，就是他的 un comportement（行为、举止）！不管是孩子的礼貌举动、消费者的购物习惯，还是动物的习性，全都可以用它！",
+    "simpleTip": "阳性名词 un comportement；常用动词搭配 avoir / adopter un bon comportement（表现良好／采取恰当行为）。",
+    "family": [
+      {
+        "word": "se comporter",
+        "zh": "表现、举止（常接副词 bien / mal）",
+        "relation": "词根动词",
+        "note": "最常用搭配：il se comporte bien（他表现很好）"
+      },
+      {
+        "word": "porter",
+        "zh": "携带、搬运、穿着",
+        "relation": "核心词根",
+        "note": "comportement 的词根动词，引申为「带着某种姿态示人」"
+      },
+      {
+        "word": "apporter",
+        "zh": "带来、提供",
+        "relation": "同根动词",
+        "note": "a(d)-（朝向）+ porter（带），同属超高频 porter 大家族"
+      }
+    ],
+    "contrast": {
+      "title": "「行为／态度」易混词辨析",
+      "items": [
+        {
+          "fr": "un comportement",
+          "zh": "行为、举止",
+          "diff": "偏重外在可观察到的具体做法、习惯与反应方式。"
+        },
+        {
+          "fr": "une attitude",
+          "zh": "态度、姿态",
+          "diff": "偏重内心所持的立场、神态或待人接物的姿态。"
+        }
+      ]
+    }
+  },
+  "compte": {
+    "breakdown": {
+      "formula": "compte ← 古法语 conte ← 动词 compter ← 拉丁语 computāre（核算、计算）",
+      "latin": "由动词 compter 派生的名词；古法语中「账目」与「故事」曾同拼作 conte，后人为向拉丁语 computāre 靠拢而在「账目」义中补入静音字母 p。",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "account",
+        "note": "借自古法语 aconte，与法语 compte 共享「银行账户、账目、汇报」全套义项！"
+      },
+      {
+        "en": "computer",
+        "note": "来自同一拉丁词根 computāre（计算）：电脑最初的本职工作就是算账和计数"
+      }
+    ],
+    "memoryImage": "那个永远不发音的字母 p 是你的超级记忆路标：带着 p（像一枚硬币或算盘珠）的 un compte 专管钱、账户和算账，不带 p 的 un conte 才是睡前听的童话故事！另外把高频短语拆开顿悟：se rendre compte de 字面就是「把账目交还给自己核对」，也就是「意识到」；tenir compte de 是「把某项算进账里」，即「考虑到」！",
+    "simpleTip": "字母 p 永远静音（读 /kɔ̃t/，与 conte 同音）；必背三大黄金短语：se rendre compte de（意识到）、tenir compte de（考虑到）、en fin de compte（归根结底）。",
+    "family": [
+      {
+        "word": "un comptable",
+        "zh": "会计师（阴阳性同形）",
+        "relation": "派生名词",
+        "note": "专门替公司或个人管 compte（账目）的专业人士"
+      },
+      {
+        "word": "la comptabilité",
+        "zh": "会计、账务、财务部门",
+        "relation": "派生名词",
+        "note": "管理账目的学科或公司里的财务部"
+      }
+    ],
+    "derivedCollocations": [
+      {
+        "word": "un compte",
+        "pos": "阳性名词",
+        "intro": "A2 到 B2 阅读与口语避不开的超高频组合：",
+        "items": [
+          {
+            "fr": "un compte bancaire",
+            "zh": "银行账户"
+          },
+          {
+            "fr": "se rendre compte de",
+            "zh": "意识到、察觉到"
+          },
+          {
+            "fr": "tenir compte de",
+            "zh": "考虑到、顾及"
+          },
+          {
+            "fr": "un compte rendu",
+            "zh": "报告、会议纪要"
+          }
+        ]
+      }
+    ]
+  },
+  "concept": {
+    "breakdown": {
+      "formula": "concept ← 拉丁语 conceptus = con-（全面聚合）+ capere（抓住、容纳）",
+      "latin": "借自拉丁语 conceptus（构想、念头、孕育），来自 concipere（con- 一起 + capere 抓住、领会）。",
+      "parts": [
+        {
+          "piece": "con-",
+          "meaning": "聚拢、全面",
+          "en": "con-"
+        },
+        {
+          "piece": "-cept",
+          "meaning": "抓住、容纳（源自拉丁语 capere）",
+          "en": "accept / concept"
+        }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "concept",
+        "note": "拼写与核心含义完全一致：概念、构想、商业新理念"
+      },
+      {
+        "en": "conceive",
+        "note": "对应法语同根动词 concevoir（构思、设计、怀孕）"
+      }
+    ],
+    "memoryImage": "想象大脑把许多零散的具体事例一把「聚拢抓住（con- + capere）」，提炼成一颗清晰成型的新念头，这就是 un concept（概念）！记住这个词尾绝不偷懒：p 和 t 两个辅音在法语里全都清晰发出来（/kɔ̃sɛpt/）！",
+    "simpleTip": "阳性名词 un concept，词尾 -pt 两个字母都要发音（/kɔ̃sɛpt/）；商业语境里也常指新颖的「创意概念／模式」。",
+    "family": [
+      {
+        "word": "concevoir",
+        "zh": "构思、设计、理解",
+        "relation": "同根动词",
+        "note": "把想法孕育成型，如 concevoir un projet（构思设计一个项目）"
+      },
+      {
+        "word": "conceptuel",
+        "zh": "概念上的、观念的",
+        "relation": "派生形容词",
+        "note": "如 l’art conceptuel（观念艺术）"
+      },
+      {
+        "word": "percevoir",
+        "zh": "察觉、感知；征收",
+        "relation": "同根动词",
+        "note": "共享拉丁词根 capere（抓取），per- 表示穿透感知"
+      },
+      {
+        "word": "recevoir",
+        "zh": "收到、接待",
+        "relation": "同根动词",
+        "note": "同样来自 capere（接住、拿到）"
+      }
+    ]
+  },
+  "concert": {
+    "breakdown": {
+      "formula": "concert ← 意大利语 concerto ← 拉丁语 concertāre = con-（共同）+ certāre（角逐、切磋）",
+      "latin": "16 世纪借自意大利语 concerto（合奏、谐和），源自拉丁语 concertāre（共同竞奏切磋）。",
+      "parts": [
+        {
+          "piece": "con-",
+          "meaning": "共同、一起",
+          "en": "con-"
+        },
+        {
+          "piece": "cert",
+          "meaning": "角逐、配合切磋（源自拉丁语 certāre）",
+          "en": "concert"
+        }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "concert",
+        "note": "拼写与义项完全对应：音乐会，以及书面表达 in concert = de concert（协力一致）"
+      }
+    ],
+    "memoryImage": "舞台上小提琴、大提琴与管乐看似各自出彩较劲（certāre），却共同（con-）织出一场天衣无缝的合奏——这就是 un concert（音乐会）！从「众多乐手步调一致」的画面出发，就能一眼看懂书面短语 agir de concert（齐心协力、步调一致）！",
+    "simpleTip": "阳性名词 un concert，词尾 -t 静音（/kɔ̃sɛʁ/）；「去听音乐会」用 aller à un concert 或 assister à un concert。",
+    "family": [
+      {
+        "word": "concerter",
+        "zh": "与……商议协调（多用自反 se concerter）",
+        "relation": "同根动词",
+        "note": "像乐团排练对齐节拍一样共同商量对策，如 se concerter avant de décider"
+      }
+    ]
+  },
+  "concours": {
+    "breakdown": {
+      "formula": "concours ← 拉丁语 concursus = con-（共同）+ currere（奔跑）",
+      "latin": "借自拉丁语 concursus（同时奔赴、汇聚一处），来自 con-（一起）+ currere（跑，即法语 courir）。",
+      "parts": [
+        {
+          "piece": "con-",
+          "meaning": "一起、汇聚到同一点",
+          "en": "con-"
+        },
+        {
+          "piece": "cours",
+          "meaning": "奔跑、行进（源自拉丁语 currere，注意不是「课程」）",
+          "en": "course / current"
+        }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "concourse",
+        "note": "同源但义已分化！英语 concourse 是车站「大厅、人流汇集处」；法语 concours 是「竞赛、选拔考试」（对应英语 contest / competitive exam）！",
+        "falseFriend": true
+      }
+    ],
+    "memoryImage": "千万别望文生义拆成「共同的课程」！这里的 cours 是「奔跑（courir）」：想象上千名考生同时冲向同一条终点线（con- + courir），抢夺有限的录取名额——这就是法国精英教育体制里最关键的词 un concours（竞赛、择优选拔考）！",
+    "simpleTip": "单复数都带静音 -s（un concours / des concours，读 /kɔ̃kuʁ/）；通过选拔考用 réussir un concours，准备考试用 préparer un concours。",
+    "family": [
+      {
+        "word": "concourir",
+        "zh": "参加竞赛、角逐；共同促成",
+        "relation": "同根动词",
+        "note": "按 courir 变位，如 concourir pour un prix（角逐奖项）"
+      },
+      {
+        "word": "un concurrent",
+        "zh": "竞争对手、参赛者",
+        "relation": "同根名词",
+        "note": "和你一起朝同一终点奔跑的对手"
+      },
+      {
+        "word": "la concurrence",
+        "zh": "竞争、竞争同行",
+        "relation": "同根名词",
+        "note": "市场与商业领域里你追我赶的竞争"
+      },
+      {
+        "word": "courir",
+        "zh": "奔跑",
+        "relation": "核心词根",
+        "note": "concours 家族全部来自「奔跑」这一个动词画面"
+      }
+    ],
+    "contrast": {
+      "title": "法国教育「选拔考 vs 水平考」辨析",
+      "items": [
+        {
+          "fr": "un concours",
+          "zh": "选拔考试、竞赛",
+          "diff": "名额固定、按排名择优淘汰（如大学校入学考、公务员统考）。"
+        },
+        {
+          "fr": "un examen",
+          "zh": "水平考试、资格考",
+          "diff": "达到及格线即可通过，不设淘汰名额上限（如法国高考 le bac、DELF）。"
+        }
+      ]
+    }
+  },
+  "concurrence": {
+    "breakdown": {
+      "formula": "concurrence ← 中世纪拉丁语 concurrentia = con-（一起）+ currere（奔跑）+ -ence",
+      "latin": "借自中世纪拉丁语 concurrentia（同时奔向同一目标、竞争角逐），由 con- + currere（奔跑）+ 名词后缀 -ence 构成。",
+      "parts": [
+        {
+          "piece": "con-",
+          "meaning": "一起、共同",
+          "en": "con-"
+        },
+        {
+          "piece": "curr-",
+          "meaning": "奔跑（源自拉丁语 currere）",
+          "en": "current / course"
+        },
+        {
+          "piece": "-ence",
+          "meaning": "表示状态或行为的阴性名词后缀",
+          "en": "-ence"
+        }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "concurrence",
+        "note": "典型假朋友！英语 concurrence 意思是「意见一致、同时发生」；而法语 la concurrence 专指商业和市场上的「竞争、竞争对手」（对应英语 competition）！",
+        "falseFriend": true
+      }
+    ],
+    "memoryImage": "把商战想象成一场赛跑：好几家品牌同时发力，一起（con-）朝着同一批顾客的钱包飞奔（currere），谁跑得快、产品好就抢到市场——这就是 la concurrence（竞争）！见了它立刻切换「商战竞争」频道，别被英语「同意」的含义带偏！",
+    "simpleTip": "阴性名词 la concurrence；高频搭配：faire concurrence à qqn（与某人竞争）、une concurrence loyale / déloyale（公平／不正当竞争）。",
+    "family": [
+      {
+        "word": "un concurrent",
+        "zh": "竞争对手、参赛者",
+        "relation": "同根名词",
+        "note": "阴性 une concurrente，商业或比赛里的直接对手"
+      },
+      {
+        "word": "un concours",
+        "zh": "竞赛、选拔考试",
+        "relation": "同根名词",
+        "note": "同样来自「一起奔跑」，指赛事或择优考试"
+      },
+      {
+        "word": "concourir",
+        "zh": "角逐、参赛、促成",
+        "relation": "同根动词",
+        "note": "表示参加竞争或共同促成某一结果"
+      },
+      {
+        "word": "un parcours",
+        "zh": "路线、行程、经历",
+        "relation": "同根名词",
+        "note": "par-（穿过）+ cours（跑），指走过的一段路程或履历"
+      }
+    ]
+  },
+  "conducteur": {
+    "breakdown": {
+      "formula": "conducteur ← 拉丁语 conductor = con-（一起）+ dūcere（引导）+ -tor（施事者）",
+      "latin": "借自拉丁语 conductor（宾格 conductōrem，带领者、引导者），与法语动词 conduire（引导、驾驶）同源。",
+      "parts": [
+        {
+          "piece": "con-",
+          "meaning": "一起、共同",
+          "en": "con-"
+        },
+        {
+          "piece": "duct-",
+          "meaning": "引导、带领（源自拉丁语 dūcere）",
+          "en": "duct / conduct"
+        },
+        {
+          "piece": "-eur",
+          "meaning": "执行动作的人或物后缀",
+          "en": "-or"
+        }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "conductor",
+        "note": "典型半假朋友！英语 conductor 常指「乐队指挥」或「列车售票员」；法语 un conducteur 最常见的是「汽车、公交或火车驾驶员」（乐队指挥法语叫 un chef d’orchestre）！",
+        "falseFriend": true
+      }
+    ],
+    "memoryImage": "认准词根 duct / duire（引导）：手握方向盘引导车子前进的人是「驾驶员」，在电路里引导电流顺利通过的金属是「导体」，而一篇文章里牵引读者思路不跑偏的核心脉络就是 un fil conducteur（主线）！",
+    "simpleTip": "阴性不是 *-euse，而是规则的 -teur → -trice：une conductrice（女司机）；必背高分短语 un fil conducteur（主线）。",
+    "family": [
+      {
+        "word": "induire",
+        "zh": "导致、引出、推断",
+        "relation": "同根动词",
+        "note": "同样共享拉丁词根 dūcere（引导），高频表达 induire en erreur（误导）"
+      }
+    ],
+    "contrast": {
+      "title": "「司机／驾驶员」辨析",
+      "items": [
+        {
+          "fr": "un conducteur",
+          "zh": "驾驶员（泛指开车人）",
+          "diff": "强调正在驾驶车辆的动作，私家车主、公交或火车司机都可用。"
+        },
+        {
+          "fr": "un chauffeur",
+          "zh": "职业司机",
+          "diff": "专指以开车载客为职业的司机，如出租车、大巴或专车司机（chauffeur de taxi）。"
+        }
+      ]
+    }
+  },
+  "confiance": {
+    "breakdown": {
+      "formula": "confiance = con-（完全）+ fi(er)（信任）+ -ance（抽象名词后缀）",
+      "latin": "由古法语动词 confier 派生并受拉丁语 cōnfīdentia（信赖 = con- + fīdere 相信）影响定型，与后来借入的 confidence 构成「同源双生词」。",
+      "parts": [
+        {
+          "piece": "con-",
+          "meaning": "完全、彻底",
+          "en": "con-"
+        },
+        {
+          "piece": "fi-",
+          "meaning": "相信、托付（源自拉丁语 fīdere / fidēs 信念）",
+          "en": "faith / fidelity"
+        },
+        {
+          "piece": "-ance",
+          "meaning": "抽象名词后缀",
+          "en": "-ance / -ence"
+        }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "confidence",
+        "note": "双生假朋友警戒！英语 confidence（信心、信任）对应的法语是 la confiance（没有 d）；而法语里带 d 的 une confidence 意思是「私房话、秘密」！",
+        "falseFriend": true
+      }
+    ],
+    "memoryImage": "看见词干里的 fi 就联想到法语的 foi（信念）和 fidèle（忠诚）：把一颗心完完全全（con-）交出去信赖，就是 la confiance！死守两把搭配钥匙：信任别人用 faire confiance à，对自己或他人怀有信心用 avoir confiance en（绝别混用介词）！",
+    "simpleTip": "搭配铁律分清介词：faire confiance à qqn（信任某人）vs avoir confiance en qqn / en soi（对某人／自己有信心）。",
+    "family": [
+      {
+        "word": "confier",
+        "zh": "托付、交托；倾诉秘密",
+        "relation": "同根动词",
+        "note": "因为有 confiance，才放心把钥匙或心事交托给对方"
+      },
+      {
+        "word": "confiant",
+        "zh": "有信心的、信任人的",
+        "relation": "派生形容词",
+        "note": "描写心里有底、踏实乐观的状态"
+      },
+      {
+        "word": "une méfiance",
+        "zh": "不信任、猜疑、戒心",
+        "relation": "反义同根词",
+        "note": "前缀 mé- 表负面偏离，与 confiance 正好相反"
+      },
+      {
+        "word": "une confidence",
+        "zh": "秘密、私下透露的心里话",
+        "relation": "同源双生词",
+        "note": "同出自拉丁语 cōnfīdentia，带 d 的它是秘密而不是信心"
+      }
+    ],
+    "derivedCollocations": [
+      {
+        "word": "la confiance",
+        "pos": "阴性名词",
+        "intro": "人际交流与写作最常用的黄金搭配：",
+        "items": [
+          {
+            "fr": "faire confiance à quelqu’un",
+            "zh": "信任某人"
+          },
+          {
+            "fr": "avoir confiance en soi",
+            "zh": "有自信"
+          },
+          {
+            "fr": "une personne de confiance",
+            "zh": "值得信赖的人"
+          },
+          {
+            "fr": "perdre / reprendre confiance",
+            "zh": "失去／重拾信心"
+          }
+        ]
+      }
+    ]
+  },
+  "confiant": {
+    "breakdown": {
+      "formula": "confiant = con-（完全）+ fi(er)（信任）+ -ant（形容词后缀）",
+      "latin": "由古法语动词 confier（信赖，源自拉丁语 cōnfīdere）的现在分词转化而成的形容词。",
+      "parts": [
+        {
+          "piece": "con-",
+          "meaning": "完全、彻底",
+          "en": "con-"
+        },
+        {
+          "piece": "fi-",
+          "meaning": "信任、相信（源自拉丁语 fīdere）",
+          "en": "faith / fidelity"
+        },
+        {
+          "piece": "-ant",
+          "meaning": "现在分词形容词后缀",
+          "en": "-ant / -ent"
+        }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "confident",
+        "note": "同源对应「有信心的」；但拼写千万别手滑写成 *confident——法语 un confident 是名词「知己、听你倾诉秘密的挚友」！",
+        "falseFriend": true
+      }
+    ],
+    "memoryImage": "用尾巴字母一秒区分这对易混词：结尾是 -iant（跟 confiance 一样没有 d）的 confiant 是「心里笃定、有信心的」心态；结尾带 d 的 un confident 则是「帮你保守秘密（confidence）的知己好友」！",
+    "simpleTip": "拼写牢记没有 d（confiant / confiante）；表达「对……有信心」常用 être confiant pour / dans + 名词（如 je suis confiant pour l’avenir）。",
+    "family": [
+      {
+        "word": "une confiance",
+        "zh": "信任、信心",
+        "relation": "同根名词",
+        "note": "avoir confiance（有信心）与 être confiant（有信心的）可以自由互换"
+      },
+      {
+        "word": "confier",
+        "zh": "托付、倾诉",
+        "relation": "同根动词",
+        "note": "confiant 的词源动词"
+      },
+      {
+        "word": "un confident",
+        "zh": "知己、倾诉对象",
+        "relation": "同源易混词",
+        "note": "带 d 的名词，专门指你敢向其吐露心事的密友"
+      },
+      {
+        "word": "une méfiance",
+        "zh": "戒心、不信任",
+        "relation": "反义同根词",
+        "note": "对应反义形容词 méfiant（多疑的、有戒心的）"
+      }
+    ]
+  },
+  "confidence": {
+    "breakdown": {
+      "formula": "confidence ← 拉丁语 cōnfīdentia = con-（完全）+ fīdere（信任）+ -entia",
+      "latin": "16 世纪直接借自拉丁语 cōnfīdentia（信赖、交底），与较早形成的 confiance 是一对语义分化的「同源双生词」。",
+      "parts": [
+        {
+          "piece": "con-",
+          "meaning": "完全、彻底",
+          "en": "con-"
+        },
+        {
+          "piece": "fid-",
+          "meaning": "信任、忠信（源自拉丁语 fīdere）",
+          "en": "confide / fidelity"
+        },
+        {
+          "piece": "-ence",
+          "meaning": "抽象名词后缀",
+          "en": "-ence"
+        }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "confidence",
+        "note": "法语界头号假朋友！英语 confidence 是「自信、信任」，法语必须说 la confiance；法语 une confidence 专指「私下透露的秘密、贴心私房话」（更接近英语动词 confide「倾诉秘密」的含义）！",
+        "falseFriend": true
+      }
+    ],
+    "memoryImage": "想象两位挚友深夜凑近耳朵小声交底——正因为彼此百分百信任（fid-），才敢把压箱底的悄悄话托付给对方，这就叫 faire une confidence（吐露秘密）！一句口诀永不踩坑：带 d 的 confidence 都是「秘密（悄悄跟知己 un confident 说）」，不带 d 的 confiance 才是「信心与信任」！",
+    "simpleTip": "阴性名词 une confidence，常作可数或复数（faire des confidences 说私房话、dans la confidence 知情）；绝不要拿它去说「自信」！",
+    "family": [
+      {
+        "word": "un confident",
+        "zh": "知己、倾诉对象（阴性 une confidente）",
+        "relation": "同根名词",
+        "note": "听你讲 confidence（心里话）并替你守口如瓶的密友"
+      },
+      {
+        "word": "confier",
+        "zh": "托付、吐露秘密",
+        "relation": "同根动词",
+        "note": "se confier à qqn 就是向某人敞开心扉讲心里话"
+      },
+      {
+        "word": "une confiance",
+        "zh": "信任、信心",
+        "relation": "同源双生词",
+        "note": "与 confidence 来自同一拉丁词，但专门承担「信任／自信」义"
+      }
+    ],
+    "contrast": {
+      "title": "「confidence vs confiance」双生假朋友辨析",
+      "items": [
+        {
+          "fr": "une confidence",
+          "zh": "私房话、秘密、倾诉",
+          "diff": "带 d，可数名词，指私下交底说出的悄悄话（faire une confidence）。"
+        },
+        {
+          "fr": "une confiance",
+          "zh": "信任、信心",
+          "diff": "不带 d，抽象名词，对应英语 confidence 的核心义（avoir confiance en soi）。"
+        }
+      ]
+    }
+  },
+  "confiture": {
+    "breakdown": {
+      "formula": "confiture = confit（腌渍保鲜好的）+ -ure（成品后缀）← 拉丁语 confectūra",
+      "latin": "继承自拉丁语 confectūra（配制加工品），后受法语动词 confire（糖渍或油封慢煮保存，过去分词 confit）影响而定型。",
+      "parts": [
+        {
+          "piece": "confit",
+          "meaning": "糖渍的、油封慢煮保鲜的（来自 confire）",
+          "en": "confit / confection"
+        },
+        {
+          "piece": "-ure",
+          "meaning": "成品阴性名词后缀",
+          "en": "-ure"
+        }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "confit",
+        "note": "英语美食界直接借用法语原词（如 duck confit 油封鸭），跟法语果酱 confiture 共享同一「慢煮封存」工艺词根！"
+      },
+      {
+        "en": "confectionery",
+        "note": "「糖果糕点」，同样来自拉丁语 conficere（精心调制加工）"
+      }
+    ],
+    "memoryImage": "古时候没有冰箱，为了留住夏天丰收的草莓和杏子，法国家庭会把水果和满满的白糖一起小火慢熬封存（confire）进玻璃罐里——打开罐盖抹在法棍面包上的晶莹成品，就是 une confiture（果酱）！顺便记一记法式名菜油封鸭 le canard confit，它俩是同一套「慢火封存」美食哲学！",
+    "simpleTip": "阴性名词 une confiture；「草莓果酱」用介词 de 或 à 都可见，最地道日常是 de la confiture de fraises（或 aux fraises）。",
+    "family": [
+      {
+        "word": "confire",
+        "zh": "用糖、油或醋慢煮腌渍保鲜",
+        "relation": "词根动词",
+        "note": "甜口糖渍出果酱和蜜饯，咸口油封出油封鸭"
+      },
+      {
+        "word": "confit",
+        "zh": "糖渍的、油封的",
+        "relation": "同根形容词",
+        "note": "法餐菜单高频词：un canard confit（油封鸭）、des fruits confits（蜜饯）"
+      }
+    ],
+    "contrast": {
+      "title": "法式早餐「果酱 vs 果泥」辨析",
+      "items": [
+        {
+          "fr": "une confiture",
+          "zh": "果酱",
+          "diff": "加大量糖熬制、甜度高、黏稠，主要抹在面包或可丽饼上吃。"
+        },
+        {
+          "fr": "une compote",
+          "zh": "果泥（常指苹果泥）",
+          "diff": "少糖甚至无糖慢煮捣成泥，在法国常直接用小勺挖着当餐后甜点。"
+        }
+      ]
+    }
+  },
+  "confort": {
+    "breakdown": {
+      "formula": "confort = con-（彻底、加强）+ fort（力量、强壮）",
+      "latin": "由古法语动词 conforter（源自晚期拉丁语 confortāre「增添力量、鼓舞慰藉」）派生；古法语将其送给英语变成 comfort 并发展出「舒适」义，19 世纪又由英语回流法语确立现代义。",
+      "parts": [
+        {
+          "piece": "con-",
+          "meaning": "彻底、加强",
+          "en": "con-"
+        },
+        {
+          "piece": "fort",
+          "meaning": "强壮、力量（源自拉丁语 fortis）",
+          "en": "fort / force"
+        }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "comfort",
+        "note": "超有趣的跨海回流词！古法语先把 confort（精神慰藉）借给英语变成 comfort，英语发展出「生活舒适」义后，法语又把它借了回来！注意法语拼写用 n（confort），英语用 m（comfort）！"
+      }
+    ],
+    "memoryImage": "拆开看 con- + fort（力量）：原本让你恢复精气神的「打气与慰藉」，落到了现代家居生活里——温暖的房间、柔软的沙发、宽敞的高铁座椅，一切让疲惫身心重新充满力量的安逸条件就是 le confort！而那份最初的「心灵抚慰」则由戴着前缀 ré- 的兄弟 le réconfort 接棒保存！",
+    "simpleTip": "拼写千万别受英语影响写成 *comfort，法语是 n（le confort），词尾 -t 静音（/kɔ̃fɔʁ/）；表达「心理安慰」用 le réconfort。",
+    "family": [
+      {
+        "word": "un réconfort",
+        "zh": "安慰、心灵慰藉",
+        "relation": "同根名词",
+        "note": "保留了 confort 的古义「抚慰人心」，常说 trouver du réconfort（找到慰藉）"
+      }
+    ]
+  },
+  "connaissance": {
+    "breakdown": {
+      "formula": "connaissance = connaiss-（connaître 的复数词干）+ -ance（抽象名词后缀）",
+      "latin": "继承自古法语 conoissance，由动词 connaître 的复数词干加上名词后缀 -ance（源自拉丁语 -antia）派生而成。",
+      "parts": [
+        {
+          "piece": "connaiss-",
+          "meaning": "认识、了解（connaître 的词干）",
+          "en": "cognizance / know"
+        },
+        {
+          "piece": "-ance",
+          "meaning": "表示状态或结果的阴性名词后缀",
+          "en": "-ance"
+        }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "reconnaissance",
+        "note": "英语军事词「侦察、勘察」正是直接借自法语同家族词 reconnaissance！"
+      },
+      {
+        "en": "connoisseur",
+        "note": "英语「行家、鉴赏家」直接借自法语旧拼写 connaisseur（懂行、有深厚认识的人）！"
+      }
+    ],
+    "memoryImage": "抓住动词 connaître 复数变位 nous connaissons 的词干 connaiss-，加上 -ance 就变成了 connaissance！按单复数和语境一图收齐四大高频义：单数是「结识／了解（faire la connaissance de）」，复数 les connaissances 是装满书柜的「知识」，落到某个人身上是「点头之交的熟人」，落到昏迷急救里则是头脑清醒的「意识（perdre connaissance）」！",
+    "simpleTip": "单复数意义大不同：faire la connaissance de qqn（结识某人，必用单数）；avoir des connaissances（拥有学识知识，多用复数）。",
+    "family": [
+      {
+        "word": "connu",
+        "zh": "有名的、已知的",
+        "relation": "同根形容词",
+        "note": "connaître 的过去分词直接转化为形容词"
+      },
+      {
+        "word": "méconnaître",
+        "zh": "不了解、忽视、低估",
+        "relation": "反义同根词",
+        "note": "前缀 mé- 表错误或否定，常见于 un lieu méconnu（鲜为人知的地方）"
+      },
+      {
+        "word": "une reconnaissance",
+        "zh": "认出、感激、认可、侦察",
+        "relation": "同根名词",
+        "note": "对应 reconnaître，既指「认出／承认」，也常指心怀「感激」"
+      }
+    ],
+    "derivedCollocations": [
+      {
+        "word": "une connaissance",
+        "pos": "阴性名词",
+        "intro": "社交、学习与阅读必背的四个高频短语：",
+        "items": [
+          {
+            "fr": "faire la connaissance de quelqu’un",
+            "zh": "结识某人"
+          },
+          {
+            "fr": "avoir de bonnes connaissances en...",
+            "zh": "在……方面有扎实知识"
+          },
+          {
+            "fr": "prendre connaissance d’un document",
+            "zh": "阅悉、了解一份文件"
+          },
+          {
+            "fr": "perdre / reprendre connaissance",
+            "zh": "失去意识昏迷／恢复意识苏醒"
+          }
+        ]
+      }
+    ]
+  },
+  "connu": {
+    "breakdown": {
+      "formula": "connu ← 动词 connaître（认识、了解）的过去分词形容词化",
+      "latin": "源自拉丁语 cognitus（已知的），在古法语至现代法语演变中按 -u 型过去分词规律定型为 connu。",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "known",
+        "note": "完全对应：既表「已知的」（a known fact = un fait connu），加程度副词 très / bien 就是「有名的」（well-known = bien connu）"
+      },
+      {
+        "en": "incognito",
+        "note": "「隐姓埋名」，来自同一拉丁词的否定形式 incognitus，对应法语 inconnu！"
+      }
+    ],
+    "memoryImage": "把 connaître（认识）往过去分词一变，就是 connu：「被大家认识了的」自然就是「已知的」，而被全城乃至全国人都认识了的，顺理成章就成了「有名的（très connu）」！在前面贴上否定前缀 in- 变成 inconnu（陌生的、陌生人），贴上 re- 变成 reconnu（公认的、获认可的），一箭三雕！",
+    "simpleTip": "说「因某事闻名」最地道的结构是 être connu(e) pour + 名词（如 cette région est connue pour ses fromages）。",
+    "family": [
+      {
+        "word": "connaître",
+        "zh": "认识、了解、经历",
+        "relation": "词根动词",
+        "note": "connu 正是它的过去分词"
+      },
+      {
+        "word": "inconnu",
+        "zh": "未知的、陌生的；陌生人",
+        "relation": "反义同根词",
+        "note": "前缀 in- 表否定，名词 un inconnu 指素不相识的陌生人"
+      },
+      {
+        "word": "reconnu",
+        "zh": "公认的、获得认可的",
+        "relation": "同根形容词",
+        "note": "来自 reconnaître，如 un expert reconnu（公认的专家）"
+      },
+      {
+        "word": "une connaissance",
+        "zh": "知识、了解、熟人",
+        "relation": "同根名词",
+        "note": "connaître 家族最核心的名词"
+      }
+    ],
+    "contrast": {
+      "title": "「有名的／著名的」辨析",
+      "items": [
+        {
+          "fr": "connu",
+          "zh": "有名的、已知的",
+          "diff": "日常最自然百搭，可形容小店、歌曲、人或既知事实，常与 très / bien 连用。"
+        },
+        {
+          "fr": "célèbre",
+          "zh": "著名的、声名显赫的",
+          "diff": "分量更重、偏书面或赞誉，常用于历史大人物、名画、世界奇观。"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,1267 @@
+{
+  "se déplacer": {
+    "pos": "动词·代词式",
+    "connection": "核心画面是「主语离开原来的位置（place），移往别处」：日常通勤坐车或骑车是「出行、四处走动」，专门出门去办某事、上门服务或去外地出差是「亲自跑一趟、出差」，天气系统、物体或人群的位移动作同样用 se déplacer。",
+    "senses": [
+      {
+        "meaning": "出行、通勤、四处走动",
+        "pattern": "se déplacer à vélo / en métro / facilement",
+        "form": "déplace",
+        "fr": "À Paris, je me déplace presque toujours en métro ou à pied.",
+        "zh": "在巴黎，我几乎总是坐地铁或步行出行。"
+      },
+      {
+        "meaning": "亲自跑一趟、专程前往；出差、上门服务",
+        "pattern": "se déplacer pour + 名词 / se déplacer chez quelqu’un",
+        "form": "déplacé",
+        "fr": "Le technicien s’est déplacé chez nous dès le lendemain matin.",
+        "zh": "维修师傅第二天一大早就亲自上门来了。"
+      },
+      {
+        "meaning": "（物体、人群、天气）移动、移位、转移",
+        "pattern": "se déplacer vers + 方向 / lentement",
+        "form": "déplacent",
+        "fr": "Les nuages se déplacent lentement vers le nord.",
+        "zh": "云层正缓缓向北移动。"
+      }
+    ]
+  },
+  "se détendre": {
+    "pos": "动词·代词式",
+    "connection": "核心画面是「把绷得紧紧的弓弦松下来（dé- + tendre）」：人卸下工作压力歇息是「身心放松」，肌肉和紧皱的眉头舒展开是「松弛下来」，僵硬尴尬的谈话气氛缓和下来同样是 se détendre。",
+    "senses": [
+      {
+        "meaning": "（人）放松身心、缓解压力",
+        "pattern": "se détendre après le travail / en + 现在分词",
+        "form": "détendre",
+        "fr": "Le soir, j’écoute de la musique calme pour me détendre.",
+        "zh": "晚上我听些轻音乐来放松一下。"
+      },
+      {
+        "meaning": "（肌肉、表情、绳索）松弛、舒展开",
+        "pattern": "les muscles / le visage se détend",
+        "form": "détendu",
+        "fr": "En voyant son amie arriver, son visage s’est aussitôt détendu.",
+        "zh": "一看到朋友走过来，她紧绷的脸立刻舒展开来。"
+      },
+      {
+        "meaning": "（气氛、关系、局势）缓和、变得轻松",
+        "pattern": "l’atmosphère / la situation se détend",
+        "form": "détendue",
+        "fr": "Après quelques blagues, l’atmosphère s’est vite détendue dans la salle.",
+        "zh": "开了几个玩笑之后，房间里的气氛很快缓和了下来。"
+      }
+    ]
+  },
+  "se développer": {
+    "pos": "动词·代词式",
+    "connection": "核心画面是「把卷紧的包裹一层层解开铺展（dé- + velopper）」：行业、城市或新技术不断壮大普及是「发展、兴起」，孩子身体或个人能力日益成熟是「发育、成长」，疾病或不良现象扩散加重同样可用 se développer。",
+    "senses": [
+      {
+        "meaning": "（经济、城市、技术、习惯）发展、壮大、普及",
+        "pattern": "se développer rapidement / dans le monde",
+        "form": "développe",
+        "fr": "Le télétravail se développe beaucoup depuis quelques années.",
+        "zh": "近几年远程办公发展得非常快。"
+      },
+      {
+        "meaning": "（身体、智力、能力）发育、成长、增强",
+        "pattern": "se développer chez quelqu’un / avec la pratique",
+        "form": "développent",
+        "fr": "Les plantes se développent vite quand il fait chaud et humide.",
+        "zh": "天气温暖潮湿时，植物长得很快。"
+      },
+      {
+        "meaning": "（情绪、疾病、现象）滋生、蔓延、发展起来",
+        "pattern": "un sentiment / une maladie se développe",
+        "form": "développée",
+        "fr": "Une grande amitié s’est développée entre les deux voisins.",
+        "zh": "这两位邻居之间渐渐发展出了深厚的友谊。"
+      }
+    ]
+  },
+  "se guérir": {
+    "pos": "动词·代词式",
+    "connection": "核心画面是「使自己从病痛或执念中彻底解脱出来」：用于人时，常强调自己设法调理康复，或彻底戒掉坏习惯、摆脱心病；用于疾病或伤口作主语时，则表示这种伤病「好不好治、能否愈合」。",
+    "senses": [
+      {
+        "meaning": "（自己调理而）痊愈、摆脱病痛",
+        "pattern": "se guérir d’une maladie / grâce au repos",
+        "form": "guérir",
+        "fr": "Il essaie de se guérir de son rhume avec du repos et des tisanes.",
+        "zh": "他正试着靠休息和喝草本茶让感冒好起来。"
+      },
+      {
+        "meaning": "摆脱、戒除（坏习惯、恐惧、执念）",
+        "pattern": "se guérir d’une peur / d’une mauvaise habitude",
+        "form": "guéri",
+        "fr": "Avec le temps, il s’est guéri de sa peur de parler en public.",
+        "zh": "随着时间推移，他克服了在公众面前发言的恐惧。"
+      },
+      {
+        "meaning": "（疾病、伤口作主语）被治好、愈合",
+        "pattern": "cette maladie / blessure se guérit vite / bien",
+        "form": "guérit",
+        "fr": "Heureusement, cette petite blessure se guérit très vite.",
+        "zh": "幸好这道小伤口愈合得很快。"
+      }
+    ]
+  },
+  "se hâter": {
+    "pos": "动词·代词式",
+    "connection": "核心画面是「催促自己带着急切感（la hâte）加快行动」：后接 de + 不定式表偏书面雅致的「赶紧做某事」，不接动词或配地点时表「快步赶往某处」。",
+    "senses": [
+      {
+        "meaning": "赶紧、急忙做某事（偏书面）",
+        "pattern": "se hâter de + 不定式",
+        "form": "hâte",
+        "fr": "Il se hâte de terminer son rapport avant le départ du train.",
+        "zh": "他抓紧在火车发车前把报告写完。"
+      },
+      {
+        "meaning": "赶快、快步前往",
+        "pattern": "se hâter vers + 地点 / Hâte-toi !",
+        "form": "hâtons",
+        "fr": "Hâtons-nous, le ciel devient tout gris et il va bientôt pleuvoir.",
+        "zh": "咱们快走吧，天全阴下来了，马上就要下雨了。"
+      }
+    ]
+  },
+  "se jeter": {
+    "pos": "动词·代词式",
+    "connection": "核心画面是「毫不犹豫地把自己猛抛进去」：人扑进水里、怀里或食物上是一幅充满冲劲的「纵身投入／猛扑」画面，移到地理上就是大河奔腾「注入、汇入」大海，移到人生选择上则是「一头扎进新事业、鼓起勇气行动」。",
+    "senses": [
+      {
+        "meaning": "纵身跳入、猛扑向（某人或某物）",
+        "pattern": "se jeter dans l’eau / dans les bras de quelqu’un / sur quelque chose",
+        "form": "jetée",
+        "fr": "En revoyant sa mère à la gare, la fillette s’est jetée dans ses bras.",
+        "zh": "在火车站一见到妈妈，小女孩就飞奔扑进了她怀里。"
+      },
+      {
+        "meaning": "（河流）注入、汇入（大海或另一条河）",
+        "pattern": "un fleuve se jette dans la mer / un lac",
+        "form": "jette",
+        "fr": "La Seine traverse Paris et se jette dans la Manche.",
+        "zh": "塞纳河穿过巴黎，最终注入英吉利海峡。"
+      },
+      {
+        "meaning": "全身心投入、一头扎进；鼓起勇气迈出第一步",
+        "pattern": "se jeter dans un projet / se jeter à l’eau",
+        "form": "jeter",
+        "fr": "Après des mois d’hésitation, elle a décidé de se jeter à l’eau et d’ouvrir sa boutique.",
+        "zh": "犹豫了几个月后，她决定鼓起勇气迈出第一步，开起了自己的小店。"
+      }
+    ]
+  },
+  "se laver": {
+    "pos": "动词·代词式",
+    "connection": "核心画面是「用水清洗自己」：不带宾语时泛指「洗澡、洗漱」；后接身体部位名词时配定冠词（不用物主形容词）表「洗自己的手／脸／头发」；以衣物面料作主语时转为被动义「可按某种方式洗涤」。",
+    "senses": [
+      {
+        "meaning": "洗澡、洗漱",
+        "pattern": "se laver le matin / avant de sortir",
+        "form": "lave",
+        "fr": "Je me lave vite et je te rejoins pour le petit déjeuner.",
+        "zh": "我赶紧洗漱一下，然后过去和你一起吃早饭。"
+      },
+      {
+        "meaning": "洗自己的（手、脸、头发、牙齿等，配定冠词）",
+        "pattern": "se laver les mains / le visage / les cheveux / les dents",
+        "form": "lavé",
+        "fr": "Les enfants se sont lavé les mains avant de passer à table.",
+        "zh": "孩子们上餐桌前都洗了手。"
+      },
+      {
+        "meaning": "（衣物作主语）被洗涤、适合某种洗法",
+        "pattern": "se laver à la main / en machine / à froid",
+        "form": "lave",
+        "fr": "Ce pull en laine se lave uniquement à la main et à l’eau froide.",
+        "zh": "这件羊毛衫只能用冷水手洗。"
+      }
+    ]
+  },
+  "se lever": {
+    "pos": "动词·代词式",
+    "connection": "核心画面是「从低平的位置向上抬起、升起」：早上离开床铺是「起床」，离开座位是「站起来」，太阳越过地平线是「升起」，大风、云雾或新的一天到来同样用「升起、骤起」来描绘。",
+    "senses": [
+      {
+        "meaning": "起床",
+        "pattern": "se lever tôt / tard / à + 时刻",
+        "form": "lève",
+        "fr": "En semaine, je me lève à sept heures pour ne pas manquer mon bus.",
+        "zh": "工作日我七点起床，免得错过公交车。"
+      },
+      {
+        "meaning": "站起来、起立",
+        "pattern": "se lever de sa chaise / pour saluer quelqu’un",
+        "form": "levés",
+        "fr": "Tous les spectateurs se sont levés pour applaudir les musiciens.",
+        "zh": "所有观众都站起身来为乐手们鼓掌。"
+      },
+      {
+        "meaning": "（太阳、月亮、天色）升起、破晓",
+        "pattern": "le soleil / le jour se lève",
+        "form": "lève",
+        "fr": "En été, le soleil se lève très tôt dans cette région.",
+        "zh": "夏天这个地区的太阳升得很早。"
+      },
+      {
+        "meaning": "（风、风暴、雾）刮起、骤起、散开升起",
+        "pattern": "le vent / un orage se lève",
+        "form": "levé",
+        "fr": "Un vent frais s’est levé tout à coup en fin d’après-midi.",
+        "zh": "傍晚时分突然刮起了一阵凉风。"
+      }
+    ]
+  },
+  "se passer": {
+    "pos": "动词·代词式",
+    "connection": "核心画面分两条清晰路径：① 事情像水流一样「经过、演进」→ 发生、进展如何、故事背景设在某地、时间流逝；② 加上介词 de（se passer de）后画面变成「从某物旁绕过去不碰它」→ 不需要、省去、没有……也行。",
+    "senses": [
+      {
+        "meaning": "发生、出现（事件或变故）",
+        "pattern": "Qu’est-ce qui se passe ? / Que s’est-il passé ?",
+        "form": "passe",
+        "fr": "Pourquoi tout le monde court dehors ? Qu’est-ce qui se passe ?",
+        "zh": "为什么大家都在外面跑？发生什么事了？"
+      },
+      {
+        "meaning": "（活动、考试、会面）进行、进展得（顺利与否）",
+        "pattern": "se passer bien / mal / dans le calme",
+        "form": "passé",
+        "fr": "Mon entretien d’embauche s’est très bien passé ce matin.",
+        "zh": "我今天早上的求职面试进展得非常顺利。"
+      },
+      {
+        "meaning": "（故事、电影、历史）背景设在、发生在某时某地",
+        "pattern": "le film / le roman se passe à + 地点 / en + 年份",
+        "form": "passe",
+        "fr": "Ce roman policier se passe dans un petit village au bord de la mer.",
+        "zh": "这部侦探小说的故事发生在一个海边小村庄里。"
+      },
+      {
+        "meaning": "（时间）流逝、过去",
+        "pattern": "le temps / la soirée se passe + 副词",
+        "form": "passée",
+        "fr": "La soirée s’est passée dans une ambiance chaleureuse et détendue.",
+        "zh": "这个夜晚在温馨轻松的氛围中度过了。"
+      },
+      {
+        "meaning": "（加 de）不需要、省去、没有……也能过",
+        "pattern": "se passer de quelque chose / de quelqu’un",
+        "form": "passer",
+        "fr": "Je peux me passer de dessert, mais pas de mon café du matin.",
+        "zh": "我可以不吃甜点，但绝对离不开早上的咖啡。"
+      }
+    ]
+  },
+  "se préparer": {
+    "pos": "动词·代词式",
+    "connection": "核心画面是「提前把自己收拾或整备妥当」：出门前穿衣洗漱是「做准备」，后接 à 是「为某事备战或做好心理准备」，直接接饮食名词是「给自己准备一份吃喝」，用于天气或局势则表「正在酝酿」。",
+    "senses": [
+      {
+        "meaning": "（出门前）做准备、收拾打扮",
+        "pattern": "se préparer le matin / avant de sortir",
+        "form": "prépare",
+        "fr": "Laisse-moi dix minutes, je me prépare et j’arrive.",
+        "zh": "给我十分钟，我收拾一下就来。"
+      },
+      {
+        "meaning": "为……做准备、备考、做好心理准备",
+        "pattern": "se préparer à + 名词 / 不定式",
+        "form": "prépare",
+        "fr": "Elle se prépare sérieusement à son examen de français.",
+        "zh": "她正在认真准备她的法语考试。"
+      },
+      {
+        "meaning": "给自己准备（饭菜、饮品等，se 为间宾）",
+        "pattern": "se préparer un café / un repas / une valise",
+        "form": "préparé",
+        "fr": "Après la promenade, je me suis préparé une grande tasse de thé chaud.",
+        "zh": "散完步后，我给自己泡了一大杯热茶。"
+      },
+      {
+        "meaning": "（风暴、变化、事件）正在酝酿、即将到来",
+        "pattern": "un orage / une surprise se prépare",
+        "form": "prépare",
+        "fr": "Regarde ces gros nuages noirs : un bel orage se prépare.",
+        "zh": "看那些厚厚的乌云，一场大雷雨正在酝酿。"
+      }
+    ]
+  },
+  "se présenter": {
+    "pos": "动词·代词式",
+    "connection": "核心画面是「把自己或某事带到眼前」：初见时说出姓名身份是「自我介绍」，按时走到窗口或考场面前是「报到、出席」，站出来接受选拔是「参加考试／竞选」，机会或难题自己走到眼前则是「出现、呈现某种态势」。",
+    "senses": [
+      {
+        "meaning": "自我介绍",
+        "pattern": "se présenter à quelqu’un / devant un groupe",
+        "form": "présenter",
+        "fr": "Avant de commencer la réunion, chacun va se présenter en quelques mots.",
+        "zh": "开会前，每个人都先用几句话做个自我介绍。"
+      },
+      {
+        "meaning": "亲自到场、报到、露面",
+        "pattern": "se présenter à l’accueil / à un rendez-vous",
+        "form": "présenter",
+        "fr": "Les candidats doivent se présenter à l’accueil quinze minutes avant l’épreuve.",
+        "zh": "考生必须在考试开始前十五分钟到前台报到。"
+      },
+      {
+        "meaning": "报考、应聘、参加竞选",
+        "pattern": "se présenter à un examen / un concours / aux élections",
+        "form": "présente",
+        "fr": "Il se présente au concours d’entrée de cette école cette année.",
+        "zh": "他今年报考这所学校的入学选拔考试。"
+      },
+      {
+        "meaning": "（机会、问题、情况）出现、摆在眼前",
+        "pattern": "une occasion / un problème se présente",
+        "form": "présente",
+        "fr": "Si l’occasion se présente, j’aimerais beaucoup travailler un an à Lyon.",
+        "zh": "如果有机会的话，我很想去里昂工作一年。"
+      },
+      {
+        "meaning": "（局势、天气、项目）呈现某种态势、看起来（好/糟）",
+        "pattern": "cela / la journée se présente bien / mal",
+        "form": "présente",
+        "fr": "Avec ce grand soleil, le week-end se présente vraiment bien.",
+        "zh": "阳光这么明媚，这个周末看起来会非常不错。"
+      }
+    ]
+  },
+  "se reposer": {
+    "pos": "动词·代词式",
+    "connection": "核心画面是「给自己按下暂停键（pause）停下来喘口气」：最常见是人停下劳作恢复体力「休息、休养」；接身体部位（如 les yeux）表让局部放松；加上介词 sur（se reposer sur）则把身子靠在别人身上，引申为「依赖、指望」。",
+    "senses": [
+      {
+        "meaning": "休息、歇一歇、休养",
+        "pattern": "se reposer un peu / après une longue journée",
+        "form": "reposer",
+        "fr": "Tu as l’air épuisé, va te reposer une petite heure.",
+        "zh": "你看起来精疲力竭了，去歇个把小时吧。"
+      },
+      {
+        "meaning": "依赖、依靠、全指望（某人或某事）",
+        "pattern": "se reposer sur quelqu’un / sur quelque chose",
+        "form": "repose",
+        "fr": "Elle se repose toujours sur son frère pour organiser les vacances.",
+        "zh": "安排假期这件事，她总是全指望她哥哥。"
+      },
+      {
+        "meaning": "让（眼睛、腿、嗓子等）得到休息",
+        "pattern": "se reposer les yeux / les jambes / la voix",
+        "form": "reposer",
+        "fr": "Je quitte l’écran quelques minutes pour me reposer les yeux.",
+        "zh": "我离开屏幕几分钟，让眼睛休息一下。"
+      }
+    ]
+  },
+  "se réveiller": {
+    "pos": "动词·代词式",
+    "connection": "核心画面是「脱离沉睡、重新回到清醒活跃状态」：每天早上睁眼是「醒来」，沉睡已久的疼痛、记忆或火山重新发作是「苏醒」，口语里对走神或拖延的人则比喻「清醒过来、振作行动」。",
+    "senses": [
+      {
+        "meaning": "醒来、睡醒",
+        "pattern": "se réveiller tôt / en sursaut / de bonne humeur",
+        "form": "réveillé",
+        "fr": "Ce matin, je me suis réveillé juste avant la sonnerie du réveil.",
+        "zh": "今天早上，我在闹钟响起前刚好醒了。"
+      },
+      {
+        "meaning": "（疼痛、记忆、火山、兴趣）重新发作、苏醒",
+        "pattern": "une douleur / un souvenir / un volcan se réveille",
+        "form": "réveille",
+        "fr": "Avec le temps humide, mon ancienne douleur au genou se réveille.",
+        "zh": "一到潮湿天气，我膝盖的老毛病又犯了。"
+      },
+      {
+        "meaning": "（比喻）清醒过来、振作起来、开始行动",
+        "pattern": "Il faut te réveiller ! / se réveiller enfin",
+        "form": "réveille",
+        "fr": "Réveille-toi un peu, le train part dans quinze minutes !",
+        "zh": "快打起精神来，火车十五分钟后就开了！"
+      }
+    ]
+  },
+  "se soigner": {
+    "pos": "动词·代词式",
+    "connection": "核心画面是「把细心照料（soin）放到自己身上」：生病受伤时是「看病吃药、接受治疗、好好调养」；平时生活里则引申为「注重保养、打理仪容或吃喝讲究」。",
+    "senses": [
+      {
+        "meaning": "治病、接受治疗、好好调养身体",
+        "pattern": "se soigner chez un médecin / Soignez-vous bien !",
+        "form": "soigner",
+        "fr": "Ne garde pas cette fièvre, tu dois vraiment te soigner.",
+        "zh": "别一直这么发烧硬扛着，你真得好好治一治。"
+      },
+      {
+        "meaning": "注重保养、讲究饮食或打理外表",
+        "pattern": "se soigner / aimer se soigner",
+        "form": "soigne",
+        "fr": "Malgré son âge, mon grand-père se soigne et marche une heure chaque jour.",
+        "zh": "尽管上了年纪，我爷爷依然很注重保养，每天坚持散步一小时。"
+      }
+    ]
+  },
+  "se trouver": {
+    "pos": "动词·代词式",
+    "connection": "核心画面是「能在某处被找到，或发现自己处于某种境地」：主语是地点建筑时即最地道的「位于」；主语是人时表「身处某地／某种境况」或「觉得自己如何」；换成无人称 il se trouve que 则意为「碰巧、恰巧」。",
+    "senses": [
+      {
+        "meaning": "（地点、建筑、物品）位于、在某处",
+        "pattern": "se trouver à / près de / en face de + 地点",
+        "form": "trouve",
+        "fr": "La boulangerie se trouve juste au coin de la rue.",
+        "zh": "那家面包店就在街角处。"
+      },
+      {
+        "meaning": "（人）身处某地、处于某种处境",
+        "pattern": "se trouver à + 地点 / dans une situation + 形容词",
+        "form": "trouvons",
+        "fr": "Nous nous trouvons actuellement dans une période très chargée.",
+        "zh": "我们目前正处于一段非常忙碌的时期。"
+      },
+      {
+        "meaning": "觉得自己……、感到（舒适或身体不适）",
+        "pattern": "se trouver bien / mal / trop + 形容词",
+        "form": "trouve",
+        "fr": "Je me trouve très bien dans ce nouveau quartier, c’est calme et lumineux.",
+        "zh": "我在这个新街区待得非常舒心，这里安静又敞亮。"
+      },
+      {
+        "meaning": "（无人称）碰巧、恰巧",
+        "pattern": "il se trouve que + 陈述式",
+        "form": "trouve",
+        "fr": "Il se trouve que nous prenons exactement le même train demain.",
+        "zh": "真巧，我们明天坐的竟然是同一趟火车。"
+      }
+    ]
+  },
+  "sembler": {
+    "pos": "动词",
+    "connection": "核心画面是「从表面看来挺像那么回事（similis），但保留谨慎分寸」：既可作系动词直接连形容词或不定式表「似乎、看起来」，也可加间宾 à quelqu’un 表「让某人觉得」，无人称句型里带不带人称还会影响虚拟式选择。",
+    "senses": [
+      {
+        "meaning": "似乎、好像、看起来（系动词，接形容词或不定式）",
+        "pattern": "sembler + 形容词 / sembler + 不定式",
+        "form": "semble",
+        "fr": "Ce livre semble passionnant, je vais le lire ce week-end.",
+        "zh": "这本书看起来引人入胜，我这周末就来读。"
+      },
+      {
+        "meaning": "使某人觉得、在某人看来",
+        "pattern": "sembler + 形容词 + à quelqu’un",
+        "form": "semble",
+        "fr": "Ta proposition me semble vraiment raisonnable et facile à organiser.",
+        "zh": "你的提议在我看来非常合理，而且很容易安排。"
+      },
+      {
+        "meaning": "（无人称）似乎……、我觉得好像……",
+        "pattern": "il me semble que + 陈述式 / il semble que + 虚拟式",
+        "form": "semble",
+        "fr": "Il me semble que nous avons déjà rencontré cette personne l’an dernier.",
+        "zh": "我觉得我们去年好像已经见过这个人了。"
+      }
+    ]
+  },
+  "sentir": {
+    "pos": "动词",
+    "connection": "核心画面是「感官与直觉的双向捕捉」：在嗅觉上既能人「闻到气味」也能物「散发……味」；在触觉与内心上则是「感到冷暖痛痒、预感到苗头」；加上 se（se sentir）专门表达「自我感觉身体或心情如何」。",
+    "senses": [
+      {
+        "meaning": "闻起来有……味道、散发气味（物作主语）",
+        "pattern": "sentir bon / mauvais / sentir + 名词（无 de）",
+        "form": "sent",
+        "fr": "Dans cette rue, ça sent toujours le pain chaud le matin.",
+        "zh": "每天早上，这条街上总是飘着热面包的香味。"
+      },
+      {
+        "meaning": "闻、嗅到（人作主语）",
+        "pattern": "sentir une odeur / une fleur / le parfum",
+        "form": "sens",
+        "fr": "Tu sens cette odeur de pluie qui arrive ?",
+        "zh": "你闻到快要下雨的那股泥土气味了吗？"
+      },
+      {
+        "meaning": "感觉到、察觉到（冷暖、疼痛、氛围或直觉）",
+        "pattern": "sentir le froid / la fatigue / sentir que...",
+        "form": "sens",
+        "fr": "Je sens déjà la fraîcheur du soir quand je sors sur le balcon.",
+        "zh": "一走到阳台上，我就已经感觉到傍晚的凉意了。"
+      },
+      {
+        "meaning": "（代词式 se sentir）自我感觉（身体、心情、能力）",
+        "pattern": "se sentir bien / fatigué / prêt à + 不定式",
+        "form": "sens",
+        "fr": "Après cette bonne nuit de sommeil, je me sens beaucoup mieux.",
+        "zh": "睡了个好觉之后，我感觉好多了。"
+      },
+      {
+        "meaning": "显出某种苗头、带有……意味（口语常用）",
+        "pattern": "ça sent + 名词（la fin / le piège / les vacances）",
+        "form": "sent",
+        "fr": "Avec ces belles journées ensoleillées, ça sent vraiment les vacances !",
+        "zh": "天气这么晴朗暖和，真有放假的感觉了！"
+      }
+    ]
+  },
+  "séparer": {
+    "pos": "动词",
+    "connection": "核心画面是「划开界线，把原来相连或混在一起的对象安放到两边」：用于物体或地理是「隔开、分开」，用于人际是「使分离、劝开」，转为代词式 se séparer 则是「告别、分手或舍弃某物」。",
+    "senses": [
+      {
+        "meaning": "把……分开、隔开、区分开",
+        "pattern": "séparer A de B / séparer deux objets",
+        "form": "sépare",
+        "fr": "Une petite rivière sépare les deux villages.",
+        "zh": "一条小河把两个村庄隔开了。"
+      },
+      {
+        "meaning": "使（人）分离、拆散、拉开",
+        "pattern": "séparer deux amis / deux personnes",
+        "form": "séparés",
+        "fr": "Leurs études les ont séparés pendant trois ans.",
+        "zh": "求学让他们分开了三年。"
+      },
+      {
+        "meaning": "（代词式 se séparer）分别、分手；割舍、卖掉某物",
+        "pattern": "se séparer / se séparer de quelque chose",
+        "form": "séparer",
+        "fr": "Il n’arrive pas à se séparer de son vieux vélo d’enfant.",
+        "zh": "他怎么也舍不得扔掉自己小时候那辆旧自行车。"
+      }
+    ]
+  },
+  "soigner": {
+    "pos": "动词",
+    "connection": "核心画面是「倾注细心（soin）去呵护和打磨」：把这份细心用在病人与病症上是「医治、治疗」与「护理照料」，把这份细心用在写字、口音、工作或穿搭上则是极具法语特色的「讲究细节、精心打理」。",
+    "senses": [
+      {
+        "meaning": "治疗、医治（病人或病症）",
+        "pattern": "soigner un malade / une grippe / une blessure",
+        "form": "soigne",
+        "fr": "Ce médecin soigne toute notre famille depuis vingt ans.",
+        "zh": "这位医生二十年来一直给我们全家人看病。"
+      },
+      {
+        "meaning": "照料、护理（病人、伤者、动物、植物）",
+        "pattern": "soigner quelqu’un à la maison / avec douceur",
+        "form": "soigné",
+        "fr": "Elle a soigné son chat blessé avec beaucoup de patience.",
+        "zh": "她非常有耐心地照料着受伤的小猫。"
+      },
+      {
+        "meaning": "精心打理、讲究、认真雕琢（工作、细节、仪容、表达）",
+        "pattern": "soigner son travail / son style / les détails",
+        "form": "soigne",
+        "fr": "Il soigne toujours sa prononciation quand il lit à voix haute.",
+        "zh": "他朗读时总是非常讲究自己的发音。"
+      }
+    ]
+  },
+  "sortir": {
+    "pos": "动词",
+    "connection": "核心画面是「跨过内外边界，从里面来到外面」：人走出屋子是「出去、出门消遣」，手把东西从包里或家里带到外面是「拿出、掏出、遛狗」（此时及物用 avoir！），新作跨出幕后与观众见面是「出版、上映」，两人总一起出门约会则是「谈恋爱」。",
+    "senses": [
+      {
+        "meaning": "出去、离开（室内或某地，不及物用 être）",
+        "pattern": "sortir de la maison / du bureau / dans la rue",
+        "form": "sortie",
+        "fr": "Elle est sortie du bureau vers dix-huit heures.",
+        "zh": "她大约在十八点离开了办公室。"
+      },
+      {
+        "meaning": "出去玩、外出社交消遣",
+        "pattern": "sortir avec des amis / le vendredi soir",
+        "form": "sortons",
+        "fr": "Ce vendredi, nous sortons dîner dans un petit restaurant du quartier.",
+        "zh": "这周五我们打算出去，在街区一家小餐馆吃晚饭。"
+      },
+      {
+        "meaning": "拿出、掏出、带出去（及物，复合过去时用 avoir）",
+        "pattern": "sortir ses clés / la poubelle / le chien",
+        "form": "sorti",
+        "fr": "J’ai sorti mes clés de ma poche avant d’arriver devant la porte.",
+        "zh": "走到家门口前，我就把钥匙从口袋里掏了出来。"
+      },
+      {
+        "meaning": "（电影、新书、专辑、新品）上映、出版、推出",
+        "pattern": "un film / un livre sort + 时间",
+        "form": "sort",
+        "fr": "Son nouveau film sort au cinéma mercredi prochain.",
+        "zh": "他的新电影下周三在影院上映。"
+      },
+      {
+        "meaning": "约会谈恋爱；脱困、应付得来",
+        "pattern": "sortir avec quelqu’un / sortir d’une difficulté / s’en sortir",
+        "form": "sortent",
+        "fr": "Ils sortent ensemble depuis le début de l’université.",
+        "zh": "他们从刚上大学那会儿就在一起谈恋爱了。"
+      }
+    ]
+  },
+  "souhaiter": {
+    "pos": "动词",
+    "connection": "核心画面是「在心底托起一份真诚的心愿（un souhait）」：指向自己时是礼貌克制的「希望、想要」（比 vouloir 更温和得体），指向别人时是温暖的「祝愿、祝福」。",
+    "senses": [
+      {
+        "meaning": "希望、想要（礼貌温和，同主语直接接不定式，换主语接 que + 虚拟式）",
+        "pattern": "souhaiter + 名词 / 不定式 / que + 虚拟式",
+        "form": "souhaite",
+        "fr": "Je souhaite réserver une table pour deux personnes demain soir.",
+        "zh": "我想预订明天晚上的一张两人桌。"
+      },
+      {
+        "meaning": "祝愿、向某人致以祝福",
+        "pattern": "souhaiter quelque chose à quelqu’un",
+        "form": "souhaite",
+        "fr": "Je te souhaite un très joyeux anniversaire et beaucoup de réussite.",
+        "zh": "祝你生日快乐，一切顺遂成功。"
+      }
+    ]
+  },
+  "sourire": {
+    "pos": "动词",
+    "connection": "核心画面是「嘴角轻轻含着笑意（sous + rire）」：最常见是动词「对某人微笑」；主语换成命运或提议时比喻「眷顾某人、令人愉悦」；同时直接同形兼作阳性名词 un sourire「微笑、笑容」。",
+    "senses": [
+      {
+        "pos": "动词",
+        "meaning": "微笑、报以微笑（对某人用 à）",
+        "pattern": "sourire à quelqu’un / avec bienveillance",
+        "form": "souri",
+        "fr": "La voisine m’a souri en me croisant dans l’escalier.",
+        "zh": "邻居在楼梯上跟我擦肩而过时朝我笑了笑。"
+      },
+      {
+        "pos": "动词",
+        "meaning": "（运气、命运）眷顾某人；（想法、提议）令某人动心惬意",
+        "pattern": "la chance sourit à quelqu’un / cette idée me sourit",
+        "form": "sourit",
+        "fr": "Enfin, la chance lui sourit après tant d’efforts.",
+        "zh": "付出了那么多努力之后，好运终于眷顾他了。"
+      },
+      {
+        "pos": "名词·阳性",
+        "meaning": "微笑、笑容",
+        "pattern": "un grand sourire / garder le sourire",
+        "form": "sourire",
+        "fr": "Malgré la fatigue, elle garde toujours un grand sourire.",
+        "zh": "尽管很累，她脸上总是挂着灿烂的笑容。"
+      }
+    ]
+  },
+  "subir": {
+    "pos": "动词",
+    "connection": "核心画面是「走到重压之下被动扛住（sub- + īre）」：面对灾害、损失与批评是「遭受、蒙受」，面对压力、变化与外界影响是「经受、经历」，面对手术、体检与正式考核则是中性的「接受（测试或手术）」。",
+    "senses": [
+      {
+        "meaning": "遭受、蒙受（损失、打击、灾害、批评）",
+        "pattern": "subir des dégâts / une perte / des critiques",
+        "form": "subi",
+        "fr": "Le toit de la maison a subi de gros dégâts pendant la tempête.",
+        "zh": "暴风雨期间，这座房子的屋顶遭受了严重损坏。"
+      },
+      {
+        "meaning": "经受、承受（压力、变化、外界影响）",
+        "pattern": "subir une pression / un changement / l’influence de",
+        "form": "subi",
+        "fr": "Ce quartier ancien a subi de profondes transformations en dix ans.",
+        "zh": "这个老街区十年间经历了深刻的变化。"
+      },
+      {
+        "meaning": "接受（手术、医疗检查、正式测验）",
+        "pattern": "subir une opération / un examen médical / un test",
+        "form": "subir",
+        "fr": "Il doit subir une petite opération du genou la semaine prochaine.",
+        "zh": "他下周得做一个膝盖小手术。"
+      }
+    ]
+  },
+  "suffire": {
+    "pos": "动词",
+    "connection": "核心画面是「垫足分量，刚好达到所需标准」：物作主语表「够用、足够」，无人称句型 il suffit de / que 表「只需要……就够了」，口语感叹 Ça suffit ! 是「够了！行了！」，代词式 se suffire 则是「自给自足」。",
+    "senses": [
+      {
+        "meaning": "足够、够用（物、数量、时间作主语）",
+        "pattern": "suffire à quelqu’un / suffire pour + 不定式",
+        "form": "suffisent",
+        "fr": "Dix minutes de marche suffisent pour aller de chez moi à la gare.",
+        "zh": "从我家走到火车站，十分钟就够了。"
+      },
+      {
+        "meaning": "（无人称）只需要……就够了",
+        "pattern": "il suffit de + 不定式 / il suffit que + 虚拟式",
+        "form": "suffit",
+        "fr": "Pour ouvrir la porte, il suffit d’appuyer sur le bouton vert.",
+        "zh": "要打开这扇门，只要按一下绿色按钮就行了。"
+      },
+      {
+        "meaning": "（口语惊叹）够了！行了！别再闹了！",
+        "pattern": "Ça suffit ! / Ça suffit comme ça !",
+        "form": "suffit",
+        "fr": "Ça suffit maintenant, arrêtez de vous disputer pour rien !",
+        "zh": "行了够了，别再为一点小事吵个没完了！"
+      },
+      {
+        "meaning": "（代词式 se suffire）自给自足、靠自己就够",
+        "pattern": "se suffire à soi-même",
+        "form": "suffit",
+        "fr": "Grâce à son grand potager, cette ferme se suffit presque en légumes.",
+        "zh": "靠着大片菜园，这座农场的蔬菜几乎可以自给自足。"
+      }
+    ]
+  },
+  "suivre": {
+    "pos": "动词",
+    "connection": "核心画面是「沿着一条线一前一后紧跟下去」：空间上「跟随人／顺着路走」，学业医疗上「修课／遵疗程」，思维与媒体上「听懂思路／持续关注」，行为上「听从建议或规则」，时间上则是「紧接着到来」。",
+    "senses": [
+      {
+        "meaning": "跟随、跟在后面；沿着（道路、河流）走",
+        "pattern": "suivre quelqu’un / suivre cette rue",
+        "form": "suivez",
+        "fr": "Suivez cette avenue tout droit jusqu’au grand carrefour.",
+        "zh": "沿着这条大道一直往前走，直到大十字路口。"
+      },
+      {
+        "meaning": "上（课）、参加（培训）、接受（治疗或食谱）",
+        "pattern": "suivre un cours / une formation / un traitement",
+        "form": "suis",
+        "fr": "Cette année, je suis un cours de cuisine le jeudi soir.",
+        "zh": "今年我每周四晚上都在上一门烹饪课。"
+      },
+      {
+        "meaning": "跟上（思路、进度）、听懂；持续关注（新闻、剧集、账号）",
+        "pattern": "Vous me suivez ? / suivre l’actualité / une série",
+        "form": "suis",
+        "fr": "Parle un peu moins vite, s’il te plaît, je ne te suis plus.",
+        "zh": "请说稍微慢一点，我跟不上你的思路了。"
+      },
+      {
+        "meaning": "遵守、听从（建议、规则、菜谱）",
+        "pattern": "suivre un conseil / les instructions / une recette",
+        "form": "suivi",
+        "fr": "J’ai suivi ton conseil et j’ai réservé les billets en avance.",
+        "zh": "我听了你的建议，提前把票订好了。"
+      },
+      {
+        "meaning": "随后到来、紧接着发生",
+        "pattern": "les jours qui suivent / suivre de près",
+        "form": "suivent",
+        "fr": "Dans les semaines qui suivent, les températures vont vite baisser.",
+        "zh": "在接下来的几周里，气温将会迅速下降。"
+      }
+    ]
+  },
+  "téléphoner": {
+    "pos": "动词",
+    "connection": "核心画面是「通过电话把声音传给远方的人」：单向打给别人时固定配介词 à（间接宾语），双方互相联络时用代词式 se téléphoner（注意 se 同样是间接宾语，复合过去时过去分词不变格）。",
+    "senses": [
+      {
+        "meaning": "给某人打电话（固定配介词 à）",
+        "pattern": "téléphoner à quelqu’un / lui téléphoner",
+        "form": "téléphoné",
+        "fr": "Je lui ai téléphoné ce matin pour confirmer l’heure du rendez-vous.",
+        "zh": "我今天早上给她打了电话，确认了见面的时间。"
+      },
+      {
+        "meaning": "（代词式 se téléphoner）互相通电话",
+        "pattern": "se téléphoner régulièrement / On se téléphone !",
+        "form": "téléphonent",
+        "fr": "Même à distance, les deux sœurs se téléphonent tous les dimanches.",
+        "zh": "即使相隔很远，姐妹俩依然每个周日都互相通电话。"
+      }
+    ]
+  },
+  "tenir": {
+    "pos": "动词",
+    "connection": "核心画面是「拳头攥紧，牢牢稳住不松手」：手里握住物件是「拿着」，握着一家店面或会议节奏是「经营／主持」，抓紧诺言不松口是「遵守」，顶住风雪压力是「撑住／容纳」，心里攥紧不放则是 tenir à「非常看重、执意要」，管好自己举止或举办活动则是 se tenir。",
+    "senses": [
+      {
+        "meaning": "拿着、握住、抓紧（命令式 Tiens ! / Tenez ! 表「给，拿着」或「咦！」）",
+        "pattern": "tenir quelque chose / la main de quelqu’un / Tenez !",
+        "form": "tient",
+        "fr": "Il tient son parapluie d’une main et son sac de l’autre.",
+        "zh": "他一只手撑着伞，另一只手拎着包。"
+      },
+      {
+        "meaning": "经营、照看（店铺、家庭）；主持、记录（会议、日记）",
+        "pattern": "tenir un café / une librairie / un journal",
+        "form": "tiennent",
+        "fr": "Ses grands-parents tiennent une petite boulangerie au centre-ville.",
+        "zh": "他的祖父母在市中心经营着一家小面包店。"
+      },
+      {
+        "meaning": "信守、遵守（诺言、约定）；保持（某种状态）",
+        "pattern": "tenir sa promesse / sa parole / la porte ouverte",
+        "form": "tenu",
+        "fr": "Il a tenu sa promesse et il est revenu nous voir dès l’été.",
+        "zh": "他信守了承诺，一到夏天就回来看我们了。"
+      },
+      {
+        "meaning": "撑住、顶住、经久耐用；装得下、容纳",
+        "pattern": "tenir le coup / tenir dans un sac / le temps tient",
+        "form": "tient",
+        "fr": "Ne t’inquiète pas, tout tient facilement dans cette valise.",
+        "zh": "别担心，所有东西都能轻轻松松装进这个箱子里。"
+      },
+      {
+        "meaning": "（加 à）非常在意、珍惜；坚持、执意要做某事",
+        "pattern": "tenir à quelqu’un / tenir à + 名词或不定式",
+        "form": "tiens",
+        "fr": "Je tiens vraiment à te remercier pour ton aide précieuse.",
+        "zh": "我真的很想好好感谢你给我的宝贵帮助。"
+      },
+      {
+        "meaning": "（代词式 se tenir）站立、举止得体；（会议、活动）举行",
+        "pattern": "se tenir droit / tranquille / la réunion se tient à...",
+        "form": "tiendra",
+        "fr": "La prochaine réunion se tiendra mardi matin dans la grande salle.",
+        "zh": "下次会议将于周二上午在大厅举行。"
+      }
+    ]
+  },
+  "tomber": {
+    "pos": "动词",
+    "connection": "核心画面是「从高处往下坠落或一头栽进去」：树叶雨雪下落、人摔倒是最直观的画面；引申到身体、情绪和机器就是「突然陷入某种状态」（病倒、恋爱、抛锚）；人或目光恰好落到某人身上是「偶遇」；日期刚好落到星期几是「恰逢」；夜幕或风势往下压则是「降临、减弱」。",
+    "senses": [
+      {
+        "meaning": "落下、掉落；摔倒（复合过去时必用 être）",
+        "pattern": "tomber par terre / dans l’escalier / la neige tombe",
+        "form": "tombées",
+        "fr": "Avec le vent d’automne, presque toutes les feuilles sont tombées.",
+        "zh": "秋风一吹，树叶几乎全都落光了。"
+      },
+      {
+        "meaning": "突然陷入、变得（生病、恋爱、故障、沉默）",
+        "pattern": "tomber malade / tomber amoureux / tomber en panne",
+        "form": "tombée",
+        "fr": "Notre voiture est tombée en panne juste avant d’arriver à l’hôtel.",
+        "zh": "我们的车就在快到酒店前抛锚了。"
+      },
+      {
+        "meaning": "偶遇、碰巧翻到或遇到",
+        "pattern": "tomber sur quelqu’un / sur quelque chose",
+        "form": "tombé",
+        "fr": "Hier, je suis tombé par hasard sur un ancien camarade de classe.",
+        "zh": "昨天我碰巧偶遇了一位老同学。"
+      },
+      {
+        "meaning": "（日期、节日）恰逢某天；来得正巧／不巧",
+        "pattern": "tomber un dimanche / Ça tombe bien / mal !",
+        "form": "tombe",
+        "fr": "Cette année, mon anniversaire tombe un samedi, ça tombe vraiment bien !",
+        "zh": "今年我的生日刚好赶上星期六，真是太巧了！"
+      },
+      {
+        "meaning": "（夜幕、寂静）降临；（风势、温度、价格）减弱、回落",
+        "pattern": "la nuit tombe / le vent tombe",
+        "form": "tombe",
+        "fr": "En hiver, la nuit tombe déjà vers dix-sept heures.",
+        "zh": "冬天下午五点左右夜幕就已经降临了。"
+      }
+    ]
+  },
+  "tourner": {
+    "pos": "动词",
+    "connection": "核心画面是「像车床一样绕轴转动或改变朝向」：行路改变方向是「转弯」，风扇引擎书页绕轴动作是「旋转、运转、翻页」，早年手摇胶片摄影机留下的用法是「拍电影」，风向一转往好坏演变或食物变酸则是「转变、变质」。",
+    "senses": [
+      {
+        "meaning": "转弯、拐弯、转向",
+        "pattern": "tourner à gauche / à droite / tourner la tête",
+        "form": "tournez",
+        "fr": "Au prochain feu, tournez à droite et vous verrez la pharmacie.",
+        "zh": "在下一个红绿灯右转，您就能看见药店了。"
+      },
+      {
+        "meaning": "旋转、运转；翻动（书页）、搅匀",
+        "pattern": "tourner vite / tourner la page / tourner la sauce",
+        "form": "tourne",
+        "fr": "Le ventilateur tourne doucement pour rafraîchir la pièce.",
+        "zh": "电风扇缓缓转动着，让房间凉快下来。"
+      },
+      {
+        "meaning": "拍摄（电影、电视剧、视频、镜头）",
+        "pattern": "tourner un film / une scène / un documentaire",
+        "form": "tourne",
+        "fr": "Une équipe de cinéma tourne une scène dans notre rue aujourd’hui.",
+        "zh": "今天有个电影剧组正在我们街上拍戏。"
+      },
+      {
+        "meaning": "演变、转向（好/坏）；（牛奶、天气）变质、转坏",
+        "pattern": "tourner mal / au drame / le lait a tourné",
+        "form": "tourné",
+        "fr": "Avec cette chaleur, le lait a tourné en une seule journée.",
+        "zh": "天这么热，牛奶才放一天就变酸了。"
+      },
+      {
+        "meaning": "围绕……转；转身、转向（求助）",
+        "pattern": "tourner autour de / se tourner vers quelqu’un",
+        "form": "tourne",
+        "fr": "Toute la discussion tourne autour du même problème depuis une heure.",
+        "zh": "整场讨论一个小时以来一直围绕着同一个问题打转。"
+      }
+    ]
+  },
+  "travailler": {
+    "pos": "动词",
+    "connection": "核心画面是「投入心血和气力去下功夫」：上班谋生是「工作」，学生在书桌前苦读练技能是「学习、练习打磨」，工匠或厨师反复揉搓塑形是「加工」，而一个烦恼反过来在人心里反复折磨打磨则是「萦绕困扰」。",
+    "senses": [
+      {
+        "meaning": "工作、上班、任职",
+        "pattern": "travailler dans une entreprise / comme + 职业 / à temps partiel",
+        "form": "travaille",
+        "fr": "Elle travaille comme architecte dans un petit cabinet à Nantes.",
+        "zh": "她在南特一家小型建筑事务所当建筑师。"
+      },
+      {
+        "meaning": "用功学习、复习、练习打磨（学科或技能）",
+        "pattern": "travailler à la bibliothèque / travailler son français / le piano",
+        "form": "travaille",
+        "fr": "Chaque soir, je travaille mon français pendant une demi-heure.",
+        "zh": "每天晚上我都会花半小时下功夫学法语。"
+      },
+      {
+        "meaning": "加工、雕琢、揉制（材料）；锻炼（身体部位）",
+        "pattern": "travailler le bois / la pâte / sa mémoire",
+        "form": "travaille",
+        "fr": "Ce boulanger travaille la pâte à la main très tôt le matin.",
+        "zh": "这位面包师一大早就亲手揉制面团。"
+      },
+      {
+        "meaning": "（烦恼、疑问）一直萦绕、困扰某人",
+        "pattern": "quelque chose travaille quelqu’un",
+        "form": "travaille",
+        "fr": "Sa remarque d’hier me travaille encore aujourd’hui.",
+        "zh": "他昨天说的那句话今天还在我心里挥之不去。"
+      }
+    ]
+  },
+  "traverser": {
+    "pos": "动词",
+    "connection": "核心画面是「拉一条直线从这边横跨到那边」：走过街道桥梁海洋是空间穿越，咬牙扛过一段困境或危机是时间穿越，声音光线穿墙或灵光划过脑海则是感官与思维上的穿透。",
+    "senses": [
+      {
+        "meaning": "穿过、横过、横渡（直接接地点，用 avoir）",
+        "pattern": "traverser la rue / le pont / la forêt / l’océan",
+        "form": "traversé",
+        "fr": "Nous avons traversé le parc à pied pour rejoindre le musée.",
+        "zh": "我们步行穿过公园去了博物馆。"
+      },
+      {
+        "meaning": "经历、渡过（艰难时期、危机、人生阶段）",
+        "pattern": "traverser une période difficile / une crise / une épreuve",
+        "form": "traverse",
+        "fr": "Cette entreprise traverse une période difficile, mais elle garde espoir.",
+        "zh": "这家企业正经历一段艰难时期，但仍怀抱希望。"
+      },
+      {
+        "meaning": "（光线、声音、寒气）穿透；（念头）掠过脑海",
+        "pattern": "traverser un mur / une idée traverse l’esprit",
+        "form": "traversé",
+        "fr": "Une drôle d’idée m’a soudain traversé l’esprit en lisant sa lettre.",
+        "zh": "读他的信时，一个有趣的念头突然掠过我的脑海。"
+      }
+    ]
+  },
+  "trier": {
+    "pos": "动词",
+    "connection": "核心画面是「把混成一堆的东西逐一挑开分门别类」：既指按材质和类别分拣整理（如垃圾分类、整理照片邮件），也指按品质优劣精挑细选。",
+    "senses": [
+      {
+        "meaning": "分类、分拣（垃圾、文件、照片、衣物）",
+        "pattern": "trier les déchets / ses affaires / ses mails",
+        "form": "trions",
+        "fr": "Chez nous, nous trions toujours le verre, le papier et le plastique.",
+        "zh": "在我们家，我们总是把玻璃、纸张和塑料分类投放。"
+      },
+      {
+        "meaning": "挑选、筛选（优劣、候选人）",
+        "pattern": "trier des fruits / les candidats / trié sur le volet",
+        "form": "trié",
+        "fr": "Le jury a longuement trié les dossiers avant de choisir dix finalistes.",
+        "zh": "评委会反复筛选了申请材料，最终挑出十位决赛选手。"
+      }
+    ]
+  },
+  "trouver": {
+    "pos": "动词",
+    "connection": "核心画面是「经过寻觅或思索后得出结果」：找东西有了着落是「找到、发现」，大脑对人或事得出判断是「觉得、认为」，在紧绷日程里挤出空档是「抽出时间／鼓起勇气」，撞见某人的当下样子则是「发现某人处于某状态」。",
+    "senses": [
+      {
+        "meaning": "找到、寻获、发现（丢失物、办法、工作）",
+        "pattern": "trouver ses clés / une solution / du travail",
+        "form": "trouvé",
+        "fr": "J’ai enfin trouvé mes lunettes sous un tas de journaux !",
+        "zh": "我终于在一堆报纸下面找到了我的眼镜！"
+      },
+      {
+        "meaning": "觉得、认为（发表评价或看法）",
+        "pattern": "trouver + 名词 + 形容词 / trouver que...",
+        "form": "trouve",
+        "fr": "Je trouve cette petite rue vraiment calme et charmante.",
+        "zh": "我觉得这条小街真的既安静又迷人。"
+      },
+      {
+        "meaning": "抽出、腾出、鼓起（时间、勇气、力气）",
+        "pattern": "trouver le temps de / le courage de + 不定式",
+        "form": "trouvera",
+        "fr": "J’espère qu’il trouvera le temps de passer nous voir dimanche.",
+        "zh": "我希望他周日能抽出时间顺道来看看我们。"
+      },
+      {
+        "meaning": "见到、发现某人处于某种状态",
+        "pattern": "trouver quelqu’un en forme / fatigué / chez lui",
+        "form": "trouvé",
+        "fr": "Je l’ai trouvé en pleine forme après ses vacances à la montagne.",
+        "zh": "山区度假回来后，我见他气色状态好极了。"
+      }
+    ]
+  },
+  "vendre": {
+    "pos": "动词",
+    "connection": "核心画面是「按价交出」：正常交易是「出售、经销」，换成商品作主语的代词式 se vendre 表达「销路好坏」，把概念或秘密拿去换利益则是「推销想法」或「出卖、泄密」。",
+    "senses": [
+      {
+        "meaning": "卖、出售、经销",
+        "pattern": "vendre quelque chose à quelqu’un / à vendre",
+        "form": "vend",
+        "fr": "Ce marchand vend des fruits frais et du miel local chaque samedi.",
+        "zh": "这位商贩每周六都卖新鲜水果和本地蜂蜜。"
+      },
+      {
+        "meaning": "（代词式 se vendre）销路（好／差）、按某种方式售卖",
+        "pattern": "se vendre bien / cher / au kilo",
+        "form": "vend",
+        "fr": "Ce nouveau roman se vend très bien depuis sa sortie en librairie.",
+        "zh": "这本新小说自书店上架以来销量非常好。"
+      },
+      {
+        "meaning": "推销（方案、创意）；出卖、背叛、泄露（秘密）",
+        "pattern": "vendre une idée / vendre un secret / vendre la mèche",
+        "form": "vendu",
+        "fr": "Chut ! Ne dis rien à Paul, sinon il aura vite vendu la mèche.",
+        "zh": "嘘！别告诉保罗，不然他很快就会把秘密说漏嘴的。"
+      }
+    ]
+  },
+  "venir": {
+    "pos": "动词",
+    "connection": "核心画面是「脚步或事件朝说话人／听话人这边靠近」：空间移动是「来、前来」，追溯起点是「来自、源自」，后接 de + 不定式化身最近过去时「刚刚做完」，季节和灵感到来则是「降临、浮现」，en venir à 指谈话或局势「发展到某一步」。",
+    "senses": [
+      {
+        "meaning": "来、过来、前来（朝向说话人或听话人，用 être）",
+        "pattern": "venir chez quelqu’un / venir + 不定式（无介词）",
+        "form": "viens",
+        "fr": "Est-ce que tu viens dîner chez nous samedi soir ?",
+        "zh": "周六晚上你来我们家吃晚饭吗？"
+      },
+      {
+        "meaning": "来自、出身于、源自（某地或某原因）",
+        "pattern": "venir de + 地点 / d’où vient + 名词",
+        "form": "vient",
+        "fr": "Ce fromage délicieux vient d’une petite ferme des Alpes.",
+        "zh": "这款美味的奶酪产自阿尔卑斯山的一座小农场。"
+      },
+      {
+        "meaning": "（venir de + 不定式）刚刚做完某事（最近过去时）",
+        "pattern": "venir de + 不定式",
+        "form": "vient",
+        "fr": "Tu l’as manqué de peu : il vient juste de partir.",
+        "zh": "你差一点就碰上他了：他刚刚才走。"
+      },
+      {
+        "meaning": "（季节、时间）到来；（念头、词语）浮现脑海",
+        "pattern": "le printemps vient / une idée vient à quelqu’un",
+        "form": "venue",
+        "fr": "Une excellente idée m’est venue pendant que je marchais au parc.",
+        "zh": "在公园散步时，一个极好的点子浮现在我脑海里。"
+      },
+      {
+        "meaning": "（en venir à）终于谈到、演变到某种地步",
+        "pattern": "en venir au fait / en venir à + 名词或不定式",
+        "form": "venons",
+        "fr": "Venons-en au fait : quelle date choisissons-nous pour le départ ?",
+        "zh": "咱们言归正传吧：出发日期定在哪天？"
+      }
+    ]
+  },
+  "vérifier": {
+    "pos": "动词",
+    "connection": "核心画面是「查明它是不是真的（vrai）」：日常里仔细看一眼门锁、账单或日期是「检查、核对」，学术新闻里求证消息或猜想是「验证、核实」，代词式 se vérifier 则指预测或规律「得到证实、应验」。",
+    "senses": [
+      {
+        "meaning": "检查、核对（门窗、证件、数字、细节是否正确）",
+        "pattern": "vérifier quelque chose / vérifier si + 陈述式",
+        "form": "vérifie",
+        "fr": "Avant de sortir, je vérifie toujours si j’ai bien pris mes clés.",
+        "zh": "出门前，我总是检查一下自己是不是带好钥匙了。"
+      },
+      {
+        "meaning": "验证、查证、核实（消息、理论、来源）",
+        "pattern": "vérifier une information / une hypothèse / ses sources",
+        "form": "vérifier",
+        "fr": "Un bon journaliste doit toujours vérifier ses informations avant de publier.",
+        "zh": "好记者在发稿前必须先核实消息来源。"
+      },
+      {
+        "meaning": "（代词式 se vérifier）（预言、担忧、规律）得到证实、果然应验",
+        "pattern": "une prédiction / une règle se vérifie",
+        "form": "vérifiée",
+        "fr": "Sa prévision météo s’est vérifiée : il a neigé toute la nuit.",
+        "zh": "他的天气预报果然应验了：整整下了一夜雪。"
+      }
+    ]
+  },
+  "visiter": {
+    "pos": "动词",
+    "connection": "核心画面是「走进一处地方，四处走看细细打量」：最常用于旅游「参观名胜、游览城市」，在法国租买房场景里则指「实地看房」，用于医生或官员时也可指「巡视、查房」（注意：拜访亲友须改用 rendre visite à！）。",
+    "senses": [
+      {
+        "meaning": "参观、游览（博物馆、名胜、城市、国家）",
+        "pattern": "visiter un musée / un château / une ville",
+        "form": "visité",
+        "fr": "Pendant notre séjour à Paris, nous avons visité le musée d’Orsay.",
+        "zh": "在巴黎停留期间，我们参观了奥赛博物馆。"
+      },
+      {
+        "meaning": "实地看房（租房或买房前查看房屋）",
+        "pattern": "visiter un appartement / une maison",
+        "form": "visiter",
+        "fr": "Nous allons visiter deux appartements lumineux près de la gare demain.",
+        "zh": "我们明天要去看火车站附近的两套采光很好的公寓。"
+      },
+      {
+        "meaning": "视察、巡查（机构、工地或医生查房）",
+        "pattern": "visiter un site / une usine / des malades",
+        "form": "visite",
+        "fr": "Le directeur visite l’atelier chaque semaine pour échanger avec l’équipe.",
+        "zh": "厂长每周都会去车间视察，和团队交流。"
+      }
+    ]
+  },
+  "vivre": {
+    "pos": "动词",
+    "connection": "核心画面是「生命脉搏在时间与空间里展开」：最根本是「活着、在世」，落到某地过日子是「生活、居住」，带直宾则是全情投入地「亲身经历某段时光」，接 de 表「靠……谋生」，虚拟式 Vive... ! 则是经典欢呼「……万岁！」。",
+    "senses": [
+      {
+        "meaning": "活着、生存、在世",
+        "pattern": "vivre longtemps / au XIXe siècle",
+        "form": "vécu",
+        "fr": "Mon arrière-grand-mère a vécu jusqu’à quatre-vingt-seize ans.",
+        "zh": "我的曾祖母一直活到了九十六岁。"
+      },
+      {
+        "meaning": "生活、居住、过日子",
+        "pattern": "vivre à + 城市 / en famille / simplement",
+        "form": "vit",
+        "fr": "Depuis trois ans, il vit à Bordeaux dans une maison avec jardin.",
+        "zh": "三年来，他一直住在波尔多一栋带花园的房子里。"
+      },
+      {
+        "meaning": "亲身经历、度过（难忘时刻或体验）（及物）",
+        "pattern": "vivre une expérience / un moment / une aventure",
+        "form": "vécu",
+        "fr": "Nous avons vécu des moments inoubliables pendant ce voyage en Bretagne.",
+        "zh": "在布列塔尼的这次旅行中，我们度过了许多难忘的时光。"
+      },
+      {
+        "meaning": "靠……谋生、以……维生",
+        "pattern": "vivre de son travail / de son art / avec peu",
+        "form": "vit",
+        "fr": "Après des années d’efforts, cette musicienne vit enfin de sa passion.",
+        "zh": "经过多年努力，这位音乐人终于能靠自己的热爱谋生了。"
+      },
+      {
+        "meaning": "（虚拟式 Vive... !）……万岁！太棒了！",
+        "pattern": "Vive + 名词 !",
+        "form": "vive",
+        "fr": "Les examens sont terminés, vive les vacances d’été !",
+        "zh": "考试结束了，暑假万岁！"
+      }
+    ]
+  },
+  "voir": {
+    "pos": "动词",
+    "connection": "核心画面是「影像或真相映入眼中与心里」：眼睛接收到画面是「看见」，大脑看透逻辑是「明白、理解」，去与熟人或医生照面是「见某人、看病」，走进影院剧院是「看演出／电影」，加上 à voir avec 则是「与……有关」。",
+    "senses": [
+      {
+        "meaning": "看见、看到（视觉结果）",
+        "pattern": "voir quelqu’un / quelque chose / ne rien voir",
+        "form": "vois",
+        "fr": "De ma fenêtre, je vois les toits de la ville et la rivière.",
+        "zh": "从我的窗户望出去，我能看见城市的屋顶和那条河。"
+      },
+      {
+        "meaning": "明白、理解、看懂",
+        "pattern": "Je vois ! / voir ce que quelqu’un veut dire",
+        "form": "vois",
+        "fr": "Ah, je vois ce que tu veux dire, c’est beaucoup plus clair maintenant.",
+        "zh": "啊，我明白你的意思了，现在清楚多了。"
+      },
+      {
+        "meaning": "见（朋友）、会面、看（医生）",
+        "pattern": "voir un ami / aller voir le médecin / se voir",
+        "form": "voir",
+        "fr": "Je dois aller voir le médecin demain matin pour ma toux.",
+        "zh": "我明天早上得因为咳嗽去看医生。"
+      },
+      {
+        "meaning": "观看（电影、戏剧、展览）；研究处理（某事）",
+        "pattern": "voir un film / une exposition / voyons ce problème",
+        "form": "vu",
+        "fr": "Tu as déjà vu la nouvelle exposition au musée d’art moderne ?",
+        "zh": "你已经看过现代艺术博物馆的新展览了吗？"
+      },
+      {
+        "meaning": "与……有关；试着看看（固定搭配）",
+        "pattern": "n’avoir rien à voir avec / voir si...",
+        "form": "voir",
+        "fr": "Ne mélange pas tout : cette question n’a rien à voir avec notre projet.",
+        "zh": "别混为一谈：这个问题和我们的项目毫无关系。"
+      }
+    ]
+  },
+  "vouloir": {
+    "pos": "动词",
+    "connection": "核心画面是「内心明确升起的意愿（la volonté）」：直接表达诉求是「想要、打算」（礼貌请求改用条件式 je voudrais），配 bien 是「乐意」，正式请托用命令式 veuillez；两套超级固定搭配 vouloir dire「意思是」和 en vouloir à「怪罪某人」几乎天天必用；否定式用于机器物体时还拟人化地表达「死活不肯运转」。",
+    "senses": [
+      {
+        "meaning": "想要、希望、打算（礼貌点单或请求必用条件式 je voudrais）",
+        "pattern": "vouloir + 名词 / 不定式 / que + 虚拟式",
+        "form": "voudrais",
+        "fr": "Bonjour, je voudrais une baguette bien cuite et deux croissants, s’il vous plaît.",
+        "zh": "您好，请给我一根烤得脆一点的法棍和两个羊角面包。"
+      },
+      {
+        "meaning": "愿意、乐意（常配 bien）；正式礼貌请托（Veuillez...）",
+        "pattern": "vouloir bien + 不定式 / Veuillez + 不定式",
+        "form": "veux",
+        "fr": "Si tu as besoin d’aide pour déménager, je veux bien venir dimanche.",
+        "zh": "如果你搬家需要帮忙，我很乐意周日过来。"
+      },
+      {
+        "meaning": "（vouloir dire）意思是、意味着",
+        "pattern": "vouloir dire quelque chose / Qu’est-ce que ça veut dire ?",
+        "form": "veut",
+        "fr": "Excuse-moi, que veut dire ce mot dans cette phrase ?",
+        "zh": "打扰一下，这个词在这句话里是什么意思？"
+      },
+      {
+        "meaning": "（en vouloir à quelqu’un）怪罪、怨恨、生某人的气",
+        "pattern": "en vouloir à quelqu’un (de + 名词 / 不定式)",
+        "form": "veux",
+        "fr": "Ne m’en veux pas, j’ai complètement oublié de te rappeler hier soir.",
+        "zh": "别生我的气，我昨晚完全忘了给你回电话。"
+      },
+      {
+        "meaning": "（否定式，机器或物体作主语）死活不肯……、怎么也打不开／启动不了",
+        "pattern": "ne pas vouloir + 不定式",
+        "form": "veut",
+        "fr": "Il fait tellement froid que la voiture ne veut pas démarrer.",
+        "zh": "天太冷了，车子怎么也不肯发动。"
+      }
+    ]
+  }
+}

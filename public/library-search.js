@@ -17,7 +17,8 @@ export function searchLibrary(catalog, query, {studied, mastered, favorites, qui
   if (exact) rank=0;
   else if (entry.aliases.includes(query)) rank=1;
   else if (entry.key.startsWith(query) || entry.head.startsWith(query)) rank=2;
-  else if (entry.search.includes(query) || entry.aliases.some(form=>form.includes(query))) rank=3;
+  else if (entry.search.replace(/（[^）]*）|\([^)]*\)/g,'').includes(query)) rank=3;
+  else if (entry.search.includes(query) || entry.aliases.some(form=>form.includes(query))) rank=4;
   else continue;
   matches.push({entry, rank, outside:!visible});
  }

@@ -20,7 +20,17 @@ export function buildLibraryIndex(words, reader, engine) {
  function row(lemma, summary, pos, aliases, searchable, id) {
   const head=libraryQuery(lemma),key=libraryQuery(bare(lemma));
   const senses=reader.commonSenses?.[bare(lemma)]?.senses;
-  if(senses)summary=senses.map(s=>s.meaning).join('；');
+  if(senses){
+   const posTag=(pos||'').match(/动词|名词|形容词|副词|连词|介词|代词|数词|限定词|冠词|感叹/)?.[0];
+   const genderTag=(pos||'').match(/阳性|阴性/)?.[0];
+   const ordered=posTag&&senses.some(s=>s.pos)
+    ?[...senses].sort((a,b)=>{
+     const score=s=>(s.pos?.includes(posTag)?2:0)+(genderTag&&s.pos?.includes(genderTag)?1:0);
+     return score(b)-score(a);
+    })
+    :senses;
+   summary=ordered.map(s=>s.meaning).join('；');
+  }
   const available=[...new Set(aliases.filter(Boolean).map(libraryQuery))].filter(form=>form!==head && form!==key);
   return {lemma,summary,pos:pos||'',head,key,aliases:available,search:libraryQuery([lemma,summary,id,...searchable].filter(Boolean).join(' ')),...(id?{id}:{})};
  }

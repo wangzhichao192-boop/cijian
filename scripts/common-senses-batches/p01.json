@@ -1,0 +1,977 @@
+{
+  "à": {
+    "pos": "介词",
+    "connection": "核心画面是「精准指向一个具体点」。无论是地图上的地点、钟表上的时刻、说话或送礼的对象，还是食物的风味、出行的方式和物品的归属，à 都像图钉一样把关系钉在目标上；遇到 le / les 时分别缩合为 au / aux。",
+    "senses": [
+      {
+        "meaning": "在某地、到某地（空间定位或目的地）",
+        "pattern": "aller à + 城市 / être à la maison",
+        "form": "à",
+        "fr": "Samedi matin, nous allons à Lyon en train.",
+        "zh": "周六早上我们坐火车去里昂。"
+      },
+      {
+        "meaning": "在几点、在某时刻（时间点）",
+        "pattern": "à + 钟点（à huit heures）",
+        "form": "à",
+        "fr": "Le cours de français commence à neuf heures précises.",
+        "zh": "法语课九点整开始。"
+      },
+      {
+        "meaning": "给某人、向某人（动作对象）",
+        "pattern": "parler à / donner quelque chose à quelqu’un",
+        "form": "à",
+        "fr": "J’ai envoyé un message à mon frère ce matin.",
+        "zh": "我今天早上给我哥哥发了一条消息。"
+      },
+      {
+        "meaning": "以……方式；带有……特征或口味",
+        "pattern": "à pied / à vélo / une glace à la vanille",
+        "form": "à",
+        "fr": "Quand il fait beau, je préfère aller au travail à pied.",
+        "zh": "天气好的时候，我更喜欢步行去上班。"
+      },
+      {
+        "meaning": "属于某人；用于……用途",
+        "pattern": "être à quelqu’un / une tasse à café",
+        "form": "à",
+        "fr": "Tu as oublié ton parapluie : ce sac bleu est aussi à toi ?",
+        "zh": "你忘了拿伞了：这个蓝包也是你的吗？"
+      }
+    ]
+  },
+  "accomplir": {
+    "pos": "动词",
+    "connection": "词源本义是「把容器彻底填满」。把一项宏大计划填满就是「完成、实现」，把应尽的职责或手续逐项落实就是「履行」；用到自己身上作代动词 s’accomplir，则是「实现自我、梦想成真」。",
+    "senses": [
+      {
+        "meaning": "完成、实现（任务、目标、壮举）",
+        "pattern": "accomplir une mission / un projet / des progrès",
+        "form": "accompli",
+        "fr": "En un an, elle a accompli d’énormes progrès en français.",
+        "zh": "一年之内，她在法语上取得了巨大的进步。"
+      },
+      {
+        "meaning": "履行、办理（义务、职责、手续）",
+        "pattern": "accomplir son devoir / une formalité",
+        "form": "accomplit",
+        "fr": "Chaque citoyen accomplit son devoir en allant voter.",
+        "zh": "每位公民去投票都是在履行自己的义务。"
+      },
+      {
+        "meaning": "（代动词 s’accomplir）实现自我、成为现实",
+        "pattern": "s’accomplir dans son travail / un rêve qui s’accomplit",
+        "form": "accomplit",
+        "fr": "Depuis qu’il enseigne la musique, il s’accomplit vraiment dans son métier.",
+        "zh": "自从教音乐以来，他在自己的职业中真正实现了自我价值。"
+      }
+    ]
+  },
+  "accord": {
+    "pos": "名词·阳性",
+    "connection": "核心画面是「两颗心（cord）调到同一频率」。人与人达成共识是「同意」，落到纸面上是「协议」；几个音符和谐共鸣是「和弦」；法语词形跟着主语或名词步调一致，则是语法里的「性数配合」。",
+    "senses": [
+      {
+        "meaning": "同意、赞同、许可",
+        "pattern": "être d’accord / donner son accord",
+        "form": "accord",
+        "fr": "Mes parents ont donné leur accord pour ce voyage scolaire.",
+        "zh": "我父母同意我参加这次学校旅行了。"
+      },
+      {
+        "meaning": "协议、协定、合约",
+        "pattern": "signer un accord / trouver un accord",
+        "form": "accord",
+        "fr": "Les deux entreprises ont finalement signé un accord de partenariat.",
+        "zh": "两家公司最终签署了一项合作协议。"
+      },
+      {
+        "meaning": "（音乐）和弦、和谐音",
+        "pattern": "jouer un accord de guitare",
+        "form": "accords",
+        "fr": "Il apprend les premiers accords de guitare avec un ami.",
+        "zh": "他正跟着一位朋友学最初几个吉他和弦。"
+      },
+      {
+        "meaning": "（语法）性数配合",
+        "pattern": "l’accord de l’adjectif / du participe passé",
+        "form": "accord",
+        "fr": "Attention à l’accord du participe passé avec l’auxiliaire être !",
+        "zh": "注意搭配助动词 être 时过去分词的性数配合！"
+      }
+    ]
+  },
+  "accorder": {
+    "pos": "动词",
+    "connection": "底层动作是「把两边调整到协调一致」。给琴弦调准音高、让形容词与名词性数一致，都是直接的「调和配合」；而在正式人际场景中，认同对方请求并批复下来，就自然引申出「给予、准予」。",
+    "senses": [
+      {
+        "meaning": "给予、授予、准予（时间、信任、许可、优惠）",
+        "pattern": "accorder sa confiance / du temps / une réduction à quelqu’un",
+        "form": "accorde",
+        "fr": "Ce magasin accorde une réduction de vingt pour cent aux étudiants.",
+        "zh": "这家店给学生提供八折优惠。"
+      },
+      {
+        "meaning": "（语法）使……作性数配合",
+        "pattern": "accorder un adjectif avec le nom",
+        "form": "accorder",
+        "fr": "N’oublie pas d’accorder l’adjectif au féminin pluriel.",
+        "zh": "别忘了把形容词配合为阴性复数。"
+      },
+      {
+        "meaning": "给乐器调音；使搭配协调",
+        "pattern": "accorder un piano / une guitare",
+        "form": "accorde",
+        "fr": "Avant le concert, le musicien accorde soigneusement son violon.",
+        "zh": "音乐会开始前，这位乐手仔细地给小提琴调音。"
+      },
+      {
+        "meaning": "（代动词 s’accorder）达成一致；给自己留出（时间、休息）",
+        "pattern": "s’accorder sur un point / s’accorder une pause",
+        "form": "accorde",
+        "fr": "Après trois heures de travail, je m’accorde une courte pause café.",
+        "zh": "工作三小时后，我给自己放个短暂的咖啡休息时间。"
+      }
+    ]
+  },
+  "achat": {
+    "pos": "名词·阳性",
+    "connection": "由动词 acheter 逆生而来，既可以指抽象的「购买行为」（单数常见于消费与经济搭配），用复数 les achats 时也具体指代你逛街或网购「买回来的一件件东西」。",
+    "senses": [
+      {
+        "meaning": "购买（行为或交易）",
+        "pattern": "faire un achat en ligne / le pouvoir d’achat",
+        "form": "achat",
+        "fr": "Vérifie bien les conditions de retour avant de confirmer ton achat.",
+        "zh": "确认购买之前一定要看清退货条款。"
+      },
+      {
+        "meaning": "买下的东西、采购品（常用复数）",
+        "pattern": "faire ses achats / ranger ses achats",
+        "form": "achats",
+        "fr": "Elle a posé tous ses achats sur la table de la cuisine.",
+        "zh": "她把买回来的东西全放在了厨房餐桌上。"
+      }
+    ]
+  },
+  "addition": {
+    "pos": "名词·阴性",
+    "connection": "核心动作是「把各项数字累加在一起」。在数学课上是纯粹的「加法」；在法国餐厅里，服务员把你点的菜品逐项加总后递过来的那张小票，自然就成了高频日常词「账单」；用于抽象语境也可指「增加、加入」。",
+    "senses": [
+      {
+        "meaning": "（餐厅、咖啡馆的）账单",
+        "pattern": "demander l’addition / payer l’addition",
+        "form": "addition",
+        "fr": "Excusez-moi, nous pourrions avoir l’addition, s’il vous plaît ?",
+        "zh": "打扰一下，麻烦能给我们拿一下账单吗？"
+      },
+      {
+        "meaning": "（数学）加法",
+        "pattern": "faire une addition",
+        "form": "additions",
+        "fr": "Mon petit cousin sait déjà faire des additions simples de tête.",
+        "zh": "我小表弟已经会心算简单的加法了。"
+      },
+      {
+        "meaning": "添加、增加",
+        "pattern": "l’addition d’un ingrédient / de plusieurs facteurs",
+        "form": "addition",
+        "fr": "C’est l’addition de petits retards qui a fait échouer le projet.",
+        "zh": "正是许多小延误的叠加导致了这个项目的失败。"
+      }
+    ]
+  },
+  "adresse": {
+    "pos": "名词·阴性",
+    "connection": "源于「笔直对准目标（a- + direct）」的画面。笔直指向收件人或网页的坐标就是「地址」；动作精准不偏不倚就是「灵巧、娴熟」；正式把话直指特定听众或公众发表出来，则是较书面的「致辞、呼吁书」。",
+    "senses": [
+      {
+        "meaning": "地址、电子邮箱、网址",
+        "pattern": "une adresse postale / une adresse e-mail",
+        "form": "adresse",
+        "fr": "Peux-tu m’envoyer ta nouvelle adresse avant que je poste la lettre ?",
+        "zh": "在我寄信之前，你能把你的新地址发给我吗？"
+      },
+      {
+        "meaning": "灵巧、娴熟、机敏",
+        "pattern": "faire preuve d’adresse / un jeu d’adresse",
+        "form": "adresse",
+        "fr": "Ce jongleur manipule cinq balles avec une adresse incroyable.",
+        "zh": "这位杂耍艺人以惊人的灵巧手法同时抛接五个球。"
+      },
+      {
+        "meaning": "（正式）致辞、致函、公开呼吁书",
+        "pattern": "une adresse au public / à la nation",
+        "form": "adresse",
+        "fr": "Le maire a publié une adresse aux habitants après la tempête.",
+        "zh": "暴风雨过后，市长向市民发表了一封公开致信。"
+      }
+    ]
+  },
+  "âge": {
+    "pos": "名词·阳性",
+    "connection": "核心概念是「走过的岁月刻度」。落在个人身上是具体的「年龄、岁数」；放大到整个人生阶段或人类历史长河里，就是「人生时期」或「历史时代」。",
+    "senses": [
+      {
+        "meaning": "年龄、岁数",
+        "pattern": "quel âge / à l’âge de + 数字 + ans",
+        "form": "âge",
+        "fr": "À l’âge de dix-huit ans, il est parti étudier à Montréal.",
+        "zh": "十八岁那年，他去蒙特利尔读书了。"
+      },
+      {
+        "meaning": "时代、时期；人生阶段",
+        "pattern": "le Moyen Âge / l’âge adulte / le troisième âge",
+        "form": "Âge",
+        "fr": "Ce château fort a été construit au Moyen Âge.",
+        "zh": "这座堡垒建于中世纪。"
+      }
+    ]
+  },
+  "agence": {
+    "pos": "名词·阴性",
+    "connection": "由 agent（办事人、代理人）派生而来，核心意思是「替人集中办理某类事务的窗口或机构」。在日常生活中常指街头的商业代理处与营业网点，在公共事务和媒体领域则指专门的国家级机构或通讯社。",
+    "senses": [
+      {
+        "meaning": "代理处、中介、营业网点（旅行社、房产中介、银行网点）",
+        "pattern": "une agence de voyages / immobilière / bancaire",
+        "form": "agence",
+        "fr": "Nous sommes passés par une agence immobilière pour louer cet appartement.",
+        "zh": "我们是通过一家房产中介租下这套公寓的。"
+      },
+      {
+        "meaning": "（专门的）国家机构、通讯社",
+        "pattern": "une agence de presse / une agence nationale",
+        "form": "agence",
+        "fr": "L’agence nationale de santé a publié de nouvelles recommandations.",
+        "zh": "国家卫生机构发布了新的建议。"
+      }
+    ]
+  },
+  "agréable": {
+    "pos": "形容词",
+    "connection": "由 à gré（合心意）派生，核心意思是「让人舒心愉悦」。修饰环境、天气或体验时译为「舒适宜人、令人愉快」，形容人的性格或相处感受时则指「随和友善、好相处」。",
+    "senses": [
+      {
+        "meaning": "（环境、天气、体验）舒适的、宜人的、令人愉快的",
+        "pattern": "un temps agréable / passer un moment agréable",
+        "form": "agréable",
+        "fr": "Il fait une température très agréable pour déjeuner en terrasse.",
+        "zh": "现在的气温特别宜人，很适合在露天座吃午饭。"
+      },
+      {
+        "meaning": "（人、性格、交谈）随和的、和蔼的、让人相处愉快的",
+        "pattern": "une personne agréable / être agréable avec quelqu’un",
+        "form": "agréable",
+        "fr": "Ma nouvelle collègue est souriante et vraiment agréable au quotidien.",
+        "zh": "我的新同事爱笑，平时相处起来特别舒服。"
+      }
+    ]
+  },
+  "ah": {
+    "pos": "感叹语",
+    "connection": "纯粹依靠语气和语调传情的开口感叹词。语调上扬或轻快时表达恍然大悟、惊喜或确认追问，语调下沉或拖长时则流露惋惜、无奈或深切感叹。",
+    "senses": [
+      {
+        "meaning": "（恍然大悟、惊喜或惊讶追问）啊！哦！原来如此！",
+        "pattern": "Ah bon ? / Ah oui, je comprends !",
+        "form": "Ah",
+        "fr": "Ah bon ? Tu pars déjà en vacances demain matin ?",
+        "zh": "真的吗？你明天早上就要去度假了？"
+      },
+      {
+        "meaning": "（遗憾、叹息或感慨）哎呀、唉",
+        "pattern": "Ah, quel dommage ! / Ah là là !",
+        "form": "Ah",
+        "fr": "Ah, quel dommage, le musée vient juste de fermer ses portes !",
+        "zh": "哎呀真可惜，博物馆刚刚关门！"
+      }
+    ]
+  },
+  "aider": {
+    "pos": "动词",
+    "connection": "核心动作是「伸手助推一把」。对象是人时表示直接「帮助某人（aider quelqu’un à...）」，对象是事情或目标时表示「有助于、促进」，变成代动词 s’aider de 时则是自己主动「借助某工具来帮忙」。",
+    "senses": [
+      {
+        "meaning": "帮助、协助某人",
+        "pattern": "aider quelqu’un à faire quelque chose",
+        "form": "aide",
+        "fr": "Mon voisin m’aide à porter les cartons lourds jusqu’au troisième étage.",
+        "zh": "我邻居帮我把沉重的纸箱搬到四楼。"
+      },
+      {
+        "meaning": "有助于、促进（某事或某结果）",
+        "pattern": "aider à + 不定式 / aider au + 名词",
+        "form": "aide",
+        "fr": "Lire un peu chaque soir aide vraiment à retenir le vocabulaire.",
+        "zh": "每晚读一点法语确实有助于记住词汇。"
+      },
+      {
+        "meaning": "（代动词 s’aider de）借助于、利用",
+        "pattern": "s’aider de + 工具/材料",
+        "form": "aide",
+        "fr": "Pour préparer ce gâteau, je m’aide d’une recette de ma grand-mère.",
+        "zh": "做这款蛋糕时，我照着外婆的食谱来帮忙。"
+      }
+    ]
+  },
+  "ailleurs": {
+    "pos": "副词",
+    "connection": "原意是「朝向另一边」。单用时指空间上的「在别处、去别处」；放在话语逻辑里把视线转向另一侧补充信息，就固定成了两个法语超高频连接词：口语的 d’ailleurs（顺便说/而且）与书面的 par ailleurs（此外）。",
+    "senses": [
+      {
+        "meaning": "在别处、到别处",
+        "pattern": "habiter ailleurs / regarder ailleurs",
+        "form": "ailleurs",
+        "fr": "Ce livre est épuisé ici, il faudra le chercher ailleurs.",
+        "zh": "这本书在这里卖光了，得去别处找找。"
+      },
+      {
+        "meaning": "（短语 d’ailleurs）顺便一提、再说、而且",
+        "pattern": "d’ailleurs（口语高频衔接）",
+        "form": "ailleurs",
+        "fr": "Je rentre tôt ce soir ; d’ailleurs, je suis un peu fatigué.",
+        "zh": "我今晚早点回家；再说我也确实有点累了。"
+      },
+      {
+        "meaning": "（短语 par ailleurs）此外、另一方面（较书面）",
+        "pattern": "par ailleurs（用于补充并列论点）",
+        "form": "ailleurs",
+        "fr": "Le loyer est raisonnable ; par ailleurs, le quartier est très calme.",
+        "zh": "房租很合理；此外，这个街区也非常安静。"
+      }
+    ]
+  },
+  "aîné": {
+    "pos": "形容词 / 名词",
+    "connection": "字面意思是「更早出生的人（ante + né）」。作形容词修饰亲属指「年长的、排行最大的」；名词化后在家庭里指「长子、长女、哥姐」，用复数 les aînés 放到社会语境中则敬称「长辈、前辈」。",
+    "senses": [
+      {
+        "meaning": "（形容词）年长的、排行最长的",
+        "pos": "形容词",
+        "pattern": "mon frère aîné / ma sœur aînée",
+        "form": "aînée",
+        "fr": "Ma sœur aînée habite à Bordeaux depuis cinq ans.",
+        "zh": "我大姐在波尔多住了五年了。"
+      },
+      {
+        "meaning": "（名词）长子、长女；哥哥或姐姐",
+        "pos": "名词",
+        "pattern": "l’aîné / l’aînée de la famille",
+        "form": "aîné",
+        "fr": "Comme je suis l’aîné, je m’occupe souvent de mes deux petits frères.",
+        "zh": "因为我是老大，所以经常照顾两个弟弟。"
+      },
+      {
+        "meaning": "（名词·复数 les aînés）长辈、前辈、老年人",
+        "pos": "名词",
+        "pattern": "nos aînés / respecter les aînés",
+        "form": "aînés",
+        "fr": "Cette association organise des visites régulières auprès de nos aînés.",
+        "zh": "这个协会定期组织探访社区里的长辈。"
+      }
+    ]
+  },
+  "alentours": {
+    "pos": "名词·阳性复数",
+    "connection": "字面是「绕着一圈（à l’entour）」。在地理空间上指某地「周围一带、近郊」；把「绕着这个点附近」的画面投射到时间或数量上，就诞生了法语极地道的估算短语 aux alentours de（大约在……左右）。",
+    "senses": [
+      {
+        "meaning": "周围地区、周边一带、近郊",
+        "pattern": "les alentours de + 地点 / dans les alentours",
+        "form": "alentours",
+        "fr": "Nous avons loué des vélos pour explorer les alentours du village.",
+        "zh": "我们租了自行车去探索村庄周边一带。"
+      },
+      {
+        "meaning": "（短语 aux alentours de）大约在……左右（时间、价格、地点）",
+        "pattern": "aux alentours de + 时刻/数字",
+        "form": "alentours",
+        "fr": "Le train devrait arriver aux alentours de dix-huit heures.",
+        "zh": "火车应该会在傍晚六点左右到站。"
+      }
+    ]
+  },
+  "allemand": {
+    "pos": "形容词 / 名词·阳性 / 名词·人称",
+    "connection": "法语国籍词典型「一词三身」且严格靠大小写区分：小写可作形容词「德国的」或阳性名词「德语」，首字母大写 un Allemand / une Allemande 则专门指「德国人」。",
+    "senses": [
+      {
+        "meaning": "（形容词）德国的、德语的（首字母小写）",
+        "pos": "形容词",
+        "pattern": "une ville allemande / un film allemand",
+        "form": "allemande",
+        "fr": "Nous avons regardé une série allemande très captivante hier soir.",
+        "zh": "昨晚我们看了一部非常吸引人的德剧。"
+      },
+      {
+        "meaning": "（名词·阳性）德语（首字母小写）",
+        "pos": "名词·阳性",
+        "pattern": "parler allemand / apprendre l’allemand",
+        "form": "allemand",
+        "fr": "Elle apprend l’allemand au lycée depuis trois ans.",
+        "zh": "她在高中已经学了三年德语。"
+      },
+      {
+        "meaning": "（名词·人称）德国人（首字母必须大写）",
+        "pos": "名词·人称",
+        "pattern": "un Allemand / une Allemande",
+        "form": "Allemand",
+        "fr": "Mon colocataire est un Allemand originaire de Munich.",
+        "zh": "我的室友是一位来自慕尼黑的德国人。"
+      }
+    ]
+  },
+  "allumer": {
+    "pos": "动词",
+    "connection": "词根是 lum（光）。先是给蜡烛和壁炉送去光亮的「点燃」，电力时代延伸到一按开关就会发光启动的「打开灯或电器」；代动词 s’allumer 则描述灯、屏幕或指示灯自己「亮起来」。",
+    "senses": [
+      {
+        "meaning": "点燃（蜡烛、火、壁炉）",
+        "pattern": "allumer une bougie / un feu",
+        "form": "allumé",
+        "fr": "Nous avons allumé un petit feu dans la cheminée pour réchauffer le salon.",
+        "zh": "我们在壁炉里生了一小堆火给客厅取暖。"
+      },
+      {
+        "meaning": "打开（电灯、电视、电脑、暖气等电器）",
+        "pattern": "allumer la lumière / la télé / l’ordinateur",
+        "form": "allume",
+        "fr": "Il fait déjà sombre, j’allume la lampe du bureau.",
+        "zh": "天已经暗下来了，我把书桌台灯打开。"
+      },
+      {
+        "meaning": "（代动词 s’allumer）亮起来、启动发光",
+        "pattern": "les lampes s’allument / un voyant s’allume",
+        "form": "allument",
+        "fr": "Les lampadaires de la rue s’allument automatiquement à la tombée de la nuit.",
+        "zh": "夜幕降临时，街上的路灯会自动亮起来。"
+      }
+    ]
+  },
+  "alors": {
+    "pos": "副词 / 感叹词",
+    "connection": "词源本义是「在那个时刻（à + heure）」。回指过去某个时间点是「当时」；顺着时间推移引出结果是「于是、那么」；放在对话开头拉长语气，就成了自然活泼的开场或追问「怎么样、好啦」。",
+    "senses": [
+      {
+        "meaning": "当时、那时（时间副词）",
+        "pos": "副词",
+        "pattern": "être alors + 地点/身份",
+        "form": "alors",
+        "fr": "En 2018, j’étais alors étudiant à Lille et je découvrais la région.",
+        "zh": "2018 年时，我当时在里尔读大学，正慢慢熟悉那个地区。"
+      },
+      {
+        "meaning": "于是、那么、所以（承接因果或推论）",
+        "pos": "副词",
+        "pattern": "……, alors ……",
+        "form": "alors",
+        "fr": "Le dernier bus est déjà parti, alors nous sommes rentrés à pied.",
+        "zh": "末班公交已经开走了，于是我们走回了家。"
+      },
+      {
+        "meaning": "（口语开场或追问）怎么样？好啦、那么……",
+        "pos": "感叹词",
+        "pattern": "Alors, ... ? / Et alors ?",
+        "form": "Alors",
+        "fr": "Alors, ton entretien de ce matin s’est bien passé ?",
+        "zh": "怎么样，你今天早上的面试顺利吗？"
+      }
+    ]
+  },
+  "améliorer": {
+    "pos": "动词",
+    "connection": "词根 mélior 就是 meilleur（更好的）。作及物动词时强调主动去把某件事、某项技能「改善、提高」；作代动词 s’améliorer 时则表示天气、健康、局势或自身水平「自行好转、变好」。",
+    "senses": [
+      {
+        "meaning": "改善、提高、改进（某物或技能）",
+        "pattern": "améliorer son niveau / les conditions de vie",
+        "form": "améliorer",
+        "fr": "J’écoute la radio chaque matin pour améliorer ma compréhension orale.",
+        "zh": "我每天早上听广播来提高听力理解水平。"
+      },
+      {
+        "meaning": "（代动词 s’améliorer）好转、进步、变好",
+        "pattern": "le temps / la santé / la situation s’améliore",
+        "form": "améliore",
+        "fr": "Bonne nouvelle, la météo s’améliore nettement pour ce week-end.",
+        "zh": "好消息，这个周末的天气明显好转了。"
+      }
+    ]
+  },
+  "ami": {
+    "pos": "名词 / 形容词",
+    "connection": "源自拉丁语「你喜爱的人」。日常最常作名词指交情深厚的「朋友」；前面加上 petit 固定指恋爱中的「男/女朋友」；此外还可直接作形容词放在名词后，表示「友好的、友邦的」。",
+    "senses": [
+      {
+        "meaning": "（名词）朋友、挚友（阴性 une amie）",
+        "pos": "名词",
+        "pattern": "un ami d’enfance / se faire des amis",
+        "form": "ami",
+        "fr": "Je vais prendre un café avec un ami d’enfance ce soir.",
+        "zh": "今晚我要和一位儿时好友去喝杯咖啡。"
+      },
+      {
+        "meaning": "（搭配 petit ami / petite amie）男朋友、女朋友",
+        "pos": "名词",
+        "pattern": "mon petit ami / ma petite amie",
+        "form": "amie",
+        "fr": "Paul présente sa petite amie à ses parents ce week-end.",
+        "zh": "保罗这个周末要把女朋友介绍给父母认识。"
+      },
+      {
+        "meaning": "（形容词）友好的、友邦的",
+        "pos": "形容词",
+        "pattern": "un pays ami / un geste ami",
+        "form": "amis",
+        "fr": "Les deux pays amis ont signé un programme d’échange culturel.",
+        "zh": "这两个友好国家签署了一项文化交流计划。"
+      }
+    ]
+  },
+  "amour": {
+    "pos": "名词·阳性",
+    "connection": "核心情感是「炽热而温柔的爱」。放在人与人之间是「爱情、挚爱」，投向音乐、艺术或事业时是「热爱、酷爱」，放到亲密口语里夸人贴心体贴时，就变成了暖心的昵称「小天使、大好人」。",
+    "senses": [
+      {
+        "meaning": "爱情、爱恋、深爱",
+        "pattern": "un grand amour / par amour",
+        "form": "amour",
+        "fr": "Ce film raconte une belle histoire d’amour entre deux musiciens.",
+        "zh": "这部电影讲述了两名音乐人之间一段动人的爱情故事。"
+      },
+      {
+        "meaning": "（对某事物的）热爱、酷爱",
+        "pattern": "l’amour de la lecture / de la nature",
+        "form": "amour",
+        "fr": "Son amour de la cuisine l’a poussé à ouvrir son propre restaurant.",
+        "zh": "对烹饪的热爱促使他开了自己的餐厅。"
+      },
+      {
+        "meaning": "（口语昵称）宝贝、小天使、大好人",
+        "pattern": "Tu es un amour ! / mon amour",
+        "form": "amour",
+        "fr": "Merci de m’avoir ramené mes clés, tu es vraiment un amour !",
+        "zh": "谢谢你帮我把钥匙送回来，你真是太贴心了！"
+      }
+    ]
+  },
+  "amoureux": {
+    "pos": "形容词 / 名词",
+    "connection": "字面是「满心装着爱（amour + -eux）」。作形容词既可指人「正在恋爱、爱上某人（être amoureux de）」，也可形容故事、目光「充满爱意的」；名词化后 un amoureux / les amoureux 则直接指「恋人、情侣」。",
+    "senses": [
+      {
+        "meaning": "（形容词）爱上某人的、处于恋爱中的",
+        "pos": "形容词",
+        "pattern": "être amoureux de / tomber amoureux de quelqu’un",
+        "form": "amoureux",
+        "fr": "Il est tombé amoureux de cette ville dès son premier séjour.",
+        "zh": "他第一次来这座城市就爱上了它。"
+      },
+      {
+        "meaning": "（形容词）爱情的、充满爱意的",
+        "pos": "形容词",
+        "pattern": "une relation amoureuse / une lettre amoureuse",
+        "form": "amoureuse",
+        "fr": "Ils vivent une relation amoureuse très complice depuis deux ans.",
+        "zh": "两年来他们一直保持着非常默契的恋爱关系。"
+      },
+      {
+        "meaning": "（名词）恋人、情侣（阴性 une amoureuse）",
+        "pos": "名词",
+        "pattern": "les amoureux / un couple d’amoureux",
+        "form": "amoureux",
+        "fr": "Au printemps, beaucoup d’amoureux se promènent le long de la Seine.",
+        "zh": "春天时，许多情侣会沿着塞纳河畔散步。"
+      }
+    ]
+  },
+  "an": {
+    "pos": "名词·阳性",
+    "connection": "专职「精准计数」的时间刻度词：与数字搭配计量过去了多少「年」，或者搭配动词 avoir 计量人活了多少「岁」。",
+    "senses": [
+      {
+        "meaning": "年（时间计量单位，常配数字）",
+        "pattern": "un an / trois ans / tous les ans / l’an dernier",
+        "form": "ans",
+        "fr": "Nous habitons dans ce quartier depuis quatre ans.",
+        "zh": "我们在这个街区住了四年了。"
+      },
+      {
+        "meaning": "岁（年龄单位，配 avoir）",
+        "pattern": "avoir + 数字 + ans",
+        "form": "ans",
+        "fr": "Ma grand-mère va fêter ses quatre-vingts ans dimanche prochain.",
+        "zh": "我奶奶下周日就要过八十大寿了。"
+      }
+    ]
+  },
+  "ancien": {
+    "pos": "形容词 / 名词",
+    "connection": "法语最经典的位置决定词义形容词！词根只表「在之前」：放在名词前贴近身份时指「以前的、前任的」，放到名词后描写历史厚重感时才指「古老的、古代的」；名词化后则指「长老、老人或往届老校友」。",
+    "senses": [
+      {
+        "meaning": "（位于名词前）以前的、前任的、昔日的",
+        "pos": "形容词",
+        "pattern": "mon ancien professeur / une ancienne collègue",
+        "form": "ancien",
+        "fr": "J’ai croisé par hasard mon ancien professeur de piano dans le métro.",
+        "zh": "我在地铁里偶然碰到了我以前的钢琴老师。"
+      },
+      {
+        "meaning": "（位于名词后）古老的、古代的、历史悠久的",
+        "pos": "形容词",
+        "pattern": "une maison ancienne / un quartier ancien",
+        "form": "ancienne",
+        "fr": "Ils ont rénové une maison ancienne en pierre au cœur du village.",
+        "zh": "他们在村子中心翻修了一栋古老的石头房子。"
+      },
+      {
+        "meaning": "（名词）老人、长辈；老校友、前辈",
+        "pos": "名词",
+        "pattern": "un ancien du village / les anciens élèves",
+        "form": "anciens",
+        "fr": "Les anciens du village racontent volontiers l’histoire de la place.",
+        "zh": "村里的老人们很乐意讲述这个广场的往事。"
+      }
+    ]
+  },
+  "anglais": {
+    "pos": "名词·阳性 / 形容词 / 名词·人称",
+    "connection": "与 allemand 一样遵循法语国籍词大小写铁律：小写时既可作阳性名词指「英语」，也可作形容词指「英国的、英语的」；首字母大写 un Anglais / une Anglaise 则专门指「英国人」。",
+    "senses": [
+      {
+        "meaning": "（名词·阳性）英语（首字母小写）",
+        "pos": "名词·阳性",
+        "pattern": "parler anglais / un cours d’anglais",
+        "form": "anglais",
+        "fr": "Dans son nouveau poste, elle utilise l’anglais presque tous les jours.",
+        "zh": "在她的新岗位上，几乎每天都要用到英语。"
+      },
+      {
+        "meaning": "（形容词）英国的、英格兰的、英语的（首字母小写）",
+        "pos": "形容词",
+        "pattern": "un film anglais / la littérature anglaise",
+        "form": "anglaise",
+        "fr": "Il aime beaucoup l’humour et la littérature anglaise.",
+        "zh": "他非常喜欢英式幽默和英国文学。"
+      },
+      {
+        "meaning": "（名词·人称）英国人、英格兰人（首字母必须大写）",
+        "pos": "名词·人称",
+        "pattern": "un Anglais / une Anglaise",
+        "form": "Anglais",
+        "fr": "Deux Anglais nous ont demandé le chemin pour aller à la gare.",
+        "zh": "两位英国人向我们打听去火车站的路。"
+      }
+    ]
+  },
+  "année": {
+    "pos": "名词·阴性",
+    "connection": "后缀 -ée 把「年（an）」装成了一整段满载经历的时光。日常用来强调「一整年的过程与体验」，在校园体系里特指「学年、年级」，用复数 les années 时则指一整段「年代、岁月」。",
+    "senses": [
+      {
+        "meaning": "年、整整一年的时光或过程",
+        "pattern": "toute l’année / passer une bonne année",
+        "form": "année",
+        "fr": "Ce petit marché de producteurs est ouvert toute l’année.",
+        "zh": "这个小型农夫市集全年开放。"
+      },
+      {
+        "meaning": "学年、年级",
+        "pattern": "une année scolaire / être en deuxième année",
+        "form": "année",
+        "fr": "Mon frère commence sa troisième année de médecine en septembre.",
+        "zh": "我哥哥九月就要开始读医学大三了。"
+      },
+      {
+        "meaning": "（复数 les années）年代、岁月",
+        "pattern": "les années 1980 / au fil des années",
+        "form": "années",
+        "fr": "Mon père écoute encore avec plaisir des chansons des années 80.",
+        "zh": "我爸爸现在依然很喜欢听八十年代的歌曲。"
+      }
+    ]
+  },
+  "anniversaire": {
+    "pos": "名词·阳性",
+    "connection": "字面意思是「每年如期转回来的日子」。与英语区分 birthday 和 anniversary 不同，法语用一个词同时包揽了个人的「生日」和结婚、建校等重要事件的「周年纪念日」。",
+    "senses": [
+      {
+        "meaning": "生日（法语日常最高频义）",
+        "pattern": "Joyeux anniversaire ! / fêter son anniversaire",
+        "form": "anniversaire",
+        "fr": "Nous organisons un dîner surprise pour l’anniversaire de Julie.",
+        "zh": "我们正在为朱莉的生日筹备一场惊喜晚餐。"
+      },
+      {
+        "meaning": "周年纪念日（结婚、机构、历史事件）",
+        "pattern": "un anniversaire de mariage / le dixième anniversaire",
+        "form": "anniversaire",
+        "fr": "Mes grands-parents fêtent cette année leur cinquantième anniversaire de mariage.",
+        "zh": "我爷爷奶奶今年要庆祝结婚五十周年纪念日。"
+      }
+    ]
+  },
+  "annonce": {
+    "pos": "名词·阴性",
+    "connection": "核心画面是「向公众公开喊出一条消息」。官方或亲友正式披露的消息是「公告、宣布」，车站或商场喇叭里的语音提醒是「播报通知」，而刊登在报刊或网站上的租房、求职、二手转让信息，则是法国生活必备的「分类启事/广告」。",
+    "senses": [
+      {
+        "meaning": "公告、正式宣布的消息",
+        "pattern": "l’annonce d’une nouvelle / d’une décision",
+        "form": "annonce",
+        "fr": "L’annonce de son départ a surpris toute l’équipe.",
+        "zh": "他要离职的消息让整个团队都很意外。"
+      },
+      {
+        "meaning": "分类广告、启事（租房、求职、二手转让）",
+        "pattern": "une petite annonce / passer une annonce",
+        "form": "annonce",
+        "fr": "J’ai trouvé mon studio grâce à une petite annonce sur Internet.",
+        "zh": "我是靠网上的一则分类租房启事找到这间单身公寓的。"
+      },
+      {
+        "meaning": "（车站、机场等的）广播通知、播报",
+        "pattern": "une annonce au micro / en gare",
+        "form": "annonce",
+        "fr": "Écoute bien l’annonce en gare, le quai de notre train vient de changer.",
+        "zh": "仔细听车站广播，我们这趟车的站台刚刚换了。"
+      }
+    ]
+  },
+  "annoncer": {
+    "pos": "动词",
+    "connection": "像古罗马信使一样「提前把消息传到大家耳中」。向人告知已发生或已决定的事是「宣布」，提前说出未来天气或节目安排是「预报、预告」，作代动词 s’annoncer 时则表示迹象已经显露、「看来将要……」。",
+    "senses": [
+      {
+        "meaning": "宣布、公布、告知（消息、决定）",
+        "pattern": "annoncer une nouvelle / son mariage à quelqu’un",
+        "form": "annoncé",
+        "fr": "Nos amis nous ont annoncé hier soir qu’ils allaient déménager à Nantes.",
+        "zh": "昨晚朋友们告诉我们，他们打算搬去南特了。"
+      },
+      {
+        "meaning": "预报、预告（天气、活动、趋势）",
+        "pattern": "la météo annonce + 天气",
+        "form": "annonce",
+        "fr": "La météo annonce un grand soleil et vingt-cinq degrés pour demain.",
+        "zh": "天气预报说明天是大晴天，气温二十五度。"
+      },
+      {
+        "meaning": "（代动词 s’annoncer）显得将要、预示着会……",
+        "pattern": "s’annoncer bien / difficile / passionnant",
+        "form": "annonce",
+        "fr": "Avec tout ce monde devant l’entrée, le festival s’annonce très réussi.",
+        "zh": "看门口这么多人，这次艺术节看来会非常成功。"
+      }
+    ]
+  },
+  "apostrophe": {
+    "pos": "名词·阴性",
+    "connection": "希腊语原意是「转身离开」。在拼写标点里指元音碰面时前一个元音退场留下的「省音撇号」；在演讲、辩论和文学修辞里，则保留了「突然转身指着某人高声招呼或厉声质问」的原始画面。",
+    "senses": [
+      {
+        "meaning": "（标点符号）撇号、省音符号（’）",
+        "pattern": "mettre une apostrophe",
+        "form": "apostrophe",
+        "fr": "En français, on met une apostrophe dans « l’école » pour éviter deux voyelles.",
+        "zh": "在法语里，l’école 中间要加省音撇号以避免两个元音连碰。"
+      },
+      {
+        "meaning": "（书面/正式）当众质问、厉声责问；呼语（修辞格）",
+        "pattern": "lancer une apostrophe à quelqu’un",
+        "form": "apostrophe",
+        "fr": "Son apostrophe vive au milieu du débat a aussitôt attiré l’attention de la salle.",
+        "zh": "他在辩论中途的一番犀利质问立刻吸引了全场的注意。"
+      }
+    ]
+  },
+  "appareil": {
+    "pos": "名词·阳性",
+    "connection": "核心画面是「把互相匹配的零件装配成一整套协作系统」。在生活和科技里泛指「电器、仪器设备」，并高频特指「照相机」「飞机」和电话里的「听筒（à l’appareil）」；移到生物学里，则指人体协同运转的「器官系统」。",
+    "senses": [
+      {
+        "meaning": "仪器、电器、设备、装置",
+        "pattern": "un appareil électroménager / médical",
+        "form": "appareils",
+        "fr": "Pense à éteindre les appareils électriques avant de partir en vacances.",
+        "zh": "出门度假前记得关掉家里的电器设备。"
+      },
+      {
+        "meaning": "照相机（appareil photo 的常用简称）",
+        "pattern": "prendre son appareil / un appareil photo",
+        "form": "appareil",
+        "fr": "N’oublie pas ton appareil pour photographier les montagnes !",
+        "zh": "别忘了带上你的相机去拍群山！"
+      },
+      {
+        "meaning": "飞机、飞行器",
+        "pattern": "l’appareil décolle / atterrit",
+        "form": "appareil",
+        "fr": "L’appareil vient d’atterrir à l’aéroport de Toulouse avec dix minutes d’avance.",
+        "zh": "这架飞机刚刚提前十分钟降落在图卢兹机场。"
+      },
+      {
+        "meaning": "（固定短语 à l’appareil）在听电话；电话听筒",
+        "pattern": "Qui est à l’appareil ? / rester à l’appareil",
+        "form": "appareil",
+        "fr": "Bonjour, pouvez-vous me dire qui est à l’appareil, s’il vous plaît ?",
+        "zh": "您好，请问您是哪位？"
+      },
+      {
+        "meaning": "（生理）器官系统",
+        "pattern": "l’appareil digestif / respiratoire",
+        "form": "appareil",
+        "fr": "L’air pollué peut irriter rapidement l’appareil respiratoire.",
+        "zh": "受污染的空气很容易刺激呼吸系统。"
+      }
+    ]
+  },
+  "apparition": {
+    "pos": "名词·阴性",
+    "connection": "与动词 apparaître 对应，核心画面是「从不可见到突然跃入视野」。历史与科技语境里指新事物的「问世、出现」；社交和演艺场景里指人物「短暂露面」；神秘传说里则指「幻影、幽灵显现」。",
+    "senses": [
+      {
+        "meaning": "出现、问世、诞生（新事物、现象、技术）",
+        "pattern": "l’apparition de + 新事物 / faire son apparition",
+        "form": "apparition",
+        "fr": "L’apparition du smartphone a profondément changé nos habitudes quotidiennes.",
+        "zh": "智能手机的问世深刻改变了我们的日常习惯。"
+      },
+      {
+        "meaning": "（人物）短暂露面、登场",
+        "pattern": "faire une brève apparition",
+        "form": "apparition",
+        "fr": "Le réalisateur a fait une brève apparition à la fin de la projection.",
+        "zh": "导演在放映结束时短暂露了一面。"
+      },
+      {
+        "meaning": "幻影、幽灵、神迹显现",
+        "pattern": "une apparition mystérieuse",
+        "form": "apparition",
+        "fr": "Selon la vieille légende, une apparition lumineuse traverse parfois la forêt.",
+        "zh": "根据古老传说，有时会有一道发光的幻影穿过森林。"
+      }
+    ]
+  },
+  "après": {
+    "pos": "介词 / 副词",
+    "connection": "原意是「紧贴在后面（à + près）」。作介词既表时间上的「在……之后」，也表空间顺序上的「在……后面」；单独作副词时表示「后来、之后」，放进现代法语口语句首则常用来温和转折，意为「话虽如此、不过」。",
+    "senses": [
+      {
+        "meaning": "（介词·时间）在……之后",
+        "pos": "介词",
+        "pattern": "après + 名词 / après + 过去不定式",
+        "form": "après",
+        "fr": "Après le dîner, nous faisons souvent une petite promenade dans le quartier.",
+        "zh": "晚饭后，我们经常在街区里散一小会儿步。"
+      },
+      {
+        "meaning": "（介词·空间/顺序）在……后面、紧接在……之后",
+        "pos": "介词",
+        "pattern": "juste après + 地点/人",
+        "form": "après",
+        "fr": "La pharmacie se trouve juste après la boulangerie, sur votre droite.",
+        "zh": "药店就在面包店紧后面，在您的右手边。"
+      },
+      {
+        "meaning": "（副词）后来、之后；话虽如此（口语转折）",
+        "pos": "副词",
+        "pattern": "on verra après / Après, c’est toi qui décides.",
+        "form": "Après",
+        "fr": "Ce manteau est un peu cher. Après, il est vraiment chaud et solide.",
+        "zh": "这件大衣有点贵。不过话又说回来，它确实又暖和又耐穿。"
+      }
+    ]
+  },
+  "arbre": {
+    "pos": "名词·阳性",
+    "connection": "核心画面是「一根主干向上分出层层枝杈」。自然界里最常见的是「树木」；把这种从主干不断分叉的结构画到纸上或电脑里，就引申出「树状图、家谱树」。",
+    "senses": [
+      {
+        "meaning": "树、树木",
+        "pattern": "un arbre fruitier / planter un arbre",
+        "form": "arbre",
+        "fr": "En été, nous aimons lire à l’ombre du grand arbre dans le jardin.",
+        "zh": "夏天我们喜欢在花园里那棵大树的树荫下看书。"
+      },
+      {
+        "meaning": "树状图、家谱",
+        "pattern": "un arbre généalogique / un arbre de décision",
+        "form": "arbre",
+        "fr": "Pour son exposé d’histoire, elle a dessiné l’arbre généalogique de sa famille.",
+        "zh": "为了做历史课展示，她画了自己家族的家谱树。"
+      }
+    ]
+  },
+  "arrêt": {
+    "pos": "名词·阳性",
+    "connection": "核心画面是「向前运动的一切原地刹住（arrêt = arrest）」。动作中断叫「停止」；公交或电车刹住上下客的地方叫「车站」；生病暂停工作叫「病假/停工」；法院终审定音、停止争议则叫「裁决」。",
+    "senses": [
+      {
+        "meaning": "停止、停下、中断",
+        "pattern": "un arrêt brutal / sans arrêt（不停地）",
+        "form": "arrêt",
+        "fr": "Il pleut sans arrêt depuis ce matin et les rues sont glissantes.",
+        "zh": "从今早开始雨就下个不停，街道变得很滑。"
+      },
+      {
+        "meaning": "（公交、有轨电车的）车站、停靠站",
+        "pattern": "un arrêt de bus / descendre au prochain arrêt",
+        "form": "arrêt",
+        "fr": "Nous descendons au prochain arrêt, juste devant la mairie.",
+        "zh": "我们在下一站下车，就在市政厅正对面。"
+      },
+      {
+        "meaning": "（医疗/职场）病假、停工休假",
+        "pattern": "un arrêt maladie / un arrêt de travail",
+        "form": "arrêt",
+        "fr": "Le médecin lui a prescrit un arrêt maladie de trois jours pour se reposer.",
+        "zh": "医生给他开了三天病假让他好好休息。"
+      },
+      {
+        "meaning": "（法律）高等法院裁决、判决书",
+        "pattern": "rendre un arrêt",
+        "form": "arrêt",
+        "fr": "La cour d’appel a rendu son arrêt hier après-midi.",
+        "zh": "上诉法院昨天下午作出了裁决。"
+      }
+    ]
+  },
+  "article": {
+    "pos": "名词·阳性",
+    "connection": "拉丁原意是「小关节、清晰划分出的一个小节」。整份报刊里的一节是「文章」，整部法律里的一节是「条款」，商店货架清点出的一件件独立货物是「商品」，语法里衔接名词的小零件则是「冠词」。",
+    "senses": [
+      {
+        "meaning": "（报刊、网站的）文章、报道",
+        "pattern": "lire un article / écrire un article",
+        "form": "article",
+        "fr": "J’ai lu un article passionnant sur l’histoire du cinéma français.",
+        "zh": "我读了一篇关于法国电影史的精彩文章。"
+      },
+      {
+        "meaning": "商品、货品",
+        "pattern": "un article en solde / des articles de sport",
+        "form": "articles",
+        "fr": "Pendant les soldes, presque tous les articles d’hiver sont à moitié prix.",
+        "zh": "打折季期间，几乎所有冬季商品都半价。"
+      },
+      {
+        "meaning": "（法律、合同的）条款、条文",
+        "pattern": "l’article premier / un article de loi",
+        "form": "article",
+        "fr": "Lisez attentivement l’article trois du contrat avant de signer.",
+        "zh": "签字前请仔细阅读合同的第三条。"
+      },
+      {
+        "meaning": "（语法）冠词",
+        "pattern": "un article défini / indéfini / partitif",
+        "form": "article",
+        "fr": "Devant un nom féminin singulier, on utilise l’article indéfini « une ».",
+        "zh": "在阴性单数名词前，我们使用不定冠词 une。"
+      }
+    ]
+  }
+}

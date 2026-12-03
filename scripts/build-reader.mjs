@@ -69,6 +69,15 @@ const specific=JSON.parse(fs.readFileSync('scripts/sentence-notes.json','utf8'))
 const exampleRefs=JSON.parse(fs.readFileSync('scripts/lexicon-example-refs.json','utf8'));
 const exampleAdditions=JSON.parse(fs.readFileSync('scripts/lexicon-example-additions.json','utf8'));
 const commonSenses=JSON.parse(fs.readFileSync('scripts/common-senses.json','utf8'));
+const commonBatchDir='scripts/common-senses-batches';
+if(fs.existsSync(commonBatchDir)){
+ for(const file of fs.readdirSync(commonBatchDir).filter(f=>f.endsWith('.json')).sort()){
+  const batch=JSON.parse(fs.readFileSync(`${commonBatchDir}/${file}`,'utf8'));
+  for(const [k,v] of Object.entries(batch)){
+   if(!commonSenses[k]&&v?.senses?.length>=1)commonSenses[k]=v;
+  }
+ }
+}
 const corpus=new Set(),translations={};
 function add(text,zh=''){if(!text)return;corpus.add(text);if(zh)translations[text]=zh;for(const s of sentences(text))corpus.add(s.text);}
 for(const a of data.articles){const paragraphs=articles[a.id];if(!paragraphs||paragraphs.length!==a.paragraphs.length)throw Error('Missing reading help '+a.id);
@@ -127,17 +136,30 @@ result.commonSenses=commonSenses;
 result.dictionarySenses=JSON.parse(fs.readFileSync('scripts/dictionary-senses.json','utf8'));
 // Dictionary examples have their own target sense and do not create study entries.
 const exampleGlosses=JSON.parse(fs.readFileSync('scripts/sense-example-glosses.json','utf8'));
+const commonSenseSentences=[];
 for(const [lemma,word] of Object.entries(commonSenses)){
  const defaultPos=word.pos||'名词';
  for(const sense of word.senses){
   translations[sense.fr]=sense.zh;
   const formTarget=sense.form?normalizeForm(sense.form):null;
+  const formTargetBare=formTarget?bare(formTarget):null;
   const baseForms=[lemma,lemma+'s',lemma+'x',lemma+'e',lemma+'es'].map(bare);
-  const matches=tokens(sense.fr).filter(t=>{
+  let matches=tokens(sense.fr).filter(t=>{
    const nt=normalizeForm(t.text),bt=bare(t.text);
-   if(formTarget)return nt===formTarget||bt===bare(formTarget)||nt.endsWith("'"+formTarget);
+   if(formTarget){
+    if(nt===formTarget||bt===formTargetBare||nt.endsWith("'"+formTarget)||nt.endsWith("’"+formTarget))return true;
+    const stripped=nt.replace(/^(?:l|d|j|t|m|s|n|c|qu)['’]/,'');
+    if(stripped===formTarget||bare(stripped)===formTargetBare)return true;
+    const cliticStripped=stripped.replace(/(?:-(?:t-)?(?:le|la|les|moi|toi|lui|nous|vous|leur|en|y|il|elle|on|ci|là))+$/,'');
+    if(cliticStripped===formTarget||bare(cliticStripped)===formTargetBare)return true;
+    return false;
+   }
    return baseForms.includes(bt);
   });
+  if(!matches.length&&formTarget&&formTarget.includes(' ')){
+   const firstTok=tokens(formTarget)[0]?.text;
+   if(firstTok)matches=tokens(sense.fr).filter(t=>normalizeForm(t.text)===normalizeForm(firstTok));
+  }
   if(!matches.length)throw Error('Missing '+lemma+' in '+sense.fr);
   for(const token of matches){
    (curatedContexts[sense.fr]??={})[token.start]={lemma,pos:sense.pos||defaultPos,meaning:sense.meaning,reason:sense.pattern};
@@ -147,6 +169,7 @@ for(const [lemma,word] of Object.entries(commonSenses)){
    if(extra)curatedContexts[sense.fr][token.start]=extra;
   }
   contexts[sense.fr]=tokens(sense.fr).map(t=>({...engine.resolve(sense.fr,t.text,t.start),start:t.start,end:t.end}));
+  commonSenseSentences.push(sense.fr);
  }
 }
 const index=buildLibraryIndex(data.words,result,engine);
@@ -173,13 +196,6 @@ studyShards.shards.forEach((shard,i)=>{
 const lookupIndexJson=JSON.stringify(buildLookupIndex({data,bundle:result,wordKnowledge:wordKnowledge.payload,enrollableKeys:studyShards.enrollableKeys}));
 fs.writeFileSync('public/lookup-index.json',lookupIndexJson);
 Object.assign(result.coverage,{enrollableEntries:studyCatalog.cards.length,studyGaps:studyCatalog.gaps.length});
-fs.writeFileSync('public/reader-data.json',JSON.stringify(result));
-const {contexts:fullContexts,...helpData}=result;
-fs.writeFileSync('public/reader-help.json',JSON.stringify(helpData));
-fs.mkdirSync('public/word-help',{recursive:true});
-buildWordHelpShards(data,result,wordKnowledge.payload).forEach((shard,index)=>{
- fs.writeFileSync(`public/word-help/${index}.json`,JSON.stringify(shard));
-});
 const wkPayload=wordKnowledge.payload;
 const fullEngine={...engine,resolve(sentence,token,start,settings){
  const r=engine.resolve(sentence,token,start,settings);
@@ -187,7 +203,7 @@ const fullEngine={...engine,resolve(sentence,token,start,settings){
   const norm=normalizeForm(token||'');
   const elided=norm.match(/^(?:l|d|j|t|m|s|n|c|qu|jusqu)['’](.+)$/);
   const surface=elided?elided[1]:norm;
-  const clitic=surface.replace(/-(?:le|la|les|moi|toi|lui|nous|vous|leur|en|y|il|elle|on|t-il|t-elle|t-on|ci|là)$/,'');
+  const clitic=surface.replace(/(?:-(?:t-)?(?:je|tu|il|elle|on|nous|vous|ils|elles|le|la|les|moi|toi|lui|leur|en|y|ci|là))+$/,'');
   const mapped=wkPayload.surfaceMap?.[norm]||wkPayload.surfaceMap?.[surface]||(clitic!==surface?wkPayload.surfaceMap?.[clitic]:null);
   if(mapped){
    const w=engine.find(mapped.lemma);
@@ -204,6 +220,16 @@ const fullEngine={...engine,resolve(sentence,token,start,settings){
  }
  return r;
 }};
+for(const fr of new Set(commonSenseSentences)){
+ contexts[fr]=tokens(fr).map(t=>({...fullEngine.resolve(fr,t.text,t.start),start:t.start,end:t.end}));
+}
+fs.writeFileSync('public/reader-data.json',JSON.stringify(result));
+const {contexts:fullContexts,...helpData}=result;
+fs.writeFileSync('public/reader-help.json',JSON.stringify(helpData));
+fs.mkdirSync('public/word-help',{recursive:true});
+buildWordHelpShards(data,result,wordKnowledge.payload).forEach((shard,index)=>{
+ fs.writeFileSync(`public/word-help/${index}.json`,JSON.stringify(shard));
+});
 const sentenceShards=Array.from({length:wordHelpShardCount},()=>({}));
 for(const [fr,records] of Object.entries(contexts)){
  const components={};

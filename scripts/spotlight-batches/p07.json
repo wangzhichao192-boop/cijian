@@ -1,0 +1,2003 @@
+{
+  "eau": {
+    "breakdown": {
+      "formula": "eau ← 拉丁语 aqua（水）",
+      "latin": "拉丁语 aqua（水）经古法语 eve / eaue 音变缩合而来，词干不可再拆。",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "aquatic / aquarium",
+        "note": "同源词根拉丁语 aqua：法语本土词音变成了短短的 eau，书面科技词仍保留 aqu-（aquatique 水生的、aquarium 水族馆）"
+      },
+      {
+        "en": "eau de Cologne / eau de toilette",
+        "note": "英语直接借用法语 eau，指古龙水、淡香水"
+      }
+    ],
+    "memoryImage": "三个元音字母 e-a-u 挤在一起，却圆润地只发一个音 [o]，像一滴汇合在一起的水珠。拉丁语 aqua 一路被风浪磨掉了硬辅音 q，最后缩成了最柔顺的 eau；遇到科技词时，原本的 aqua 骨架（aquatique、aquarium）又会浮出水面。",
+    "simpleTip": "eau 是阴性名词（une eau / de l'eau fraîche），复数加 x（les eaux），千万别被 e-a-u 三个字母骗去多读音，它永远只发 [o]！",
+    "family": [
+      {
+        "word": "aquatique",
+        "zh": "水生的、水上运动的",
+        "relation": "同根词",
+        "note": "保留了拉丁词源 aqua 的原貌，如 un parc aquatique（水上乐园）。"
+      },
+      {
+        "word": "un aquarium",
+        "zh": "水族馆、鱼缸",
+        "relation": "同根词",
+        "note": "aqua（水）+ -arium（场所），装满水的观赏空间。"
+      }
+    ],
+    "derivedCollocations": [
+      {
+        "word": "une eau",
+        "pos": "阴性名词",
+        "intro": "日常生活中最常听到的「水」与引申表达：",
+        "items": [
+          {
+            "fr": "de l'eau plate / gazeuse",
+            "zh": "纯净水（无气水）／气泡水"
+          },
+          {
+            "fr": "l'eau du robinet",
+            "zh": "自来水"
+          },
+          {
+            "fr": "avoir l'eau à la bouche",
+            "zh": "垂涎欲滴、流口水"
+          },
+          {
+            "fr": "tomber à l'eau",
+            "zh": "（计划）泡汤、落空"
+          }
+        ]
+      }
+    ]
+  },
+  "école": {
+    "breakdown": {
+      "formula": "école ← 古法语 eschole ← 拉丁语 schola（学校）",
+      "latin": "拉丁语 schola（闲暇、讲学、学校，借自希腊语 skholē），经古法语 eschole 演变为 école。",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "school",
+        "note": "完全同源！遵循法语 é- ↔ 英语 s- 黄金对应规律：eschole 去掉 s 后把重音留给 é，école ↔ school 一眼认出"
+      },
+      {
+        "en": "scholar / scholastic",
+        "note": "同源词根 schol-，对应法语书面形容词 scolaire（学校的、学业的）"
+      }
+    ],
+    "memoryImage": "把法语词首的 é- 想象成一块纪念碑，下面藏着古法语里脱落的 s：把 école 里的 é 还原成 s，立刻变成 scole → school！古希腊人认为只有从体力劳动中「闲暇（skholē）」下来才能聚在一起讨论学问，这就是「学校」与「学派」的起点。",
+    "simpleTip": "记住 é- ↔ s-：école ↔ school，形容词回归拉丁骨架 scolaire（une année scolaire 学年）。",
+    "family": [
+      {
+        "word": "scolaire",
+        "zh": "学校的、学业的",
+        "relation": "同根形容词",
+        "note": "恢复了拉丁语 schola 的 sc- 骨架，常见 les vacances scolaires（学校假期）。"
+      }
+    ]
+  },
+  "économique": {
+    "breakdown": {
+      "formula": "économique = éco- + -nom- + -ique",
+      "latin": "借自拉丁语 oeconomicus ← 古希腊语 oikonomikós（管理家政的：oîkos 家 + nómos 法则）。",
+      "parts": [
+        {
+          "piece": "éco-",
+          "meaning": "家、居所、环境",
+          "en": "eco- (oîkos)"
+        },
+        {
+          "piece": "-nom-",
+          "meaning": "法则、管理",
+          "en": "-nomy (nómos)"
+        },
+        {
+          "piece": "-ique",
+          "meaning": "……的（形容词后缀）",
+          "en": "-ic"
+        }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "economic / economical",
+        "note": "英语拆成两个词（economic 经济的 vs economical 省钱划算的），法语 économique 一词兼管这两层含义！",
+        "falseFriend": true
+      },
+      {
+        "en": "ecology",
+        "note": "同样共享 éco-（希腊语 oîkos 家）：把地球当成「家」去研究就是生态学 écologie"
+      }
+    ],
+    "memoryImage": "古希腊人眼中的「经济」，最初只是精打细算地打理一个家（oîkos 家 + nómos 规矩）：把家里的钱管好了，放大到国家就是「经济的（economic）」，落到商品上就是「省钱划算的（economical）」。",
+    "simpleTip": "一个 économique 顶英语两个词：修饰危机/增长是「经济的」，修饰汽车/旅行是「划算省钱的」；形容人节俭要用 économe！",
+    "family": [
+      {
+        "word": "une économie",
+        "zh": "经济；节约；（复数）积蓄",
+        "relation": "同根名词",
+        "note": "单数指经济或节省，复数 faire des économies 表示「存钱、省钱」。"
+      },
+      {
+        "word": "économiser",
+        "zh": "节约、攒钱",
+        "relation": "派生动词",
+        "note": "如 économiser de l'argent（省钱）或 économiser l'énergie（节能）。"
+      },
+      {
+        "word": "économe",
+        "zh": "节俭的、省吃俭用的",
+        "relation": "同根形容词",
+        "note": "专门形容人会过日子，如 Il est très économe。"
+      }
+    ],
+    "contrast": {
+      "title": "「économique / économe」辨析",
+      "items": [
+        {
+          "fr": "économique",
+          "zh": "经济的；省钱划算的",
+          "diff": "修饰国家制度、形势，或修饰省钱/节能的物品与方式（une voiture économique）"
+        },
+        {
+          "fr": "économe",
+          "zh": "节俭的、勤俭的",
+          "diff": "主要修饰人的性格习惯，指花钱克制、不浪费（une personne économe）"
+        }
+      ]
+    }
+  },
+  "écran": {
+    "breakdown": {
+      "formula": "écran ← 古法语 escran（挡火屏、隔板）",
+      "latin": "源自古法语 escran（遮挡炉火或冷风的屏风），可能来自日耳曼语 *skrank（屏障、栅栏）。",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "screen",
+        "note": "完全同源！遵循法语 é- ↔ 英语 s- 对应规律，escran → écran，就像 screen 一样从「屏风隔板」演变为「银幕、屏幕」"
+      }
+    ],
+    "memoryImage": "中世纪壁炉前用来挡热浪的木屏风叫 escran，后来去掉 s 变成 écran。只要把它想成「立在面前的一块板」：挡阳光的就是防晒霜（écran solaire），投影画面的就是电影银幕（grand écran）和电脑手机屏幕。",
+    "simpleTip": "记住 écran ↔ screen：既是电子「屏幕」，也保留了「屏障」原义（écran solaire 防晒霜）。",
+    "derivedCollocations": [
+      {
+        "word": "un écran",
+        "pos": "阳性名词",
+        "intro": "从「屏幕」到「屏障」，日常高频固定搭配：",
+        "items": [
+          {
+            "fr": "un écran tactile",
+            "zh": "触控屏幕"
+          },
+          {
+            "fr": "le grand écran",
+            "zh": "大银幕、电影界"
+          },
+          {
+            "fr": "un écran solaire",
+            "zh": "防晒霜（紫外线屏障）"
+          },
+          {
+            "fr": "une capture d'écran",
+            "zh": "屏幕截图"
+          }
+        ]
+      }
+    ]
+  },
+  "église": {
+    "breakdown": {
+      "formula": "église ← 拉丁语 ecclēsia ← 希腊语 ekklēsía（ek- + kaléō）",
+      "latin": "希腊语 ekklēsía（原指被召集起来的公民大会：ek- 出来 + kaléō 召唤），基督教借指信徒教会及教堂。",
+      "parts": [
+        {
+          "piece": "ek-",
+          "meaning": "向外、出来",
+          "en": "ex-"
+        },
+        {
+          "piece": "kal-",
+          "meaning": "召唤、呼唤",
+          "en": "call (ekklēsía)"
+        }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "ecclesiastical",
+        "note": "直接保留希腊-拉丁原拼 ecclēsia（教会的），与法语 église 是亲兄弟；英语名词 church 则另借了其他希腊词根"
+      }
+    ],
+    "memoryImage": "古希腊广场上，传令官把市民从家里「叫出来（ek- + kaléō）」开大会，这个人群叫 ekklēsía；后来信徒聚会的组织叫大写的 l'Église（教会），聚会的那栋尖顶建筑就成了小写的 une église（教堂）。",
+    "simpleTip": "大小写定语义：小写 une église 是看得见的「教堂建筑」，大写 l'Église 指抽象的「教会组织」。",
+    "family": [
+      {
+        "word": "ecclésiastique",
+        "zh": "教会的、神职的",
+        "relation": "同根形容词",
+        "note": "保留了希腊-拉丁词源 ecclēsia 的原始骨架。"
+      }
+    ]
+  },
+  "électrique": {
+    "breakdown": {
+      "formula": "électrique = électr- + -ique",
+      "latin": "源自新拉丁语 ēlectricus，词根为古希腊语 ēlektron（琥珀），因古人摩擦琥珀发现静电而得名。",
+      "parts": [
+        {
+          "piece": "électr-",
+          "meaning": "电（原指琥珀）",
+          "en": "electr-"
+        },
+        {
+          "piece": "-ique",
+          "meaning": "……的（形容词后缀）",
+          "en": "-ic"
+        }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "electric",
+        "note": "几乎拼写一致，法语 -ique 对应英语 -ic；两者都既指「电力的」，也比喻气氛「火药味十足／令人振奋」"
+      }
+    ],
+    "memoryImage": "古希腊人摩擦一块金色琥珀（ēlektron），发现它噼啪带电吸起羽毛——这就是「电」的诞生日。把这种噼啪作响的高压电流搬进会议室或球场，就成了法语新闻高频的 une ambiance électrique（剑拔弩张的紧张气氛）。",
+    "simpleTip": "阴阳性同形（un vélo électrique / une voiture électrique），遇到 ambiance électrique 别直译成「通电氛围」，要译「剑拔弩张／高度亢奋的气氛」。",
+    "family": [
+      {
+        "word": "une électricité",
+        "zh": "电、电力",
+        "relation": "同根名词",
+        "note": "常见 une panne d'électricité（停电）。"
+      },
+      {
+        "word": "un électricien",
+        "zh": "电工",
+        "relation": "同根名词",
+        "note": "由 électricité + -ien（从业者）构成，阴性为 une électricienne。"
+      },
+      {
+        "word": "un électron",
+        "zh": "电子",
+        "relation": "同根名词",
+        "note": "直接沿用希腊语「琥珀」原词，物理学中指带负电的基本粒子。"
+      }
+    ],
+    "contrast": {
+      "title": "「électrique / électronique」辨析",
+      "items": [
+        {
+          "fr": "électrique",
+          "zh": "电的、电动的",
+          "diff": "强调靠电力驱动或供电（如 vélo électrique 电动车、chauffage électrique 电暖气）"
+        },
+        {
+          "fr": "électronique",
+          "zh": "电子的、数字化的",
+          "diff": "强调微电路、芯片与数字信号（如 courrier électronique 电子邮件、appareil électronique 电子设备）"
+        }
+      ]
+    }
+  },
+  "électronique": {
+    "breakdown": {
+      "formula": "électronique = électron + -ique",
+      "latin": "由物理学名词 électron（借自希腊语 ēlektron 琥珀）+ 形容词后缀 -ique 构成。",
+      "parts": [
+        {
+          "piece": "électron",
+          "meaning": "电子",
+          "en": "electron"
+        },
+        {
+          "piece": "-ique",
+          "meaning": "……的；……学",
+          "en": "-ic / -ics"
+        }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "electronic / electronics",
+        "note": "法语 électronique 同时对应英语形容词 electronic 和学科名词 electronics（阴性 l'électronique）"
+      }
+    ],
+    "memoryImage": "如果说 électrique 是电线里奔涌的「大电流」（推动汽车、点亮灯泡），那 électronique 就是芯片里微小的「电子（électron）」在精密跑道上穿梭——所以邮件、音乐、支付、微芯片统统归 électronique 管。",
+    "simpleTip": "既作形容词（un livre électronique 电子书），也可直接加定冠词作阴性名词 l'électronique（电子学／电子行业）。",
+    "family": [
+      {
+        "word": "un électron",
+        "zh": "电子",
+        "relation": "词基名词",
+        "note": "构词基础，也见于比喻 un électron libre（特立独行、不受约束的人）。"
+      },
+      {
+        "word": "électroniquement",
+        "zh": "以电子方式、在线地",
+        "relation": "派生副词",
+        "note": "如 signer un document électroniquement（电子签名）。"
+      },
+      {
+        "word": "une électricité",
+        "zh": "电力、电",
+        "relation": "同根名词",
+        "note": "同来自希腊语 ēlektron，偏指宏观电能。"
+      }
+    ]
+  },
+  "elle": {
+    "breakdown": {
+      "formula": "elle ← 古法语 ele ← 拉丁语 illa（那个阴性的人或物）",
+      "latin": "拉丁语阴性指示代词 illa（那个）在通俗拉丁语中演变为第三人称阴性代词。",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "she / it (feminine)",
+        "note": "关键差异：法语没有中性 it！一切阴性名词（如 la maison, la table, la voiture）指代时都必须用 elle，绝不只指女性「她」"
+      }
+    ],
+    "memoryImage": "在法语世界里，万物皆有性别，拉丁语的阴性「那个（illa）」变成了 elle。看到法国著名时尚杂志《ELLE》，不仅要想到「她」，还要记得那张桌子（la table）、那辆车（la voiture）在法语里也同样穿着裙子叫 elle。",
+    "simpleTip": "elle 既做主语也做重读代词（avec elle / chez elle / c'est elle），省心得很——不像阳性主语用 il、重读得换成 lui！",
+    "family": [
+      {
+        "word": "elle-même",
+        "zh": "她自己、它本身",
+        "relation": "复合代词",
+        "note": "用于强调本人或事物本身，如 Elle l'a fait elle-même。"
+      },
+      {
+        "word": "celle",
+        "zh": "那一个（阴性指示代词）",
+        "relation": "同根词",
+        "note": "来自拉丁语 ecce（看！）+ illa，正是 ce + elle 的融合形态。"
+      },
+      {
+        "word": "lui",
+        "zh": "他（重读）；给某人（间宾）",
+        "relation": "同根词",
+        "note": "同样源自拉丁指示代词 ille 的变格形式，是阳性重读搭档。"
+      }
+    ],
+    "contrast": {
+      "title": "「elle / lui」重读代词辨析",
+      "items": [
+        {
+          "fr": "elle",
+          "zh": "她／它（阴性主语兼重读）",
+          "diff": "主语和介词后形式完全相同：Elle vient. / Je pars avec elle."
+        },
+        {
+          "fr": "lui",
+          "zh": "他（阳性重读）／给他或她（间宾）",
+          "diff": "阳性主语是 il，但放介词后必须换成 lui（avec lui）；作动词前间宾时 lui 男女通用"
+        }
+      ]
+    }
+  },
+  "emballage": {
+    "breakdown": {
+      "formula": "emballage = emballer + -age（em- + balle + -age）",
+      "latin": "由动词 emballer（装包、打包：em- 入内 + balle 大包/捆）加动作与物质集合后缀 -age 构成。",
+      "parts": [
+        {
+          "piece": "em-",
+          "meaning": "装进、包入（en- 在 b/p 前变 em-）",
+          "en": "en- / em-"
+        },
+        {
+          "piece": "ball-",
+          "meaning": "货包、大捆（源自 balle）",
+          "en": "bale"
+        },
+        {
+          "piece": "-age",
+          "meaning": "动作或材料名词后缀（阳性）",
+          "en": "-age"
+        }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "bale",
+        "note": "同源词 balle（货物大包）：把货物扎进大包（balle）里就是 emballer，包装工序和外包装袋/盒统称 emballage"
+      }
+    ],
+    "memoryImage": "想象码头工人把棉花和货物捆成圆鼓鼓的大包（balle）：往里包进去（em-）是 emballer，拆开（dé-）是 déballer，而包在外面那层纸盒或塑料膜，加上整个打包动作，就叫 un emballage。",
+    "simpleTip": "法语词尾 -age 绝大多数为阳性（un emballage），记住「en- 遇 b/p 变 em-」的拼写铁律，就不会错写成 enballage。",
+    "family": [
+      {
+        "word": "emballer",
+        "zh": "包装、打包；（口语）使兴奋着迷",
+        "relation": "词基动词",
+        "note": "既指把礼物包起来，口语 Ça m'emballe ! 还表示「这太让我心动了！」"
+      },
+      {
+        "word": "déballer",
+        "zh": "拆包、打开包装",
+        "relation": "反义同根词",
+        "note": "前缀 dé- 表示逆转动作，如 déballer ses cadeaux（拆礼物）。"
+      }
+    ]
+  },
+  "emploi": {
+    "breakdown": {
+      "formula": "emploi ← 动词 employer（拉丁语 implicāre：in- + plicāre）",
+      "latin": "由动词 employer（使用、雇用）倒推派生的名词，溯源至拉丁语 implicāre（卷入、投入使用）。",
+      "parts": [
+        {
+          "piece": "em-",
+          "meaning": "投入、进入（拉丁 in-）",
+          "en": "em- / in-"
+        },
+        {
+          "piece": "ploi",
+          "meaning": "折叠、投入（拉丁 plicāre）",
+          "en": "-ploy / ply"
+        }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "employment / employ",
+        "note": "直接同源，但法语 emploi 除「工作岗位」外，还极其高频地保留「使用、用法」原义（如 mode d'emploi 使用说明书）"
+      }
+    ],
+    "memoryImage": "emploi 的核心画面是「把一样资源投入使用」：把一个人投入公司使用，就是「职位、就业（chercher un emploi）」；把一件工具或一个词语投入使用，就是「用法（mode d'emploi）」；把时间投入安排，就是「课程表／日程表（emploi du temps）」。",
+    "simpleTip": "一网打尽三大高频搭配：chercher un emploi（找工作）、un mode d'emploi（使用说明书）、un emploi du temps（时间表／课表）。",
+    "family": [
+      {
+        "word": "un employé",
+        "zh": "职员、雇员",
+        "relation": "同根名词",
+        "note": "被公司投入使用的人，阴性 une employée。"
+      },
+      {
+        "word": "un employeur",
+        "zh": "雇主、用人单位",
+        "relation": "同根名词",
+        "note": "提供工作岗位的一方，与 employé 相对。"
+      },
+      {
+        "word": "impliquer",
+        "zh": "牵涉、意味着",
+        "relation": "同源双生词",
+        "note": "和 employer 同源自拉丁语 implicāre，一个口语演变、一个书面重借。"
+      }
+    ],
+    "derivedCollocations": [
+      {
+        "word": "un emploi",
+        "pos": "阳性名词",
+        "intro": "涵盖「工作」与「使用」两翼的必背搭配：",
+        "items": [
+          {
+            "fr": "chercher un emploi",
+            "zh": "找工作"
+          },
+          {
+            "fr": "un emploi à temps plein / partiel",
+            "zh": "全职／兼职工作"
+          },
+          {
+            "fr": "un mode d'emploi",
+            "zh": "使用说明书"
+          },
+          {
+            "fr": "un emploi du temps",
+            "zh": "日程表、课程表"
+          }
+        ]
+      }
+    ]
+  },
+  "employé": {
+    "breakdown": {
+      "formula": "employé = employ-（employer）+ -é",
+      "latin": "由动词 employer 的过去分词直接名词化，表示「被雇用的人」。",
+      "parts": [
+        {
+          "piece": "employ-",
+          "meaning": "雇用、使用",
+          "en": "employ"
+        },
+        {
+          "piece": "-é",
+          "meaning": "被……的人（过去分词后缀）",
+          "en": "-ee"
+        }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "employee",
+        "note": "直接同源！英语后缀 -ee（如 employee、trainee、interviewee）正是借自法语过去分词 -é(e)，专表「动作承受者」"
+      }
+    ],
+    "memoryImage": "看清词尾的权力关系：雇人付工资的那一方带着主动后缀 -eur（un employeur 雇主），而被招进来干活的那一方带着被动过去分词 -é（un employé 员工），英语直接把 -é 改写成 -ee 变成了 employee！",
+    "simpleTip": "阳性 un employé、阴性 une employée，读音完全相同 [ɑ̃.plwa.je]；在法国职场中常特指非管理层的普通职员（与 cadre 管理人员相对）。",
+    "family": [
+      {
+        "word": "un employeur",
+        "zh": "雇主、老板",
+        "relation": "相对同根词",
+        "note": "后缀 -eur 表示动作发出者，与被雇用的 employé 成对。"
+      },
+      {
+        "word": "employer",
+        "zh": "雇用；使用",
+        "relation": "词基动词",
+        "note": "构词母体，既能雇人也能用物。"
+      },
+      {
+        "word": "un emploi",
+        "zh": "工作、职位；用法",
+        "relation": "同根名词",
+        "note": "员工所从事的岗位，如 un emploi stable（稳定的工作）。"
+      }
+    ],
+    "contrast": {
+      "title": "「un employé / un employeur」辨析",
+      "items": [
+        {
+          "fr": "un employé",
+          "zh": "职员、雇员",
+          "diff": "后缀 -é 表被动（受雇者），对应英语 employee"
+        },
+        {
+          "fr": "un employeur",
+          "zh": "雇主、用人单位",
+          "diff": "后缀 -eur 表主动（雇人者），对应英语 employer"
+        }
+      ]
+    }
+  },
+  "en": {
+    "breakdown": {
+      "formula": "介词 en ← 拉丁语 in（在……里）；代词 en ← 拉丁语 inde（从那里）",
+      "latin": "两个不同拉丁词在法语中汇聚为同形词：介词 en 源自 in（在……中），副代词 en 源自 inde（从那里、由此）。",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "in / by / made of",
+        "note": "介词 en 与英语 in 同源，但涵盖面更广：阴性国名（en France）、季节月份、封闭交通工具、材质、语言、耗时都用它"
+      },
+      {
+        "en": "some / of it / from there",
+        "note": "副代词 en 源自拉丁语 inde（从那里），在英语中常省略，但法语里绝不能省（J'en veux / J'en ai trois）"
+      }
+    ],
+    "memoryImage": "en 其实是两位长相一模一样的「双胞胎」：老大是介词（来自拉丁 in），像个透明盒子把国家、季节、车厢、材质、语言全装进去（en France, en train, en bois）；老二是代词（来自拉丁 inde 从那里），永远跟在动词前面，专门替身打包所有带 de 或带数量的成分（J'en prends deux）！",
+    "simpleTip": "看到 en 先分双胞胎：后面直接跟名词/现在分词是介词；贴在动词前面（j'en veux / il en parle）就是代替「de + 名词」或数量的代词！",
+    "family": [
+      {
+        "word": "emmener",
+        "zh": "带（人）离开、带去",
+        "relation": "同源前缀词",
+        "note": "前缀 em- 正是代词 en（拉丁 inde 离开原地）的化身。"
+      },
+      {
+        "word": "emporter",
+        "zh": "带走（物）",
+        "relation": "同源前缀词",
+        "note": "同样保留了 inde「从原地拿走」的方向感。"
+      }
+    ],
+    "contrast": {
+      "title": "「en / dans」时空介词辨析",
+      "items": [
+        {
+          "fr": "en",
+          "zh": "在（抽象/无冠词/大范围）；在……时间内完成",
+          "diff": "后面通常不加冠词（en classe, en été）；表时间指「耗时多久完成」（en dix minutes 用十分钟做完）"
+        },
+        {
+          "fr": "dans",
+          "zh": "在……具体内部；在……之后（将来）",
+          "diff": "后面通常带冠词或限定词（dans la classe）；表时间指「过多久以后」（dans dix minutes 十分钟后）"
+        }
+      ]
+    }
+  },
+  "enchanté": {
+    "breakdown": {
+      "formula": "enchanté = en- + chant- + -é",
+      "latin": "源自拉丁语 incantāre（对着吟唱咒语：in- 对着 + cantāre 歌唱）的过去分词。",
+      "parts": [
+        {
+          "piece": "en-",
+          "meaning": "施于、进入（拉丁 in-）",
+          "en": "en- / in-"
+        },
+        {
+          "piece": "chant-",
+          "meaning": "歌唱、吟咒（拉丁 cantāre）",
+          "en": "chant"
+        },
+        {
+          "piece": "-é",
+          "meaning": "被……的（过去分词后缀）",
+          "en": "-ed"
+        }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "enchanted",
+        "note": "完全同源！原指「被魔法咒语迷住的」，法国人极其浪漫地把它当成了初次见面的客套语：遇见你就像中了魔法一样开心！"
+      },
+      {
+        "en": "incantation",
+        "note": "同源拉丁词 incantāre，保留「念咒、咒语」本义"
+      }
+    ],
+    "memoryImage": "字面上是「被歌声施了魔法（en- + chant）」——所以童话里有被施法的森林（forêt enchantée），而在法式社交里，初次握手说一声 Enchanté !，潜台词竟是「见到你简直让我神魂颠倒、如沐魔法」！",
+    "simpleTip": "口语读音男女相同，但书面书写时女性说话要加 e（Enchantée !），也可接 de + 不定式（Enchanté de vous rencontrer）。",
+    "family": [
+      {
+        "word": "enchanter",
+        "zh": "使着迷、使非常高兴；施魔法",
+        "relation": "词基动词",
+        "note": "如 Cette ville m'enchante（这座城市令我着迷）。"
+      },
+      {
+        "word": "un enchantement",
+        "zh": "迷人景象、陶醉；魔咒",
+        "relation": "派生名词",
+        "note": "常见 comme par enchantement（像变魔术一样、奇迹般地）。"
+      },
+      {
+        "word": "un chant",
+        "zh": "歌唱、歌声",
+        "relation": "同根名词",
+        "note": "露出词根 chant，和 chanter、chanson 血脉相连。"
+      }
+    ]
+  },
+  "encore": {
+    "breakdown": {
+      "formula": "encore ← 俗拉丁语 *hanc hōram（直到此刻）",
+      "latin": "由拉丁语指示词 hanc/in 与 hōra（时刻、小时，即法语 heure）融合演变而来。",
+      "parts": [
+        {
+          "piece": "en-",
+          "meaning": "直到这……（拉丁 hanc / in）",
+          "en": "until this"
+        },
+        {
+          "piece": "-core",
+          "meaning": "时刻、小时（拉丁 hōra）",
+          "en": "hour"
+        }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "encore",
+        "note": "英语直接借用法语！音乐会结束观众高喊 Encore !，正是借用了法语里「再来一次！」的含义"
+      },
+      {
+        "en": "hour",
+        "note": "意想不到的同源亲戚！encore 尾部藏着拉丁语 hōra（时间/小时），原意就是「直到这一刻还在继续」"
+      }
+    ],
+    "memoryImage": "音乐会谢幕时台下大喊「Encore！（安可）」，就是把法语的「再来一首」搬进了英语。从「直到这一刻（hanc hōram）」往外铺开：动作延续到现在是「仍然」，继续追加一次是「又、再」，加上否定词 pas encore 就成了「到此刻还没有」。",
+    "simpleTip": "记住否定句黄金搭档：ne ... pas encore（还没有），而 encore + 比较级（encore plus / encore mieux）表示「更加……」。",
+    "family": [
+      {
+        "word": "une heure",
+        "zh": "小时、时刻",
+        "relation": "同源词",
+        "note": "与 encore 共享同一拉丁语词源 hōra（时间、时刻）。"
+      },
+      {
+        "word": "alors",
+        "zh": "那么、当时",
+        "relation": "同源词",
+        "note": "同样藏着拉丁语 hōra（来自 ad illam hōram 在那个时刻）。"
+      }
+    ],
+    "contrast": {
+      "title": "「encore / toujours」表「仍然」辨析",
+      "items": [
+        {
+          "fr": "encore",
+          "zh": "还、仍然；再一次；更多",
+          "diff": "可表持续（Il pleut encore），更常表重复与追加（encore une fois / encore du thé），否定用 ne...pas encore"
+        },
+        {
+          "fr": "toujours",
+          "zh": "总是、一直；依然",
+          "diff": "强调一贯如此或历久不变（Il habite toujours à Lyon），但不能用来表示「再来一点」"
+        }
+      ]
+    }
+  },
+  "endroit": {
+    "breakdown": {
+      "formula": "endroit = en + droit（拉丁语 in dīrēctum）",
+      "latin": "源自古法语短语 en droit（拉丁语 in dīrēctum 正对着、直对着），由方位副词演变为阳性名词。",
+      "parts": [
+        {
+          "piece": "en-",
+          "meaning": "在……处",
+          "en": "in"
+        },
+        {
+          "piece": "droit",
+          "meaning": "笔直的、正面的（拉丁 dīrēctus）",
+          "en": "direct / right"
+        }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "direct / adroit",
+        "note": "同源拉丁词根 dīrēctus（笔直、正向）：en droit 原指「正对着的那一处／正面」"
+      }
+    ],
+    "memoryImage": "拆开来看就是「en（在）+ droit（正、直）」：目光正对着的那一块具体位置，就是「地方、地点（un bel endroit）」；一件毛衣朝外正对着人的那一面，就是「正面（à l'endroit）」，正好和穿反了的「反面（à l'envers）」做一对冤家！",
+    "simpleTip": "日常说「一个好地方」首选 un bon / bel endroit（阳性！），别忘了衣服穿正了叫 à l'endroit，穿反了叫 à l'envers。",
+    "family": [
+      {
+        "word": "droit",
+        "zh": "直的、右边的；权利、法学",
+        "relation": "词根词",
+        "note": "endroit 的核心词根，表「直、正」。"
+      },
+      {
+        "word": "la droite",
+        "zh": "右边、右侧",
+        "relation": "同根名词",
+        "note": "常见 à droite（向右／在右边）。"
+      },
+      {
+        "word": "maladroit",
+        "zh": "笨拙的、不灵巧的",
+        "relation": "同根形容词",
+        "note": "mal（不好）+ adroit（灵巧、正手），合指手脚或言辞笨拙。"
+      }
+    ]
+  },
+  "enfant": {
+    "breakdown": {
+      "formula": "enfant ← 拉丁语 īnfantem（in- + fārī）",
+      "latin": "拉丁语 īnfāns（宾格 īnfantem）= in-（不）+ fāns（fārī 说话的现在分词），字面为「尚不会说话的人」。",
+      "parts": [
+        {
+          "piece": "en-",
+          "meaning": "否定：不（拉丁 in-）",
+          "en": "in- (not)"
+        },
+        {
+          "piece": "-fant",
+          "meaning": "说话（拉丁 fārī 的分词干）",
+          "en": "fable / infant"
+        }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "infant",
+        "note": "半假朋友提醒！英语 infant 只指襁褓里的「婴儿」，而法语 enfant 泛指所有「儿童、孩子」，甚至指父母的成年「儿女」（婴儿在法语里叫 un bébé）",
+        "falseFriend": true
+      },
+      {
+        "en": "fable / famous",
+        "note": "同源词根拉丁语 fārī（讲说）：还没学会说话（in- + fārī）的小不点就是 enfant"
+      }
+    ],
+    "memoryImage": "古罗马人给小孩取名特别有画面感：刚来到世上还「不会说话（in- 不 + fārī 说）」的小人儿叫 īnfāns。英语把它锁死在婴儿期（infant），法语却一路叫到长大成人——在父母眼里，哪怕三十岁依然是 mes enfants（我的孩子）。",
+    "simpleTip": "enfant 词形不变但阴阳两性通用：男孩说 un enfant，女孩说 une enfant；复数连诵读 [le.zɑ̃.fɑ̃]！",
+    "family": [
+      {
+        "word": "une enfance",
+        "zh": "童年、幼年时期",
+        "relation": "派生名词",
+        "note": "常见 un ami d'enfance（发小、童年好友）和 des souvenirs d'enfance（童年回忆）。"
+      },
+      {
+        "word": "enfantin",
+        "zh": "孩子气的、儿童般的；极简单的",
+        "relation": "派生形容词",
+        "note": "既指儿童的，也指「简单得像小儿科」，如 C'est un jeu d'enfant / une question enfantine。"
+      }
+    ]
+  },
+  "enfin": {
+    "breakdown": {
+      "formula": "enfin = en + fin",
+      "latin": "由法语介词 en（在……中）+ 名词 fin（结尾、尽头，源自拉丁语 fīnis）合并而成。",
+      "parts": [
+        {
+          "piece": "en",
+          "meaning": "在……里",
+          "en": "in"
+        },
+        {
+          "piece": "fin",
+          "meaning": "尽头、结尾（拉丁 fīnis）",
+          "en": "final / finish"
+        }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "finally / at last",
+        "note": "共享拉丁词根 fīnis（终点）：但法国人口语里还极爱拿 enfin 来「自我修正、改口缓和语气」（相当于英语 well / I mean）"
+      }
+    ],
+    "memoryImage": "想象走一条漫长的走廊，终于摸到了「尽头（en + fin）」：长舒一口气喊一声 Enfin !（总算到了！）。而在对话里，说到一半觉得太绝对，轻轻拐个弯补救说「……enfin, tu vois（我是说、反正你懂的）」，那是把话头拉向收尾的法式委婉。",
+    "simpleTip": "三大场景全拿下：① 熬到头长叹「终于」；② 列举要点收尾「最后」；③ 口语话锋一转自我修正「我是说／嗯……其实」。",
+    "family": [
+      {
+        "word": "final",
+        "zh": "最终的、最后的",
+        "relation": "同根形容词",
+        "note": "源自拉丁 fīnis，如 le résultat final（最终结果）。"
+      },
+      {
+        "word": "finalement",
+        "zh": "最终、归根结底",
+        "relation": "同根副词",
+        "note": "常表达经历权衡或波折后「到头来还是……」。"
+      },
+      {
+        "word": "fini",
+        "zh": "结束了的、有限的",
+        "relation": "同根形容词",
+        "note": "finir 的过去分词，如 C'est fini !（结束了！）"
+      }
+    ]
+  },
+  "ennuyeux": {
+    "breakdown": {
+      "formula": "ennuyeux = ennui + -eux",
+      "latin": "由名词 ennui（古法语 enui ← 俗拉丁语 in odiō 在厌恶之中）+ 形容词后缀 -eux（充满……的）构成。",
+      "parts": [
+        {
+          "piece": "ennuy-",
+          "meaning": "厌烦、无聊、麻烦（来自 ennui）",
+          "en": "annoy / ennui"
+        },
+        {
+          "piece": "-eux",
+          "meaning": "充满……的（形容词后缀）",
+          "en": "-ous"
+        }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "annoying / boring",
+        "note": "与英语 annoy 同源！英语 annoy 只保留了「烦人/讨厌」，法语 ennuyeux 则同时包办「无聊乏味（boring）」和「麻烦棘手（annoying）」两层意思"
+      },
+      {
+        "en": "ennui",
+        "note": "英语直接借用法语名词 ennui，形容百无聊赖的倦怠感"
+      }
+    ],
+    "memoryImage": "溯源拉丁语 in odiō（满心厌恶）：遇到一场三小时昏昏欲睡的讲座，是让人提不起劲的 ennuyeux（无聊）；出门忘带钥匙被锁门外，则是让人皱眉叹气的 ennuyeux（真麻烦、真讨厌）。",
+    "simpleTip": "发音暗藏小陷阱：词首 en- 发鼻化元音 [ɑ̃.nɥi.jø]！阴性为 ennuyeuse，只能修饰「令人无聊/麻烦的事物」，人觉得无聊要说 s'ennuyer。",
+    "family": [
+      {
+        "word": "un ennui",
+        "zh": "无聊；（常用复数）麻烦、烦恼",
+        "relation": "词基名词",
+        "note": "单数多指无聊（mourir d'ennui 闷死），复数 avoir des ennuis 指「遇到麻烦」。"
+      },
+      {
+        "word": "s'ennuyer",
+        "zh": "感到无聊、觉得闷",
+        "relation": "同根动词",
+        "note": "表达「我好无聊」切忌说 Je suis ennuyeux（那成了「我是个无趣的人」），要说 Je m'ennuie !"
+      }
+    ],
+    "contrast": {
+      "title": "「ennuyeux / s'ennuyer」辨析",
+      "items": [
+        {
+          "fr": "ennuyeux",
+          "zh": "无聊的、令人头疼的",
+          "diff": "修饰引发无聊或麻烦的对象：Ce film est ennuyeux.（这部电影很无聊）"
+        },
+        {
+          "fr": "s'ennuyer",
+          "zh": "感到无聊、百无聊赖",
+          "diff": "描述人内心的感受：Je m'ennuie pendant ce film.（我看这电影觉得好无聊）"
+        }
+      ]
+    }
+  },
+  "ensemble": {
+    "breakdown": {
+      "formula": "ensemble ← 拉丁语 īnsimul（in- + simul）",
+      "latin": "拉丁语 īnsimul（同时、一起：in- 进入 + simul 一同）在古法语中 m 与 l 之间自然增生过渡辅音 b，演变为 ensemble。",
+      "parts": [
+        {
+          "piece": "en-",
+          "meaning": "融在一起（拉丁 in-）",
+          "en": "in-"
+        },
+        {
+          "piece": "-semble",
+          "meaning": "一同、同时（拉丁 simul）",
+          "en": "simultaneous / assemble"
+        }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "ensemble / assemble",
+        "note": "英语直接借用名词 ensemble（乐团、整套穿搭）；动词 assemble（聚集）和 simultaneous（同时的）都是它的同根亲戚"
+      }
+    ],
+    "memoryImage": "拉丁语 simul 本是「同一时刻、同一处」，加上 en- 就像把零散的积木聚拢成一团：作副词是大家步调一致「一起（travailler ensemble）」；前面加上冠词 un，就变成拼装完成的一个「整体、套装、乐团（un ensemble）」。",
+    "simpleTip": "无冠词是副词「一起」（On y va ensemble ?），加冠词是阳性名词「整体／一套／套装」（dans l'ensemble 总体而言）。",
+    "family": [
+      {
+        "word": "assembler",
+        "zh": "组装、拼合",
+        "relation": "同根动词",
+        "note": "a-（向）+ sembler（聚到一处），如 assembler un meuble（组装家具）。"
+      },
+      {
+        "word": "rassembler",
+        "zh": "聚集、汇集、召集",
+        "relation": "同根动词",
+        "note": "把分散的人或资料重新汇拢到一起，如 rassembler des informations。"
+      },
+      {
+        "word": "semblable",
+        "zh": "相似的、类似的",
+        "relation": "同根形容词",
+        "note": "源自同一拉丁词根 similis / simul（一样、同时）。"
+      }
+    ]
+  },
+  "ensuite": {
+    "breakdown": {
+      "formula": "ensuite = en + suite",
+      "latin": "由介词 en（在……中）+ 名词 suite（跟随、后续，源自拉丁语 sequī 跟随）合并而成。",
+      "parts": [
+        {
+          "piece": "en",
+          "meaning": "在……之中",
+          "en": "in"
+        },
+        {
+          "piece": "suite",
+          "meaning": "后续、紧跟（来自 suivre）",
+          "en": "suite / sequence"
+        }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "ensue",
+        "note": "直接同源！英语 ensue（随之发生）和法语 ensuite（紧接着、然后）都是「跟在后面来」"
+      },
+      {
+        "en": "sequence / suite",
+        "note": "共享拉丁词根 sequī（跟随），一环扣一环地往后接续"
+      }
+    ],
+    "memoryImage": "把 ensuite 直接看成「en（在）+ suite（后续）」：第一件事落脚，第二件事踩着它的脚印紧跟上来。写作文或讲步骤时，D'abord（首先）→ Ensuite（然后）→ Enfin（最后）就是最稳的黄金三段式路标。",
+    "simpleTip": "讲步骤时的黄金顺序牌：D'abord ..., ensuite ..., et enfin ...；注意别把 ensuite（然后）和 tout de suite（立刻马上）搞混！",
+    "family": [
+      {
+        "word": "un suivi",
+        "zh": "跟进、追踪、后续服务",
+        "relation": "同根名词",
+        "note": "suivre 的过去分词名词化，如 le suivi d'un colis（快递物流追踪）。"
+      }
+    ],
+    "contrast": {
+      "title": "「ensuite / puis」辨析",
+      "items": [
+        {
+          "fr": "ensuite",
+          "zh": "然后、接着、随后",
+          "diff": "语气较独立清晰，常用于分步骤叙述，可位于句首、动词后或句末（Et ensuite ? 然后呢？）"
+        },
+        {
+          "fr": "puis",
+          "zh": "接着、再（轻巧衔接）",
+          "diff": "更紧凑口语，常紧连两个动作，不能像 ensuite 那样灵活放到句尾"
+        }
+      ]
+    }
+  },
+  "entre": {
+    "breakdown": {
+      "formula": "entre ← 拉丁语 inter（在……之间）",
+      "latin": "直接继承自拉丁语介词 inter（在……之间），词干不可再拆。",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "inter- (international, interaction)",
+        "note": "英语里海量 inter- 前缀词全都是法语 entre 的拉丁原形！比如 entre les nations 就是 international"
+      },
+      {
+        "en": "enter",
+        "note": "拼写区分提醒：介词 entre（在……之间）与动词 entrer 的变位 il entre（他进入）同形不同源！",
+        "falseFriend": true
+      }
+    ],
+    "memoryImage": "把拉丁语前缀 inter- 轻轻念软，就是法语介词 entre。它像一座架在两个点之间的桥：空间上连起两栋楼（entre la poste et la gare），时间上框住一个区间（entre midi et deux heures），人际间围出私密的小圈子（entre nous 咱俩私下说）。",
+    "simpleTip": "注意 entre 后面接元音时**不省音**（说 entre amis、entre eux，绝不能写成 entr'amis！），唯有少数复合词如 s'entraider 才省略 e。",
+    "family": [
+      {
+        "word": "un entretien",
+        "zh": "面谈、面试；保养维护",
+        "relation": "同源前缀词",
+        "note": "entre-（彼此之间）+ tenir（维系），指双方保持交谈或持续维护。"
+      },
+      {
+        "word": "entreprendre",
+        "zh": "着手进行、创办",
+        "relation": "同源前缀词",
+        "note": "entre-（介入其中）+ prendre（拿起承担）。"
+      }
+    ],
+    "contrast": {
+      "title": "「entre / parmi」辨析",
+      "items": [
+        {
+          "fr": "entre",
+          "zh": "在（两者）之间；在（彼此）之间",
+          "diff": "常连用 et（entre A et B），或强调成员彼此间的关系（entre amis / entre nous）"
+        },
+        {
+          "fr": "parmi",
+          "zh": "在（三者以上群体／复数集合）当中",
+          "diff": "后接复数名词或集合名词，如 parmi les étudiants（在学生当中）、parmi la foule（在人群中）"
+        }
+      ]
+    }
+  },
+  "entrée": {
+    "breakdown": {
+      "formula": "entrée = entr-（entrer）+ -ée",
+      "latin": "由动词 entrer（进入）的阴性过去分词名词化构成，与 sortie（出口）成对。",
+      "parts": [
+        {
+          "piece": "entr-",
+          "meaning": "进入（拉丁 intrāre）",
+          "en": "enter"
+        },
+        {
+          "piece": "-ée",
+          "meaning": "阴性名词后缀（动作或场所）",
+          "en": "-y / -ed"
+        }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "entrée (US English)",
+        "note": "经典跨大西洋假朋友！在美国餐厅 entrée 指「主菜」，但在法国 une entrée 永远指「头道菜／前菜」（主菜叫 le plat principal）！",
+        "falseFriend": true
+      },
+      {
+        "en": "entry / entrance",
+        "note": "直接同源：入口、入场、词典词条、数据条目等含义两语高度一致"
+      }
+    ],
+    "memoryImage": "抓住「迈进第一道门槛」这一个画面：走进博物馆的第一道门是「入口（l'entrée）」和「门票（deux entrées）」，一顿法式大餐迈出的第一步是「前菜（une entrée）」，进家门脱外套放鞋子的玄关也叫 l'entrée。",
+    "simpleTip": "法国点餐三件套牢记：Entrée（前菜）→ Plat（主菜）→ Dessert（甜点），千万别被美式英语误导把 entrée 当成主菜！",
+    "family": [
+      {
+        "word": "intérieur",
+        "zh": "内部的、室内的",
+        "relation": "同源词",
+        "note": "同源自拉丁语 intrā（在内部），走进 entrée 后到达的就是 l'intérieur。"
+      },
+      {
+        "word": "pénétrer",
+        "zh": "进入、渗入、深入",
+        "relation": "同源词",
+        "note": "拉丁语 penetrāre（进入深处），更强调穿透或深入内部。"
+      }
+    ]
+  },
+  "entreprise": {
+    "breakdown": {
+      "formula": "entreprise = entre- + prise（来自 entreprendre）",
+      "latin": "由动词 entreprendre（着手、承担：entre- 介入 + prendre 拿起）的阴性过去分词名词化而来。",
+      "parts": [
+        {
+          "piece": "entre-",
+          "meaning": "介入、着手（拉丁 inter-）",
+          "en": "enter- / inter-"
+        },
+        {
+          "piece": "prise",
+          "meaning": "抓取、承担（prendre 的阴性过去分词）",
+          "en": "-prise"
+        }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "enterprise",
+        "note": "完全同源！但英语日常说公司常用 company，法语日常最通用的「公司、企业」正是 une entreprise（比 une compagnie 更常见）"
+      },
+      {
+        "en": "entrepreneur",
+        "note": "英语直接借用法语同根词 entrepreneur（创业者、企业家），字面是「勇于动手承担事业的人」"
+      }
+    ],
+    "memoryImage": "词尾藏着 prendre（拿起来）：卷起袖子「走进去亲手扛起一件事（entre- + prendre）」就是 entreprendre，扛起来的这份宏大计划是「事业（une entreprise difficile）」，注册成立的实体就是日常所说的「企业、公司」。",
+    "simpleTip": "阴性名词 une entreprise；法国职场常简称为 une boîte（口语）或 une société（正式公司），而在通用标准语里 entreprise 最百搭。",
+    "family": [
+      {
+        "word": "un entrepreneur",
+        "zh": "企业家、创业者、承包商",
+        "relation": "同根名词",
+        "note": "亲自创办并经营企业的人，阴性为 une entrepreneuse / une entrepreneure。"
+      },
+      {
+        "word": "une prise",
+        "zh": "抓取、插座、摄取",
+        "relation": "同根名词",
+        "note": "prendre 的阴性分词名词化，常见 une prise électrique（电源插座）、une prise de décision（做决定）。"
+      }
+    ]
+  },
+  "entretien": {
+    "breakdown": {
+      "formula": "entretien = entre- + tien（来自 entretenir）",
+      "latin": "由动词 entretenir（拉丁语 inter- 持续在中间 + tenēre 握住保持）倒推派生的阳性名词。",
+      "parts": [
+        {
+          "piece": "entre-",
+          "meaning": "在……之间、持续地",
+          "en": "inter- / enter-"
+        },
+        {
+          "piece": "tien",
+          "meaning": "握住、维系（tenir 的重读词干）",
+          "en": "-tain"
+        }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "entertainment",
+        "note": "经典半假朋友！英语 entertainment 专指「娱乐消遣」，而法语 un entretien 严肃得多，指「面试／会谈」或「保养／维护」！",
+        "falseFriend": true
+      },
+      {
+        "en": "maintenance",
+        "note": "同根 tenir（握住保持）：两者都表达持续打理物品不让它变坏"
+      }
+    ],
+    "memoryImage": "抓住 entretenir（一直托住不让它断掉）的画面：两个人在桌前你来我往把对话一直「维系」下去，就是「面试、面谈（un entretien d'embauche）」；定期给汽车、房子、花园打理，让它们「保持」良好状态，就是「保养、维护（l'entretien）」。",
+    "simpleTip": "一词两面都是B1高频：职场看到 entretien d'embauche 是「求职面试」，租房买车看到 frais d'entretien 是「物业／保养维护费」。",
+    "family": [
+      {
+        "word": "entretenir",
+        "zh": "保养、维护；维系（关系）",
+        "relation": "词基动词",
+        "note": "代动词 s'entretenir avec quelqu'un 表示「与某人面谈、交谈」。"
+      },
+      {
+        "word": "tenir",
+        "zh": "握住、保持、坚持",
+        "relation": "同根动词",
+        "note": "词根母体，变位 il tient 正是 entretien 词尾的来源。"
+      },
+      {
+        "word": "maintenir",
+        "zh": "维持、保持",
+        "relation": "同根动词",
+        "note": "main（手）+ tenir（握住），强调稳稳维持原状。"
+      }
+    ],
+    "derivedCollocations": [
+      {
+        "word": "un entretien",
+        "pos": "阳性名词",
+        "intro": "求职面试与日常维护两大场景必背搭配：",
+        "items": [
+          {
+            "fr": "un entretien d'embauche",
+            "zh": "求职面试"
+          },
+          {
+            "fr": "passer un entretien",
+            "zh": "参加面试"
+          },
+          {
+            "fr": "l'entretien de la voiture",
+            "zh": "汽车保养"
+          },
+          {
+            "fr": "les frais d'entretien",
+            "zh": "维护费、物业保养费"
+          }
+        ]
+      }
+    ]
+  },
+  "envers": {
+    "breakdown": {
+      "formula": "介词 envers = en + vers；名词 envers ← 拉丁语 inversus（倒转的）",
+      "latin": "介词由 en + vers（拉丁语 versus 朝向）组成；名词源自拉丁语 inversus（翻转过来、反面）。",
+      "parts": [
+        {
+          "piece": "en-",
+          "meaning": "朝向；向内翻转（拉丁 in-）",
+          "en": "in-"
+        },
+        {
+          "piece": "vers",
+          "meaning": "转向、朝向（拉丁 versus）",
+          "en": "vers- / inverse"
+        }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "inverse / reverse",
+        "note": "名词 un envers 与英语 inverse（相反的）、reverse（背面）同源，都指把东西「翻到背面」"
+      },
+      {
+        "en": "towards (attitude)",
+        "note": "介词 envers 专门表示抽象的情感、态度或责任「对待某人」，不用于物理空间方向"
+      }
+    ],
+    "memoryImage": "词根 vers 来自拉丁语「转向」：把你的心意和态度转向某人，就是介词 envers（对待某人：être gentil envers ses amis）；把一件衣服彻底翻个面，露出来的线头那侧就是阳性名词 l'envers（反面：mettre son pull à l'envers 穿反了）！",
+    "simpleTip": "两大用法记牢：表达「对人的态度」用介词 envers（不换 vers）；衣服穿反、顺序颠倒用固定短语 à l'envers，幕后真相叫 l'envers du décor。",
+    "family": [
+      {
+        "word": "vers",
+        "zh": "朝向（空间）；大约在（时间）",
+        "relation": "词根介词",
+        "note": "管具体方向和时间点，与管抽象态度的 envers 分工明确。"
+      },
+      {
+        "word": "renverser",
+        "zh": "打翻、撞倒、推翻",
+        "relation": "同根动词",
+        "note": "re- + en- + verser，把东西翻个底朝天，如 renverser son verre（打翻杯子）。"
+      }
+    ],
+    "contrast": {
+      "title": "「envers / vers」介词辨析",
+      "items": [
+        {
+          "fr": "envers",
+          "zh": "对待、对于（情感、态度、责任）",
+          "diff": "只表抽象心理或道德关系：être respectueux envers ses professeurs（尊敬老师）"
+        },
+        {
+          "fr": "vers",
+          "zh": "朝向（地点）；大约在（几点/年份）",
+          "diff": "表具体移动方向或大致时间点：marcher vers la gare / arriver vers 18 heures"
+        }
+      ]
+    }
+  },
+  "envie": {
+    "breakdown": {
+      "formula": "envie ← 古法语 enveie ← 拉丁语 invidia（in- + vidēre）",
+      "latin": "拉丁语 invidia（嫉妒、眼红：in- 紧盯着 + vidēre 看），在法语中软化并衍生出最日常的「愿望、想要」。",
+      "parts": [
+        {
+          "piece": "en-",
+          "meaning": "紧盯着、向着（拉丁 in-）",
+          "en": "in-"
+        },
+        {
+          "piece": "-vie",
+          "meaning": "看（拉丁 vidēre，同 voir）",
+          "en": "video / envy"
+        }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "envy",
+        "note": "经典半假朋友！英语 envy 偏贬义「嫉妒」，而法语日常最高频的 avoir envie de 完全没有贬义，就是最自然的「想要、想做、馋」！",
+        "falseFriend": true
+      },
+      {
+        "en": "video / vision",
+        "note": "共享拉丁词根 vidēre（看）：眼里直勾勾盯着别人手里的甜点，既可能是「眼红嫉妒」，更常是单纯的「好想吃」！"
+      }
+    ],
+    "memoryImage": "字源居然和「看（vidēre）」有关，跟「生命（vie）」毫无关系！盯着橱窗里刚出炉的可颂挪不开眼——最初古罗马人说这是「眼红嫉妒（invidia）」，爱享受生活的法国人却把它化成了每天挂在嘴边的 J'ai envie d'un croissant（我想吃可颂）。",
+    "simpleTip": "万用句型：avoir envie de + 名词／动词不定式（注意 envie 前**不加冠词**！说 J'ai envie de voyager，绝不说 J'ai une envie de voyager 除非带形容词如 une grande envie）。",
+    "family": [
+      {
+        "word": "envier",
+        "zh": "羡慕、嫉妒",
+        "relation": "派生动词",
+        "note": "动词 envier 更多保留了英语 envy 的「羡慕／嫉妒」义，如 Je t'envie !（真羡慕你！）"
+      },
+      {
+        "word": "voir",
+        "zh": "看见",
+        "relation": "同源词",
+        "note": "同源于拉丁语 vidēre（看），揭示了 envie 里 -vie 的真实来源并非生命。"
+      }
+    ],
+    "contrast": {
+      "title": "「avoir envie de / avoir besoin de」辨析",
+      "items": [
+        {
+          "fr": "envie",
+          "zh": "愿望、想做（avoir envie de）",
+          "diff": "出于主观喜好、兴致或嘴馋：J'ai envie d'une glace.（我想吃个冰淇淋）"
+        },
+        {
+          "fr": "besoin",
+          "zh": "需要、必需（avoir besoin de）",
+          "diff": "出于客观需求或缺乏：J'ai besoin de dormir.（我需要睡觉了）"
+        }
+      ]
+    }
+  },
+  "environ": {
+    "breakdown": {
+      "formula": "environ = en + viron（来自古法语 virer 旋转）",
+      "latin": "由 en（在……中）+ 古法语 viron（圆圈、四周，源自 virer 旋转画圈）合并而成。",
+      "parts": [
+        {
+          "piece": "en-",
+          "meaning": "在……之中",
+          "en": "in"
+        },
+        {
+          "piece": "viron",
+          "meaning": "圆圈、周围（来自 virer 转动）",
+          "en": "veer / environ-"
+        }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "environment / environs",
+        "note": "英语 environment（环境）和 environs（周边）全来自这个「画一圈」的法语词族；作副词时 environ 对应英语 about / approximately"
+      }
+    ],
+    "memoryImage": "拿圆规在准确数字周围轻轻画一个小圆圈（en + viron）——落在圆圈上下的估算值，就是副词 environ（大约、左右），比如 environ vingt minutes（大约二十分钟）。",
+    "simpleTip": "environ 永远修饰数量、时长或距离（environ 10 euros / 2 heures environ），可放数字前也可放数字后；说「大约几点」则要用 vers（vers 19 heures）。",
+    "family": [
+      {
+        "word": "les environs",
+        "zh": "附近、周边地区",
+        "relation": "同根名词",
+        "note": "加上复数 s 摇身变为名词，指某地周围那一圈区域。"
+      },
+      {
+        "word": "un environnement",
+        "zh": "环境、自然生态",
+        "relation": "同根名词",
+        "note": "围绕着人类和生物的那一大圈空间与条件。"
+      },
+      {
+        "word": "environner",
+        "zh": "环绕、围绕",
+        "relation": "同根动词",
+        "note": "较书面，如 les montagnes qui environnent le village（环绕村庄的群山）。"
+      }
+    ],
+    "contrast": {
+      "title": "「environ / vers」表「大约」辨析",
+      "items": [
+        {
+          "fr": "environ",
+          "zh": "大约、左右（修饰数量与时长）",
+          "diff": "用于可计量的数字、价格、距离或持续时间：Il reste environ dix minutes.（大约还剩十分钟）"
+        },
+        {
+          "fr": "vers",
+          "zh": "大约在（修饰时刻与年代）",
+          "diff": "用于时间点而非时长：On se retrouve vers midi.（我们中午十二点左右见）"
+        }
+      ]
+    }
+  },
+  "environnement": {
+    "breakdown": {
+      "formula": "environnement = environner + -ment",
+      "latin": "由动词 environner（围绕、环绕，源自 environ）+ 抽象名词后缀 -ment 构成。",
+      "parts": [
+        {
+          "piece": "environn-",
+          "meaning": "围绕、环绕（来自 environner）",
+          "en": "environ"
+        },
+        {
+          "piece": "-ment",
+          "meaning": "名词后缀（阳性）",
+          "en": "-ment"
+        }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "environment",
+        "note": "英语直接借自法语，但拼写极易写错！法语中间保留双 n 和 e（environn-e-ment），英语精简成了单 n（environ-ment）"
+      }
+    ],
+    "memoryImage": "画一个大圈把我们包在圆心：动词 environner 是「围在四周」，加上 -ment 就成了「围绕着我们的所有自然与社会条件」——保护地球生态是 protéger l'environnement，舒服的办公室氛围则是 un bon environnement de travail。",
+    "simpleTip": "默写防错口诀：法语比英语多藏了一个「ne」——environ + ne + ment（阳性名词，un environnement）。",
+    "family": [
+      {
+        "word": "environnemental",
+        "zh": "环境的、环保的",
+        "relation": "派生形容词",
+        "note": "高频新闻词汇，如 un impact environnemental（环境影响）、des enjeux environnementaux。"
+      },
+      {
+        "word": "environner",
+        "zh": "围绕、环绕",
+        "relation": "词基动词",
+        "note": "environnement 的直接来源动词。"
+      },
+      {
+        "word": "environ",
+        "zh": "大约、左右",
+        "relation": "同根副词",
+        "note": "同属「画圈周围」词族。"
+      }
+    ]
+  },
+  "environs": {
+    "breakdown": {
+      "formula": "environs = en- + virons（environ 的复数名词化）",
+      "latin": "由古法语 en viron（周围一圈）的复数形式名词化而来，专指某地点四周的周边地带。",
+      "parts": [
+        {
+          "piece": "en-",
+          "meaning": "在……之中",
+          "en": "in"
+        },
+        {
+          "piece": "virons",
+          "meaning": "周围一带（源自古法语 virer 环绕）",
+          "en": "environs"
+        }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "environs",
+        "note": "英语书面语原封不动借自法语，同样只用复数，指「市郊、附近一带」"
+      }
+    ],
+    "memoryImage": "拿地图点住一座城市，在它外围画上一圈辐射出去的郊野小镇——单数 environ 是副词「大约」，加上复数 s 戴上定冠词 les environs，就成了环绕这座城市的「附近、周边地带」。",
+    "simpleTip": "永远以阳性复数出现（les environs）！两大铁打短语：dans les environs（在附近）和 aux environs de（在……周边；也可表时间「大约在……左右」）。",
+    "family": [
+      {
+        "word": "environ",
+        "zh": "大约、左右",
+        "relation": "同根副词",
+        "note": "不加 s 的副词形态，修饰估算数量。"
+      },
+      {
+        "word": "un environnement",
+        "zh": "环境",
+        "relation": "同根名词",
+        "note": "从地理「周边」放大为整个生态与生活「环境」。"
+      },
+      {
+        "word": "environner",
+        "zh": "环绕",
+        "relation": "同根动词",
+        "note": "把某地圈在中间的动作。"
+      }
+    ]
+  },
+  "épaule": {
+    "breakdown": {
+      "formula": "épaule ← 古法语 espaule ← 拉丁语 spatula（小铲子、肩胛骨）",
+      "latin": "拉丁语 spatula（原指扁平的小铲子，古人因形状相似用来称呼宽平的肩胛骨与肩膀）经古法语 espaule 演变而来。",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "spatula",
+        "note": "超神奇真同源！拉丁语「小铲子 spatula」在英语里仍是厨房刮刀，在法语里沿 é- ↔ s- 规律软化成 épaule（肩膀），因肩胛骨像一把扁铲"
+      },
+      {
+        "en": "epaulette",
+        "note": "军服「肩章」，直接借自法语小称派生词 une épaulette"
+      }
+    ],
+    "memoryImage": "古罗马人低头看看扁平宽阔的肩胛骨，觉得活像一把小平铲（spatula），便一路传成古法语 espaule → 现代法语 épaule。想象法国人表示「我不知道／无所谓」时标志性的耸肩动作——hausser les épaules，立刻刻进脑海！",
+    "simpleTip": "阴性名词 une épaule；法语文化必会动作短语：hausser les épaules（耸肩），donner un coup d'épaule（帮一把、搭把手）。",
+    "family": [
+      {
+        "word": "épauler",
+        "zh": "支持、扶持、帮衬",
+        "relation": "派生动词",
+        "note": "把自己的肩膀借给别人靠，如 épauler un collègue（支持协助同事）。"
+      },
+      {
+        "word": "une épaulette",
+        "zh": "肩章、垫肩",
+        "relation": "派生名词",
+        "note": "épaule + 小称后缀 -ette，装在肩膀上的小饰片。"
+      }
+    ]
+  },
+  "épicerie": {
+    "breakdown": {
+      "formula": "épicerie = épice + -erie",
+      "latin": "由名词 épice（香料，源自拉丁语 speciēs 珍贵商品）+ 商店与行业后缀 -erie 构成。",
+      "parts": [
+        {
+          "piece": "épic-",
+          "meaning": "香料（来自 épice，对应 spice）",
+          "en": "spice"
+        },
+        {
+          "piece": "-erie",
+          "meaning": "店铺、作坊、商品类目后缀（阴性）",
+          "en": "-ery"
+        }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "spice",
+        "note": "词根 épice 与英语 spice 完全同源（é- ↔ s- 规律）！中世纪卖胡椒肉桂等珍贵香料的「香料铺」，后来演变成了现代法国的食品杂货店"
+      }
+    ],
+    "memoryImage": "拆成「épice（香料，对应 spice）+ -erie（店铺）」：中世纪的香料铺专卖胡椒、丁香、砂糖和干货，后来慢慢把牛奶、果酱、意面、红酒全摆上了货架，就成了如今法国每个街角晚上还亮灯的 l'épicerie du coin（街角小杂货店）。",
+    "simpleTip": "看到 -erie 结尾的店铺名（boulangerie, boucherie, pâtisserie, épicerie）清一色都是阴性！在法国大超市里，rayon épicerie 指「干货调味品区」。",
+    "family": [
+      {
+        "word": "une épice",
+        "zh": "香料、调味料",
+        "relation": "词基名词",
+        "note": "与英语 spice 同源，如 du pain d'épices（香料蜂蜜面包）。"
+      },
+      {
+        "word": "un épicier",
+        "zh": "杂货店老板、杂货商",
+        "relation": "同根名词",
+        "note": "经营 épicerie 的店主，阴性 une épicière。"
+      }
+    ]
+  },
+  "époque": {
+    "breakdown": {
+      "formula": "époque ← 拉丁语 epocha ← 古希腊语 epokhḗ（epí- + ékhō）",
+      "latin": "借自古希腊语 epokhḗ（停顿、天体运行的基准节点：epí- 在……上 + ékhō 停住/握住），后引申为历史纪元与时代。",
+      "parts": [
+        {
+          "piece": "ép-",
+          "meaning": "在……之上（希腊语 epí-）",
+          "en": "epi-"
+        },
+        {
+          "piece": "-oque",
+          "meaning": "停驻、节点（希腊语 ékhō）",
+          "en": "epoch"
+        }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "epoch",
+        "note": "完全同源！但英语 epoch 偏书面宏大（纪元），法语 une époque 非常日常，聊「我小时候那会儿」就能直接说 à cette époque !"
+      }
+    ],
+    "memoryImage": "古希腊天文学家在漫长的时间长河里钉下一颗钉子作为「停驻节点（epokhḗ）」，以此划分出一整段有独特气息的岁月——无论是宏大的历史朝代（à l'époque romaine），还是充满怀旧感的人生阶段（à mon époque 我那时候），法国人都爱用 une époque。",
+    "simpleTip": "阴性名词 une époque！高频短语：à l'époque（当年、那时候）、à cette époque-là（在那个时期）、un meuble d'époque（古董家具／有年代感的原物）。",
+    "contrast": {
+      "title": "「une époque / une période」辨析",
+      "items": [
+        {
+          "fr": "une époque",
+          "zh": "时代、那时候",
+          "diff": "常带有鲜明的历史风貌、文化气质或怀旧色彩（à l'époque de mes grands-parents）"
+        },
+        {
+          "fr": "une période",
+          "zh": "时期、阶段、周期",
+          "diff": "更客观中性，强调有起止跨度的一段时间（une période d'essai 试用期、une période de vacances）"
+        }
+      ]
+    }
+  },
+  "épreuve": {
+    "breakdown": {
+      "formula": "épreuve = é- + preuve（来自 éprouver）",
+      "latin": "由动词 éprouver（检验、经受，源自拉丁语 ex- 彻底 + probāre 测试/证明）倒推派生的阴性名词。",
+      "parts": [
+        {
+          "piece": "é-",
+          "meaning": "彻底地、试出来（拉丁 ex-）",
+          "en": "e- (ex-)"
+        },
+        {
+          "piece": "preuve",
+          "meaning": "证明、检验（拉丁 proba）",
+          "en": "proof / prove"
+        }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "proof / prove",
+        "note": "共享词根拉丁语 probāre（测试、检验）：preuve 是静态的「证据」，加上 é- 的 épreuve 则是动态的「测试项目、人生考验、印刷校样」"
+      }
+    ],
+    "memoryImage": "把 preuve（证据）放到火炉里「彻底试炼一番（é-）」就是 épreuve：在考场（如 DELF）里检验听说读写的各科环节叫 les épreuves，体育赛场检验实力的单项叫 une épreuve sportive，而在生活里磨炼心志的坎坷自然就是「考验、磨难」。",
+    "simpleTip": "考 DELF/DALF 必识词：l'épreuve écrite（笔试部分）、l'épreuve orale（口试部分）；固定表达 mettre à l'épreuve = 考验、经受检验。",
+    "family": [
+      {
+        "word": "une approbation",
+        "zh": "赞成、批准",
+        "relation": "同根名词",
+        "note": "同来自拉丁词根 probāre（检验认为合格 → 赞同批准）。"
+      }
+    ]
+  },
+  "équipe": {
+    "breakdown": {
+      "formula": "équipe ← 动词 équiper ← 古诺尔斯语 skipa（登船、配齐船员）",
+      "latin": "由航海动词 équiper（给船配齐人手和装备，借自古诺尔斯语 skipa 登船）倒推而来，原指一船同舟共济的水手班底。",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "equip / equipment",
+        "note": "直接同源！法语先有「配齐装备与船员（équiper）」，后来装备叫 équipement，配齐的一整班人马叫 équipe"
+      },
+      {
+        "en": "ship",
+        "note": "最惊艳的冷知识词源！古诺尔斯语 skipa 与英语 ship（船）同源——une équipe 最初就是「同乘一条船、各司其职的一船人」！"
+      }
+    ],
+    "memoryImage": "想象维京长船即将扬帆起航：船长配齐物资叫 équiper，配齐的全体水手叫 un équipage（船员/机组），同舟共济、分工协作的那一整支人马就是 une équipe（团队、球队）！",
+    "simpleTip": "阴性名词 une équipe！高频短语：travailler en équipe（团队合作）、l'esprit d'équipe（团队精神）、l'équipe de France（法国国家队）。",
+    "family": [
+      {
+        "word": "un équipage",
+        "zh": "全体船员、机组人员",
+        "relation": "同根名词",
+        "note": "最忠实保留了最初的航海词源，坐飞机时广播常说 l'équipage（全体机组人员）。"
+      },
+      {
+        "word": "un équipement",
+        "zh": "设备、装备、设施",
+        "relation": "同根名词",
+        "note": "与英语 equipment 同源，如 des équipements sportifs（体育设施）。"
+      }
+    ],
+    "contrast": {
+      "title": "「une équipe / un groupe」辨析",
+      "items": [
+        {
+          "fr": "une équipe",
+          "zh": "团队、球队、轮班组",
+          "diff": "强调有明确共同目标、分工协作的一队人（une équipe de football / de projet）"
+        },
+        {
+          "fr": "un groupe",
+          "zh": "一群人、小组、乐队",
+          "diff": "泛指聚在一起的若干人或物，不强调分工对抗（un groupe d'amis / de touristes / de musique）"
+        }
+      ]
+    }
+  },
+  "escalier": {
+    "breakdown": {
+      "formula": "escalier = escal- + -ier",
+      "latin": "借自古奥克语/俗拉丁语 scālārium，词根为拉丁语 scāla（梯子、台阶，来自 scandere 攀登）。",
+      "parts": [
+        {
+          "piece": "escal-",
+          "meaning": "梯子、台阶（拉丁 scāla）",
+          "en": "scale / escalator"
+        },
+        {
+          "piece": "-ier",
+          "meaning": "器具或集合名词后缀（阳性）",
+          "en": "-ier"
+        }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "escalator",
+        "note": "同源词！英语「电动扶梯」正是借自这个词根，法语里自动扶梯叫 un escalier roulant 或 un escalator"
+      },
+      {
+        "en": "scale",
+        "note": "同源拉丁语 scāla（梯级）：音乐的音阶、尺子的刻度、一层层往上攀登的楼梯全是同一幅梯级画面"
+      }
+    ],
+    "memoryImage": "一眼就能在 escalier 里看到 escalator（扶梯）和 scale（阶梯）！同一个拉丁词 scāla（梯子）在法语里生出了两兄弟：本土演变磨损掉 s 变成 une échelle（活动梯子），南方借回来保留 s 的则成了建筑里固定不动的 un escalier（楼梯）。",
+    "simpleTip": "阳性名词 un escalier！常用搭配：prendre l'escalier（走楼梯）、monter / descendre l'escalier（上／下楼梯），口语也常用复数 les escaliers。",
+    "family": [
+      {
+        "word": "une échelle",
+        "zh": "梯子；比例尺、规模",
+        "relation": "同源双生词",
+        "note": "与 escalier 同源自拉丁语 scāla，前者指可移动的梯子和尺度，后者指建筑楼梯。"
+      },
+      {
+        "word": "une escale",
+        "zh": "（航行/飞行）中途经停、停靠港",
+        "relation": "同根名词",
+        "note": "源自 scāla 的「登船舷梯」义：飞机或船在中途放梯子停靠就是 faire escale。"
+      }
+    ]
+  },
+  "espagne": {
+    "breakdown": {
+      "formula": "Espagne ← 古法语 Espaigne ← 拉丁语 Hispānia",
+      "latin": "源自古罗马对伊比利亚半岛的称呼 Hispānia（词源学界多认为可追溯至腓尼基语地名），经古法语 Espaigne 演化而来。",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "Spain",
+        "note": "把法语词首的过渡元音 E- 去掉，Espagne 立刻对应英语 Spain"
+      },
+      {
+        "en": "Hispanic",
+        "note": "保留了拉丁原形 Hispānia，对应法语形容词 hispanique（西班牙语文化的）"
+      }
+    ],
+    "memoryImage": "法语里几乎所有以哑音 -e 结尾的国家名都是阴性，Espagne 也不例外。因为以元音开头，定冠词要省音成 l'Espagne，去西班牙和在西班牙通通省心地用介词 en（en Espagne）！",
+    "simpleTip": "阴性国名黄金介词组合：在／去西班牙用 en Espagne，从西班牙回来用 d'Espagne（不加冠词 la）。",
+    "family": [
+      {
+        "word": "espagnol",
+        "zh": "西班牙的；西班牙语；西班牙人",
+        "relation": "派生词",
+        "note": "涵盖国籍、语言与形容词的常用派生词。"
+      }
+    ]
+  },
+  "espagnol": {
+    "breakdown": {
+      "formula": "espagnol = Espagn- + -ol",
+      "latin": "借自古奥克语 espagnol，由地名 Espagne（西班牙）+ 居民与形容词后缀 -ol 构成。",
+      "parts": [
+        {
+          "piece": "Espagn-",
+          "meaning": "西班牙（来自 Espagne）",
+          "en": "Spain"
+        },
+        {
+          "piece": "-ol",
+          "meaning": "……的、……人（源自拉丁 -olus）",
+          "en": "-ol"
+        }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "Spanish / Spaniard",
+        "note": "英语把形容词（Spanish）和人称名词（Spaniard）分开，法语一词通用，只靠首字母大小写和冠词区分！"
+      },
+      {
+        "en": "spaniel",
+        "note": "趣味冷知识：英语「西班牙猎犬 spaniel」正是借自古法语 espaignol（西班牙的狗）"
+      }
+    ],
+    "memoryImage": "一张三合一身份牌：全小写紧贴名词当形容词（la cuisine espagnole 西班牙菜），全小写戴阳性冠词说语言（parler l'espagnol 讲西语），只有指活生生的「西班牙人」时，才把首字母 E 高高立起来大写（un Espagnol / une Espagnole）！",
+    "simpleTip": "法语国籍词大小写铁律：语言与形容词一律小写（l'espagnol, un livre espagnol），只有表「某国人」时首字母大写（un Espagnol）——别受英语全大写习惯影响！",
+    "family": [
+      {
+        "word": "l'Espagne",
+        "zh": "西班牙",
+        "relation": "词基专名",
+        "note": "国名本体，如 voyager en Espagne（去西班牙旅行）。"
+      }
+    ]
+  },
+  "espèce": {
+    "breakdown": {
+      "formula": "espèce ← 拉丁语 speciēs（外观、种类）",
+      "latin": "半借词，源自拉丁语 speciēs（外形、样式、类别，出自 specere 看），词首添保护性元音 e- 变为 espèce。",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "species",
+        "note": "直接同源！生物学的「物种」就是 une espèce（une espèce menacée 濒危物种）"
+      },
+      {
+        "en": "specie / special",
+        "note": "英语金融冷词 specie（硬币/现钞）直接对应法语日常生活高频短语 payer en espèces（付现金）！"
+      }
+    ],
+    "memoryImage": "同一颗拉丁种子 speciēs（看得见的样式）开出了三朵花：看动植物分类是「物种（une espèce animale）」，看日常事物大概像什么样是「一种……（une espèce de）」，到了中世纪指按法定样式铸造的真金白银硬币，于是复数 des espèces 就成了法国收银台天天问的「现金（en espèces）」！",
+    "simpleTip": "永远是阴性名词 une espèce（即便后面接阳性名词，une espèce de bruit 依然用阴性 une！）；收银台必懂：payer en espèces = 付现金。",
+    "family": [
+      {
+        "word": "spécifique",
+        "zh": "特定的、具体的、专有的",
+        "relation": "同根形容词",
+        "note": "保留了拉丁词根 speci- 的原形，指属于某一特定种类的。"
+      },
+      {
+        "word": "spécial",
+        "zh": "特别的、专门的",
+        "relation": "同根形容词",
+        "note": "同样源自拉丁语 speciēs，与 général（一般的）相对。"
+      },
+      {
+        "word": "une épice",
+        "zh": "香料",
+        "relation": "同源双生词",
+        "note": "令人拍案叫绝的双生词：拉丁语 speciēs 在中世纪商人口中特指最珍贵的「货品」——香料，本土演变出 épice，重借词成了 espèce！"
+      }
+    ]
+  },
+  "est": {
+    "breakdown": {
+      "formula": "est ← 古英语 ēast（东方、日出之地）",
+      "latin": "中世纪借自古英语 ēast（源自原始日耳曼语 *aust-，与拉丁语 aurōra 曙光同远源）；注意与拉丁语来的动词 être 变位 est（是）完全不同源！",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "east",
+        "note": "完全同源！法语的四个基本方位 nord, sud, est, ouest 全都是在诺曼与航海时代从古英语/日耳曼语借来的"
+      }
+    ],
+    "memoryImage": "太阳从东方（east → est）升起，法语直接借走了这个航海方位词。记住一个救命的读音区分法：指方位「东方」时，s 和 t 要清脆地全部读出来 [ɛst]（像英语 east 缩紧了元音），仿佛指着罗盘坚定报方位；而动词「是（il est）」则轻轻读成 [ɛ]！",
+    "simpleTip": "发音铁律防混：l'est（东方）读 [lɛst]，末尾 st 必须发音！介词固定用 à l'est（在东边）、dans l'est de la France（在法国东部）。",
+    "family": [
+      {
+        "word": "le nord-est",
+        "zh": "东北、东北部",
+        "relation": "复合方位词",
+        "note": "与 est 组合的复合方位，如 dans le nord-est du pays。"
+      },
+      {
+        "word": "l'ouest",
+        "zh": "西方、西部",
+        "relation": "反义方位词",
+        "note": "同样借自古英语 west，末尾 st 也要发音 [lwɛst]。"
+      },
+      {
+        "word": "le nord",
+        "zh": "北方、北部",
+        "relation": "同组方位词",
+        "note": "四大方位词全为阳性名词。"
+      },
+      {
+        "word": "le sud",
+        "zh": "南方、南部",
+        "relation": "同组方位词",
+        "note": "末尾 d 要清晰发音 [syd]。"
+      }
+    ],
+    "contrast": {
+      "title": "「l'est（东方）/ il est（是）」同形异音辨析",
+      "items": [
+        {
+          "fr": "l'est",
+          "zh": "东方、东部（名词·阳性）",
+          "diff": "借自古英语 east，读作 [ɛst]，末尾 s 和 t 均清晰发音（Le soleil se lève à l'est.）"
+        },
+        {
+          "fr": "être",
+          "zh": "是（第三人称单数变位 est）",
+          "diff": "源自拉丁语 est，读作 [ɛ]，末尾 st 不发音（Il est prêt.）"
+        }
+      ]
+    }
+  },
+  "et": {
+    "breakdown": {
+      "formula": "et ← 拉丁语 et（和、并且）",
+      "latin": "直接继承自拉丁语并列连词 et（和、而且），千年未改一字。",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "etc. (et cetera) / &",
+        "note": "超酷冷知识：英语和法语通用的缩写 etc.（拉丁语 et cetera「以及其他」）和符号 &（本身就是字母 E 与 t 的艺术连写！），全都是这个拉丁语 et！"
+      }
+    ],
+    "memoryImage": "仔细看键盘上的「&」符号——它其实就是中世纪抄写员把拉丁语连词 E 和 t 一笔连写画出来的花体字！法语从古罗马原封不动沿用了两千年，把它当成胶水粘合词语和句子。",
+    "simpleTip": "法语语音头号铁律：连词 et 读闭口音 [e]，且末尾的 t **绝对禁止联诵**！比如 et un 只能读 [e œ̃]，绝不能连读成 [e.tœ̃]（免得听起来像 est un）。",
+    "contrast": {
+      "title": "「et / est」读音与联诵辨析",
+      "items": [
+        {
+          "fr": "et",
+          "zh": "和、而且（连词）",
+          "diff": "发闭口音 [e]，末尾 t 永远不发音、永远不联诵（un chat et un chien）"
+        },
+        {
+          "fr": "être",
+          "zh": "是（变位 est）",
+          "diff": "发开口音 [ɛ]，在元音前经常联诵发 [t] 音（C'est un ami [sɛ.tœ̃...]）"
+        }
+      ]
+    }
+  },
+  "état": {
+    "breakdown": {
+      "formula": "état ← 古法语 estat ← 拉丁语 status（站立姿态、处境）",
+      "latin": "直接继承自拉丁语 status（站立的姿态、状况，来自 stāre 站立），经古法语 estat 脱落 s 演变为 état。",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "state",
+        "note": "完全同源！沿 é- ↔ s- 规律，état ↔ state 一一对应，且两语同样都兼有「状态状况」和「国家政权／州」两层含义！"
+      },
+      {
+        "en": "status / static",
+        "note": "共享拉丁词根 stāre（站立）：事物当下「站着的样子」就是它的状态（état），一个政治实体稳稳「站立的秩序」就是国家（État）"
+      }
+    ],
+    "memoryImage": "又是 é- ↔ s- 黄金规律的完美范本：把 état 里的 é 换回 s，就是拉丁语 status 和英语 state！想象一个人或一件物品此刻「站立的姿态」——站得稳、没破损就是 en bon état（状态良好）；一整个民族共同立起的政权大厦，就把首字母大写撑起来，成了 l'État（国家）。",
+    "simpleTip": "大小写一眼分家：小写 un état = 状态/状况（en bon état, état de santé）；大写 un État = 国家/政权/联邦州（l'État français, les États-Unis）。",
+    "family": [
+      {
+        "word": "étatique",
+        "zh": "国家的、国营的",
+        "relation": "派生形容词",
+        "note": "对应大写 État，如 une entreprise étatique（国有企业）。"
+      },
+      {
+        "word": "un établissement",
+        "zh": "机构、学校、企业单位",
+        "relation": "同根名词",
+        "note": "源自 établir（建立、使站稳），常见 un établissement scolaire（学校机构）。"
+      },
+      {
+        "word": "une statue",
+        "zh": "雕像、塑像",
+        "relation": "同源词",
+        "note": "同样出自拉丁语 stāre（站立），指巍然矗立的雕像。"
+      }
+    ],
+    "derivedCollocations": [
+      {
+        "word": "un état",
+        "pos": "阳性名词",
+        "intro": "大小写分明的日常高频表达：",
+        "items": [
+          {
+            "fr": "en bon / mauvais état",
+            "zh": "状况良好／糟糕（二手交易必用）"
+          },
+          {
+            "fr": "un état d'esprit",
+            "zh": "心态、精神状态"
+          },
+          {
+            "fr": "l'état civil",
+            "zh": "户籍、婚姻状况（填表必见）"
+          },
+          {
+            "fr": "un chef d'État",
+            "zh": "国家元首"
+          }
+        ]
+      }
+    ]
+  }
+}

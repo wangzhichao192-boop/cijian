@@ -1,0 +1,1283 @@
+{
+  "entendre": {
+    "pos": "动词",
+    "connection": "核心画面是「把耳朵与心思伸过去接收声音和意思」：声音自然传进耳朵是「听到」，隔着噪音或距离能接收清楚是「听得见」，进一步从话语里把握弦外之音就是「意指、理解」；两个人彼此都听得进对方的话，反身形式 s’entendre 就顺理成章变成了「相处融洽、达成一致」。",
+    "senses": [
+      {
+        "meaning": "听到、听见（感官被动接收声音）",
+        "pattern": "entendre un bruit / entendre quelqu’un parler",
+        "form": "entends",
+        "fr": "J’entends les oiseaux chanter devant ma fenêtre ce matin.",
+        "zh": "今天早上我听见窗外小鸟在唱歌。"
+      },
+      {
+        "meaning": "听说、听闻（某人或某消息）",
+        "pattern": "entendre parler de + 名词 / entendre dire que",
+        "form": "entendu",
+        "fr": "Tu as entendu parler de la nouvelle exposition au musée ?",
+        "zh": "你听说博物馆的新展览了吗？"
+      },
+      {
+        "meaning": "意指、想要表达；理解（常见 bien entendu 当然）",
+        "pattern": "qu’entendez-vous par… / bien entendu",
+        "form": "entends",
+        "fr": "Qu’est-ce que tu entends exactement par « bientôt » ?",
+        "zh": "你说的「很快」具体是什么意思？"
+      },
+      {
+        "meaning": "相处融洽、合得来；达成一致（反身动词）",
+        "pattern": "s’entendre bien avec quelqu’un / s’entendre sur quelque chose",
+        "form": "entendent",
+        "fr": "Mes deux frères s’entendent très bien malgré leur différence d’âge.",
+        "zh": "虽然年纪相差不少，但我的两个兄弟相处得非常好。"
+      }
+    ]
+  },
+  "entourer": {
+    "pos": "动词",
+    "connection": "所有义项都源于「围绕中心画出一个完整的圆圈」：群山和绿树环抱村庄是空间的围绕，拿笔把正确答案圈起来是纸上的围绕；换成亲友与关爱，就延展成「围绕在身边陪伴、悉心呵护」以及反身用法 s’entourer de（结交、让自己身边聚集某类人或物）。",
+    "senses": [
+      {
+        "meaning": "围绕、环绕、包围（人、景物或建筑）",
+        "pattern": "entourer quelque chose / être entouré de",
+        "form": "entouré",
+        "fr": "Ce petit village est entouré de collines et de forêts.",
+        "zh": "这个小村庄四周被群山和森林环绕。"
+      },
+      {
+        "meaning": "圈出、画圈标出",
+        "pattern": "entourer la bonne réponse / un mot",
+        "form": "entourez",
+        "fr": "Lisez les phrases et entourez les mots que vous ne connaissez pas.",
+        "zh": "请读这些句子，并把不认识的词圈出来。"
+      },
+      {
+        "meaning": "关爱陪伴；反身指身边围绕、结交（某类人）",
+        "pattern": "entourer quelqu’un d’affection / s’entourer de",
+        "form": "entourer",
+        "fr": "Il aime s’entourer d’amis optimistes et curieux.",
+        "zh": "他喜欢和乐观又有好奇心的朋友待在一起。"
+      }
+    ]
+  },
+  "entrer": {
+    "pos": "动词",
+    "connection": "核心画面是「跨过一道界线走入内部」：跨过门框是走进房间，跨进学校或机构是入学、入职，法律跨进实施期是生效；后面直接带密码或数据名词时转为及物用法「输入、录入」，此时复合时态助动词也由 être 切换为 avoir。",
+    "senses": [
+      {
+        "meaning": "进入、走进（空间或场所，复合时态用 être）",
+        "pattern": "entrer dans + 地点",
+        "form": "entrés",
+        "fr": "Nous sommes entrés dans la librairie pour éviter la pluie.",
+        "zh": "我们为了躲雨走进了那家书店。"
+      },
+      {
+        "meaning": "加入（学校、组织、职场）；进入（新阶段、生效）",
+        "pattern": "entrer à l’université / entrer en vigueur",
+        "form": "entre",
+        "fr": "Ma sœur entre à l’université en septembre prochain.",
+        "zh": "我妹妹明年九月就要上大学了。"
+      },
+      {
+        "meaning": "输入、录入（密码、信息，及物，复合时态用 avoir）",
+        "pattern": "entrer un code / un mot de passe",
+        "form": "entré",
+        "fr": "J’ai entré mon mot de passe deux fois, mais la page ne s’ouvre pas.",
+        "zh": "我输入了两次密码，但网页还是打不开。"
+      },
+      {
+        "meaning": "放得进、装得下",
+        "pattern": "entrer dans un sac / une valise",
+        "form": "entre",
+        "fr": "Ce gros dictionnaire n’entre pas dans mon sac à dos.",
+        "zh": "这本厚词典装不进我的双肩包里。"
+      }
+    ]
+  },
+  "envelopper": {
+    "pos": "动词",
+    "connection": "核心动作是「从四周严密地裹进里面」：用纸和布把礼物或食物包好是最具体的画面；换成薄雾、夜色、香气或温暖氛围，就成了文学与日常都爱用的「笼罩、环绕」；换成反身 s’envelopper 则是把自己裹进毯子或大衣里取暖。",
+    "senses": [
+      {
+        "meaning": "包裹、包好（礼物、食物、物品）",
+        "pattern": "envelopper quelque chose dans + 材料",
+        "form": "enveloppé",
+        "fr": "Le vendeur a soigneusement enveloppé le verre dans du papier.",
+        "zh": "店员小心翼翼地用纸把玻璃杯包好了。"
+      },
+      {
+        "meaning": "（雾气、夜色、静谧、香气）笼罩、包裹",
+        "pattern": "envelopper une ville / une pièce",
+        "form": "enveloppe",
+        "fr": "Un épais brouillard enveloppe toute la vallée dès l’aube.",
+        "zh": "天一亮，一层浓雾便笼罩了整个山谷。"
+      },
+      {
+        "meaning": "把自己裹紧、裹在……里面（反身动词）",
+        "pattern": "s’envelopper dans une couverture / un manteau",
+        "form": "enveloppe",
+        "fr": "Le soir, elle s’enveloppe dans une grande couverture pour lire.",
+        "zh": "晚上，她会把自己裹进一条大毯子里看书。"
+      }
+    ]
+  },
+  "envisager": {
+    "pos": "动词",
+    "connection": "由 en- + visage（脸、面前）演变而来，画面是「把一件事端到眼前仔仔细细正视一番」：摆在眼前考量要不要做某事是「考虑、打算」，把未来可能出现的局面先放在脑中推演是「设想、预想」，从某一视角端详问题则是「看待」。",
+    "senses": [
+      {
+        "meaning": "考虑、打算（做某事）",
+        "pattern": "envisager de + 不定式",
+        "form": "envisageons",
+        "fr": "Nous envisageons de déménager dans un quartier plus calme l’an prochain.",
+        "zh": "我们正考虑明年搬到一个更安静的街区。"
+      },
+      {
+        "meaning": "设想、预想、评估（方案或可能性）",
+        "pattern": "envisager une solution / le pire / un projet",
+        "form": "envisager",
+        "fr": "Avant de signer, il faut envisager toutes les solutions possibles.",
+        "zh": "签字之前，必须把所有可行的方案都考虑一遍。"
+      },
+      {
+        "meaning": "以某种态度或角度看待（问题、未来）",
+        "pattern": "envisager l’avenir avec + 名词 / sous un angle",
+        "form": "envisage",
+        "fr": "Depuis son nouveau travail, il envisage l’avenir avec sérénité.",
+        "zh": "换了新工作之后，他平静从容地看待未来。"
+      }
+    ]
+  },
+  "épeler": {
+    "pos": "动词",
+    "connection": "源自古法语逐字念出字母的动作（与英语 spell 同源）：主动报出姓名或难词的每一个字母是及物用法 épeler，而询问一个词该怎么拼写则常用反身结构 s’épeler。",
+    "senses": [
+      {
+        "meaning": "逐个字母拼读、拼出（姓名、单词）",
+        "pattern": "épeler son nom / un mot",
+        "form": "épeler",
+        "fr": "Pouvez-vous épeler votre nom de famille, s’il vous plaît ?",
+        "zh": "请问您能把您的姓氏逐个字母拼一下吗？"
+      },
+      {
+        "meaning": "拼写作……、怎么拼（反身动词）",
+        "pattern": "Comment ça s’épelle ? / s’épeler avec",
+        "form": "épelle",
+        "fr": "Comment s’épelle le nom de ce village ?",
+        "zh": "这个村庄的名字怎么拼？"
+      }
+    ]
+  },
+  "espérer": {
+    "pos": "动词",
+    "connection": "核心在于「不仅心里想要，而且觉得很有机会成真」：期待某件事顺利发生接不定式或直陈式从句（espérer que + 直陈式），盼望拿到具体结果直接接名词，把信心寄托于人或未来则配介词 en。",
+    "senses": [
+      {
+        "meaning": "希望、期待（做某事或某事发生，肯定句从句用直陈式）",
+        "pattern": "espérer + 不定式 / espérer que + 直陈式",
+        "form": "espère",
+        "fr": "J’espère qu’il fera beau dimanche pour notre promenade.",
+        "zh": "我希望周日天气晴好，方便我们去散步。"
+      },
+      {
+        "meaning": "盼望、期待得到（具体回应或结果）",
+        "pattern": "espérer une réponse / une amélioration",
+        "form": "espérons",
+        "fr": "Nous espérons une réponse rapide de l’université.",
+        "zh": "我们盼望着大学能尽快给出答复。"
+      },
+      {
+        "meaning": "信赖、对……抱有信心（较书面）",
+        "pattern": "espérer en quelqu’un / en l’avenir",
+        "form": "espérer",
+        "fr": "Malgré les difficultés, elle continue d’espérer en l’avenir.",
+        "zh": "尽管困难重重，她依然对未来满怀信心。"
+      }
+    ]
+  },
+  "essayer": {
+    "pos": "动词",
+    "connection": "词源是「放上天平称一称、检验一下」，核心始终是「先动手试一试看行不行」：后面接动作（加 de）是「尝试、努力去做」，后面直接接衣物或方案是「试穿、试用」，反身 s’essayer à 则是「初次涉足某领域试身手」。",
+    "senses": [
+      {
+        "meaning": "尝试、努力（做某事）",
+        "pattern": "essayer de + 不定式",
+        "form": "essaie",
+        "fr": "J’essaie de lire au moins dix pages en français chaque soir.",
+        "zh": "我尽量每天晚上读至少十页法语。"
+      },
+      {
+        "meaning": "试穿（衣服、鞋）；试用、尝鲜（方法、菜谱、车辆）",
+        "pattern": "essayer un vêtement / une recette / une voiture",
+        "form": "essayer",
+        "fr": "Je peux essayer ce manteau en taille moyenne ?",
+        "zh": "我可以试穿一下这件中号大衣吗？"
+      },
+      {
+        "meaning": "初次尝试、一试身手（反身动词）",
+        "pattern": "s’essayer à + 名词 / 不定式",
+        "form": "essayé",
+        "fr": "Pendant les vacances, il s’est essayé à la peinture à l’huile.",
+        "zh": "假期里，他试着画了画油画。"
+      }
+    ]
+  },
+  "éteindre": {
+    "pos": "动词",
+    "connection": "从拉丁语「扑灭火光」延伸到现代一切发光发热或通电运转的设备：手按开关让灯或电脑停下来是「关掉」，用水灭火是「扑灭」；反身 s’éteindre 描写火焰、灯光或声音自行暗下去，也常用来温柔委婉地指生命平静落幕。",
+    "senses": [
+      {
+        "meaning": "关掉（电灯、电脑、手机、电视、引擎等设备）",
+        "pattern": "éteindre la lumière / son téléphone / la télé",
+        "form": "éteindre",
+        "fr": "N’oublie pas d’éteindre la lumière avant de quitter la pièce.",
+        "zh": "离开房间前别忘了关灯。"
+      },
+      {
+        "meaning": "扑灭、吹灭（火焰、蜡烛、香烟）",
+        "pattern": "éteindre un feu / une bougie",
+        "form": "éteint",
+        "fr": "Les pompiers ont rapidement éteint le feu dans le garage.",
+        "zh": "消防员很快扑灭了车库里的火。"
+      },
+      {
+        "meaning": "（灯、火）熄灭；（声音）渐弱；委婉指平静离世（反身）",
+        "pattern": "s’éteindre doucement / tout seul",
+        "form": "éteint",
+        "fr": "Mon ordinateur s’est éteint tout seul parce que la batterie était vide.",
+        "zh": "我的电脑因为没电自己关机了。"
+      }
+    ]
+  },
+  "être": {
+    "pos": "动词",
+    "connection": "法语最重要的基石动词，融合了「存在（是）」与「站立停留（在某处）」两套拉丁词根：作系动词连起身份、性质与情绪，作位置动词表示身在何处，作语法引擎撑起被动语态和大量复合时态；名词化 un être 则指「生命、存在之人」。",
+    "senses": [
+      {
+        "pos": "动词",
+        "meaning": "是（表示身份、职业、国籍或性质）",
+        "pattern": "être + 名词（无冠词表职业）/ 形容词",
+        "form": "est",
+        "fr": "Ma voisine est architecte et elle est très sympathique.",
+        "zh": "我的邻居是建筑师，人非常友善。"
+      },
+      {
+        "pos": "动词",
+        "meaning": "在、处于（某个地点、状态或立场）",
+        "pattern": "être à / dans / chez + 地点；être en retard / pour / contre",
+        "form": "sommes",
+        "fr": "Nous sommes déjà à la gare, mais le train est en retard.",
+        "zh": "我们已经在火车站了，不过火车晚点了。"
+      },
+      {
+        "pos": "动词",
+        "meaning": "属于某人；表示时间、日期或引出强调句（c’est）",
+        "pattern": "être à quelqu’un / il est + 钟点 / c’est...",
+        "form": "est",
+        "fr": "Il est huit heures et ce parapluie est à moi.",
+        "zh": "现在八点了，这把雨伞是我的。"
+      },
+      {
+        "pos": "动词",
+        "meaning": "作助动词构成复合时态（位移/状态变化及反身动词）与被动语态",
+        "pattern": "être + 过去分词",
+        "form": "est",
+        "fr": "Elle est partie tôt ce matin et la porte est déjà fermée.",
+        "zh": "她今天一大早就出发了，门也已经关好了。"
+      },
+      {
+        "pos": "名词·阳性",
+        "meaning": "生物、生命、人（名词用法 un être）",
+        "pattern": "un être humain / un être vivant / un être cher",
+        "form": "être",
+        "fr": "Chaque être humain a besoin d’écoute et de respect.",
+        "zh": "每个人都需要倾听与尊重。"
+      }
+    ]
+  },
+  "étudier": {
+    "pos": "动词",
+    "connection": "词源拉丁语 studium 指「倾注热忱地钻研」，因此它比泛泛的「学习」更有深度与系统性：在学校和大学系统攻读一门学科是 étudier，职场或科研中把一份方案、病例、历史现象仔细分析考察同样用 étudier。",
+    "senses": [
+      {
+        "meaning": "攻读、学习（某门学科、专业或上大学）",
+        "pattern": "étudier le droit / la médecine / à l’université",
+        "form": "étudie",
+        "fr": "Il étudie l’histoire et la géographie à l’université de Bordeaux.",
+        "zh": "他在波尔多大学攻读历史和地理。"
+      },
+      {
+        "meaning": "仔细研究、考察、审核（方案、问题、文件）",
+        "pattern": "étudier une proposition / un dossier / un problème",
+        "form": "étudie",
+        "fr": "L’équipe étudie attentivement toutes les propositions avant de décider.",
+        "zh": "团队在做决定前正仔细研究所有方案。"
+      }
+    ]
+  },
+  "évoluer": {
+    "pos": "动词",
+    "connection": "底图是「把一卷卷轴慢慢展开」，强调随时间推移而产生的渐进变化：社会风气、技术和病情随时间发展变化是 évoluer，个人在职业上成长进步是 évoluer，人在某个圈子或空间里自如穿行活动也用它。",
+    "senses": [
+      {
+        "meaning": "演变、逐步变化、发展（局势、技术、观念、病情）",
+        "pattern": "évoluer rapidement / vers + 名词",
+        "form": "évoluent",
+        "fr": "Les habitudes de travail évoluent très vite depuis quelques années.",
+        "zh": "这几年来，工作习惯变化得非常快。"
+      },
+      {
+        "meaning": "成长、进步、晋升；（生物）进化",
+        "pattern": "évoluer dans son métier / dans le bon sens",
+        "form": "évoluer",
+        "fr": "Elle souhaite évoluer vers un poste avec plus de responsabilités.",
+        "zh": "她希望向承担更多职责的岗位发展。"
+      },
+      {
+        "meaning": "在某个环境或领域中活动、游刃有余地处事",
+        "pattern": "évoluer dans un milieu / un environnement",
+        "form": "évolue",
+        "fr": "Il évolue depuis dix ans dans le milieu du cinéma.",
+        "zh": "他在电影圈已经活跃了十年。"
+      }
+    ]
+  },
+  "examiner": {
+    "pos": "动词",
+    "connection": "源自「用天平精准称量」，所有义项都紧扣「专业、仔细地逐项审看」：医生给病人听诊查体是 examiner，委员会逐页审阅材料是 examiner，学者或法官仔细分析问题细节同样是 examiner。",
+    "senses": [
+      {
+        "meaning": "仔细检查、审查、审视（文件、申请、问题、物品）",
+        "pattern": "examiner un dossier / une demande / en détail",
+        "form": "examiner",
+        "fr": "La banque va examiner notre dossier cette semaine.",
+        "zh": "银行这周将审核我们的申请材料。"
+      },
+      {
+        "meaning": "（医生）给病人诊察、检查身体",
+        "pattern": "examiner un patient / la gorge",
+        "form": "examine",
+        "fr": "Le médecin examine le patient avant de rédiger l’ordonnance.",
+        "zh": "医生在开处方前先给病人做了检查。"
+      },
+      {
+        "meaning": "考查、面试（考生或候选人）",
+        "pattern": "examiner un candidat",
+        "form": "examiné",
+        "fr": "Le jury a examiné plus de vingt candidats pendant la journée.",
+        "zh": "评审团一整天面试考查了二十多位候选人。"
+      }
+    ]
+  },
+  "excuser": {
+    "pos": "动词",
+    "connection": "字面是「帮人从指控和责备中解脱出来」：主动宽容他人的过失或客气请人别介意是及物动词 excuser，理由让错误显得情有可原也用它；把动作转回自己（s’excuser）则是「主动致歉、赔不是」。",
+    "senses": [
+      {
+        "meaning": "原谅、宽容、包涵（多用于礼貌请求 Excusez-moi）",
+        "pattern": "excuser quelqu’un / excuser une erreur / Excusez-moi",
+        "form": "Excusez-moi",
+        "fr": "Excusez-moi, pourriez-vous m’indiquer le chemin de la poste ?",
+        "zh": "打扰一下，您能给我指一下去邮局的路吗？"
+      },
+      {
+        "meaning": "道歉、致歉、请假（反身动词）",
+        "pattern": "s’excuser de + 名词 / 不定式 / auprès de quelqu’un",
+        "form": "excuse",
+        "fr": "Je m’excuse pour ce retard, mon bus a été bloqué dans le trafic.",
+        "zh": "很抱歉迟到了，我的公交车堵在路上了。"
+      },
+      {
+        "meaning": "为……开脱、使……情有可原",
+        "pattern": "excuser un comportement / une faute",
+        "form": "excuse",
+        "fr": "La fatigue explique son erreur, mais elle n’excuse pas son ton.",
+        "zh": "劳累能解释他的失误，但不能成为他那种语气的借口。"
+      }
+    ]
+  },
+  "expliquer": {
+    "pos": "动词",
+    "connection": "源自拉丁语「把折叠的东西摊开铺平」：把晦涩的规则或步骤讲给别人听懂是「解释、讲解」，一件事本身就能道出某种现象的缘由是「说明……的原因」；反身 s’expliquer 既指人把自己的想法摊开说清，也指一件事「解释得通、难怪如此」。",
+    "senses": [
+      {
+        "meaning": "解释、讲解、说明（把道理或做法讲清楚）",
+        "pattern": "expliquer quelque chose à quelqu’un",
+        "form": "explique",
+        "fr": "Le professeur explique la règle avec des exemples très simples.",
+        "zh": "老师用很简单的例子讲解了这条规则。"
+      },
+      {
+        "meaning": "说明……的原因、解释得通",
+        "pattern": "expliquer pourquoi / expliquer un retard",
+        "form": "explique",
+        "fr": "Cette panne de courant explique pourquoi le métro est arrêté.",
+        "zh": "这次停电正好说明了地铁为什么停运。"
+      },
+      {
+        "meaning": "阐明自己的看法、把话说开；得到解释（反身动词）",
+        "pattern": "s’expliquer avec quelqu’un / ça s’explique",
+        "form": "expliquer",
+        "fr": "Après ce malentendu, ils ont pris un café pour s’expliquer calmement.",
+        "zh": "那场误会之后，他们喝了杯咖啡心平气和地把话说开了。"
+      }
+    ]
+  },
+  "faire": {
+    "pos": "动词",
+    "connection": "法语最万能的动作发动机，核心意象是「促成某件事、某种产物或某种状态出现」：亲手做事与制作是本义，配体育/乐器/家务名词表从事活动，非人称 il fait 描绘大自然营造出的天气，后接不定式变成「让/请别人做」，计价和算术则表「总共等于」。",
+    "senses": [
+      {
+        "meaning": "做、从事（学习、运动、家务、职业活动）",
+        "pattern": "faire du sport / les courses / ses devoirs / la cuisine",
+        "form": "fais",
+        "fr": "Je fais du vélo tous les dimanches matin avec des amis.",
+        "zh": "我每周日早上都和朋友们一起骑自行车。"
+      },
+      {
+        "meaning": "制作、做饭、制造（发出声音、营造气氛）",
+        "pattern": "faire un gâteau / du café / du bruit",
+        "form": "fait",
+        "fr": "Elle a fait une tarte aux pommes pour le dîner de ce soir.",
+        "zh": "她为今晚的晚餐做了一个苹果派。"
+      },
+      {
+        "meaning": "（非人称 il fait）表示天气、气温、明暗",
+        "pattern": "il fait beau / chaud / froid / nuit / vingt degrés",
+        "form": "fait",
+        "fr": "Il fait frais ce matin, prends une petite veste.",
+        "zh": "今天早上有点凉，带件薄外套吧。"
+      },
+      {
+        "meaning": "让、使某人做某事；请人代劳（使役结构）",
+        "pattern": "faire + 不定式（如 faire réparer / faire rire）",
+        "form": "fais",
+        "fr": "Je fais réparer mon vélo chez le mécanicien du quartier.",
+        "zh": "我把自行车送到街区修车师傅那儿去修了。"
+      },
+      {
+        "meaning": "总计、卖多少钱、尺寸为、等于",
+        "pattern": "ça fait + 金额 / mesurer…",
+        "form": "fait",
+        "fr": "Avec le pain et les croissants, ça fait six euros cinquante.",
+        "zh": "加上面包和可颂，一共六欧元五十欧分。"
+      },
+      {
+        "meaning": "形成、习惯、交友、弄伤自己（反身动词）",
+        "pattern": "se faire des amis / se faire mal / se faire à",
+        "form": "fait",
+        "fr": "Dans sa nouvelle école, il s’est vite fait de bons amis.",
+        "zh": "在新学校里，他很快交到了好朋友。"
+      }
+    ]
+  },
+  "falloir": {
+    "pos": "动词",
+    "connection": "源自古法语「缺少、欠缺」，一条「少了它就成不了事」的逻辑串起全部用法：缺了这个动作不行就是「必须做」（il faut + 不定式 / que + 虚拟式），缺了这个物件或这段时长不行就是「需要（某物/多少时间）」。永远只用非人称主语 il。",
+    "senses": [
+      {
+        "meaning": "必须、应该（泛指配不定式；指明某人配 que + 虚拟式）",
+        "pattern": "il faut + 不定式 / il faut que + 虚拟式",
+        "form": "faut",
+        "fr": "Il faut réserver les billets à l’avance pour le week-end.",
+        "zh": "周末出行必须提前订票。"
+      },
+      {
+        "meaning": "需要（某样物品或条件）",
+        "pattern": "il (me/te/lui...) faut + 名词",
+        "form": "faut",
+        "fr": "Pour cette recette, il nous faut trois œufs et un peu de beurre.",
+        "zh": "做这道菜，我们需要三个鸡蛋和一点黄油。"
+      },
+      {
+        "meaning": "需要花费（多少时间）",
+        "pattern": "il faut + 时长 + pour + 不定式",
+        "form": "faut",
+        "fr": "Il faut vingt minutes à pied pour aller jusqu’au centre-ville.",
+        "zh": "步行去市中心需要二十分钟。"
+      },
+      {
+        "meaning": "禁止、绝对不可以（否定式 il ne faut pas，非「不必」）",
+        "pattern": "il ne faut pas + 不定式",
+        "form": "faut",
+        "fr": "Il ne faut pas traverser la rue quand le feu est rouge.",
+        "zh": "红灯的时候千万不能过马路。"
+      }
+    ]
+  },
+  "fermer": {
+    "pos": "动词",
+    "connection": "词源是「把门闩固定牢」，核心画面是「把原本敞开的通道或开口合拢封紧」：物理上合上门窗、书本、眼睛、拉链和水龙头是及物用法；商店、博物馆到了时间停止对外开放是不及物用法；反身 se fermer 既指门自动合上，也比喻内心封闭。",
+    "senses": [
+      {
+        "meaning": "关上、合上（门窗、书、眼睛、包、拉链）",
+        "pattern": "fermer la porte / les yeux / son livre",
+        "form": "Ferme",
+        "fr": "Ferme la fenêtre, s’il te plaît, le vent souffle très fort.",
+        "zh": "请把窗户关上，风刮得很大。"
+      },
+      {
+        "meaning": "（商店、机构）关门、打烊、停业（常用不及物）",
+        "pattern": "fermer à + 钟点 / fermer pour travaux",
+        "form": "ferme",
+        "fr": "La boulangerie du coin ferme à vingt heures tous les soirs.",
+        "zh": "街角的面包店每天晚上八点打烊。"
+      },
+      {
+        "meaning": "拧紧、关掉（水龙头、燃气阀门）",
+        "pattern": "fermer le robinet / le gaz",
+        "form": "fermer",
+        "fr": "Pense à bien fermer le robinet après t’être lavé les mains.",
+        "zh": "洗完手记得把水龙头拧紧。"
+      },
+      {
+        "meaning": "自动关上；变得封闭、不再敞开心扉（反身动词）",
+        "pattern": "se fermer tout seul / se fermer aux autres",
+        "form": "ferment",
+        "fr": "Attention, les portes du métro se ferment automatiquement.",
+        "zh": "注意，地铁车门会自动关闭。"
+      }
+    ]
+  },
+  "filmer": {
+    "pos": "动词",
+    "connection": "由英语借词 film（胶片、影片）派生，核心是「用镜头把流动的画面录下来」：日常拿手机拍短视频是它，专业摄像机把人物或场景拍进电影、纪录片同样用它。",
+    "senses": [
+      {
+        "meaning": "录像、用手机或摄像机拍摄视频",
+        "pattern": "filmer avec son téléphone / filmer une scène",
+        "form": "filme",
+        "fr": "Il filme le spectacle de rue avec son téléphone pour le montrer à sa famille.",
+        "zh": "他用手机把街头表演录下来，好拿给家人看。"
+      },
+      {
+        "meaning": "（导演、摄影师）把某人或某场景拍进影片",
+        "pattern": "filmer un acteur / un documentaire",
+        "form": "filmé",
+        "fr": "Ce réalisateur a filmé la vie quotidienne des pêcheurs bretons.",
+        "zh": "这位导演用镜头记录了布列塔尼渔民的日常生活。"
+      }
+    ]
+  },
+  "finir": {
+    "pos": "动词",
+    "connection": "词源拉丁语 fīnis 指「尽头、界碑」：人把事情做到终点是「完成、做完」（finir de），事情自己走到终点是「结束」（不及物）；经历一番曲折后终于抵达某个结果则是超高频的「最终还是……」（finir par + 不定式）。",
+    "senses": [
+      {
+        "meaning": "做完、完成、吃完（及物或配 de + 不定式）",
+        "pattern": "finir quelque chose / finir de + 不定式",
+        "form": "fini",
+        "fr": "J’ai presque fini de préparer ma présentation pour demain.",
+        "zh": "我明天要做的展示报告差不多准备完了。"
+      },
+      {
+        "meaning": "结束、终止、散场（不及物）",
+        "pattern": "finir à + 钟点 / finir bien ou mal",
+        "form": "finit",
+        "fr": "Le concert finit vers vingt-deux heures trente.",
+        "zh": "音乐会大约在晚上十点半结束。"
+      },
+      {
+        "meaning": "最终还是……、到头来终于……（必考搭配）",
+        "pattern": "finir par + 不定式",
+        "form": "fini",
+        "fr": "Après une longue hésitation, il a fini par accepter notre invitation.",
+        "zh": "犹豫了很久之后，他最终还是接受了我们的邀请。"
+      },
+      {
+        "meaning": "以……收场、落得……结局",
+        "pattern": "finir en + 名词 / finir par devenir",
+        "form": "finit",
+        "fr": "Le film finit sur une note joyeuse qui fait sourire toute la salle.",
+        "zh": "电影以欢快的基调收尾，让全场观众都会心一笑。"
+      }
+    ]
+  },
+  "fondre": {
+    "pos": "动词",
+    "connection": "核心画面是「原本固态有形的东西受热化开、变得流动或消散」：冰雪、黄油和巧克力化开是本义，积蓄与体重像积雪一样迅速缩水是数量引申，情绪防线崩塌化作泪水是 fondre en larmes，而悄悄融入人群不再突出则是 se fondre dans。",
+    "senses": [
+      {
+        "meaning": "（冰雪、黄油、巧克力、金属）融化、熔化",
+        "pattern": "fondre au soleil / faire fondre du beurre",
+        "form": "fond",
+        "fr": "Avec ce soleil de printemps, la neige fond très vite.",
+        "zh": "在这样的春日暖阳下，雪融化得非常快。"
+      },
+      {
+        "meaning": "（存款、体重、库存）迅速减少、缩水",
+        "pattern": "fondre comme neige au soleil",
+        "form": "fondu",
+        "fr": "Avec les travaux de la maison, nos économies ont fondu en deux mois.",
+        "zh": "家里一装修，我们的积蓄两个月就见底了。"
+      },
+      {
+        "meaning": "突然大哭；被感动或萌得心都要化了",
+        "pattern": "fondre en larmes / fondre devant quelque chose",
+        "form": "fondu",
+        "fr": "En revoyant sa meilleure amie à l’aéroport, elle a fondu en larmes.",
+        "zh": "在机场再次见到最好的朋友时，她一下子哭了出来。"
+      },
+      {
+        "meaning": "融入、混入背景或人群中（反身动词）",
+        "pattern": "se fondre dans la foule / dans le décor",
+        "form": "fondre",
+        "fr": "Avec son manteau gris, il arrive à se fondre facilement dans la foule.",
+        "zh": "穿着灰色大衣，他很容易就能融入人群中。"
+      }
+    ]
+  },
+  "frire": {
+    "pos": "动词",
+    "connection": "源自拉丁语「油炸」，因自身属于残缺动词（缺复数现在时等形式），现代法语表达人去炸食材时几乎一律用使役结构 faire frire，而直接用 frire 不及物时多描写食物自己在油锅里滋滋作响。",
+    "senses": [
+      {
+        "meaning": "油炸、把……放热油里炸酥（日常多用 faire frire）",
+        "pattern": "faire frire des pommes de terre / du poisson",
+        "form": "frire",
+        "fr": "Il fait frire des tranches de pommes de terre dans une grande poêle.",
+        "zh": "他在一只大平底锅里炸土豆片。"
+      },
+      {
+        "meaning": "（食材在油锅里）煎炸、滋滋作响（不及物）",
+        "pattern": "frire dans l’huile chaude",
+        "form": "frit",
+        "fr": "Le poisson frit doucement dans l’huile bien chaude.",
+        "zh": "鱼在滚热的油里滋滋地炸着。"
+      }
+    ]
+  },
+  "fuir": {
+    "pos": "动词",
+    "connection": "所有义项共享同一个动态画面「从原本待的地方拼命往外溜走」：人逃离战火或拥挤的人群是「逃离」，心理上躲开麻烦与责任是「回避」，而水管或屋顶兜不住水让水往外渗则是日常极高频的「漏水、漏气」。",
+    "senses": [
+      {
+        "meaning": "逃离、逃跑（离开危险、地方或人群）",
+        "pattern": "fuir un danger / une ville / la foule",
+        "form": "fuir",
+        "fr": "En été, beaucoup de citadins aiment fuir la chaleur et le bruit de la ville.",
+        "zh": "夏天，许多城里人喜欢逃离城市的酷暑与喧嚣。"
+      },
+      {
+        "meaning": "逃避、回避（责任、问题、某人的目光）",
+        "pattern": "fuir ses responsabilités / le regard de quelqu’un",
+        "form": "fuit",
+        "fr": "Il fuit toujours les discussions difficiles au lieu de chercher une solution.",
+        "zh": "他总是逃避棘手的讨论，而不是想办法解决。"
+      },
+      {
+        "meaning": "（水龙头、管道、屋顶、容器）漏水、漏气、渗漏",
+        "pattern": "le robinet / le toit / un tuyau fuit",
+        "form": "fuit",
+        "fr": "Le robinet de la cuisine fuit depuis hier, il faut appeler un plombier.",
+        "zh": "厨房的水龙头从昨天起就漏水了，得叫个水管工来。"
+      },
+      {
+        "meaning": "（时间、青春）飞逝、匆匆流逝",
+        "pattern": "le temps fuit",
+        "form": "fuit",
+        "fr": "En vacances, le temps fuit toujours beaucoup trop vite.",
+        "zh": "放假的时候，时间总是过得太快。"
+      }
+    ]
+  },
+  "fumer": {
+    "pos": "动词",
+    "connection": "全部义项都围绕词根「烟（fūmus）」展开：最常见是点燃烟草吞云吐雾「吸烟」；引申到物理现象，任何烟囱、热汤、湿衣服往外散出烟气或白汽都叫 fumer；烹饪里用木烟给鱼肉增香则是「烟熏」。",
+    "senses": [
+      {
+        "meaning": "吸烟、抽烟",
+        "pattern": "fumer une cigarette / arrêter de fumer",
+        "form": "fumer",
+        "fr": "Mon oncle a décidé d’arrêter de fumer pour protéger sa santé.",
+        "zh": "我叔叔为了健康决定戒烟了。"
+      },
+      {
+        "meaning": "冒烟、冒热气（烟囱、火堆、滚烫的饮品或菜肴）",
+        "pattern": "la cheminée / le café / la soupe fume",
+        "form": "fume",
+        "fr": "Sa tasse de thé fume encore sur la table du balcon.",
+        "zh": "阳台桌子上他那杯茶还冒着热气。"
+      },
+      {
+        "meaning": "烟熏（加工鱼、肉、奶酪等食材）",
+        "pattern": "fumer du saumon / de la viande",
+        "form": "fume",
+        "fr": "Dans cette région, on fume traditionnellement le poisson au bois de chêne.",
+        "zh": "在这个地区，人们传统上用橡木来熏鱼。"
+      }
+    ]
+  },
+  "garder": {
+    "pos": "动词",
+    "connection": "源自日耳曼语「睁大眼睛看住、守好」，顺出三条核心支线：① 守住物品不扔不给别人 →「保留、留着」；② 守住人或动物确保安全 →「照看、看守」；③ 守住当前的状态或秘密不打破 →「保持、保守」。",
+    "senses": [
+      {
+        "meaning": "保留、留着（不扔掉、不归还或继续穿着）",
+        "pattern": "garder un souvenir / son manteau / la monnaie",
+        "form": "garde",
+        "fr": "Je garde toujours les cartes postales que mes amis m’envoient.",
+        "zh": "我总是把朋友们寄给我的明信片留着。"
+      },
+      {
+        "meaning": "照看、看管、托带（孩子、宠物、行李）",
+        "pattern": "garder les enfants / un chien / un sac",
+        "form": "garde",
+        "fr": "Ce soir, ma grand-mère garde les enfants pendant que nous sortons.",
+        "zh": "今晚我们出门，奶奶帮着照看孩子们。"
+      },
+      {
+        "meaning": "保持（某种状态、冷静、沉默）；卧床休养",
+        "pattern": "garder son calme / le silence / le lit",
+        "form": "garder",
+        "fr": "Le médecin lui a conseillé de garder le lit pendant deux jours.",
+        "zh": "医生建议他卧床休息两天。"
+      },
+      {
+        "meaning": "保守（秘密）；反身指（食物）保存耐放或克制不做",
+        "pattern": "garder un secret / se garder au frais / se garder de",
+        "form": "garde",
+        "fr": "Ne t’inquiète pas, cette confiture se garde plusieurs mois au frais.",
+        "zh": "别担心，这罐果酱放阴凉处能保存好几个月。"
+      }
+    ]
+  },
+  "gérer": {
+    "pos": "动词",
+    "connection": "核心画面是「把一摊事务扛在肩上、统筹打理到位」：职场里打理企业、团队与预算是「管理经营」，面对突如其来的危机、时间压力和情绪波动也能游刃有余地化解是「应对处理」，口语中更演化成夸人超强的一句「搞得定、罩得住」。",
+    "senses": [
+      {
+        "meaning": "管理、经营（企业、项目、预算、团队）",
+        "pattern": "gérer une entreprise / un budget / une équipe",
+        "form": "gère",
+        "fr": "Elle gère une petite librairie indépendante depuis cinq ans.",
+        "zh": "她经营一家小型独立书店已经五年了。"
+      },
+      {
+        "meaning": "妥善处理、应对、掌控（压力、情绪、危机、时间）",
+        "pattern": "gérer son stress / son temps / une situation difficile",
+        "form": "gérer",
+        "fr": "Avec un peu d’organisation, on apprend à mieux gérer son temps.",
+        "zh": "稍微做好规划，就能学会更好地管理时间。"
+      },
+      {
+        "meaning": "（口语）搞得定、稳得很、非常厉害",
+        "pattern": "je gère / tu gères !",
+        "form": "gères",
+        "fr": "Merci d’avoir tout préparé si vite, vraiment tu gères !",
+        "zh": "谢谢你这么快把一切都准备妥当，你真是太给力了！"
+      }
+    ]
+  },
+  "gonfler": {
+    "pos": "动词",
+    "connection": "核心动作是「往里吹气使体积鼓大」：给轮胎、气球打气是最直接的及物用法，面团发酵、脚踝发肿则是自然膨胀的不及物用法；把数字或价格吹大就成了「夸大、虚抬」，而把一个人的耐心吹得快爆炸则是口语高频的「把人惹烦」。",
+    "senses": [
+      {
+        "meaning": "给……充气、打气（轮胎、气球、皮球）",
+        "pattern": "gonfler un pneu / un ballon",
+        "form": "gonfler",
+        "fr": "Je dois gonfler les pneus de mon vélo avant de partir.",
+        "zh": "出发前我得给自行车轮胎打打气。"
+      },
+      {
+        "meaning": "膨胀、鼓起、发酵、肿胀（不及物）",
+        "pattern": "la pâte / une cheville / une rivière gonfle",
+        "form": "gonfle",
+        "fr": "Laisse reposer la pâte une heure jusqu’à ce qu’elle gonfle bien.",
+        "zh": "让面团静置一小时，直到它充分发起来。"
+      },
+      {
+        "meaning": "虚抬、夸大（价格、账单、数字）",
+        "pattern": "gonfler les prix / les chiffres",
+        "form": "gonflent",
+        "fr": "Pendant la haute saison, certains hôtels gonflent leurs prix.",
+        "zh": "旅游旺季时，有些酒店会故意抬高房价。"
+      },
+      {
+        "meaning": "（口语）使厌烦、惹得受够了",
+        "pattern": "ça me gonfle ! / gonfler quelqu’un",
+        "form": "gonfle",
+        "fr": "Attendre le bus sous la pluie tous les matins, ça me gonfle vraiment !",
+        "zh": "每天早上淋着雨等公交车，真让我烦透了！"
+      }
+    ]
+  },
+  "goûter": {
+    "pos": "动词",
+    "connection": "从舌尖辨尝食物的滋味出发：具体吃一小口试味道是「品尝」，把感官扩大到心情则是「享受、体味宁静与幸福」；在法国日常文化里，孩子们下午四点吃甜点加餐的动作也叫 goûter，并由此固化出了阳性名词 un goûter（下午点心）。",
+    "senses": [
+      {
+        "pos": "动词",
+        "meaning": "品尝、尝味道（加 à 常强调浅尝一口）",
+        "pattern": "goûter un plat / goûter à un fromage",
+        "form": "goûter",
+        "fr": "Tu veux goûter ma soupe pour me dire s’il manque du sel ?",
+        "zh": "你想尝尝我的汤，告诉我是不是淡了吗？"
+      },
+      {
+        "pos": "动词",
+        "meaning": "体会、享受（宁静、自由、休息等美好感受）",
+        "pattern": "goûter le calme / la paix / un moment",
+        "form": "goûte",
+        "fr": "Après cette semaine chargée, je goûte enfin le calme du dimanche.",
+        "zh": "忙完这一周，我终于享受到周日的宁静了。"
+      },
+      {
+        "pos": "动词",
+        "meaning": "吃下午茶点（法国下午四点左右的零食加餐）",
+        "pattern": "goûter à quatre heures",
+        "form": "goûtent",
+        "fr": "En rentrant de l’école, les enfants goûtent toujours dans la cuisine.",
+        "zh": "放学回家后，孩子们总会在厨房吃下午点心。"
+      },
+      {
+        "pos": "名词·阳性",
+        "meaning": "下午点心、下午茶加餐（名词用法 un goûter）",
+        "pattern": "prendre son goûter / l’heure du goûter",
+        "form": "goûter",
+        "fr": "Elle a préparé du pain avec du chocolat pour le goûter.",
+        "zh": "她准备了面包配巧克力当下午点心。"
+      }
+    ]
+  },
+  "gratiner": {
+    "pos": "动词",
+    "connection": "由名词 gratin（焗烤脆皮）派生，特指法餐中给菜肴表面撒上芝士或面包屑后高温烤至金黄酥香的工序：厨房里最常搭配 faire gratiner 表示人去焗烤，也可不及物描写菜肴正在烤箱里上色结皮。",
+    "senses": [
+      {
+        "meaning": "焗烤至表面金黄酥脆（常作 faire gratiner）",
+        "pattern": "faire gratiner un plat au four",
+        "form": "gratiner",
+        "fr": "Ajoutez du fromage râpé et faites gratiner le plat dix minutes au four.",
+        "zh": "撒上奶酪碎，把这道菜放进烤箱焗烤十分钟。"
+      },
+      {
+        "meaning": "（菜肴在烤箱里）烤出焦黄表皮（不及物）",
+        "pattern": "gratiner doucement sous le gril",
+        "form": "gratine",
+        "fr": "La soupe à l’oignon gratine lentement dans le four bien chaud.",
+        "zh": "洋葱汤在滚烫的烤箱里慢慢烤出一层金黄焦皮。"
+      }
+    ]
+  },
+  "griller": {
+    "pos": "动词",
+    "connection": "核心画面是「在高温下直接烤焦、烤穿」：肉排在烤架上滋滋作响、面包在吐司机里变脆是厨房本义；把「过热烧焦」移到电器上就成了「灯泡/电路烧毁」，移到马路上无视红灯一冲而过则是生活超高频的「闯红灯」，口语里被当场抓包也叫 se faire griller。",
+    "senses": [
+      {
+        "meaning": "烧烤、烤面包（在烤架、烤盘或吐司机上干烤）",
+        "pattern": "griller de la viande / du pain / des légumes",
+        "form": "griller",
+        "fr": "Le matin, j’aime faire griller deux tranches de pain avec du beurre.",
+        "zh": "早上我喜欢烤两片面包抹黄油吃。"
+      },
+      {
+        "meaning": "（灯泡、电路、设备）烧坏、烧毁",
+        "pattern": "une ampoule / un moteur grille",
+        "form": "grillé",
+        "fr": "L’ampoule du couloir a grillé hier soir, il faut la remplacer.",
+        "zh": "走廊的灯泡昨晚烧坏了，得换一个。"
+      },
+      {
+        "meaning": "闯（红灯）、无视停车标志强行通过",
+        "pattern": "griller un feu rouge / un stop",
+        "form": "grillé",
+        "fr": "Ce conducteur a grillé un feu rouge et a failli causer un accident.",
+        "zh": "那名司机闯了红灯，差点酿成事故。"
+      },
+      {
+        "meaning": "（口语）被当场拆穿、抓包；抢先插队超过某人",
+        "pattern": "se faire griller / griller la priorité",
+        "form": "griller",
+        "fr": "Il a voulu rentrer sans bruit, mais il s’est fait griller par sa mère.",
+        "zh": "他想悄悄溜回家，结果被妈妈逮了个正着。"
+      }
+    ]
+  },
+  "guérir": {
+    "pos": "动词",
+    "connection": "强调最终「把病魔赶走、彻底康复」的结果：既可作及物动词表示医生或药物治好病人与病症，也可作不及物动词表示人自己痊愈，还可以温柔地引申到走出悲伤、抚平心伤或戒除坏习惯。",
+    "senses": [
+      {
+        "meaning": "治愈、治好（病人或疾病，及物）",
+        "pattern": "guérir un malade / une maladie / une blessure",
+        "form": "guérit",
+        "fr": "Ce traitement simple guérit rapidement cette infection.",
+        "zh": "这种简单的疗法能很快治好这种感染。"
+      },
+      {
+        "meaning": "痊愈、病好、康复（不及物，常配 de + 病名）",
+        "pattern": "guérir vite / guérir d’un rhume",
+        "form": "guéri",
+        "fr": "Avec du repos, il a guéri de sa grippe en moins d’une semaine.",
+        "zh": "好好休息之后，他的流感不到一周就痊愈了。"
+      },
+      {
+        "meaning": "（从伤痛、失恋或不良习惯中）走出来、平复",
+        "pattern": "guérir d’un chagrin / d’une mauvaise habitude",
+        "form": "guérir",
+        "fr": "Le temps et les voyages l’ont aidée à guérir de sa déception.",
+        "zh": "时间和旅行帮助她走出了失落。"
+      }
+    ]
+  },
+  "habiller": {
+    "pos": "动词",
+    "connection": "核心画面是「把整个人或空间装扮妥帖」：帮孩子或老人穿好全套衣服是及物 habiller，自己穿衣打扮是极高频的反身 s’habiller；把衣服反过来当主语就是「某件衣服穿起来显得得体好看」，用在家居布置上则指窗帘、地毯让空荡荡的房间显得有格调。",
+    "senses": [
+      {
+        "meaning": "给某人穿衣服（尤其是孩子或需照料者）",
+        "pattern": "habiller un enfant / quelqu’un chaudement",
+        "form": "habille",
+        "fr": "Tous les matins, elle habille son petit garçon avant de partir à la crèche.",
+        "zh": "每天早上，去托儿所前她都会给小儿子穿好衣服。"
+      },
+      {
+        "meaning": "自己穿衣服、按某种风格打扮（反身动词）",
+        "pattern": "s’habiller vite / chaudement / en noir",
+        "form": "habille",
+        "fr": "Couvre-toi bien, aujourd’hui je m’habille chaudement à cause du vent.",
+        "zh": "多穿点，今天风大，我穿得很暖和。"
+      },
+      {
+        "meaning": "（衣服）穿在身上显得合身得体；（软装）装饰美化空间",
+        "pattern": "cette robe habille bien / habiller une pièce",
+        "form": "habillent",
+        "fr": "Ces longs rideaux clairs habillent vraiment bien le salon.",
+        "zh": "这几幅浅色长窗帘把客厅装点得很有格调。"
+      }
+    ]
+  },
+  "habiter": {
+    "pos": "动词",
+    "connection": "核心是「长期把某地当作自己的安身之所」：最日常的用法是人居住在某座城市、街道或公寓里（可加介词也可直接作及物动词）；引申到抽象世界，某种情感、梦想或疑虑长久盘踞在一个人的心里，法语也诗意地说它「住在这个人心里」。",
+    "senses": [
+      {
+        "meaning": "居住在……（可加 à / en / dans，也可直接接地点名词）",
+        "pattern": "habiter à Paris / habiter Paris / habiter dans un appartement",
+        "form": "habite",
+        "fr": "J’habite dans un petit appartement près du parc depuis deux ans.",
+        "zh": "我在公园附近的一间小公寓里住了两年。"
+      },
+      {
+        "meaning": "（人、动物）住满、栖息于某处（常作被动 être habité）",
+        "pattern": "une maison habitée / habiter la forêt",
+        "form": "habitée",
+        "fr": "Cette vieille maison de pierre n’est plus habitée depuis longtemps.",
+        "zh": "这栋石头老房子已经很久没人住了。"
+      },
+      {
+        "meaning": "（情感、念头）萦绕在心头、占据内心（较书面）",
+        "pattern": "un sentiment / un doute habite quelqu’un",
+        "form": "habite",
+        "fr": "Une grande joie l’habite depuis l’annonce de cette bonne nouvelle.",
+        "zh": "自从听到这个好消息，巨大的喜悦便充盈在她的心里。"
+      }
+    ]
+  },
+  "habituer": {
+    "pos": "动词",
+    "connection": "核心是「经过反复接触，让陌生的事物慢慢变成自然而然的常态」：让别人养成某种习惯是及物 habituer à，而日常十次有九次用的是反身形式 s’habituer à——描写自己慢慢适应新气候、新城市或新生活节奏。",
+    "senses": [
+      {
+        "meaning": "慢慢习惯、适应（新环境、气候、作息，反身，必配 à）",
+        "pattern": "s’habituer à + 名词 / 不定式",
+        "form": "habitue",
+        "fr": "Au début c’était difficile, mais je m’habitue peu à peu au rythme de la ville.",
+        "zh": "一开始挺难的，但我正一点点习惯这座城市的节奏。"
+      },
+      {
+        "meaning": "使某人习惯、培养……养成习惯（常作被动 être habitué à）",
+        "pattern": "habituer quelqu’un à / être habitué à",
+        "form": "habituée",
+        "fr": "Elle est habituée à se lever tôt, même pendant le week-end.",
+        "zh": "她习惯了早起，哪怕周末也一样。"
+      }
+    ]
+  },
+  "hausser": {
+    "pos": "动词",
+    "connection": "由「高的（haut）」动词化而来，画面干脆明了——「往上抬高一截」：肩膀往上一耸是法国最标志性的肢体语言 hausser les épaules，说话音量和语气往上拔高是 hausser la voix / le ton，水位和物价往上走也用它。",
+    "senses": [
+      {
+        "meaning": "耸肩（高频固定表达，表无奈、不知道或无所谓）",
+        "pattern": "hausser les épaules",
+        "form": "haussé",
+        "fr": "Quand je lui ai posé la question, il a simplement haussé les épaules.",
+        "zh": "我问他这个问题时，他只是耸了耸肩。"
+      },
+      {
+        "meaning": "提高、抬高（嗓门、语气、高度、标准）",
+        "pattern": "hausser la voix / le ton / le niveau",
+        "form": "hausser",
+        "fr": "Inutile de hausser la voix, je t’entends très bien.",
+        "zh": "没必要扯高嗓门，我听得很清楚。"
+      },
+      {
+        "meaning": "上涨、上升；反身指踮起脚或提升自己",
+        "pattern": "les prix haussent / se hausser sur la pointe des pieds",
+        "form": "hausse",
+        "fr": "L’enfant se hausse sur la pointe des pieds pour regarder sur la table.",
+        "zh": "孩子踮起脚尖，想看看桌子上面有什么。"
+      }
+    ]
+  },
+  "hésiter": {
+    "pos": "动词",
+    "connection": "源自拉丁语「双脚黏住、停滞不前」，核心是「卡在原地还没迈出下一步」：拿不定主意要不要做或该二选一是「犹豫」，开口时找不准词而停顿是「吞吞吐吐」，反过来在否定命令式 n’hésitez pas à 里则是法语最温情客气的「别客气、尽管……」。",
+    "senses": [
+      {
+        "meaning": "犹豫、迟疑、拿不定主意",
+        "pattern": "hésiter à + 不定式 / hésiter entre A et B",
+        "form": "hésite",
+        "fr": "J’hésite entre prendre le train ce soir ou partir demain matin.",
+        "zh": "我在犹豫是今晚坐火车走，还是明天早上出发。"
+      },
+      {
+        "meaning": "说话迟疑、停顿、吞吞吐吐",
+        "pattern": "hésiter en parlant / sans hésiter",
+        "form": "hésité",
+        "fr": "Elle a hésité quelques secondes avant de répondre à la question.",
+        "zh": "她停顿迟疑了几秒钟，才回答了这个问题。"
+      },
+      {
+        "meaning": "请尽管……、别客气（高频礼貌否定命令式）",
+        "pattern": "n’hésitez pas à + 不定式",
+        "form": "hésitez",
+        "fr": "Si vous avez la moindre question, n’hésitez pas à m’écrire.",
+        "zh": "如果您有任何问题，请随时给我写信。"
+      }
+    ]
+  },
+  "imaginer": {
+    "pos": "动词",
+    "connection": "围绕「在脑海里勾勒一幅图像（image）」展开：凭空在心里浮现画面是「想象」，进一步开动脑筋想出创意和办法是「构思、设想」，依据线索推测情况是「料想、猜想」；换成反身 s’imaginer 时，则常多出一层「自以为、胡思乱想」的微妙口气。",
+    "senses": [
+      {
+        "meaning": "想象、在脑海中勾画",
+        "pattern": "imaginer une scène / un avenir / ce que…",
+        "form": "imagine",
+        "fr": "J’imagine facilement la joie de tes parents quand ils te reverront.",
+        "zh": "我完全能想象出你父母再次见到你时有多开心。"
+      },
+      {
+        "meaning": "构思、设计、想出（办法、故事、方案）",
+        "pattern": "imaginer une solution / un jeu / un scénario",
+        "form": "imaginé",
+        "fr": "Les étudiants ont imaginé une application très utile pour le campus.",
+        "zh": "学生们构思了一款在校园里非常实用的应用程序。"
+      },
+      {
+        "meaning": "猜想、料想、觉得大概如此",
+        "pattern": "j’imagine que + 直陈式",
+        "form": "imagine",
+        "fr": "Il est déjà tard, j’imagine qu’ils sont rentrés chez eux.",
+        "zh": "时间不早了，我猜他们已经回家了。"
+      },
+      {
+        "meaning": "自以为、幻想（反身，常带不切实际或调侃语气）",
+        "pattern": "s’imaginer que / s’imaginer + 不定式",
+        "form": "imagine",
+        "fr": "Ne t’imagine pas que tout va se régler tout seul sans effort !",
+        "zh": "别天真地以为不花力气一切就会自己解决！"
+      }
+    ]
+  },
+  "innover": {
+    "pos": "动词",
+    "connection": "字面是「往旧框架里引入新东西（in- + novus）」，现代法语中通常作不及物动词：在科技、设计、商业里推陈出新是正式用法，在厨房或日常约会里打破老规矩换换新花样则显得轻松俏皮。",
+    "senses": [
+      {
+        "meaning": "创新、革新（在技术、方法或艺术领域推陈出新）",
+        "pattern": "innover dans un domaine / en matière de",
+        "form": "innove",
+        "fr": "Cette jeune entreprise innove dans le domaine des transports propres.",
+        "zh": "这家年轻的企业在清洁交通领域不断创新。"
+      },
+      {
+        "meaning": "打破常规、尝试新花样（日常轻松用法）",
+        "pattern": "innover en cuisine / pour une fois",
+        "form": "innover",
+        "fr": "Pour le dîner de ce soir, on va innover avec une recette japonaise !",
+        "zh": "今晚的晚饭咱们换个新花样，试试一道日本菜吧！"
+      }
+    ]
+  },
+  "inonder": {
+    "pos": "动词",
+    "connection": "源自拉丁语「波浪（unda）向内涌入」：暴雨河水漫过堤岸淹没道路与房屋是本义；把「洪水」换成柔和的阳光，就有了诗意的「洒满阳光」；换成雪片般飞来的邮件、订单和商品，则是职场与新闻高频的「涌入、充斥、刷屏」。",
+    "senses": [
+      {
+        "meaning": "（洪水、水流）淹没、泛滥",
+        "pattern": "inonder les rues / une cave / un champ",
+        "form": "inondé",
+        "fr": "Après trois jours de pluie, la rivière a inondé les routes voisines.",
+        "zh": "连下三天雨后，河水淹没了附近的道路。"
+      },
+      {
+        "meaning": "（阳光、光线）洒满、充盈",
+        "pattern": "inonder de lumière / de soleil",
+        "form": "inonde",
+        "fr": "Le soleil du matin inonde la cuisine par la grande fenêtre.",
+        "zh": "清晨的阳光透过大窗户洒满了整间厨房。"
+      },
+      {
+        "meaning": "（消息、邮件、商品）大量涌入、充斥、刷屏",
+        "pattern": "inonder quelqu’un de messages / inonder le marché",
+        "form": "inondée",
+        "fr": "Depuis la publication de l’annonce, sa boîte mail est inondée de messages.",
+        "zh": "公告发布以来，她的邮箱里涌进了海量邮件。"
+      }
+    ]
+  },
+  "interrompre": {
+    "pos": "动词",
+    "connection": "结构清晰：inter-（从正中间）+ rompre（折断），画面是「把正在连续进行的东西拦腰截断」：别人话说到一半插嘴是「打断」，会议、工作、地铁和电力被迫中途暂停是「中断」，反身 s’interrompre 则指自己中途停下来。",
+    "senses": [
+      {
+        "meaning": "打断（某人说话或发言）",
+        "pattern": "interrompre quelqu’un / pardon de vous interrompre",
+        "form": "interrompre",
+        "fr": "Excusez-moi de vous interrompre, mais on vous demande au téléphone.",
+        "zh": "抱歉打断您一下，有您的电话。"
+      },
+      {
+        "meaning": "中断、暂停（工作、交通、比赛、供电）",
+        "pattern": "interrompre le trafic / une réunion / un match",
+        "form": "interrompu",
+        "fr": "L’orage violent a interrompu le match pendant une demi-heure.",
+        "zh": "突如其来的暴风雨让比赛中断了半小时。"
+      },
+      {
+        "meaning": "中途停下来、话说到一半停住（反身动词）",
+        "pattern": "s’interrompre brusquement / pour réfléchir",
+        "form": "interrompt",
+        "fr": "Elle s’interrompt un instant au milieu de son récit pour boire un peu d’eau.",
+        "zh": "她讲故事讲到一半停下来喝了点水。"
+      }
+    ]
+  },
+  "inviter": {
+    "pos": "动词",
+    "connection": "核心不仅是「喊人过来」，更含有一份热情的「东道主款待与引导」：请朋友到家吃饭或出席聚会是「邀请」，在外吃饭时说 je t’invite 更常默认「我来请客买单」；在告示和书面语中，则委婉表达「请、敦促某人做某事」。",
+    "senses": [
+      {
+        "meaning": "邀请（参加聚会、来家里做客或共同活动）",
+        "pattern": "inviter quelqu’un à + 名词 / 不定式 / chez soi",
+        "form": "invité",
+        "fr": "Nous avons invité nos voisins à dîner samedi soir.",
+        "zh": "我们邀请了邻居周六晚上来吃晚饭。"
+      },
+      {
+        "meaning": "请客、买单（餐饮消费场合常见潜台词）",
+        "pattern": "c’est moi qui t’invite / inviter quelqu’un au restaurant",
+        "form": "invite",
+        "fr": "Range ta carte, aujourd’hui c’est ton anniversaire, c’est moi qui t’invite !",
+        "zh": "把卡收起来，今天是你生日，这顿我请客！"
+      },
+      {
+        "meaning": "敦促、礼貌地请……（书面提示或客观情境促使）",
+        "pattern": "inviter quelqu’un à + 不定式",
+        "form": "invite",
+        "fr": "Ce panneau invite les voyageurs à composter leur billet avant de monter.",
+        "zh": "这块告示牌提醒旅客上车前先给车票打孔。"
+      }
+    ]
+  },
+  "jeter": {
+    "pos": "动词",
+    "connection": "核心动作是干脆利落地「甩手抛出去」：甩进垃圾桶是「扔掉、丢弃」，抛球撒网是「投掷」，目光飞快扫过去是「瞄一眼（jeter un coup d’œil）」；把身体或河水整个猛扑出去，就是反身 se jeter（扑向、跳入、河流注入大海）。",
+    "senses": [
+      {
+        "meaning": "扔掉、丢弃（垃圾、过期或无用之物）",
+        "pattern": "jeter à la poubelle / jeter quelque chose",
+        "form": "jette",
+        "fr": "Ne jette pas ces vieilles revues, je veux encore lire un article dedans.",
+        "zh": "别把这些旧杂志扔了，里面还有一篇文章我想看呢。"
+      },
+      {
+        "meaning": "投掷、抛、扔（球、石头、物品）",
+        "pattern": "jeter une balle / un objet à quelqu’un",
+        "form": "jette",
+        "fr": "Le garçon jette la balle très loin et son chien court la chercher.",
+        "zh": "男孩把球远远扔出去，他的小狗跑去叼回来。"
+      },
+      {
+        "meaning": "投去目光、瞄一眼（高频搭配）",
+        "pattern": "jeter un coup d’œil à / sur",
+        "form": "jeter",
+        "fr": "Tu peux jeter un coup d’œil à mon texte avant que je l’envoie ?",
+        "zh": "我发出去之前，你能帮我瞄一眼我的文章吗？"
+      },
+      {
+        "meaning": "扑向、纵身跳入；（河流）注入（反身动词）",
+        "pattern": "se jeter sur / dans + 地点",
+        "form": "jette",
+        "fr": "La Seine traverse Paris puis se jette dans la Manche au Havre.",
+        "zh": "塞纳河穿过巴黎，随后在勒阿弗尔注入英吉利海峡。"
+      }
+    ]
+  },
+  "laisser": {
+    "pos": "动词",
+    "connection": "源自拉丁语「松手、放松」，一个动作分出两条大路：① 对物松手 → 把东西「留在原地、忘带、留给别人」；② 对人松手不再阻拦 →「允许、让、任凭」；连同反身 se laisser（任由自己被……）与口语 laisse tomber（算了吧），构成法语最核心高频动词之一。",
+    "senses": [
+      {
+        "meaning": "留下、留在某处；不小心落下、忘带",
+        "pattern": "laisser un message / ses clés sur la table",
+        "form": "laissé",
+        "fr": "J’ai laissé mon parapluie au bureau et il pleut dehors.",
+        "zh": "我把雨伞落在办公室了，外面正下雨呢。"
+      },
+      {
+        "meaning": "让、允许、任凭（不再阻拦或保持原状）",
+        "pattern": "laisser + 不定式 / laisser quelqu’un tranquille",
+        "form": "Laisse",
+        "fr": "Laisse la porte ouverte pour faire entrer un peu d’air frais.",
+        "zh": "把门开着吧，放点新鲜空气进来。"
+      },
+      {
+        "meaning": "留给、让给（座位、遗产、时间）",
+        "pattern": "laisser quelque chose à quelqu’un",
+        "form": "laisse",
+        "fr": "Dans le bus, il laisse tout de suite sa place à une dame âgée.",
+        "zh": "在公交车上，他立刻把座位让给了一位老太太。"
+      },
+      {
+        "meaning": "放弃、算了（laisse tomber）；任由自己被……（反身）",
+        "pattern": "laisser tomber / se laisser convaincre / tenter",
+        "form": "Laisse",
+        "fr": "Laisse tomber, ce n’est pas grave, on trouvera une autre solution demain.",
+        "zh": "算了吧，没什么大不了的，明天我们再想别的办法。"
+      }
+    ]
+  },
+  "laver": {
+    "pos": "动词",
+    "connection": "核心画面是「用水冲走污垢」：清洗衣服、餐具、水果和汽车是及物用法 laver；冲洗自己身体或手脸头发时一律换用反身动词 se laver（接身体部位用定冠词，不用物主形容词）；比喻义则指洗清冤屈或污点。",
+    "senses": [
+      {
+        "meaning": "洗、用水清洗（衣物、餐具、蔬果、车辆）",
+        "pattern": "laver le linge / la vaisselle / les légumes / la voiture",
+        "form": "lave",
+        "fr": "Je lave toujours les fruits à l’eau fraîche avant de les manger.",
+        "zh": "吃水果前我总是先用清水洗干净。"
+      },
+      {
+        "meaning": "洗澡、洗漱、洗身体某个部位（反身，身体部位配定冠词）",
+        "pattern": "se laver / se laver les mains / les cheveux",
+        "form": "lavent",
+        "fr": "Les enfants se lavent les mains avant de passer à table.",
+        "zh": "孩子们上餐桌吃饭前先把手洗干净。"
+      },
+      {
+        "meaning": "洗清、洗刷（名誉、嫌疑、冤屈，引申义）",
+        "pattern": "laver son honneur / se laver d’un soupçon",
+        "form": "laver",
+        "fr": "Ces nouvelles preuves permettent enfin de laver son honneur.",
+        "zh": "这些新证据终于还了他的清白。"
+      }
+    ]
+  }
+}

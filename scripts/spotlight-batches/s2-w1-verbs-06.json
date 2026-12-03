@@ -1,0 +1,3365 @@
+{
+  "se déplacer": {
+    "breakdown": {
+      "formula": "se déplacer = se（自己）+ dé-（离开原处）+ place（位置）+ -er",
+      "latin": "由法语 déplacer 加反身代词 se 构成；place 继承自拉丁语 platea（宽阔道路、广场）← 古希腊语 plateîa",
+      "parts": [
+        {
+          "piece": "se",
+          "meaning": "使动作回到主语自己身上",
+          "en": "oneself"
+        },
+        {
+          "piece": "dé-",
+          "meaning": "离开、移离原位",
+          "en": "dis-"
+        },
+        {
+          "piece": "plac(e)-er",
+          "meaning": "位置、地方 → 放置",
+          "en": "place / displace"
+        }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "displace / displacement",
+        "note": "同源对应：dis-（离开）+ place（位置）→ 移离原位、位移、流离失所（对应法语 déplacer / un déplacement）"
+      },
+      {
+        "en": "place",
+        "note": "英语 place 直接借自古法语 place（源自拉丁语 platea，还衍生出西班牙语 plaza 与意大利语 piazza）"
+      }
+    ],
+    "memoryImage": "把自己从原来的位置（place）挪开（dé-），画面立刻立起来了：每天骑车或坐地铁通勤是「出行」，医生上门出诊、员工去外地出差是「亲自跑一趟」，连暴风雪或人群缓缓移动也是 se déplacer。聊交通方式时，法国人最爱问 Comment tu te déplaces en ville ?（你在城里一般怎么出行？）。",
+    "simpleTip": "复合过去时必用 être 且注意性数配合（Elle s’est déplacée）；跟人客气说「不用亲自跑一趟」就用 Ne vous déplacez pas !",
+    "family": [
+      {
+        "word": "déplacer",
+        "zh": "移动、挪动、改期",
+        "relation": "同族词",
+        "note": "及物基础词，如 déplacer un rendez-vous（改约时间）"
+      },
+      {
+        "word": "un déplacement",
+        "zh": "出行、出差、位移",
+        "relation": "派生名词",
+        "note": "常见搭配 être en déplacement（正在出差）"
+      },
+      {
+        "word": "une place",
+        "zh": "位置、座位、广场",
+        "relation": "同族词",
+        "note": "核心词根名词，faire de la place（腾出地方）"
+      },
+      {
+        "word": "remplacer",
+        "zh": "代替、更换",
+        "relation": "同族词",
+        "note": "re- + en + place → 放到原来的位置上顶替"
+      }
+    ],
+    "contrast": {
+      "title": "「移动、出行」辨析",
+      "items": [
+        {
+          "fr": "se déplacer",
+          "zh": "出行、移动、亲自跑一趟",
+          "diff": "强调从甲地移到乙地的通勤、交通方式、出差或上门，中性实用"
+        },
+        {
+          "fr": "voyager",
+          "zh": "旅行、长途出行",
+          "diff": "指跨城市或跨国的旅行、出游，不用于日常上班通勤"
+        },
+        {
+          "fr": "bouger",
+          "zh": "动一下、挪动",
+          "diff": "强调身体或物体产生活动（Ne bouge pas ! 别动！），口语也指出门玩或搬走"
+        }
+      ]
+    },
+    "derivedCollocations": [
+      {
+        "word": "un déplacement",
+        "pos": "阳性名词",
+        "intro": "职场与生活超高频派生名词，既指日常出行也指出差：",
+        "items": [
+          {
+            "fr": "être en déplacement professionnel",
+            "zh": "正在因公出差"
+          },
+          {
+            "fr": "se déplacer à vélo / en métro",
+            "zh": "骑自行车／坐地铁出行"
+          },
+          {
+            "fr": "se déplacer pour rien",
+            "zh": "白跑一趟"
+          },
+          {
+            "fr": "pas besoin de vous déplacer",
+            "zh": "不必劳您亲自跑一趟"
+          }
+        ]
+      }
+    ]
+  },
+  "se détendre": {
+    "breakdown": {
+      "formula": "se détendre = se（自己）+ dé-（松开、反向）+ tendre（拉紧）",
+      "latin": "由法语 détendre 加反身代词 se 构成；tendre 继承自拉丁语 tendere（拉紧、绷紧、伸展）",
+      "parts": [
+        {
+          "piece": "se",
+          "meaning": "使动作回到主语自身",
+          "en": "oneself"
+        },
+        {
+          "piece": "dé-",
+          "meaning": "解除、松开（表相反动作）",
+          "en": "de- / un-"
+        },
+        {
+          "piece": "tendre",
+          "meaning": "拉紧、绷紧（拉丁 tendere）",
+          "en": "tense / tension"
+        }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "détente",
+        "note": "英语原样借自法语派生名词 la détente！原意「松开弓弦」，冷战外交史上专指国际局势「缓和」"
+      },
+      {
+        "en": "tense / tension",
+        "note": "同源拉丁词根 tendere / tensus（拉紧的），对应法语反义状态词 tendu（紧绷的、紧张的）"
+      },
+      {
+        "en": "extend / intend",
+        "note": "同属拉丁词根 tendere 家族：往外拉长（étendre）、心朝某处绷着（entendre / intention）"
+      }
+    ],
+    "memoryImage": "想象一张拉到满月的弓，弓弦绷得发颤（tendre / tendu）；前缀 dé- 就像手指轻轻一放，把紧绷的弦彻底松下来。肌肉松弛、下班洗个热水澡卸下压力、紧绷的会议气氛缓和下来，全都是同一幅「松弦」的画面。",
+    "simpleTip": "复合过去时用 être（Je me suis bien détendu）；安慰紧张的朋友最自然的一句话就是 Détends-toi !（放轻松，别紧张！）。",
+    "family": [
+      {
+        "word": "détendre",
+        "zh": "使放松、使缓和、松开",
+        "relation": "同族词",
+        "note": "及物用法，如 détendre l’atmosphère（缓和气氛）"
+      },
+      {
+        "word": "la détente",
+        "zh": "放松、休闲、局势缓和",
+        "relation": "派生名词",
+        "note": "高频搭配 un moment de détente（放松片刻）"
+      },
+      {
+        "word": "tendre",
+        "zh": "拉紧、伸出、递给",
+        "relation": "反义词",
+        "note": "去掉 dé- 即为原动词，tendre la main（伸出手）"
+      },
+      {
+        "word": "tendu",
+        "zh": "绷紧的、紧张的",
+        "relation": "反义词",
+        "note": "反义状态形容词，une situation tendue（紧张局势）"
+      }
+    ],
+    "contrast": {
+      "title": "「放松、休息、平静」辨析",
+      "items": [
+        {
+          "fr": "se détendre",
+          "zh": "放松、解压",
+          "diff": "强调卸下紧绷的神经或肌肉压力，对应紧张（tendu）"
+        },
+        {
+          "fr": "se reposer",
+          "zh": "休息、歇一歇",
+          "diff": "强调停下劳作以恢复体力或精力，对应劳累（fatigué）"
+        },
+        {
+          "fr": "se calmer",
+          "zh": "冷静下来、平静",
+          "diff": "强调从愤怒、激动、哭闹或慌乱中平复情绪"
+        }
+      ]
+    }
+  },
+  "se développer": {
+    "breakdown": {
+      "formula": "se développer = se（自己）+ dé-（解开）+ -velopper（包裹、卷起）",
+      "latin": "源自古法语 desveloper（解开包裹、展开），与反义词 envelopper（包起来）共享罗曼语词根 *velop-（包裹）",
+      "parts": [
+        {
+          "piece": "se",
+          "meaning": "自身发生变化",
+          "en": "oneself / itself"
+        },
+        {
+          "piece": "dé-",
+          "meaning": "拆开、解除（与 en- 相对）",
+          "en": "de- / un-"
+        },
+        {
+          "piece": "-velopper",
+          "meaning": "包卷、缠裹",
+          "en": "develop / envelope"
+        }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "develop / development",
+        "note": "直接借自法语 développer / le développement，保留了「展开、发展、冲洗照片」等全套核心义"
+      },
+      {
+        "en": "envelope",
+        "note": "正宗反义亲兄弟！借自法语 enveloppe（en- 包进去 + veloppe 包裹）——一个是包进信封，一个是拆开铺展"
+      }
+    ],
+    "memoryImage": "把 envelopper（装进信封包严实）和 développer（拆开包裹层层铺展）并排一看，词源瞬间点亮！一粒卷紧的种子、一座新兴街区、一项新技术或一种习惯，慢慢拆开束缚向外铺展开来、由小变大，就是 se développer。",
+    "simpleTip": "重要及物陷阱：说「旅游业正在发展」，主语自己成长必须加 se（Le tourisme se développe）；不加 se 的 développer 后面必须接宾语（développer une idée 展开阐述一个想法）。",
+    "family": [
+      {
+        "word": "développer",
+        "zh": "发展、培养、详细阐述",
+        "relation": "同族词",
+        "note": "及物动词，也可指冲洗胶卷照片"
+      },
+      {
+        "word": "le développement",
+        "zh": "发展、成长、开发",
+        "relation": "派生名词",
+        "note": "常见搭配 le développement durable（可持续发展）"
+      },
+      {
+        "word": "envelopper",
+        "zh": "包裹、缠绕、笼罩",
+        "relation": "反义词",
+        "note": "前缀 en- 与 dé- 构成一对镜像词"
+      },
+      {
+        "word": "une enveloppe",
+        "zh": "信封、外层包皮",
+        "relation": "同族词",
+        "note": "同源词根，装信用的「包裹物」"
+      }
+    ],
+    "contrast": {
+      "title": "「发展、进步、长大」辨析",
+      "items": [
+        {
+          "fr": "se développer",
+          "zh": "发展、壮大、普及",
+          "diff": "强调规模扩大、功能完善或现象兴起蔓延，适用经济、城市、技术、身体"
+        },
+        {
+          "fr": "progresser",
+          "zh": "进步、推进",
+          "diff": "强调水平、成绩或进程朝着更好／更远的方向前进"
+        },
+        {
+          "fr": "grandir",
+          "zh": "长大、长高、变大",
+          "diff": "多用于人、动植物生长发育，也指企业或感情日益壮大"
+        }
+      ]
+    }
+  },
+  "se guérir": {
+    "breakdown": {
+      "formula": "se guérir = se（自己）+ guérir（治愈 ← 古法兰克语 *warjan「守卫、保护」）",
+      "latin": "源自古法语 garir（保护、救治）← 古法兰克语 *warjan（守卫、抵御），属日耳曼语血统而非拉丁血统",
+      "parts": [
+        {
+          "piece": "se",
+          "meaning": "使自己摆脱（病痛或执念）",
+          "en": "oneself"
+        },
+        {
+          "piece": "guér-",
+          "meaning": "原意守卫、护佑 → 治愈",
+          "en": "warrant / garrison"
+        },
+        {
+          "piece": "-ir",
+          "meaning": "第二组规则动词词尾",
+          "en": "(verb)"
+        }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "garrison",
+        "note": "惊人的历史双生词！借自古法语 garison（原意「守卫、补给」），在法语演变成 guérison（痊愈），在英语却保留了「驻军守卫」古义"
+      },
+      {
+        "en": "warrant / guarantee",
+        "note": "共享古法兰克语词根 *war-（保护、担保，对应法语 garantir）——从「护住免受伤害」演变为「治愈」"
+      }
+    ],
+    "memoryImage": "guérir 骨子里流的是日耳曼血统，本义是「把城门守好、把病魔挡在外面」。普通生病痊愈直接用 guérir 就够，加上 se 变成 se guérir，画面就更带一层「靠自己调理摆脱顽疾、心结或坏习惯」，或者评价一道伤口好不好愈合。",
+    "simpleTip": "日常说「我感冒好了」，用 Je suis guéri（表状态）或 J’ai guéri 更常见；se guérir de 特别适合表达「自己戒掉／摆脱某种恐惧、执念或坏毛病」（se guérir d’une mauvaise habitude）。",
+    "family": [
+      {
+        "word": "guérir",
+        "zh": "治愈、痊愈",
+        "relation": "同族词",
+        "note": "既可及物（医生治好病人）也可不及物（病人康复）"
+      },
+      {
+        "word": "la guérison",
+        "zh": "痊愈、康复",
+        "relation": "派生名词",
+        "note": "常用搭配 une guérison complète / rapide（彻底／迅速康复）"
+      },
+      {
+        "word": "guéri",
+        "zh": "痊愈的、治好的",
+        "relation": "派生形容词",
+        "note": "过去分词作形容词，être guéri（已经好了）"
+      }
+    ],
+    "contrast": {
+      "title": "「治好、调养」辨析",
+      "items": [
+        {
+          "fr": "se guérir",
+          "zh": "使自己痊愈、摆脱心结",
+          "diff": "偏强调自己调理康复、彻底戒除坏习惯或心病，或指伤病易/难愈合"
+        },
+        {
+          "fr": "guérir",
+          "zh": "治愈；病好痊愈",
+          "diff": "日常最常用，既可指医生治好病人，也可不及物指病人康复"
+        },
+        {
+          "fr": "se soigner",
+          "zh": "治病、吃药调养",
+          "diff": "强调接受治疗和照顾身体的过程，不表示已经彻底好透"
+        }
+      ]
+    }
+  },
+  "se hâter": {
+    "breakdown": {
+      "formula": "se hâter = se（自己）+ hât(e)（急切 ← 古法语 haste）+ -er",
+      "latin": "由名词 hâte（急迫 ← 古法语 haste ← 古法兰克语 *haist「猛烈、急促」）派生，â 标记脱落的古字母 s",
+      "parts": [
+        {
+          "piece": "se",
+          "meaning": "催促自己",
+          "en": "oneself"
+        },
+        {
+          "piece": "hât- (haste)",
+          "meaning": "急切、匆忙（长音符 â = 古法语 as）",
+          "en": "haste / hasten"
+        },
+        {
+          "piece": "-er",
+          "meaning": "第一组规则动词词尾",
+          "en": "(verb)"
+        }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "haste / hasten",
+        "note": "经典的 â ↔ as 历史对应！古法语 haste 借入英语保留了 s（haste 匆忙、hasten 赶快），法语里 s 脱落化作帽子 â"
+      },
+      {
+        "en": "hasty",
+        "note": "对应法语派生形容词 hâtif（仓促的、草率的），同源自「急切」"
+      }
+    ],
+    "memoryImage": "看见 hât- 头上的小尖帽 â，立刻把消失的字母 s 补回来——haster 就是英语的 haste / hasten！比起满大街都在喊的口语 se dépêcher，se hâter 带着几分书卷与雅致气息，在小说、新闻和格言里格外常见（比如古罗马名言的法语版 Hâte-toi lentement「欲速则不达」）。",
+    "simpleTip": "两大避坑点：① 嘘音 h 不能省音，必须写 se hâter（绝不能写 s’hâter！）；② 后接动词必须带介词 de（se hâter de rentrer 赶紧回家），日常口语催人用 se dépêcher 更自然。",
+    "family": [
+      {
+        "word": "la hâte",
+        "zh": "急切、匆忙",
+        "relation": "同族词",
+        "note": "超高频搭配 avoir hâte de + 不定式（迫不及待想……）"
+      },
+      {
+        "word": "hâter",
+        "zh": "加快、催促",
+        "relation": "同族词",
+        "note": "及物动词，如 hâter le pas（加快脚步）"
+      },
+      {
+        "word": "hâtif",
+        "zh": "仓促的、草率的",
+        "relation": "派生形容词",
+        "note": "如 une conclusion hâtive（草率的结论）"
+      }
+    ],
+    "contrast": {
+      "title": "「赶紧、快点」辨析",
+      "items": [
+        {
+          "fr": "se hâter",
+          "zh": "赶紧、急忙（偏书面）",
+          "diff": "语气较雅致或书面，常见于文章、叙述与正式表达，嘘音 h 不省音"
+        },
+        {
+          "fr": "se dépêcher",
+          "zh": "赶快、抓紧（口语首选）",
+          "diff": "日常口语最高频，催朋友或赶车必用 Dépêche-toi !"
+        },
+        {
+          "fr": "se presser",
+          "zh": "赶时间、挤成一团",
+          "diff": "既指加快动作（Ne te presse pas 别急），也可指人群拥挤"
+        }
+      ]
+    }
+  },
+  "se jeter": {
+    "breakdown": {
+      "formula": "se jeter = se（把自己）+ jeter（抛、投 ← 通俗拉丁语 *jectāre）",
+      "latin": "jeter 继承自通俗拉丁语 *jectāre（古典拉丁语 jactāre，为 jacere「抛掷」的频动式）",
+      "parts": [
+        {
+          "piece": "se",
+          "meaning": "把自己作为抛投对象",
+          "en": "oneself"
+        },
+        {
+          "piece": "jet-",
+          "meaning": "抛、投、喷射（拉丁 jacere / jact-）",
+          "en": "jet / reject"
+        },
+        {
+          "piece": "-er",
+          "meaning": "第一组动词词尾（变位遇哑音双写 t）",
+          "en": "(verb)"
+        }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "jet",
+        "note": "英语 jet（喷射流、喷气机）直接借自法语同族名词 un jet（抛射、一股水流）"
+      },
+      {
+        "en": "reject / project / eject",
+        "note": "共享拉丁词根 jacere / -ject-（投掷）：往回扔 rejeter（拒绝）、往前投 projeter（计划／投影）"
+      }
+    ],
+    "memoryImage": "jeter 是用力一掷；把投掷的对象换成「自己」，瞬间就是一幅毫不犹豫「纵身一跃」的动感画面——扑进水里、扑进亲人怀里、饿得扑向饭菜、或者一头扎进新事业！法国地理课本还用同一幅画面写河流：塞纳河奔腾着「纵身投入」大海（La Seine se jette dans la Manche）。",
+    "simpleTip": "变位拼写铁律：词尾不发音时 t 必须双写（je me jette, ils se jettent），词尾发音时单写 t（nous nous jetons, vous vous jetez）。地道习语 se jeter à l’eau ＝ 跳进水里，比喻「鼓起勇气迈出第一步」。",
+    "family": [
+      {
+        "word": "jeter",
+        "zh": "扔、抛、投射",
+        "relation": "同族词",
+        "note": "基础动词，jeter un coup d’œil（扫一眼）"
+      },
+      {
+        "word": "un jet",
+        "zh": "喷射、一股水流、草稿",
+        "relation": "派生名词",
+        "note": "如 un jet d’eau（喷泉水柱）、du premier jet（一气呵成）"
+      },
+      {
+        "word": "rejeter",
+        "zh": "拒绝、排斥、退回",
+        "relation": "同族词",
+        "note": "re-（回）+ jeter → 扔回去、拒绝接受"
+      },
+      {
+        "word": "projeter",
+        "zh": "计划、打算、投影",
+        "relation": "同族词",
+        "note": "pro-（向前）+ jeter → 往前投射出计划或画面"
+      }
+    ],
+    "contrast": {
+      "title": "「纵身跳入、潜入、跳跃」辨析",
+      "items": [
+        {
+          "fr": "se jeter",
+          "zh": "猛扑、纵身投入、河流汇入",
+          "diff": "强调猛冲、不顾一切的扑势，也专用于河流注入湖海"
+        },
+        {
+          "fr": "plonger",
+          "zh": "跳水、潜入、沉浸于",
+          "diff": "强调头朝下扎入水中，也常比喻一头沉浸在书本或回忆里"
+        },
+        {
+          "fr": "sauter",
+          "zh": "跳起、跃过、跳过",
+          "diff": "强调双脚蹬地腾空的跳跃动作，也指跳过一顿饭或一个步骤"
+        }
+      ]
+    }
+  },
+  "se laver": {
+    "breakdown": {
+      "formula": "se laver = se（给自己）+ laver（清洗 ← 拉丁语 lavāre）",
+      "latin": "laver 继承自拉丁语 lavāre（洗、沐浴）",
+      "parts": [
+        {
+          "piece": "se",
+          "meaning": "洗自己或洗自己的身体部位",
+          "en": "oneself"
+        },
+        {
+          "piece": "lav-",
+          "meaning": "清洗、冲刷（拉丁 lavāre）",
+          "en": "lavatory / laundry"
+        },
+        {
+          "piece": "-er",
+          "meaning": "第一组规则动词词尾",
+          "en": "(verb)"
+        }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "lavatory",
+        "note": "源自拉丁语 lavātōrium（盥洗室），正是 lavāre（洗）的同源场所名词"
+      },
+      {
+        "en": "laundry",
+        "note": "由古法语 lavanderie（洗衣房，派生自 laver）一路缩读演变而来"
+      }
+    ],
+    "memoryImage": "把 laver（清洗）的水花泼到自己身上就是 se laver。法语处理「洗身体部位」有一条极优雅的逻辑：既然前面的代词 me / se 已经说明「是我自己的」，后面就绝不画蛇添足再用「我的（mes）」，直接用定冠词说 Je me lave les mains（字面：我给自己洗那双手）！",
+    "simpleTip": "法语语法两大必考坑：① 洗手洗头用定冠词，不说 laver mes mains，要说 se laver les mains / les cheveux；② 复合过去时配合：Elle s’est lavée（洗自己，加 e），但 Elle s’est lavé les mains（直宾 les mains 在动词后，lavé 不加 e！）。",
+    "family": [
+      {
+        "word": "laver",
+        "zh": "洗、清洗",
+        "relation": "同族词",
+        "note": "及物动词，如 laver la vaisselle（洗碗）、laver le linge（洗衣服）"
+      },
+      {
+        "word": "un lavage",
+        "zh": "清洗、洗涤",
+        "relation": "派生名词",
+        "note": "常见搭配 un lavage de mains（洗手）、une station de lavage（洗车站）"
+      },
+      {
+        "word": "une laverie",
+        "zh": "自助洗衣店",
+        "relation": "派生名词",
+        "note": "法国街头极常见的自助洗衣房（laverie automatique）"
+      },
+      {
+        "word": "un lavabo",
+        "zh": "洗手池、洗脸盆",
+        "relation": "同族词",
+        "note": "原为拉丁语将来时 lavābō（我将清洗），演变成卫浴里的洗脸盆"
+      }
+    ],
+    "contrast": {
+      "title": "「洗澡、淋浴、泡澡」辨析",
+      "items": [
+        {
+          "fr": "se laver",
+          "zh": "洗澡、洗漱、洗身体部位",
+          "diff": "总称，不限定淋浴还是盆浴，后接身体部位用定冠词"
+        },
+        {
+          "fr": "se doucher",
+          "zh": "冲淋浴",
+          "diff": "特指站着冲淋浴，日常也常说 prendre une douche"
+        },
+        {
+          "fr": "se baigner",
+          "zh": "游泳戏水、泡澡",
+          "diff": "多指去海边、湖里或泳池下水游泳，也可指在浴缸泡澡"
+        }
+      ]
+    }
+  },
+  "se lever": {
+    "breakdown": {
+      "formula": "se lever = se（把自己）+ lever（举起、抬起 ← 拉丁语 levāre）",
+      "latin": "lever 继承自拉丁语 levāre（抬起、减轻 ← levis「轻的」）",
+      "parts": [
+        {
+          "piece": "se",
+          "meaning": "把自己抬起、升起",
+          "en": "oneself"
+        },
+        {
+          "piece": "lev-",
+          "meaning": "举起、升高（拉丁 levāre）",
+          "en": "lever / elevate"
+        },
+        {
+          "piece": "-er",
+          "meaning": "第一组动词词尾（变位遇哑音 e→è）",
+          "en": "(verb)"
+        }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "lever / leverage",
+        "note": "英语 lever（杠杆）直接借自法语同族词 un levier（把重物撬起来的杆）"
+      },
+      {
+        "en": "elevate / elevator",
+        "note": "e-（向上）+ levāre（举起）→ 抬高、电梯（对应法语 élever 抚养、提升）"
+      },
+      {
+        "en": "Levant",
+        "note": "地理名词「黎凡特（地中海东岸）」正来自法语 le soleil levant（太阳升起的方向）"
+      }
+    ],
+    "memoryImage": "词根 lev- 的核心画面就是「从低平处往上托起」：早晨把躺平的自己从被窝里「撑起来」是起床，会议室里把坐着的自己「抬起来」是起立，朝阳从地平线「升起来」是 le soleil se lève，连海面上突然「刮起来」的大风也叫 le vent se lève——一整个「扬起」的家族！",
+    "simpleTip": "① 别和 se réveiller 混用：se réveiller 是睁眼醒来，se lever 才是离开床铺起床；② 变位遇不发音词尾时 e 变 è（je me lève, ils se lèvent），但 nous nous levons 不加音符。",
+    "family": [
+      {
+        "word": "lever",
+        "zh": "举起、抬起、撤销",
+        "relation": "同族词",
+        "note": "及物动词，如 lever la main（举手）、lever le doute（消除疑虑）"
+      },
+      {
+        "word": "le lever",
+        "zh": "起床；日出",
+        "relation": "派生名词",
+        "note": "动词不定式名词化，如 le lever du soleil（日出）"
+      },
+      {
+        "word": "se relever",
+        "zh": "重新站起来、重新振作",
+        "relation": "同族词",
+        "note": "re- + se lever，摔倒或受挫后再度爬起"
+      },
+      {
+        "word": "élever",
+        "zh": "抚养、饲养、提高",
+        "relation": "同族词",
+        "note": "é- + lever → 往上拉扯长大或抬高"
+      }
+    ],
+    "contrast": {
+      "title": "「醒来、起床、再爬起」辨析",
+      "items": [
+        {
+          "fr": "se lever",
+          "zh": "起床、起立、升起",
+          "diff": "强调身体离开床铺或座位站起来，也指太阳升起或起风"
+        },
+        {
+          "fr": "se réveiller",
+          "zh": "醒来、睡醒",
+          "diff": "只表示脱离睡眠恢复清醒，人还可以继续赖在床上不起"
+        },
+        {
+          "fr": "se relever",
+          "zh": "重新站起、振作",
+          "diff": "指跌倒、生病或遭遇挫折之后再次站起来恢复元气"
+        }
+      ]
+    },
+    "derivedCollocations": [
+      {
+        "word": "le lever",
+        "pos": "阳性名词",
+        "intro": "围绕「升起、起床」的高频生活表达：",
+        "items": [
+          {
+            "fr": "le lever du soleil",
+            "zh": "日出"
+          },
+          {
+            "fr": "se lever du bon pied",
+            "zh": "一早起来心情大好、今天顺心"
+          },
+          {
+            "fr": "se lever tôt / tard",
+            "zh": "早起／晚起"
+          },
+          {
+            "fr": "le vent se lève",
+            "zh": "起风了"
+          }
+        ]
+      }
+    ]
+  },
+  "se passer": {
+    "breakdown": {
+      "formula": "se passer = se（自身）+ passer（经过 ← 通俗拉丁语 *passāre）",
+      "latin": "passer 源自通俗拉丁语 *passāre（迈步走过 ← 拉丁语 passus「一步、步伐」）",
+      "parts": [
+        {
+          "piece": "se",
+          "meaning": "使事件自然演进，或使自己绕开",
+          "en": "itself / oneself"
+        },
+        {
+          "piece": "pass-",
+          "meaning": "迈步走过、流逝（拉丁 passus 步伐）",
+          "en": "pass / pace"
+        },
+        {
+          "piece": "-er",
+          "meaning": "第一组规则动词词尾",
+          "en": "(verb)"
+        }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "pass / passage",
+        "note": "直接借自法语 passer / passage（一步步走过、经过）"
+      },
+      {
+        "en": "pace",
+        "note": "与法语 un pas（一步）同源拉丁语 passus（步伐）"
+      }
+    ],
+    "memoryImage": "把一件事想象成一条缓缓流经眼前的时间河：事情一步步演进过去，就是「发生、进展」（Tout s’est bien passé 一切顺利）。只要在后面加上介词 de，画面瞬间切换成「自己从某物旁边径直走过去、不伸手拿」——意思就变成了超地道的「不需要、省去、离得开」（se passer de）！",
+    "simpleTip": "一词两命千万分清：① 不加 de ＝ 发生／进行（Qu’est-ce qui se passe ? 怎么了？Ça s’est bien passé ? 顺利吗？）；② 加 de ＝ 无需、没有……也行（Je ne peux pas me passer de café 我离不开咖啡）。",
+    "family": [
+      {
+        "word": "passer",
+        "zh": "经过、度过、递给、参加考试",
+        "relation": "同族词",
+        "note": "基础核心动词，注意 passer un examen 是「参加」不是「通过」"
+      },
+      {
+        "word": "un passage",
+        "zh": "通道、经过、文章选段",
+        "relation": "派生名词",
+        "note": "常见搭配 de passage（顺路经过、暂留）"
+      },
+      {
+        "word": "le passé",
+        "zh": "过去、往事",
+        "relation": "派生名词",
+        "note": "过去分词名词化，表示已经流逝的时间"
+      },
+      {
+        "word": "dépasser",
+        "zh": "超过、超越、超车",
+        "relation": "同族词",
+        "note": "dé- + passer → 越过界限"
+      }
+    ],
+    "contrast": {
+      "title": "「发生、举行」辨析",
+      "items": [
+        {
+          "fr": "se passer",
+          "zh": "发生、进行得（顺利与否）",
+          "diff": "常关注事件的过程、地点或进展如何（se passer bien / à Paris）"
+        },
+        {
+          "fr": "arriver",
+          "zh": "发生、降临（尤指意外）",
+          "diff": "多指意想不到的事落到某人头上（Qu’est-ce qui t’arrive ? 你怎么了？）"
+        },
+        {
+          "fr": "avoir lieu",
+          "zh": "举行、发生（偏正式）",
+          "diff": "常用于会议、音乐会、比赛等按计划安排好的活动"
+        }
+      ]
+    },
+    "derivedCollocations": [
+      {
+        "word": "passer",
+        "pos": "动词",
+        "intro": "se passer 日常对话中最常用的四句救场金句：",
+        "items": [
+          {
+            "fr": "Qu’est-ce qui se passe ?",
+            "zh": "发生什么事了？／怎么了？"
+          },
+          {
+            "fr": "Tout s’est bien passé.",
+            "zh": "一切都很顺利。"
+          },
+          {
+            "fr": "se passer de quelque chose",
+            "zh": "不需要、省去某物"
+          },
+          {
+            "fr": "ça se passe comment ?",
+            "zh": "这事具体是怎么运作／进行的？"
+          }
+        ]
+      }
+    ]
+  },
+  "se préparer": {
+    "breakdown": {
+      "formula": "se préparer = se（为自己）+ pré-（提前）+ parer（备妥）",
+      "latin": "préparer 借自拉丁语 praeparāre = prae-（在前、提前）+ parāre（准备、整备）",
+      "parts": [
+        {
+          "piece": "se",
+          "meaning": "把自己或给自己弄妥当",
+          "en": "oneself"
+        },
+        {
+          "piece": "pré- (prae-)",
+          "meaning": "提前、在……之前",
+          "en": "pre-"
+        },
+        {
+          "piece": "par-er",
+          "meaning": "备好、整理妥当（拉丁 parāre）",
+          "en": "prepare / repair"
+        }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "prepare / preparation",
+        "note": "同源对应：借自法语 préparer / préparation，同样源自拉丁语 praeparāre"
+      },
+      {
+        "en": "repair / apparatus",
+        "note": "共享拉丁词根 parāre（整备好）：重新修整好就是法语 réparer（修理）"
+      }
+    ],
+    "memoryImage": "prae-（提前）+ parāre（收拾停当）——出门前穿衣洗漱、考前刷题复习、上台前深呼吸做好心理建设，都是把自己提前整备好。更生动的是，暴风雨来之前乌云压顶，或者公司内部大变革山雨欲来，法语也可以说 un orage se prépare（正在酝酿）！",
+    "simpleTip": "介词别丢：为某事／做某事做准备必须用 à（se préparer à l’examen / à partir）；如果直接接名词（Je me prépare un thé 我给自己泡杯茶），se 作间接宾语，复合过去时过去分词不配合（Elle s’est préparé un café）。",
+    "family": [
+      {
+        "word": "préparer",
+        "zh": "准备、做饭、备课",
+        "relation": "同族词",
+        "note": "及物基础词，如 préparer le dîner（做晚饭）"
+      },
+      {
+        "word": "une préparation",
+        "zh": "准备、筹备、配制品",
+        "relation": "派生名词",
+        "note": "如 la préparation d’un voyage（旅行筹备）"
+      },
+      {
+        "word": "les préparatifs",
+        "zh": "准备工作、筹备事宜",
+        "relation": "派生名词",
+        "note": "常以阳性复数出现，如 les préparatifs du mariage（婚礼筹备）"
+      },
+      {
+        "word": "réparer",
+        "zh": "修理、弥补",
+        "relation": "同族词",
+        "note": "同词根 re- + parāre → 重新整修妥当"
+      }
+    ],
+    "contrast": {
+      "title": "「正在准备、已就绪」辨析",
+      "items": [
+        {
+          "fr": "se préparer",
+          "zh": "正在做准备、收拾、酝酿",
+          "diff": "强调正在进行的准备动作或心理建设，常配 à"
+        },
+        {
+          "fr": "être prêt",
+          "zh": "已经准备好了（状态）",
+          "diff": "强调准备完毕、随时可以出发的完成状态"
+        },
+        {
+          "fr": "s’apprêter",
+          "zh": "马上就要、正准备动身",
+          "diff": "偏书面，强调动作近在眼前（s’apprêter à sortir 刚要出门）"
+        }
+      ]
+    }
+  },
+  "se présenter": {
+    "breakdown": {
+      "formula": "se présenter = se（把自己）+ présenter（呈到眼前 ← 拉丁语 praesentāre）",
+      "latin": "présenter 源自拉丁语 praesentāre（使出现在面前 ← praesēns「在场的」= prae-「在前」+ esse「存在」）",
+      "parts": [
+        {
+          "piece": "se",
+          "meaning": "把自己带到面前",
+          "en": "oneself"
+        },
+        {
+          "piece": "pré- (prae-)",
+          "meaning": "在面前",
+          "en": "pre-"
+        },
+        {
+          "piece": "-sent-er",
+          "meaning": "存在、在场（拉丁 esse 分词干）",
+          "en": "present / presence"
+        }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "present / presentation",
+        "note": "同源对应：借自法语 présenter / présentation（使呈现在眼前）"
+      },
+      {
+        "en": "presence",
+        "note": "对应法语 la présence（在场、出席），同属「就在面前」的词根脉络"
+      }
+    ],
+    "memoryImage": "字面画面特别直观——「把自己端到别人面前」！刚认识新朋友时亮出姓名背景是「自我介绍」；走到前台或考场门口签到是「报到、到场」；站在选民或面试官面前角逐席位是「参加考试／竞选」；好机会自己凑到你眼前，则是 une occasion se présente（机会来了）！",
+    "simpleTip": "千万别把它局限在「自我介绍」！职场和新闻里超高频的三大用法：① se présenter à un examen / aux élections（参加考试／竞选）；② se présenter à l’accueil（到前台报到）；③ si l’occasion se présente（如果有机缘）。",
+    "family": [
+      {
+        "word": "présenter",
+        "zh": "介绍、展示、递交",
+        "relation": "同族词",
+        "note": "及物动词，Je vous présente Paul（我给您介绍保罗）"
+      },
+      {
+        "word": "une présentation",
+        "zh": "介绍、演示汇报、外观呈现",
+        "relation": "派生名词",
+        "note": "如 faire les présentations（互相做介绍）"
+      },
+      {
+        "word": "présent",
+        "zh": "在场的、当前的；现在",
+        "relation": "同族词",
+        "note": "形容词与名词，à présent（现在、如今）"
+      },
+      {
+        "word": "la présence",
+        "zh": "在场、出席、存在感",
+        "relation": "派生名词",
+        "note": "反义词为 l’absence（缺席）"
+      }
+    ],
+    "contrast": {
+      "title": "「自我介绍、展示、现身」辨析",
+      "items": [
+        {
+          "fr": "se présenter",
+          "zh": "自我介绍、报到、参选、出现",
+          "diff": "主语把自己带到他人面前，涵盖自我介绍、到场、报考与机会出现"
+        },
+        {
+          "fr": "présenter",
+          "zh": "介绍（别人／某物）、展示",
+          "diff": "及物动词，必须接被介绍或展示的对象"
+        },
+        {
+          "fr": "apparaître",
+          "zh": "显现、突然出现",
+          "diff": "强调从看不见到进入视野的过程，不带主动「报到、介绍」含义"
+        }
+      ]
+    },
+    "derivedCollocations": [
+      {
+        "word": "une présentation",
+        "pos": "阴性名词",
+        "intro": "职场、社交与考试里的高频实用搭配：",
+        "items": [
+          {
+            "fr": "faire les présentations",
+            "zh": "互相做介绍"
+          },
+          {
+            "fr": "se présenter à un concours / un poste",
+            "zh": "报考选拔赛／应聘某个职位"
+          },
+          {
+            "fr": "se présenter à l’accueil",
+            "zh": "到前台报到"
+          },
+          {
+            "fr": "si l’occasion se présente",
+            "zh": "如果有机会的话"
+          }
+        ]
+      }
+    ]
+  },
+  "se reposer": {
+    "breakdown": {
+      "formula": "se reposer = se（让自己）+ re-（向后、重新）+ poser（停顿 ← 拉丁语 pausāre）",
+      "latin": "reposer 继承自晚期拉丁语 repausāre（停下歇息）= re- + pausāre（暂停 ← 古希腊语 paûsis），并非来自拉丁语 pōnere",
+      "parts": [
+        {
+          "piece": "se",
+          "meaning": "让自己停下来歇息",
+          "en": "oneself"
+        },
+        {
+          "piece": "re-",
+          "meaning": "向后退一步、重新恢复",
+          "en": "re-"
+        },
+        {
+          "piece": "pos-er (pausāre)",
+          "meaning": "停顿、歇一口气",
+          "en": "pause / repose"
+        }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "repose",
+        "note": "直接借自法语 repos / reposer（宁静、休憩）"
+      },
+      {
+        "en": "pause",
+        "note": "同源惊喜！英语 pause 与法语 une pause、se reposer 共享拉丁词根 pausa（暂停）——休息就是给自己按暂停键"
+      }
+    ],
+    "memoryImage": "记住一个藏在词根里的绝妙画面：se reposer 的核心不是「放东西」，而是英语的 pause（暂停键）！跑了一整天，给自己按下暂停键躺一会儿喘口气，就是 se reposer。如果后面加个 sur（se reposer sur quelqu’un），画面变成「把身子靠在别人肩膀上歇着」，意思就是「全指望、依赖某人」。",
+    "simpleTip": "表示人「休息一下」必须带 se（Je vais me reposer）；不加 se 的 reposer 是「放回原处」或「建立在……基础之上（reposer sur）」。另外别和 rester（待在某地不走）搞混！",
+    "family": [
+      {
+        "word": "le repos",
+        "zh": "休息、宁静、安息",
+        "relation": "派生名词",
+        "note": "常用搭配 un jour de repos（休息日）、au repos（处于休息状态）"
+      },
+      {
+        "word": "reposer",
+        "zh": "放回、使得到舒缓、基于",
+        "relation": "同族词",
+        "note": "如 reposer son verre（放回杯子）、reposer sur un fait（基于事实）"
+      },
+      {
+        "word": "reposant",
+        "zh": "令人放松惬意的",
+        "relation": "派生形容词",
+        "note": "如 un endroit très reposant（一个非常让人放松的地方）"
+      },
+      {
+        "word": "une pause",
+        "zh": "工间／课间小歇、暂停",
+        "relation": "同族词",
+        "note": "同源拉丁语 pausa，faire une pause（歇一会儿）"
+      }
+    ]
+  },
+  "se réveiller": {
+    "breakdown": {
+      "formula": "se réveiller = se（自己）+ ré-（重新、加强）+ éveiller（唤醒 ← 通俗拉丁语 *exvigilāre）",
+      "latin": "由 re- + éveiller 构成；éveiller 源自通俗拉丁语 *exvigilāre = ex-（脱离睡眠）+ vigilāre（守夜、保持清醒）",
+      "parts": [
+        {
+          "piece": "se",
+          "meaning": "主语自己转醒",
+          "en": "oneself"
+        },
+        {
+          "piece": "ré- (re- + ex-)",
+          "meaning": "再次、从睡梦中拉出来",
+          "en": "re- / ex-"
+        },
+        {
+          "piece": "veill-er",
+          "meaning": "保持清醒、守夜（拉丁 vigilāre）",
+          "en": "vigil / reveille"
+        }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "reveille",
+        "note": "英语军营「起床号」reveille 直接借自法语命令式 Réveillez !（醒醒吧！）"
+      },
+      {
+        "en": "vigil / vigilant",
+        "note": "同源拉丁词根 vigilāre（保持警醒、守夜），对应法语 veiller（守夜、留心）和 vigilant（警惕的）"
+      }
+    ],
+    "memoryImage": "拉丁语 vigilāre 是「夜里睁着眼睛站岗」。加上脱离睡梦的前缀再叠上 re-，就把沉睡的人重新拉回清醒状态：闹钟把你叫醒是 réveiller，你自己睁开眼是 se réveiller。把画面放大，沉睡的火山苏醒、旧伤口突然疼起来、或者喊发呆的朋友「清醒点、快动起来！」，全都用 se réveiller。",
+    "simpleTip": "起床两步别弄反：先睁开眼 se réveiller（醒来），再离开床铺 se lever（起床）——Je me suis réveillé à 7 h, mais je me suis levé à 7 h 30.",
+    "family": [
+      {
+        "word": "réveiller",
+        "zh": "叫醒、唤起",
+        "relation": "同族词",
+        "note": "及物动词，如 réveiller quelqu’un（叫醒某人）"
+      },
+      {
+        "word": "un réveil",
+        "zh": "醒来；闹钟",
+        "relation": "派生名词",
+        "note": "一词两用：既指醒来时刻，也指床头闹钟（mettre son réveil 定闹钟）"
+      },
+      {
+        "word": "veiller",
+        "zh": "熬夜、守夜、照看、确保",
+        "relation": "同族词",
+        "note": "保留了核心词干，如 veiller sur un enfant（照看孩子）"
+      },
+      {
+        "word": "éveiller",
+        "zh": "唤起、激发（兴趣／怀疑）",
+        "relation": "同族词",
+        "note": "多用于抽象义，如 éveiller la curiosité（激发好奇心）"
+      }
+    ],
+    "contrast": {
+      "title": "「醒来、起床、回笼觉」辨析",
+      "items": [
+        {
+          "fr": "se réveiller",
+          "zh": "醒来、苏醒",
+          "diff": "指脱离睡眠恢复意识，也可比喻记忆、火山或斗志苏醒"
+        },
+        {
+          "fr": "se lever",
+          "zh": "起床、站起来",
+          "diff": "指身体离开床铺下地，或从椅子上起立"
+        },
+        {
+          "fr": "se rendormir",
+          "zh": "重新睡着、睡回笼觉",
+          "diff": "醒来之后又再次进入睡眠状态"
+        }
+      ]
+    },
+    "derivedCollocations": [
+      {
+        "word": "un réveil",
+        "pos": "阳性名词",
+        "intro": "每天早晨都用得上的高频搭配：",
+        "items": [
+          {
+            "fr": "mettre son réveil à sept heures",
+            "zh": "把闹钟定在七点"
+          },
+          {
+            "fr": "se réveiller en sursaut",
+            "zh": "猛地惊醒"
+          },
+          {
+            "fr": "avoir le réveil difficile",
+            "zh": "有起床气／早上很难清醒"
+          },
+          {
+            "fr": "se réveiller de bonne humeur",
+            "zh": "醒来时心情很好"
+          }
+        ]
+      }
+    ]
+  },
+  "se soigner": {
+    "breakdown": {
+      "formula": "se soigner = se（照料自己）+ soign(er)（护理、治疗 ← soin）",
+      "latin": "由法语 soigner 加反身代词 se 构成；soin（古法语 soing）在词典中多推测与古法兰克语 *sunnja（操心、照管）有关，但更早来源仍有学界讨论",
+      "parts": [
+        {
+          "piece": "se",
+          "meaning": "把照料指向自己",
+          "en": "oneself"
+        },
+        {
+          "piece": "soign- (soin)",
+          "meaning": "细心照料、护理",
+          "en": "soigné"
+        },
+        {
+          "piece": "-er",
+          "meaning": "第一组规则动词词尾",
+          "en": "(verb)"
+        }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "soigné",
+        "note": "英语评论与时尚界直接原样借用法语过去分词 soigné（打理得精致考究的）"
+      }
+    ],
+    "memoryImage": "soin 是一份「细心照看」；把这份细心留给自己，生病时就是老老实实看医生、按时吃药、安心调养，平时则是注重保养、讲究饮食作息。每次朋友感冒，告别时那句最温暖地道的嘱咐正是 Soigne-toi bien !（好好养病，照顾好自己！）。",
+    "simpleTip": "告别生病亲友的万能暖心句：Soigne-toi bien !（对熟人）/ Soignez-vous bien !（对长辈或同事）。记住它指「治疗与调养的过程」，痊愈结果才用 guérir。",
+    "family": [
+      {
+        "word": "soigner",
+        "zh": "治疗、护理、精心打理",
+        "relation": "同族词",
+        "note": "及物动词，既可治病人，也可指精心雕琢细节"
+      },
+      {
+        "word": "un soin",
+        "zh": "照料、细心、护理",
+        "relation": "同族词",
+        "note": "高频搭配 prendre soin de（照顾）、avec soin（细心地）"
+      },
+      {
+        "word": "un soignant",
+        "zh": "医护人员、护理者",
+        "relation": "派生名词",
+        "note": "新闻与医院场景高频词（le personnel soignant 医护团队）"
+      },
+      {
+        "word": "soigné",
+        "zh": "工整精致的、细心打理的",
+        "relation": "派生形容词",
+        "note": "如 un travail soigné（做工精细的作业／作品）"
+      }
+    ],
+    "contrast": {
+      "title": "「治病调养、痊愈、照顾」辨析",
+      "items": [
+        {
+          "fr": "se soigner",
+          "zh": "治病、吃药调养自己",
+          "diff": "强调看医生、服药与自我调理的治疗过程"
+        },
+        {
+          "fr": "se guérir",
+          "zh": "痊愈、彻底摆脱病痛",
+          "diff": "强调病痛或坏习惯最终消除的结果"
+        },
+        {
+          "fr": "prendre soin de",
+          "zh": "照顾、爱护、关照",
+          "diff": "日常关心与照料（家人、宠物、健康），不局限于医疗看病"
+        }
+      ]
+    }
+  },
+  "se trouver": {
+    "breakdown": {
+      "formula": "se trouver = se（被……）+ trouver（找到 ← 通俗拉丁语 *tropāre）",
+      "latin": "trouver 继承自古法语 trover ← 重建通俗拉丁语 *tropāre（原指构思创作变调，引申为发现、找到）",
+      "parts": [
+        {
+          "piece": "se",
+          "meaning": "被动或反身指向主语本身",
+          "en": "be found / find oneself"
+        },
+        {
+          "piece": "trouv-",
+          "meaning": "找到、发现（古法语 trover）",
+          "en": "retrieve / trove"
+        },
+        {
+          "piece": "-er",
+          "meaning": "第一组规则动词词尾",
+          "en": "(verb)"
+        }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "retrieve",
+        "note": "来自古法语 retrover（现代法语 retrouver「重新找回」），保留了「找回、检索」词根"
+      },
+      {
+        "en": "troubadour",
+        "note": "同源奥克语词 trobador（能「找到／创出」诗句的吟游诗人）"
+      }
+    ],
+    "memoryImage": "把「在某地找到它」翻成被动视角——「它就在某地等着被找到」，就自然成了最地道的「位于」（La gare se trouve au nord）！再把主语换成人，「发觉自己身处某个境地」（se trouver en difficulté），或者用无人称 Il se trouve que...，意思就变成「碰巧、恰巧……」。",
+    "simpleTip": "指路或写作文说「位于」，用 se trouver 比干巴巴的 être 更自然高级；顺手背下两个加分句型：il se trouve que...（碰巧……）、se trouver mal（身体不适、晕倒）。",
+    "family": [
+      {
+        "word": "trouver",
+        "zh": "找到；觉得、认为",
+        "relation": "同族词",
+        "note": "基础核心动词，表寻获结果或表达观点"
+      },
+      {
+        "word": "retrouver",
+        "zh": "找回、重逢",
+        "relation": "同族词",
+        "note": "re- + trouver → 重新找到丢失物或与老友相见"
+      },
+      {
+        "word": "se retrouver",
+        "zh": "碰面；最终落得某种处境",
+        "relation": "同族词",
+        "note": "口语约人必用 On se retrouve à midi ?（咱们中午碰面？）"
+      },
+      {
+        "word": "une trouvaille",
+        "zh": "意外好发现、妙点子",
+        "relation": "派生名词",
+        "note": "如 Quelle trouvaille !（真是个绝妙的发现！）"
+      }
+    ],
+    "contrast": {
+      "title": "「位于、身处、碰面」辨析",
+      "items": [
+        {
+          "fr": "se trouver",
+          "zh": "位于、身处、碰巧",
+          "diff": "日常最自然的「位于／身处」，还可作无人称 il se trouve que（碰巧）"
+        },
+        {
+          "fr": "se situer",
+          "zh": "坐落于、处于某区间",
+          "diff": "偏地理方位、书面说明或数据区间定位（se situer entre 10 et 20）"
+        },
+        {
+          "fr": "se retrouver",
+          "zh": "相约碰面；最终处于某境地",
+          "diff": "强调经过一番变化后「结果落得……」，或两人约好在某地汇合"
+        }
+      ]
+    }
+  },
+  "sembler": {
+    "breakdown": {
+      "formula": "sembler ← 晚期拉丁语 similāre（相像、似乎 ← similis「相似的」）",
+      "latin": "继承自古法语 sembler ← 晚期拉丁语 similāre（m 与 l 之间自然增生过渡音 b）",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "resemble",
+        "note": "正宗亲兄弟！英语 resemble 直接借自法语同族词 ressembler（re- + sembler → 长得像）"
+      },
+      {
+        "en": "similar / simulate",
+        "note": "共享拉丁词根 similis（相似的），对应法语 similaire（相似的）、simuler（假装、模拟）"
+      },
+      {
+        "en": "assemble",
+        "note": "来自法语 assembler（ad- + simul「聚到一处」→ 集合、组装），同属拉丁词根族"
+      }
+    ],
+    "memoryImage": "拉丁词根 similis 本义是「看着挺像那么回事」，还留着三分余地不把话说死。所以法语里用 sembler 表达观点特别显教养：比起斩钉截铁说 C’est faux（错了），说 Cela me semble bizarre（这让我觉得有点奇怪）委婉又克制。",
+    "simpleTip": "虚拟式经典考点看有没有「人」：① Il me semble que...（带 me/lui，表个人觉得 → 从句用陈述式：Il me semble qu’il a raison）；② Il semble que...（无间接宾语，表不确定 → 从句通常用虚拟式：Il semble qu’il soit parti）。",
+    "family": [
+      {
+        "word": "ressembler",
+        "zh": "长得像、相似",
+        "relation": "同族词",
+        "note": "必配介词 à，如 Elle ressemble à sa mère（她像她妈妈）"
+      },
+      {
+        "word": "semblable",
+        "zh": "相似的、类似的",
+        "relation": "派生形容词",
+        "note": "如 deux cas semblables（两种类似的情况）"
+      },
+      {
+        "word": "une ressemblance",
+        "zh": "相似之处、相像",
+        "relation": "派生名词",
+        "note": "如 une ressemblance frappante（惊人的相似）"
+      },
+      {
+        "word": "vraisemblable",
+        "zh": "看似可信的、很可能真的",
+        "relation": "同族词",
+        "note": "vrai（真）+ semblable（像）→ 听起来很像真的"
+      }
+    ],
+    "contrast": {
+      "title": "「似乎、显得、看起来」辨析",
+      "items": [
+        {
+          "fr": "sembler",
+          "zh": "似乎、好像（偏判断与推测）",
+          "diff": "较中性书面，强调说话者的印象或判断，常用 il me semble que"
+        },
+        {
+          "fr": "paraître",
+          "zh": "显得、看上去；出版",
+          "diff": "强调从外表流露出的观感（il paraît que 据说），另专指书报出版"
+        },
+        {
+          "fr": "avoir l’air",
+          "zh": "看起来像、显得（口语首选）",
+          "diff": "日常口语最自然亲切，如 Tu as l’air fatigué（你看起来挺累）"
+        }
+      ]
+    }
+  },
+  "sentir": {
+    "breakdown": {
+      "formula": "sentir ← 拉丁语 sentīre（察觉、感受、通过感官意识到）",
+      "latin": "继承自古法语 sentir ← 拉丁语 sentīre（感受、感知）",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "scent",
+        "note": "出人意料的同源词！英语 scent（气味、香气）正是从古法语 sentir 借去的（17世纪英语误添了字母 c）"
+      },
+      {
+        "en": "sense / sensation",
+        "note": "共享拉丁词根 sentīre / sēnsus（感知、感官），对应法语 le sens（感官、方向、意义）"
+      },
+      {
+        "en": "sentiment / resent",
+        "note": "分别对应法语同族词 un sentiment（感情）与 ressentir（内心深切感受到）"
+      }
+    ],
+    "memoryImage": "拉丁语 sentīre 一开始打包了人全部的感官与直觉。在法语里，它最迷人的是「双向嗅觉」：人凑上去闻花香是 Je sens la rose，花或刚出炉的面包自己散发香味同样直接用 Ça sent bon !（真香！）。把触角伸向身体和心里，就是感到冷暖痛痒，加上 se 则是询问身心状态（Je me sens bien）。",
+    "simpleTip": "三大实用铁律：① 闻起来有某种味道直接加名词，不加 de（Ça sent le café 有咖啡味、Ça sent bon 真香）；② 说自己感觉累／开心必用代词式（Je me sens fatigué）；③ 单数现在时掉 t：je sens, tu sens, il sent。",
+    "family": [
+      {
+        "word": "se sentir",
+        "zh": "觉得自己……、感到身心如何",
+        "relation": "派生动词",
+        "note": "后接形容词或副词，如 se sentir mieux（感觉好多了）"
+      },
+      {
+        "word": "ressentir",
+        "zh": "深切感受到、体会到",
+        "relation": "同族词",
+        "note": "多用于抽象情绪或持续痛感，如 ressentir de la joie / une douleur"
+      },
+      {
+        "word": "un sentiment",
+        "zh": "感情、感觉、看法",
+        "relation": "派生名词",
+        "note": "表达内心情感或直觉判断的核心名词"
+      },
+      {
+        "word": "sensible",
+        "zh": "敏感的、易受触动的",
+        "relation": "派生形容词",
+        "note": "注意假朋友！法语 sensible 是「敏感的」，不是英语的「明智的」"
+      }
+    ],
+    "contrast": {
+      "title": "「感觉到、自我感受、深切体会」辨析",
+      "items": [
+        {
+          "fr": "sentir",
+          "zh": "闻到、散发气味、感觉到",
+          "diff": "覆盖嗅觉双向用法及感官直觉（sentir le froid / ça sent bon）"
+        },
+        {
+          "fr": "se sentir",
+          "zh": "自我感觉（身体或情绪状态）",
+          "diff": "主语评价自己的状态，后常接形容词或 bien / mal"
+        },
+        {
+          "fr": "ressentir",
+          "zh": "深切体会到、感到（情绪／痛感）",
+          "diff": "更深入持久的内心体验，不能用于「闻气味」"
+        }
+      ]
+    },
+    "derivedCollocations": [
+      {
+        "word": "un sentiment",
+        "pos": "阳性名词",
+        "intro": "sentir 最常脱口而出的地道口语句型：",
+        "items": [
+          {
+            "fr": "Ça sent bon ! / Ça sent le pain chaud.",
+            "zh": "好香啊！／有热面包的香味。"
+          },
+          {
+            "fr": "Je me sens en pleine forme.",
+            "zh": "我感觉状态好极了。"
+          },
+          {
+            "fr": "sentir le vent tourner",
+            "zh": "察觉风向变了"
+          },
+          {
+            "fr": "avoir le sentiment que",
+            "zh": "总觉得、有种感觉……"
+          }
+        ]
+      }
+    ]
+  },
+  "séparer": {
+    "breakdown": {
+      "formula": "séparer ← 拉丁语 sēparāre = sē-（分开、脱离）+ parāre（安置、安排）",
+      "latin": "借自拉丁语 sēparāre（分开安置、隔开）",
+      "parts": [
+        {
+          "piece": "sé- (sē-)",
+          "meaning": "脱离、各自朝一边",
+          "en": "se- (separate)"
+        },
+        {
+          "piece": "par-er",
+          "meaning": "安置、整理（拉丁 parāre）",
+          "en": "separate / prepare"
+        }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "separate / separation",
+        "note": "完全同源！拉丁语 sēparāre 同时给了英语 separate 和法语 séparer"
+      },
+      {
+        "en": "sever",
+        "note": "同源双生词！英语 sever（切断、断绝）正是 sēparāre 经古法语口语演变（sevrer）后进入英语的"
+      }
+    ],
+    "memoryImage": "sē-（各自往外）+ parāre（放妥当），就像在桌上划开一道清晰的界线，把原本混在一起或挨在一起的人与物安放到两边：一条大河隔开两个国家、厨房里把蛋清和蛋黄分开、劝架把两个人拉开、或者情侣各自转身说再见（se séparer）。",
+    "simpleTip": "记住核心介词 de：① 把甲和乙隔开：séparer A de B（Un mur sépare le jardin de la rue）；② 割舍某物或分手：se séparer de（Je ne veux pas me séparer de ce livre 我舍不得扔这本书）。",
+    "family": [
+      {
+        "word": "se séparer",
+        "zh": "分别、分手、割舍",
+        "relation": "派生动词",
+        "note": "既可指聚会散场告别，也可指伴侣分手"
+      },
+      {
+        "word": "une séparation",
+        "zh": "分离、分手、隔断",
+        "relation": "派生名词",
+        "note": "如 une séparation difficile（艰难的离别／分手）"
+      },
+      {
+        "word": "séparé",
+        "zh": "分开的、独立的",
+        "relation": "派生形容词",
+        "note": "如 deux chambres séparées（两间独立卧室）、lits séparés（双床）"
+      },
+      {
+        "word": "séparément",
+        "zh": "分别地、单独地",
+        "relation": "派生副词",
+        "note": "饭店 AA 结账常问 On peut payer séparément ?（可以分开付吗？）"
+      }
+    ],
+    "contrast": {
+      "title": "「分开、划分、分享」辨析",
+      "items": [
+        {
+          "fr": "séparer",
+          "zh": "分开、隔开、拆散",
+          "diff": "强调在空间、类别或关系上使两者不再相连或不再一起"
+        },
+        {
+          "fr": "diviser",
+          "zh": "划分、等分、使产生分歧",
+          "diff": "强调把一个整体拆成若干份（如除法、分小组）或使人意见分裂"
+        },
+        {
+          "fr": "partager",
+          "zh": "分享、均分、共同拥有",
+          "diff": "强调大家一起享用某物或分担费用与情感"
+        }
+      ]
+    }
+  },
+  "soigner": {
+    "breakdown": {
+      "formula": "soigner = soign-（← 名词 soin「照料、细心」）+ -er",
+      "latin": "由法语名词 soin（古法语 soing）派生；CNRTL 与法兰西学院词典指出更早或与古法兰克语 *sunnja（忧虑、照管）有关，但来源尚存讨论",
+      "parts": [
+        {
+          "piece": "soign- (soin)",
+          "meaning": "细心照料、护理",
+          "en": "soigné"
+        },
+        {
+          "piece": "-er",
+          "meaning": "第一组规则动词词尾",
+          "en": "(verb)"
+        }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "soigné",
+        "note": "英语直接借用法语过去分词 soigné，形容着装、仪容或菜肴「打理得精致考究」"
+      }
+    ],
+    "memoryImage": "抓住母词 soin（细心呵护），soigner 的全部意思就一路贯通：把这份细心放在病人和伤口上，是「治疗、护理」；把这份细心放在穿搭、发音、文章和每一个小细节上，就成了法语里极地道的高级用法——「精心打理、认真雕琢」（soigner sa prononciation / les détails）！",
+    "simpleTip": "千万别只用来看病！写作文或夸人很讲究细节时，用 soigner son travail（把工作做精细）、soigner son apparence（注重仪容）非常地道。",
+    "family": [
+      {
+        "word": "un soin",
+        "zh": "照料、细心、医疗护理",
+        "relation": "同族词",
+        "note": "复数 les soins 常指医疗护理或护肤品"
+      },
+      {
+        "word": "se soigner",
+        "zh": "看病治疗、调养身体",
+        "relation": "派生动词",
+        "note": "探病必说 Soignez-vous bien !"
+      },
+      {
+        "word": "soigné",
+        "zh": "精致考究的、工整细致的",
+        "relation": "派生形容词",
+        "note": "如 une écriture soignée（工整的字迹）"
+      },
+      {
+        "word": "soigneusement",
+        "zh": "仔细地、小心地、精心地",
+        "relation": "派生副词",
+        "note": "如 emballer soigneusement（仔细包装）"
+      }
+    ],
+    "contrast": {
+      "title": "「治疗、治愈、照顾」辨析",
+      "items": [
+        {
+          "fr": "soigner",
+          "zh": "治疗、护理；精心打理",
+          "diff": "指医护治疗或细心雕琢细节，强调投入照料的过程"
+        },
+        {
+          "fr": "guérir",
+          "zh": "治愈、痊愈",
+          "diff": "强调病痛被彻底治好的最终结果"
+        },
+        {
+          "fr": "s’occuper de",
+          "zh": "照管、处理、负责",
+          "diff": "泛指照顾孩子、宠物或经手事务，不带医疗含义"
+        }
+      ]
+    },
+    "derivedCollocations": [
+      {
+        "word": "un soin",
+        "pos": "阳性名词",
+        "intro": "涵盖医疗、日常照护与精致细节的高频组合：",
+        "items": [
+          {
+            "fr": "prendre soin de quelqu’un",
+            "zh": "照顾某人"
+          },
+          {
+            "fr": "avec beaucoup de soin",
+            "zh": "非常细心地"
+          },
+          {
+            "fr": "soigner un rhume / une blessure",
+            "zh": "治疗感冒／处理伤口"
+          },
+          {
+            "fr": "soigner les détails",
+            "zh": "讲究细节、精益求精"
+          }
+        ]
+      }
+    ]
+  },
+  "sortir": {
+    "breakdown": {
+      "formula": "sortir ← 拉丁语 sortīrī（抽签、选定；古法语演变为「外出」的具体路径仍有词源讨论）",
+      "latin": "继承自古法语 sortir，词典追溯至拉丁语 sortīrī（← sors 签、命运），现代「从内到外」义的早期演变路径学界仍有不同假说",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "sortie",
+        "note": "英语直接借自法语派生名词 une sortie（出口、外出；军事上指「出击架次」）"
+      },
+      {
+        "en": "sort",
+        "note": "注意词义大分化！英语 sort（种类、分类）与法语 une sorte 同源拉丁语 sors，但法语动词 sortir 现代只表「出去、拿出」，绝不是「分类」（分类用 trier）",
+        "falseFriend": true
+      }
+    ],
+    "memoryImage": "在脑海里画一道清晰的内外门槛：人跨出门去是「出去、出门消遣」，钥匙从包里跨出来是「掏出」，垃圾和狗狗被带出门是「倒垃圾／遛狗」，新书新电影跨出工作室面向大众是「出版、上映」，两个人常一起出门约会则是 sortir ensemble（谈恋爱）！",
+    "simpleTip": "助动词双轨铁律（和 descendre / monter 一样）：① 自己出去／新片上映（不及物）用 être（Je suis sorti tôt）；② 拿出东西／遛狗（及物带直宾）改用 avoir（J’ai sorti mes clés / le chien）。另必背口语高频 s’en sortir ＝ 脱困、应付得来。",
+    "family": [
+      {
+        "word": "une sortie",
+        "zh": "出口、外出活动、出版上映",
+        "relation": "派生名词",
+        "note": "既指地铁出口（sortie de métro），也指周末出游或电影上映"
+      },
+      {
+        "word": "s’en sortir",
+        "zh": "脱身、撑过来、应付得来",
+        "relation": "固定搭配",
+        "note": "安慰或鼓励人常说 Ne t’inquiète pas, tu vas t’en sortir !"
+      },
+      {
+        "word": "ressortir",
+        "zh": "再次出去、凸显出来、得出",
+        "relation": "同族词",
+        "note": "如 faire ressortir un détail（凸显某个细节）"
+      }
+    ],
+    "derivedCollocations": [
+      {
+        "word": "une sortie",
+        "pos": "阴性名词",
+        "intro": "涵盖出口、社交、影视与脱困的超实用搭配：",
+        "items": [
+          {
+            "fr": "une sortie de secours",
+            "zh": "紧急安全出口"
+          },
+          {
+            "fr": "la sortie d’un film / d’un livre",
+            "zh": "电影上映／新书出版"
+          },
+          {
+            "fr": "sortir le chien / les poubelles",
+            "zh": "遛狗／倒垃圾"
+          },
+          {
+            "fr": "sortir avec quelqu’un",
+            "zh": "和某人约会／谈恋爱"
+          }
+        ]
+      }
+    ]
+  },
+  "souhaiter": {
+    "breakdown": {
+      "formula": "souhaiter = sou-（在……下）+ hait（愿望 ← 古法兰克语 *hait）+ -er",
+      "latin": "继承自古法语 sohaidier（← 名词 sohait「愿望」，由 sous- 与源自古法兰克语 *hait「许诺、热望」的 hait 复合）",
+      "parts": [
+        {
+          "piece": "sou- (sous-)",
+          "meaning": "在……之下、由衷地",
+          "en": "sub-"
+        },
+        {
+          "piece": "hait",
+          "meaning": "古法语「热望、兴致」",
+          "en": "(Frankish root)"
+        },
+        {
+          "piece": "-er",
+          "meaning": "第一组规则动词词尾",
+          "en": "(verb)"
+        }
+      ]
+    },
+    "englishLinks": [],
+    "memoryImage": "souhaiter 里捧着一个人的「心愿（un souhait）」：转向自己时，它是比 vouloir 更温润客气的「希望、想要」（职场邮件或买东西说 Je souhaiterais... 格外得体）；转向别人时，它则是节日、生日、出行前送上的真诚祝福（Je te souhaite bonne chance !）。",
+    "simpleTip": "三大句型要领：① 祝某人某事：souhaiter qch à qn（Je vous souhaite une bonne journée）；② 同一主语接动词不加介词（Je souhaite réserver）；③ 换主语接 que 从句必须用虚拟式（Je souhaite qu’il réussisse）。",
+    "family": [
+      {
+        "word": "un souhait",
+        "zh": "愿望、祝愿",
+        "relation": "同族词",
+        "note": "别人打喷嚏时法国人必说 À tes souhaits !（祝你健康／如愿！）"
+      },
+      {
+        "word": "souhaitable",
+        "zh": "可取的、值得期盼的",
+        "relation": "派生形容词",
+        "note": "常见句型 Il serait souhaitable de...（如果能……就太好了）"
+      }
+    ]
+  },
+  "sourire": {
+    "breakdown": {
+      "formula": "sourire ← 拉丁语 subrīdēre = sub-（稍微、轻轻地）+ rīdēre（笑）",
+      "latin": "继承自拉丁语 subrīdēre（微微一笑、含笑）",
+      "parts": [
+        {
+          "piece": "sou- (sub-)",
+          "meaning": "轻轻地、在表面之下",
+          "en": "sub-"
+        },
+        {
+          "piece": "rire (rīdēre)",
+          "meaning": "笑、发笑",
+          "en": "ridicule / deride"
+        }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "ridicule / ridiculous",
+        "note": "共享拉丁词根 rīdēre（笑）——「令人发笑的」即荒谬可笑（对应法语 ridicule）"
+      },
+      {
+        "en": "deride / derision",
+        "note": "de- + rīdēre → 嘲笑、奚落（对应法语 la dérision）"
+      }
+    ],
+    "memoryImage": "前缀 sou-（轻轻地、在底下）加上 rire（笑），字面就是「在嘴角轻轻藏着一点笑意」——与放声大笑的 rire 一目了然分开！更妙的是，它本身直接就是阳性名词 un sourire（微笑），而且命运或运气也可以向你微笑（La chance lui sourit 运气眷顾他）！",
+    "simpleTip": "三个容易疏忽的小细节：① 朝某人微笑用介词 à（sourire à quelqu’un）；② 过去分词是 souri（没有 t，且永远不变格：Elle m’a souri）；③ 动词与阳性名词完全同形（un grand sourire）。",
+    "family": [
+      {
+        "word": "rire",
+        "zh": "笑、大笑",
+        "relation": "同族词",
+        "note": "去掉 sou- 即为大笑，变位规则完全相同"
+      },
+      {
+        "word": "souriant",
+        "zh": "面带微笑的、爱笑的",
+        "relation": "派生形容词",
+        "note": "夸人亲切热情极常用：une vendeuse très souriante"
+      },
+      {
+        "word": "un rire",
+        "zh": "笑声、大笑",
+        "relation": "同族词",
+        "note": "如 éclater de rire（哈哈大笑起来）、un fou rire（笑场）"
+      }
+    ],
+    "contrast": {
+      "title": "「微笑、大笑、开玩笑」辨析",
+      "items": [
+        {
+          "fr": "sourire",
+          "zh": "微笑（无声或轻柔）",
+          "diff": "嘴角上扬表达善意、愉悦或会心一笑，兼作阳性名词 un sourire"
+        },
+        {
+          "fr": "rire",
+          "zh": "笑、放声大笑",
+          "diff": "发出笑声，rire de qn/qch 可表示取笑或拿某事寻开心"
+        },
+        {
+          "fr": "rigoler",
+          "zh": "哈哈大笑、开玩笑（口语）",
+          "diff": "日常口语极高频，Je rigole ! ＝ 我开玩笑的！／别当真！"
+        }
+      ]
+    },
+    "derivedCollocations": [
+      {
+        "word": "souriant",
+        "pos": "形容词",
+        "intro": "围绕「微笑」最自然动听的日常表达：",
+        "items": [
+          {
+            "fr": "garder le sourire",
+            "zh": "保持微笑、乐观面对"
+          },
+          {
+            "fr": "un grand sourire",
+            "zh": "灿烂的大大微笑"
+          },
+          {
+            "fr": "la chance lui sourit",
+            "zh": "运气眷顾着他"
+          },
+          {
+            "fr": "sourire à quelqu’un",
+            "zh": "朝某人微笑"
+          }
+        ]
+      }
+    ]
+  },
+  "subir": {
+    "breakdown": {
+      "formula": "subir ← 拉丁语 subīre = sub-（在下面、走到……底下）+ īre（走）",
+      "latin": "书面借自拉丁语 subīre（走到重压之下、经受、承担）",
+      "parts": [
+        {
+          "piece": "sub-",
+          "meaning": "在下面、处于承受端",
+          "en": "sub-"
+        },
+        {
+          "piece": "-ir (īre)",
+          "meaning": "走、进入（拉丁语 īre）",
+          "en": "exit / transit"
+        }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "exit / transit",
+        "note": "共享拉丁词根 īre（走）：ex-（出）+ it ＝ 出口，trans-（穿过）+ it ＝ 过境；sub-（在底下）+ īre 就是走到重担底下「经受」"
+      }
+    ],
+    "memoryImage": "拆开词根就是「走到下面去扛着」（sub- 在下 + īre 走）。因此 subir 天生自带强烈的被动承受色彩：城市遭受风暴袭击、企业蒙受损失、员工承受压力，或者病人躺在手术台上接受手术——主语往往没法说不，只能咬牙扛下来。",
+    "simpleTip": "规规矩矩的第二组 -ir 动词（je subis, nous subissons，过去分词 subi）。切记别拿它形容美好体验（开心经历用 vivre），subir 只配不利冲击（损失、压力）或被动检测／手术（subir une opération）。",
+    "family": [
+      {
+        "word": "subi",
+        "zh": "被动承受的、非自愿的",
+        "relation": "派生形容词",
+        "note": "如 un temps partiel subi（被迫接受的非全职工作）"
+      },
+      {
+        "word": "subit",
+        "zh": "突然的、骤然的",
+        "relation": "同族词",
+        "note": "源自拉丁语 subīre 的过去分词 subitus（悄然降临的）"
+      },
+      {
+        "word": "subitement",
+        "zh": "突然地、骤然地",
+        "relation": "派生副词",
+        "note": "如 s’arrêter subitement（突然停住）"
+      }
+    ],
+    "contrast": {
+      "title": "「遭受、受苦、忍受」辨析",
+      "items": [
+        {
+          "fr": "subir",
+          "zh": "遭受、经受、接受（手术／测试）",
+          "diff": "强调客观处于被动承受端，常接损失、压力、变化、手术"
+        },
+        {
+          "fr": "souffrir",
+          "zh": "受苦、感到痛苦、患病",
+          "diff": "强调身体或心理上真切感受到的痛楚（souffrir du dos / de la chaleur）"
+        },
+        {
+          "fr": "supporter",
+          "zh": "忍受、经得起、支撑",
+          "diff": "强调一个人的忍耐限度（Je ne le supporte plus 我受不了他了）"
+        }
+      ]
+    }
+  },
+  "suffire": {
+    "breakdown": {
+      "formula": "suffire ← 拉丁语 sufficere = sub-（在底下补足）+ facere（做）",
+      "latin": "借自拉丁语 sufficere（补足所需、够用；sub- 在 f 前同化为 suf-，facere 元音弱化为 -fic-）",
+      "parts": [
+        {
+          "piece": "suf- (sub-)",
+          "meaning": "在底下垫足、补充",
+          "en": "suf- (suffice)"
+        },
+        {
+          "piece": "-fire (facere)",
+          "meaning": "做、使达成",
+          "en": "sufficient / factory"
+        }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "suffice / sufficient",
+        "note": "同源全套对应！分别对应法语 suffire（足够）、suffisant（足够的）、insuffisant（不足的）"
+      },
+      {
+        "en": "factory / effect",
+        "note": "共享拉丁词根 facere（做），在复合词里变身为 -fic- / -fire"
+      }
+    ],
+    "memoryImage": "字面是「从底下把缺口补做圆满」，刚好满足所需就是 suffire。法国人日常生活每天都在刷它的三板斧：制止喧闹喊 Ça suffit !（够了！行了！），给极简教程说 Il suffit de...（只要……就行），拒绝加菜说 Merci, ça me suffit（谢谢，这些我就够了）。",
+    "simpleTip": "四大高频要点：① Ça suffit !（够了！别闹了！）；② Il suffit de + 不定式（只需要……就够了）；③ Il suffit que + 虚拟式（只要……就行）；④ 过去分词是 suffi（没有 t！），nous suffisons。",
+    "family": [
+      {
+        "word": "suffisant",
+        "zh": "足够的；自满傲慢的",
+        "relation": "派生形容词",
+        "note": "形容物是「足够」，形容人时常带贬义指「沾沾自喜、傲慢」"
+      },
+      {
+        "word": "insuffisant",
+        "zh": "不足的、不够格的",
+        "relation": "反义词",
+        "note": "加否定前缀 in-，成绩评语常见「尚有欠缺」"
+      },
+      {
+        "word": "suffisamment",
+        "zh": "足够地、充分地",
+        "relation": "派生副词",
+        "note": "可修饰动词或形容词，如 suffisamment grand（足够大）"
+      }
+    ],
+    "contrast": {
+      "title": "「足够、够了、缺少」辨析",
+      "items": [
+        {
+          "fr": "suffire",
+          "zh": "足够、够用（动词）",
+          "diff": "作谓语动词，说明数量或条件已经达标（Dix minutes suffisent）"
+        },
+        {
+          "fr": "assez",
+          "zh": "足够地、相当（副词）",
+          "diff": "作副词修饰形容词或接 de + 名词（assez de temps 足够时间）"
+        },
+        {
+          "fr": "manquer",
+          "zh": "缺少、不够（反义动词）",
+          "diff": "表示达不到所需分量（Il manque deux chaises 还差两把椅子）"
+        }
+      ]
+    }
+  },
+  "suivre": {
+    "breakdown": {
+      "formula": "suivre ← 通俗拉丁语 *sequere（古典拉丁语 sequī「跟随」）",
+      "latin": "继承自古法语 sivre / suivre ← 通俗拉丁语 *sequere（跟随）",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "sequence / consequence",
+        "note": "共享拉丁词根 sequī（跟随）：按顺序跟着排叫 séquence，跟着发生的后果叫 conséquence"
+      },
+      {
+        "en": "pursue / suite",
+        "note": "借自法语同族词 poursuivre（追随、继续）和 une suite（套房、续集、后续）"
+      },
+      {
+        "en": "sue",
+        "note": "英语「起诉」sue 竟源于古法语 suivre（在法庭上穷追不舍地追诉）！"
+      }
+    ],
+    "memoryImage": "画一条向前延伸的线，你紧贴着它一路往下走：脚跟在别人后面是「跟随」，沿着大道直走是「顺着走」，大脑紧贴老师讲解是「听懂、跟得上」，每周按时走进教室是「修课（suivre un cours）」，手机上点关注博主同样叫 suivre un compte！",
+    "simpleTip": "两大必记陷阱：① 现在时单数是 je suis, tu suis, il suit——和 être 的 je suis 长得一模一样，千万看语境分清（Je te suis ＝ 我跟着你／我听懂了）；② 上课、接受疗程、关注新闻直接用 suivre，不加介词（suivre un cours / un traitement）。",
+    "family": [
+      {
+        "word": "la suite",
+        "zh": "后续、续集、套房",
+        "relation": "派生名词",
+        "note": "衍生出超高频短语 tout de suite（立刻）和 par la suite（随后）"
+      },
+      {
+        "word": "suivant",
+        "zh": "下一个的、随后的",
+        "relation": "派生形容词",
+        "note": "排队叫号常用 Au suivant !（下一位！）"
+      },
+      {
+        "word": "poursuivre",
+        "zh": "追赶、继续进行",
+        "relation": "同族词",
+        "note": "pour- + suivre，如 poursuivre ses études（继续深造）"
+      },
+      {
+        "word": "un suivi",
+        "zh": "跟进、随访、追踪",
+        "relation": "派生名词",
+        "note": "过去分词名词化，如 un suivi médical（医疗随访）、suivi de colis（快递追踪）"
+      }
+    ],
+    "contrast": {
+      "title": "「跟随、陪伴、追赶」辨析",
+      "items": [
+        {
+          "fr": "suivre",
+          "zh": "跟随、顺着走、上课、关注",
+          "diff": "强调一前一后紧跟着路线、课程、规则或思路推进"
+        },
+        {
+          "fr": "accompagner",
+          "zh": "陪伴、陪同",
+          "diff": "强调并肩同行作伴或送某人去某处，不强调一前一后"
+        },
+        {
+          "fr": "poursuivre",
+          "zh": "追赶、继续坚持",
+          "diff": "字面更有「穷追不舍」之势，也常指持续推进学业、对话或事业"
+        }
+      ]
+    },
+    "derivedCollocations": [
+      {
+        "word": "la suite",
+        "pos": "阴性名词",
+        "intro": "从生活、学习到社交媒体的高频核心搭配：",
+        "items": [
+          {
+            "fr": "suivre un cours / une formation",
+            "zh": "上一门课／参加培训"
+          },
+          {
+            "fr": "suivre un conseil / une recette",
+            "zh": "听从建议／照菜谱做"
+          },
+          {
+            "fr": "tout de suite",
+            "zh": "立刻、马上"
+          },
+          {
+            "fr": "à suivre",
+            "zh": "未完待续"
+          }
+        ]
+      }
+    ]
+  },
+  "téléphoner": {
+    "breakdown": {
+      "formula": "téléphoner = télé-（遥远）+ phon-（声音）+ -er",
+      "latin": "由19世纪复合名词 téléphone（← 古希腊语 têle「远」+ phōnḗ「声音」）加动词词尾 -er 构成",
+      "parts": [
+        {
+          "piece": "télé-",
+          "meaning": "远距离的（希腊语 têle）",
+          "en": "tele-"
+        },
+        {
+          "piece": "-phon-",
+          "meaning": "声音（希腊语 phōnḗ）",
+          "en": "phone / microphone"
+        },
+        {
+          "piece": "-er",
+          "meaning": "第一组规则动词词尾",
+          "en": "(verb)"
+        }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "telephone / phone",
+        "note": "同属19世纪以古希腊语词根「远＋声」造出的国际科技词"
+      },
+      {
+        "en": "television / telescope",
+        "note": "共享希腊前缀 télé-（远距离）：远看（télévision 电视）、远望（télescope 望远镜）"
+      },
+      {
+        "en": "microphone / symphony",
+        "note": "共享希腊词根 phōnḗ（声音）：放大微声（microphone）、和谐共鸣（symphonie）"
+      }
+    ],
+    "memoryImage": "字面就是「把声音传到远方」。法语把「用电话传声」直接做成了不及物动词，所以一定要用介词 à 给声音指明目的地——téléphoner à ma mère（把电话声音传给妈妈），记住这条逻辑就永远不会把介词漏掉！",
+    "simpleTip": "必考介词铁律：téléphoner à quelqu’un 用间接宾语代词 lui / leur（Je lui ai téléphoné），千万别和直接宾语动词 appeler（Je l’ai appelé）搞混！互相通电话 Ils se sont téléphoné 过去分词也不加 s。",
+    "family": [
+      {
+        "word": "un téléphone",
+        "zh": "电话、手机",
+        "relation": "同族词",
+        "note": "口语称手机常用 un téléphone portable 或简称 un portable"
+      },
+      {
+        "word": "téléphonique",
+        "zh": "电话的",
+        "relation": "派生形容词",
+        "note": "如 un appel téléphonique（一通电话）、une cabine téléphonique（电话亭）"
+      },
+      {
+        "word": "la télévision",
+        "zh": "电视",
+        "relation": "同族词",
+        "note": "共享希腊前缀 télé-（远距离）"
+      }
+    ],
+    "contrast": {
+      "title": "「打电话、回电话」辨析",
+      "items": [
+        {
+          "fr": "téléphoner",
+          "zh": "打电话（必配 à）",
+          "diff": "专指通电话，后接人必须用介词 à（téléphoner à Paul / lui téléphoner）"
+        },
+        {
+          "fr": "appeler",
+          "zh": "叫、称呼、打电话（直接宾语）",
+          "diff": "口语更短更常用，直接接人名或直宾代词（appeler Paul / l’appeler）"
+        },
+        {
+          "fr": "rappeler",
+          "zh": "回电话、再打一次",
+          "diff": "接直接宾语，Je te rappelle plus tard ＝ 我待会儿回你电话"
+        }
+      ]
+    }
+  },
+  "tenir": {
+    "breakdown": {
+      "formula": "tenir ← 拉丁语 tenēre（握住、持有、保持）",
+      "latin": "继承自古法语 tenir ← 拉丁语 tenēre（握、持、保持）",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "retain / contain / maintain / obtain",
+        "note": "英语一整排学术核心动词全部借自法语 tenir 衍生家族：retenir / contenir / maintenir / obtenir！"
+      },
+      {
+        "en": "tenant / lieutenant",
+        "note": "tenant（房客，原意「持有租约者」）即法语现在分词；lieutenant 来自法语 lieu + tenant（替长官「守住位置」的人 → 中尉）"
+      },
+      {
+        "en": "tenacious",
+        "note": "共享拉丁词根 tenēre（紧抓不松手的 → 顽强的，对应法语 tenace）"
+      }
+    ],
+    "memoryImage": "攥紧拳头，把一样东西牢牢「握在手里、稳在原位」——tenir 几十种神级用法全从这一只握紧的手生长出来！手抓伞是「拿着」，把一家小店握在手里打理是「经营」，守住诺言不松口是「信守」，暴风雨里站稳或电池够用是「撑住」，心里紧紧攥着某件事不放则是 tenir à（非常看重、执意要）！",
+    "simpleTip": "四大王牌用法打包背：① Tiens ! / Tenez !（递东西「拿着」，或惊讶「咦！真巧！」）；② tenir à + 名词／不定式（珍视、执意要：Je tiens à venir）；③ tenir compte de（考虑到）；④ 变位仿 venir，但复合过去时用 avoir（J’ai tenu）。",
+    "family": [
+      {
+        "word": "retenir",
+        "zh": "留住、记住、预订",
+        "relation": "同族词",
+        "note": "re-（往回）+ tenir → 拉住不放、记在脑海里"
+      },
+      {
+        "word": "contenir",
+        "zh": "包含、容纳、克制",
+        "relation": "同族词",
+        "note": "con-（共同）+ tenir → 拢在一起装下"
+      },
+      {
+        "word": "maintenir",
+        "zh": "维持、保持、坚持认为",
+        "relation": "同族词",
+        "note": "main（手）+ tenir（握）→ 用手稳稳托住维持"
+      },
+      {
+        "word": "soutenir",
+        "zh": "支撑、支持、声援",
+        "relation": "同族词",
+        "note": "sous-（在下面）+ tenir → 从底下托住支持"
+      },
+      {
+        "word": "obtenir",
+        "zh": "获得、取得",
+        "relation": "同族词",
+        "note": "ob- + tenir → 争取到手"
+      }
+    ],
+    "contrast": {
+      "title": "「拿着、拿取、保管」辨析",
+      "items": [
+        {
+          "fr": "tenir",
+          "zh": "握住、拿着、保持、坚持",
+          "diff": "强调已经抓在手里稳住不放的持续状态，也表经营、撑住、重视"
+        },
+        {
+          "fr": "prendre",
+          "zh": "拿起、取走、乘坐",
+          "diff": "强调伸手把东西拿到手里的瞬间动作"
+        },
+        {
+          "fr": "garder",
+          "zh": "保留、保管、看护",
+          "diff": "强调留存不丢、照看小孩或替人保存物品"
+        }
+      ]
+    },
+    "derivedCollocations": [
+      {
+        "word": "une tenue",
+        "pos": "阴性名词",
+        "intro": "由 tenir 过去分词派生的名词（着装、仪态、举办）及最常用短语：",
+        "items": [
+          {
+            "fr": "une tenue correcte / de sport",
+            "zh": "得体的着装／运动装"
+          },
+          {
+            "fr": "tenir sa promesse",
+            "zh": "信守承诺"
+          },
+          {
+            "fr": "tenir compte de quelque chose",
+            "zh": "把某事考虑在内"
+          },
+          {
+            "fr": "tenir le coup",
+            "zh": "顶住、撑过去"
+          }
+        ]
+      }
+    ]
+  },
+  "tomber": {
+    "breakdown": {
+      "formula": "tomber ← 古法语 tumber / tomber（翻跟斗、跌落；词源多归于拟声词根 *tumb- 或日耳曼语源）",
+      "latin": "继承自古法语 tumber（翻滚、摔落）；CNRTL 指出词源可能为模拟重物坠地声的词根 *tumb- 或与日耳曼语同源",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "tumble",
+        "note": "古法语 tumber 原意即「翻跟斗、滚落」，与英语 tumble（翻滚跌倒）同源或平行演变"
+      },
+      {
+        "en": "tomb",
+        "note": "拼写假朋友！英语 tomb（法语 une tombe 坟墓）源自希腊语 týmbos（土冢），与动词 tomber 词源毫无关系",
+        "falseFriend": true
+      }
+    ],
+    "memoryImage": "脑海里响起一声「咚（tumb）！」的坠地声：落叶飘落、下雨下雪、人滑倒、夜幕低垂（la nuit tombe），全是从高往下掉。法国人还爱把「突然栽进某种状态」画成摔进去：生病是 tomber malade，坠入爱河是 tomber amoureux，汽车抛锚是 tomber en panne！",
+    "simpleTip": "复合过去时永远用 être（Elle est tombée）！顺手收下三句超地道口语：① tomber sur quelqu’un（偶遇某人）；② Ça tombe bien !（来得太巧了！）；③ Laisse tomber !（算了吧、别费劲了！）。",
+    "family": [
+      {
+        "word": "retomber",
+        "zh": "再次落下、重新陷入",
+        "relation": "派生动词",
+        "note": "如 retomber malade（旧病复发／再次病倒）"
+      },
+      {
+        "word": "la tombée",
+        "zh": "降临（尤指夜幕）",
+        "relation": "派生名词",
+        "note": "经典书面搭配 à la tombée de la nuit（夜幕降临时）"
+      },
+      {
+        "word": "les retombées",
+        "zh": "后续影响、后果、收益",
+        "relation": "派生名词",
+        "note": "常以阴性复数出现，如 des retombées positives（积极的后续反响）"
+      }
+    ],
+    "derivedCollocations": [
+      {
+        "word": "retomber",
+        "pos": "动词",
+        "intro": "法语口语里出镜率极高的 tomber 固定搭配：",
+        "items": [
+          {
+            "fr": "tomber malade / tomber amoureux",
+            "zh": "病倒／坠入爱河"
+          },
+          {
+            "fr": "tomber en panne",
+            "zh": "（车、机器）出故障、抛锚"
+          },
+          {
+            "fr": "tomber sur quelqu’un",
+            "zh": "碰巧遇到某人"
+          },
+          {
+            "fr": "Ça tombe bien ! / Laisse tomber !",
+            "zh": "正巧！／算了吧！"
+          }
+        ]
+      }
+    ]
+  },
+  "tourner": {
+    "breakdown": {
+      "formula": "tourner ← 拉丁语 tornāre（用车床旋转加工 ← tornus「车床」← 古希腊语 tórnos）",
+      "latin": "继承自古法语 torner / tourner ← 拉丁语 tornāre（旋转加工、转动）",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "turn",
+        "note": "完全同源！英语 turn 同样源自拉丁语 tornāre 与古法语 torner"
+      },
+      {
+        "en": "tour / detour / tournament",
+        "note": "全套来自法语同族词：un tour（转一圈、游览）、un détour（绕道）、un tournoi（锦标赛）"
+      }
+    ],
+    "memoryImage": "古时候木匠踩着车床让木头飞速「转动」，这就是 tourner 的起点：开车左转、地球公转、翻过书页、用勺子搅匀酱汁都是转。最有趣的是「拍电影（tourner un film）」——早年电影摄影机全靠摄影师手摇曲柄一圈圈转着走胶片，这个词就这样留了下来！牛奶放坏、事情变糟则是「风向一转、走偏了」（tourner mal）。",
+    "simpleTip": "四句高能搭配一次收齐：① tourner à gauche / à droite（左转／右转）；② tourner un film（拍电影）；③ tourner la page（翻篇、开启新生活）；④ la tête me tourne（我头晕）。",
+    "family": [
+      {
+        "word": "un tour",
+        "zh": "一圈、散步、轮次、魔术",
+        "relation": "派生名词",
+        "note": "阳性名词（注意阴性 une tour 是「塔」！），faire un tour（逛一圈）"
+      },
+      {
+        "word": "un tournant",
+        "zh": "弯道、转折点",
+        "relation": "派生名词",
+        "note": "如 un tournant décisif（决定性的转折点）"
+      },
+      {
+        "word": "un tournage",
+        "zh": "影视拍摄、片场",
+        "relation": "派生名词",
+        "note": "如 le tournage d’une série（一部剧的拍摄）"
+      },
+      {
+        "word": "retourner",
+        "zh": "返回、翻过来",
+        "relation": "同族词",
+        "note": "re-（回）+ tourner → 掉头回去或把东西翻面"
+      },
+      {
+        "word": "se tourner",
+        "zh": "转身、转向求助",
+        "relation": "派生动词",
+        "note": "如 se tourner vers quelqu’un（转向某人求助）"
+      }
+    ],
+    "contrast": {
+      "title": "「转向、返回、回来」辨析",
+      "items": [
+        {
+          "fr": "tourner",
+          "zh": "转弯、旋转、拍摄、翻页",
+          "diff": "原地打转、改变行进方向、翻页或手摇拍摄电影"
+        },
+        {
+          "fr": "retourner",
+          "zh": "返回（某地）、翻面",
+          "diff": "回到去过的别处（不朝向说话人），及物时指把物体翻过来"
+        },
+        {
+          "fr": "revenir",
+          "zh": "回来（朝向说话人）",
+          "diff": "强调回到说话人此刻所在的原地，复合过去时用 être"
+        }
+      ]
+    },
+    "derivedCollocations": [
+      {
+        "word": "un tournage",
+        "pos": "阳性名词",
+        "intro": "涵盖指路、影视与比喻的高频表达：",
+        "items": [
+          {
+            "fr": "tourner un film / une scène",
+            "zh": "拍电影／拍一场戏"
+          },
+          {
+            "fr": "tourner la page",
+            "zh": "翻过这一页、重新开始"
+          },
+          {
+            "fr": "tourner autour du pot",
+            "zh": "拐弯抹角、绕圈子"
+          },
+          {
+            "fr": "ça tourne mal",
+            "zh": "事情往坏的方向发展了"
+          }
+        ]
+      }
+    ]
+  },
+  "tousser": {
+    "breakdown": {
+      "formula": "tousser ← 拉丁语 tussīre（咳嗽 ← 名词 tussis）",
+      "latin": "继承自拉丁语 tussīre，经古法语 toussir 类推改为第一组词尾 tousser",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "antitussive",
+        "note": "药盒与医学常见词 antitussive（止咳药，法语 antitussif）完整保留了拉丁词根 tussis（咳嗽）"
+      }
+    ],
+    "memoryImage": "tousser 读起来短促带气声，正像喉咙发痒咳出一声。看医生时它总和阴性名词 la toux（咳嗽）成对出场；法国人还会幽默地拿它形容老旧发动机一顿一顿发喘——le moteur tousse（引擎突突咳嗽了）！",
+    "simpleTip": "拼写双胞胎别弄混：动词用双 s（tousser，je tousse），名词是阴性且以不发音 x 结尾（une toux sèche 干咳、un sirop contre la toux 止咳糖浆）。",
+    "family": [
+      {
+        "word": "la toux",
+        "zh": "咳嗽（症状或声响）",
+        "relation": "同族词",
+        "note": "阴性名词，词尾 x 不发音，如 avoir une grosse toux（咳得厉害）"
+      },
+      {
+        "word": "toussoter",
+        "zh": "轻咳、时不时干咳两声",
+        "relation": "派生动词",
+        "note": "后缀 -oter 表示轻微而反复的动作，常用于清嗓子或提醒别人"
+      }
+    ],
+    "contrast": {
+      "title": "「感冒症状动作」辨析",
+      "items": [
+        {
+          "fr": "tousser",
+          "zh": "咳嗽",
+          "diff": "喉咙或气管受刺激引发的咳嗽动作"
+        },
+        {
+          "fr": "éternuer",
+          "zh": "打喷嚏",
+          "diff": "鼻腔受刺激打喷嚏，旁人常礼貌回应 À tes souhaits !"
+        },
+        {
+          "fr": "se moucher",
+          "zh": "擤鼻涕",
+          "diff": "拿纸巾（un mouchoir）擤鼻子"
+        }
+      ]
+    }
+  },
+  "travailler": {
+    "breakdown": {
+      "formula": "travailler ← 通俗拉丁语 *tripāliāre（使受苦 ← 晚期拉丁语 tripālium「三根木桩的受苦架」）",
+      "latin": "继承自古法语 travaillier（折磨、辛劳），TLFi 与 CNRTL 追溯至通俗拉丁语 *tripāliāre ← tripālium（trēs 三 + pālus 木桩）",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "travel",
+        "note": "最著名的词源反转！英语 travel（旅行）竟直接借自古法语 travail（艰苦辛劳）——中世纪远行颠簸受罪，简直跟受刑一样辛苦"
+      },
+      {
+        "en": "travail",
+        "note": "英语书面词 travail（劳苦、艰辛）仍保留了古法语最原始的「吃苦」含义"
+      }
+    ],
+    "memoryImage": "每一个打工人听到都会会心一笑的真实词源：travailler 最初竟然来自「三根木桩构成的受苦刑具（tripālium）」！从古时候的「费劲受苦」，一路演变成今天的「工作、下功夫」。别忘了在法国校园里，学生在图书馆复习功课、练琴、死磕法语语法，也统统叫 travailler！",
+    "simpleTip": "两大实用提醒：① 学生说「我在复习／写作业」，用 Je travaille 或 Je travaille mon français 比生硬的 étudier 更贴近日常；② 及物用法 Cette question me travaille ＝ 这个问题一直困扰着我、在我脑子里打转。",
+    "family": [
+      {
+        "word": "un travail",
+        "zh": "工作、作业、劳动",
+        "relation": "派生名词",
+        "note": "注意不规则复数 les travaux（工程、施工、学术研究）"
+      },
+      {
+        "word": "un travailleur",
+        "zh": "劳动者、勤奋的人",
+        "relation": "派生名词",
+        "note": "阴性 une travailleuse，也可作形容词表「勤劳用功的」"
+      },
+      {
+        "word": "retravailler",
+        "zh": "重新加工、修改、重新工作",
+        "relation": "派生动词",
+        "note": "如 retravailler un texte（反复打磨一篇文章）"
+      },
+      {
+        "word": "le télétravail",
+        "zh": "远程办公、居家办公",
+        "relation": "同族词",
+        "note": "télé-（远程）+ travail，当代职场超高频词"
+      }
+    ],
+    "contrast": {
+      "title": "「工作、攻读、搬砖」辨析",
+      "items": [
+        {
+          "fr": "travailler",
+          "zh": "工作、用功学习、打磨技能",
+          "diff": "使用面最广，既指上班挣钱，也指学生复习做题或精进技艺"
+        },
+        {
+          "fr": "étudier",
+          "zh": "攻读（专业）、研究（课题）",
+          "diff": "强调系统学习某学科或深入分析一个方案，不指普通上班干活"
+        },
+        {
+          "fr": "bosser",
+          "zh": "干活、拼命学（口语）",
+          "diff": "法国日常口语超高频，语气轻松接地气，相当于中文「搬砖／肝作业」"
+        }
+      ]
+    },
+    "derivedCollocations": [
+      {
+        "word": "un travail",
+        "pos": "阳性名词",
+        "intro": "职场与学业中最常用的核心组合：",
+        "items": [
+          {
+            "fr": "travailler à temps plein / partiel",
+            "zh": "全职工作／兼职工作"
+          },
+          {
+            "fr": "travailler son français / son accent",
+            "zh": "下功夫练法语／练口音"
+          },
+          {
+            "fr": "être en travaux",
+            "zh": "正在施工翻修"
+          },
+          {
+            "fr": "faire du télétravail",
+            "zh": "居家远程办公"
+          }
+        ]
+      }
+    ]
+  },
+  "traverser": {
+    "breakdown": {
+      "formula": "traverser ← 通俗拉丁语 *trāversāre = trāns-（跨越）+ vers-（转向、横斜）+ -er",
+      "latin": "继承自古法语 traverser ← 通俗拉丁语 *trāversāre，源自拉丁语 trānsversus（横穿的 ← trāns- + vertere「转」）",
+      "parts": [
+        {
+          "piece": "tra- (trāns-)",
+          "meaning": "跨越、从一侧到另一侧",
+          "en": "trans-"
+        },
+        {
+          "piece": "vers-",
+          "meaning": "朝向、横转（拉丁 vertere）",
+          "en": "traverse / reverse"
+        },
+        {
+          "piece": "-er",
+          "meaning": "第一组规则动词词尾",
+          "en": "(verb)"
+        }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "traverse",
+        "note": "直接借自法语 traverser（横穿、穿越）"
+      },
+      {
+        "en": "transverse",
+        "note": "保留了原始拉丁语 trānsversus（横向的）的完整形态"
+      },
+      {
+        "en": "reverse / convert",
+        "note": "共享拉丁词根 vertere / vers-（转），同族法语词包括 renverser（撞翻）、verser（倾倒）"
+      }
+    ],
+    "memoryImage": "画一条笔直的线，从左边稳稳跨到右边——这就是 traverser！在街上横过马路、走过石桥、穿城而过是空间上的穿越；放大到人生，咬牙熬过一段低谷或经济危机是时间上的穿越（traverser une période difficile）；连一个灵感突然从脑海划过，也是 une idée m’a traversé l’esprit！",
+    "simpleTip": "两条铁律绝不出错：① traverser 是直接及物动词，后面直接加地点，绝不加介词（traverser la rue / le pont）；② 复合过去时永远用 avoir（J’ai traversé la place），别和 passer 混淆！",
+    "family": [
+      {
+        "word": "une traversée",
+        "zh": "横渡、穿越（航程或路程）",
+        "relation": "派生名词",
+        "note": "如 la traversée de la Manche（横渡英吉利海峡）"
+      },
+      {
+        "word": "à travers",
+        "zh": "穿过、透过、遍及",
+        "relation": "固定搭配",
+        "note": "常用介词短语，如 regarder à travers la fenêtre（透过窗户看）"
+      },
+      {
+        "word": "de travers",
+        "zh": "歪斜地、不对劲地",
+        "relation": "固定搭配",
+        "note": "如 avaler de travers（呛到）、regarder quelqu’un de travers（斜眼瞪人）"
+      },
+      {
+        "word": "retraverser",
+        "zh": "再次穿过",
+        "relation": "派生动词",
+        "note": "re- + traverser，如 retraverser la rue（再过一次马路）"
+      }
+    ],
+    "contrast": {
+      "title": "「横穿、途经、擦肩」辨析",
+      "items": [
+        {
+          "fr": "traverser",
+          "zh": "横穿、穿越、经历（时期）",
+          "diff": "强调从一侧直跨到另一侧，直接接宾语且复合过去时用 avoir"
+        },
+        {
+          "fr": "passer par",
+          "zh": "途经、路过某地",
+          "diff": "强调路线中顺道经过某点，须配介词 par，用 être"
+        },
+        {
+          "fr": "croiser",
+          "zh": "擦肩偶遇、交叉",
+          "diff": "指两人迎面碰上或两条路交叉，如 croiser un collègue"
+        }
+      ]
+    },
+    "derivedCollocations": [
+      {
+        "word": "une traversée",
+        "pos": "阴性名词",
+        "intro": "空间与抽象人生场景的高频组合：",
+        "items": [
+          {
+            "fr": "traverser la rue au passage piéton",
+            "zh": "走人行横道过马路"
+          },
+          {
+            "fr": "traverser une période difficile",
+            "zh": "度过一段艰难时期"
+          },
+          {
+            "fr": "une idée lui traverse l’esprit",
+            "zh": "一个念头掠过他的脑海"
+          },
+          {
+            "fr": "la traversée du désert",
+            "zh": "穿越沙漠；比喻事业低谷期"
+          }
+        ]
+      }
+    ]
+  },
+  "trier": {
+    "breakdown": {
+      "formula": "trier ← 古法语 trier（挑选、筛分；学者多推测源自通俗拉丁语 *trītāre「脱粒去壳」）",
+      "latin": "继承自古法语 trier（挑选、分拣）；CNRTL 与 TLFi 指出更早起源存有讨论，主流假说联系拉丁语 terere / trītus（研磨、筛除谷壳）",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "triage",
+        "note": "铁证借词！英语急诊医学与管理学常用词 triage（分诊、按优先级分类）直接原样借自法语派生名词 le triage！"
+      }
+    ],
+    "memoryImage": "把一大筐混杂的东西摊开在桌面上，一双巧手把它们按种类或好坏逐一挑开、各归其位：在法国租房生活第一课就是 trier les déchets（垃圾分类，对应名词 le tri sélectif）！整理满箱旧照、筛选求职简历、挑出新鲜樱桃，全都用 trier。",
+    "simpleTip": "法国生活必备搭配打包记：trier les déchets（垃圾分类）、le tri sélectif（分类回收）；地道成语 trié sur le volet ＝ 精挑细选、万里挑一的！",
+    "family": [
+      {
+        "word": "le tri",
+        "zh": "分类、分拣",
+        "relation": "派生名词",
+        "note": "如 faire le tri dans ses affaires（断舍离、整理筛选东西）"
+      },
+      {
+        "word": "le triage",
+        "zh": "分拣、急诊分诊、铁路编组",
+        "relation": "派生名词",
+        "note": "英语 triage 的直接源词"
+      },
+      {
+        "word": "trié",
+        "zh": "经筛选的",
+        "relation": "派生形容词",
+        "note": "常见于固定搭配 trié sur le volet（精挑细选的）"
+      }
+    ],
+    "contrast": {
+      "title": "「分拣、归档、收拾」辨析",
+      "items": [
+        {
+          "fr": "trier",
+          "zh": "分拣、筛选、垃圾分类",
+          "diff": "把混杂物按类别或优劣挑出来，决定留什么、归哪一类"
+        },
+        {
+          "fr": "classer",
+          "zh": "归档、按序排列、分级",
+          "diff": "强调按字母、日期、名次或系统标准井井有条地归类排序"
+        },
+        {
+          "fr": "ranger",
+          "zh": "收拾、整理归位",
+          "diff": "把散落凌乱的物品放回原位，让房间或桌面恢复整洁"
+        }
+      ]
+    }
+  },
+  "trouver": {
+    "breakdown": {
+      "formula": "trouver ← 古法语 trover ← 重建通俗拉丁语 *tropāre（创作曲调 → 想出、找到）",
+      "latin": "CNRTL 追溯至重建通俗拉丁语 *tropāre（由拉丁语 tropus「变调、修辞格」衍生，经「构思出」演变为「找到」）",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "retrieve",
+        "note": "经古法语 retrover（现代法语 retrouver「重新找回」）进入英语，意思正是「找回、检索」"
+      },
+      {
+        "en": "troubadour",
+        "note": "同源奥克语词 trobador，字面就是「能找到／创出诗句的人」→ 中世纪吟游诗人"
+      },
+      {
+        "en": "treasure trove",
+        "note": "英语短语中的 trove 来自盎格鲁-法语 trové（被「找到」的宝藏）"
+      }
+    ],
+    "memoryImage": "从中世纪吟游诗人灵光一闪「找到绝妙诗句」，一路走进现代法语的日常：chercher 只是到处翻找的动作，trouver 才是手里握住结果的「找到」！而且大脑对一个人、一部电影「得出判断结论」，法语同样用 trouver——Je trouve ce film génial（我觉得这部电影超棒）！",
+    "simpleTip": "发表评价的超级实用句型：① trouver + 名词 + 形容词（Je trouve cette ville charmante 我觉得这座城市很迷人）；② trouver que + 陈述式（肯定句：Je trouve qu’il fait beau），否定或疑问时后接从句常用虚拟式（Je ne trouve pas que ce soit cher）。",
+    "family": [
+      {
+        "word": "se trouver",
+        "zh": "位于、身处、碰巧",
+        "relation": "派生动词",
+        "note": "地图指路高频词：La poste se trouve à droite"
+      },
+      {
+        "word": "retrouver",
+        "zh": "找回、重逢、恢复",
+        "relation": "同族词",
+        "note": "如 retrouver ses clés（找回钥匙）、retrouver un ami（与朋友重逢）"
+      },
+      {
+        "word": "une trouvaille",
+        "zh": "意外好发现、妙点子",
+        "relation": "派生名词",
+        "note": "常指淘到的宝贝或想出的绝妙创意"
+      },
+      {
+        "word": "introuvable",
+        "zh": "找不到的、绝版的",
+        "relation": "派生形容词",
+        "note": "in- + trouv- + -able → 怎么也找不到"
+      }
+    ],
+    "derivedCollocations": [
+      {
+        "word": "une trouvaille",
+        "pos": "阴性名词",
+        "intro": "从日常生活到表达观点的四大高频搭配：",
+        "items": [
+          {
+            "fr": "trouver une solution",
+            "zh": "找到解决办法"
+          },
+          {
+            "fr": "trouver le temps de faire quelque chose",
+            "zh": "抽出时间做某事"
+          },
+          {
+            "fr": "Comment tu trouves ce film ?",
+            "zh": "你觉得这部电影怎么样？"
+          },
+          {
+            "fr": "trouver son chemin",
+            "zh": "找到路；找到人生方向"
+          }
+        ]
+      }
+    ]
+  },
+  "vendre": {
+    "breakdown": {
+      "formula": "vendre ← 拉丁语 vēndere（由 vēnum「待售、价款」+ dare「交出」缩合而成）",
+      "latin": "继承自古法语 vendre ← 拉丁语 vēndere（按价交出、出卖）",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "vendor / vending machine",
+        "note": "完全同源！英语 vendor（商贩、供应商）和 vending machine（自动售货机）都源自拉丁语 vēndere 与法语 vendeur"
+      },
+      {
+        "en": "vend",
+        "note": "英语书面动词 vend（出售、贩卖）直接同源"
+      }
+    ],
+    "memoryImage": "拉丁语 vēnum dare 把交易瞬间拍成慢动作：「一手收价，一手交货」。除了常规开店买卖，法语把「背叛朋友、说漏嘴」也叫 vendre（经典俗语 vendre la mèche 字面「卖掉导火索」＝ 泄密！），而形容商品热卖畅销则用代词式 Ce livre se vend bien！",
+    "simpleTip": "三个必会要点：① 变位属标准 -re 组，第三人称单数不加 t（je vends, tu vends, il vend，过去分词 vendu）；② 挂牌出售写 à vendre，正在上市写 en vente；③ 商品卖得好用代词式 se vendre bien。",
+    "family": [
+      {
+        "word": "une vente",
+        "zh": "销售、买卖、拍卖",
+        "relation": "派生名词",
+        "note": "高频搭配 en vente（在售）、une vente aux enchères（拍卖）"
+      },
+      {
+        "word": "un vendeur",
+        "zh": "售货员、卖家",
+        "relation": "派生名词",
+        "note": "阴性 une vendeuse，商店购物最常打交道的人"
+      },
+      {
+        "word": "revendre",
+        "zh": "转卖、倒卖",
+        "relation": "派生动词",
+        "note": "re- + vendre，如 revendre son ancien téléphone（转卖旧手机）"
+      },
+      {
+        "word": "invendable",
+        "zh": "卖不出去的",
+        "relation": "派生形容词",
+        "note": "in- + vend- + -able → 根本卖不掉的"
+      }
+    ],
+    "contrast": {
+      "title": "「买卖与转让」辨析",
+      "items": [
+        {
+          "fr": "vendre",
+          "zh": "卖、出售（转让所有权）",
+          "diff": "换取价款并把所有权彻底交给买方，反义词为 acheter（买）"
+        },
+        {
+          "fr": "louer",
+          "zh": "出租／租借（只给使用权）",
+          "diff": "按期收取或支付租金，注意 louer 既可指房东出租，也可指房客租入"
+        },
+        {
+          "fr": "céder",
+          "zh": "转让、让出、让步",
+          "diff": "偏书面或礼貌地把物品、权利或座位让给别人，也指妥协屈服"
+        }
+      ]
+    },
+    "derivedCollocations": [
+      {
+        "word": "une vente",
+        "pos": "阴性名词",
+        "intro": "购物、二手交易与日常习语的高频搭配：",
+        "items": [
+          {
+            "fr": "maison à vendre",
+            "zh": "待售房屋"
+          },
+          {
+            "fr": "être en vente libre",
+            "zh": "公开发售／非处方即可购买"
+          },
+          {
+            "fr": "se vendre comme des petits pains",
+            "zh": "像热面包一样抢手畅销"
+          },
+          {
+            "fr": "vendre la mèche",
+            "zh": "泄密、说漏嘴"
+          }
+        ]
+      }
+    ]
+  },
+  "venir": {
+    "breakdown": {
+      "formula": "venir ← 拉丁语 venīre（来、到来）",
+      "latin": "继承自古法语 venir ← 拉丁语 venīre（来、抵达）",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "venue",
+        "note": "直接借自法语阴性过去分词名词化 la venue（到来 → 英语「活动场地、会场」）"
+      },
+      {
+        "en": "souvenir",
+        "note": "直接借自法语同族词 un souvenir（sous- + venir 从心底浮上来的东西 → 记忆、纪念品）"
+      },
+      {
+        "en": "avenue / event / prevent / adventure",
+        "note": "整片英语高频词共享拉丁词根 venīre（来），对应法语 avenue / événement / prévenir / aventure"
+      }
+    ],
+    "memoryImage": "把 venir 看作一个永远指向「说话人或听话人这边」的箭头！走过来是 venir，走去别处是 aller。除了指空间上的到来，它还是法语时态魔术师：加上 de 和动词不定式（Il vient de partir），就像时间刚从门口迈过来一步——「他刚刚才走」（最近过去时）！",
+    "simpleTip": "四大铁律刻进肌肉记忆：① 复合过去时必用 être（Elle est venue）；② venir de + 不定式 ＝ 刚刚做完；③ venir + 不定式（不加介词！）＝ 来做某事（Je viens te voir 我来看你）；④ 对听话人说「我去你家」也要用 venir（Je viens chez toi）！",
+    "family": [
+      {
+        "word": "revenir",
+        "zh": "回来、重来、回想起来",
+        "relation": "同族词",
+        "note": "re- + venir，回到说话人这边，复合过去时也用 être"
+      },
+      {
+        "word": "devenir",
+        "zh": "变成、成为",
+        "relation": "同族词",
+        "note": "de- + venir → 走到某种新身份或新状态"
+      },
+      {
+        "word": "se souvenir",
+        "zh": "记得、回想起",
+        "relation": "同族词",
+        "note": "sous- + venir → 往事从记忆深处重新浮上来，配 de"
+      },
+      {
+        "word": "un événement",
+        "zh": "事件、大事、活动",
+        "relation": "同族词",
+        "note": "é-（出来）+ ven- → 走出来发生的事情"
+      },
+      {
+        "word": "l’avenir",
+        "zh": "未来、将来",
+        "relation": "同族词",
+        "note": "à venir（即将到来的）合写而成阳性名词"
+      }
+    ],
+    "contrast": {
+      "title": "「来、去、到达」辨析",
+      "items": [
+        {
+          "fr": "venir",
+          "zh": "来、来自、刚刚做了",
+          "diff": "方向朝向说话人或听话人，venir de + 不定式表最近过去时"
+        },
+        {
+          "fr": "aller",
+          "zh": "去、将要做、身体好坏",
+          "diff": "方向离开说话人去往第三方地点，aller + 不定式表最近将来时"
+        },
+        {
+          "fr": "arriver",
+          "zh": "到达、抵达；发生",
+          "diff": "强调最终抵达终点的那一刻，口语回复别人呼唤说 J’arrive !（马上来！）"
+        }
+      ]
+    },
+    "derivedCollocations": [
+      {
+        "word": "l’avenir",
+        "pos": "阳性名词",
+        "intro": "围绕 venir 与时间脉络的高频金句：",
+        "items": [
+          {
+            "fr": "venir de finir quelque chose",
+            "zh": "刚刚做完某事"
+          },
+          {
+            "fr": "d’où venez-vous ?",
+            "zh": "您来自哪里？"
+          },
+          {
+            "fr": "à l’avenir / dans les jours à venir",
+            "zh": "今后、将来／在接下来的几天里"
+          },
+          {
+            "fr": "en venir au fait",
+            "zh": "言归正传、切入正题"
+          }
+        ]
+      }
+    ]
+  },
+  "vérifier": {
+    "breakdown": {
+      "formula": "vérifier ← 中世纪拉丁语 vērificāre = vērus（真实的）+ -ficāre（做成、验证）",
+      "latin": "借自中世纪拉丁语 vērificāre（查明真实性 ← vērus「真实的」+ facere「做」）",
+      "parts": [
+        {
+          "piece": "vér- (vērus)",
+          "meaning": "真实的、真正的（法语 vrai 同源）",
+          "en": "verify / very"
+        },
+        {
+          "piece": "-ifier (-ficāre)",
+          "meaning": "使成为、查明做成（拉丁 facere）",
+          "en": "-ify"
+        }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "verify / verification",
+        "note": "直接经古法语 verifier 借入英语，与法语 vérifier / vérification 完美对应"
+      },
+      {
+        "en": "verdict / very",
+        "note": "共享拉丁词根 vērus（真实）：verdict 字面「说出真话」，英语 very 最初来自古法语 verai（现代法语 vrai「真实的」）"
+      }
+    ],
+    "memoryImage": "拆开词根就是「把事情查明白是不是真的（vrai）」！出门前看一眼窗户锁好没有、付款前核对账单、发论文前查证数据来源，全是 vérifier。若一个预言或猜想后来果然成了真，法语就用代词式 se vérifier（得到证实、应验了）！",
+    "simpleTip": "最常用句型记住两个：① vérifier si + 陈述式（检查是否……：Vérifie si la porte est fermée）；② vérifier que + 陈述式（核实确认……：J’ai vérifié que tout est prêt）。注意 nous vérifions / vous vérifiez 在未完成过去时双写 i（nous vérifiions）。",
+    "family": [
+      {
+        "word": "une vérification",
+        "zh": "检查、核对、验证",
+        "relation": "派生名词",
+        "note": "如 faire une vérification（做一次核查）"
+      },
+      {
+        "word": "vrai",
+        "zh": "真实的、真正的",
+        "relation": "同族词",
+        "note": "同源自拉丁语 vērus，反义词为 faux（假的）"
+      },
+      {
+        "word": "la vérité",
+        "zh": "真相、真理",
+        "relation": "同族词",
+        "note": "如 dire la vérité（说实话）"
+      },
+      {
+        "word": "se vérifier",
+        "zh": "得到证实、应验",
+        "relation": "派生动词",
+        "note": "如 cette règle se vérifie toujours（这条规律屡试不爽）"
+      }
+    ],
+    "contrast": {
+      "title": "「核对、监管检查、细看」辨析",
+      "items": [
+        {
+          "fr": "vérifier",
+          "zh": "检查、核对、查证真伪",
+          "diff": "日常与工作最常用，确认信息、门窗或账目是否正确无误"
+        },
+        {
+          "fr": "contrôler",
+          "zh": "查票、监管检查、控制",
+          "diff": "带有官方检验、把关或掌控局面的意味（contrôler les billets / ses émotions）"
+        },
+        {
+          "fr": "examiner",
+          "zh": "仔细审视、诊查、研究",
+          "diff": "强调深入细致地逐项查看（医生检查病人、评审方案）"
+        }
+      ]
+    }
+  },
+  "visiter": {
+    "breakdown": {
+      "formula": "visiter ← 拉丁语 vīsitāre（反复去看、巡视 ← vidēre / vīsus「看见」）",
+      "latin": "借自拉丁语 vīsitāre（常去看、巡查），为 vīsere（去看）的频动式，同源于 vidēre（看）",
+      "parts": [
+        {
+          "piece": "vis- (vīsus)",
+          "meaning": "看见、察看（拉丁 vidēre 过去分词干）",
+          "en": "visit / vision"
+        },
+        {
+          "piece": "-iter (-itāre)",
+          "meaning": "反复去做的频动后缀",
+          "en": "(frequentative)"
+        }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "visit / visitor",
+        "note": "高危半假朋友！英语 visit a friend 可以直接加人，但现代法语 visiter 几乎只接地点、景点或待租房屋；拜访亲友必须说 rendre visite à quelqu’un！",
+        "falseFriend": true
+      },
+      {
+        "en": "vision / visible",
+        "note": "共享拉丁词根 vidēre / vīs-（看），对应法语 la vision / visible"
+      }
+    ],
+    "memoryImage": "拉丁语 vīsitāre 本意是「走一圈仔细看看」。现代法语把 visiter 稳稳留给「地方、风景与空间」：参观卢浮宫、游览巴黎、租房买房前实地看房（visiter un appartement）全都用它！但要是去串门看望奶奶或老朋友，千万换用 rendre visite à（把一次探望送给某人）！",
+    "simpleTip": "法语初学者第一红线：① 参观城市／景点／看房用 visiter（visiter le musée / un appartement）；② 拜访亲友绝不能说 visiter ma grand-mère（听起来像把奶奶当博物馆参观！），必须说 rendre visite à ma grand-mère 或 aller voir ma grand-mère！",
+    "family": [
+      {
+        "word": "une visite",
+        "zh": "参观、游览、拜访、体检",
+        "relation": "同族词",
+        "note": "既可指 une visite guidée（导游讲解游览），也构成 rendre visite à（拜访）"
+      },
+      {
+        "word": "un visiteur",
+        "zh": "游客、参观者、访客",
+        "relation": "派生名词",
+        "note": "阴性 une visiteuse，博物馆与网站统计高频词"
+      },
+      {
+        "word": "revisiter",
+        "zh": "重游；以新视角重新诠释",
+        "relation": "派生动词",
+        "note": "厨师与艺术家超爱用：revisiter un plat classique（创新演绎经典菜）"
+      },
+      {
+        "word": "voir",
+        "zh": "看见、见某人",
+        "relation": "同族词",
+        "note": "同源拉丁语 vidēre，aller voir un ami（去看望朋友）"
+      }
+    ]
+  },
+  "vivre": {
+    "breakdown": {
+      "formula": "vivre ← 拉丁语 vīvere（活着、生活）",
+      "latin": "继承自古法语 vivre ← 拉丁语 vīvere（生存、生活）",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "vivid / vital / survive / revive",
+        "note": "全部源自拉丁词根 vīvere / vīta（生命、活），对应法语 vif（鲜活的）、la vie（生命）、survivre（幸存）、revivre（重获新生）"
+      },
+      {
+        "en": "bon vivant",
+        "note": "英语直接原样借用法语词组 un bon vivant（懂得品味美食与生活的人）"
+      }
+    ],
+    "memoryImage": "vivre 跳动着生命的全部宽度：心脏在跳动是「活着」，扎根在一座城里柴米油盐是「生活、居住」，靠一门手艺养活自己是 vivre de son art，全情投入去度过一段难忘岁月则是及物的 vivre une belle expérience（亲身经历）！",
+    "simpleTip": "三大关键记忆点：① 过去分词极特殊，写作 vécu（J’ai vécu à Lyon），单数现在时 je vis, tu vis, il vit；② 「靠……谋生」配介词 de（vivre de son travail）；③ 欢呼「……万岁！」用虚拟式 Vive + 名词（Vive les vacances !）。",
+    "family": [
+      {
+        "word": "la vie",
+        "zh": "生命、生活、人生",
+        "relation": "同族词",
+        "note": "同源拉丁语 vīta，如 la vie quotidienne（日常生活）"
+      },
+      {
+        "word": "vivant",
+        "zh": "活着的、充满生气的",
+        "relation": "派生形容词",
+        "note": "如 une langue vivante（现代活语言）、un quartier vivant（热闹有活力的街区）"
+      },
+      {
+        "word": "survivre",
+        "zh": "幸存、活下来、勉强维持",
+        "relation": "同族词",
+        "note": "sur-（越过灾难）+ vivre → 挺过来活下去，配 à"
+      },
+      {
+        "word": "le vécu",
+        "zh": "亲身经历、人生阅历",
+        "relation": "派生名词",
+        "note": "过去分词名词化，如 parler de son vécu（谈自己的亲身经历）"
+      }
+    ],
+    "derivedCollocations": [
+      {
+        "word": "la vie",
+        "pos": "阴性名词",
+        "intro": "涵盖生活态度、经历与法国文化的常用表达：",
+        "items": [
+          {
+            "fr": "vivre une expérience inoubliable",
+            "zh": "经历一段难忘的体验"
+          },
+          {
+            "fr": "vivre de sa passion",
+            "zh": "靠自己的热爱谋生"
+          },
+          {
+            "fr": "Vive les vacances !",
+            "zh": "假期万岁！"
+          },
+          {
+            "fr": "la joie de vivre",
+            "zh": "生活之乐、对生命的热爱"
+          }
+        ]
+      }
+    ]
+  },
+  "voir": {
+    "breakdown": {
+      "formula": "voir ← 拉丁语 vidēre（看见、察觉、明白）",
+      "latin": "继承自古法语 veoir ← 拉丁语 vidēre（词中 d 脱落缩为 voir；过去分词干 vīs- 保留在 vision / visible / visiter 中）",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "video / vision / visible / view",
+        "note": "四连同源！video 是拉丁语第一人称 videō（我看见）；view 借自法语名词 la vue（视线、风景）；vision / visible 同源词根 vīs-"
+      },
+      {
+        "en": "review / preview",
+        "note": "分别对应法语同族词 revoir（重看、复习、再见）和 prévoir（预先看到 → 预计、安排）"
+      },
+      {
+        "en": "déjà vu",
+        "note": "英语直接借自法语 déjà vu（字面「已经看过了」→ 似曾相识感）"
+      }
+    ],
+    "memoryImage": "睁开眼，光影自然落进眼底——voir 强调「看见的结果」，和主动把目光投过去的 regarder 截然不同。顺着「眼睛看见」，它水到渠成地延展到大脑「看明白（Ah, je vois ! 我懂了）」、约朋友或看医生「去见一面（voir un ami / le médecin）」，以及两人重逢（se voir）！",
+    "simpleTip": "四条高频秘诀：① 看电视电影、盯风景用 regarder，看见结果、见朋友、看医生用 voir；② 未来时词干双 r：je verrai, nous verrons；③ 过去分词极短：vu（J’ai vu ce film）；④ Ça n’a rien à voir ! ＝ 这完全风马牛不相及！",
+    "family": [
+      {
+        "word": "la vue",
+        "zh": "视力、视野、风景",
+        "relation": "派生名词",
+        "note": "如 une chambre avec vue sur la mer（海景房）、à première vue（乍一看）"
+      },
+      {
+        "word": "revoir",
+        "zh": "再见到、复习、重新审视",
+        "relation": "同族词",
+        "note": "衍生出告别语 au revoir（直到再见），也表复习功课"
+      },
+      {
+        "word": "prévoir",
+        "zh": "预计、预见、提前安排",
+        "relation": "同族词",
+        "note": "pré-（提前）+ voir → 预先看见并做准备"
+      },
+      {
+        "word": "la vision",
+        "zh": "视觉、眼光、愿景",
+        "relation": "同族词",
+        "note": "保留拉丁词干 vīs-，常指看待世界的视角或远见"
+      },
+      {
+        "word": "visible",
+        "zh": "看得见的、明显的",
+        "relation": "同族词",
+        "note": "反义词 invisible（看不见的）"
+      }
+    ],
+    "derivedCollocations": [
+      {
+        "word": "la vue",
+        "pos": "阴性名词",
+        "intro": "法语口语和书面里天天碰见的 voir 核心表达：",
+        "items": [
+          {
+            "fr": "Je vois ce que tu veux dire.",
+            "zh": "我明白你的意思。"
+          },
+          {
+            "fr": "Ça n’a rien à voir !",
+            "zh": "这毫无关系／完全是两码事！"
+          },
+          {
+            "fr": "On se voit demain ?",
+            "zh": "咱们明天见吗？"
+          },
+          {
+            "fr": "à première vue / un point de vue",
+            "zh": "乍一看／一个观点"
+          }
+        ]
+      }
+    ]
+  },
+  "vouloir": {
+    "breakdown": {
+      "formula": "vouloir ← 重建通俗拉丁语 *volēre（← 古典拉丁语 velle「想要、意愿」）",
+      "latin": "继承自古法语 voloir ← 通俗拉丁语 *volēre（由古典拉丁语不规则动词 velle 重构而来，词根 vol- 仍保留在 volonté / volontiers 中）",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "voluntary / volunteer",
+        "note": "共享拉丁词根 vol-（意愿），对应法语 volontaire（自愿的、志愿者）和 la volonté（意志）"
+      },
+      {
+        "en": "benevolent",
+        "note": "bene-（好）+ vol-（意愿）→ 怀着善意的（对应法语 bienveillant）"
+      },
+      {
+        "en": "will",
+        "note": "与拉丁语 velle 同源于原始印欧语词根 *welh₁-（选择、想要），是跨越数千年的同源远亲"
+      }
+    ],
+    "memoryImage": "vouloir 装着人心底最直白的「意愿（la volonté）」。但在讲究分寸的法语世界里，张口就说 Je veux un café（我要杯咖啡）太生硬，轻轻换成条件式 Je voudrais un café（我想要一杯咖啡）立刻如沐春风！再把两块法语活化石收进衣兜：vouloir dire（意思是）和 en vouloir à quelqu’un（生某人的气、怪罪某人）。",
+    "simpleTip": "五大必杀句型：① 礼貌点单提要求必用 Je voudrais...；② vouloir dire ＝ 意思是（Qu’est-ce que ça veut dire ?）；③ vouloir bien ＝ 很乐意（Je veux bien t’aider）；④ en vouloir à qn ＝ 怪罪某人（Ne m’en veux pas 别怪我）；⑤ 接 que 从句用虚拟式（Je veux qu’il vienne），正式书信请托用命令式 Veuillez + 不定式。",
+    "family": [
+      {
+        "word": "la volonté",
+        "zh": "意志、意愿、决心",
+        "relation": "同族词",
+        "note": "保留拉丁词干 vol-，如 de la bonne volonté（善意、诚意）"
+      },
+      {
+        "word": "volontaire",
+        "zh": "自愿的、故意的；志愿者",
+        "relation": "同族词",
+        "note": "既可作形容词也可作名词，反义词 involontaire（无意的）"
+      },
+      {
+        "word": "volontiers",
+        "zh": "乐意地、欣然",
+        "relation": "派生副词",
+        "note": "优雅地答应别人邀请常说 Oui, volontiers !（好啊，很乐意！）"
+      },
+      {
+        "word": "bienveillant",
+        "zh": "善意的、宽厚友善的",
+        "relation": "同族词",
+        "note": "bien + veill-（源自 vouloir 的古分词）→ 怀着好意的"
+      }
+    ],
+    "contrast": {
+      "title": "「想要、希望、渴望」辨析",
+      "items": [
+        {
+          "fr": "vouloir",
+          "zh": "想要、愿意（直接表达意愿）",
+          "diff": "语气最明确直接；礼貌请求时改用条件式 je voudrais"
+        },
+        {
+          "fr": "souhaiter",
+          "zh": "希望、祝愿（温和客气）",
+          "diff": "比 vouloir 更柔和雅致，还专用于向他人致以祝福"
+        },
+        {
+          "fr": "désirer",
+          "zh": "渴望、希望（或服务用语）",
+          "diff": "书面表强烈渴望，商店／餐厅店员常客气问 Vous désirez ?（您要点什么？）"
+        }
+      ]
+    },
+    "derivedCollocations": [
+      {
+        "word": "la volonté",
+        "pos": "阴性名词",
+        "intro": "每天对话里出镜率最高的 vouloir 黄金表达：",
+        "items": [
+          {
+            "fr": "Qu’est-ce que ça veut dire ?",
+            "zh": "这是什么意思？"
+          },
+          {
+            "fr": "Ne m’en veux pas !",
+            "zh": "别生我的气！／别怪我！"
+          },
+          {
+            "fr": "Veuillez patienter quelques instants.",
+            "zh": "请您稍等片刻。（正式礼貌语）"
+          },
+          {
+            "fr": "Je veux bien, merci !",
+            "zh": "我很乐意，谢谢！"
+          }
+        ]
+      }
+    ]
+  }
+}

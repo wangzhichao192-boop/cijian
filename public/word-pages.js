@@ -63,6 +63,18 @@ export function createWordPages({data,bundle,engine,text,audio,hasRelatedEntry=(
   if(cleaned&&entryExists(cleaned))return cleaned;
   const stem=(cleaned||bare(raw)).replace(/\s+(?:à|de)$/,'');
   if(stem&&entryExists(stem))return stem;
+  const unrefl=stem.replace(/^(?:se |s['’])/,'');
+  if(unrefl&&unrefl!==stem&&entryExists(unrefl))return unrefl;
+  if(/^des\s+/i.test(stem)){
+   const noDes=stem.replace(/^des\s+/i,'');
+   if(entryExists(noDes))return noDes;
+   const sg=noDes.replace(/s$/,'');
+   if(sg&&entryExists(sg))return sg;
+  }
+  if(/^les\s+/i.test(raw.trim())){
+   const sg=stem.replace(/s$/,'');
+   if(sg&&sg!==stem&&entryExists(sg))return sg;
+  }
   return null;
  }
  function renderWordLink(lemma,link,currentKey){
@@ -121,7 +133,7 @@ export function createWordPages({data,bundle,engine,text,audio,hasRelatedEntry=(
  function breakdownPanel(breakdown){
   if(!breakdown)return '';
   return `<section class="wk-card wk-breakdown-card" data-no-lookup>
-   <span class="section-kicker">构词拆解</span>
+   <span class="section-kicker">${breakdown.parts?.length?'构词拆解':'词源脉络'}</span>
    <p class="wk-formula" lang="fr" data-no-lookup>${esc(breakdown.formula)}</p>
    ${breakdown.latin?`<p class="wk-latin">${esc(breakdown.latin)}</p>`:''}
    ${breakdown.parts?.length?`<div class="wk-morphemes">${breakdown.parts.map(p=>`<div class="wk-morpheme">
@@ -262,12 +274,23 @@ export function createWordPages({data,bundle,engine,text,audio,hasRelatedEntry=(
    (common||topic?.senses?.length ? k?.uses||[] : []).map(u=>`<p><strong lang="fr">${text(u.pattern,false)}</strong> · ${esc(u.explain)}</p>`).join('')+
    patterns.map(p=>`<p><strong lang="fr">${text(p.fr,false)}</strong> · ${esc(p.zh)}</p>`).join('')+
    glosses.map(g=>`<p>${esc(g.meaning)}</p>`).join('');
+  const defaultSense=(()=>{
+   if(item.senseIndex!==undefined)return item.senseIndex;
+   const targetPos=item.word?.pos||'';
+   const posTag=targetPos.match(/动词|名词|形容词|副词|连词|介词|代词|数词|限定词|冠词|感叹/)?.[0];
+   if(!posTag||!common?.senses?.some(s=>s.pos))return 0;
+   const genderTag=targetPos.match(/阳性|阴性/)?.[0];
+   const exact=genderTag?common.senses.findIndex(s=>s.pos?.includes(posTag)&&s.pos?.includes(genderTag)):-1;
+   if(exact>=0)return exact;
+   const idx=common.senses.findIndex(s=>s.pos?.includes(posTag));
+   return idx>=0?idx:0;
+  })();
   const cards=uses.map((u,i)=>{
    const body=`${u.pattern?`<p class="usage-pattern" lang="fr">${text(u.pattern,false)}</p>`:''}
     ${u.detail&&!redundantText(u.title,u.detail)?`<p>${esc(u.detail)}</p>`:''}
     ${u.example?exampleCard(u.example):''}`;
    return uses.length===1?`<section class="word-sense-card"><h3>${esc(u.title)}</h3>${body}</section>`:
-    `<details class="word-sense-card" data-sense-page="${i}" ${i===(item.senseIndex||0)?'open':''}><summary>${esc(u.title)}</summary>${body}</details>`;
+    `<details class="word-sense-card" data-sense-page="${i}" ${i===defaultSense?'open':''}><summary>${esc(u.title)}</summary>${body}</details>`;
   }).join('');
   const posNames={noun:'名词',verb:'动词',adj:'形容词',adv:'副词',prep:'介词',conj:'连词',pron:'代词',det:'限定词',article:'冠词',intj:'感叹词',name:'专名',phrase:'短语',proverb:'谚语',num:'数词'};
   const definitions=(dictionary||[]).map(group=>{
@@ -277,7 +300,7 @@ export function createWordPages({data,bundle,engine,text,audio,hasRelatedEntry=(
   const bridge=common?.connection?`<p class="word-sense-bridge">${esc(common.connection)}</p>`:'';
   return `${bridge}<div class="word-sense-pages">${cards}</div>
    ${context}
-   ${contrastPanel(contrastGroup,key,familyLink)}
+   ${contrastPanel(contrastGroup||wk?.contrast,key,familyLink)}
    ${conjugationPanel(wk?.conjugation)}
    ${definitions?disclosure('同一拼写的词典释义（英）',definitions+`<p class="fine"><a href="https://en.wiktionary.org/wiki/${encodeURIComponent(key)}#French" target="_blank" rel="noopener">Wiktionary</a> · Kaikki · <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></p>`):''}
    ${disclosure('更多例句',remaining.map(e=>exampleCard(e,e.meaning)).join(''))}
@@ -312,21 +335,26 @@ export function createWordPages({data,bundle,engine,text,audio,hasRelatedEntry=(
   const forms=[...new Set([topic?.forms,...(k?.forms||[]),...(w?.forms||[]),...(w?.usage||[]),...(refEntry?.forms||[]),...(!topic?.forms?(entry?.forms||[]):[])].filter(Boolean))];
   const familyLink=scope==='word'?'data-help-lemma':'data-lexicon';
   const usage=usagePage({item,meaning,sample,topic,k,entry:usages,examples:usable,forms,common,dictionary,key,wk,contrastGroup,familyLink});
-  const hasRichKnowledge=Boolean(wk?.breakdown||wk?.englishLinks?.length||wk?.memoryImage||rootFamily||wk?.derivedCollocations?.length||refEntry?.related?.length);
+  const hasRichKnowledge=Boolean(wk?.breakdown||wk?.englishLinks?.length||wk?.memoryImage||rootFamily||wk?.derivedCollocations?.length||wk?.family?.length||refEntry?.related?.length);
   if(!showsWordOrigin(w?.word||lemma,w?.pos||k?.pos||topic?.pos||entry?.pos||pos)&&!hasRichKnowledge){
    item.panel='meaning';
    const html=`<div class="word-detail-layout word-detail-layout--single" data-word-pages><div class="word-detail-panels">${usage}</div></div>`;
    return {w,k,topic,entry,refEntry,lemma:refEntry?.lemma||lemma,meaning,pos,ipa,cards,html};
   }
+  const wkFamily=wk?.family||[];
   const authoredFamily=complete?.explanation?.family||[];
-  const authoredKeys=new Set(authoredFamily.map(f=>bare(f.word)));
   const supplementalFamily=[...new Map([
    ...(common?.family||[]),...(topic?.family||[]),...(refEntry?.related||[]),
    ...(!complete?.explanation?(k?.family||[]):[])
   ].map(f=>[bare(f.fr||f.word),f])).values()];
   const rootKeys=new Set((rootFamily?.members||[]).map(m=>bare(m.fr)));
-  const family=[...authoredFamily,...supplementalFamily.filter(f=>!authoredKeys.has(bare(f.fr||f.word)))]
-   .filter(f=>!rootKeys.has(bare(f.fr||f.word)));
+  const seenFam=new Set();
+  const family=[...wkFamily,...authoredFamily,...supplementalFamily].filter(f=>{
+   const fk=bare(f.fr||f.word);
+   if(!fk||fk===key||rootKeys.has(fk)||seenFam.has(fk))return false;
+   seenFam.add(fk);
+   return true;
+  });
   const related=splitWordFamily(family.filter(f=>f.zh||f.note),[]);
   const familyPage=rootFamilyPanel(rootFamily,key,familyLink)+
    derivedCollocationsPanel(wk?.derivedCollocations,key,familyLink)+

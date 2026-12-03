@@ -1,0 +1,2710 @@
+{
+  "boulanger": {
+    "breakdown": {
+      "formula": "boulanger ← 古法语 bolengier（做圆面包的人，源自 *bolenc「圆面包」）",
+      "latin": "经由古法语 bolengier 演变而来，主流词源学认为与日耳曼语/中古荷兰语 *bolle（圆形物、球，同源词如 boule「圆球、圆面包」）有关，原指专门把面团揉圆烘烤的手艺人。",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "boulangerie",
+        "note": "英语直接借用了其派生店名，专指手工法式面包房"
+      },
+      {
+        "en": "baker",
+        "note": "意思完全对应，但英语走日耳曼词根 bake，法语走「把面团揉成圆球（boule）」路线"
+      }
+    ],
+    "memoryImage": "想象凌晨四点站在烤炉前的法国师傅，双手把发好的面团揉成一个个鼓鼓的圆球（boule）送进炉膛——做圆面包的人就是 boulanger！词尾 -er 则是法语里超常见的职业后缀（如 boucher 肉铺老板、cuisinier 厨师）。",
+    "simpleTip": "词尾 -er 发 /e/（不读 r），去店里找女面包师是 une boulangère；记住 boulanger 烤日常面包法棍，精致蛋糕归 pâtissier。",
+    "family": [
+      {
+        "word": "une boulangerie",
+        "zh": "面包店",
+        "relation": "派生名词",
+        "note": "职业词加 -erie 变店铺，法国每个街角都少不了的面包房。"
+      },
+      {
+        "word": "la boulange",
+        "zh": "制面包业、烤面包这行",
+        "relation": "同族词",
+        "note": "口语与行业中常指面包制作行当，如 travailler dans la boulange。"
+      }
+    ],
+    "contrast": {
+      "title": "「面包师／甜点师」职业辨析",
+      "items": [
+        {
+          "fr": "un boulanger",
+          "zh": "面包师",
+          "diff": "专做日常发酵面包（法棍 baguette、乡村圆面包 pain de campagne、羊角包等）。"
+        },
+        {
+          "fr": "un pâtissier",
+          "zh": "甜点师、糕点师",
+          "diff": "专做精致甜点、水果塔、泡芙与生日蛋糕；法国很多店铺合称 boulangerie-pâtisserie。"
+        }
+      ]
+    }
+  },
+  "boulangerie": {
+    "breakdown": {
+      "formula": "boulangerie = boulanger（面包师）+ -erie（店铺／行业后缀）",
+      "latin": "由现代法语职业名词 boulanger 加表「场所、店铺、手工业」的阴性后缀 -erie 派生而成。",
+      "parts": [
+        {
+          "piece": "boulanger",
+          "meaning": "面包师",
+          "en": "baker"
+        },
+        {
+          "piece": "-erie",
+          "meaning": "店铺、工坊、行业（阴性后缀）",
+          "en": "-ery (bakery)"
+        }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "bakery",
+        "note": "构词逻辑完全平行：英语 bake + -ery，法语 boulanger + -erie，后缀 -erie/-ery 本身同源！"
+      },
+      {
+        "en": "boulangerie",
+        "note": "英语直接借入该法语词，指高品质的手工法式面包房"
+      }
+    ],
+    "memoryImage": "把法语的 -erie 想象成一块挂在街边小店门上的木招牌：肉铺老板 boucher 挂上招牌就是 boucherie（肉店），甜点师 pâtissier 挂上招牌就是 pâtisserie（甜品店），面包师 boulanger 挂上招牌就是飘着法棍麦香的 boulangerie！",
+    "simpleTip": "凡是 -erie 结尾的店铺名词清一色都是阴性（une boulangerie, une librairie, une épicerie），去买面包说 aller à la boulangerie。",
+    "family": [
+      {
+        "word": "un boulanger",
+        "zh": "面包师",
+        "relation": "同根词",
+        "note": "在面包店里烤面包的手艺人，阴性为 une boulangère。"
+      },
+      {
+        "word": "la boulange",
+        "zh": "制面包行业",
+        "relation": "同族词",
+        "note": "指面包烘焙这一行业领域。"
+      }
+    ]
+  },
+  "boulot": {
+    "breakdown": {
+      "formula": "boulot ← 动词 boulotter（口语：忙活、凑合过日子）逆生而来",
+      "latin": "19世纪末诞生的地道法语口语词，由动词 boulotter 逆生；学界多认为与 boule（圆面包／球，隐喻「糊口、滚着干活」）相关。",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "job",
+        "note": "日常语域最贴近英语的 job / gig，比书面中性的 travail 轻松随和得多"
+      }
+    ],
+    "memoryImage": "记住法国打工人人尽皆知的吐槽三部曲：Métro, boulot, dodo（地铁、上班、睡觉）！把词形拆成 boule（圆面包）+ 可爱尾音 -ot：每天像推球一样忙忙碌碌去挣圆面包糊口，这就是最接地气的口语词 boulot。",
+    "simpleTip": "日常聊天夸活干得好说 du bon boulot，忙疯了说 avoir plein de boulot；但写正式简历和求职信时请换回 travail 或 emploi！",
+    "family": [
+      {
+        "word": "boulotter",
+        "zh": "（口语）干活；吃东西；勉强过日子",
+        "relation": "同族词",
+        "note": "boulot 的词源母词，问候朋友过得怎样时可俏皮地说 Ça boulotte ?（还混得下去吗？）"
+      }
+    ],
+    "contrast": {
+      "title": "「工作／职业」高频词辨析",
+      "items": [
+        {
+          "fr": "un boulot",
+          "zh": "活儿、工作（口语）",
+          "diff": "最地道随意，日常和朋友同事聊加班、找工作都爱用。"
+        },
+        {
+          "fr": "un travail",
+          "zh": "工作、劳动（中性通用）",
+          "diff": "口语书面通吃，既指职业也指具体的劳动任务或作业。"
+        },
+        {
+          "fr": "un emploi",
+          "zh": "职位、就业岗位（较正式）",
+          "diff": "偏重雇佣关系和合同岗位，如 chercher un emploi、Pôle emploi。"
+        },
+        {
+          "fr": "un métier",
+          "zh": "行当、专业职业",
+          "diff": "强调需要专门技能或热爱的职业身份（教师、木匠、医生等）。"
+        }
+      ]
+    }
+  },
+  "bouquiniste": {
+    "breakdown": {
+      "formula": "bouquiniste = bouquin（旧书／书）+ -iste（从业者后缀）",
+      "latin": "bouquin 借自中古荷兰语 boeckijn（小书 = boec「书」+ 指小尾 -kijn，与英语 book 同源），加上法语职业后缀 -iste 构成。",
+      "parts": [
+        {
+          "piece": "bouquin",
+          "meaning": "旧书；口语里泛指「书」",
+          "en": "book"
+        },
+        {
+          "piece": "-iste",
+          "meaning": "从事某职业或爱好的人",
+          "en": "-ist"
+        }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "book",
+        "note": "惊喜同源！词干 bouquin 来自中古荷兰语「小书」，正和英语 book 是一家亲"
+      },
+      {
+        "en": "bookseller",
+        "note": "英语泛指书商，而法语 bouquiniste 特指买卖旧书古籍的书商，尤指巴黎塞纳河畔的绿箱书摊主"
+      }
+    ],
+    "memoryImage": "瞬间记牢巴黎最文艺的风景线：塞纳河石护栏上一排排墨绿色铁箱掀开盖子，里面摆满泛黄的老小说、旧明信片和绝版画册——把词头 bouquin 听成英语 book，专卖旧 book 的人（-iste）就是 bouquiniste！",
+    "simpleTip": "口语里想显得地道，说「看书」除了 lire un livre，还能说 lire un bon bouquin 或直接用动词 bouquiner（惬意地啃书／淘书）！",
+    "family": [
+      {
+        "word": "un bouquin",
+        "zh": "（口语）书；旧书",
+        "relation": "同根词",
+        "note": "比 livre 更亲切随意，常指闲暇时翻阅的读物或二手书。"
+      },
+      {
+        "word": "bouquiner",
+        "zh": "惬意地看书、淘旧书",
+        "relation": "派生动词",
+        "note": "自带悠闲画面感的动词，比如 bouquiner au soleil（晒着太阳看书）。"
+      }
+    ]
+  },
+  "bout": {
+    "breakdown": {
+      "formula": "bout ← 古法语动词 bouter（推、顶、敲击）",
+      "latin": "源自法兰克语 *bōtan（敲打、推顶，与英语 butt 同源），最初指物体向前伸出、最先顶到别处的那一头，后固定为「末端、顶头」。",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "butt",
+        "note": "同源词！保留了「末端、较粗的一头」含义（如 cigarette butt 烟头，法语 un mégot）"
+      },
+      {
+        "en": "about",
+        "note": "拼写极像但词源不同！注意法语 à bout 不是「关于」，而是「到了尽头、精疲力竭」",
+        "falseFriend": true
+      }
+    ],
+    "memoryImage": "把一根长长的法棍想象成一条时间与空间轴：摸到最顶头的那一端是 au bout（在尽头）；掰下最端头的一小截就是 un bout de pain（一小块面包）；走到时间的尽头就是 au bout de dix minutes（过了十分钟）；自己走到尽头就是 à bout de forces（精疲力竭）！",
+    "simpleTip": "词尾 -t 不发音，读 /bu/；四大必背铁搭配：au bout de（在尽头／过了……之后）、jusqu’au bout（坚持到底）、un bout de（一小块）、être à bout（精疲力竭）。",
+    "family": [
+      {
+        "word": "aboutir",
+        "zh": "通向、最终达成、得出结果",
+        "relation": "派生动词",
+        "note": "à + bout = 走到尽头终于有了着落，如 un projet qui aboutit（落地的项目）。"
+      },
+      {
+        "word": "un aboutissement",
+        "zh": "最终结果、心血结晶",
+        "relation": "派生名词",
+        "note": "长期努力走到底后的圆满成果，如 l’aboutissement de dix ans de travail。"
+      },
+      {
+        "word": "un embout",
+        "zh": "接头、管嘴、笔帽头",
+        "relation": "派生名词",
+        "note": "en- + bout = 套在管子或电线末端的小配件。"
+      }
+    ],
+    "derivedCollocations": [
+      {
+        "word": "aboutir",
+        "pos": "动词",
+        "intro": "字面「走到尽头」，B1-B2 议论文极高频，常配介词 à：",
+        "items": [
+          {
+            "fr": "aboutir à un accord",
+            "zh": "最终达成协议"
+          },
+          {
+            "fr": "aboutir à un échec",
+            "zh": "最终以失败告终"
+          },
+          {
+            "fr": "ne pas aboutir",
+            "zh": "没有下文、未能谈成"
+          }
+        ]
+      }
+    ]
+  },
+  "bouteille": {
+    "breakdown": {
+      "formula": "bouteille ← 古法语 boteille ← 晚期拉丁语 butticula（小酒桶、皮囊）",
+      "latin": "源自晚期拉丁语 buttis（木桶、大酒桶）的指小词 butticula，原指装酒的小容器，后演变为现代的玻璃或塑料瓶。",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "bottle",
+        "note": "完全同源！英语 bottle 正是中世纪直接借自古法语 boteille"
+      },
+      {
+        "en": "butler",
+        "note": "彩蛋同源词！英语「管家」来自古法语 bouteillier，原意是贵族府邸里专门掌管酒瓶和酒窖的仆人！"
+      }
+    ],
+    "memoryImage": "一眼看穿英语 bottle 藏在法语 bouteille 里！而且由「瓶子」还能顺手拎出一串超生动画面：车流挤在狭窄瓶颈里一动不动，就是「堵车」un embouteillage；老酒装在瓶里越陈越香，所以人「经验老道」就叫 avoir de la bouteille！",
+    "simpleTip": "词尾 -eille 发 /ɛj/（类似“哎耶”轻收），读 /bu.tɛj/；记住「堵车」un embouteillage 的核心就是被塞进「瓶子」bouteille 里！",
+    "family": [
+      {
+        "word": "embouteiller",
+        "zh": "把……装瓶；使交通堵塞",
+        "relation": "派生动词",
+        "note": "en-（进入）+ bouteille（瓶子）= 像塞进瓶口一样挤死不动。"
+      },
+      {
+        "word": "un embouteillage",
+        "zh": "交通堵塞、大堵车",
+        "relation": "派生名词",
+        "note": "通勤高频词！被堵在路上就说 être coincé dans un embouteillage。"
+      }
+    ],
+    "derivedCollocations": [
+      {
+        "word": "un embouteillage",
+        "pos": "阳性名词",
+        "intro": "由 bouteille「瓶颈效应」派生出的高频交通词：",
+        "items": [
+          {
+            "fr": "un gros embouteillage",
+            "zh": "严重大堵车"
+          },
+          {
+            "fr": "éviter les embouteillages",
+            "zh": "避开堵车高峰"
+          },
+          {
+            "fr": "être bloqué dans un embouteillage",
+            "zh": "被困在车流里动弹不得"
+          }
+        ]
+      }
+    ]
+  },
+  "boutique": {
+    "breakdown": {
+      "formula": "boutique ← 奥克语 botica ← 拉丁语 apothēca ← 古希腊语 apothḗkē（储藏室、仓库）",
+      "latin": "源自古希腊语 apothḗkē（apo- 放开 + thḗkē 存放处），最初指存放货物的库房，演变为售卖商品的街边店铺。",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "boutique",
+        "note": "语义范围略有不同！英语多特指高档时尚精品小店，而法语 une boutique 泛指各类中小型实体店铺甚至网店（boutique en ligne）",
+        "falseFriend": true
+      },
+      {
+        "en": "apothecary",
+        "note": "令人惊叹的同源远亲！来自同一词源 apothēca，原本指存放草药的药房／药剂师"
+      }
+    ],
+    "memoryImage": "记住希腊语词根 thḗkē「存放处」的三胞胎变身：放书的地方是 bibliothèque（图书馆），放唱片的地方是 discothèque（舞厅），而古时放货物的小仓库经过读音一路瘦身（apothēca → botica → boutique），就成了今天法式街角林立的精品小店与专卖店！",
+    "simpleTip": "别只在买奢侈品时才敢用 boutique：法国人管街角小服装店、手工艺店、甚至电商网店（une boutique en ligne）都亲切地叫 boutique。",
+    "family": [
+      {
+        "word": "un boutiquier",
+        "zh": "小店主、商铺老板",
+        "relation": "派生名词",
+        "note": "经营小型街边店的人，有时略带旧式或精明小商人的意味。"
+      },
+      {
+        "word": "une arrière-boutique",
+        "zh": "店铺后屋、里间库房",
+        "relation": "复合词",
+        "note": "arrière（后面）+ boutique，店面背后堆货或老板休息的里间。"
+      },
+      {
+        "word": "une bibliothèque",
+        "zh": "图书馆；书柜",
+        "relation": "同根词",
+        "note": "同源彩蛋！共享古希腊语 thḗkē（存放之所）。"
+      }
+    ],
+    "contrast": {
+      "title": "「商店／商场／超市」常用词辨析",
+      "items": [
+        {
+          "fr": "une boutique",
+          "zh": "小商店、专卖店、网店",
+          "diff": "偏中小型、风格鲜明或专营某类商品的店，如 boutique de souvenirs / en ligne。"
+        },
+        {
+          "fr": "un magasin",
+          "zh": "商店、百货店（最通用）",
+          "diff": "最宽泛的中性词，大到百货商场（grand magasin），小到鞋店（magasin de chaussures）都能用。"
+        },
+        {
+          "fr": "un supermarché",
+          "zh": "超级市场",
+          "diff": "主营食品和日用百货的大型自选超市。"
+        }
+      ]
+    }
+  },
+  "bras": {
+    "breakdown": {
+      "formula": "bras ← 古法语 braz ← 拉丁语 brachium（手臂）",
+      "latin": "直接继承自拉丁语 brachium（借自古希腊语 brakhíōn「上臂」），在法语中缩音为单音节 bras。",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "embrace",
+        "note": "完全同源！en-（进入）+ bras（手臂）= 揽进双臂之中，对应法语 embrasser（拥抱／亲吻）"
+      },
+      {
+        "en": "bracelet",
+        "note": "借自法语！戴在手臂手腕上的小饰品，即「手镯、手链」"
+      },
+      {
+        "en": "bra",
+        "note": "英语胸罩 bra 竟也截短自法语 brassière（原指带肩臂带的婴幼儿上衣／紧身背心）"
+      }
+    ],
+    "memoryImage": "把「张开双臂」的画面深深印进脑海：揽进手臂里就是 embrasser（拥抱），套在手腕上的圈是 bracelet（手镯），双臂像青蛙一样向前划水的泳姿是 la brasse（蛙泳），甚至大河伸出的支流也像张开的手臂叫 un bras de rivière！",
+    "simpleTip": "词尾 -s 永远不发音（读 /bʁa/），单数 un bras、复数 des bras 拼写完全一样；高频习语：à bras ouverts（张开双臂热烈欢迎）、les bras croisés（袖手旁观）。",
+    "family": [
+      {
+        "word": "embrasser",
+        "zh": "拥抱；亲吻",
+        "relation": "派生动词",
+        "note": "en- + bras 字面是「收入怀抱」，在现代法语中极常用作「亲吻、行贴面礼」。"
+      },
+      {
+        "word": "un bracelet",
+        "zh": "手镯、手链；表带",
+        "relation": "派生名词",
+        "note": "戴在手臂末端的首饰，英语直接原样借走。"
+      },
+      {
+        "word": "la brasse",
+        "zh": "蛙泳",
+        "relation": "派生名词",
+        "note": "字面是「双臂一伸展的长度」，游泳里特指双臂向两侧划水的蛙泳。"
+      },
+      {
+        "word": "un brassard",
+        "zh": "臂章、袖标；游泳臂圈",
+        "relation": "派生名词",
+        "note": "套在上臂的标志或儿童游泳浮力臂圈。"
+      }
+    ]
+  },
+  "britannique": {
+    "breakdown": {
+      "formula": "britannique ← 拉丁语 Britannicus = Britannia（不列颠）+ -icus（……的）",
+      "latin": "源自拉丁语地名 Britannia（不列颠岛）加形容词后缀 -icus，表示与大不列颠及英国相关的。",
+      "parts": [
+        {
+          "piece": "Britann-",
+          "meaning": "不列颠",
+          "en": "Britain"
+        },
+        {
+          "piece": "-ique",
+          "meaning": "表示「……的」的形容词后缀",
+          "en": "-ic"
+        }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "British",
+        "note": "日常语义完全对应，但英语拼写与法语略有不同"
+      },
+      {
+        "en": "Britannic",
+        "note": "拼写与法语同源直通（如大英百科全书 Encyclopædia Britannica）"
+      }
+    ],
+    "memoryImage": "一箭双雕记住两个地理名！法国西北部的「布列塔尼（la Bretagne）」和隔海相望的「大不列颠（la Grande-Bretagne）」本来共享同一个名字——历史上不列颠岛的凯尔特人渡海定居法国西北，才有了“小不列颠”布列塔尼与“大不列颠”英国！",
+    "simpleTip": "做形容词小写（la reine britannique），做名词指「英国人」必须大写且阴阳性同形（un Britannique / une Britannique）。",
+    "family": [
+      {
+        "word": "la Grande-Bretagne",
+        "zh": "大不列颠",
+        "relation": "同根词",
+        "note": "包含英格兰、苏格兰与威尔士的大不列颠岛。"
+      },
+      {
+        "word": "la Bretagne",
+        "zh": "布列塔尼（法国西北部大区）",
+        "relation": "同根词",
+        "note": "历史渊源让法国这个以可丽饼和海风闻名的地区与不列颠共享词源。"
+      },
+      {
+        "word": "breton",
+        "zh": "布列塔尼的；布列塔尼人",
+        "relation": "同族词",
+        "note": "指法国布列塔尼地方的语言、风俗与居民，如 une crêpe bretonne。"
+      }
+    ],
+    "contrast": {
+      "title": "「英国的／英格兰的」国家词辨析",
+      "items": [
+        {
+          "fr": "britannique",
+          "zh": "英国的、联合王国的",
+          "diff": "官方与准确用词，涵盖英格兰、苏格兰、威尔士和北爱尔兰全体公民与国家事务。"
+        },
+        {
+          "fr": "anglais",
+          "zh": "英格兰的；英语的",
+          "diff": "严格只指英格兰（Angleterre）或英语语言；称呼苏格兰人 anglais 可是会冒犯对方的！"
+        }
+      ]
+    }
+  },
+  "bruit": {
+    "breakdown": {
+      "formula": "bruit ← 古法语动词 bruire（沙沙作响、轰鸣）",
+      "latin": "一般认为源自通俗拉丁语 *brūgitus，由拉丁语 rugītus（野兽咆哮声）融合高卢语或拟声词演变而来，泛指各种声响。",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "bruit",
+        "note": "英语书面雅词 bruit (about) 意为「四处散播谣言」，正是直接借自法语 bruit 的「传闻」义！"
+      },
+      {
+        "en": "noise",
+        "note": "趣闻：英语 noise 其实借自古法语 noise（吵架、喧闹），但在现代法语里表达「声响／噪音」的主角早已换成了 bruit"
+      }
+    ],
+    "memoryImage": "听到字母 b-r-u-i 像不像树叶沙沙晃动或人群嗡嗡低语的拟声？记住它比中文「噪音」温和宽广得多：轻轻的脚步声是 un bruit de pas，烦人的施工声是 du bruit，耳边悄悄吹过的风声则是 le bruit qui court（满城风雨的传闻）！",
+    "simpleTip": "词尾 -t 不发音，读 /bʁɥi/；别把 bruit 死记成「噪音」——sans bruit 是「悄无声息」，le bruit court que… 是「传闻说……」。",
+    "family": [
+      {
+        "word": "bruyant",
+        "zh": "吵闹的、嘈杂的",
+        "relation": "派生形容词",
+        "note": "形容闹哄哄的街道、餐厅或邻居，如 une rue très bruyante。"
+      },
+      {
+        "word": "un bruitage",
+        "zh": "音效、拟音制作",
+        "relation": "派生名词",
+        "note": "电影广播里模拟脚步、雨滴等环境声响的音效技术。"
+      },
+      {
+        "word": "bruire",
+        "zh": "发出沙沙声、轻响",
+        "relation": "同根动词",
+        "note": "偏文学的优美动词，常形容树叶或微风轻响（les feuilles bruissent）。"
+      }
+    ],
+    "derivedCollocations": [
+      {
+        "word": "bruyant",
+        "pos": "形容词",
+        "intro": "bruit 最常用的形容词派生，用来吐槽吵闹的环境或人：",
+        "items": [
+          {
+            "fr": "un quartier bruyant",
+            "zh": "嘈杂的街区"
+          },
+          {
+            "fr": "des voisins bruyants",
+            "zh": "吵闹的邻居"
+          },
+          {
+            "fr": "une fête bruyante",
+            "zh": "喧闹的派对"
+          }
+        ]
+      }
+    ]
+  },
+  "bureau": {
+    "breakdown": {
+      "formula": "bureau ← 古法语 burel（粗糙的褐色毛呢桌布）",
+      "latin": "源自通俗拉丁语 *bura（粗毛布）的指小词 *burellus → 古法语 burel，指中世纪账房铺在桌子上的深色粗呢布。",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "bureau",
+        "note": "直接借自法语！在英语中指行政「局、办事处」（如 FBI 的 B）或五斗柜／写字台"
+      },
+      {
+        "en": "bureaucracy",
+        "note": "由法语 bureaucratie 传入世界！字面竟是「书桌／机关的统治」，讽刺繁文缛节的官僚体制"
+      }
+    ],
+    "memoryImage": "一幅绝妙的「由布到局」四连跳动画：中世纪会计在木桌上铺一块粗毛呢布（burel）→ 铺着布算账的「书桌／写字台」→ 摆着写字台的「办公室」→ 掌管公文的整个「行政机关／局／处」！一件家具演变成一栋机关，全是借代艺术。",
+    "simpleTip": "以 -eau 结尾的词几乎全是阳性（除 eau 水和 peau 皮肤），复数加 x 写成 des bureaux；去上班说 aller au bureau，坐在书桌前也说 travailler à son bureau。",
+    "family": [
+      {
+        "word": "la bureaucratie",
+        "zh": "官僚主义、官僚体制",
+        "relation": "派生名词",
+        "note": "由法国经济学家在18世纪首创（bureau + 希腊语 -cratie 统治），如今通行全球。"
+      },
+      {
+        "word": "la bureautique",
+        "zh": "办公自动化技术",
+        "relation": "派生名词",
+        "note": "bureau + informatique（信息学）缩合而成，指 Word/Excel 等日常办公软件技能。"
+      },
+      {
+        "word": "un bureaucrate",
+        "zh": "官僚、死板的机关办事员",
+        "relation": "派生名词",
+        "note": "常带贬义，指墨守成规、只顾盖章填表的公职人员。"
+      }
+    ]
+  },
+  "bus": {
+    "breakdown": {
+      "formula": "bus ← 截短自 autobus ← auto- + （omn）ibus（拉丁语「给所有人」）",
+      "latin": "堪称语言史上最神奇的「词尾逆袭」：1826年法国南特的马车公司打出拉丁文招牌 omnibus（omnis「所有人」的复数与格，意为「人人皆可乘」），后被合造为 autobus，大家图省事直接把语法格尾 -bus 截下来当成了「公交车」！",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "bus",
+        "note": "拼写与意思完全相同，英语也是从法语发明的 omnibus 截短而来的！"
+      },
+      {
+        "en": "omnibus",
+        "note": "保留了原始拉丁语全貌，指合订本、综合选集或旧式公共马车"
+      }
+    ],
+    "memoryImage": "想象十九世纪法国街头跑过一辆挂着拉丁文招牌 « Voiture omnibus »（为所有人准备的车）的大马车——巴黎人懒得念前面四个音节，直接剪下最后表示「给……们」的小尾巴 -bus，结果全世界的公交车都跟着叫起了 bus！",
+    "simpleTip": "词尾的 -s 一定要读出来！读 /bys/（像「逼嘶」撮口音），千万别受法语词尾不发音习惯影响读成 /by/！",
+    "family": [
+      {
+        "word": "un autobus",
+        "zh": "公共汽车（全称）",
+        "relation": "同根词",
+        "note": "较正式的全称，街头站牌和新闻文件里仍常能见到。"
+      },
+      {
+        "word": "un minibus",
+        "zh": "小型巴士、中巴",
+        "relation": "复合词",
+        "note": "mini- + bus，机场接驳或小团出游常见的小巴。"
+      },
+      {
+        "word": "un abribus",
+        "zh": "公交候车亭",
+        "relation": "复合词",
+        "note": "abri（遮风挡雨处）+ bus，非常生动实用的街头设施词。"
+      }
+    ],
+    "contrast": {
+      "title": "「市内公交／长途大巴／有轨电车」辨析",
+      "items": [
+        {
+          "fr": "un bus",
+          "zh": "市内公共汽车",
+          "diff": "在城市内部停靠多个站点的公交车，有站票和拉环。"
+        },
+        {
+          "fr": "un car",
+          "zh": "长途大巴、旅游客车",
+          "diff": "城际高速或旅游包车，全员对号入座、车底带大行李舱（autocar 简称）。"
+        },
+        {
+          "fr": "un tramway",
+          "zh": "有轨电车",
+          "diff": "行驶在城市路面轨道上的电车，口语常简称 le tram。"
+        }
+      ]
+    }
+  },
+  "but": {
+    "breakdown": {
+      "formula": "but ← 古法语 but（箭靶、标靶）",
+      "latin": "源自古法语 but（原指射箭练习的靶垛，与 bout「末端、顶头」同源，可能追溯至法兰克语 *būt「木桩／墩子」）。",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "butt",
+        "note": "同源词！保留了「靶子、目标」义（如 the butt of a joke 笑柄），注意不要和英语连词 but（但是）搞混！",
+        "falseFriend": true
+      }
+    ],
+    "memoryImage": "千万别把它当成英语的“但是（but）”！想象草坪上立着一块圆靶子——拉弓瞄准靶心就是人生的「目标、目的（atteindre son but）」；把靶子换成绿茵场上的门框就是「球门」，一脚踢进门里就是激动人心的「进球（marquer un but）」！",
+    "simpleTip": "现代法语里词尾 -t 几乎总是读出来（/byt/）；高频搭配：dans le but de（为了……目的）、marquer un but（进球）、le gardien de but（守门员）。",
+    "family": [
+      {
+        "word": "un buteur",
+        "zh": "（足球等）射手、得分手",
+        "relation": "派生名词",
+        "note": "在球场上专门负责把球送进 but 的前锋球员。"
+      },
+      {
+        "word": "un début",
+        "zh": "开始、开端",
+        "relation": "同族词",
+        "note": "彩蛋同族！原指玩球类游戏时开局第一推（dé- + but），后来泛指一切事物的「开端」。"
+      },
+      {
+        "word": "débuter",
+        "zh": "开始、初次登台",
+        "relation": "同族词",
+        "note": "由 début 派生，英语借词 debut（首秀）正是源于此！"
+      },
+      {
+        "word": "buter",
+        "zh": "绊倒、撞上阻碍",
+        "relation": "派生动词",
+        "note": "字面像一脚踢到木桩靶墩上，如 buter sur un problème（卡在某个难题上）。"
+      }
+    ]
+  },
+  "ça": {
+    "breakdown": {
+      "formula": "ça ← 口语缩略自 cela（= ce + là）",
+      "latin": "17世纪起在法语口语中由 cela 省略中间音节 -el- 演变而来；为防止 c 在 a 前变成硬音 /k/，加上软音符 ç 保持 /s/ 音。",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "that / this / it",
+        "note": "法语口语的超级瑞士军刀：一词挑起英语 this、that、it 三副重担"
+      }
+    ],
+    "memoryImage": "把 cela 飞快地连读十遍：ce-la → c’la → ça！中间的 -el- 在法国人飞快的语速里被吞掉了，只剩下清爽短促的一声 /sa/。因为太顺口，法国人打招呼（Ça va ?）、赞同（C’est ça !）、感叹（Ça alors !）全都离不开它。",
+    "simpleTip": "千万别忘了 c 底下那条小尾巴 ç（没尾巴的 ca 根本不是法语词），也别和副词 çà（仅用于 çà et là 到处）混写重音！",
+    "family": [
+      {
+        "word": "cela",
+        "zh": "那、这件事（较正式书面）",
+        "relation": "同源词",
+        "note": "ça 的完整原形，写正式信函、学术论文时把 ça 换成 cela 立刻显高级。"
+      },
+      {
+        "word": "ceci",
+        "zh": "这、以下内容",
+        "relation": "同族词",
+        "note": "ce + ci（这里），与 cela 形成近远对比，常用来引出下文。"
+      },
+      {
+        "word": "ce",
+        "zh": "这／那（中性指示词）",
+        "relation": "同根词",
+        "note": "ce + là 合成了 cela，最终缩略出今天的 ça。"
+      }
+    ],
+    "contrast": {
+      "title": "「这／那」中性代词辨析",
+      "items": [
+        {
+          "fr": "ça",
+          "zh": "这、那、这件事（口语主力）",
+          "diff": "日常对话绝对主力，不分远近，轻松自然。"
+        },
+        {
+          "fr": "cela",
+          "zh": "那、这件事（书面正式）",
+          "diff": "与 ça 同义但偏正式书面；与 ceci 对举时指代「前者／上文」。"
+        },
+        {
+          "fr": "ceci",
+          "zh": "这、这件事（近指／引下文）",
+          "diff": "强调就在眼前或马上要说的内容，如 Retenez bien ceci（请记住以下这一点）。"
+        }
+      ]
+    }
+  },
+  "cabine": {
+    "breakdown": {
+      "formula": "cabine ← 中古英语 cabin / 古奥克语 cabana ← 晚期拉丁语 capanna（简陋小屋）",
+      "latin": "源自晚期拉丁语 capanna（茅屋、小屋），14世纪经航海语境进入法语作 cabine，特指船上的封闭小舱室。",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "cabin",
+        "note": "半假朋友提示：两者都指船舱、飞机客舱；但英语 cabin 常指森林「小木屋」，法语说小木屋一般用 une cabane 或 un chalet，une cabine 则专指舱室和功能性小隔间！",
+        "falseFriend": true
+      }
+    ],
+    "memoryImage": "脑海里勾出一个刚好容得下一两个人、关上门就自成小天地的方盒子：搬上轮船和飞机是「船舱、客舱（bagage cabine 登机箱）」，搬进商场服装店是「试衣间（cabine d’essayage）」，搬进大楼就是「电梯轿厢（cabine d’ascenseur）」！",
+    "simpleTip": "买机票常见 un bagage cabine（可带进客舱的手提登机行李）；逛衣服店找试衣间就问 Où sont les cabines d’essayage ?",
+    "family": [
+      {
+        "word": "un cabinet",
+        "zh": "诊所、事务所；内阁；厕所",
+        "relation": "派生名词",
+        "note": "cabine + 指小后缀 -et，字面「更私密的小隔间」，转指看诊办公的私密空间。"
+      },
+      {
+        "word": "une cabane",
+        "zh": "简陋小屋、木棚、树屋",
+        "relation": "同源词",
+        "note": "保留了「田野林间小木屋」的原义，如 une cabane dans les arbres（树屋）。"
+      }
+    ]
+  },
+  "cabinet": {
+    "breakdown": {
+      "formula": "cabinet = cabine（小间、舱室）+ -et（阳性指小后缀）",
+      "latin": "16世纪由 cabine 加指小后缀 -et 派生，最初指大宅里供主人静思、藏宝或密谈的私密小室。",
+      "parts": [
+        {
+          "piece": "cabine",
+          "meaning": "小隔间、舱室",
+          "en": "cabin"
+        },
+        {
+          "piece": "-et",
+          "meaning": "指小后缀（多为阳性）",
+          "en": "-et"
+        }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "cabinet",
+        "note": "高频假朋友陷阱！英语日常最常指「带门橱柜、储物柜」（法语叫 placard / armoire），而法语 un cabinet 几乎绝不指家具橱柜，而是指「医生诊所、律师事务所」或「政府内阁」！",
+        "falseFriend": true
+      }
+    ],
+    "memoryImage": "给小隔间（cabine）再套上一层更精致私密的后缀 -et：医生关上门一对一问诊的小空间是「诊所（un cabinet médical）」，律师接待客户的是「律所（un cabinet d’avocats）」，部长关起门开核心小会的是「内阁（le cabinet ministériel）」，连最隐秘的「洗手间」在旧称里也是 les cabinets！",
+    "simpleTip": "在法国看病预约别说去医院（hôpital，那指大医院急诊住院），日常找家庭医生或牙医去的是 un cabinet médical / dentaire！",
+    "family": [
+      {
+        "word": "une cabine",
+        "zh": "小隔间、试衣间、船舱",
+        "relation": "同根词",
+        "note": "母词，阴性，指交通工具舱室或公共场所小隔间。"
+      },
+      {
+        "word": "une cabane",
+        "zh": "小木屋、简陋棚屋",
+        "relation": "同源词",
+        "note": "共享晚期拉丁语「小屋」词源的乡野亲戚。"
+      }
+    ]
+  },
+  "cadeau": {
+    "breakdown": {
+      "formula": "cadeau ← 古奥克语 capdel ← 晚期拉丁语 capitellum（小头、柱头，源自 caput「头」）",
+      "latin": "词源演变极具戏剧性：拉丁语 capitellum 原指手抄本篇首装饰华丽的大写花体字母，15世纪借入法语后先指取悦贵妇的奢华消遣，18世纪最终定格为「礼物」。",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "capital",
+        "note": "意想不到的远亲！两者竟然都来自拉丁语 caput（头）——只是 cadeau 走过了「华丽篇首花体字 → 讨人欢心之物 → 礼物」的奇妙弯路"
+      }
+    ],
+    "memoryImage": "想象中世纪修道士在羊皮书开头精心描绘一枚金光闪闪的花体首字母（capitellum「小帽头」）送给贵族欣赏——这份满载心意与精致装饰的惊喜，后来就成了系着丝带的法式礼物 un cadeau！",
+    "simpleTip": "法语「送礼物」最地道的动词是 offrir un cadeau（比 donner 更有郑重赠予的仪式感）；口语吐槽某差事糟透了会反讽说 Ce n’est pas un cadeau !",
+    "family": [
+      {
+        "word": "une carte-cadeau",
+        "zh": "礼品卡",
+        "relation": "复合词",
+        "note": "不知道送什么时最稳妥的选择，复数 des cartes-cadeaux。"
+      },
+      {
+        "word": "un chèque-cadeau",
+        "zh": "礼品券、购物券",
+        "relation": "复合词",
+        "note": "法国公司逢年过节常给员工发礼品券。"
+      },
+      {
+        "word": "une capitale",
+        "zh": "首都；大写字母",
+        "relation": "同源词",
+        "note": "词源彩蛋：同样源自拉丁语 caput（头），与 cadeau 竟是失散多年的亲戚！"
+      }
+    ]
+  },
+  "café": {
+    "breakdown": {
+      "formula": "café ← 意大利语 caffè ← 土耳其语 kahve ← 阿拉伯语 qahwa（提神饮品、咖啡）",
+      "latin": "17世纪经地中海贸易路线，由阿拉伯语 qahwa 经土耳其语与意大利语传入法语，随后又由法语反向输出到全欧洲。",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "coffee",
+        "note": "同源异途：英语通过荷兰语借自土耳其语变成 coffee，专指饮品"
+      },
+      {
+        "en": "café",
+        "note": "直接借自法语！但英语 café 只指「咖啡馆」，而法语 un café 一词两吃：既指咖啡馆，也指杯里那杯浓缩咖啡！"
+      }
+    ],
+    "memoryImage": "想象巴黎街角露天藤椅上坐着两个聊天的人：他们所在的这家小馆叫 un café，桌子上冒着热气的小瓷杯里装的也是 un café——在法国，咖啡馆和那杯浓缩黑咖啡本就融为一体！",
+    "simpleTip": "在法国点 un café 默认端上来的是小小一杯意式浓缩（expresso）；想喝美式那种大杯加水咖啡请说 un café allongé，加奶则是 un café crème。",
+    "family": [
+      {
+        "word": "une cafetière",
+        "zh": "咖啡壶、咖啡机",
+        "relation": "派生名词",
+        "note": "厨房必备，如 une cafetière italienne（摩卡壶）、une cafetière à piston（法压壶）。"
+      },
+      {
+        "word": "la caféine",
+        "zh": "咖啡因",
+        "relation": "派生名词",
+        "note": "英语 caffeine 的源头，脱因咖啡则叫 un café décaféiné（口语简称 un déca）。"
+      },
+      {
+        "word": "une cafétéria",
+        "zh": "自助餐厅、食堂",
+        "relation": "同族词",
+        "note": "经由西班牙语和英语演变而来，常见于校园或大型商场的快餐自助区。"
+      }
+    ]
+  },
+  "cahier": {
+    "breakdown": {
+      "formula": "cahier ← 古法语 quaer ← 晚期拉丁语 quaterniō（四个一组，源自 quattuor「四」）",
+      "latin": "源自拉丁语 quattuor（四）派生的 quaterniō，原指古代装订书籍时将四张大纸对折合成一叠（一帖）的纸册。",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "quire",
+        "note": "完全同源！英语印刷业用词「一刀纸／一帖纸」，正是借自古法语 quaer"
+      },
+      {
+        "en": "quarter",
+        "note": "共享拉丁语「四」词根：四张大纸对折订成一叠，就长出了今天的笔记本 cahier"
+      }
+    ],
+    "memoryImage": "想象古时候造书匠把四张（quatre）大白纸叠在一起对折、用针线在中缝一订——啪，一个本子诞生了！法语的 cahier 里的 h 不发音，顺口读成 /ka.je/，专门记大开本的课堂练习本和厚笔记本。",
+    "simpleTip": "词尾 -er 读 /e/，不读 r（/ka.je/）；B1-B2 职场高频固定搭配：un cahier des charges（项目需求规格说明书／标书）。",
+    "family": [
+      {
+        "word": "un carnet",
+        "zh": "小记事本、票本",
+        "relation": "同源词",
+        "note": "与 cahier 共享同一个拉丁语「四张一帖」词源，加上指小尾 -et 变成口袋小本子！"
+      },
+      {
+        "word": "quatre",
+        "zh": "四",
+        "relation": "同源词",
+        "note": "词源最底层的数字密码：四张纸折成一帖纸。"
+      }
+    ],
+    "contrast": {
+      "title": "「本子／记事本」常用词辨析",
+      "items": [
+        {
+          "fr": "un cahier",
+          "zh": "笔记本、练习本",
+          "diff": "尺寸较大（常为 A4 或法式大格本），学生上课做笔记、写作业的标配。"
+        },
+        {
+          "fr": "un carnet",
+          "zh": "小本子、随身记事本；票本",
+          "diff": "小巧便携，能塞进口袋记随笔或旅行手账；也指联票本（carnet de timbres）。"
+        },
+        {
+          "fr": "un bloc-notes",
+          "zh": "便签本、拍纸簿",
+          "diff": "顶部胶装、写完一页可以顺手撕下来的便签本。"
+        }
+      ]
+    }
+  },
+  "caisse": {
+    "breakdown": {
+      "formula": "caisse ← 古奥克语 caissa ← 拉丁语 capsa（盒子、匣子，与 capere「容纳」有关）",
+      "latin": "源自拉丁语 capsa（存放贵重物品或卷轴的匣子），经南方奥克语进入法语，由「箱子」一路裂变出收银、金融乃至汽车等丰富语义。",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "case",
+        "note": "完全同源！保留了「箱、盒」本义（如 suitcase 手提箱、bookcase 书柜）"
+      },
+      {
+        "en": "cash",
+        "note": "惊喜同源！英语 cash 正是从法语 caisse「钱箱」演变而来，后来借代箱子里的「现金」！"
+      },
+      {
+        "en": "cashier",
+        "note": "直接对应法语派生词 un caissier（收银员）"
+      }
+    ],
+    "memoryImage": "跟着一个「大盒子（capsa）」的变形记一网打尽四层含义：普通木箱是 une caisse → 超市里专门锁钱的箱子是「收银台（passer à la caisse）」→ 国家集中管补贴和储蓄的大钱箱是「基金／社保局（CAF、Caisse d’épargne）」→ 把人装在里面开着跑的铁盒子成了口语里的「汽车」！",
+    "simpleTip": "逛法国超市结账必说 passer à la caisse；留法学生申请房补要找的 CAF，全称正是 Caisse d’allocations familiales！",
+    "family": [
+      {
+        "word": "un caissier",
+        "zh": "收银员、出纳员",
+        "relation": "派生名词",
+        "note": "守在 caisse 后面扫码收钱的人，阴性为 une caissière。"
+      },
+      {
+        "word": "encaisser",
+        "zh": "收款入账；（比喻）承受打击、忍受",
+        "relation": "派生动词",
+        "note": "en- + caisse = 把钱装进钱箱；球赛「丢球」也叫 encaisser un but，非常地道！"
+      },
+      {
+        "word": "un caisson",
+        "zh": "大箱子、沉箱；低音炮箱体",
+        "relation": "派生名词",
+        "note": "caisse 派生词，常指收纳大箱、工程沉箱或音响低音箱（caisson de basses）。"
+      }
+    ],
+    "derivedCollocations": [
+      {
+        "word": "encaisser",
+        "pos": "动词",
+        "intro": "字面「收入钱箱」，既用于财务收款，也极常用于比喻承受打击：",
+        "items": [
+          {
+            "fr": "encaisser un chèque",
+            "zh": "兑现一张支票"
+          },
+          {
+            "fr": "encaisser un coup / un choc",
+            "zh": "承受一次打击／震惊"
+          },
+          {
+            "fr": "encaisser un but",
+            "zh": "（球赛）被进一球、失球"
+          }
+        ]
+      }
+    ]
+  },
+  "calme": {
+    "breakdown": {
+      "formula": "calme ← 意大利语 calma ← 晚期拉丁语 cauma ← 古希腊语 kaûma（正午酷热）",
+      "latin": "极富地中海画面感的词源：古希腊语 kaûma 指「炎热」，因为地中海盛夏正午酷热时常万籁俱寂、海面无风如镜，水手便把这种风平浪静叫做 calma，后传入法语并进入英语。",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "calm",
+        "note": "直接借自法语 calme，拼写几乎一模一样，连「平静环境＋镇定心态」的双重用法都完全一致！"
+      }
+    ],
+    "memoryImage": "闭眼想象地中海盛夏正午的海面：热浪蒸腾（kaûma），一丝风也没有，帆船纹丝不动，水面平得像一面蓝镜子——风平浪静的环境是 calme，人在风暴里稳得像这片镜海一样，也就是内心镇定的 calme！",
+    "simpleTip": "阴阳性同形（un homme calme / une femme calme）；记住名词是阳性 le calme，遇到紧急情况劝自己深呼吸说 garder son calme（保持镇定）。",
+    "family": [
+      {
+        "word": "un calmant",
+        "zh": "镇静剂、止痛药",
+        "relation": "派生名词",
+        "note": "能让疼痛或焦躁情绪迅速平静下来的药物，源自 calmer 的现在分词。"
+      },
+      {
+        "word": "une accalmie",
+        "zh": "（暴风雨、混乱中的）短暂平息、间歇",
+        "relation": "派生名词",
+        "note": "B2 极美的新闻与天气高频词，如 une accalmie entre deux averses（两阵暴雨之间的片刻停歇）。"
+      }
+    ]
+  },
+  "campagne": {
+    "breakdown": {
+      "formula": "campagne ← 意大利语 campagna ← 晚期拉丁语 campānia（开阔平原，源自 campus「田野」）",
+      "latin": "源自拉丁语 campus（平坦的田野）的派生词 campānia，16世纪借自意大利语，保留了「乡村田野」与「旷野出征战役」双重历史印记。",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "campaign",
+        "note": "重要分化提示！英语 campaign 只保留了「战役、竞选／宣传活动」义，绝不能指「乡村」；法语 campagne 则同时管「乡下」和「宣传／竞选活动」！",
+        "falseFriend": true
+      },
+      {
+        "en": "camp / campus",
+        "note": "共享拉丁语词根 campus（开阔平地）：搭帐篷的平地是 camp，校园草坪是 campus"
+      }
+    ],
+    "memoryImage": "一秒解开千古谜题——为什么「乡村」和「竞选／宣传活动」共用同一个词？因为古时候军队只有在开阔的「乡村平原（campagne）」上才能摆开阵势安营打仗（partir en campagne 出征），到了现代，把打仗的阵势搬进媒体和选举，就成了轰轰烈烈的「宣传／竞选战役」！",
+    "simpleTip": "说「去乡下／在乡下」用介词 à + 定冠词：aller à la campagne / vivre à la campagne（别用 en！）；只有「出征／搞竞选」才说 partir en campagne。",
+    "family": [
+      {
+        "word": "un campagnard",
+        "zh": "乡下人；乡村风味的",
+        "relation": "派生名词",
+        "note": "既可指乡村居民，也可作形容词，如 un repas campagnard（农家风味餐）。"
+      },
+      {
+        "word": "un champ",
+        "zh": "田地、田野；领域",
+        "relation": "同源词",
+        "note": "拉丁语 campus 在法语本土自然音变出的双生亲戚，如 un champ de blé（麦田）。"
+      },
+      {
+        "word": "camper",
+        "zh": "露营、扎营",
+        "relation": "同源词",
+        "note": "在开阔平地（camp）搭起帐篷过夜。"
+      }
+    ]
+  },
+  "canette": {
+    "breakdown": {
+      "formula": "canette = can-（← 古法语 canne「小壶」／英语 can「罐」）+ -ette（阴性指小后缀）",
+      "latin": "「易拉罐」义源自表示盛液小壶的古法语 canne（与日耳曼语/英语 can 同源）加指小后缀 -ette，现代语义也受英语 can 强化；另有同形异源义「小母鸭」来自 cane（母鸭）+ -ette。",
+      "parts": [
+        {
+          "piece": "can-",
+          "meaning": "罐子、盛液小壶",
+          "en": "can"
+        },
+        {
+          "piece": "-ette",
+          "meaning": "阴性指小后缀",
+          "en": "-ette"
+        }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "can",
+        "note": "精准对应！把英语饮料罐 can 戴上法语可爱的阴性指小尾巴 -ette，就变成刚好一手握住的易拉罐 une canette"
+      }
+    ],
+    "memoryImage": "拉环「咔嚓」一声弹开，冒出嘶嘶冰气——英语里的饮料 can 加上法语表示「小巧可爱」的 -ette，就是一只刚好握在掌心的冰易拉罐 une canette！顺便留个心眼：它和「小母鸭（cane + -ette）」撞了脸，看上下文绝不会把冰可乐喝成鸭子。",
+    "simpleTip": "法语分得很细：喝的饮料易拉罐叫 une canette（de coca / de bière），吃的铁皮罐头盒则叫 une boîte de conserve，千万别混！",
+    "family": [
+      {
+        "word": "une cane",
+        "zh": "母鸭",
+        "relation": "同形异源相关词",
+        "note": "与「小母鸭」义项直接相关（cane + -ette = canette），跟易拉罐并无词源关系。"
+      },
+      {
+        "word": "un canard",
+        "zh": "鸭子、公鸭；（口语）报纸",
+        "relation": "同形异源相关词",
+        "note": "母鸭 cane 的雄性/通用搭档，法餐名菜油封鸭就是 confit de canard。"
+      }
+    ],
+    "contrast": {
+      "title": "「易拉罐／罐头盒／瓶子」容器辨析",
+      "items": [
+        {
+          "fr": "une canette",
+          "zh": "饮料易拉罐",
+          "diff": "专指装汽水、啤酒、冰茶等饮品的金属易拉罐。"
+        },
+        {
+          "fr": "une boîte",
+          "zh": "罐头盒、盒子",
+          "diff": "装金枪鱼、玉米、番茄的铁皮食品罐头叫 une boîte de conserve。"
+        },
+        {
+          "fr": "une bouteille",
+          "zh": "瓶子",
+          "diff": "玻璃或塑料制成的细颈瓶，装水、红酒或牛奶。"
+        }
+      ]
+    }
+  },
+  "capitaine": {
+    "breakdown": {
+      "formula": "capitaine ← 晚期拉丁语 capitāneus（领头的、为首的 = caput「头」+ -āneus）",
+      "latin": "借自晚期拉丁语 capitāneus，词根就是大名鼎鼎的 caput（头），原意是「站在队伍最前面当头的人」。",
+      "parts": [
+        {
+          "piece": "capit- (← caput)",
+          "meaning": "头、首领",
+          "en": "head / caput"
+        },
+        {
+          "piece": "-aine",
+          "meaning": "表示人物或集合的后缀",
+          "en": "-ain"
+        }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "captain",
+        "note": "完全同源！中世纪直接借自古法语 capitaine，而且船长、球队队长、军警上尉三大意思法英全同步！"
+      }
+    ],
+    "memoryImage": "盯住词头 capit- =「头」！不管是在狂风巨浪的甲板上掌舵的「船长」，绿茵场上戴袖标喊话的「队长」，还是警局里带队办案的「上尉」，站在最前面当“领头羊”的那个人就是 capitaine！",
+    "simpleTip": "词形阴阳性不变，现代法语称呼女性船长、队长或警官可直接说 la capitaine / une capitaine。",
+    "family": [
+      {
+        "word": "une capitainerie",
+        "zh": "港务局、港口管理处",
+        "relation": "派生名词",
+        "note": "码头上专管船只进出和停泊的管理机构。"
+      },
+      {
+        "word": "une capitale",
+        "zh": "首都、首府",
+        "relation": "同根词",
+        "note": "同源词根 caput（头）：一个国家的「头号城市」。"
+      },
+      {
+        "word": "un chef",
+        "zh": "首领、领导、主厨",
+        "relation": "同源词",
+        "note": "令人拍案的双生词！拉丁语 caput 在口语里自然音变成 chef，书面借词则是 capit-！"
+      }
+    ]
+  },
+  "capitale": {
+    "breakdown": {
+      "formula": "capitale ← 拉丁语 capitālis（头部的、首要的 = caput「头」+ -ālis）",
+      "latin": "原为短语 ville capitale（居首位的城市）省略 ville 后独立而成的阴性名词，因此「首都」在法语中天然是阴性 une capitale。",
+      "parts": [
+        {
+          "piece": "capit- (← caput)",
+          "meaning": "头、首要",
+          "en": "caput / head"
+        },
+        {
+          "piece": "-ale",
+          "meaning": "阴性形容词／名词后缀",
+          "en": "-al"
+        }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "capital",
+        "note": "完全同源！英语里同样身兼「首都、大写字母、资本、首要的／死刑的」全部含义，只是法语用阴阳性把首都（une capitale）和资本（un capital）漂亮分开了！"
+      }
+    ],
+    "memoryImage": "记住「阴性城市、阳性金钱」这条黄金分割线：因为「城市（une ville）」是阴性，省略之后的「首都」便继承了阴性成了 une capitale（大写字母也是 une lettre capitale → une capitale）；而真金白银的「资本、本金」则是阳性 un capital！",
+    "simpleTip": "千万分清阴阳性：une capitale = 首都／大写字母；un capital = 资本／本金；做形容词 capital / capitale = 至关重要的（une question capitale）。",
+    "family": [
+      {
+        "word": "un capital",
+        "zh": "资本、本金、资产",
+        "relation": "同根词",
+        "note": "阳性名词，切勿与阴性「首都」混淆，如 un capital culturel（文化资本）。"
+      },
+      {
+        "word": "le capitalisme",
+        "zh": "资本主义",
+        "relation": "派生名词",
+        "note": "由 capital + -isme 构成的经济体制名词。"
+      },
+      {
+        "word": "capitaliser",
+        "zh": "积累、善加利用；资本化",
+        "relation": "派生动词",
+        "note": "职场高频表达 capitaliser sur son expérience（充分利用自己的经验积累）。"
+      },
+      {
+        "word": "un capitaine",
+        "zh": "船长、队长、上尉",
+        "relation": "同根词",
+        "note": "同源自 caput（头），队伍里的领头人。"
+      }
+    ]
+  },
+  "car": {
+    "breakdown": {
+      "formula": "① 连词 car ← 古法语 quer ← 拉丁语 quārē（为何／因此）；② 名词 un car ← 截短自 autocar ← 拉丁语 carrus（四轮马车）",
+      "latin": "彻底的同形异源双胞胎！连词 car 来自拉丁语 quā rē（为了何事→因为）；名词 un car 则是 autocar 的简称，追溯至高卢凯尔特语借入拉丁语的 carrus（战车、四轮车）。",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "car",
+        "note": "超级假朋友警报！英语 car 是普通家用「小轿车」（法语叫 une voiture），而法语 un car 是载几十人的大型「长途大巴、旅游客车」；至于连词 car 更是等于英语 because / for，跟车半毛钱关系都没有！",
+        "falseFriend": true
+      }
+    ],
+    "memoryImage": "脑中瞬间切出左右分屏画面：左边是写作文时用来讲道理的优雅连词「因为（car）」——它像一位礼貌的绅士，总跟在逗号后面娓娓道来，绝不抢着站句首；右边是一辆满载游客驶向阿尔卑斯山的大个子「长途大巴（un car）」！",
+    "simpleTip": "两大避坑铁律：① 连词 car 绝不能放句首，也不能单独回答 Pourquoi ?（回答只能用 parce que）；② 千万别把法语 un car 译成「小汽车」（小汽车是 une voiture）！",
+    "family": [
+      {
+        "word": "un autocar",
+        "zh": "长途客车、旅游大巴（全称）",
+        "relation": "同根词",
+        "note": "名词 un car 的正式全称，常见于车站指示牌和旅游行程单。"
+      },
+      {
+        "word": "un char",
+        "zh": "战车、坦克；花车",
+        "relation": "同源词",
+        "note": "与名词 car 同源自拉丁语 carrus，如 un char de carnaval（狂欢节花车）。"
+      },
+      {
+        "word": "un chariot",
+        "zh": "手推车、超市购物车",
+        "relation": "同源词",
+        "note": "char 的指小词，逛法国大超市推的购物车就叫 un chariot（口语也叫 un caddie）。"
+      }
+    ],
+    "contrast": {
+      "title": "「因为」连词三巨头辨析",
+      "items": [
+        {
+          "fr": "car",
+          "zh": "因为（偏书面解释）",
+          "diff": "只能放在句中逗号后补充理由，绝不能放句首，也不能直接回答 Pourquoi ?。"
+        },
+        {
+          "fr": "parce que",
+          "zh": "因为（最通用）",
+          "diff": "口语书面全能，可以直接回答 Pourquoi ?，强调客观原因。"
+        },
+        {
+          "fr": "puisque",
+          "zh": "既然、因为（已知前提）",
+          "diff": "常放句首，引出双方早就知道的既成事实作为推理前提。"
+        }
+      ]
+    }
+  },
+  "caresse": {
+    "breakdown": {
+      "formula": "caresse ← 意大利语 carezza（亲昵、爱抚）← 拉丁语 cārus（亲爱的、珍贵的）",
+      "latin": "16世纪文艺复兴时期借自意大利语 carezza，词根正是拉丁语 cārus（与法语 cher「亲爱的」同源）。",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "caress",
+        "note": "完全同源！英语直接借自法语，只去掉了末尾一个不发音的 e"
+      },
+      {
+        "en": "cherish",
+        "note": "共享拉丁语词根 cārus（珍爱）：因为心中珍爱，才会伸手轻柔抚摸"
+      }
+    ],
+    "memoryImage": "看着词头 car- 想起拉丁语「珍爱（cārus）」和法语 cher（亲爱的）：当你伸出手指，温柔地顺着熟睡小猫的背脊轻轻一抚，或者夏夜微风拂过脸颊（la caresse du vent），那种满载爱意的轻触就是 une caresse！",
+    "simpleTip": "它的动词 caresser 除了「抚摸（宠物／脸颊）」，B1-B2 书面语里还有一个极美的比喻搭配：caresser un rêve / un espoir（心中默默怀抱着一个梦想／希望）。",
+    "family": [
+      {
+        "word": "caresser",
+        "zh": "抚摸、爱抚；怀抱（梦想）",
+        "relation": "派生动词",
+        "note": "如 caresser un chat（撸猫）、caresser l’espoir de réussir（怀揣成功的希望）。"
+      },
+      {
+        "word": "cher",
+        "zh": "亲爱的；昂贵的",
+        "relation": "同源词",
+        "note": "同源自拉丁语 cārus，一个代表心中的宝贵，一个代表手上的轻抚。"
+      },
+      {
+        "word": "chérir",
+        "zh": "珍爱、疼爱",
+        "relation": "同源词",
+        "note": "与 caresse 共享同一温柔的情感词源。"
+      }
+    ]
+  },
+  "carnet": {
+    "breakdown": {
+      "formula": "carnet ← 中世纪法语 quernet = quaern（四张一叠纸）+ -et（指小后缀）",
+      "latin": "和 cahier 竟然是亲兄弟！同源自拉丁语 quaterniō（四张纸对折成一帖）→ 古法语 quaern，加上指小后缀 -et 变成了更小巧便携的一叠装订纸。",
+      "parts": [
+        {
+          "piece": "carn- (← quaern)",
+          "meaning": "一叠纸（与 cahier 同源）",
+          "en": "quire"
+        },
+        {
+          "piece": "-et",
+          "meaning": "阳性指小后缀",
+          "en": "-et"
+        }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "carnet",
+        "note": "英语旅游和海关领域直接原样借用，如游巴黎攻略常提到的 a carnet of metro tickets（一本联票）"
+      }
+    ],
+    "memoryImage": "把 cahier（课堂大练习本）想象成大哥，carnet 就是塞进风衣口袋的小弟（-et 指小）！出门写生画画揣一本 un carnet de voyage（旅行手账），去邮局买一叠订在一起方便撕着贴的邮票叫 un carnet de timbres（一本邮票）！",
+    "simpleTip": "词尾 -t 不发音，读 /kaʁ.nɛ/；法国生活超高频组合：carnet de notes（笔记本）、carnet de santé（儿童/个人健康手册）、carnet de chèques（支票本）。",
+    "family": [
+      {
+        "word": "un cahier",
+        "zh": "大笔记本、练习本",
+        "relation": "同源词",
+        "note": "与 carnet 同出一门，一个是大开本课堂本，一个是随身小本子。"
+      },
+      {
+        "word": "quatre",
+        "zh": "四",
+        "relation": "同源词",
+        "note": "共同追溯到古时把「四」张纸对折成一帖的装订工艺。"
+      }
+    ]
+  },
+  "carré": {
+    "breakdown": {
+      "formula": "carré ← 古法语 quarré ← 拉丁语 quadrātus（成方形的，源自 quattuor「四」）",
+      "latin": "源自拉丁语 quadrātus（quadrum「正方形」的派生形容词，追根溯源还是数字 quattuor「四」——四条边等长、四个角笔直）。",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "square",
+        "note": "惊喜同源！英语 square 来自古法语 esquarrer（ex- + quadrāre），法语甩掉前缀保留了 carré！"
+      },
+      {
+        "en": "quadrant",
+        "note": "共享拉丁语「四」词根 quadr-，四分之一个圆"
+      }
+    ],
+    "memoryImage": "一眼把英语 square 脑袋上的 s 掀掉——看，剩下 quare 就变成了法语的 carré（古拼写正是 quarré）！四条边齐刷刷的图形是「正方形」，乘以自己叫「平方（mètre carré）」，而法国年轻人夸某人做事一板一眼、绝不掉链子，也会竖起大拇指说 Il est carré !",
+    "simpleTip": "别忘了超好用的口语派生副词 carrément（直截了当地、彻底地、简直！），聊天赞同朋友提议一句 « Carrément ! »（必须的／太赞了！）瞬间像地道法国人！",
+    "family": [
+      {
+        "word": "carrément",
+        "zh": "直截了当地；彻底地；简直（口语超高频）",
+        "relation": "派生副词",
+        "note": "字面「方方正正地」，口语里既可说 C’est carrément génial（简直绝了），也能单独回 Carrément !（必须的！）"
+      },
+      {
+        "word": "un carreau",
+        "zh": "方砖、瓷砖；方格图案；窗玻璃",
+        "relation": "派生名词",
+        "note": "一块块方形的小格子，如 une chemise à carreaux（格子衬衫）、casser un carreau（打碎一块窗玻璃）。"
+      },
+      {
+        "word": "un carrefour",
+        "zh": "十字路口；交汇点",
+        "relation": "同根词",
+        "note": "源自拉丁语 quadrifurcus（四岔路口），共享「四」的基因，也是法国超市巨头家乐福的名字！"
+      },
+      {
+        "word": "un quartier",
+        "zh": "街区、社区；四分之一块",
+        "relation": "同根词",
+        "note": "源自拉丁语 quartārius（四分之一），最初指被十字路切出的城区一角。"
+      }
+    ],
+    "derivedCollocations": [
+      {
+        "word": "carrément",
+        "pos": "副词",
+        "intro": "由 carré 派生出的当代法语口语超级高频词：",
+        "items": [
+          {
+            "fr": "Carrément !",
+            "zh": "当然！必须的！完全赞同！"
+          },
+          {
+            "fr": "dire carrément la vérité",
+            "zh": "直截了当地说出真相"
+          },
+          {
+            "fr": "c’est carrément incroyable",
+            "zh": "这简直不可思议"
+          }
+        ]
+      }
+    ]
+  },
+  "cartable": {
+    "breakdown": {
+      "formula": "cartable ← 古法语 charte / 意大利语 carta ← 拉丁语 charta（纸张、文书）",
+      "latin": "由拉丁语 charta（纸张、文件，同 carte 词源）衍生而来，原指装文件、作业纸与书本的硬壳夹或皮包，19世纪起专指法国中小学生背的传统方正书包。",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "satchel",
+        "note": "含义最贴切，指中小学生用的传统方正硬挺书包"
+      },
+      {
+        "en": "card / chart",
+        "note": "共享拉丁语词源 charta（纸）——专门用来装「纸张作业本」的包就是 cartable！"
+      }
+    ],
+    "memoryImage": "一眼揪出藏在词头的 cart-（纸片、卡片）：法国小学生一到九月开学季（la rentrée），背上那种方方正正、横款双扣、专门整齐装下 A4 练习本（纸张）的传统学生书包，就是 un cartable！",
+    "simpleTip": "法国校园语境里，中小学的横款硬壳书包叫 un cartable，上中学以后大家改背的普通双肩背包则是 un sac à dos。",
+    "family": [
+      {
+        "word": "une carte",
+        "zh": "卡片、地图、菜单",
+        "relation": "同源词",
+        "note": "同源自拉丁语 charta（纸页），都是“纸片家族”的成员。"
+      },
+      {
+        "word": "un carton",
+        "zh": "硬纸板、纸箱",
+        "relation": "同源词",
+        "note": "厚硬的纸板，与 cartable 共享同一词根。"
+      },
+      {
+        "word": "une charte",
+        "zh": "宪章、公约、章程",
+        "relation": "同源词",
+        "note": "保留了古法语拼写 ch-，指庄严写明规则的正式文件。"
+      }
+    ],
+    "contrast": {
+      "title": "「书包／背包／公文包」常见词辨析",
+      "items": [
+        {
+          "fr": "un cartable",
+          "zh": "学生书包（横款方正）",
+          "diff": "尤指小学及初中生装课本和本子的传统方正书包，也可指律师/教师的公文皮包。"
+        },
+        {
+          "fr": "un sac à dos",
+          "zh": "双肩背包",
+          "diff": "最通用的双肩包，高中生、大学生通勤、郊游徒步全用它。"
+        },
+        {
+          "fr": "une sacoche",
+          "zh": "斜挎包、电脑包",
+          "diff": "带长肩带的单肩挎包或上班族装笔记本电脑的薄款公文袋。"
+        }
+      ]
+    }
+  },
+  "carte": {
+    "breakdown": {
+      "formula": "carte ← 意大利语 carta ← 拉丁语 charta ← 古希腊语 khártēs（莎草纸页）",
+      "latin": "源自古希腊语 khártēs（一张莎草纸），经拉丁语 charta 与意大利语 carta 传入法语，核心画面始终是「一张写印着信息的硬纸片」。",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "card",
+        "note": "直接同源！对应银行卡、身份证、明信片、扑克牌（jouer aux cartes）"
+      },
+      {
+        "en": "chart",
+        "note": "同样源自 charta，对应地图、海图（une carte de France / une carte routière）"
+      },
+      {
+        "en": "à la carte",
+        "note": "英语直接整条借用法语！原意「按菜单逐道单点」（相对固定套餐 un menu）"
+      }
+    ],
+    "memoryImage": "手里捏起「一张印着信息的纸片」就能看透它所有变身：印着山川道路是「地图（carte de France）」，印着菜品价格是「菜单（la carte du restaurant）」，印着芯片和姓名的硬卡片是「银行卡／身份证（carte bancaire / carte d’identité）」，印着黑桃红心就是「扑克牌（les cartes）」！",
+    "simpleTip": "法国餐厅防坑必记：la carte 是「单点总菜单」，而 le menu 在法语里通常指「固定搭配的套餐（前菜＋主菜／甜点）」，不是总菜单！刷卡结账说 payer par carte。",
+    "family": [
+      {
+        "word": "un carton",
+        "zh": "纸板、纸箱；红黄牌",
+        "relation": "派生名词",
+        "note": "把薄纸片 carte 加厚放大，就成了硬纸板与搬家纸箱。"
+      },
+      {
+        "word": "la cartographie",
+        "zh": "制图学、地图绘制；全景梳理",
+        "relation": "派生名词",
+        "note": "carte（地图）+ -graphie（绘制），职场里也常比喻「梳理全景图谱」。"
+      },
+      {
+        "word": "une charte",
+        "zh": "宪章、章程、行为准则",
+        "relation": "同源词",
+        "note": "古法语本土演变保留的双生词，英语对应 charter。"
+      },
+      {
+        "word": "un cartable",
+        "zh": "学生书包",
+        "relation": "同源词",
+        "note": "专门装纸张和本子的学生书包。"
+      }
+    ]
+  },
+  "carton": {
+    "breakdown": {
+      "formula": "carton ← 意大利语 cartone = carta（纸）+ -one（增大后缀）",
+      "latin": "16世纪借自意大利语 cartone（字面「又大又厚的纸」），由表示「纸」的 carta 加增大后缀 -one 构成。",
+      "parts": [
+        {
+          "piece": "cart- (← carta)",
+          "meaning": "纸、硬纸片",
+          "en": "card"
+        },
+        {
+          "piece": "-on (← it. -one)",
+          "meaning": "增大后缀（表厚大之物）",
+          "en": "-oon / -on"
+        }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "carton",
+        "note": "完全同源，借自法语：纸盒、纸箱（如 milk carton）"
+      },
+      {
+        "en": "cartoon",
+        "note": "惊艳冷知识同源！文艺复兴画家常在厚硬纸板（cartone）上画壁画等大草图，传进英语竟演变成了今天的「漫画、动画片」！"
+      }
+    ],
+    "memoryImage": "把薄薄一张 carte（卡片）叠成厚厚的硬纸板，就长成了壮实的 carton！拿硬纸板折成箱子准备搬家是 faire ses cartons；裁判从兜里抽出硬纸罚牌是 un carton rouge（红牌）；靶场枪手一枪正中硬纸靶心（faire un carton）则引申出影视票房「爆火大卖」！",
+    "simpleTip": "搬家打包的固定表达就是 faire ses cartons；看球赛记牢 carton jaune（黄牌）与 carton rouge（红牌）；夸剧集或新歌爆火说 Ça fait un carton !",
+    "family": [
+      {
+        "word": "une carte",
+        "zh": "卡片、地图、菜单",
+        "relation": "同根词",
+        "note": "carton 的“轻薄版”母词。"
+      },
+      {
+        "word": "cartonné",
+        "zh": "精装硬皮的、硬纸板装帧的",
+        "relation": "派生形容词",
+        "note": "逛书店常见：un livre cartonné（硬壳精装书），相对平装书 un livre broché。"
+      },
+      {
+        "word": "un cartonnage",
+        "zh": "纸板制品、硬纸盒制作工艺",
+        "relation": "派生名词",
+        "note": "指纸板包装盒的加工制作，也是法国很受欢迎的手工爱好。"
+      }
+    ]
+  },
+  "casque": {
+    "breakdown": {
+      "formula": "casque ← 西班牙语 casco（头盔、硬壳、头盖骨）← 拉丁语 quassāre（打碎）",
+      "latin": "16世纪借自西班牙语 casco（原指碎瓦片、硬壳，后喻指护住头部的金属壳体头盔），现今自然扩展至包裹头耳的头戴式耳机。",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "casque",
+        "note": "英语书面／历史词汇，指古代战盔或鸟类头冠"
+      },
+      {
+        "en": "helmet / headphones",
+        "note": "英语分成了两个完全不同的词，而法语靠「扣在头上的护罩」这一共同画面，用 un casque 一网打尽「头盔」和「头戴式耳机」！"
+      }
+    ],
+    "memoryImage": "想象一个圆弧形的硬壳「咔哒」扣在脑袋上：骑车或进工地时，硬壳护住脑门叫「头盔（un casque de vélo / moto）」；进地铁想隔绝喧嚣时，两只大耳罩跨过头顶温柔包住耳朵，同样叫 un casque（audio）！",
+    "simpleTip": "记住法语耳机分大小：跨在头顶的大耳罩叫 un casque，塞进耳朵里的小耳塞叫 des écouteurs（永远用复数）！",
+    "family": [
+      {
+        "word": "une casquette",
+        "zh": "鸭舌帽、棒球帽",
+        "relation": "派生名词",
+        "note": "casque + 指小尾 -ette，字面就是「小头盔」！比喻义 avoir plusieurs casquettes 意为「身兼数职」。"
+      },
+      {
+        "word": "casqué",
+        "zh": "戴着头盔的",
+        "relation": "派生形容词",
+        "note": "如 un motard casqué（戴着头盔的摩托车手）。"
+      }
+    ],
+    "contrast": {
+      "title": "「头戴式耳机／入耳式耳塞」辨析",
+      "items": [
+        {
+          "fr": "un casque",
+          "zh": "头戴式耳机；头盔",
+          "diff": "有头梁跨在头顶的大耳机（un casque audio / sans fil），单数使用。"
+        },
+        {
+          "fr": "des écouteurs",
+          "zh": "入耳式耳机、耳塞",
+          "diff": "直接塞进耳道的小耳机（如 AirPods 蓝牙耳塞），由 écouter（听）派生，常成对用复数。"
+        }
+      ]
+    }
+  },
+  "casserole": {
+    "breakdown": {
+      "formula": "casserole = casse（中世纪法语：长柄浅锅／大勺）+ -erole（指小后缀）",
+      "latin": "源自古奥克语 casa / 中世纪法语 casse（追溯至通俗拉丁语 *cattia「长柄勺、平底锅」）加指小后缀 -erole。它和动词 casser（打碎）毫无词源关系！",
+      "parts": [
+        {
+          "piece": "casse",
+          "meaning": "古义：长柄锅、大勺",
+          "en": "pan / ladle"
+        },
+        {
+          "piece": "-erole",
+          "meaning": "阴性指小后缀",
+          "en": "-ole"
+        }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "casserole",
+        "note": "超级经典假朋友！英语 casserole 指放进烤箱慢烤的「砂锅炖菜」或耐热深烤盘，而法语 une casserole 只是灶台上最普通的「长柄单手煮锅」（英语 saucepan）！",
+        "falseFriend": true
+      }
+    ],
+    "memoryImage": "千万别被英语 casserole 骗进烤箱里！想象法式厨房煤气灶上天天烧开水、热牛奶、煮意面的那口「单手长柄小煮锅」就是 une casserole。再顺手记住法国新闻超爱用的画面：背后拴着叮当作响的破锅甩都甩不掉（traîner des casseroles），就是「黑历史／丑闻缠身」！",
+    "simpleTip": "法语厨房三口锅绝不混：长柄煮锅 une casserole，平底煎锅 une poêle，双耳大炖锅 une marmite；顺便吐槽难听的歌声叫 chanter comme une casserole（唱得像敲破锅）。",
+    "family": [
+      {
+        "word": "un cassoulet",
+        "zh": "卡苏莱炖豆锅（法国西南名菜）",
+        "relation": "同源词",
+        "note": "美食同源彩蛋！因盛装在深陶锅 cassole 里慢炖而得名，与 casserole 同源自古词 casse（锅）。"
+      },
+      {
+        "word": "une cassolette",
+        "zh": "小炖盅、单人份小烤碗",
+        "relation": "同源词",
+        "note": "法餐前菜常见的精致单人小瓷盅，如 une cassolette de fruits de mer（海鲜焗小盅）。"
+      }
+    ],
+    "contrast": {
+      "title": "法语厨房「三大锅具」辨析",
+      "items": [
+        {
+          "fr": "une casserole",
+          "zh": "单柄煮锅、奶锅",
+          "diff": "有较深锅壁和一根长手柄，用来烧水、热汤、煮面、熬酱汁。"
+        },
+        {
+          "fr": "une poêle",
+          "zh": "平底煎锅、炒锅",
+          "diff": "锅壁很浅、带长柄，专用来煎蛋、煎牛排、摊可丽饼（注意发音 /pwal/！）。"
+        },
+        {
+          "fr": "une marmite",
+          "zh": "双耳大汤锅、炖锅",
+          "diff": "又大又深、两侧各有一个把手，用来煲一大锅蔬菜汤或炖肉。"
+        }
+      ]
+    }
+  },
+  "cause": {
+    "breakdown": {
+      "formula": "cause ← 拉丁语 causa（诉讼案件、理由、起因）",
+      "latin": "借自拉丁语 causa（本指法庭辩论的案件与理由，后泛指原因与公益事业）；同一拉丁词在口语自然音变中还生出了双生词 une chose（东西、事物）！",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "cause",
+        "note": "拼写与核心三义（原因、事业、案件）法英高度同步！"
+      },
+      {
+        "en": "because",
+        "note": "英语 because 就是 by + cause，而法语常用 à cause de（因为，多引出坏事或客观原因）"
+      }
+    ],
+    "memoryImage": "走进古罗马法庭（causa）就能把三个意思串成一条线：法官先要查清案发的「原因（la cause）」，律师在庭上雄辩的是一桩「诉讼案件（plaider une cause）」，而走出法庭、值得人们奔走呐喊的崇高立场就升华为「公益事业（une noble cause）」！",
+    "simpleTip": "黄金避坑对比：à cause de 通常引出「坏原因／遗憾原因」（因为下雨迟到了），而引出「好原因／多亏了」一定要换成 grâce à！",
+    "family": [
+      {
+        "word": "causer",
+        "zh": "引起、导致；（口语）闲聊、攀谈",
+        "relation": "派生动词",
+        "note": "双面动词！书面语表「引发（事故、损失）」，口语里则极亲切地指「聊聊天」（On cause un peu ?）。"
+      },
+      {
+        "word": "une chose",
+        "zh": "事物、东西、事情",
+        "relation": "同源词",
+        "note": "词源双生奇迹！同样来自拉丁语 causa，从「诉讼的这件事」泛化成了天下万事万物。"
+      },
+      {
+        "word": "la causalité",
+        "zh": "因果关系",
+        "relation": "派生名词",
+        "note": "议论文与哲学高频词，如 un lien de causalité（因果联系）。"
+      }
+    ],
+    "derivedCollocations": [
+      {
+        "word": "causer",
+        "pos": "动词",
+        "intro": "直接派生自 cause，身兼「引发（书面）」与「闲聊（口语）」两面高频用法：",
+        "items": [
+          {
+            "fr": "causer un accident",
+            "zh": "引发一场事故"
+          },
+          {
+            "fr": "causer des dégâts",
+            "zh": "造成损失／破坏"
+          },
+          {
+            "fr": "causer du tort à quelqu’un",
+            "zh": "给某人造成伤害"
+          },
+          {
+            "fr": "causer un peu avec un ami",
+            "zh": "（口语）和朋友聊聊天"
+          }
+        ]
+      }
+    ]
+  },
+  "ce": {
+    "breakdown": {
+      "formula": "ce ← 古法语 ço（代词，← 通俗拉丁语 *ecce hoc「看这个」）与 cest（限定词，← *ecce istum）合流",
+      "latin": "现代法语的 ce 汇聚了古拉丁语中「看哪！（ecce）」加强的两种指示词：带名词作限定词时变出 ce / cet / cette / ces，独立使用则是中性代词 ce。",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "this / that / it / what",
+        "note": "功能极强：放名词前不分远近地充当 this/that；独立作主语 c’est = it is；引出从句 ce que / ce qui 则直接对应英语的 what！"
+      }
+    ],
+    "memoryImage": "把 ce 想象成一根万能「指路手指」：指着眼前的具体名词时，它会按对方“穿衣规则”瞬间变装（辅音阳单 ce、元音哑音 h 阳单 cet、阴单 cette、复数 ces）；指着一整句话或抽象事物时，它站出来稳稳搭起 c’est… 和 ce qui / ce que… 两大法语核心骨架！",
+    "simpleTip": "最容易疏忽的小陷阱：阳性单数名词以元音或哑音 h 开头时，必须把 ce 换成 cet 防止元音打架（cet ami, cet hôtel, cet arbre），而阴性一律用 cette！",
+    "family": [
+      {
+        "word": "cela",
+        "zh": "那、这件事（正式）",
+        "relation": "复合词",
+        "note": "ce + là（那里）合写而成，中性指示代词的书面主力。"
+      },
+      {
+        "word": "ça",
+        "zh": "这、那、这件事（口语）",
+        "relation": "派生词",
+        "note": "由 cela 口语缩略而来，日常对话几乎无处不在。"
+      },
+      {
+        "word": "ceci",
+        "zh": "这、以下这一点",
+        "relation": "复合词",
+        "note": "ce + ci（这里），偏重近指或引出下文。"
+      },
+      {
+        "word": "celui",
+        "zh": "那个（指代具体名词的指示代词）",
+        "relation": "同源词",
+        "note": "替代前文已提过的具体名词，有性数变化 celui / celle / ceux / celles。"
+      }
+    ]
+  },
+  "cela": {
+    "breakdown": {
+      "formula": "cela = ce（这／那）+ la（← là「那里」）",
+      "latin": "中世纪法语将中性指示代词 ce 与副词 là（那里）连写合成为 cela，并省去 a 上的闭口重音符，原表远指「那件事」，现泛指「这／那」。",
+      "parts": [
+        {
+          "piece": "ce",
+          "meaning": "这、那（中性指示代词）",
+          "en": "this / that"
+        },
+        {
+          "piece": "la (← là)",
+          "meaning": "那里",
+          "en": "there"
+        }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "that / it",
+        "note": "英语 that 口语书面通吃，而法语做了优雅分工：正式写作和演说用 cela，日常聊天用它的缩略版 ça！"
+      }
+    ],
+    "memoryImage": "看着拼写拆成 ce + là（这儿＋那儿）——只要把中间的 -el- 捏掉，就立刻现出老熟人 ça 的原形！换句话说，cela 就是穿上西装打好领带的「正式版 ça」，写 B1/B2 议论文时把满篇的 ça 换成 cela，文章瞬间提档升级！",
+    "simpleTip": "记牢高频时间句型：Cela fait + 时间 + que…（……已经有……时间了，如 Cela fait deux ans que j’étudie le français），以及书面过渡词 Cela dit / Cela étant dit（话虽如此）。",
+    "family": [
+      {
+        "word": "ça",
+        "zh": "这、那（口语缩略形式）",
+        "relation": "派生词",
+        "note": "cela 的日常口语简写版，读音轻快。"
+      },
+      {
+        "word": "ceci",
+        "zh": "这、以下内容",
+        "relation": "同族词",
+        "note": "与 cela 组成「近指 ceci vs 远指 cela」的对仗搭档。"
+      },
+      {
+        "word": "ce",
+        "zh": "这／那（基础指示词）",
+        "relation": "同根词",
+        "note": "构成 cela 与 ceci 的前半核心语素。"
+      }
+    ]
+  },
+  "centaine": {
+    "breakdown": {
+      "formula": "centaine = cent（一百）+ -aine（表示概数的阴性名词后缀）",
+      "latin": "由基数词 cent（源自拉丁语 centum「一百」）加表「大约……个」的法语阴性集合后缀 -aine 构成。",
+      "parts": [
+        {
+          "piece": "cent",
+          "meaning": "一百",
+          "en": "hundred / cent"
+        },
+        {
+          "piece": "-aine",
+          "meaning": "表示「约莫……个」的阴性概数后缀",
+          "en": "-en (dozen)"
+        }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "century / percent",
+        "note": "共享拉丁语词根 centum（一百）：一百年是 century，百分之一是 percent"
+      },
+      {
+        "en": "dozen",
+        "note": "英语 dozen 正是借自法语同家族概数词 une douzaine（一打、大约十二个）！"
+      }
+    ],
+    "memoryImage": "只要学会 -aine 这把魔法钥匙，一整排法语概数词瞬间打通：十来个 une dizaine、一打 une douzaine、十五个／两周 une quinzaine、二十来个 une vingtaine、三十来个 une trentaine……一百来个就是 une centaine！全都是阴性，后面一律配 de + 复数名词！",
+    "simpleTip": "句法铁律：une centaine de + 复数名词（绝不加冠词 des！），例如 une centaine d’élèves（约百名学生）；复数 des centaines de 表示「成百上千」。",
+    "family": [
+      {
+        "word": "cent",
+        "zh": "一百",
+        "relation": "同根词",
+        "note": "核心数词，作整百数且后无尾数时加 s（deux cents）。"
+      },
+      {
+        "word": "un centime",
+        "zh": "欧分、生丁（百分之一元）",
+        "relation": "同根词",
+        "note": "一欧元等于一百 centimes，逛法国超市看价格标签天天见。"
+      },
+      {
+        "word": "un pourcentage",
+        "zh": "百分比、百分率",
+        "relation": "同根词",
+        "note": "pour + cent（每百之中）派生的实用统计词。"
+      },
+      {
+        "word": "un centenaire",
+        "zh": "百年纪念；百岁老人",
+        "relation": "派生名词",
+        "note": "既可指历史事件一百周年，也可指活到一百岁以上的寿星。"
+      }
+    ]
+  },
+  "centre": {
+    "breakdown": {
+      "formula": "centre ← 拉丁语 centrum ← 古希腊语 kéntron（尖刺、圆规针尖）",
+      "latin": "源自古希腊语 kéntron（画圆时稳稳扎在纸上的圆规脚尖），经拉丁语 centrum 借入法语，从几何「圆心」扩展为空间、商业与政治中心。",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "centre / center",
+        "note": "完全同源！英式拼写 centre 与法语一字不差"
+      },
+      {
+        "en": "concentrate",
+        "note": "同根词！con-（聚到一起）+ centre（圆心）= 把所有注意力收束到正中央，即「集中、专心」（法语 concentrer）"
+      }
+    ],
+    "memoryImage": "想象一把圆规的金属尖（kéntron）稳稳扎在白纸正中间画出一个大圆——那个不可动摇的针眼就是 le centre！放大到地图上是「市中心（le centre-ville）」，放大到生活里是人流汇聚的「购物／文化中心（centre commercial / culturel）」，放到政坛左右翼中间则是「中间派」！",
+    "simpleTip": "以 -re 结尾，注意法语写作 centre（不是美式 center），阳性名词 un centre；说「在市中心」常说 au centre-ville 或 en centre-ville。",
+    "family": [
+      {
+        "word": "central",
+        "zh": "中心的、中央的、核心的",
+        "relation": "派生形容词",
+        "note": "如 le chauffage central（集中供暖）、une question centrale（核心问题）。"
+      },
+      {
+        "word": "concentrer",
+        "zh": "集中、汇聚；se concentrer 专心",
+        "relation": "同根动词",
+        "note": "把散开的精力收拢到圆心（centre），学习考试超高频动词！"
+      },
+      {
+        "word": "centrer",
+        "zh": "使居中、以……为中心",
+        "relation": "派生动词",
+        "note": "排版里「居中对齐」和讨论里「聚焦某主题（centré sur）」都很常用。"
+      },
+      {
+        "word": "un centre-ville",
+        "zh": "市中心、城中心",
+        "relation": "复合词",
+        "note": "法国每座城镇最热闹的中心广场与步行商业街区。"
+      }
+    ]
+  },
+  "céréale": {
+    "breakdown": {
+      "formula": "céréale ← 拉丁语 Cereālis（属于谷物女神刻瑞斯 Ceres 的）",
+      "latin": "借自拉丁语形容词 Cereālis，源自罗马神话中掌管农业与五谷丰登的女神 Ceres（刻瑞斯）之名，后名词化指代小麦、稻米、玉米等一切谷物。",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "cereal",
+        "note": "完全同源！法英两国都一样：单数／农业语境指「谷物粮食」，早餐桌上复数 les céréales 则指配牛奶吃的「早餐麦片」！只是法语是阴性且词尾多一个 e"
+      }
+    ],
+    "memoryImage": "罗马神话里金发碧眼、怀抱麦穗的丰收女神 Ceres（刻瑞斯）走过金黄麦田，手里洒下的小麦、燕麦、大米都以她的名字命名为 céréales！到了现代餐桌，女神的麦穗被压成香脆小片倒进牛奶碗里，就是法国孩子最爱的早餐 un bol de céréales！",
+    "simpleTip": "阴性名词（une céréale），平时几乎总是以复数出现：du pain aux céréales（全谷物面包）、manger des céréales（吃早餐麦片）；注意连读 /de.se.ʁe.al/，别忘了两个闭口重音符 é！",
+    "family": [
+      {
+        "word": "céréalier",
+        "zh": "产粮的、谷物的；谷物种植户",
+        "relation": "派生形容词",
+        "note": "既可修饰农业地区（une région céréalière 产粮大区），也可作名词指种粮大户。"
+      },
+      {
+        "word": "la céréaliculture",
+        "zh": "谷物种植业",
+        "relation": "复合词",
+        "note": "céréale + culture（种植），地理与经济报道中常见的农学名词。"
+      }
+    ]
+  },
+  "certain": {
+    "breakdown": {
+      "formula": "certain ← 古法语 certain ← 通俗拉丁语 *certānus ← 拉丁语 certus（确定无疑的）",
+      "latin": "源自拉丁语动词 cernere（筛分、辨别清浊）的过去分词 certus——筛过分明、毫不含糊就是「确定的」，加后缀演变为古法语 certain。",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "certain",
+        "note": "完全同源！中世纪借自法语，且法英同样身兼「确定的」与「某个的」双重含义——不过法语用「放在名词前还是后」把两层意思切得明明白白！"
+      }
+    ],
+    "memoryImage": "记住「前虚后实」四字口诀就永不混淆！当 certain 偷偷跑到名词**前面**，它就像蒙着一层薄纱，变得模模糊糊指「某个、某些（un certain charme 某种魅力、certains amis 某些朋友）」；只有稳稳站在名词**后面**或跟在 être 后面，它才摘下面纱铁口直断表示「确定无疑（un succès certain、Je suis certain）」！",
+    "simpleTip": "超高频语法考点：复数 certains / certaines 放名词前直接充当限定词，前面**绝不加 des**！说 certains jours（某些日子），千万别说 des certains jours！",
+    "family": [
+      {
+        "word": "certainement",
+        "zh": "当然、一定；很可能、八成",
+        "relation": "派生副词",
+        "note": "由阴性 certaine + -ment 构成，注意在陈述句中常带推测语气「多半」。"
+      },
+      {
+        "word": "une certitude",
+        "zh": "确信、确定性、把握",
+        "relation": "派生名词",
+        "note": "如 avoir la certitude que…（确信……），B1-B2 写作加分名词。"
+      },
+      {
+        "word": "incertain",
+        "zh": "不确定的、动荡难料的",
+        "relation": "反义同根词",
+        "note": "否定前缀 in- + certain，如 un avenir incertain（前途未卜的未来）。"
+      }
+    ]
+  },
+  "certainement": {
+    "breakdown": {
+      "formula": "certainement = certaine（certain 的阴性形式）+ -ment（副词后缀）",
+      "latin": "按法语标准构副词法，由形容词 certain 的阴性形式 certaine 加上来自拉丁语 mente（以某种方式）的副词后缀 -ment 组成。",
+      "parts": [
+        {
+          "piece": "certaine",
+          "meaning": "确定的（certain 阴性形式）",
+          "en": "certain"
+        },
+        {
+          "piece": "-ment",
+          "meaning": "副词后缀「……地」",
+          "en": "-ly"
+        }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "certainly",
+        "note": "微妙的语气半假朋友！英语 certainly 几乎总是 100% 斩钉截铁，而法语 certainement 在陈述句里经常退化成「八成、很可能（probably）」；只有单独应答或说 certainement pas（绝对不）时才满格强硬！",
+        "falseFriend": true
+      }
+    ],
+    "memoryImage": "给 certainement 配上一个有趣的「语气温度计」：单蹦出来回绝时（Certainement pas !）是 100℃ 的斩钉截铁「绝对不行」；可一旦夹进普通陈述句（Il est certainement parti），温度就降到了 80℃ 的推测「他八成已经走了」——听懂这 20℃ 的温差，才算真正摸透法国人的说话之道！",
+    "simpleTip": "想在法语里表达 100% 毫无悬念的「肯定、绝对」，与其说 certainement，不如用 sans aucun doute（毫无疑问）或 absolument（绝对）更保险！",
+    "family": [
+      {
+        "word": "certain",
+        "zh": "确定的；某个、某些",
+        "relation": "同根词",
+        "note": "母词形容词，注意名词前后位置变义。"
+      },
+      {
+        "word": "une certitude",
+        "zh": "确信、把握",
+        "relation": "同根名词",
+        "note": "表达「我有十足把握」就说 J’en ai la certitude。"
+      },
+      {
+        "word": "incertain",
+        "zh": "不确定的",
+        "relation": "反义同根词",
+        "note": "对应名词为 une incertitude（不确定性、疑虑）。"
+      }
+    ]
+  },
+  "chaire": {
+    "breakdown": {
+      "formula": "chaire ← 古法语 chaiere ← 拉丁语 cathedra ← 古希腊语 kathédra（座椅 = katá「向下」+ hédra「坐」）",
+      "latin": "直接承袭自拉丁语 cathedra（导师或主教的宝座）。15-16世纪巴黎口语把词中 r 念柔成 z 裂变出 chaise（日常椅子），保留古老 r 音的 chaire 便专用于庄严的大学教席与教堂布道坛。",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "chair",
+        "note": "直接借自古法语 chaiere！英语一词包办了普通「椅子」和大学「系主任／讲座教授教席（a university chair）」，法语则把两职优雅分给了 chaise 和 chaire！"
+      },
+      {
+        "en": "cathedral",
+        "note": "震撼同源词！大教堂（法语 cathédrale）的字面意思就是「安放主教宝座（cathedra）的教堂」！"
+      }
+    ],
+    "memoryImage": "记住那场改变法语的「r 变 z」分裂大戏：原本只有一座高高在上的古希腊宝座（kathédra → chaire）；后来巴黎老百姓贪图顺口，把 r 念滑成 z 拿去叫自家坐的普通木椅（chaise），而原本留着硬朗 r 音的 chaire 就稳坐神坛，专指教堂「讲道坛」和大学教授梦寐以求的「学术教席」！",
+    "simpleTip": "听写三连避坑：une chaire（教席／讲道坛，末尾有 e），la chair（肉、血肉，末尾无 e），cher（亲爱的／昂贵的）——三者读音完全一样 /ʃɛʁ/，靠拼写和冠词秒分！",
+    "family": [
+      {
+        "word": "une chaise",
+        "zh": "椅子",
+        "relation": "同源词",
+        "note": "16世纪由 chaire 语音分化出的平民双生姐妹，专指日常座椅。"
+      },
+      {
+        "word": "une cathédrale",
+        "zh": "大教堂（主教座堂）",
+        "relation": "同源词",
+        "note": "同源自希腊语 kathédra，保留了古典书面拼写。"
+      }
+    ],
+    "contrast": {
+      "title": "易混同源／同音三词辨析（chaire / chaise / chair）",
+      "items": [
+        {
+          "fr": "une chaire",
+          "zh": "大学教席、教堂讲道坛",
+          "diff": "读 /ʃɛʁ/，末尾有 -e，源自座椅，专指庄严的讲台或学术职位。"
+        },
+        {
+          "fr": "une chaise",
+          "zh": "普通椅子",
+          "diff": "读 /ʃɛz/，由 chaire 音变而来，日常生活坐的普通带靠背无扶手椅子。"
+        },
+        {
+          "fr": "la chair",
+          "zh": "肉、血肉；果肉",
+          "diff": "同样读 /ʃɛʁ/ 但末尾**无 -e**！源自拉丁语 caro（肉），与椅子毫无关系，如 la chair de poule（鸡皮疙瘩）。"
+        }
+      ]
+    }
+  },
+  "chaise": {
+    "breakdown": {
+      "formula": "chaise ← 中世纪法语 chaire（语音 -r- 柔化为 -z-）← 拉丁语 cathedra（座椅）",
+      "latin": "原本就是 chaire 的15-16世纪巴黎市民口语变体（当时流行将元音间 r 念成 z），最终彻底定型分化为专指日常「椅子」的 chaise。",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "chair",
+        "note": "完全同源！英语早在法语分化前就借走了带 r 的古法语 chaiere，所以英语至今拼作 chair"
+      },
+      {
+        "en": "chaise longue",
+        "note": "英语原封不动借自法语的优雅词汇，字面「长椅子」，即沙滩或阳台上的躺椅！"
+      }
+    ],
+    "memoryImage": "把英语 chair 末尾的 r 悄悄扭成法语温柔的 -se，就得到法语的 une chaise！而且法国人对「坐具」的划分非常讲究：有靠背、没扶手的餐桌椅才叫 chaise，加上大扶手让你陷进去看书的叫 fauteuil，没靠背的圆凳则是 tabouret。",
+    "simpleTip": "词中 s 夹在两个元音之间发浊音 /z/，读 /ʃɛz/；固定搭配：une chaise haute（婴儿高脚餐椅）、une chaise longue（躺椅）、une chaise roulante（轮椅，亦称 un fauteuil roulant）。",
+    "family": [
+      {
+        "word": "une chaire",
+        "zh": "大学教席、教堂讲道坛",
+        "relation": "同源词",
+        "note": "保留了原始拼写和 r 音的“高冷姐姐”，专供学术与宗教讲坛使用。"
+      },
+      {
+        "word": "une cathédrale",
+        "zh": "大教堂",
+        "relation": "同源词",
+        "note": "共同追溯到古希腊语「座椅」kathédra——谁能想到普通椅子和大教堂竟是一家人！"
+      }
+    ],
+    "contrast": {
+      "title": "法语「坐具三剑客」辨析",
+      "items": [
+        {
+          "fr": "une chaise",
+          "zh": "普通椅子",
+          "diff": "有靠背、无扶手，常围在餐桌或书桌旁。"
+        },
+        {
+          "fr": "un fauteuil",
+          "zh": "扶手椅、单人沙发；剧场座位",
+          "diff": "带双侧扶手、坐感更宽大舒适，如 un fauteuil de cinéma（电影院座椅）。"
+        },
+        {
+          "fr": "un tabouret",
+          "zh": "无靠背凳子、吧台高脚凳",
+          "diff": "既无靠背也无扶手的小凳或高脚吧凳。"
+        }
+      ]
+    }
+  },
+  "chambre": {
+    "breakdown": {
+      "formula": "chambre ← 古法语 chambre ← 通俗拉丁语 cambra ← 拉丁语 camera ← 古希腊语 kamára（拱顶房间）",
+      "latin": "源自拉丁语 camera（拱形顶棚的封闭空间），辅音 m 与 r 之间自然长出过渡音 b，演变为法语 chambre。",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "chamber",
+        "note": "直接借自法语！保留了「议院、商会、腔室」等正式义（如 Chamber of Commerce 商会）"
+      },
+      {
+        "en": "camera",
+        "note": "惊艳同源！照相机原本叫 camera obscura（暗室／暗箱），和法语「卧室」竟然是同一个拉丁词 camera！"
+      }
+    ],
+    "memoryImage": "推开一扇门，里面是让你私密休息的「拱顶小天地（camera）」：在自己家里是「卧室（la chambre）」，出门旅游是「酒店客房（une chambre d’hôtel）」，而国家大事闭门商议的殿堂则是「议院／商会（la Chambre）」——记住：在法国租房看到 un trois-pièces（三居室），里面的卧室才叫 chambres，客厅厨房加上卧室全算 pièces！",
+    "simpleTip": "千万别按英语 room 直接把「所有房间」都叫 chambre！公寓里泛指几间房用 une pièce，教室／浴室／客厅等功能厅用 une salle，只有「卧室」和「酒店客房」才是 une chambre！",
+    "family": [
+      {
+        "word": "un camarade",
+        "zh": "同学、伙伴、同志",
+        "relation": "同源词",
+        "note": "超暖心的词源彩蛋！源自西班牙语 camarada，原意是「同住一间营房／寝室（camera）的室友」！"
+      },
+      {
+        "word": "une caméra",
+        "zh": "摄像机、监控摄像头",
+        "relation": "同源词",
+        "note": "共享拉丁语 camera「暗室」词源；注意法语里拍照片的相机叫 un appareil photo，caméra 主要指拍视频的摄像机。"
+      },
+      {
+        "word": "une antichambre",
+        "zh": "前厅、候见室；前奏",
+        "relation": "复合词",
+        "note": "anti-（在……之前）+ chambre，进入正室前等候的小客厅。"
+      }
+    ],
+    "contrast": {
+      "title": "法语「三大房间词」必考辨析",
+      "items": [
+        {
+          "fr": "une chambre",
+          "zh": "卧室、酒店客房",
+          "diff": "专指睡觉的卧室或旅馆房间，如 une chambre double。"
+        },
+        {
+          "fr": "une pièce",
+          "zh": "（住宅里的）一间房",
+          "diff": "租房买房数房间总数的通用词，如 un appartement de trois pièces（两室一厅／三间房）。"
+        },
+        {
+          "fr": "une salle",
+          "zh": "厅、室（公共或特定功能空间）",
+          "diff": "带明确功能标签的房间或大厅，如 la salle de bains（浴室）、la salle de classe（教室）、la salle à manger（餐厅）。"
+        }
+      ]
+    }
+  },
+  "chaque": {
+    "breakdown": {
+      "formula": "chaque ← 中世纪法语 chasque ← 逆生自古法语 chascun（每个人，← 通俗拉丁语 *cata ūnum）",
+      "latin": "由古法语代词 chascun（现代法语 chacun）反向截短造出，专门放在单数名词前作形容词／限定词使用。",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "each / every",
+        "note": "功能同时覆盖英语 each 和 every，但严守一条红线：chaque 只能修饰名词，绝不能像英语 each 那样单独当主语或宾语！"
+      }
+    ],
+    "memoryImage": "把 chaque 想象成一把只给单人座检票的小检票员：它身后永远只能紧紧跟着**一个单数名词**（chaque jour 每一天、chaque personne 每个人），从来不带冠词，也从来不肯孤零零独自上台——要单独上台当主角，必须派出它的亲兄弟 chacun！",
+    "simpleTip": "两大高频考场雷区：① chaque 后永远接**单数**名词且不加冠词（chaque matin，绝不写 chaque les matins）；② 不能单独使用，说「每人十欧元」用 dix euros chacun（不是 dix euros chaque）！",
+    "family": [
+      {
+        "word": "chacun",
+        "zh": "每个人、每一个（代词，阴性 chacune）",
+        "relation": "同源词",
+        "note": "chaque 的「独立代词版」亲兄弟，如 Chacun ses goûts（萝卜青菜各有所爱）。"
+      }
+    ],
+    "contrast": {
+      "title": "「每个／所有」三大必考词辨析",
+      "items": [
+        {
+          "fr": "chaque",
+          "zh": "每个、每一（限定词）",
+          "diff": "必须紧跟单数无冠词名词，强调逐个单独看（chaque étudiant）。"
+        },
+        {
+          "fr": "chacun",
+          "zh": "每个人、各自（代词）",
+          "diff": "独立作代词，不直接跟名词，可接 de（chacun des étudiants）。"
+        },
+        {
+          "fr": "tous les",
+          "zh": "所有的；每逢（复数）",
+          "diff": "后接复数名词，表频率时几乎可与 chaque 互换：tous les jours ≈ chaque jour。"
+        }
+      ]
+    }
+  },
+  "chat": {
+    "breakdown": {
+      "formula": "chat ← 古法语 chat ← 晚期拉丁语 cattus（猫）；网络「聊天」义为英语借词 chat",
+      "latin": "遵循「拉丁语 ca- → 法语 cha-」铁律，cattus 演变为法语 chat；现代互联网时代的同形异源词 le chat（亦拼作 tchat）则借自英语。",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "chat",
+        "note": "经典假朋友陷阱！在英语里 chat 是「闲聊」，在法语里看到 un chat 99% 指的是毛茸茸的「猫」！法语表达「聊天」请用 discuter / bavarder，网络聊天室才偶尔借用 le chat（常改拼 tchat 避歧义）！",
+        "falseFriend": true
+      },
+      {
+        "en": "cat",
+        "note": "完全同源！同来自晚期拉丁语 cattus，法语只是加了个 h 让 c 变成柔柔的 /ʃ/ 音"
+      }
+    ],
+    "memoryImage": "别把法语的小猫咪读成英语「聊天」啦！把英语 cat 中间塞进一根小胡须 h，发音软成轻轻一声「嘘啊」/ʃa/（词尾 t 藏起来不发音）——法国人还把猫咪编进了超可爱的日常习语：嗓子发干沙哑叫 avoir un chat dans la gorge（嗓子里卡了只猫）！",
+    "simpleTip": "发音 /ʃa/（词尾 -t 不读）；记住阴性 une chatte（母猫）在日常口语中带有俚语敏感义，称呼自家小猫平时直接用 un chat 或 un chaton 最安全！",
+    "family": [
+      {
+        "word": "un chaton",
+        "zh": "小猫咪；柳絮、柔荑花序",
+        "relation": "派生名词",
+        "note": "chat + 指小尾 -on，既指刚出生毛茸茸的小奶猫，也指春天毛茸茸的树花穗。"
+      },
+      {
+        "word": "une chatière",
+        "zh": "猫洞（门上专供猫出入的小活门）",
+        "relation": "派生名词",
+        "note": "法式老房子门底常见的小翻板洞，专方便家里的猫自由进出院子。"
+      }
+    ]
+  },
+  "châtaigne": {
+    "breakdown": {
+      "formula": "châtaigne ← 古法语 chastaigne ← 拉丁语 castanea ← 古希腊语 kástanon（栗子）",
+      "latin": "源自古希腊语 kástanon，经拉丁语 castanea 变为古法语 chastaigne；后来字母 s 脱落，在 a 头上留下了一顶长音符小帽 â，变成今天的 châtaigne。",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "chestnut",
+        "note": "教科书级「^ = 丢掉的 s」规律！看英语 chest- 里稳稳留着 s，法语把 s 藏进帽子里成了 chât-（chastaigne → châtaigne）！"
+      }
+    ],
+    "memoryImage": "一眼解锁法语长音符 ^ 的终极密码：给 châtaigne 头上那顶小尖帽 â 还原成消失的 s，瞬间现出古拼写 chastaigne，跟英语 chestnut 直接握手相认！顺带记住秋冬森林里满地滚着带刺的板栗壳——所以口语里被静电电麻或挨一记重拳，就生动地叫 prendre une châtaigne！",
+    "simpleTip": "词尾 -gne 发鼻颚音 /ɲ/（读 /ʃɑ.tɛɲ/）；别忘了它派生的超高频发色形容词 châtain（栗色头发，des cheveux châtains）！",
+    "family": [
+      {
+        "word": "un châtaignier",
+        "zh": "栗子树",
+        "relation": "派生名词",
+        "note": "法语果树万能规律：果实名＋-ier = 果树（pomme → pommier，châtaigne → châtaignier）！"
+      },
+      {
+        "word": "châtain",
+        "zh": "栗色的（专指头发颜色）",
+        "relation": "派生形容词",
+        "note": "形容棕色／浅褐色头发的必备词，注意阴性一般写作 châtain（不加 e）或 châtaine。"
+      }
+    ],
+    "contrast": {
+      "title": "法国秋冬必分「两种栗子」（châtaigne / marron）",
+      "items": [
+        {
+          "fr": "une châtaigne",
+          "zh": "板栗、真栗子（可食用）",
+          "diff": "植物学上真正能吃的山林板栗，一个刺壳里常包着两三颗略扁的果实。"
+        },
+        {
+          "fr": "un marron",
+          "zh": "马栗（野生有毒）；商业大板栗；棕色",
+          "diff": "公园路边掉的圆滚滚马栗有毒不可吃；但食品界习惯把大颗饱满的食用板栗叫 marrons chauds（糖炒/烤热栗子）、crème de marrons（栗子泥），同时 marron 也是最常用的「棕色」！"
+        }
+      ]
+    }
+  },
+  "château": {
+    "breakdown": {
+      "formula": "château ← 古法语 chastel / chasteau ← 拉丁语 castellum（要塞、堡垒，castrum「军营」的指小词）",
+      "latin": "拉丁语 castellum 先演变为古法语 chastel，再经词尾 -el 变 -eau 成 chasteau，最后 s 脱落化作 a 顶上的长音符 ^，成就了优雅的 château。",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "castle",
+        "note": "最经典的「^ = 丢掉的 s」范本！把 château 的 ^ 变回 s 就是古法语 chastel，跟英语 castle（借自古诺曼法语 castel）严丝合缝！"
+      },
+      {
+        "en": "château",
+        "note": "英语直接原样借用，专指法国华丽庄园城堡或波尔多顶级葡萄酒庄"
+      }
+    ],
+    "memoryImage": "看看字母 â 上那顶尖尖的小帽子 ^，像不像卢瓦尔河谷童话城堡（les châteaux de la Loire）高耸的尖屋顶？不仅藏着历史消失的字母 s（chastel ↔ castle），还顺手帮你记住海边孩子堆的「沙堡（château de sable）」和波尔多酒标上尊贵的「名庄酒（Château Margaux）」！",
+    "simpleTip": "阳性名词，复数加 x 写成 des châteaux；实用生活复合词：un château d’eau（农村和郊区常见的高大圆柱形「水塔」）、bâtir des châteaux en Espagne（白日做梦、建空中楼阁）。",
+    "family": [
+      {
+        "word": "un châtelain",
+        "zh": "城堡主人、庄园领主",
+        "relation": "派生名词",
+        "note": "由古形 chastel 派生而来，如今仍用来戏称住在豪宅大庄园里的主人。"
+      },
+      {
+        "word": "un châtelet",
+        "zh": "小堡垒、城门要塞",
+        "relation": "派生名词",
+        "note": "château 的古老指小形式，如今是巴黎市中心最著名的地铁大枢纽 Châtelet（夏特莱）的名字！"
+      }
+    ]
+  },
+  "chaud": {
+    "breakdown": {
+      "formula": "chaud ← 古法语 chaut ← 拉丁语 calidus（热的、温暖的）",
+      "latin": "源自拉丁语 calidus（与 calor「热」同根）；遵循「ca- → cha-」与「al + 辅音 → au」两大法语黄金音变律，精准变成 chaud。",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "calorie",
+        "note": "共享拉丁语词根 calor（热量，对应法语 chaleur）——卡路里本质就是「热量单位」！"
+      },
+      {
+        "en": "scald",
+        "note": "同源词！来自拉丁语 excaldare（用滚烫热水烫伤）"
+      },
+      {
+        "en": "cauldron",
+        "note": "同源大锅！英语女巫大铁锅源自古法语 chaudron（用来加热煮东西的大锅）"
+      }
+    ],
+    "memoryImage": "脑中端起一杯热腾腾的法式热巧克力（un chocolat chaud）！记牢拉丁语「热（cal-）」的法语两副面孔：短小精悍的日常形容词 chaud（热的），和温柔大气的阴性名词 la chaleur（温暖、酷热）；而法国年轻人聊天嘴边挂着的 Je suis chaud ! 就像热血沸腾一样表示「我超想去／算我一个！」",
+    "simpleTip": "必考语法分界线：说「天气热」用 Il fait chaud，说「人觉得热」必须用 avoir（J’ai chaud），千万别说 Je suis chaud（口语里那意思是「我跃跃欲试」，在某些语境甚至带暧昧歧义！）！",
+    "family": [
+      {
+        "word": "chaleureux",
+        "zh": "热情的、温暖人心的",
+        "relation": "派生形容词",
+        "note": "由 chaleur（温暖）派生，形容待客热情或氛围温馨，如 un accueil chaleureux（热烈欢迎）。"
+      },
+      {
+        "word": "un chauffeur",
+        "zh": "司机、驾驶员",
+        "relation": "同根词",
+        "note": "神级词源彩蛋！最初指早期蒸汽机车和蒸汽汽车里专门给锅炉「添煤烧火加热（chauffer）」的司炉工，后来演变成所有「司机」！"
+      },
+      {
+        "word": "une chaudière",
+        "zh": "锅炉、热水供暖炉",
+        "relation": "派生名词",
+        "note": "法国家庭冬天供暖和烧热水的核心机器。"
+      },
+      {
+        "word": "un réchaud",
+        "zh": "便携小炉子、露营气炉",
+        "relation": "派生名词",
+        "note": "ré- + chaud，露营或小宿舍用来重新加热饭菜的迷你炉具。"
+      }
+    ],
+    "derivedCollocations": [
+      {
+        "word": "chaleureux",
+        "pos": "形容词",
+        "intro": "由 chaud / chaleur 引申出「人情温暖」的高频褒义词：",
+        "items": [
+          {
+            "fr": "un accueil chaleureux",
+            "zh": "热情洋溢的欢迎"
+          },
+          {
+            "fr": "une ambiance chaleureuse",
+            "zh": "温馨融洽的氛围"
+          },
+          {
+            "fr": "des remerciements chaleureux",
+            "zh": "衷心诚挚的感谢"
+          }
+        ]
+      }
+    ]
+  },
+  "chemin": {
+    "breakdown": {
+      "formula": "chemin ← 古法语 chemin ← 通俗拉丁语 *cammīnus ← 高卢凯尔特语 *camminos（步伐、道路）",
+      "latin": "罕见的本土高卢凯尔特语遗珠！拉丁语正式的「路」是 via（法语 voie），而高卢人日常脚踩出来的乡间道路叫 *camminos，融入拉丁语后衍生出法语 chemin 与西语 camino。",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "camino",
+        "note": "同源词！大名鼎鼎的朝圣之路 Camino de Santiago，其中的西班牙语 camino 就是法语 chemin 的亲兄弟"
+      }
+    ],
+    "memoryImage": "想象双脚踩在林间泥土上一步步走出的小径——这就是带着古老高卢血脉的 un chemin！顺手记下两个超有画面感的法语妙构：铁铺出来的路叫 un chemin de fer（铁路！），半道上叫 à mi-chemin（半途、折中），迷路了开口问路必用 demander son chemin！",
+    "simpleTip": "绝对别搞错：un chemin（路）和 une cheminée（壁炉／烟囱）毫无词源血缘关系，纯属长相碰瓷！高频实用搭配：en chemin（在路上）、en bon chemin（进展顺利）。",
+    "family": [
+      {
+        "word": "cheminer",
+        "zh": "缓缓前行；逐步酝酿成熟",
+        "relation": "派生动词",
+        "note": "画面极美，既指徒步慢慢走，也常比喻一个念头在脑海里慢慢成熟（une idée chemine）。"
+      },
+      {
+        "word": "acheminer",
+        "zh": "运送、输送至目的地",
+        "relation": "派生动词",
+        "note": "à + chemin = 放上通道运往终点，物流和新闻高频词，如 acheminer le courrier（投递邮件）。"
+      },
+      {
+        "word": "un cheminot",
+        "zh": "铁路工人、铁路员工",
+        "relation": "派生名词",
+        "note": "源自 un chemin de fer（铁路），法国新闻里一提到 SNCF 罢工就满屏出现 les cheminots！"
+      },
+      {
+        "word": "un acheminement",
+        "zh": "运输、递送、路由传输",
+        "relation": "派生名词",
+        "note": "网购包裹物流进度里常能见到的词：l’acheminement d’un colis。"
+      }
+    ]
+  },
+  "cheminée": {
+    "breakdown": {
+      "formula": "cheminée ← 古法语 cheminee ← 通俗拉丁语 *camīnāta（带火炉的房间）← 拉丁语 camīnus ← 古希腊语 káminos（火炉、窑）",
+      "latin": "源自古希腊语 káminos（炉灶、熔炉）→ 拉丁语 camīnus，最初指装有壁炉取暖的房间，后来专指壁炉与相连的排烟烟囱。与 un chemin（路）完全没有词源关系！",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "chimney",
+        "note": "完全同源但语义更窄的半假朋友！英语 chimney 只指屋顶上的「烟囱」，室内烧火的壁炉另叫 fireplace；而法语 une cheminée 把屋里的「壁炉」和屋顶的「烟囱」合二为一全包了！",
+        "falseFriend": true
+      }
+    ],
+    "memoryImage": "千万别被它的长相骗成“路（chemin）”！想象欧洲童话里圣诞老人顺着屋顶「烟囱（la cheminée）」滑下来，噗通一声落进客厅暖烘烘的「壁炉（la cheminée）」里——因为炉膛和烟道本来就是上下贯通的一整根暖火通道，所以法语只用一个词 une cheminée 就讲完了！",
+    "simpleTip": "温馨高频搭配：un feu de cheminée（壁炉之火）、passer la soirée au coin de la cheminée（窝在壁炉旁度过夜晚）；再次牢记：它和 chemin（路）不是亲戚！",
+    "family": []
+  },
+  "chemise": {
+    "breakdown": {
+      "formula": "chemise ← 古法语 chemise ← 晚期拉丁语 camisia（亚麻贴身长衫，借自高卢凯尔特语或日耳曼语）",
+      "latin": "罗马士兵从高卢人那里学会穿的亚麻贴身内衫叫 camisia，遵循 ca- → cha-/che- 规律演变为法语 chemise，后来变成日常有领纽扣衬衫。",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "chemise",
+        "note": "微妙假朋友！英语借词 chemise 特指女式宽松连衣睡裙／衬裙，而在法语里 une chemise 就是最日常的「（男女通用／男式）有领衬衫」，千万别弄错！",
+        "falseFriend": true
+      },
+      {
+        "en": "camisole",
+        "note": "同源词！来自意大利语与法语同根指小词 camisole（吊带背心／紧身衣）"
+      }
+    ],
+    "memoryImage": "想象一件熨得平平整整、扣子齐刷刷的白色衬衫（une chemise blanche）把人的上身舒舒服服裹在里面——到了法国办公室，把一叠零散的合同纸对折包进一张硬纸封套里，就像给文件穿了件「小衬衫」，于是办公「文件夹」也幽默地叫 une chemise！",
+    "simpleTip": "法语买衬衫细节词：传统有领扣衬衫 une chemise，女式轻柔罩衫／女衬衫 un chemisier（注意是阳性！），短袖衬衫 une chemisette。",
+    "family": [
+      {
+        "word": "un chemisier",
+        "zh": "女式衬衫、女罩衫",
+        "relation": "派生名词",
+        "note": "有意思的词性反转：普通衬衫 une chemise 是阴性，专为女士设计的女衬衫 un chemisier 反而是阳性！"
+      },
+      {
+        "word": "une chemisette",
+        "zh": "短袖衬衫",
+        "relation": "派生名词",
+        "note": "chemise + 指小尾 -ette，夏天穿的轻便短袖衬衫。"
+      },
+      {
+        "word": "une camisole",
+        "zh": "贴身背心；拘束衣",
+        "relation": "同源词",
+        "note": "共享拉丁语 camisia 词源，如 une camisole de force（精神病院拘束衣）。"
+      },
+      {
+        "word": "une chemiserie",
+        "zh": "衬衫专卖店、衬衣制造业",
+        "relation": "派生名词",
+        "note": "又一个 -erie 店铺词，专卖定制和精品衬衫的店。"
+      }
+    ]
+  },
+  "cher": {
+    "breakdown": {
+      "formula": "cher ← 古法语 chier ← 拉丁语 cārus（珍爱的、宝贵的、昂贵的）",
+      "latin": "直接继承自拉丁语 cārus，在拉丁语里就已兼具「感情上挚爱的」与「价格上高昂的」两层核心价值感。",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "dear",
+        "note": "绝佳语义平行！英式英语里的 dear 和法语 cher 一模一样，同时兼顾「亲爱的（Dear friend）」与「昂贵的（Too dear）」两义！"
+      },
+      {
+        "en": "cherish",
+        "note": "直接借自法语派生动词 chérir（珍爱、疼爱）的词干！"
+      },
+      {
+        "en": "charity",
+        "note": "惊艳同源词！拉丁语 cāritās（珍爱、仁爱）→ 法语 charité → 英语 charity（慈善）！"
+      }
+    ],
+    "memoryImage": "把拉丁语 cārus 理解成「沉甸甸的分量」：心里舍不得放手的人叫「亲爱的（Cher ami）」；钱包舍不得掏钱买的东西叫「昂贵的（un sac cher）」！位置一换意思秒变——贴在名字**前面**是离心脏最近的「亲爱的」，甩在名词**后面**是挂在价格标签上的「贵」！",
+    "simpleTip": "必考两铁律：① 阴性加闭口重音写成 chère（ma chère amie / une robe chère）；② 跟在 coûter / payer / vendre 后做副词时**永远不变性数**，哪怕主语是阴性复数也必须写 Ces robes coûtent cher（绝不写 chères）！",
+    "family": [
+      {
+        "word": "chérir",
+        "zh": "珍爱、疼爱、珍惜",
+        "relation": "派生动词",
+        "note": "由 cher 派生出的第二组动词，英语 cherish 的源头。"
+      },
+      {
+        "word": "un chéri",
+        "zh": "亲爱的、宝贝（阴性 une chérie）",
+        "relation": "派生名词",
+        "note": "chérir 的过去分词名词化，法国情侣家人间最甜的称呼 mon chéri / ma chérie。"
+      },
+      {
+        "word": "la charité",
+        "zh": "慈善、仁爱、施舍",
+        "relation": "同源词",
+        "note": "源自同一词根 cārus，对世人的珍爱之情。"
+      },
+      {
+        "word": "une caresse",
+        "zh": "抚摸、爱抚",
+        "relation": "同源词",
+        "note": "远亲彩蛋！经意大利语 carezza 传入，同样来自拉丁语「珍爱」cārus。"
+      }
+    ]
+  },
+  "chercher": {
+    "breakdown": {
+      "formula": "chercher ← 古法语 cerchier ← 晚期拉丁语 circāre（绕圈巡视、四处搜寻，源自 circus「圆圈」）",
+      "latin": "源自拉丁语 circus（圆圈）派生的动词 circāre（绕着圈走、巡视四周），在法语里首音节 c- 受后面 -ch- 同化，由 cerchier 变成了今天的 chercher。",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "search",
+        "note": "完全同源！英语借自同化之前的古法语 cerchier，所以保留了首音 /s/（search ↔ cerchier）！"
+      },
+      {
+        "en": "research",
+        "note": "直接对应法语同族词 rechercher / une recherche（研究、仔细搜索）"
+      },
+      {
+        "en": "circle",
+        "note": "脑洞同源词根 circus（圆圈）——丢了东西不就是在屋里「一圈又一圈地转悠」找吗！"
+      }
+    ],
+    "memoryImage": "想象你出门前发现钥匙不见了，急得在客厅里绕着圈（circus → circāre）一圈又一圈地四处打量翻找——这就是 chercher 的原生画面！而且加上 aller / venir（aller chercher）就是「跑一趟把人或物找回来」，瞬间变身日常超高频义「去接人／去取快递买面包」！",
+    "simpleTip": "中国人学法语第一大高频坑：受英语 look for 干扰总想加 pour！牢记 chercher 是**直接及物动词**，说 Je cherche mes clés（找钥匙），绝对不许说 chercher pour！",
+    "family": [
+      {
+        "word": "rechercher",
+        "zh": "仔细寻找、钻研、追求；通缉",
+        "relation": "派生动词",
+        "note": "re-（反复加强）+ chercher，比 chercher 更深入认真，如 rechercher un emploi（求职）。"
+      },
+      {
+        "word": "un chercheur",
+        "zh": "研究员、科研工作者",
+        "relation": "派生名词",
+        "note": "以「探索寻找真理」为职业的学者，阴性为 une chercheuse。"
+      },
+      {
+        "word": "un cercle",
+        "zh": "圆圈；圈子、社交圈",
+        "relation": "同源词",
+        "note": "词源彩蛋！直接来自拉丁语 circulus（小圆圈），与 chercher 共享「画圈」基因。"
+      }
+    ],
+    "derivedCollocations": [
+      {
+        "word": "une recherche",
+        "pos": "阴性名词",
+        "intro": "由 rechercher 派生出的学术、互联网与职场超高频名词：",
+        "items": [
+          {
+            "fr": "un moteur de recherche",
+            "zh": "搜索引擎"
+          },
+          {
+            "fr": "la recherche scientifique",
+            "zh": "科学研究"
+          },
+          {
+            "fr": "être à la recherche d’un emploi",
+            "zh": "正在求职、找工作"
+          },
+          {
+            "fr": "faire des recherches sur Internet",
+            "zh": "在网上查资料"
+          }
+        ]
+      }
+    ]
+  },
+  "chéri": {
+    "breakdown": {
+      "formula": "chéri = chér-（← 动词 chérir「珍爱」← cher「亲爱的」）+ -i（第二组动词过去分词后缀）",
+      "latin": "由第二组动词 chérir（珍爱、疼爱，源自形容词 cher ← 拉丁语 cārus）的过去分词直接转作形容词与爱称名词。",
+      "parts": [
+        {
+          "piece": "chér- (← chérir / cher)",
+          "meaning": "珍爱、亲爱",
+          "en": "cherish"
+        },
+        {
+          "piece": "-i",
+          "meaning": "第二组动词过去分词后缀「被……的」",
+          "en": "-ed"
+        }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "cherished",
+        "note": "逐字同源对应！「被深深珍视着的、心爱的」"
+      },
+      {
+        "en": "cherish",
+        "note": "英语 cherish 正是借自法语动词 chérir 的变位词干 chériss-！"
+      }
+    ],
+    "memoryImage": "拆开看温柔得能滴出蜜来：动词 chérir 是「捧在手心珍爱」，过去分词 chéri 字面就是「被深深捧在手心珍爱着的人」！所以伴侣间一声软绵绵的 « Mon chéri » / « Ma chérie »，比简单的「亲爱的」还要多出一份「我的心肝宝贝」的甜度！",
+    "simpleTip": "称呼男性说 mon chéri，称呼女性加一个不发音的 e 写成 ma chérie（读音完全相同 /ʃe.ʁi/）；也可指孩子或最爱的事物，如 son chien chéri（她心爱的小狗）。",
+    "family": [
+      {
+        "word": "chérir",
+        "zh": "珍爱、深爱、细心呵护",
+        "relation": "同根动词",
+        "note": "chéri 的母动词，偏抒情温暖的书面与深情表达。"
+      },
+      {
+        "word": "cher",
+        "zh": "亲爱的；昂贵的",
+        "relation": "同根词",
+        "note": "整个「珍爱」词族的源头，写信开头用 Cher / Chère，恋人日常口语甜称用 mon chéri / ma chérie。"
+      },
+      {
+        "word": "la charité",
+        "zh": "慈善、仁爱",
+        "relation": "同源词",
+        "note": "共享拉丁语 cārus（爱与珍视）的博爱延伸。"
+      }
+    ]
+  }
+}

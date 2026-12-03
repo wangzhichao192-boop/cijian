@@ -240,6 +240,51 @@ export function buildWordKnowledge({data, reader, engine}) {
  const wiktionary = JSON.parse(fs.readFileSync('scripts/wiktionary-headwords.json', 'utf8')).entries || {};
  const etymdb = JSON.parse(fs.readFileSync('scripts/etymdb-headwords.json', 'utf8')).entries || {};
 
+ // Merge handcrafted WORD_SPOTLIGHTS with modular batch files (existing handcrafted take precedence)
+ const mergedSpotlights = {...WORD_SPOTLIGHTS};
+ const spotlightBatchDir = 'scripts/spotlight-batches';
+ if (fs.existsSync(spotlightBatchDir)) {
+  for (const file of fs.readdirSync(spotlightBatchDir).filter(f => f.endsWith('.json')).sort()) {
+   const batch = JSON.parse(fs.readFileSync(`${spotlightBatchDir}/${file}`, 'utf8'));
+   for (const [k, v] of Object.entries(batch)) {
+    const cleanK = bare(k);
+    if (!mergedSpotlights[cleanK] && !mergedSpotlights[stripAccents(cleanK)] && v && typeof v === 'object') {
+     mergedSpotlights[cleanK] = v;
+    }
+   }
+  }
+ }
+
+ const allRootFamilies = [...ROOT_FAMILIES];
+ const rootBatchDir = 'scripts/root-family-batches';
+ if (fs.existsSync(rootBatchDir)) {
+  const seenRootIds = new Set(allRootFamilies.map(f => f.id));
+  for (const file of fs.readdirSync(rootBatchDir).filter(f => f.endsWith('.json')).sort()) {
+   const rows = JSON.parse(fs.readFileSync(`${rootBatchDir}/${file}`, 'utf8'));
+   for (const fam of Array.isArray(rows) ? rows : []) {
+    if (fam?.id && !seenRootIds.has(fam.id)) {
+     seenRootIds.add(fam.id);
+     allRootFamilies.push(fam);
+    }
+   }
+  }
+ }
+
+ const allContrastGroups = [...CONTRAST_GROUPS];
+ const contrastBatchDir = 'scripts/contrast-batches';
+ if (fs.existsSync(contrastBatchDir)) {
+  const seenContrastIds = new Set(allContrastGroups.map(g => g.id));
+  for (const file of fs.readdirSync(contrastBatchDir).filter(f => f.endsWith('.json')).sort()) {
+   const rows = JSON.parse(fs.readFileSync(`${contrastBatchDir}/${file}`, 'utf8'));
+   for (const grp of Array.isArray(rows) ? rows : []) {
+    if (grp?.id && !seenContrastIds.has(grp.id)) {
+     seenContrastIds.add(grp.id);
+     allContrastGroups.push(grp);
+    }
+   }
+  }
+ }
+
  // Build real English vocabulary set purely from repository dictionary-senses.json (100% CI deterministic!)
  const englishWordSet = new Set();
  for (const groups of Object.values(dictSenses)) {
@@ -256,7 +301,7 @@ export function buildWordKnowledge({data, reader, engine}) {
  const rootsMap = Object.create(null);
  const rootByWord = new Map();
  const rootMemberMeta = new Map();
- for (const fam of ROOT_FAMILIES) {
+ for (const fam of allRootFamilies) {
   rootsMap[fam.id] = {
    id: fam.id,
    title: fam.title,
@@ -273,7 +318,7 @@ export function buildWordKnowledge({data, reader, engine}) {
 
  const contrastsMap = Object.create(null);
  const contrastByWord = new Map();
- for (const grp of CONTRAST_GROUPS) {
+ for (const grp of allContrastGroups) {
   contrastsMap[grp.id] = {
    id: grp.id,
    title: grp.title,
@@ -324,9 +369,9 @@ export function buildWordKnowledge({data, reader, engine}) {
   registerStem(ref.lemma, ref.pos, ref.meaning, en);
  }
 
- // Verify 100% coverage of EVERY member in ROOT_FAMILIES & CONTRAST_GROUPS
+ // Verify 100% coverage of EVERY member in allRootFamilies & allContrastGroups
  const missingRefMembers = [];
- for (const fam of ROOT_FAMILIES) {
+ for (const fam of allRootFamilies) {
   for (const m of fam.members) {
    const k = bare(m.fr);
    if (!existingFullKeys.has(k) && !allReferenceEntries[k]) {
@@ -334,7 +379,7 @@ export function buildWordKnowledge({data, reader, engine}) {
    }
   }
  }
- for (const grp of CONTRAST_GROUPS) {
+ for (const grp of allContrastGroups) {
   for (const it of grp.items) {
    const k = bare(it.fr);
    if (!existingFullKeys.has(k) && !allReferenceEntries[k]) {
@@ -434,7 +479,7 @@ export function buildWordKnowledge({data, reader, engine}) {
  for (const [key, meta] of allWordMeta.entries()) {
   const cleanKey = key;
   const asciiKey = stripAccents(cleanKey);
-  const spotlight = WORD_SPOTLIGHTS[cleanKey] || WORD_SPOTLIGHTS[asciiKey] || null;
+  const spotlight = mergedSpotlights[cleanKey] || mergedSpotlights[asciiKey] || null;
   const rootFamilyId = rootByWord.get(cleanKey) || null;
   const rootMember = rootMemberMeta.get(cleanKey) || null;
   const contrastId = contrastByWord.get(cleanKey) || null;
@@ -530,10 +575,12 @@ export function buildWordKnowledge({data, reader, engine}) {
    if (conj) entry.conjugation = conj;
   }
 
-  // E. Spotlight extras (Memory Image, Simple Takeaway, Derived Collocations)
+  // E. Spotlight extras (Memory Image, Simple Takeaway, Derived Collocations, Curated Family, Inline Contrast)
   if (spotlight?.memoryImage) entry.memoryImage = spotlight.memoryImage;
   if (spotlight?.simpleTip) entry.simpleTip = spotlight.simpleTip;
-  if (spotlight?.derivedCollocations) entry.derivedCollocations = spotlight.derivedCollocations;
+  if (spotlight?.derivedCollocations?.length) entry.derivedCollocations = spotlight.derivedCollocations;
+  if (spotlight?.family?.length) entry.family = spotlight.family;
+  if (spotlight?.contrast?.items?.length && !entry.contrastId) entry.contrast = spotlight.contrast;
 
   // Only emit non-empty entries to keep JSON compact and fast to parse!
   if (Object.keys(entry).length) {
@@ -577,6 +624,11 @@ export function buildWordKnowledge({data, reader, engine}) {
    for (const f of rec.family || []) addParentLink(f.word || f.fr, pLemma, pZh);
   }
  }
+ for (const [pk, ent] of Object.entries(entries)) {
+  const meta = allWordMeta.get(pk);
+  if (!meta) continue;
+  for (const f of ent.family || []) addParentLink(f.word || f.fr, meta.lemma, meta.meaning);
+ }
 
  const references = Object.create(null);
  for (const [k, ref] of Object.entries(allReferenceEntries)) {
@@ -597,6 +649,7 @@ export function buildWordKnowledge({data, reader, engine}) {
  const textsToScan = [
   ...dramaAndFlanerieTexts,
   ...Object.keys(reader.contexts || {}),
+  ...Object.values(reader.commonSenses || {}).flatMap(c => (c.senses || []).map(s => s.fr)),
   ...Object.values(entries).flatMap(e => (e.derivedCollocations || []).flatMap(c => (c.items || []).map(i => i.fr))),
   ...Object.values(references).flatMap(r => (r.examples || []).map(e => e.fr)),
  ];

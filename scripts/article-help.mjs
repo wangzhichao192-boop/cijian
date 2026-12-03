@@ -126,7 +126,11 @@ export function buildTopicHelp(topicData,{data,bundle,wordKnowledge=null,extraTe
    ...Object.values(out.knowledge.roots).flatMap(r=>r.members||[]),
    ...Object.values(out.knowledge.contrasts).flatMap(c=>c.items||[]),
    ...Object.values(out.knowledge.references).flatMap(r=>r.related||[]),
-   ...Object.values(out.knowledge.entries).flatMap(e=>(e.derivedCollocations||[]).map(c=>({word:c.word}))),
+   ...Object.values(out.knowledge.entries).flatMap(e=>[
+    ...(e.derivedCollocations||[]).map(c=>({word:c.word})),
+    ...(e.family||[]),
+    ...(e.contrast?.items||[]),
+   ]),
   ]:[])
  ];
  const relatedKeysFor=raw=>{

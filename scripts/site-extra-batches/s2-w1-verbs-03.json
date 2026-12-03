@@ -1,0 +1,212 @@
+[
+  {
+    "key": "accuser",
+    "lemma": "accuser",
+    "pos": "动词",
+    "meaning": "指控、指责、责怪（accuser quelqu’un de 指控某人做某事）",
+    "fr": "Ne l’accuse pas sans preuve, il n’était même pas là hier.",
+    "zh": "没有证据别指责他，他昨天甚至不在场。",
+    "form": "accuse",
+    "forms": ["accuse", "accusé", "accusée", "accusent"]
+  },
+  {
+    "key": "adapter",
+    "lemma": "adapter",
+    "pos": "动词",
+    "meaning": "使适应、调整、改编；反身 s’adapter à 表示主动适应",
+    "fr": "Les enfants s’adaptent souvent très vite à leur nouvelle école.",
+    "zh": "孩子们往往很快就能适应新学校。",
+    "form": "adaptent",
+    "forms": ["adapte", "adaptent", "adapté", "adaptée"]
+  },
+  {
+    "key": "avoir l'habitude de",
+    "lemma": "avoir l’habitude de",
+    "pos": "固定表达",
+    "meaning": "平时习惯于……、素有……的习惯（后接名词或不定式）",
+    "fr": "J’ai l’habitude de boire un grand café noir le matin.",
+    "zh": "我平时习惯早上喝一大杯黑咖啡。",
+    "form": "habitude",
+    "forms": ["avoir l'habitude de", "avoir l’habitude de"]
+  },
+  {
+    "key": "bien-être",
+    "lemma": "le bien-être",
+    "pos": "名词 (m.)",
+    "meaning": "幸福感、安适、身心健康",
+    "fr": "Dormir suffisamment est essentiel pour le bien-être quotidien.",
+    "zh": "充足的睡眠对日常身心健康至关重要。",
+    "form": "bien-être",
+    "forms": ["bien-être"]
+  },
+  {
+    "key": "confondre",
+    "lemma": "confondre",
+    "pos": "动词",
+    "meaning": "混淆、弄混、把……误认作……",
+    "fr": "Je confonds toujours ces deux mots parce qu’ils se ressemblent beaucoup.",
+    "zh": "我总是把这两个词弄混，因为它们长得太像了。",
+    "form": "confonds",
+    "forms": ["confonds", "confond", "confondu", "confondue"]
+  },
+  {
+    "key": "contourner",
+    "lemma": "contourner",
+    "pos": "动词",
+    "meaning": "绕过、绕行；规避（障碍、规则）",
+    "fr": "Pour éviter les travaux, le bus doit contourner le centre-ville.",
+    "zh": "为了避开施工路段，公交车必须绕过市中心。",
+    "form": "contourner",
+    "forms": ["contourne", "contourné", "contournent"]
+  },
+  {
+    "key": "défaut",
+    "lemma": "un défaut",
+    "pos": "名词 (m.)",
+    "meaning": "缺点、缺陷、故障；缺乏（à défaut de 在缺少……的情况下）",
+    "fr": "Chacun a ses qualités et ses petits défauts.",
+    "zh": "每个人都有自己的优点和小缺点。",
+    "form": "défauts",
+    "forms": ["défaut", "défauts"]
+  },
+  {
+    "key": "dégoûter",
+    "lemma": "dégoûter",
+    "pos": "动词",
+    "meaning": "使反胃、使厌恶、让……倒胃口",
+    "fr": "Cette odeur trop forte m’a complètement dégoûté du poisson.",
+    "zh": "这股太冲的气味让我彻底对鱼倒了胃口。",
+    "form": "dégoûté",
+    "forms": ["dégoûte", "dégoûté", "dégoûtée"]
+  },
+  {
+    "key": "encercler",
+    "lemma": "encercler",
+    "pos": "动词",
+    "meaning": "包围、团团围住、合围",
+    "fr": "La police a rapidement encerclé le bâtiment pour arrêter le voleur.",
+    "zh": "警方迅速包围了那栋大楼以抓捕小偷。",
+    "form": "encerclé",
+    "forms": ["encercle", "encerclé", "encerclée", "encerclent"]
+  },
+  {
+    "key": "entente",
+    "lemma": "une entente",
+    "pos": "名词 (f.)",
+    "meaning": "和睦、默契、融洽关系；协定、协议",
+    "fr": "Il règne une très bonne entente dans toute notre équipe.",
+    "zh": "我们整个团队里相处非常融洽默契。",
+    "form": "entente",
+    "forms": ["entente", "ententes"]
+  },
+  {
+    "key": "espérance",
+    "lemma": "une espérance",
+    "pos": "名词 (f.)",
+    "meaning": "期望、盼望、预期（espérance de vie 预期寿命）",
+    "fr": "Grâce aux progrès de la médecine, l’espérance de vie a beaucoup augmenté.",
+    "zh": "得益于医学进步，预期寿命大大提高了。",
+    "form": "espérance",
+    "forms": ["espérance", "espérances"]
+  },
+  {
+    "key": "éteint",
+    "lemma": "éteint",
+    "pos": "形容词",
+    "meaning": "熄灭的、关着的（灯、火、电器）；暗淡无神的",
+    "fr": "Toutes les lumières de la maison sont déjà éteintes.",
+    "zh": "屋里所有的灯都已经关上了。",
+    "form": "éteintes",
+    "forms": ["éteint", "éteinte", "éteints", "éteintes"]
+  },
+  {
+    "key": "fondue",
+    "lemma": "une fondue",
+    "pos": "名词 (f.)",
+    "meaning": "奶酪火锅、巧克力火锅（fondue savoyarde 萨瓦奶酪火锅）",
+    "fr": "Après une journée de ski, rien de mieux qu’une bonne fondue chaude.",
+    "zh": "滑完一整天雪后，没有什么比一锅热腾腾的奶酪火锅更棒的了。",
+    "form": "fondue",
+    "forms": ["fondue", "fondues"]
+  },
+  {
+    "key": "gonflé",
+    "lemma": "gonflé",
+    "pos": "形容词",
+    "meaning": "充了气的、鼓起的、肿胀的；口语指厚脸皮的、胆大妄为的",
+    "fr": "Après sa chute, sa cheville est encore un peu gonflée.",
+    "zh": "摔了一跤之后，他的脚踝现在还有点肿。",
+    "form": "gonflée",
+    "forms": ["gonflé", "gonflée", "gonflés", "gonflées"]
+  },
+  {
+    "key": "gratter",
+    "lemma": "gratter",
+    "pos": "动词",
+    "meaning": "刮、挠、抓痒；刮除（冰霜、贴纸）",
+    "fr": "En hiver, il faut parfois gratter la glace sur le pare-brise le matin.",
+    "zh": "冬天早上有时得把挡风玻璃上的冰刮掉。",
+    "form": "gratter",
+    "forms": ["gratte", "gratté", "grattent"]
+  },
+  {
+    "key": "habit",
+    "lemma": "un habit",
+    "pos": "名词 (m.)",
+    "meaning": "服装、礼服；复数 les habits 常指日常衣服",
+    "fr": "Les enfants ont mis leurs plus beaux habits pour la fête de famille.",
+    "zh": "孩子们为了家庭聚会穿上了最好看的衣服。",
+    "form": "habits",
+    "forms": ["habit", "habits"]
+  },
+  {
+    "key": "imaginaire",
+    "lemma": "imaginaire",
+    "pos": "形容词",
+    "meaning": "想象中的、虚构的、假想的",
+    "fr": "Ce roman raconte l’histoire d’un voyage dans un pays imaginaire.",
+    "zh": "这本小说讲述了一段前往虚构国度的旅程。",
+    "form": "imaginaire",
+    "forms": ["imaginaire", "imaginaires"]
+  },
+  {
+    "key": "inventer",
+    "lemma": "inventer",
+    "pos": "动词",
+    "meaning": "发明、首创；编造（借口、故事）",
+    "fr": "Les frères Lumière ont contribué à inventer le cinéma à la fin du XIXe siècle.",
+    "zh": "卢米埃尔兄弟在十九世纪末推动了电影的发明。",
+    "form": "inventer",
+    "forms": ["invente", "inventé", "inventée", "inventent"]
+  },
+  {
+    "key": "rupture",
+    "lemma": "une rupture",
+    "pos": "名词 (f.)",
+    "meaning": "破裂、中断、分手；断货（en rupture de stock 售罄断货）",
+    "fr": "Ce modèle de chaussures est malheureusement en rupture de stock.",
+    "zh": "这款鞋很遗憾已经断货了。",
+    "form": "rupture",
+    "forms": ["rupture", "ruptures"]
+  },
+  {
+    "key": "sauvegarder",
+    "lemma": "sauvegarder",
+    "pos": "动词",
+    "meaning": "保存（电脑文件）；保护、维护（文化遗产、安全）",
+    "fr": "Pense à sauvegarder ton document toutes les dix minutes.",
+    "zh": "记得每隔十分钟保存一次你的文档。",
+    "form": "sauvegarder",
+    "forms": ["sauvegarde", "sauvegardé", "sauvegardée"]
+  },
+  {
+    "key": "s'enfuir",
+    "lemma": "s’enfuir",
+    "pos": "动词",
+    "meaning": "逃跑、逃走、一溜烟溜掉（复合时态用 être）",
+    "fr": "Dès qu’il a entendu du bruit, le chat s’est enfui dans le jardin.",
+    "zh": "一听到动静，小猫就一溜烟逃进花园里了。",
+    "form": "enfui",
+    "forms": ["enfuis", "enfuit", "enfuient", "enfui", "enfuie", "enfuis", "enfuies"]
+  }
+]

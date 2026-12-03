@@ -1,0 +1,876 @@
+{
+  "conseil": {
+    "pos": "名词·阳性",
+    "connection": "源自拉丁语 cōnsilium（围坐商议）。大家凑在一起商讨后给出的主意就是「建议」，而这个商讨决策的集体机构本身就是「委员会、议会」。注意它是可数名词，一条建议可以直接说 un conseil。",
+    "senses": [
+      {
+        "meaning": "建议、忠告",
+        "pattern": "donner / suivre un conseil",
+        "form": "conseil",
+        "fr": "Merci beaucoup pour ton conseil, il m’a vraiment aidé.",
+        "zh": "非常感谢你的建议，真的帮了我大忙。"
+      },
+      {
+        "meaning": "委员会、议会",
+        "pattern": "le conseil municipal / le Conseil de sécurité",
+        "form": "conseil",
+        "fr": "Le conseil municipal se réunit mardi soir à la mairie.",
+        "zh": "市议会周二晚上在市政厅开会。"
+      }
+    ]
+  },
+  "consigne": {
+    "pos": "名词·阴性",
+    "connection": "核心画面是「正式登记、白纸黑字立下凭据」（con- + signe 记号）。张贴出来要求大家遵守的规则就是「指示、须知」；在车站登记保存行李的地方就是「寄存处」；买瓶装饮品时登记收取、还瓶退回的钱就是「容器押金」。",
+    "senses": [
+      {
+        "meaning": "指示、规定、安全须知",
+        "pattern": "respecter les consignes de sécurité",
+        "form": "consignes",
+        "fr": "Avant le décollage, les passagers écoutent les consignes de sécurité.",
+        "zh": "起飞前，乘客们认真听取安全须知。"
+      },
+      {
+        "meaning": "（车站、机场的）行李寄存处、寄存柜",
+        "pattern": "laisser sa valise à la consigne",
+        "form": "consigne",
+        "fr": "Nous avons laissé nos valises à la consigne de la gare pour visiter la ville.",
+        "zh": "我们把行李箱存在火车站寄存处，轻装去逛城市。"
+      },
+      {
+        "meaning": "（玻璃瓶等可回收容器的）押金",
+        "pattern": "payer / récupérer la consigne",
+        "form": "consigne",
+        "fr": "Tu peux rapporter ces bouteilles en verre au magasin pour récupérer la consigne.",
+        "zh": "你可以把这些玻璃瓶还回商店，拿回押金。"
+      }
+    ]
+  },
+  "conteneur": {
+    "pos": "名词·阳性",
+    "connection": "由 contenir（容纳）派生，专指「能装下大量物品的大型坚固容器」。在港口和货运领域指标准化金属「集装箱」，在法国城市街头则高频指按类别设置的「大型分类垃圾箱／回收箱」。",
+    "senses": [
+      {
+        "meaning": "集装箱、货柜",
+        "pattern": "un conteneur maritime",
+        "form": "conteneurs",
+        "fr": "Le bateau transporte des centaines de conteneurs vers le port du Havre.",
+        "zh": "这艘货轮正运载数百个集装箱驶往勒阿弗尔港。"
+      },
+      {
+        "meaning": "（街头）大型垃圾箱、分类回收箱",
+        "pattern": "un conteneur à verre / à vêtements",
+        "form": "conteneur",
+        "fr": "Il y a un conteneur à verre au bout de la rue pour recycler les bouteilles.",
+        "zh": "街尾有一个玻璃回收箱，用来回收空瓶子。"
+      }
+    ]
+  },
+  "copain": {
+    "pos": "名词·阳性",
+    "connection": "原意是「一起分面包吃的人」，天然带着亲近随意的温度。用不定冠词 un copain 指普通的「好朋友、伙伴」；但前面一旦用物主限定词 mon copain（阴性 ma copine），日常口语里几乎默认指「男朋友（女朋友）」。",
+    "senses": [
+      {
+        "meaning": "好朋友、伙伴、哥们",
+        "pattern": "un copain d’école / sortir avec des copains",
+        "form": "copains",
+        "fr": "Samedi soir, je vais au cinéma avec des copains de l’université.",
+        "zh": "周六晚上，我要和几个大学朋友去看电影。"
+      },
+      {
+        "meaning": "男朋友（口语，常省去 petit）",
+        "pattern": "mon copain / son petit copain",
+        "form": "copain",
+        "fr": "Julie habite avec son copain dans un petit appartement à Lyon.",
+        "zh": "朱莉和她男朋友住在里昂的一套小公寓里。"
+      }
+    ]
+  },
+  "corps": {
+    "pos": "名词·阳性",
+    "connection": "核心画面是「一个完整的躯体或整体」。最基本指活人的「身体」，失去生命后的躯壳是「尸体」；进一步把一群职能相同的人看作一个整体就是「团体、行业全体人员」，把文章去掉首尾后的核心部分看作「正文」。",
+    "senses": [
+      {
+        "meaning": "身体、躯体",
+        "pattern": "le corps humain / prendre soin de son corps",
+        "form": "corps",
+        "fr": "Faire du sport régulièrement est très bon pour le corps et l’esprit.",
+        "zh": "规律运动对身心都非常有益。"
+      },
+      {
+        "meaning": "尸体、遗体",
+        "pattern": "retrouver un corps",
+        "form": "corps",
+        "fr": "Dans ce roman policier, l’inspecteur découvre le corps dans le jardin.",
+        "zh": "在这本侦探小说里，警探在花园里发现了遗体。"
+      },
+      {
+        "meaning": "团体、行业全体人员、军团",
+        "pattern": "le corps médical / le corps enseignant",
+        "form": "corps",
+        "fr": "Tout le corps médical a travaillé sans relâche cet hiver.",
+        "zh": "今年冬天全体医务人员都在不知疲倦地工作。"
+      },
+      {
+        "meaning": "（文章、建筑等的）主体、正文",
+        "pattern": "le corps du texte / un corps de bâtiment",
+        "form": "corps",
+        "fr": "L’adresse et la date figurent en haut, avant le corps du texte.",
+        "zh": "地址和日期写在顶部，位于正文之前。"
+      }
+    ]
+  },
+  "côte": {
+    "pos": "名词·阴性",
+    "connection": "来自拉丁语 costa（肋骨）。最早指人体弧形的「肋骨」（及餐桌上的排骨），因为山坡像肋骨一样斜斜隆起，引申出「斜坡、上坡路」，大陆沿着海洋边缘的那一侧则成为「海岸」。",
+    "senses": [
+      {
+        "meaning": "海岸、海滨",
+        "pattern": "la côte atlantique / passer les vacances sur la côte",
+        "form": "côte",
+        "fr": "Cet été, nous avons loué une maison près de la côte bretonne.",
+        "zh": "今年夏天，我们在布列塔尼海岸附近租了一栋房子。"
+      },
+      {
+        "meaning": "斜坡、上坡路",
+        "pattern": "monter une côte à vélo / à pied",
+        "form": "côte",
+        "fr": "Cette côte est vraiment raide, je préfère descendre de mon vélo.",
+        "zh": "这个上坡太陡了，我还是下车推着走吧。"
+      },
+      {
+        "meaning": "肋骨；排骨",
+        "pattern": "se casser une côte / une côte de porc",
+        "form": "côte",
+        "fr": "Il est tombé en faisant du ski et s’est cassé une côte.",
+        "zh": "他滑雪时摔了一跤，摔断了一根肋骨。"
+      }
+    ]
+  },
+  "côté": {
+    "pos": "名词·阳性",
+    "connection": "由 côte（肋骨、侧面）派生，核心画面始终围绕「侧边、那一面」。空间上指物体的「旁边、侧边」或大致的「方向、那一带」；抽象思考时，事情正反两面的其中一面就是「方面、角度」。",
+    "senses": [
+      {
+        "meaning": "边、侧面、旁边",
+        "pattern": "à côté de / de chaque côté",
+        "form": "côté",
+        "fr": "La boulangerie se trouve juste à côté de la station de métro.",
+        "zh": "面包店就在地铁站紧旁边。"
+      },
+      {
+        "meaning": "方面、角度",
+        "pattern": "le bon côté des choses / d’un côté… de l’autre…",
+        "form": "côté",
+        "fr": "Il faut toujours essayer de voir le bon côté des choses.",
+        "zh": "我们总要试着看到事情好的一面。"
+      },
+      {
+        "meaning": "方向、那一带",
+        "pattern": "du côté de + 地点",
+        "form": "côté",
+        "fr": "Nous allons nous promener du côté du vieux port cet après-midi.",
+        "zh": "我们今天下午去老港那一带散步。"
+      }
+    ]
+  },
+  "coton": {
+    "pos": "名词·阳性",
+    "connection": "本义是植物「棉花」以及纺出的「纯棉面料」；日常生活中，压成小团或小片用于清洁护肤的「化妆棉、药棉」也直接叫 un coton / du coton。",
+    "senses": [
+      {
+        "meaning": "棉花、棉布、纯棉材质",
+        "pattern": "en coton / 100 % coton",
+        "form": "coton",
+        "fr": "En été, je préfère porter des chemises légères en coton.",
+        "zh": "夏天我更喜欢穿轻薄的纯棉衬衫。"
+      },
+      {
+        "meaning": "化妆棉、药棉",
+        "pattern": "un coton / du coton démaquillant",
+        "form": "coton",
+        "fr": "Elle nettoie la petite plaie avec un peu de coton et du désinfectant.",
+        "zh": "她用一点药棉蘸消毒水清理小伤口。"
+      }
+    ]
+  },
+  "couleur": {
+    "pos": "名词·阴性",
+    "connection": "从物体表面的「颜色、色彩」出发：晒太阳或运动后脸上浮现的红润气色就是「气色、肤色」（多用复数）；打扑克牌时红桃、黑桃等四大类标记也叫「花色」。",
+    "senses": [
+      {
+        "meaning": "颜色、色彩",
+        "pattern": "une couleur vive / changer de couleur",
+        "form": "couleur",
+        "fr": "J’aime beaucoup la couleur bleue de cette robe.",
+        "zh": "我很喜欢这条连衣裙的蓝色。"
+      },
+      {
+        "meaning": "气色、肤色（常作复数）",
+        "pattern": "prendre des couleurs / avoir de bonnes couleurs",
+        "form": "couleurs",
+        "fr": "Après une semaine à la montagne, tu as pris de belles couleurs !",
+        "zh": "去山里待了一周，你的气色看起来红润多了！"
+      },
+      {
+        "meaning": "（扑克牌的）花色",
+        "pattern": "jouer à la couleur",
+        "form": "couleurs",
+        "fr": "Au jeu de cartes, il y a quatre couleurs : cœur, carreau, trèfle et pique.",
+        "zh": "扑克牌有四种花色：红桃、方块、梅花和黑桃。"
+      }
+    ]
+  },
+  "coup": {
+    "pos": "名词·阳性",
+    "connection": "核心画面是「干脆利落的一下击打」。落到实体上是「打、敲、踢一下」；抽象为一切短促迅捷的动作就是「瞄一眼、打通电话、帮一把」；端起杯子痛快喝一口是口语「喝一杯」；心理或命运给的重击则是「打击」。",
+    "senses": [
+      {
+        "meaning": "击打、敲击、一下",
+        "pattern": "un coup de pied / frapper un coup à la porte",
+        "form": "coup",
+        "fr": "Le joueur a marqué un but magnifique d’un seul coup de pied.",
+        "zh": "这名球员一脚漂亮的射门打进了球。"
+      },
+      {
+        "meaning": "瞬间动作（电话、看一眼、帮忙等搭配）",
+        "pattern": "un coup de téléphone / un coup d’œil / un coup de main",
+        "form": "coup",
+        "fr": "Peux-tu me donner un coup de main pour porter cette valise ?",
+        "zh": "你能帮我一把提一下这个行李箱吗？"
+      },
+      {
+        "meaning": "（口语）一杯酒／一口饮料",
+        "pattern": "boire un coup",
+        "form": "coup",
+        "fr": "On va boire un coup au café du coin après le travail ?",
+        "zh": "下班后咱们去街角咖啡馆喝一杯怎么样？"
+      },
+      {
+        "meaning": "打击、沉重冲击",
+        "pattern": "un coup dur / encaisser le coup",
+        "form": "coup",
+        "fr": "La fermeture de la librairie du quartier a été un coup dur pour tout le monde.",
+        "zh": "社区书店的关门对大家来说都是一个沉重的打击。"
+      }
+    ]
+  },
+  "cour": {
+    "pos": "名词·阴性",
+    "connection": "源自拉丁语「四周被围起来的露天院落」。在民宅和学校里是「院子、操场」；在历史上围绕君主议事的建筑群和人群变成「宫廷」；后来主持司法审判的庄严场所则成为「法院、法庭」。",
+    "senses": [
+      {
+        "meaning": "院子、庭院；学校操场",
+        "pattern": "une cour intérieure / la cour de récréation",
+        "form": "cour",
+        "fr": "Les enfants jouent au ballon dans la cour de l’école.",
+        "zh": "孩子们在学校的操场上玩球。"
+      },
+      {
+        "meaning": "法院、法庭",
+        "pattern": "la cour d’appel / la Cour suprême",
+        "form": "cour",
+        "fr": "L’avocat a présenté de nouvelles preuves devant la cour d’appel.",
+        "zh": "律师在上诉法院面前提交了新证据。"
+      },
+      {
+        "meaning": "宫廷、朝廷",
+        "pattern": "la cour du roi",
+        "form": "cour",
+        "fr": "Au XVIIe siècle, les artistes venaient nombreux à la cour de Louis XIV.",
+        "zh": "十七世纪时，许多艺术家云集在路易十四的宫廷。"
+      }
+    ]
+  },
+  "courage": {
+    "pos": "名词·阳性 / 感叹词",
+    "connection": "源自拉丁语 cor（心），本义是「胸口的一股心气与胆魄」。作名词指面对困难时的「勇气、干劲」；直接独立成句用作感叹词时，就是法国人每天互相打气说的「加油！挺住！」。",
+    "senses": [
+      {
+        "meaning": "（名·阳）勇气、胆量、干劲",
+        "pos": "名词·阳性",
+        "pattern": "avoir du courage / prendre son courage à deux mains",
+        "form": "courage",
+        "fr": "Il faut beaucoup de courage pour changer complètement de métier.",
+        "zh": "彻底转行需要很大的勇气。"
+      },
+      {
+        "meaning": "（叹）加油！振作起来！",
+        "pos": "感叹词",
+        "pattern": "Courage ! / Bon courage !",
+        "form": "courage",
+        "fr": "Tu as encore trois examens cette semaine ? Bon courage !",
+        "zh": "你这周还有三场考试吗？加油啊！"
+      }
+    ]
+  },
+  "courant": {
+    "pos": "形容词 / 名词·阳性",
+    "connection": "是动词 courir（奔跑、流动）的现在分词，核心画面就是「正在流动、畅通运行」。作形容词时，在管道里奔流的是「流动的（自来水）」，顺畅流出口的语言是「流利的」，在大众间流通的词是「常见的」；作阳性名词则直接指水流、气流、电流或思潮。",
+    "senses": [
+      {
+        "meaning": "（形）流动的（尤指自来水）",
+        "pos": "形容词",
+        "pattern": "l’eau courante",
+        "form": "courante",
+        "fr": "Dans ce vieux refuge de montagne, il n’y a pas d’eau courante.",
+        "zh": "这座老旧的山间木屋里没有自来水。"
+      },
+      {
+        "meaning": "（形）常见的、日常通用的",
+        "pos": "形容词",
+        "pattern": "un mot courant / la vie courante",
+        "form": "courante",
+        "fr": "C’est une expression très courante dans le français de tous les jours.",
+        "zh": "这是日常法语里非常常见的一个表达。"
+      },
+      {
+        "meaning": "（形）流利的、熟练的",
+        "pos": "形容词",
+        "pattern": "un français courant / un anglais courant",
+        "form": "courant",
+        "fr": "Pour ce poste à l’accueil, un anglais courant est demandé.",
+        "zh": "这个前台岗位要求英语流利。"
+      },
+      {
+        "meaning": "（名·阳）水流、电流、气流、思潮",
+        "pos": "名词·阳性",
+        "pattern": "le courant électrique / un courant d’air / le courant de la rivière",
+        "form": "courant",
+        "fr": "Ferme la fenêtre, il y a un courant d’air froid dans le couloir.",
+        "zh": "把窗户关上吧，走廊里有股冷穿堂风。"
+      }
+    ]
+  },
+  "courrier": {
+    "pos": "名词·阳性",
+    "connection": "最初指快马送信的「信使」，后来重心转到所送之物：既可作不可数统称指「日常纸质邮件」，也可指一封正式的「信函、公函」，还用于报刊的「读者来信专栏」。",
+    "senses": [
+      {
+        "meaning": "邮件、信件（总称，多指纸质邮件）",
+        "pattern": "relever / trier le courrier",
+        "form": "courrier",
+        "fr": "Je descends chercher le courrier dans la boîte aux lettres.",
+        "zh": "我下楼去信箱里拿信。"
+      },
+      {
+        "meaning": "一封正式信函、公函",
+        "pattern": "envoyer / recevoir un courrier officiel",
+        "form": "courrier",
+        "fr": "La mairie m’a envoyé un courrier pour confirmer mon inscription.",
+        "zh": "市政厅给我寄了一封正式信函确认我的登记。"
+      },
+      {
+        "meaning": "（报刊）读者来信专栏",
+        "pattern": "le courrier des lecteurs",
+        "form": "courrier",
+        "fr": "Son article a suscité de nombreuses réactions dans le courrier des lecteurs.",
+        "zh": "他的文章在读者来信专栏里引发了热烈反响。"
+      }
+    ]
+  },
+  "cours": {
+    "pos": "名词·阳性",
+    "connection": "源自拉丁语 cursus（向前奔流的轨迹），词尾 s 永远存在且不发音。知识一节节往前推进是「课程」，事件随时间流转是「进程」，河水向前流淌是「水流、河道」，金融价格随市场波动的走势则是「汇率、行情」。",
+    "senses": [
+      {
+        "meaning": "课程、一节课",
+        "pattern": "suivre un cours / avoir cours de…",
+        "form": "cours",
+        "fr": "Demain matin, j’ai deux heures de cours de français.",
+        "zh": "明天上午我有两节法语课。"
+      },
+      {
+        "meaning": "进程、过程（常见于 en cours / au cours de）",
+        "pattern": "être en cours / au cours de l’année",
+        "form": "cours",
+        "fr": "Les travaux de rénovation du musée sont encore en cours.",
+        "zh": "博物馆的翻修工程目前仍在进行中。"
+      },
+      {
+        "meaning": "水流、河道",
+        "pattern": "un cours d’eau",
+        "form": "cours",
+        "fr": "Un petit cours d’eau traverse le village avant de rejoindre la mer.",
+        "zh": "一条小溪穿过村庄，最终流入大海。"
+      },
+      {
+        "meaning": "（货币、股票、商品的）行情、汇率",
+        "pattern": "le cours de l’euro / le cours de la Bourse",
+        "form": "cours",
+        "fr": "Avant de partir en voyage, vérifie le cours du change à la banque.",
+        "zh": "出发旅行前，先查一下银行的兑换汇率。"
+      }
+    ]
+  },
+  "course": {
+    "pos": "名词·阴性",
+    "connection": "与 cours 同源「奔跑」，但阴性 course 强调具体「跑一趟、奔波竞速」。体育场上比速度是「赛跑、比赛」；生活里出门一趟趟跑超市买菜（多用复数）是「采购」；搭出租车跑完这一趟路程则是「一程车费／跑腿办事」。",
+    "senses": [
+      {
+        "meaning": "跑步、赛跑、竞速比赛",
+        "pattern": "une course à pied / une course cycliste",
+        "form": "course",
+        "fr": "Elle s’entraîne chaque semaine pour une course de dix kilomètres.",
+        "zh": "她每周都在为一场十公里长跑比赛做训练。"
+      },
+      {
+        "meaning": "采购、买菜置办日用品（常用复数 les courses）",
+        "pattern": "faire les courses / une liste de courses",
+        "form": "courses",
+        "fr": "Le frigo est vide, je dois aller faire les courses ce soir.",
+        "zh": "冰箱空了，我今晚得去买菜采购。"
+      },
+      {
+        "meaning": "（出租车的）一趟车程；跑腿差事",
+        "pattern": "payer la course / faire une course en ville",
+        "form": "course",
+        "fr": "Le chauffeur m’a indiqué le prix de la course jusqu’à l’aéroport.",
+        "zh": "司机告诉了我去机场这趟车程的价格。"
+      }
+    ]
+  },
+  "court": {
+    "pos": "形容词 / 名词·阳性",
+    "connection": "这是一对同形异源词：形容词 court 来自拉丁语 curtus（短的），指长度、时间「短的」，引申进短语 à court de 指资源「短缺的」；阳性名词 un court 则借自英语网球场 court（溯源其实来自古法语「院子」une cour）。",
+    "senses": [
+      {
+        "meaning": "（形）短的、简短的",
+        "pos": "形容词",
+        "pattern": "un film court / des cheveux courts / une robe courte",
+        "form": "courtes",
+        "fr": "Les vacances d’hiver m’ont semblé beaucoup trop courtes cette année.",
+        "zh": "今年的寒假我觉得过得太短了。"
+      },
+      {
+        "meaning": "（形）短缺的、不够用的（固定短语 à court de）",
+        "pos": "形容词",
+        "pattern": "être à court de temps / d’idées / d’argent",
+        "form": "court",
+        "fr": "Désolé, je suis un peu à court de temps aujourd’hui, on en parle demain ?",
+        "zh": "不好意思，我今天时间有点紧，咱们明天再聊行吗？"
+      },
+      {
+        "meaning": "（名·阳）网球场",
+        "pos": "名词·阳性",
+        "pattern": "un court de tennis / entrer sur le court",
+        "form": "court",
+        "fr": "Nous avons réservé un court de tennis pour samedi matin.",
+        "zh": "我们预订了周六上午的一个网球场。"
+      }
+    ]
+  },
+  "crédit": {
+    "pos": "名词·阳性",
+    "connection": "源自拉丁语「相信、信任」（与 croire 同根）。银行相信你会按时还款而放款就是「贷款、信贷」；别人对你的话产生信赖就是「公信力、信用」；预先充入账户或修课累积的额度则是「余额、学分」。",
+    "senses": [
+      {
+        "meaning": "贷款、信贷",
+        "pattern": "un crédit immobilier / acheter à crédit",
+        "form": "crédit",
+        "fr": "Ils ont pris un crédit sur vingt ans pour acheter leur maison.",
+        "zh": "他们办了一笔二十年的房贷来买这栋房子。"
+      },
+      {
+        "meaning": "信用、声誉、可信度",
+        "pattern": "accorder du crédit à quelqu’un / perdre tout crédit",
+        "form": "crédit",
+        "fr": "Après cette erreur répétée, ses promesses n’ont plus aucun crédit.",
+        "zh": "接连犯错之后，他的承诺已经毫无可信度了。"
+      },
+      {
+        "meaning": "（话费、账户）余额；（大学）学分",
+        "pattern": "avoir du crédit sur son téléphone / valider des crédits",
+        "form": "crédits",
+        "fr": "Cet étudiant doit valider trente crédits pour réussir son semestre.",
+        "zh": "这名学生必须修满三十个学分才能通过本学期。"
+      }
+    ]
+  },
+  "croissant": {
+    "pos": "名词·阳性 / 形容词",
+    "connection": "本来是动词 croître（生长、增大）的现在分词。作形容词保留本义「不断增长的」；作名词先指渐渐变盈的「新月」，后来法国面包师把酥皮面包卷成弯月造型，造就了风靡全球的「羊角面包」。",
+    "senses": [
+      {
+        "meaning": "（名·阳）羊角面包、牛角包",
+        "pos": "名词·阳性",
+        "pattern": "un croissant au beurre",
+        "form": "croissant",
+        "fr": "Le dimanche matin, j’achète toujours un croissant tout chaud à la boulangerie.",
+        "zh": "周日早上，我总会在面包店买一个刚出炉的热牛角包。"
+      },
+      {
+        "meaning": "（名·阳）新月、月牙",
+        "pos": "名词·阳性",
+        "pattern": "un croissant de lune",
+        "form": "croissant",
+        "fr": "Regarde le ciel, on voit un fin croissant de lune ce soir.",
+        "zh": "看天空，今晚能看到一弯细细的新月。"
+      },
+      {
+        "meaning": "（形）日益增长的、递增的",
+        "pos": "形容词",
+        "pattern": "un nombre croissant de… / par ordre croissant",
+        "form": "croissant",
+        "fr": "Un nombre croissant d’habitants choisissent le vélo pour aller travailler.",
+        "zh": "越来越多的居民选择骑自行车去上班。"
+      }
+    ]
+  },
+  "cru": {
+    "pos": "形容词 / 名词·阳性",
+    "connection": "这是一组同形异源词：形容词来自拉丁语 crūdus（生的、未加工的），既指食物「生的」，也引申为光线或言语未经修饰的「刺眼的、直白粗俗的」；阳性名词 un cru 则来自 croître（生长），专指某块风土长出的「葡萄酒名产区、名庄佳酿」。",
+    "senses": [
+      {
+        "meaning": "（形）生的、未煮熟的",
+        "pos": "形容词",
+        "pattern": "des légumes crus / du poisson cru",
+        "form": "crus",
+        "fr": "Je préfère manger les carottes et les concombres crus en salade.",
+        "zh": "我更喜欢把胡萝卜和黄瓜做成生菜沙拉吃。"
+      },
+      {
+        "meaning": "（形）（光线、言语）刺眼的、赤裸直白的",
+        "pos": "形容词",
+        "pattern": "une lumière crue / des mots crus",
+        "form": "crue",
+        "fr": "La lumière crue de cette lampe fatigue vite les yeux.",
+        "zh": "这盏灯刺眼的强光很快就会让眼睛疲劳。"
+      },
+      {
+        "meaning": "（名·阳）葡萄酒名产区、佳酿",
+        "pos": "名词·阳性",
+        "pattern": "un grand cru",
+        "form": "cru",
+        "fr": "Pour fêter leur anniversaire, ils ont ouvert un grand cru de Bourgogne.",
+        "zh": "为了庆祝纪念日，他们开了一瓶勃艮第名庄佳酿。"
+      }
+    ]
+  },
+  "cuisine": {
+    "pos": "名词·阴性",
+    "connection": "从具体空间向技艺与文化层层展开：烧火做饭的房间叫「厨房」，在里面动手操持的日常活动叫「烹饪、做饭」，沉淀出一个地区风味特色的饮食体系就是「菜系、料理」。",
+    "senses": [
+      {
+        "meaning": "厨房",
+        "pattern": "dans la cuisine / une cuisine équipée",
+        "form": "cuisine",
+        "fr": "Nous prenons souvent le petit déjeuner dans la cuisine.",
+        "zh": "我们经常在厨房里吃早饭。"
+      },
+      {
+        "meaning": "烹饪、做饭",
+        "pattern": "faire la cuisine",
+        "form": "cuisine",
+        "fr": "À la maison, c’est mon père qui fait la cuisine le week-end.",
+        "zh": "在家里，周末都是我爸爸下厨做饭。"
+      },
+      {
+        "meaning": "菜系、风味料理",
+        "pattern": "la cuisine française / japonaise / traditionnelle",
+        "form": "cuisine",
+        "fr": "Il adore voyager pour découvrir la cuisine locale de chaque région.",
+        "zh": "他非常喜欢旅行，去品尝各个地区的当地菜肴。"
+      }
+    ]
+  },
+  "cuit": {
+    "pos": "形容词",
+    "connection": "是动词 cuire 的过去分词，字面指经过火候加热的「熟的」；在法国口语里，一件事如果像锅里烧过头一样再也救不回来，人们就会摊手喊一句 C’est cuit ! 表示「完蛋了、彻底没戏了」。",
+    "senses": [
+      {
+        "meaning": "熟的、煮好／烤好的",
+        "pattern": "bien cuit / cuit à la vapeur",
+        "form": "cuit",
+        "fr": "Je voudrais un steak bien cuit avec des haricots verts, s’il vous plaît.",
+        "zh": "请给我一份全熟牛排配四季豆。"
+      },
+      {
+        "meaning": "（口语）完了、彻底没戏了；累垮的",
+        "pattern": "c’est cuit / être cuit",
+        "form": "cuit",
+        "fr": "Nous avons raté le dernier bus, c’est cuit pour le concert de ce soir !",
+        "zh": "我们错过了末班公交，今晚的音乐会彻底泡汤了！"
+      }
+    ]
+  },
+  "dame": {
+    "pos": "名词·阴性",
+    "connection": "来自拉丁语 domina（女主人、贵妇）。日常生活里泛指成年「女士」；移到棋牌桌上，尊贵的女性形象变成了国际象棋的「王后」和扑克牌的「Q牌」，复数 les dames 则指家喻户晓的「国际跳棋」。",
+    "senses": [
+      {
+        "meaning": "女士、夫人",
+        "pattern": "une dame âgée / cette dame",
+        "form": "dame",
+        "fr": "Une gentille dame m’a indiqué le chemin jusqu’au musée.",
+        "zh": "一位和善的女士给我指了去博物馆的路。"
+      },
+      {
+        "meaning": "（扑克牌）Q牌；（国际象棋）皇后",
+        "pattern": "la dame de cœur / jouer la dame",
+        "form": "dame",
+        "fr": "Il a posé la dame de cœur sur la table et a gagné la partie.",
+        "zh": "他把红桃 Q 拍在桌上，赢下了这一局。"
+      },
+      {
+        "meaning": "国际跳棋（固定用复数 les dames）",
+        "pattern": "jouer aux dames",
+        "form": "dames",
+        "fr": "Quand il pleut, je joue souvent aux dames avec mon grand-père.",
+        "zh": "下雨的时候，我经常和爷爷下国际跳棋。"
+      }
+    ]
+  },
+  "dans": {
+    "pos": "介词",
+    "connection": "核心画面是「置身于某个边界范围之内」。空间上指「在……里面」；投射到时间轴上，从此刻起跨过一段时长即「在……之后（将来）」，而框定一段历史时期或大致数额时则表示「在……期间／大约」。",
+    "senses": [
+      {
+        "meaning": "在……里面（空间、环境、状态）",
+        "pattern": "dans la pièce / dans mon sac / dans cette ville",
+        "form": "dans",
+        "fr": "J’ai oublié mes clés dans la poche de mon manteau.",
+        "zh": "我把钥匙忘在大衣口袋里了。"
+      },
+      {
+        "meaning": "在……之后（从现在算起的将来）",
+        "pattern": "dans dix minutes / dans trois jours",
+        "form": "dans",
+        "fr": "Dépêche-toi, le train part dans cinq minutes !",
+        "zh": "快点，火车五分钟后就开了！"
+      },
+      {
+        "meaning": "在……期间；大约（某年代或数值区间）",
+        "pattern": "dans les années 90 / dans la journée",
+        "form": "dans",
+        "fr": "Je te rappellerai dans la journée dès que j’aurai la réponse.",
+        "zh": "我一拿到答复，今天白天就会给你回电话。"
+      }
+    ]
+  },
+  "date": {
+    "pos": "名词·阴性",
+    "connection": "源自古罗马信尾标注发信时间的拉丁语 data。最核心指日历上的「日期」和截止「期限」；放宽时间尺度指「年代、渊源」（如 de longue date）；现代年轻法语口语也受英语影响借用表示浪漫「约会」（常作阳性 un date）。",
+    "senses": [
+      {
+        "meaning": "日期、日子",
+        "pattern": "la date de naissance / quelle est la date ?",
+        "form": "date",
+        "fr": "Veuillez inscrire votre nom et votre date de naissance en haut du formulaire.",
+        "zh": "请在表格顶部填写您的姓名和出生日期。"
+      },
+      {
+        "meaning": "截止期限、时期、渊源",
+        "pattern": "une date limite / de longue date",
+        "form": "date",
+        "fr": "La date limite pour envoyer le dossier est fixée au vendredi soir.",
+        "zh": "提交申请材料的截止日期定在周五晚上。"
+      },
+      {
+        "meaning": "（口语·常作阳名）浪漫约会",
+        "pos": "名词·阳性/阴性",
+        "pattern": "avoir un date",
+        "form": "date",
+        "fr": "Elle est un peu nerveuse parce qu’elle a un premier date ce soir.",
+        "zh": "她有点紧张，因为今晚要进行第一次约会。"
+      }
+    ]
+  },
+  "de": {
+    "pos": "介词 / 冠词",
+    "connection": "法语使用频率最高的功能词，核心意象是「由此引出、彼此关联」。它既连接「所属与属性」（……的），也标明「起点与来源」（从……），还能引出「话题与原因」（关于/因为），并在否定句中把数量冠词统一归零为 de。",
+    "senses": [
+      {
+        "meaning": "（介词）……的（表示所属、材质、属性）",
+        "pos": "介词",
+        "pattern": "le livre de Paul / une tasse de café",
+        "form": "de",
+        "fr": "C’est le manteau de ma sœur, je le reconnais tout de suite.",
+        "zh": "这是我姐姐的大衣，我一眼就认出来了。"
+      },
+      {
+        "meaning": "（介词）从……、自……（表示来源、起点）",
+        "pos": "介词",
+        "pattern": "venir de + 城市 / de… à…",
+        "form": "de",
+        "fr": "Le magasin est ouvert de neuf heures à dix-neuf heures.",
+        "zh": "这家商店从早上九点营业到晚上七点。"
+      },
+      {
+        "meaning": "（介词）关于……、因为……",
+        "pos": "介词",
+        "pattern": "parler de / mourir de faim / sauter de joie",
+        "form": "de",
+        "fr": "Nous avons longuement parlé de ton voyage au Maroc.",
+        "zh": "我们聊了很久你在摩洛哥的旅行。"
+      },
+      {
+        "meaning": "（冠词用法）否定句中替代不定／部分冠词，或用于前置复数形容词前",
+        "pos": "冠词",
+        "pattern": "ne… pas de + 名词 / de bons amis",
+        "form": "de",
+        "fr": "Je n’ai pas de voiture, je prends toujours le métro.",
+        "zh": "我没有汽车，一直都是坐地铁。"
+      }
+    ]
+  },
+  "début": {
+    "pos": "名词·阳性",
+    "connection": "原指滚球运动发出第一球「开局」，现在泛指一切时间与过程的「开端、开始」；使用复数 les débuts 时，则常特指演员、职场新人或某项事业的「初登舞台、起步阶段」。",
+    "senses": [
+      {
+        "meaning": "开始、开端",
+        "pattern": "au début / dès le début de",
+        "form": "début",
+        "fr": "Au début, j’avais du mal à comprendre les discussions rapides en français.",
+        "zh": "起初，我很难听懂语速快的法语对话。"
+      },
+      {
+        "meaning": "起步阶段、初次登台／首秀（多用复数）",
+        "pattern": "faire ses débuts dans / à",
+        "form": "débuts",
+        "fr": "Cette chanteuse a fait ses débuts dans un petit théâtre parisien.",
+        "zh": "这位女歌手是在巴黎一家小剧院首次登台亮相的。"
+      }
+    ]
+  },
+  "dedans": {
+    "pos": "副词 / 名词·阳性",
+    "connection": "由 de + dans 叠加而来，专门用来独立指代「里面」而无需重复前面的名词。绝大多数时候作副词放在动词后，也可以加上冠词 le 转作阳性名词指物体的「内部」。",
+    "senses": [
+      {
+        "meaning": "（副）在里面、往里面",
+        "pos": "副词",
+        "pattern": "regarder dedans / rester dedans",
+        "form": "dedans",
+        "fr": "Voici la boîte à outils, tous les tournevis sont rangés dedans.",
+        "zh": "这是工具箱，所有螺丝刀都收在里面。"
+      },
+      {
+        "meaning": "（名·阳）内部、里面",
+        "pos": "名词·阳性",
+        "pattern": "le dedans de + 名词 / au-dedans",
+        "form": "dedans",
+        "fr": "La maison paraît modeste de l’extérieur, mais le dedans est très lumineux.",
+        "zh": "这栋房子从外面看很朴素，但里面非常宽敞明亮。"
+      }
+    ]
+  },
+  "déjà": {
+    "pos": "副词",
+    "connection": "源自古法语「早在那时」，核心语感是「早已在先」。最常见表时间上「已经」完成；在问句句尾轻声加一个 déjà，表示「我早就知道过，只是忘了——来着？」；放在句首引出理由时，表示「首先、起码」，先摆出第一条事实。",
+    "senses": [
+      {
+        "meaning": "已经",
+        "pattern": "être déjà + 过去分词 / avoir déjà + 过去分词",
+        "form": "déjà",
+        "fr": "Tu as déjà fini de lire tout le roman ?",
+        "zh": "你已经把整本小说都读完了吗？"
+      },
+      {
+        "meaning": "（用于问句表回想）来着？到底？",
+        "pattern": "Comment… déjà ? / Où… déjà ?",
+        "form": "déjà",
+        "fr": "Comment s’appelle le restaurant dont tu m’as parlé déjà ?",
+        "zh": "你之前跟我提过的那家餐厅叫什么来着？"
+      },
+      {
+        "meaning": "首先、起码、先不说别的",
+        "pattern": "Déjà, … / c’est déjà pas mal",
+        "form": "Déjà",
+        "fr": "Déjà, il faut réserver les billets, ensuite nous chercherons un hôtel.",
+        "zh": "首先得把票订好，然后我们再找酒店。"
+      }
+    ]
+  },
+  "délicieux": {
+    "pos": "形容词",
+    "connection": "由 délice（极大欢愉）派生。落到味蕾上就是「美味可口的」，落到人际相处、音乐或氛围上就是「令人陶醉愉悦的、惬意迷人的」。",
+    "senses": [
+      {
+        "meaning": "美味的、可口的",
+        "pattern": "un plat délicieux / une tarte délicieuse",
+        "form": "délicieuse",
+        "fr": "Ta tarte aux pommes maison est vraiment délicieuse !",
+        "zh": "你亲手烤的苹果派真是太美味了！"
+      },
+      {
+        "meaning": "令人愉悦的、惬意的、迷人的",
+        "pattern": "une soirée délicieuse / une personne délicieuse",
+        "form": "délicieuse",
+        "fr": "Nous avons passé une soirée délicieuse à discuter dans le jardin.",
+        "zh": "我们在花园里聊天，度过了一个极其惬意的夜晚。"
+      }
+    ]
+  },
+  "demain": {
+    "pos": "副词",
+    "connection": "源自拉丁语「次日清晨（dē māne）」。最直接指紧挨今天的「明天」；放宽视野进入抽象表述（如 le monde de demain），则富有诗意地泛指「未来、将来」。",
+    "senses": [
+      {
+        "meaning": "明天、次日",
+        "pattern": "à demain / demain matin / dès demain",
+        "form": "demain",
+        "fr": "Je termine ce dossier ce soir et je te l’envoie demain matin.",
+        "zh": "我今晚完成这份文件，明天早上发给你。"
+      },
+      {
+        "meaning": "未来、将来（常与 de 连用）",
+        "pattern": "le monde de demain / les métiers de demain",
+        "form": "demain",
+        "fr": "Ce colloque réfléchit aux villes écologiques de demain.",
+        "zh": "这场研讨会探讨未来的生态城市。"
+      }
+    ]
+  },
+  "demi": {
+    "pos": "形容词 / 名词·阳性 / 副词",
+    "connection": "核心概念是「一分为二的一半」。作形容词/前缀表「半个」时记住「前置连字符不变性，后置随名词变阴性」；在法国酒吧和咖啡馆，阳性名词 un demi 是约定俗成的「一杯 250 毫升生啤（半品脱）」；搭配 à demi 作副词意为「半……、不完全地」。",
+    "senses": [
+      {
+        "meaning": "（形）半个的、一半的",
+        "pos": "形容词",
+        "pattern": "une demi-heure / une heure et demie",
+        "form": "demie",
+        "fr": "Le train est parti à huit heures et demie précises.",
+        "zh": "火车在八点半准时发车了。"
+      },
+      {
+        "meaning": "（名·阳）一杯250毫升扎啤／生啤",
+        "pos": "名词·阳性",
+        "pattern": "commander un demi",
+        "form": "demi",
+        "fr": "Bonjour, je vais prendre un demi bien frais, s’il vous plaît.",
+        "zh": "你好，请给我来一杯冰爽的小杯生啤。"
+      },
+      {
+        "meaning": "（副）半……、不完全地（固定搭配 à demi）",
+        "pos": "副词",
+        "pattern": "à demi ouvert / comprendre à demi-mot",
+        "form": "demi",
+        "fr": "La fenêtre était restée à demi ouverte toute la nuit.",
+        "zh": "窗户整整一晚都半开着。"
+      }
+    ]
+  },
+  "dent": {
+    "pos": "名词·阴性",
+    "connection": "核心画面是「尖锐排列的牙齿」。本义是人或动物口中的「牙齿」，凡是机械、工具上长得像一排尖牙的锯齿、齿轮齿或叉子齿也都顺理成章叫 une dent。",
+    "senses": [
+      {
+        "meaning": "牙齿",
+        "pattern": "se brosser les dents / avoir mal aux dents",
+        "form": "dents",
+        "fr": "Les dentistes conseillent de se brosser les dents après chaque repas.",
+        "zh": "牙医建议每顿饭后都刷牙。"
+      },
+      {
+        "meaning": "（锯子、齿轮、梳子、叉子的）齿、尖齿",
+        "pattern": "les dents d’une scie / d’une fourchette / d’un peigne",
+        "form": "dents",
+        "fr": "Ce vieux peigne en bois a déjà perdu deux dents.",
+        "zh": "这把旧木梳已经断了两根齿。"
+      }
+    ]
+  }
+}

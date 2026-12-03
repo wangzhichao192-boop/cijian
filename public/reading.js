@@ -1,11 +1,11 @@
-import {createTopicHub as createTopics} from './topic-hub.js?v=20261129-drama2';
+import {createTopicHub as createTopics} from './topic-hub.js?v=20261203-s2';
 import {createReaderPlayer,paragraphStart,recordingFor} from './audio.js?v=20261129-drama2';
 import {translateIcon} from './ui.js?v=20261127-p1';
 import {escapeHtml as esc,isReading,isPlan,isEnrollment,isForgotten,isReviewAction,isReviewArticle,readingAssignments,senseKey,dayKey,reviewSchedule,studyKey,isShortReading,completedSenses} from './core.js?v=20261127-p1';
 import {bare,normalizeForm,cleanComponentLemma,makeContextEngine,makeWordIndex,tokens,sentences,targetStart} from './context.js?v=20261129-comp1';
 import {feedbackCard,reviewSensesByWord} from './sense-feedback.js?v=20261127-p1';
-import {createWordHelp} from './word-help.js?v=20261202-s1';
-import {createWordPages} from './word-pages.js?v=20261202-s1';
+import {createWordHelp} from './word-help.js?v=20261203-s2';
+import {createWordPages} from './word-pages.js?v=20261203-s2';
 import {emptyWordHelpData,emptyKnowledgeBundle,expandLookupIndex,wordHelpFields,wordHelpShard} from './word-help-data.js?v=20261202-s1';
 import {renderExercisePanel,formatExercisesForCopy,saveExerciseDraft,parseOrderExercise} from './reading-exercises.js?v=20261127-p1';
 

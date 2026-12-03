@@ -1,0 +1,1151 @@
+{
+  "chez": {
+    "pos": "介词",
+    "connection": "chez 来自拉丁语 casa（小屋、家），因此它的核心画面永远是「进入某人或某群体的所属空间」。既可以指具体的住宅、诊所与商铺，也能抽象延伸到某类人群身上，甚至某位作家、艺术家的作品世界里。",
+    "senses": [
+      {
+        "meaning": "在某人家中、去某人家里",
+        "pattern": "chez moi / chez un ami",
+        "form": "chez",
+        "fr": "Ce soir, nous dînons chez des amis à Lyon.",
+        "zh": "今晚我们去里昂的朋友家吃晚饭。"
+      },
+      {
+        "meaning": "去某专业人士的诊所、店铺或机构",
+        "pattern": "chez le médecin / chez le coiffeur / chez le boulanger",
+        "form": "chez",
+        "fr": "Je dois passer chez le boulanger avant de rentrer.",
+        "zh": "我回家前得先去趟面包店。"
+      },
+      {
+        "meaning": "在某人身上、在某类人群或文化之中",
+        "pattern": "chez les enfants / chez les Français",
+        "form": "chez",
+        "fr": "Le goût du fromage est très présent chez les Français.",
+        "zh": "法国人普遍很喜欢吃奶酪。"
+      },
+      {
+        "meaning": "在某作家或艺术家的作品里",
+        "pattern": "chez Molière / chez Victor Hugo",
+        "form": "chez",
+        "fr": "Chez Victor Hugo, les personnages pauvres ont souvent une grande dignité.",
+        "zh": "在维克多·雨果的作品里，底层人物往往很有尊严。"
+      }
+    ]
+  },
+  "chinois": {
+    "pos": "名词·阳性 / 形容词",
+    "connection": "由 Chine（中国）加地域后缀 -ois 构成，围绕「中国」派生出形容词、语言与国民三个核心用法；书面书写靠首字母大小写区分「中国人」与「中文／中国的」。因中文对法国人而言文字体系迥异，口语里还引申出「完全看不懂的天书」。",
+    "senses": [
+      {
+        "meaning": "（形）中国的、中文的",
+        "pos": "形容词",
+        "pattern": "la cuisine chinoise / un film chinois",
+        "form": "chinoise",
+        "fr": "Nous avons découvert une excellente cuisine chinoise dans ce quartier.",
+        "zh": "我们在这个街区发现了一家超棒的中餐馆菜品。"
+      },
+      {
+        "meaning": "（名·阳）中文、汉语（小写）",
+        "pos": "名词·阳性",
+        "pattern": "parler chinois / apprendre le chinois",
+        "form": "chinois",
+        "fr": "Elle apprend le chinois depuis trois ans à l’université.",
+        "zh": "她在大学里学中文已经三年了。"
+      },
+      {
+        "meaning": "（名·人称）中国人（首字母大写）",
+        "pos": "名词·人称",
+        "pattern": "un Chinois / une Chinoise",
+        "form": "Chinois",
+        "fr": "Un Chinois installé à Bordeaux nous a guidés dans le musée.",
+        "zh": "一位定居在波尔多的中国人带我们参观了博物馆。"
+      },
+      {
+        "meaning": "（名·阳·口语）天书、完全听不懂的话",
+        "pos": "名词·阳性",
+        "pattern": "c’est du chinois pour moi",
+        "form": "chinois",
+        "fr": "Ce manuel d’informatique, c’est du chinois pour moi !",
+        "zh": "这本计算机手册对我来说简直像天书一样！"
+      }
+    ]
+  },
+  "chocolat": {
+    "pos": "名词·阳性 / 形容词",
+    "connection": "最初以热可可饮品传入欧洲，后来才发展出固体巧克力块，因此在法国咖啡馆单点 un chocolat 仍常指热巧克力。作为食物名词借作颜色形容词时，遵循法语颜色名词化规则，通常保持阴阳性与单复数不变。",
+    "senses": [
+      {
+        "meaning": "（名·阳）巧克力（食品）",
+        "pos": "名词·阳性",
+        "pattern": "du chocolat noir / un carré de chocolat",
+        "form": "chocolat",
+        "fr": "Il prend toujours un carré de chocolat noir avec son café.",
+        "zh": "他喝咖啡时总喜欢配一小块黑巧克力。"
+      },
+      {
+        "meaning": "（名·阳）热巧克力饮料",
+        "pos": "名词·阳性",
+        "pattern": "un chocolat chaud",
+        "form": "chocolat",
+        "fr": "En hiver, les enfants adorent boire un chocolat chaud au goûter.",
+        "zh": "冬天孩子们最喜欢在下午茶时间喝一杯热巧克力。"
+      },
+      {
+        "meaning": "（形·不变）巧克力色的、深棕色的",
+        "pos": "形容词",
+        "pattern": "un manteau chocolat / des bottes chocolat",
+        "form": "chocolat",
+        "fr": "Elle porte un manteau chocolat qui va très bien avec son écharpe.",
+        "zh": "她穿着一件深棕色大衣，和她的围巾非常搭。"
+      }
+    ]
+  },
+  "choix": {
+    "pos": "名词·阳性",
+    "connection": "源自 choisir（选择），既可以聚焦在「做决定」这个动作本身，也能指向「可供挑选的花色余地」，还可以落脚到「最终挑出来的那个结果」。单复数同形。",
+    "senses": [
+      {
+        "meaning": "选择、抉择（行为或权利）",
+        "pattern": "faire un choix / avoir le choix",
+        "form": "choix",
+        "fr": "Tu dois faire un choix entre ces deux stages avant vendredi.",
+        "zh": "你必须在周五前在这两份实习之间做出选择。"
+      },
+      {
+        "meaning": "可供挑选的种类、花色余地",
+        "pattern": "il y a beaucoup de choix / un large choix",
+        "form": "choix",
+        "fr": "Cette librairie propose un grand choix de romans policiers.",
+        "zh": "这家书店的侦探小说品类非常丰富。"
+      },
+      {
+        "meaning": "所选中的事物、选择结果",
+        "pattern": "un bon choix / un excellent choix",
+        "form": "choix",
+        "fr": "Louer cet appartement près de la gare est un excellent choix.",
+        "zh": "在火车站附近租下这套公寓真是个极好的选择。"
+      }
+    ]
+  },
+  "chômage": {
+    "pos": "名词·阳性",
+    "connection": "由 chômer（停工、无活可干）派生，核心画面是「工作停摆」。最常指劳动者失去工作的「失业状态」，口语里转指国家发放的「失业救济金」，在企业语境中也指因故暂时「停工、闲置」。",
+    "senses": [
+      {
+        "meaning": "失业、无业状态",
+        "pattern": "être au chômage / le taux de chômage",
+        "form": "chômage",
+        "fr": "Après la fermeture de l’usine, il est resté six mois au chômage.",
+        "zh": "工厂倒闭后，他失业了六个月。"
+      },
+      {
+        "meaning": "（口语）失业救济金、失业补助",
+        "pattern": "toucher le chômage",
+        "form": "chômage",
+        "fr": "Elle touche le chômage pendant qu’elle suit une nouvelle formation.",
+        "zh": "她在参加新培训期间领取失业补助金。"
+      },
+      {
+        "meaning": "（企业或生产）停工、部分停业",
+        "pattern": "le chômage technique / le chômage partiel",
+        "form": "chômage",
+        "fr": "À cause de la panne d’électricité, l’atelier est en chômage technique.",
+        "zh": "由于停电，车间目前处于技术性停工状态。"
+      }
+    ]
+  },
+  "chose": {
+    "pos": "名词·阴性",
+    "connection": "源自拉丁语 causa（事务、案情），是法语中最宽泛的「万用占位名词」。具体到摸得着的物件是「东西」，抽象到事件或道理是「事情」，而复数 les choses 常用来总览眼前的「局势与事态」。",
+    "senses": [
+      {
+        "meaning": "东西、物件（泛指具体事物）",
+        "pattern": "une petite chose / ranger ses choses",
+        "form": "chose",
+        "fr": "N’oublie pas de prendre une chose chaude pour la soirée.",
+        "zh": "别忘了带件保暖的东西晚上穿。"
+      },
+      {
+        "meaning": "事情、事件、抽象内容",
+        "pattern": "une chose importante / autre chose",
+        "form": "choses",
+        "fr": "J’ai encore beaucoup de choses à régler avant mon départ.",
+        "zh": "出发前我还有很多事情要处理。"
+      },
+      {
+        "meaning": "（复数）事态、情况、世事",
+        "pattern": "les choses changent / prendre les choses avec calme",
+        "form": "choses",
+        "fr": "Avec le temps, les choses finissent toujours par s’arranger.",
+        "zh": "随着时间推移，事情总会慢慢好起来的。"
+      }
+    ]
+  },
+  "chute": {
+    "pos": "名词·阴性",
+    "connection": "所有义项都紧扣「从高处急速落下」这一物理画面：人或物体往下掉是摔倒、坠落；水流垂直落下是瀑布；价格或气温直线下落是暴跌；政权倒台是垮台；而笑话或故事最后突然「落袋」的反转包袱也叫 chute。",
+    "senses": [
+      {
+        "meaning": "跌倒、坠落、掉落",
+        "pattern": "faire une chute / une chute de neige",
+        "form": "chute",
+        "fr": "Il a fait une mauvaise chute à vélo sur la route mouillée.",
+        "zh": "他在湿滑的路面上骑车重重摔了一跤。"
+      },
+      {
+        "meaning": "（价格、温度、数据的）骤降、暴跌",
+        "pattern": "une chute des prix / une chute des températures",
+        "form": "chute",
+        "fr": "La météo annonce une brusque chute des températures cette nuit.",
+        "zh": "天气预报说今晚气温会骤降。"
+      },
+      {
+        "meaning": "（政权、制度或势力的）垮台、覆灭",
+        "pattern": "la chute d’un empire / la chute du mur de Berlin",
+        "form": "chute",
+        "fr": "Nous avons étudié la chute du mur de Berlin en cours d’histoire.",
+        "zh": "我们在历史课上学习了柏林墙倒塌的历史。"
+      },
+      {
+        "meaning": "瀑布（常作 chute d’eau 或复数）",
+        "pattern": "une chute d’eau / les chutes du Niagara",
+        "form": "chutes",
+        "fr": "Pendant notre voyage au Canada, nous avons admiré les chutes du Niagara.",
+        "zh": "在加拿大旅行时，我们欣赏了尼亚加拉大瀑布。"
+      },
+      {
+        "meaning": "（故事、笑话的）结局反转、抖包袱的结尾",
+        "pattern": "la chute d’une histoire / d’une blague",
+        "form": "chute",
+        "fr": "Ne me raconte pas la chute du film, je veux le voir ce week-end !",
+        "zh": "别给我剧透电影的反转结局，我周末想看呢！"
+      }
+    ]
+  },
+  "ciel": {
+    "pos": "名词·阳性 / 感叹词",
+    "connection": "源自拉丁语 caelum（天穹），既指抬头可见的自然「天空」，也指宗教与文化想象中的「天堂、上天」，并进一步演变为脱口而出的感叹词「天哪！」。注意复数分化：表天堂苍穹用 les cieux，表画作中的天色或气候用 les ciels。",
+    "senses": [
+      {
+        "meaning": "（名·阳）天空、天色",
+        "pos": "名词·阳性",
+        "pattern": "un ciel bleu / sous un ciel nuageux",
+        "form": "ciel",
+        "fr": "Ce matin, le ciel est clair mais l’air reste frais.",
+        "zh": "今天早上天空晴朗，但空气依然微凉。"
+      },
+      {
+        "meaning": "（名·阳）天堂、苍穹、上天（复数常用 les cieux）",
+        "pos": "名词·阳性",
+        "pattern": "monter au ciel / le royaume des cieux",
+        "form": "cieux",
+        "fr": "Dans cette légende ancienne, les dieux observent les hommes depuis les cieux.",
+        "zh": "在这个古老的传说里，众神从天穹之上注视着人类。"
+      },
+      {
+        "meaning": "（感叹词）天哪！老天爷！",
+        "pos": "感叹词",
+        "pattern": "Ciel ! / Juste ciel !",
+        "form": "Ciel",
+        "fr": "Ciel ! J’ai laissé mes clés à l’intérieur de l’appartement !",
+        "zh": "天哪！我把钥匙忘在公寓里面了！"
+      }
+    ]
+  },
+  "cinéma": {
+    "pos": "名词·阳性",
+    "connection": "源自 cinématographe（把运动记录下来的放映机）。既指放映影片的「电影院」，也泛指「电影艺术与影视行业」；口语里借「在银幕上大演特演」的画面，引申为夸张做作、装腔作势的「演戏」。",
+    "senses": [
+      {
+        "meaning": "电影院（场所）",
+        "pattern": "aller au cinéma",
+        "form": "cinéma",
+        "fr": "On va au cinéma samedi soir pour voir cette comédie ?",
+        "zh": "我们周六晚上去电影院看那部喜剧片吗？"
+      },
+      {
+        "meaning": "电影艺术、电影行业",
+        "pattern": "le cinéma français / travailler dans le cinéma",
+        "form": "cinéma",
+        "fr": "Mon frère est passionné par le cinéma japonais des années 1960.",
+        "zh": "我哥哥对二十世纪六十年代的日本电影十分着迷。"
+      },
+      {
+        "meaning": "（口语）装腔作势、大惊小怪、演戏",
+        "pattern": "faire du cinéma / arrêter son cinéma",
+        "form": "cinéma",
+        "fr": "Arrête ton cinéma, cette petite coupure ne fait même pas mal !",
+        "zh": "别装模作样了，这点小口子根本就不疼！"
+      }
+    ]
+  },
+  "cinquantaine": {
+    "pos": "名词·阴性",
+    "connection": "由 cinquante（五十）加约数后缀 -aine 构成，表示以五十为中心的模糊区间：用在事物和人数上是「大约五十个」，用在人的生命阶段上就是「五十来岁」。",
+    "senses": [
+      {
+        "meaning": "大约五十（个）",
+        "pattern": "une cinquantaine de + 复数名词",
+        "form": "cinquantaine",
+        "fr": "Une cinquantaine de personnes ont assisté à la conférence.",
+        "zh": "大约有五十人参加了这场讲座。"
+      },
+      {
+        "meaning": "五十来岁、五十多岁的年纪",
+        "pattern": "avoir la cinquantaine / approcher de la cinquantaine",
+        "form": "cinquantaine",
+        "fr": "C’est une femme dynamique qui a la cinquantaine.",
+        "zh": "她是一位精力充沛、五十来岁的女士。"
+      }
+    ]
+  },
+  "cinquième": {
+    "pos": "序数词 / 名词",
+    "connection": "由基数词 cinq 加序数后缀 -ième 构成。除了常规的「第五」外，法语序数词天然兼作分数（阳性名词「五分之一」）；又因法国初中年级按倒数排列（6e→3e），阴性名词 la cinquième 专指法国初中二年级。",
+    "senses": [
+      {
+        "meaning": "（序数词／形）第五的",
+        "pos": "序数词",
+        "pattern": "le cinquième étage / la cinquième fois",
+        "form": "cinquième",
+        "fr": "Son bureau se trouve au cinquième étage, au fond du couloir.",
+        "zh": "她的办公室在五楼走廊尽头。"
+      },
+      {
+        "meaning": "（名·阳）五分之一",
+        "pos": "名词·阳性",
+        "pattern": "un cinquième de",
+        "form": "cinquième",
+        "fr": "Près d’un cinquième des habitants utilisent le vélo chaque jour.",
+        "zh": "将近五分之一的居民每天骑自行车出行。"
+      },
+      {
+        "meaning": "（名·阴，法国学制）初中二年级（5e）",
+        "pos": "名词·阴性",
+        "pattern": "être en cinquième / entrer en cinquième",
+        "form": "cinquième",
+        "fr": "Mon neveu entre en cinquième à la rentrée de septembre.",
+        "zh": "我侄子九月开学就要升入法国初二了。"
+      }
+    ]
+  },
+  "circuit": {
+    "pos": "名词·阳性",
+    "connection": "词根是拉丁语 circum（环绕）+ īre（行走），核心画面是一条「首尾相连或有起止脉络的环形路径」。人沿着走是旅游环线，赛车跑的是赛道，电流跑的是电路，货物从生产到消费走过的链路则是流通渠道。",
+    "senses": [
+      {
+        "meaning": "游览路线、环线行程",
+        "pattern": "un circuit touristique / un circuit de randonnée",
+        "form": "circuit",
+        "fr": "L’agence propose un circuit de dix jours dans le sud de l’Italie.",
+        "zh": "旅行社推出了意大利南部十日环线游。"
+      },
+      {
+        "meaning": "电路、循环回路",
+        "pattern": "un circuit électrique / un circuit fermé",
+        "form": "circuit",
+        "fr": "L’électricien vérifie tout le circuit avant de rebrancher le courant.",
+        "zh": "电工在重新通电前检查了整条电路。"
+      },
+      {
+        "meaning": "（赛车、自行车等的）赛道、跑道",
+        "pattern": "un circuit automobile / le circuit des 24 Heures du Mans",
+        "form": "circuit",
+        "fr": "Les pilotes connaissent chaque virage de ce circuit par cœur.",
+        "zh": "车手们对这条赛道的每一个弯道都烂熟于心。"
+      },
+      {
+        "meaning": "流通渠道、供应链（尤指 circuit court 产地直销）",
+        "pattern": "un circuit court / un circuit de distribution",
+        "form": "circuit",
+        "fr": "Ce marché soutient les producteurs locaux grâce au circuit court.",
+        "zh": "这个市集通过短链直供来支持本地农户。"
+      }
+    ]
+  },
+  "circulation": {
+    "pos": "名词·阴性",
+    "connection": "核心画面是「在既定通道或网络里顺畅流动」。在城市道路与铁路上是车辆和列车的交通运行，在人体或房间里是血液与空气的循环，在社会层面则是货币、报刊与信息的流通传播。",
+    "senses": [
+      {
+        "meaning": "道路交通、车流、列车运行",
+        "pattern": "la circulation routière / la circulation des trains",
+        "form": "circulation",
+        "fr": "À huit heures du matin, la circulation est très dense autour du centre-ville.",
+        "zh": "早上八点，市中心周边的交通非常拥堵。"
+      },
+      {
+        "meaning": "（血液、空气等的）循环、流动",
+        "pattern": "la circulation sanguine / la circulation de l’air",
+        "form": "circulation",
+        "fr": "Marcher trente minutes par jour améliore la circulation sanguine.",
+        "zh": "每天步行三十分钟有助于改善血液循环。"
+      },
+      {
+        "meaning": "（货币、信息、商品等的）流通、传播",
+        "pattern": "mettre en circulation / la circulation des idées",
+        "form": "circulation",
+        "fr": "La banque centrale a mis de nouveaux billets en circulation.",
+        "zh": "中央银行投放了新版纸币进入流通。"
+      }
+    ]
+  },
+  "circuler": {
+    "pos": "动词",
+    "connection": "源自拉丁语 circulus（圆环），核心是「不断流动、顺畅往来」。车与列车在线路上通行、空气血液在空间里循环、消息在人群中流传，乃至警察让围观者散开继续走动，都由这一个画面展开。",
+    "senses": [
+      {
+        "meaning": "（车辆、行人、列车）通行、行驶、往来",
+        "pattern": "circuler en ville / les trains circulent",
+        "form": "circulent",
+        "fr": "Après l’orage, les trains circulent de nouveau normalement.",
+        "zh": "暴风雨过后，列车重新恢复了正常运行。"
+      },
+      {
+        "meaning": "（空气、血液、水流）循环、流通",
+        "pattern": "l’air circule bien",
+        "form": "circule",
+        "fr": "Ouvre les deux fenêtres pour que l’air circule dans le salon.",
+        "zh": "把两扇窗户都打开，让客厅里的空气流通起来。"
+      },
+      {
+        "meaning": "（消息、谣言、货币）流传、流通",
+        "pattern": "une rumeur circule / une information circule",
+        "form": "circule",
+        "fr": "Une rumeur circule déjà sur l’ouverture d’un nouveau métro.",
+        "zh": "关于新地铁线路开通的风声已经传开了。"
+      },
+      {
+        "meaning": "（祈使口语）请散开、往前走、别逗留围观",
+        "pattern": "Circulez !",
+        "form": "Circulez",
+        "fr": "L’agent de police répète calmement : « Circulez, s’il vous plaît ! »",
+        "zh": "警察平静地重复道：“请大家往前走，不要在这里停留！”"
+      }
+    ]
+  },
+  "civil": {
+    "pos": "形容词 / 名词",
+    "connection": "源自拉丁语 cīvis（城邦公民）。它通过两组反义对照界定词义：与「军事的（militaire）」相对时指「平民的、民用的」；与「宗教的（religieux）」或「刑事的（pénal）」相对时指「民事的、公民世俗的」。名词化后即指「平民」。",
+    "senses": [
+      {
+        "meaning": "（形）平民的、民用的、非军事的",
+        "pos": "形容词",
+        "pattern": "la protection civile / l’aviation civile",
+        "form": "civile",
+        "fr": "Les équipes de la protection civile aident les habitants après l’inondation.",
+        "zh": "民防救援队在洪水过后协助受灾居民。"
+      },
+      {
+        "meaning": "（形）民事的、公民的、世俗非宗教的",
+        "pos": "形容词",
+        "pattern": "le mariage civil / l’état civil / le code civil",
+        "form": "civil",
+        "fr": "En France, le mariage civil à la mairie est obligatoire avant la cérémonie religieuse.",
+        "zh": "在法国，宗教婚礼之前必须先在市政厅办理民事登记结婚。"
+      },
+      {
+        "meaning": "（名·人称）平民、非军人（en civil 穿便装）",
+        "pos": "名词·人称",
+        "pattern": "les civils / un policier en civil",
+        "form": "civil",
+        "fr": "Plusieurs policiers en civil surveillaient la place pendant le festival.",
+        "zh": "音乐节期间有几名便衣警察在广场上巡逻。"
+      }
+    ]
+  },
+  "classe": {
+    "pos": "名词·阴性",
+    "connection": "来自拉丁语 classis（按等级划分的人群或队列），核心概念是「分组与分级」。按年龄与学习进度分组就是学校里的「班级、年级」；按经济地位分级是「社会阶层」；按票价服务分级是「舱位等级」；高人一等的优雅气度便引申为口语里的「格调、有范儿」。",
+    "senses": [
+      {
+        "meaning": "班级、年级、课堂",
+        "pattern": "être dans la même classe / une salle de classe",
+        "form": "classe",
+        "fr": "Ma sœur et son meilleur ami sont dans la même classe cette année.",
+        "zh": "我妹妹和她最好的朋友今年分在同一个班。"
+      },
+      {
+        "meaning": "社会阶层、阶级",
+        "pattern": "la classe moyenne / la classe ouvrière",
+        "form": "classe",
+        "fr": "Cet article analyse le pouvoir d’achat de la classe moyenne.",
+        "zh": "这篇文章分析了中产阶级的购买力。"
+      },
+      {
+        "meaning": "（火车、飞机的）车厢等级、舱位等级",
+        "pattern": "voyager en première classe / en seconde classe",
+        "form": "classe",
+        "fr": "Pour un trajet court, je préfère prendre un billet de seconde classe.",
+        "zh": "短途旅行我更喜欢买二等座车票。"
+      },
+      {
+        "meaning": "类别、分类级别",
+        "pattern": "une classe d’âge / une classe énergétique",
+        "form": "classes",
+        "fr": "L’enquête compare les habitudes de lecture selon les classes d’âge.",
+        "zh": "这项调查按不同年龄段比较了阅读习惯。"
+      },
+      {
+        "meaning": "（口语）风度、气派、格调",
+        "pattern": "avoir la classe / quelle classe !",
+        "form": "classe",
+        "fr": "Avec ce costume sombre, ton grand-père a vraiment la classe !",
+        "zh": "穿上这身深色西装，你爷爷可真有气派！"
+      }
+    ]
+  },
+  "clé": {
+    "pos": "名词·阴性",
+    "connection": "核心功能是「插进去一转就能解开或启动」。日常开锁的是金属钥匙，抽象解开难题或成功大门的是「关键、要诀」，借外形与旋转插拔特征衍生出「扳手」「U盘」，而在五线谱开头决定音高读法的符号则是「谱号」。传统拼写也可作 clef。",
+    "senses": [
+      {
+        "meaning": "钥匙",
+        "pattern": "la clé de la porte / fermer à clé",
+        "form": "clé",
+        "fr": "N’oublie pas de fermer la porte à clé en partant.",
+        "zh": "离开时别忘了把门锁上。"
+      },
+      {
+        "meaning": "关键、要诀、解答（也可作修饰词 un point clé）",
+        "pattern": "la clé du succès / un élément clé",
+        "form": "clé",
+        "fr": "Pour moi, la régularité est la clé pour progresser en français.",
+        "zh": "对我来说，持之以恒是法语进步的关键。"
+      },
+      {
+        "meaning": "U盘、便携闪存盘",
+        "pattern": "une clé USB",
+        "form": "clé",
+        "fr": "J’ai enregistré ma présentation sur une clé USB par précaution.",
+        "zh": "为了保险起见，我把演示文稿存到了一个 U 盘里。"
+      },
+      {
+        "meaning": "（工具）扳手",
+        "pattern": "une clé à molette / une clé anglaise",
+        "form": "clé",
+        "fr": "Passe-moi la clé à molette pour resserrer ce robinet qui fuit.",
+        "zh": "把活动扳手递给我，我要把漏水的水龙头拧紧。"
+      },
+      {
+        "meaning": "（音乐）谱号",
+        "pattern": "la clé de sol / la clé de fa",
+        "form": "clé",
+        "fr": "Au piano, la main droite lit le plus souvent en clé de sol.",
+        "zh": "弹钢琴时，右手谱通常用高音谱号来读。"
+      }
+    ]
+  },
+  "climat": {
+    "pos": "名词·阳性",
+    "connection": "本义指一片地区长期的冷暖干湿「气候」；把它从大自然移入社会、职场或家庭，便自然引申出人与人之间整体感受到的「氛围、气氛与局势」。",
+    "senses": [
+      {
+        "meaning": "（自然）气候",
+        "pattern": "un climat tempéré / le changement climatique",
+        "form": "climat",
+        "fr": "La Bretagne a un climat doux grâce à la proximité de l’océan.",
+        "zh": "由于靠近大洋，布列塔尼的气候很温和。"
+      },
+      {
+        "meaning": "（人际、工作、社会）氛围、气氛",
+        "pattern": "un climat de confiance / un climat tendu",
+        "form": "climat",
+        "fr": "Dans cette équipe, on travaille dans un climat de confiance.",
+        "zh": "在这个团队里，大家在彼此信任的氛围中工作。"
+      }
+    ]
+  },
+  "coiffure": {
+    "pos": "名词·阴性",
+    "connection": "由 coiffer（梳头、戴帽饰）派生，最早指头巾与头饰，后来既指整理出来的具体「发型」，也泛指专门打理发型的「美发行业、理发服务」。",
+    "senses": [
+      {
+        "meaning": "发型、发式",
+        "pattern": "changer de coiffure / une coiffure simple",
+        "form": "coiffure",
+        "fr": "J’aime beaucoup ta nouvelle coiffure, elle te va très bien !",
+        "zh": "我特别喜欢你的新发型，很适合你！"
+      },
+      {
+        "meaning": "美发业、理发行当",
+        "pattern": "un salon de coiffure / travailler dans la coiffure",
+        "form": "coiffure",
+        "fr": "Un nouveau salon de coiffure vient d’ouvrir au coin de la rue.",
+        "zh": "街角刚新开了一家理发店。"
+      },
+      {
+        "meaning": "（传统或礼仪）头饰、帽饰",
+        "pattern": "une coiffure traditionnelle",
+        "form": "coiffures",
+        "fr": "Au musée, on peut voir des coiffures traditionnelles de plusieurs régions.",
+        "zh": "在博物馆里可以看到好几个地区的传统头饰。"
+      }
+    ]
+  },
+  "collier": {
+    "pos": "名词·阳性",
+    "connection": "源自拉丁语 collum（脖子，即法语 cou / col），核心画面就是「一圈套在脖子上的物件」：戴在人颈间装点的是「项链」，系在猫狗等动物颈部的是「项圈」。",
+    "senses": [
+      {
+        "meaning": "项链（首饰）",
+        "pattern": "un collier de perles / porter un collier",
+        "form": "collier",
+        "fr": "Pour son anniversaire, il lui a offert un fin collier en argent.",
+        "zh": "她生日那天，他送了她一条精致的银项链。"
+      },
+      {
+        "meaning": "（猫、狗等动物的）项圈",
+        "pattern": "le collier du chien / du chat",
+        "form": "collier",
+        "fr": "Notre numéro de téléphone est gravé sur le collier du chat.",
+        "zh": "我们的电话号码刻在猫咪的项圈上。"
+      }
+    ]
+  },
+  "combien": {
+    "pos": "副词",
+    "connection": "由 comme（多么）与 bien（很）融合而成，用来衡量「量有多大、程度有多高」。日常最常用来问数量（后接 de + 名词，不加冠词）和问价格，在陈述或感叹语境中也能表示「多么」。",
+    "senses": [
+      {
+        "meaning": "多少（询问数量，后接 de）",
+        "pattern": "combien de + 复数或不可数名词",
+        "form": "Combien",
+        "fr": "Combien de jours restes-tu à Marseille cet été ?",
+        "zh": "今年夏天你打算在马赛待几天？"
+      },
+      {
+        "meaning": "多少钱（询问价格）",
+        "pattern": "C’est combien ? / Combien coûte... ?",
+        "form": "combien",
+        "fr": "Excusez-moi, ça coûte combien, ce kilo de fraises ?",
+        "zh": "打扰一下，这一公斤草莓多少钱？"
+      },
+      {
+        "meaning": "多么（强调程度，常用于间接感叹）",
+        "pattern": "savoir combien + 主语 + 动词",
+        "form": "combien",
+        "fr": "Tu ne sais pas combien je suis soulagé de te revoir.",
+        "zh": "你不知道再见到你我有多欣慰。"
+      }
+    ]
+  },
+  "commande": {
+    "pos": "名词·阴性",
+    "connection": "来自 commander（下令、交托），核心是「发出的指令」。发给商家是「订单」，发给餐馆服务员是「点单」，而向机械或系统下达指令的开关与操纵杆也叫 commande（常用复数 les commandes）。",
+    "senses": [
+      {
+        "meaning": "订单、订货",
+        "pattern": "passer une commande / livrer une commande",
+        "form": "commande",
+        "fr": "Ma commande de livres arrivera au point relais demain matin.",
+        "zh": "我订的书明天早上会送到自提点。"
+      },
+      {
+        "meaning": "（餐厅、咖啡馆的）点单、所点餐食",
+        "pattern": "prendre la commande",
+        "form": "commande",
+        "fr": "Le serveur arrive dans un instant pour prendre notre commande.",
+        "zh": "服务员马上就过来帮我们点餐。"
+      },
+      {
+        "meaning": "（机器、车辆的）控制装置、操纵系统；掌控权（常用复数）",
+        "pattern": "les commandes d’un avion / être aux commandes",
+        "form": "commandes",
+        "fr": "La nouvelle directrice est désormais aux commandes du projet.",
+        "zh": "新任主管现在全权掌管这个项目。"
+      }
+    ]
+  },
+  "comme": {
+    "pos": "连词 / 副词",
+    "connection": "源自拉丁语 quōmodo（以何种方式），是法语里最百搭的功能词之一。它的含义高度依赖句中位置：在句中多表「像……一样」或「作为……」；放在句首引出从句时，往往转为「因为、既然」或「正当……时」；带感叹语气则表示「多么」。",
+    "senses": [
+      {
+        "meaning": "像、如同（表示比较）",
+        "pattern": "comme + 名词／代词",
+        "form": "comme",
+        "fr": "Ce matin, l’eau du lac est calme comme un miroir.",
+        "zh": "今天早晨湖水平静得像一面镜子。"
+      },
+      {
+        "meaning": "作为、当作（后接身份或用途，常省冠词）",
+        "pattern": "travailler comme + 职业 / utiliser comme",
+        "form": "comme",
+        "fr": "Pendant ses études, il travaille comme serveur le week-end.",
+        "zh": "读书期间，他周末在餐厅当服务员。"
+      },
+      {
+        "meaning": "因为、既然（表原因，通常位于句首）",
+        "pattern": "Comme + 原因从句，主句",
+        "form": "Comme",
+        "fr": "Comme il pleut fort, nous préférons prendre le bus.",
+        "zh": "因为雨下得很大，我们决定坐公交车。"
+      },
+      {
+        "meaning": "多么（引导感叹句）",
+        "pattern": "Comme + 主语 + 动词 + 形容词／副词 !",
+        "form": "Comme",
+        "fr": "Comme cette vue sur la mer est magnifique !",
+        "zh": "这片海景真是太美了！"
+      },
+      {
+        "meaning": "正当……的时候（表时间，常配未完成过去时）",
+        "pattern": "Comme + 未完成过去时，主句",
+        "form": "Comme",
+        "fr": "Comme je sortais de l’immeuble, j’ai croisé mon voisin.",
+        "zh": "正当我要走出大楼时，碰见了我的邻居。"
+      }
+    ]
+  },
+  "comment": {
+    "pos": "副词 / 感叹词 / 名词",
+    "connection": "由 comme + -ment 构成，本义是「以何种方式」。除了最核心的疑问副词「怎么、如何」之外，口语里单独提高声调说 Comment ? 表示没听清或极度惊讶的「什么？！」，名词化后则指做事的「方式与原委」。",
+    "senses": [
+      {
+        "meaning": "（副）怎么、如何",
+        "pos": "副词",
+        "pattern": "Comment aller à... ? / Comment ça va ?",
+        "form": "Comment",
+        "fr": "Comment fais-tu pour préparer cette sauce aussi rapidement ?",
+        "zh": "你是怎么这么快把这道酱汁做出来的？"
+      },
+      {
+        "meaning": "（叹）什么？！怎么会？！（表惊讶或没听清）",
+        "pos": "感叹词",
+        "pattern": "Comment ? / Comment ça ?",
+        "form": "Comment",
+        "fr": "Comment ? Tu as déjà fini de lire tout ce roman ?",
+        "zh": "什么？你这么快就把整本小说看完了？"
+      },
+      {
+        "meaning": "（名·阳）方式、方法、来龙去脉",
+        "pos": "名词·阳性",
+        "pattern": "le pourquoi et le comment",
+        "form": "comment",
+        "fr": "Elle veut toujours comprendre le pourquoi et le comment des choses.",
+        "zh": "她总是想把事情的前因后果都弄清楚。"
+      }
+    ]
+  },
+  "commerçant": {
+    "pos": "名词·人称 / 形容词",
+    "connection": "由 commercer（经商）的现在分词演变而来：指人时就是开店做买卖的「店主、商户」；作形容词形容街道或街区时是「商铺林立、商业繁华的」；形容人的性格则是「有经商头脑、热情会做生意的」。",
+    "senses": [
+      {
+        "meaning": "（名·人称）店主、商户、零售商",
+        "pos": "名词·人称",
+        "pattern": "les commerçants du quartier",
+        "form": "commerçants",
+        "fr": "Les commerçants du quartier ouvrent leurs boutiques dès huit heures.",
+        "zh": "街区的店主们早上八点就开门营业了。"
+      },
+      {
+        "meaning": "（形）商业繁华的、商铺云集的",
+        "pos": "形容词",
+        "pattern": "une rue commerçante / un quartier commerçant",
+        "form": "commerçante",
+        "fr": "Nous habitons près d’une rue très commerçante et animée.",
+        "zh": "我们住在一条商铺林立、非常热闹的街道附近。"
+      },
+      {
+        "meaning": "（形）善于做生意的、客气周到的",
+        "pos": "形容词",
+        "pattern": "être très commerçant",
+        "form": "commerçant",
+        "fr": "Ce libraire est très commerçant : il nous a offert un joli marque-page.",
+        "zh": "这家书店老板很会做生意，还送了我们一张漂亮的书签。"
+      }
+    ]
+  },
+  "commerce": {
+    "pos": "名词·阳性",
+    "connection": "源自拉丁语 commercium（互相交换商品）。不可数时指抽象的「商业、贸易」活动；变为可数名词 un commerce 时，在法国日常口语与新闻里极常具体指代「一家商铺、零售小店」。",
+    "senses": [
+      {
+        "meaning": "商业、贸易（宏观活动或行业）",
+        "pattern": "le commerce international / faire du commerce",
+        "form": "commerce",
+        "fr": "Le port joue un rôle majeur dans le commerce maritime européen.",
+        "zh": "这座港口在欧洲海上贸易中发挥着重要作用。"
+      },
+      {
+        "meaning": "商铺、零售店（具体门店）",
+        "pattern": "un commerce de proximité / les petits commerces",
+        "form": "commerces",
+        "fr": "Les habitants tiennent beaucoup aux petits commerces du centre-ville.",
+        "zh": "居民们非常珍视市中心的街边小店。"
+      }
+    ]
+  },
+  "commercial": {
+    "pos": "形容词 / 名词·人称",
+    "connection": "源自 commerce（商业）。作形容词表示一切与商贸、销售相关的「商业的」；在法国职场中直接名词化为 un commercial / une commerciale，专指负责跑市场、谈客户的「销售代表、业务员」。",
+    "senses": [
+      {
+        "meaning": "（形）商业的、贸易的、商用的",
+        "pos": "形容词",
+        "pattern": "un centre commercial / un accord commercial",
+        "form": "commercial",
+        "fr": "Samedi après-midi, le centre commercial était plein de monde.",
+        "zh": "周六下午购物中心里人山人海。"
+      },
+      {
+        "meaning": "（名·人称）销售代表、业务员",
+        "pos": "名词·人称",
+        "pattern": "un commercial / une commerciale",
+        "form": "commerciale",
+        "fr": "Elle travaille comme commerciale dans une entreprise de logiciels.",
+        "zh": "她在一家软件公司担任销售代表。"
+      }
+    ]
+  },
+  "commune": {
+    "pos": "名词·阴性 / 形容词·阴性",
+    "connection": "词根是拉丁语 commūnis（共同的）。作为阴性名词，它指居民共同管理公共事务的法国最基层行政区「市镇」（以及历史上的「公社」政权）；遇到修饰阴性名词时，它也是形容词 commun 的阴性形式，意为「共同的、常见的」。",
+    "senses": [
+      {
+        "meaning": "（名·阴）市镇（法国最基层行政区）",
+        "pos": "名词·阴性",
+        "pattern": "le maire de la commune / une commune rurale",
+        "form": "commune",
+        "fr": "Notre commune a rénové la bibliothèque municipale l’an dernier.",
+        "zh": "我们镇去年翻新了市政图书馆。"
+      },
+      {
+        "meaning": "（名·阴，历史）公社（尤指 1871 年巴黎公社）",
+        "pos": "名词·阴性",
+        "pattern": "la Commune de Paris",
+        "form": "Commune",
+        "fr": "Cette exposition retrace l’histoire de la Commune de Paris.",
+        "zh": "这场展览回顾了巴黎公社的历史。"
+      },
+      {
+        "meaning": "（形·阴，commun 的阴性）共同的、共有的",
+        "pos": "形容词",
+        "pattern": "une décision commune / une langue commune",
+        "form": "commune",
+        "fr": "Ils ont pris une décision commune après une longue discussion.",
+        "zh": "经过长时间讨论，他们做出了一个共同决定。"
+      }
+    ]
+  },
+  "compte": {
+    "pos": "名词·阳性",
+    "connection": "源自 compter（计算、核算），围绕「账本与计数」生发出银行或网络「账户」、财务「账目」、点算出来的「总数」，并由此衍生出「纳入考量（tenir compte de）」「意识到（se rendre compte de）」等核心搭配。",
+    "senses": [
+      {
+        "meaning": "（银行、网站等的）账户、账号",
+        "pattern": "un compte bancaire / créer un compte",
+        "form": "compte",
+        "fr": "Elle a ouvert un compte bancaire dès son arrivée en France.",
+        "zh": "她一到法国就开了银行账户。"
+      },
+      {
+        "meaning": "账目、账单、收支结算",
+        "pattern": "faire les comptes / demander des comptes",
+        "form": "comptes",
+        "fr": "Chaque fin de mois, nous faisons les comptes de la maison.",
+        "zh": "每个月底我们都会核对家里的收支账目。"
+      },
+      {
+        "meaning": "数目、总数、计算结果",
+        "pattern": "le compte est bon / perdre le compte",
+        "form": "compte",
+        "fr": "J’ai vérifié la monnaie deux fois : le compte est bon.",
+        "zh": "我核对了两次零钱，数目分毫不差。"
+      },
+      {
+        "meaning": "考量、在意（见于固定短语）",
+        "pattern": "tenir compte de / se rendre compte de",
+        "form": "compte",
+        "fr": "Le professeur tient toujours compte des progrès de chaque élève.",
+        "zh": "老师总是会考虑到每位学生的进步。"
+      }
+    ]
+  },
+  "compter": {
+    "pos": "动词",
+    "connection": "源自拉丁语 computāre（核算、盘算），所有义项都围绕「心里打小算盘」展开：逐个点数是「数数」；统计出总量是「拥有、包含」；盘算未来安排是「打算、计划」；在账上占分量是「重要、算数」；把某人算进后盾则是「指望、依赖」。",
+    "senses": [
+      {
+        "meaning": "数数、计算、点算",
+        "pattern": "compter jusqu’à / compter la monnaie",
+        "form": "compte",
+        "fr": "Le petit garçon compte déjà jusqu’à vingt en français.",
+        "zh": "这个小男孩已经能用法语数到二十了。"
+      },
+      {
+        "meaning": "打算、计划（后直接接动词不定式）",
+        "pattern": "compter + 不定式",
+        "form": "compte",
+        "fr": "Je compte partir tôt demain matin pour éviter les bouchons.",
+        "zh": "我打算明早早点出发，好避开堵车。"
+      },
+      {
+        "meaning": "拥有、包含（若干人数或成员）",
+        "pattern": "compter + 数量",
+        "form": "compte",
+        "fr": "Notre club de lecture compte maintenant trente membres actifs.",
+        "zh": "我们的读书俱乐部现在有三十位活跃成员。"
+      },
+      {
+        "meaning": "重要、算数、有分量（不及物）",
+        "pattern": "ce qui compte, c’est... / compter beaucoup pour qqn",
+        "form": "compte",
+        "fr": "Dans une amitié, ce qui compte vraiment, c’est la sincérité.",
+        "zh": "在一段友谊里，真正重要的是真诚。"
+      },
+      {
+        "meaning": "指望、信赖、依靠（compter sur）",
+        "pattern": "compter sur quelqu’un / quelque chose",
+        "form": "compter",
+        "fr": "Ne t’inquiète pas, tu peux compter sur moi pour t’aider.",
+        "zh": "别担心，你可以放心指望我来帮你。"
+      }
+    ]
+  },
+  "concert": {
+    "pos": "名词·阳性",
+    "connection": "源自意大利语 concerto（合奏、谐和）。众多乐器齐心协力共同奏响便是一场「音乐会」；抽象出「齐声合力」的画面，就有了书面搭配 de concert（步调一致、协力）以及比喻义「齐声一片的（赞誉或抗议）」。",
+    "senses": [
+      {
+        "meaning": "音乐会、演奏会",
+        "pattern": "aller à un concert / une salle de concert",
+        "form": "concert",
+        "fr": "Nous avons réservé deux places pour le concert de vendredi soir.",
+        "zh": "我们预订了周五晚上的两张音乐会门票。"
+      },
+      {
+        "meaning": "协力、一致（固定短语 de concert）",
+        "pattern": "agir / travailler de concert",
+        "form": "concert",
+        "fr": "Les deux associations travaillent de concert pour nettoyer la plage.",
+        "zh": "这两家协会齐心协力清理海滩。"
+      },
+      {
+        "meaning": "（比喻）一片齐声的（赞美、批评、抗议等）",
+        "pattern": "un concert de louanges / de critiques",
+        "form": "concert",
+        "fr": "Son discours a provoqué un véritable concert d’applaudissements.",
+        "zh": "他的演讲赢得了一片热烈的掌声。"
+      }
+    ]
+  },
+  "concours": {
+    "pos": "名词·阳性",
+    "connection": "来自拉丁语 concursus（一起奔赴、汇聚）。众人一起朝同一目标奔跑抢名额，就是「竞赛」或法国特有的择优淘汰「选拔考试」；多种力量或事件「汇集到一起」，则引申出书面义「协助」与「机缘巧合（un concours de circonstances）」。单复数同形。",
+    "senses": [
+      {
+        "meaning": "竞赛、比赛",
+        "pattern": "un concours de photo / participer à un concours",
+        "form": "concours",
+        "fr": "Elle a gagné le premier prix d’un concours de photographie.",
+        "zh": "她在一次摄影比赛中获得了一等奖。"
+      },
+      {
+        "meaning": "（择优录取的）选拔考试、招考",
+        "pattern": "préparer / réussir un concours",
+        "form": "concours",
+        "fr": "Il prépare le concours d’entrée d’une grande école d’ingénieurs.",
+        "zh": "他正在备考一所工程师名校的入学选拔考试。"
+      },
+      {
+        "meaning": "协助、参与；巧合（常见于固定搭配）",
+        "pattern": "avec le concours de / un concours de circonstances",
+        "form": "concours",
+        "fr": "Nous nous sommes retrouvés dans ce train par un pur concours de circonstances.",
+        "zh": "纯属机缘巧合，我们竟然在同一趟火车上重逢了。"
+      }
+    ]
+  },
+  "concurrence": {
+    "pos": "名词·阴性",
+    "connection": "词根意为「共同奔跑角逐」，抽象时指商业或领域内的「竞争」现象，具体化时常直接用来统称市场上的「竞争对手、竞争同行」。",
+    "senses": [
+      {
+        "meaning": "竞争（状态或行为）",
+        "pattern": "une forte concurrence / faire concurrence à",
+        "form": "concurrence",
+        "fr": "La concurrence entre les compagnies aériennes fait baisser certains tarifs.",
+        "zh": "航空公司之间的竞争让部分机票价格降了下来。"
+      },
+      {
+        "meaning": "竞争对手、竞争同行（集合统称）",
+        "pattern": "face à la concurrence / dépasser la concurrence",
+        "form": "concurrence",
+        "fr": "Pour rester attractive, cette marque observe de près la concurrence.",
+        "zh": "为了保持吸引力，这家品牌密切关注竞争对手的动向。"
+      }
+    ]
+  },
+  "conducteur": {
+    "pos": "名词·人称 / 形容词",
+    "connection": "源自 conduire（引导、驾驶），核心角色是「引导者」。引导车辆行驶的人是「驾驶员」，引导电流或热量流通的物质是「导体」，而贯穿全篇、引导思路的线索则称作 un fil conducteur（主线）。",
+    "senses": [
+      {
+        "meaning": "（名·人称）驾驶员、司机（阴性 conductrice）",
+        "pos": "名词·人称",
+        "pattern": "le conducteur du bus / de la voiture",
+        "form": "conducteur",
+        "fr": "Le conducteur du bus nous a indiqué l’arrêt le plus proche du musée.",
+        "zh": "公交车司机告诉了我们离博物馆最近的那一站。"
+      },
+      {
+        "meaning": "（名·阳／形，物理）导体、导电或导热的",
+        "pos": "名词·阳性",
+        "pattern": "un bon conducteur d’électricité / de chaleur",
+        "form": "conducteur",
+        "fr": "Le cuivre est un excellent conducteur d’électricité.",
+        "zh": "铜是极佳的导电体。"
+      },
+      {
+        "meaning": "（形，比喻）贯串全篇的、起主线作用的",
+        "pos": "形容词",
+        "pattern": "un fil conducteur",
+        "form": "conducteur",
+        "fr": "Le voyage sert de fil conducteur tout au long de ce documentaire.",
+        "zh": "旅行是贯穿整部纪录片的主线。"
+      }
+    ]
+  },
+  "confiance": {
+    "pos": "名词·阴性",
+    "connection": "核心画面是「心里踏实、愿意托付」。指向他人或外部事物时是「信任、信赖」（常用 faire confiance à），指向自己或未来前景时则是「信心、自信」（常用 avoir confiance en soi）。",
+    "senses": [
+      {
+        "meaning": "（对他人的）信任、信赖",
+        "pattern": "faire confiance à qqn / avoir confiance en qqn",
+        "form": "confiance",
+        "fr": "Je fais entièrement confiance à mon médecin pour ce traitement.",
+        "zh": "对于这个治疗方案，我完全信任我的医生。"
+      },
+      {
+        "meaning": "（对自己或前景的）信心、自信",
+        "pattern": "avoir confiance en soi / reprendre confiance",
+        "form": "confiance",
+        "fr": "Après cet exposé réussi, elle a repris confiance en elle.",
+        "zh": "这次报告成功后，她重拾了自信。"
+      }
+    ]
+  },
+  "confiant": {
+    "pos": "形容词",
+    "connection": "与 confiance 呼应，既可以描写面对考试、未来时心里有底的「有信心的、乐观笃定的」，也可以描写待人接物时毫不设防、满怀信赖的「信任他人的」。",
+    "senses": [
+      {
+        "meaning": "有信心的、笃定乐观的",
+        "pattern": "être confiant pour l’avenir / dans la réussite",
+        "form": "confiant",
+        "fr": "Il a bien révisé et se sent confiant pour son examen de demain.",
+        "zh": "他复习得很充分，对明天的考试充满信心。"
+      },
+      {
+        "meaning": "怀着信任之情的、信赖人的、不设防的",
+        "pattern": "un regard confiant / un enfant confiant",
+        "form": "confiant",
+        "fr": "Le chien, très confiant, s’est approché doucement pour se faire caresser.",
+        "zh": "这只狗非常信任人，轻轻凑过来让人抚摸。"
+      }
+    ]
+  },
+  "connaissance": {
+    "pos": "名词·阴性",
+    "connection": "由 connaître（认识、了解）派生：抽象单数指对人或事的「结识、了解」；复数 des connaissances 指积累下来的「知识、学识」；指代具体的人时表示「熟人」；在医学和日常语境中，还保留着头脑清醒感知外界的「意识、知觉」。",
+    "senses": [
+      {
+        "meaning": "了解、认识、结识（常用于 faire la connaissance de）",
+        "pattern": "faire la connaissance de qqn / avoir une bonne connaissance de",
+        "form": "connaissance",
+        "fr": "J’ai fait la connaissance de mes nouveaux collègues ce matin.",
+        "zh": "我今天早上结识了我的新同事们。"
+      },
+      {
+        "meaning": "知识、学识（常用复数）",
+        "pattern": "avoir des connaissances en + 学科",
+        "form": "connaissances",
+        "fr": "Ce poste demande de solides connaissances en comptabilité.",
+        "zh": "这个岗位需要扎实的会计知识。"
+      },
+      {
+        "meaning": "熟人、认识的人（关系不如 ami 亲密）",
+        "pattern": "une simple connaissance",
+        "form": "connaissance",
+        "fr": "Paul n’est pas un ami proche, c’est juste une connaissance de travail.",
+        "zh": "保罗不是亲密朋友，只是工作上认识的一个熟人。"
+      },
+      {
+        "meaning": "意识、知觉（昏迷与苏醒）",
+        "pattern": "perdre connaissance / reprendre connaissance",
+        "form": "connaissance",
+        "fr": "À cause de la chaleur, un spectateur a perdu connaissance pendant le match.",
+        "zh": "由于天气太热，一名观众在比赛中晕了过去。"
+      }
+    ]
+  },
+  "connaître": {
+    "pos": "动词",
+    "connection": "核心是对具体对象「亲身接触并熟悉」。接触人、地方或作品是「认识、熟悉」；掌握情况或规律是「了解」；亲身走过一段成功、困境或变革，在书面与新闻法语中便高频引申为「经历、体验」。后接名词，不接从句或不定式。",
+    "senses": [
+      {
+        "meaning": "认识（某人）、熟悉（某地或某作品）",
+        "pattern": "connaître quelqu’un / un quartier / un livre",
+        "form": "connais",
+        "fr": "Je connais très bien cette petite rue, j’y ai habité trois ans.",
+        "zh": "我对这条小街非常熟悉，我在那儿住过三年。"
+      },
+      {
+        "meaning": "了解、通晓、知悉（事实、规则、情况）",
+        "pattern": "connaître la réponse / les règles / la vérité",
+        "form": "connaît",
+        "fr": "Personne ne connaît encore la date exacte de l’ouverture.",
+        "zh": "目前还没有人知道确切的开放日期。"
+      },
+      {
+        "meaning": "经历、体验、遭遇（成功、困难、变化等）",
+        "pattern": "connaître le succès / une crise / des difficultés",
+        "form": "connu",
+        "fr": "Ce petit film indépendant a connu un succès inattendu en Europe.",
+        "zh": "这部小成本独立电影在欧洲获得了意想不到的成功。"
+      },
+      {
+        "meaning": "（自反）彼此认识；了解自己",
+        "pattern": "se connaître depuis longtemps",
+        "form": "connaissons",
+        "fr": "Claire et moi, nous nous connaissons depuis l’école primaire.",
+        "zh": "克莱尔和我从小学起就认识了。"
+      }
+    ]
+  },
+  "connu": {
+    "pos": "形容词 / 名词·阳性",
+    "connection": "是 connaître 的过去分词直接转化为形容词：被大家所知晓的就是「已知的」，被广大公众所熟知的就升级成了「有名的、知名的」。名词化后 le connu 指「已知的事物」，常与 l’inconnu（未知）成对出现。",
+    "senses": [
+      {
+        "meaning": "（形）有名的、知名的",
+        "pos": "形容词",
+        "pattern": "être connu pour / un artiste très connu",
+        "form": "connu",
+        "fr": "Ce village est connu pour son marché aux fleurs du dimanche.",
+        "zh": "这个村庄因周日的花卉市集而闻名。"
+      },
+      {
+        "meaning": "（形）已知的、为人所知的",
+        "pos": "形容词",
+        "pattern": "un fait connu / une adresse connue",
+        "form": "connue",
+        "fr": "Cette solution est déjà connue des spécialistes depuis longtemps.",
+        "zh": "这个解决办法专家们早就知道了。"
+      },
+      {
+        "meaning": "（名·阳）已知事物、熟悉领域（与 l’inconnu 相对）",
+        "pos": "名词·阳性",
+        "pattern": "aller du connu vers l’inconnu",
+        "form": "connu",
+        "fr": "Pour apprendre efficacement, il vaut mieux partir du connu vers l’inconnu.",
+        "zh": "为了高效学习，最好从已知的事物出发走向未知。"
+      }
+    ]
+  }
+}

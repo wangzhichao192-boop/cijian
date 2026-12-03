@@ -11,6 +11,13 @@ function relatedKeysFor(raw=''){
  if(cleaned)keys.push(cleaned);
  const stem=(cleaned||bare(stripped)).replace(/\s+(?:à|de)$/,'');
  if(stem)keys.push(stem);
+ const unrefl=stem.replace(/^(?:se |s['’])/,'');
+ if(unrefl&&unrefl!==stem)keys.push(unrefl);
+ if(/^des\s+/i.test(stem)){
+  const noDes=stem.replace(/^des\s+/i,'');
+  keys.push(noDes,noDes.replace(/s$/,''));
+ }
+ if(/^les\s+/i.test(stripped))keys.push(stem.replace(/s$/,''));
  if(stripped.includes('/'))for(const p of stripped.split(/\s*\/\s*/))add(p);
  if(/^[a-zà-ÿœ'-]+,\s*[a-zà-ÿœ'-]+$/i.test(stripped))add(stripped.split(/,\s*/)[0]);
  return keys;
@@ -74,7 +81,11 @@ export function buildWordHelpShards(data,bundle,wordKnowledge=null){
     ...Object.values(shard.knowledge.roots).flatMap(r=>r.members||[]),
     ...Object.values(shard.knowledge.contrasts).flatMap(c=>c.items||[]),
     ...Object.values(shard.knowledge.references).flatMap(r=>r.related||[]),
-    ...Object.values(shard.knowledge.entries).flatMap(e=>(e.derivedCollocations||[]).map(c=>({word:c.word}))),
+    ...Object.values(shard.knowledge.entries).flatMap(e=>[
+     ...(e.derivedCollocations||[]).map(c=>({word:c.word})),
+     ...(e.family||[]),
+     ...(e.contrast?.items||[]),
+    ]),
    ]:[])
   ];
   shard.relatedEntries=[...new Set(families.flatMap(word=>relatedKeysFor(word.fr||word.word)))].filter(knownEntry);

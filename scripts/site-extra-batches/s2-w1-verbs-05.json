@@ -1,0 +1,252 @@
+[
+  {
+    "key": "abaisser",
+    "lemma": "abaisser",
+    "pos": "动词",
+    "meaning": "放低、拉低；降低（门槛、水平）；s’abaisser 屈尊、自贬。",
+    "fr": "Le chauffeur abaisse le pare-soleil à cause de la lumière.",
+    "zh": "因为阳光刺眼，司机放下了遮阳板。",
+    "form": "abaisse",
+    "forms": ["abaisse", "abaissent", "abaissé"]
+  },
+  {
+    "key": "acquitter",
+    "lemma": "acquitter",
+    "pos": "动词",
+    "meaning": "宣告无罪；付清（税款、费用）；s’acquitter de 履行职责。",
+    "fr": "Faute de preuves, le tribunal a acquitté l’accusé.",
+    "zh": "由于缺乏证据，法庭宣告被告无罪。",
+    "form": "acquitté",
+    "forms": ["acquitte", "acquitté", "s’acquitter"]
+  },
+  {
+    "key": "bondir",
+    "lemma": "bondir",
+    "pos": "动词",
+    "meaning": "猛然一跃、扑过去；突然激增；惊跳起来。",
+    "fr": "Le chat a bondi sur la table dès qu’il a entendu le bruit.",
+    "zh": "小猫一听见声音就猛地跳上了桌子。",
+    "form": "bondi",
+    "forms": ["bondit", "bondissent", "bondi"]
+  },
+  {
+    "key": "couché",
+    "lemma": "couché",
+    "pos": "形容词",
+    "meaning": "躺着的、卧着的；已上床就寝的（阴性 couchée）。",
+    "fr": "Il est vingt et une heures, les enfants sont déjà couchés.",
+    "zh": "已经晚上九点了，孩子们都已经上床睡了。",
+    "form": "couchés",
+    "forms": ["couché", "couchée", "couchés", "couchées"]
+  },
+  {
+    "key": "empirer",
+    "lemma": "empirer",
+    "pos": "动词",
+    "meaning": "恶化、变得更糟（多作不及物动词）。",
+    "fr": "Sans intervention rapide, la situation risque d’empirer.",
+    "zh": "如果不尽快介入，情况可能会进一步恶化。",
+    "form": "empirer",
+    "forms": ["empire", "empirent", "empiré"]
+  },
+  {
+    "key": "fléchir",
+    "lemma": "fléchir",
+    "pos": "动词",
+    "meaning": "弯曲（膝盖、手臂）；屈服、让步；回落、减弱。",
+    "fr": "Pour soulever ce carton lourd, pense à bien fléchir les genoux.",
+    "zh": "搬这个重纸箱时，记得把膝盖弯下去。",
+    "form": "fléchir",
+    "forms": ["fléchit", "fléchissent", "fléchi"]
+  },
+  {
+    "key": "féliciter",
+    "lemma": "féliciter",
+    "pos": "动词",
+    "meaning": "祝贺、恭喜、称赞（féliciter quelqu’un pour / de）。",
+    "fr": "Je te félicite chaleureusement pour ta réussite à l’examen !",
+    "zh": "热烈祝贺你顺利通过考试！",
+    "form": "félicite",
+    "forms": ["félicite", "félicitons", "félicité"]
+  },
+  {
+    "key": "nier",
+    "lemma": "nier",
+    "pos": "动词",
+    "meaning": "否认、不承认（事实、指控）。",
+    "fr": "Il nie avoir oublié de fermer la porte du garage.",
+    "zh": "他否认自己忘了关车库门。",
+    "form": "nie",
+    "forms": ["nie", "nient", "nié"]
+  },
+  {
+    "key": "punir",
+    "lemma": "punir",
+    "pos": "动词",
+    "meaning": "惩罚、处罚（犯错或违规的人）。",
+    "fr": "La loi punit sévèrement la conduite sans permis.",
+    "zh": "法律严厉处罚无证驾驶行为。",
+    "form": "punit",
+    "forms": ["punit", "punissent", "puni", "punie"]
+  },
+  {
+    "key": "renoncer",
+    "lemma": "renoncer",
+    "pos": "动词",
+    "meaning": "放弃、舍弃（常配介词 à：renoncer à un projet / à faire）。",
+    "fr": "À cause de l’orage, nous avons dû renoncer à notre randonnée.",
+    "zh": "因为雷雨，我们只好放弃了徒步计划。",
+    "form": "renoncer",
+    "forms": ["renonce", "renonçons", "renoncé"]
+  },
+  {
+    "key": "reposant",
+    "lemma": "reposant",
+    "pos": "形容词",
+    "meaning": "令人放松的、惬意的、安神的（阴性 reposante）。",
+    "fr": "Nous avons passé un week-end très reposant à la campagne.",
+    "zh": "我们在乡下度过了一个非常放松惬意的周末。",
+    "form": "reposant",
+    "forms": ["reposant", "reposante", "reposants", "reposantes"]
+  },
+  {
+    "key": "restant",
+    "lemma": "restant",
+    "pos": "形容词",
+    "meaning": "剩余的、留下的（阴性 restante）。",
+    "fr": "Il faut utiliser le temps restant pour relire nos copies.",
+    "zh": "得利用剩下的时间把试卷重读检查一遍。",
+    "form": "restant",
+    "forms": ["restant", "restante", "restants", "restantes"]
+  },
+  {
+    "key": "ridicule",
+    "lemma": "ridicule",
+    "pos": "形容词",
+    "meaning": "可笑的、荒唐的；微不足道的。",
+    "fr": "Ne te moque pas de lui, sa question n’est pas ridicule du tout.",
+    "zh": "别笑他，他的问题一点也不可笑。",
+    "form": "ridicule",
+    "forms": ["ridicule", "ridicules"]
+  },
+  {
+    "key": "résonner",
+    "lemma": "résonner",
+    "pos": "动词",
+    "meaning": "回响、回荡、产生共鸣（与 raisonner 同音异义）。",
+    "fr": "Les pas des visiteurs résonnent dans la grande salle vide.",
+    "zh": "参观者的脚步声在空旷的大厅里回荡。",
+    "form": "résonnent",
+    "forms": ["résonne", "résonnent", "résonné"]
+  },
+  {
+    "key": "saint",
+    "lemma": "saint",
+    "pos": "形容词 / 名词",
+    "meaning": "神圣的、圣洁的；圣人（阴性 sainte）。",
+    "fr": "Ce lieu saint accueille de nombreux visiteurs venus de tout le pays.",
+    "zh": "这处圣地迎接着来自全国各地的众多访客。",
+    "form": "saint",
+    "forms": ["saint", "sainte", "saints", "saintes"]
+  },
+  {
+    "key": "se désinscrire",
+    "lemma": "se désinscrire",
+    "pos": "动词·代词式",
+    "meaning": "退订、取消注册、退出报名（配 de）。",
+    "fr": "Tu peux te désinscrire de cette lettre d’information en un clic.",
+    "zh": "你点一下就能退订这份资讯邮件。",
+    "form": "désinscrire",
+    "forms": ["désinscris", "désinscrit", "désinscrivent"]
+  },
+  {
+    "key": "se moquer",
+    "lemma": "se moquer",
+    "pos": "动词·代词式",
+    "meaning": "嘲笑、取笑（某人）；不在乎、不把……当回事（均配 de）。",
+    "fr": "Ne te moque pas de son accent, il apprend le français depuis peu.",
+    "zh": "别嘲笑他的口音，他才刚开始学法语不久。",
+    "form": "moque",
+    "forms": ["moque", "moquent", "moqué"]
+  },
+  {
+    "key": "reflet",
+    "lemma": "un reflet",
+    "pos": "名词·阳性",
+    "meaning": "倒影、反光、光泽；某种状态或时代的写照。",
+    "fr": "J’adore observer le reflet des arbres sur l’eau calme du canal.",
+    "zh": "我很喜欢看树木在平静运河水面上的倒影。",
+    "form": "reflet",
+    "forms": ["reflet", "reflets"]
+  },
+  {
+    "key": "revenu",
+    "lemma": "un revenu",
+    "pos": "名词·阳性",
+    "meaning": "收入、收益（常用复数 les revenus）。",
+    "fr": "Ce nouveau travail lui assure un revenu mensuel stable.",
+    "zh": "这份新工作为她提供了稳定的月收入。",
+    "form": "revenu",
+    "forms": ["revenu", "revenus"]
+  },
+  {
+    "key": "sauveur",
+    "lemma": "un sauveur",
+    "pos": "名词·阳性",
+    "meaning": "救星、救命恩人、拯救者。",
+    "fr": "Merci de m’avoir prêté ton chargeur, tu es mon sauveur !",
+    "zh": "谢谢你借我充电器，你真是我的大救星！",
+    "form": "sauveur",
+    "forms": ["sauveur", "sauveurs"]
+  },
+  {
+    "key": "égard",
+    "lemma": "un égard",
+    "pos": "名词·阳性",
+    "meaning": "尊重、体谅；方面（高频搭配 à cet égard 在这方面、à l’égard de 对……）。",
+    "fr": "À cet égard, son avis rejoint exactement le nôtre.",
+    "zh": "在这方面，他的意见和我们的完全一致。",
+    "form": "égard",
+    "forms": ["égard", "égards"]
+  },
+  {
+    "key": "marque",
+    "lemma": "une marque",
+    "pos": "名词·阴性",
+    "meaning": "品牌、商标；记号、印痕；表现、标志。",
+    "fr": "Quelle marque de chaussures portes-tu pour courir ?",
+    "zh": "你跑步穿什么牌子的鞋？",
+    "form": "marque",
+    "forms": ["marque", "marques"]
+  },
+  {
+    "key": "saveur",
+    "lemma": "une saveur",
+    "pos": "名词·阴性",
+    "meaning": "味道、风味、滋味。",
+    "fr": "Ce thé vert japonais a une saveur douce et légèrement sucrée.",
+    "zh": "这款日本绿茶有一种柔和微甜的风味。",
+    "form": "saveur",
+    "forms": ["saveur", "saveurs"]
+  },
+  {
+    "key": "valider",
+    "lemma": "valider",
+    "pos": "动词",
+    "meaning": "确认有效、批准；打卡验票；通过学分／学期考核。",
+    "fr": "N’oublie pas de valider ton ticket en montant dans le bus.",
+    "zh": "上公交车时别忘了刷卡验票。",
+    "form": "valider",
+    "forms": ["valide", "valident", "validé", "validée"]
+  },
+  {
+    "key": "veiller",
+    "lemma": "veiller",
+    "pos": "动词",
+    "meaning": "熬夜、守夜；留心照看、确保（配 à：veiller à la sécurité）。",
+    "fr": "Elle veille toujours à ce que tout le monde se sente à l’aise.",
+    "zh": "她总是细心照看，确保每个人都感到自在。",
+    "form": "veille",
+    "forms": ["veille", "veillent", "veillé"]
+  }
+]

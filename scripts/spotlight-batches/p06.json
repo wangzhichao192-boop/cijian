@@ -1,0 +1,2579 @@
+{
+  "département": {
+    "breakdown": {
+      "formula": "département ← 古法语 departement ← départir（划分、分开）+ -ment",
+      "latin": "源自通俗拉丁语 *dēpartīre（彻底划分 = dē- 分开 + partīre 分、分配 ← pars「部分」）+ 名词后缀 -ment",
+      "parts": [
+        {
+          "piece": "dé-",
+          "meaning": "分开、划开",
+          "en": "de- / dis-"
+        },
+        {
+          "piece": "part",
+          "meaning": "部分、份额（同 partir / partager）",
+          "en": "part"
+        },
+        {
+          "piece": "-ement",
+          "meaning": "动作或结果名词后缀",
+          "en": "-ment"
+        }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "department",
+        "note": "同源词，英语只用于公司/政府「部门」或大学「系」；而在法国，un département 首先还是国家行政区划的「省」（如 75 巴黎省、69 罗纳省），法国大革命时把国土重新「划块」得名",
+        "falseFriend": true
+      },
+      {
+        "en": "depart / partition",
+        "note": "共享拉丁词根 pars（部分）：划开离开是 depart，划分区域是 partition"
+      }
+    ],
+    "memoryImage": "把一块大蛋糕切分成几大块（dé- + part）：把大学切成各个「系」，把公司切成各个「部门」，1790 年法国大革命干脆把整个法国地图也重新切成约一百块，每块都叫 un département（法国的「省」），连车牌号和邮编前两位都是它的编号。",
+    "simpleTip": "看到 un département 别只想到部门或大学系，在法国语境里它最常指法国行政区划「省」（如 le département du Rhône）。",
+    "family": [
+      {
+        "word": "départemental",
+        "zh": "省级的；部门的",
+        "relation": "派生形容词",
+        "note": "常见于 une route départementale（省道，地图上标 D 字头的公路）和 conseil départemental（省议会）。"
+      },
+      {
+        "word": "répartir",
+        "zh": "分配、分摊",
+        "relation": "同根动词",
+        "note": "同样用 part 表示「划分」，指把资源、任务合理分到各处，如 répartir les tâches。"
+      },
+      {
+        "word": "un partage",
+        "zh": "分享；均分",
+        "relation": "同根名词",
+        "note": "把一份东西掰开一起享用，日常高频用于分享文件、观点或食物。"
+      },
+      {
+        "word": "participer",
+        "zh": "参加、参与",
+        "relation": "同根动词",
+        "note": "字面是「拿取其中一份」（part + capere），所以「参与活动」叫 participer à。"
+      }
+    ],
+    "derivedCollocations": [
+      {
+        "word": "départemental",
+        "pos": "形容词",
+        "intro": "围绕法国「省」级公共事务和交通最常用的搭配：",
+        "items": [
+          {
+            "fr": "une route départementale",
+            "zh": "省道（法国公路标牌上的 D 开头道路）"
+          },
+          {
+            "fr": "un conseil départemental",
+            "zh": "省议会"
+          },
+          {
+            "fr": "les départements d’outre-mer (DOM)",
+            "zh": "法国海外省"
+          },
+          {
+            "fr": "le département de français",
+            "zh": "法语系"
+          }
+        ]
+      }
+    ]
+  },
+  "déplacement": {
+    "breakdown": {
+      "formula": "déplacement = déplacer（移动、出行）+ -ment",
+      "latin": "由法语动词 déplacer（移离原位 ← dé- + place）加动作名词后缀 -ment 派生",
+      "parts": [
+        {
+          "piece": "dé-",
+          "meaning": "离开、脱离原位",
+          "en": "dis- / de-"
+        },
+        {
+          "piece": "plac(e)",
+          "meaning": "位置、地点",
+          "en": "place"
+        },
+        {
+          "piece": "-ement",
+          "meaning": "动作或状态名词后缀",
+          "en": "-ment"
+        }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "displacement",
+        "note": "英语 displacement 偏物理「排水量/位移」或「被迫流离失所」；而法语 un déplacement 在日常和职场里最常见的是「出行、走动」或「因公出差」（être en déplacement）",
+        "falseFriend": true
+      }
+    ],
+    "memoryImage": "人或物离开原本待着的那块 place（位置）：把桌子挪走是物体的「移位」，人坐车出门办事是日常「出行」，员工提着公文包离开办公室飞去外地见客户，就是职场高频的「出差」（en déplacement）。",
+    "simpleTip": "职场必备短语：être en déplacement = 正在出差；frais de déplacement = 差旅费／交通补助。",
+    "family": [
+      {
+        "word": "un emplacement",
+        "zh": "位置、场地、车位",
+        "relation": "同根名词",
+        "note": "en-（在……里）+ place，强调某物占据的「具体坑位」，如露营地车位或商铺地段。"
+      },
+      {
+        "word": "un remplacement",
+        "zh": "替换、替补",
+        "relation": "同根名词",
+        "note": "re-（重新）+ en + place，把别人换进这个位置，常见于代课老师或球场换人。"
+      },
+      {
+        "word": "sur place",
+        "zh": "就地；堂食",
+        "relation": "同根短语",
+        "note": "留在原地不移动，在法国快餐店点餐时「Sur place ou à emporter ?」就是问堂食还是打包。"
+      }
+    ]
+  },
+  "depuis": {
+    "breakdown": {
+      "formula": "depuis = de（从）+ puis（然后、之后）",
+      "latin": "继承自通俗拉丁语 dē post（从……之后 = dē「从」+ post「在……之后」）",
+      "parts": [
+        {
+          "piece": "de",
+          "meaning": "从、自",
+          "en": "from"
+        },
+        {
+          "piece": "puis",
+          "meaning": "随后、之后（拉丁语 post）",
+          "en": "post- / then"
+        }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "since / for",
+        "note": "法语一个 depuis 包揽了英语的 since（接时间点：depuis 2020）和 for（接延续至今的时长：depuis trois ans），而且法语搭配直陈式现在时而非现在完成时！",
+        "falseFriend": true
+      },
+      {
+        "en": "post-",
+        "note": "puis 源自拉丁语 post（在……之后），与英语 postwar、postpone 中的 post- 同源"
+      }
+    ],
+    "memoryImage": "画一条从起点一直拉到「此刻」的橡皮筋：放在时间轴上，一头钉在过去某天，另一头一直绷到现在（所以法语用现在时！）；放在空间里，就是把目光或旅程的起点钉在某处往外延伸（depuis la fenêtre 从窗口望出去）。",
+    "simpleTip": "铁律：英语说 I have lived here for 3 years，法语必须用现在时 J’habite ici depuis trois ans（绝不用复合过去时！）。",
+    "family": [
+      {
+        "word": "puis",
+        "zh": "然后、接着",
+        "relation": "构成词",
+        "note": "depuis 的后半部分，在叙事里串联先后发生的动作。"
+      },
+      {
+        "word": "pendant",
+        "zh": "在……期间",
+        "relation": "关联时间介词",
+        "note": "只标一段封闭的时间长度，不强调延续到现在，常与 depuis 对比记忆。"
+      },
+      {
+        "word": "après",
+        "zh": "在……之后",
+        "relation": "关联时间介词",
+        "note": "指在某事件之后，而不像 depuis 那样拉起一条持续不断的线。"
+      }
+    ],
+    "contrast": {
+      "title": "「depuis / pendant / il y a」时间介词辨析",
+      "items": [
+        {
+          "fr": "depuis",
+          "zh": "自从……起／已有……（持续至今）",
+          "diff": "起点在过去、动作仍在进行，主句配现在时（J’apprends le français depuis deux ans.）"
+        },
+        {
+          "fr": "pendant",
+          "zh": "在……期间（封闭时段）",
+          "diff": "只说持续了多久，通常已结束或泛指，不强调延续到此刻（J’ai étudié pendant deux ans.）"
+        },
+        {
+          "fr": "il y a",
+          "zh": "……以前（过去某一点）",
+          "diff": "定位过去某个瞬间的发生时间，主句配过去时（Je suis arrivé il y a deux ans.）"
+        }
+      ]
+    }
+  },
+  "dernier": {
+    "breakdown": {
+      "formula": "dernier ← 古法语 derrain（受 -ier 类推）← 通俗拉丁语 *dēretrānus",
+      "latin": "源自通俗拉丁语 *dēretrānus（位于最后面的 ← 拉丁语 dē「从」+ retrō「向后」）",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "last / latest / latter",
+        "note": "法语 dernier 同时对应英语三个词：序列末位是 last，时间刚过去的是 last/latest，指代前文刚提过的「后者」是 ce dernier（the latter）"
+      },
+      {
+        "en": "retro- / rear",
+        "note": "词源里的拉丁语 retrō（向后）与英语 retro（复古）、rear（后方）以及法语 derrière（后面）同源"
+      }
+    ],
+    "memoryImage": "排在队尾、落在最后面（retrō）的那一个：往后数到尽头是「最后一个」（le dernier train），回望时间轴上离今天最近、刚过去的那一格是「上一个」（la semaine dernière），指刚说完的两个人里排在后面的那位则是「后者」（ce dernier）。",
+    "simpleTip": "黄金位置规律：接时间词时，后置多指「刚刚过去的」（le mois dernier 上个月），前置多指「整个系列的最后一个」（le dernier mois de l’année 一年的最后一个月）；但 la dernière fois 惯例前置也表示「上一次」。",
+    "family": [
+      {
+        "word": "dernièrement",
+        "zh": "最近、近来",
+        "relation": "派生副词",
+        "note": "由阴性 dernière + -ment 构成，常用于复合过去时句中表示「前不久」。"
+      },
+      {
+        "word": "derrière",
+        "zh": "在……后面",
+        "relation": "同源词",
+        "note": "同来自拉丁语 dē + retrō，一个管空间「在后面」，一个管顺序「最后面」。"
+      },
+      {
+        "word": "l’arrière",
+        "zh": "后部、后面",
+        "relation": "同源词",
+        "note": "来自拉丁语 ad + retrō，与 dernier 共享「向后」的词源基因。"
+      }
+    ],
+    "derivedCollocations": [
+      {
+        "word": "dernier",
+        "pos": "形容词",
+        "intro": "掌握前置与后置最常考的四大固定组合：",
+        "items": [
+          {
+            "fr": "la semaine dernière",
+            "zh": "上周（后置表上一个）"
+          },
+          {
+            "fr": "la dernière fois",
+            "zh": "上一次（惯例前置）"
+          },
+          {
+            "fr": "au dernier moment",
+            "zh": "在最后一刻"
+          },
+          {
+            "fr": "ce dernier / cette dernière",
+            "zh": "后者（书面回指）"
+          }
+        ]
+      }
+    ]
+  },
+  "derrière": {
+    "breakdown": {
+      "formula": "derrière ← 古法语 deriere ← 拉丁语 dē retrō（从后面）",
+      "latin": "拉丁语 dē（从、自）+ retrō（向后、在后），与 arrière（← ad retrō）构成平行结构",
+      "parts": [
+        {
+          "piece": "dē",
+          "meaning": "从、自",
+          "en": "de-"
+        },
+        {
+          "piece": "retrō",
+          "meaning": "向后、在后方",
+          "en": "retro- / rear"
+        }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "derrière",
+        "note": "英语直接借了法语名词 le derrière，不过英语里几乎只用来委婉指「屁股」；法语里它最常用的其实是空间介词「在……后面」（behind）",
+        "falseFriend": true
+      },
+      {
+        "en": "rear / retro",
+        "note": "同样来自拉丁语 retrō（在后），英语 rear 的读音和拼写都与 derrière 尾音遥相呼应"
+      }
+    ],
+    "memoryImage": "先看字母 r-i-è-r-e 像「退后一步」，derrière 和 devant 是一对专管「空间前后」的门神：门后面是 derrière la porte，藏在事件幕后操纵的也是 derrière cette histoire；切记它只管空间和隐喻幕后，不管时间先后！",
+    "simpleTip": "空间用 devant / derrière，时间用 avant / après——「饭后」绝不能说 derrière le repas，必须是 après le repas。",
+    "family": [
+      {
+        "word": "l’arrière",
+        "zh": "后部、车尾、后卫",
+        "relation": "同源词",
+        "note": "同来自 retrō，常用于 à l’arrière de la voiture（在汽车后排）或 faire marche arrière（倒车）。"
+      },
+      {
+        "word": "dernier",
+        "zh": "最后的、上一个的",
+        "relation": "同源词",
+        "note": "同样脱胎于 dē + retrō，把空间上的「后」转化为顺序上的「末」。"
+      },
+      {
+        "word": "devant",
+        "zh": "在……前面",
+        "relation": "反义词",
+        "note": "空间上的黄金搭档，devant la maison（房前）对应 derrière la maison（房后）。"
+      }
+    ],
+    "contrast": {
+      "title": "「derrière / après」空间之后与时间之后辨析",
+      "items": [
+        {
+          "fr": "derrière",
+          "zh": "在……后面（空间／幕后）",
+          "diff": "用于具体位置或抽象幕后，如 derrière le mur（墙后）、derrière ce projet（项目背后）"
+        },
+        {
+          "fr": "après",
+          "zh": "在……之后（时间／顺序）",
+          "diff": "用于时间先后或紧跟在后，如 après le cours（下课后）、l’un après l’autre（一个接一个）"
+        }
+      ]
+    }
+  },
+  "des": {
+    "breakdown": {
+      "formula": "des = de + les（古法语 dels → 音变缩合为 des）",
+      "latin": "由介词 de（拉丁语 dē）与复数定冠词 les（拉丁语 illōs / illās）在古法语中缩合演变而来",
+      "parts": [
+        {
+          "piece": "de",
+          "meaning": "的；从；表部分",
+          "en": "of / from"
+        },
+        {
+          "piece": "les",
+          "meaning": "复数定冠词",
+          "en": "the (pl.)"
+        }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "some / of the",
+        "note": "英语复数泛指常省略冠词（I eat apples），法语绝不能裸奔，必须放不定冠词复数 des（Je mange des pommes）；而遇到 de + les 时又强制缩合为 des（of the）"
+      }
+    ],
+    "memoryImage": "一张写着「des」的双面通行证：正面是不定冠词 un / une 的复数分身（「一些」，如 des amis 一些朋友）；背面是介词 de 和定冠词 les 的合体（「……的／关于那些……」，如 parler des vacances 聊那些假期）。看它是不是跟在需要 de 的结构后面，立刻能翻对正反面。",
+    "simpleTip": "避坑铁律：1）否定句 ne…pas 后，表「一些」的 des 要变回 de（Je n’ai pas d’amis）；2）复数形容词前置时，书面语常把 des 缩成 de（de beaux livres）。",
+    "family": [
+      {
+        "word": "du",
+        "zh": "（部分冠词／de + le 缩合）",
+        "relation": "平行缩合词",
+        "note": "与 des 完全对称，负责阳性单数名词前的「部分」与「de + le」缩合。"
+      },
+      {
+        "word": "les",
+        "zh": "（复数定冠词）",
+        "relation": "构成词",
+        "note": "des 里的 -s 正是来自复数定冠词 les。"
+      },
+      {
+        "word": "aux",
+        "zh": "（à + les 缩合）",
+        "relation": "平行缩合词",
+        "note": "介词 à 碰到 les 缩合成 aux，介词 de 碰到 les 缩合成 des，法语四大强制缩合之一。"
+      }
+    ]
+  },
+  "désaccord": {
+    "breakdown": {
+      "formula": "désaccord = dés- + accord（一致、和谐）",
+      "latin": "法语否定前缀 dés-（反向、不）+ accord（← 拉丁语 ad-「朝向」+ cor, cordis「心」）",
+      "parts": [
+        {
+          "piece": "dés-",
+          "meaning": "否定、相反、拆开",
+          "en": "dis-"
+        },
+        {
+          "piece": "accord",
+          "meaning": "一致、协议、和弦（源自 cor「心」）",
+          "en": "accord / chord"
+        }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "disagreement / discord",
+        "note": "与 discord（dis- + cord「心不合→不和」）结构完全镜像，对应现代英语日常的 disagreement"
+      },
+      {
+        "en": "accord / cordial",
+        "note": "词核 -cord 来自拉丁语 cor（心）：心往一处贴是 accord，心背道而驰就是 désaccord"
+      }
+    ],
+    "memoryImage": "accord 是两颗心（cœur / cord）贴到同一条弦上齐奏和弦；前面加上拆台前缀 dés-，弦绷松了、心岔开了，人际间就成了「分歧、意见不合」（un désaccord），钢琴走了音也叫 désaccordé。",
+    "simpleTip": "高频固定表达：être en désaccord avec quelqu’un（与某人意见不合）；un point de désaccord（分歧点）。",
+    "family": [
+      {
+        "word": "accorder",
+        "zh": "给予；使一致；给乐器调音",
+        "relation": "同根动词",
+        "note": "既可以「授予时间/许可」（accorder un délai），也可以「语法配合」或「调音」。"
+      },
+      {
+        "word": "désaccordé",
+        "zh": "走音的；不协调的",
+        "relation": "同根形容词",
+        "note": "把乐器弦拧偏了的状态，如 un piano désaccordé（走音的钢琴）。"
+      },
+      {
+        "word": "d’accord",
+        "zh": "好的、同意",
+        "relation": "反义高频短语",
+        "note": "与 en désaccord 正好一正一反，口语中天天挂在嘴边。"
+      }
+    ]
+  },
+  "design": {
+    "breakdown": {
+      "formula": "design ← 现代借自英语 design ← 中古法语 desseigner ← 拉丁语 dēsignāre",
+      "latin": "20 世纪从英语借回法语的「词源回旋镖」；源头仍是拉丁语 dēsignāre（标记、勾勒 = dē- + signum「记号」）",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "design",
+        "note": "直接借自英语，保留英式读音 [dizajn]，但词义更聚焦于「工业/产品/平面/界面造型设计」；法语里还常直接当不变形容词用，表「很有设计感的、极简现代风的」（un hôtel très design）"
+      }
+    ],
+    "memoryImage": "一枚绕了英吉利海峡一圈又飞回来的「词源回旋镖」：拉丁语 dēsignāre 先在法语生出 dessin（画）和 dessein（意图），传到英语变成 design，现代法语再把 design 借回来，专门指代工业产品、家居和数码界面的「现代造型设计」。",
+    "simpleTip": "注意读音不按法语常规拼读，而读近似英语的 [dizajn]；作形容词时词尾不变（des meubles très design）。",
+    "family": [
+      {
+        "word": "un designer",
+        "zh": "（工业/产品）设计师",
+        "relation": "同源外来词",
+        "note": "同样从英语借入，也拼作 un designeur / une designeuse，专指造型与产品设计师。"
+      },
+      {
+        "word": "un dessin",
+        "zh": "画、素描、图案",
+        "relation": "同源词",
+        "note": "出自同一拉丁语 dēsignāre，侧重纸面手绘与图案。"
+      },
+      {
+        "word": "un dessein",
+        "zh": "意图、蓝图、企图",
+        "relation": "同源词",
+        "note": "多了一个字母 e，表示脑海里的设计蓝图和用心。"
+      },
+      {
+        "word": "désigner",
+        "zh": "指定、指称",
+        "relation": "同源动词",
+        "note": "直接从拉丁语 dēsignāre 书面借入，保留了「标明、指定」的原始抽象义。"
+      }
+    ],
+    "contrast": {
+      "title": "「design / dessin / dessein」同源三兄弟辨析",
+      "items": [
+        {
+          "fr": "design",
+          "zh": "现代造型设计；有设计感的",
+          "diff": "英源外来词，读 [dizajn]，用于工业设计、室内风格、用户体验"
+        },
+        {
+          "fr": "dessin",
+          "zh": "图画、素描、图案",
+          "diff": "读 [desɛ̃]，画在纸上的画，如 un dessin animé（动画片）"
+        },
+        {
+          "fr": "dessein",
+          "zh": "意图、目的、打算",
+          "diff": "同样读 [desɛ̃]，多一个 e，书面语，如 à dessein（故意地）"
+        }
+      ]
+    }
+  },
+  "désolé": {
+    "breakdown": {
+      "formula": "désolé ← désoler（使荒凉、使极度难过）的过去分词 ← 拉丁语 dēsōlāre",
+      "latin": "借自拉丁语 dēsōlāre（使荒无人烟 = dē-「彻底」+ sōlus「孤身一人、单独的」）",
+      "parts": [
+        {
+          "piece": "dé-",
+          "meaning": "彻底地、使……化",
+          "en": "de-"
+        },
+        {
+          "piece": "sol-",
+          "meaning": "孤独、独自（拉丁语 sōlus，同 seul）",
+          "en": "sole / solo"
+        },
+        {
+          "piece": "-é",
+          "meaning": "过去分词／形容词后缀",
+          "en": "-ated"
+        }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "desolate",
+        "note": "经典假朋友！英语 desolate 几乎只保留了「荒凉凄惨的」本义；法语 désolé 在现代日常里 95% 用来表达「抱歉、对不起」或「真为你难过」",
+        "falseFriend": true
+      },
+      {
+        "en": "sole / solo / solitude",
+        "note": "共享拉丁词根 sōlus（独自）：心空荡荡像置身荒原一样难受，后来就演变成礼貌夸张的「深表歉意」"
+      }
+    ],
+    "memoryImage": "本意是把一片土地弄得空无一人、荒凉孤寂（dé- + sōlus，和 seul「独自」同根）；法语人偏爱礼貌的夸张修辞，踩了别人脚或迟到时也说「我难过得心里都荒凉了」（Je suis désolé），久而久之就成了最常用的「对不起／真遗憾」。",
+    "simpleTip": "记得性数配合！女生说话或写消息时应写 Je suis désolée（加 e）；后面接动词用 de（Désolé d’être en retard 抱歉迟到了）。",
+    "family": [
+      {
+        "word": "une désolation",
+        "zh": "荒凉、凄凉；悲痛",
+        "relation": "同根名词",
+        "note": "比 désolé 更保留原汁原味的「一片荒凉／满目疮痍」意象，如 un paysage de désolation。"
+      },
+      {
+        "word": "seul",
+        "zh": "独自的、唯一的",
+        "relation": "同源词",
+        "note": "法语口语传承自同一拉丁词 sōlus，记住 seul 就能瞬间看穿 désolé 里的 sol-。"
+      },
+      {
+        "word": "la solitude",
+        "zh": "孤独、独处",
+        "relation": "同源名词",
+        "note": "同样源自 sōlus，帮你在脑中把 solo / seul / solitude / désolé 串成一串。"
+      },
+      {
+        "word": "isoler",
+        "zh": "隔离、隔绝",
+        "relation": "近义联想词",
+        "note": "字面与「岛」（île）有关，词义上与 désolé 的荒凉孤立相通，常见于隔音、隔热或隔离。"
+      }
+    ]
+  },
+  "désormais": {
+    "breakdown": {
+      "formula": "désormais = dès（自从）+ or（此刻）+ mais（以后、更）",
+      "latin": "古法语复合副词：dès（← 拉丁语 dē ex 自从）+ ore（← 拉丁语 hōra 时辰）+ mais（← 拉丁语 magis 更多、以后）",
+      "parts": [
+        {
+          "piece": "dès",
+          "meaning": "一……就、自从",
+          "en": "from / as early as"
+        },
+        {
+          "piece": "or",
+          "meaning": "此时、现在（古法语 ore ← hōra）",
+          "en": "hour / now"
+        },
+        {
+          "piece": "mais",
+          "meaning": "往后、更多（拉丁语 magis，同 jamais）",
+          "en": "more / ever"
+        }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "henceforth / from now on",
+        "note": "比 à partir de maintenant 更凝练书面，常在新闻、公告、正式决定或故事转折点使用"
+      },
+      {
+        "en": "hour",
+        "note": "藏在中间的 or 源自拉丁语 hōra（时辰、此刻），和英语 hour、法语 heure 以及 alors（à + l’ + ore）是亲戚"
+      }
+    ],
+    "memoryImage": "拆成三节密码瞬间透亮：dès（从）+ or（这一刻/时辰）+ mais（往后一直）。站在一道时间分水岭上挥手告别过去——放在现在语境是「从今以后」，放在过去叙事里就是「从那时起」，从此规则彻底翻篇。",
+    "simpleTip": "看到词尾的 mais 别当成「但是」，它和 jamais（从不）里的 mais 一样，都源自拉丁语 magis（往后／更多）。",
+    "family": [
+      {
+        "word": "dès",
+        "zh": "从……起、一……就",
+        "relation": "构成词",
+        "note": "强调起点紧贴某刻，如 dès demain（从明天起）、dès le matin（一大早）。"
+      },
+      {
+        "word": "or",
+        "zh": "然而、可是（书面连词）",
+        "relation": "构成词",
+        "note": "古义正是「此刻、如今」，现代法语用于三段论或叙事转折，也藏在 alors 里。"
+      },
+      {
+        "word": "jamais",
+        "zh": "从不；曾经",
+        "relation": "同根复合词",
+        "note": "由 ja（已经）+ mais（更多/以后）构成，与 désormais 共享同一个古义 mais。"
+      },
+      {
+        "word": "alors",
+        "zh": "那时、那么",
+        "relation": "同源词",
+        "note": "由 à + l’ + ore（在那个时辰）融合而来，和 désormais 中间的 or 同源。"
+      }
+    ]
+  },
+  "dessein": {
+    "breakdown": {
+      "formula": "dessein ← 中古法语 desseigner（规划、构想）← 拉丁语 dēsignāre",
+      "latin": "源自拉丁语 dēsignāre（标记、勾画蓝图 = dē- + signum「记号」）；18 世纪法语通过拼写分化将 dessin（图画）与 dessein（意图）彻底分开",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "design / purpose",
+        "note": "英语 design 还保留着「蓄意、企图」（by design = 故意地），这在现代法语里正对应 dessein（à dessein = 故意地），而不是 dessin！"
+      }
+    ],
+    "memoryImage": "比 dessin（画在纸上的图画）多藏了一个字母 e——就把这个多出来的 e 当成藏在脑子里的「心思（esprit）」！画在纸上看得见的是 dessin，藏在心里暗暗盘算的蓝图和企图就是 dessein。",
+    "simpleTip": "最实用的固定短语是 à dessein（故意地、蓄意地），相当于 exprès 的书面版；读音与 dessin 完全相同，都是 [desɛ̃]。",
+    "family": [
+      {
+        "word": "un dessin",
+        "zh": "图画、素描",
+        "relation": "同源分化词",
+        "note": "18 世纪以前和 dessein 拼写混用，如今专指看得见的纸面绘画。"
+      },
+      {
+        "word": "le design",
+        "zh": "造型设计",
+        "relation": "同源外来词",
+        "note": "经英语绕了一圈回流法语的同源亲戚，专指产品与空间设计。"
+      },
+      {
+        "word": "désigner",
+        "zh": "指定、指称",
+        "relation": "同源动词",
+        "note": "同样来自拉丁语 dēsignāre，保留「点出、标明」的含义。"
+      }
+    ]
+  },
+  "dessert": {
+    "breakdown": {
+      "formula": "dessert ← 法语动词 desservir（撤去餐桌碗盘）的词干名词化",
+      "latin": "源自法语 desservir（撤桌 = dés-「反向、撤去」+ servir「上菜、服侍」← 拉丁语 servīre）",
+      "parts": [
+        {
+          "piece": "dés-",
+          "meaning": "反向、撤走",
+          "en": "dis- / un-"
+        },
+        {
+          "piece": "servir (sert)",
+          "meaning": "上菜、侍奉",
+          "en": "serve"
+        }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "dessert",
+        "note": "英语直接借自法语，拼写和含义完全一致！记住和英语一样的双 s 记忆诀窍：甜点太好吃，你想再要一份（double s = twice as sweet）"
+      },
+      {
+        "en": "desert",
+        "note": "拼写大坑！少一个 s 的 désert（带 é，读 [dezɛʁ]）是「沙漠」，双 s 的 dessert（无重音，读 [desɛʁ]）才是「甜点」",
+        "falseFriend": true
+      }
+    ],
+    "memoryImage": "吃法餐时，服务员先「上菜」（servir），主菜吃完后把盘子刀叉全部「撤下去」（desservir），撤完桌才隆重端上来的那最后一道甜蜜收尾，就叫 le dessert！两个 s 就像两勺糖，读清音 [s]；只有一个 s 的 désert 干巴巴像沙漠，读浊音 [z]。",
+    "simpleTip": "双 s 读清音 [desɛʁ] = 甜点（un dessert）；单 s 带 é 读浊音 [dezɛʁ] = 沙漠（un désert），点菜时千万别把甜点读成沙漠！",
+    "family": [
+      {
+        "word": "desservir",
+        "zh": "撤去餐具；（公交/铁路）途经并停靠",
+        "relation": "原动词",
+        "note": "dessert 的亲妈！除了撤桌，现代法语超常用它说「这条地铁线通往/服务哪些站点」。"
+      },
+      {
+        "word": "servir",
+        "zh": "上菜、服务；用于",
+        "relation": "同根动词",
+        "note": "先 servir（上菜），再 desservir（撤盘），最后吃 dessert（甜点）。"
+      },
+      {
+        "word": "un serveur",
+        "zh": "男服务员；服务器",
+        "relation": "同根名词",
+        "note": "在餐厅里给你上菜和端甜点的人（阴性 une serveuse）。"
+      }
+    ],
+    "contrast": {
+      "title": "「dessert / désert」拼写与发音高频陷阱",
+      "items": [
+        {
+          "fr": "dessert",
+          "zh": "甜点",
+          "diff": "双 s、无 é，读 [desɛʁ]（清音 s），来自 desservir（撤桌后上的点心）"
+        },
+        {
+          "fr": "désert",
+          "zh": "沙漠；荒无人烟的",
+          "diff": "单 s、有 é，读 [dezɛʁ]（浊音 z），来自拉丁语 dēsertus（荒废的）"
+        }
+      ]
+    }
+  },
+  "dessin": {
+    "breakdown": {
+      "formula": "dessin ← 意大利语 disegno ← 拉丁语 dēsignāre（勾勒、描绘）",
+      "latin": "文艺复兴时期受意大利语 disegno（素描、构图）影响定型，源头为拉丁语 dēsignāre（dē- + signum「记号」）",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "drawing / cartoon",
+        "note": "法语 un dessin 是「画、素描、图案」，而把画连起来动就是 un dessin animé（动画片）"
+      },
+      {
+        "en": "design",
+        "note": "词源完全相同，但法语里 dessin 专管纸面绘画和图案，工业产品设计改借英语 design"
+      }
+    ],
+    "memoryImage": "画笔在白纸上落下清晰的线条和记号（signum）：小朋友画的一幅画是 un dessin，学校的美术绘画课叫 le cours de dessin，让一格格画动起来的「会动的画」就是 un dessin animé（动画片）！",
+    "simpleTip": "辨清同音兄弟：dessin（图画，少个 e）vs dessein（意图，多个 e）；高频搭配 un dessin animé = 动画片。",
+    "family": [
+      {
+        "word": "dessiner",
+        "zh": "画、素描、勾勒",
+        "relation": "同根动词",
+        "note": "由画到动作，既可画具体事物，也可 se dessiner（轮廓渐渐显现）。"
+      },
+      {
+        "word": "un dessein",
+        "zh": "意图、打算",
+        "relation": "同源分化词",
+        "note": "历史上本是一词，后来多加一个 e 专门留给心里的蓝图与企图。"
+      },
+      {
+        "word": "le design",
+        "zh": "现代造型设计",
+        "relation": "同源外来词",
+        "note": "经英语转手回到法语的工业与界面设计。"
+      }
+    ]
+  },
+  "dessus": {
+    "breakdown": {
+      "formula": "dessus = de（从、在）+ sus（向上、上面）",
+      "latin": "继承自通俗拉丁语 dē sūrsum（从上方 = dē「从」+ sūrsum「向上」），与 dessous（← dē subtus）精准对称",
+      "parts": [
+        {
+          "piece": "de",
+          "meaning": "在、从",
+          "en": "of / on"
+        },
+        {
+          "piece": "sus",
+          "meaning": "上方、向上（拉丁语 sūrsum）",
+          "en": "up / above"
+        }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "on it / on top",
+        "note": "法语口语极爱用副词 dessus 替代「sur + 代词」（如 sur lui/elle），比如 Je travaille dessus（我正在做这件事）——绝不要直接把 dessus 当介词接名词用！"
+      }
+    ],
+    "memoryImage": "看元音开口就能一秒分清上下：dessus 中间是「u」（像嘴唇嘟起来往「上」吹气，而且和 sur「在……上」都有 u！）；dessous 中间是「ou」（和 sous「在……下」一模一样！）。它自带「上面」坐标，后面不跟宾语直接独立收尾。",
+    "simpleTip": "语法铁律：后面带名词用介词 sur（sur la table），后面不带名词收尾用副词 dessus（Pose-le dessus. 放它上面）；想要表「在……上方」接名词则用 au-dessus de。",
+    "family": [
+      {
+        "word": "dessous",
+        "zh": "在下面（副词）",
+        "relation": "反义对称词",
+        "note": "带有 sous 的 ou，对应 sur/dessus 与 sous/dessous 的镜像规律。"
+      },
+      {
+        "word": "au-dessus",
+        "zh": "在上方、高于",
+        "relation": "复合短语",
+        "note": "加 de 后即可接名词，表示悬空在上方或数值高于，如 au-dessus de la moyenne（高于平均水平）。"
+      },
+      {
+        "word": "sur",
+        "zh": "在……上面（介词）",
+        "relation": "对应介词",
+        "note": "接名词用 sur，不接名词单独用 dessus，二者互补。"
+      }
+    ],
+    "contrast": {
+      "title": "「sur / dessus / au-dessus de」上方表达辨析",
+      "items": [
+        {
+          "fr": "sur",
+          "zh": "在……表面上（介词）",
+          "diff": "必须紧跟名词，表接触表面（Le livre est sur la table.）"
+        },
+        {
+          "fr": "dessus",
+          "zh": "在（它）上面（副词）",
+          "diff": "后面不接名词，自带「在它上面」的指代（Mets le livre dessus.）"
+        },
+        {
+          "fr": "au-dessus",
+          "zh": "在……上方（配 de 接名词）",
+          "diff": "不接触、悬在上方或数值超过（La lampe est au-dessus de la table.）"
+        }
+      ]
+    }
+  },
+  "deux": {
+    "breakdown": {
+      "formula": "deux ← 古法语 deus ← 拉丁语 duō（二）",
+      "latin": "继承自拉丁语数词 duō（二），源自原始印欧语 *dwóh₁",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "two / duo / double",
+        "note": "与英语 two 同为原始印欧语同源词，而英语 duo、duel、double、deuce（纸牌和网球里的「两分/平分」正是借自古法语 deus！）直接保留了拉丁/法语形态"
+      }
+    ],
+    "memoryImage": "记住网球赛里的 deuce（平分）就记住了古法语 deus（deux）：发声 [dø]，单独念或接辅音时不发 x；一遇到元音开头的词，x 就立刻活过来联诵成 [z]，比如 deux ans 读作 [døzɑ̃]（两年）。",
+    "simpleTip": "两大高频口语短语：tous les deux（两个人一起／两者都）；à deux doigts de…（差一点儿就……）；联诵时 deux amis 读 [døzami]。",
+    "family": [
+      {
+        "word": "deuxième",
+        "zh": "第二",
+        "relation": "派生序数词",
+        "note": "在 deux 后加序数词后缀 -ième，这里的 x 同样发 [z] 音。"
+      },
+      {
+        "word": "double",
+        "zh": "双倍的、双人的",
+        "relation": "同源词",
+        "note": "源自拉丁语 duplus（二折的），酒店订「双人房」就是 une chambre double。"
+      },
+      {
+        "word": "douze",
+        "zh": "十二",
+        "relation": "同源数词",
+        "note": "拉丁语 duodecim（二加十），前半截 dou- 正是「二」。"
+      },
+      {
+        "word": "un doute",
+        "zh": "怀疑、不确定",
+        "relation": "同源词",
+        "note": "来自拉丁语 dubitāre（在「两」条路之间犹豫不决），内心一分为二就是「怀疑」！"
+      }
+    ]
+  },
+  "deuxième": {
+    "breakdown": {
+      "formula": "deuxième = deux（二）+ -ième（序数词后缀）",
+      "latin": "由法语基数词 deux 加上序数词构词后缀 -ième（← 拉丁语 -ēsimus）直接构成",
+      "parts": [
+        {
+          "piece": "deux",
+          "meaning": "二",
+          "en": "two / duo"
+        },
+        {
+          "piece": "-ième",
+          "meaning": "第……（序数词后缀）",
+          "en": "-th"
+        }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "second",
+        "note": "英语只有一个 second，法语却有 deuxième 和 second 两兄弟：后面还有第三、第四个时通常用 deuxième；一共只有两个时优雅地用 second"
+      }
+    ],
+    "memoryImage": "把 deux 装上万能序数尾翼 -ième（就像 troisième、quatrième）：注意中间的 x 夹在元音之间一定要发浊音 [z]，读作 [døzjɛm]；在法国数楼层时 le deuxième étage 其实是国内常说的「三楼」（因为一楼叫 rez-de-chaussée，premier étage 是二楼）！",
+    "simpleTip": "缩写写作 2e（绝不是英语的 2nd）；法国建筑的 le deuxième étage = 中国习惯的三楼，去法国找房间别走错层！",
+    "family": [
+      {
+        "word": "deux",
+        "zh": "二",
+        "relation": "词基",
+        "note": "对应的基数词，注意加 -ième 后 x 必须发音为 [z]。"
+      },
+      {
+        "word": "second",
+        "zh": "第二（仅有两个中的第二个）",
+        "relation": "近义序数词",
+        "note": "常见于 la Seconde Guerre mondiale（二战，希望不再有第三次！）和 une seconde（一秒）。"
+      },
+      {
+        "word": "doubler",
+        "zh": "翻倍；超车；配音",
+        "relation": "同源动词",
+        "note": "同属「二」词族，变成两倍或再叠加一层声音（电影配音）。"
+      }
+    ],
+    "contrast": {
+      "title": "「deuxième / second」第二辨析",
+      "items": [
+        {
+          "fr": "deuxième",
+          "zh": "第二（系列中后面通常还有第三）",
+          "diff": "最通用安全，如 le deuxième étage（二层／国内三楼）、la deuxième fois（第二次）"
+        },
+        {
+          "fr": "second",
+          "zh": "第二（总数只有两项时常用）",
+          "diff": "偏书面典雅，如 la Seconde Guerre mondiale（二战）、le second semestre（第二学期）；其中 c 发 [g] 音"
+        }
+      ]
+    }
+  },
+  "devant": {
+    "breakdown": {
+      "formula": "devant = d(e)（在、从）+ avant（前面、以前）",
+      "latin": "古法语由介词 de + avant（← 通俗拉丁语 ab ante「在……之前」）融合而成",
+      "parts": [
+        {
+          "piece": "d(e)-",
+          "meaning": "在、从",
+          "en": "de-"
+        },
+        {
+          "piece": "avant",
+          "meaning": "在前（拉丁语 ab ante）",
+          "en": "advance / avant-"
+        }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "in front of / before",
+        "note": "英语 before 可以同时管时间和空间，法语却严格分家：空间上的「在……前面」或「当着……的面」用 devant，时间上的「在……以前」必须用 avant！",
+        "falseFriend": true
+      },
+      {
+        "en": "avant-garde / advance",
+        "note": "词核 avant 正是英语 avant-garde（先锋派）和 advance（前进）的源头"
+      }
+    ],
+    "memoryImage": "拆开看就是 de + avant，比 avant 多了一个 d——把这个 d 想象成一扇「大门（door）」或一块「地面」：有具体地面和门面的空间位置用 devant（devant la gare 车站门前），面对具体人或困难也用 devant（devant le juge 法官面前）；纯时间轴才用不带 d 的 avant。",
+    "simpleTip": "时空分界铁律：devant la porte（门前·空间）vs avant midi（中午前·时间），绝不可混用！",
+    "family": [
+      {
+        "word": "avant",
+        "zh": "在……之前（时间／顺序）",
+        "relation": "构成词",
+        "note": "devant 的后半身，专管时间先后，如 avant de partir（出发前）。"
+      },
+      {
+        "word": "devancer",
+        "zh": "走在前面、领先、提前",
+        "relation": "派生动词",
+        "note": "抢到别人 devant（前面）去，指比赛中超越对手或提前预判需求。"
+      },
+      {
+        "word": "avancer",
+        "zh": "前进、推进、提前",
+        "relation": "同根动词",
+        "note": "往 avant 的方向移动，如 avancer l’horloge（把钟拨快）。"
+      },
+      {
+        "word": "un avantage",
+        "zh": "优势、好处",
+        "relation": "同根名词",
+        "note": "比别人靠前一步（avant）所占据的有利地位。"
+      }
+    ],
+    "contrast": {
+      "title": "「devant / avant」空间在前与时间在前辨析",
+      "items": [
+        {
+          "fr": "devant",
+          "zh": "在……前面／面对（空间与处境）",
+          "diff": "表具体位置或当面面对，如 devant l’école（学校前）、devant un problème（面对难题）"
+        },
+        {
+          "fr": "avant",
+          "zh": "在……之前（时间与次序）",
+          "diff": "表时间早于或排在前面，如 avant 18 heures（18点前）、avant de dormir（睡觉前）"
+        }
+      ]
+    }
+  },
+  "développé": {
+    "breakdown": {
+      "formula": "développé ← développer（展开、发展）的过去分词 = dé- + velopper + -é",
+      "latin": "由古法语 desveloper（解开包裹 = dés-「拆开」+ *veloper「卷起、包裹」）演变而来，与 envelopper（包起来）是一对镜像反义词",
+      "parts": [
+        {
+          "piece": "dé-",
+          "meaning": "拆开、展开、舒展",
+          "en": "dis- / un-"
+        },
+        {
+          "piece": "velopp-",
+          "meaning": "包裹、卷叠（同 enveloppe）",
+          "en": "velop (envelop)"
+        },
+        {
+          "piece": "-é",
+          "meaning": "过去分词／形容词后缀",
+          "en": "-ed"
+        }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "developed",
+        "note": "完全同源且用法高度一致：发达国家 un pays développé、高度发达的嗅觉 un odorat très développé、详尽展开的回答 une réponse bien développée"
+      },
+      {
+        "en": "envelope",
+        "note": "词根完全相同！en-（包进里面）+ velop = envelope（信封/包裹）；dé-（拆开舒展）+ velop = develop（展开→发展）"
+      }
+    ],
+    "memoryImage": "把一封紧紧折好的信封（enveloppe）拆开、一点点铺展平（dé- + velop）：花苞舒展开来长得饱满繁茂，国家经济展开成了「发达国家」（un pays développé），答题思路一层层铺陈清楚就成了「详尽充分的」（une explication bien développée）。",
+    "simpleTip": "记住法语拼写：只有一个 l，却有两个 p（développé），千万别受英语 develop 单 p 的影响漏写一个 p！",
+    "family": [
+      {
+        "word": "développer",
+        "zh": "发展、展开、冲洗（胶片）",
+        "relation": "原动词",
+        "note": "把包裹的东西展开，从发展经济、展开论证到冲洗照片让影像「显现出来」全用它。"
+      },
+      {
+        "word": "un développement",
+        "zh": "发展、开发；展开论述",
+        "relation": "同根名词",
+        "note": "高频组合 le développement durable（可持续发展）和 un pays en développement（发展中国家）。"
+      },
+      {
+        "word": "une enveloppe",
+        "zh": "信封；预算额度",
+        "relation": "反义同根词",
+        "note": "en- + velop 把东西包起来，与 dé- + velop（展开）形成绝妙词源对照。"
+      },
+      {
+        "word": "envelopper",
+        "zh": "包住、包裹、笼罩",
+        "relation": "反义同根动词",
+        "note": "和 développer 一样双写 p，指用纸或布把礼物、食物包起来。"
+      }
+    ]
+  },
+  "difficile": {
+    "breakdown": {
+      "formula": "difficile ← 拉丁语 difficilis = dis-（反向）+ facilis（容易做的）",
+      "latin": "借自拉丁语 difficilis（难做的 ← 否定前缀 dis- 在 f 前同化为 dif- + facilis「可做的、容易的」← facere「做」）",
+      "parts": [
+        {
+          "piece": "dif-",
+          "meaning": "否定、不（dis- 的同化形）",
+          "en": "dis-"
+        },
+        {
+          "piece": "ficile",
+          "meaning": "容易做的（同 facile ← facere）",
+          "en": "facile"
+        }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "difficult",
+        "note": "直接同源，但法语 difficile 形容人（尤指吃饭、选物、相处）时非常常用作「挑剔的、难伺候的」（picky / fussy），这是英语 difficult 较少用来指偏食的用法",
+        "falseFriend": true
+      },
+      {
+        "en": "facile / facility",
+        "note": "去掉否定前缀 dif- 就是 facile（容易的），整组词都从拉丁语 facere（法语 faire「做」）衍生而来"
+      }
+    ],
+    "memoryImage": "facile 是「一做就成」（facere = 做），前面加上否定拆台的 dif-，变成「不好做、做起来磕磕绊绊」：题目不好做是「困难的」，日子不好过是「艰难的」，一个人什么菜都不满意、怎么讨好都难办，就是法语超地道的「挑剔的」（Il est difficile à table 他吃饭很挑嘴）。",
+    "simpleTip": "黄金句型切换：做形式主语时 il est difficile de + 动词（Il est difficile de comprendre），换成具体主语或 c’est 时要改用 à（Ce texte est difficile à lire / C’est difficile à dire）！",
+    "family": [
+      {
+        "word": "une difficulté",
+        "zh": "困难、难处、困境",
+        "relation": "派生名词",
+        "note": "常用搭配 avoir des difficultés à（做……有困难）和 être en difficulté（陷入困境）。"
+      },
+      {
+        "word": "difficilement",
+        "zh": "困难地、费力地、几乎不",
+        "relation": "派生副词",
+        "note": "在口语里常用来委婉表示「很难做到」，如 Je peux difficilement accepter。"
+      },
+      {
+        "word": "faciliter",
+        "zh": "使容易、促进、方便",
+        "relation": "反义同根动词",
+        "note": "和 difficile 相反，把事情变回 facile，如 faciliter la vie（让生活更便利）。"
+      },
+      {
+        "word": "une facilité",
+        "zh": "容易、天赋、便利条件",
+        "relation": "反义同根名词",
+        "note": "复数 des facilités de paiement 指「分期付款等支付便利」。"
+      }
+    ],
+    "derivedCollocations": [
+      {
+        "word": "difficile",
+        "pos": "形容词",
+        "intro": "掌握介词 de / à 切换与「挑剔」地道义：",
+        "items": [
+          {
+            "fr": "il est difficile de comprendre",
+            "zh": "很难理解（非人称主语配 de）"
+          },
+          {
+            "fr": "c’est difficile à dire",
+            "zh": "这很难说（指代前文配 à）"
+          },
+          {
+            "fr": "être difficile pour la nourriture",
+            "zh": "挑食、对吃很挑剔"
+          },
+          {
+            "fr": "traverser une période difficile",
+            "zh": "度过一段艰难时期"
+          }
+        ]
+      }
+    ]
+  },
+  "difficulté": {
+    "breakdown": {
+      "formula": "difficulté ← 拉丁语 difficultās（困难）= difficilis + -tās",
+      "latin": "借自拉丁语 difficultās（困难、阻碍 ← difficilis「困难的」+ 抽象名词后缀 -tās）",
+      "parts": [
+        {
+          "piece": "dif-",
+          "meaning": "不、反向",
+          "en": "dis-"
+        },
+        {
+          "piece": "ficul-",
+          "meaning": "做、易做（← facilis）",
+          "en": "facile"
+        },
+        {
+          "piece": "-té",
+          "meaning": "抽象性质名词后缀（全为阴性）",
+          "en": "-ty"
+        }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "difficulty",
+        "note": "几乎字母一一对应！记住法语 -té 后缀对应英语 -ty（liberté/liberty、qualité/quality、difficulté/difficulty），而且这类词在法语中清一色是阴性名词"
+      }
+    ],
+    "memoryImage": "把形容词 difficile 装进 -té 抽象名词盒子，变成「摆在路上的障碍物」：跨不过去一道具体坎是 avoir des difficultés，整个人或整个公司深陷泥潭则是 être en difficulté（遇到经济或学业困境），游戏或考试的关卡级别则是 le niveau de difficulté（难度）。",
+    "simpleTip": "常用搭配：avoir des difficultés à + 动词（做某事有困难）；sans difficulté（毫不费力地）；une entreprise en difficulté（陷入困境的企业）。",
+    "family": [
+      {
+        "word": "difficile",
+        "zh": "困难的、挑剔的",
+        "relation": "同根形容词",
+        "note": "对应的形容词，由形容词到抽象名词的经典 -té 转换。"
+      },
+      {
+        "word": "difficilement",
+        "zh": "费力地、勉强地",
+        "relation": "同根副词",
+        "note": "相当于 avec difficulté（吃力地）。"
+      },
+      {
+        "word": "une facilité",
+        "zh": "容易、便利、天分",
+        "relation": "反义同根名词",
+        "note": "同样以 -té 结尾为阴性，与 difficulté 构成完美对称。"
+      }
+    ]
+  },
+  "dimanche": {
+    "breakdown": {
+      "formula": "dimanche ← 古法语 diemenche ← 教会拉丁语 diēs dominica（主日）",
+      "latin": "源自拉丁语 diēs（日、天）+ dominica（主的 ← dominus「主、上帝」），即基督教礼拜的「主日」",
+      "parts": [
+        {
+          "piece": "di-",
+          "meaning": "日、天（拉丁语 diēs）",
+          "en": "day / diary"
+        },
+        {
+          "piece": "manche",
+          "meaning": "主的（拉丁语 dominica 音变）",
+          "en": "dominion / AD (Anno Domini)"
+        }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "Sunday / Anno Domini (AD)",
+        "note": "英语用日耳曼太阳神叫 Sunday，法语却沿袭基督教拉丁传统叫「主日」（diēs dominica），与英语 AD（Anno Domini 主的年份）和 dominion（领地）共享词根 dominus"
+      }
+    ],
+    "memoryImage": "法语星期一到星期六（lundi 到 samedi）全是把「日」（-di）放在尾巴上，唯有星期天把 di- 骄傲地顶在最前面（di-manche），因为它是全周最尊贵的「主之日」（diēs dominica）！星期天全法商场大多关门休息，所以也成了法式慢生活的代名词。",
+    "simpleTip": "星期名称全为阳性、小写开头；说「这周日」不加冠词（dimanche），说「每周日」加定冠词 le（le dimanche）。注意别和阴性名词 une manche（袖子／一局）搞混！",
+    "family": [
+      {
+        "word": "dominical",
+        "zh": "星期日的、周日的",
+        "relation": "同源形容词",
+        "note": "书面借自拉丁语 dominicālis，清晰还原了 dimanche 背后隐藏的 domin- 词根，如 le repos dominical（周日休息制）。"
+      },
+      {
+        "word": "un domaine",
+        "zh": "领域、庄园",
+        "relation": "同源词",
+        "note": "同样源自拉丁语 dominus（主人），领主的土地是 domaine，主的日子是 dimanche。"
+      },
+      {
+        "word": "lundi",
+        "zh": "星期一",
+        "relation": "同类星期词",
+        "note": "月神之日（lunae dies），和 dimanche 对比就能一眼看懂 -di / di- 的秘密。"
+      }
+    ]
+  },
+  "dîner": {
+    "breakdown": {
+      "formula": "dîner ← 古法语 disner ← 通俗拉丁语 *disjējūnāre（打破斋戒）",
+      "latin": "继承自通俗拉丁语 *disjējūnāre（= dis-「打破」+ jējūnāre「禁食」），竟与 déjeuner 是完全同一个拉丁词源的双生词！",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "dinner / dine",
+        "note": "英语 dinner/dine 正是借自古法语 disner！长音符 î 完美印证了法语「^ 代替古法语脱落的 s」规律（disner → dîner）"
+      },
+      {
+        "en": "lunch (regional French)",
+        "note": "法语圈地理陷阱：在法国本土 dîner 是「晚餐」，但在比利时、瑞士和魁北克，le dîner 指的却是「午餐」（晚餐他们叫 le souper）！",
+        "falseFriend": true
+      }
+    ],
+    "memoryImage": "词源史上的「时间漂移大戏」：dîner 和 déjeuner 本来是同一个拉丁词「打破一夜禁食（早餐）」！因为古人越吃越晚，dîner 一路从早饭漂移到午饭，最后在法国本土定格为「晚饭」，空出来的早午饭位置就由孪生兄弟 petit-déjeuner 和 déjeuner 补上了。头顶的小帽子 î 就像古法语 disner 掉下的那颗字母 s。",
+    "simpleTip": "dîner 既可作名词（le dîner 晚餐）也可直接作动词（On dîne à 20 h. 我们八点吃晚饭），绝不需要多此一举说 manger le dîner；去了瑞士、比利时或加拿大记得 dîner 变成「午饭」啦！",
+    "family": [
+      {
+        "word": "un déjeuner",
+        "zh": "午餐（法国本土）；早餐（比/瑞/魁）",
+        "relation": "同源双生词",
+        "note": "与 dîner 源自同一个 *disjējūnāre，一个重音在词干变 dîner，一个重音在词尾变 déjeuner。"
+      },
+      {
+        "word": "jeûner",
+        "zh": "禁食、斋戒",
+        "relation": "同根动词",
+        "note": "保留了拉丁语 jējūnāre 的原义（头顶 ^ 代表脱落的元音），打破 jeûner 就是吃饭！"
+      }
+    ],
+    "contrast": {
+      "title": "「déjeuner / dîner」法国本土与比瑞魁三餐对照",
+      "items": [
+        {
+          "fr": "dîner",
+          "zh": "晚餐（法国）／午餐（比·瑞·魁）",
+          "diff": "在法国本土指晚饭，在比利时、瑞士、魁北克指午饭（晚饭改叫 souper）"
+        },
+        {
+          "fr": "déjeuner",
+          "zh": "午餐（法国）／早餐（比·瑞·魁）",
+          "diff": "在法国本土指午饭（早饭叫 petit-déjeuner），在比瑞魁仍保留「早餐」古义"
+        }
+      ]
+    }
+  },
+  "diplôme": {
+    "breakdown": {
+      "formula": "diplôme ← 拉丁语 diplōma ← 古希腊语 díplōma（对折起来的官方公文）",
+      "latin": "借自拉丁语 diplōma ← 古希腊语 díplōma（对折的文书、护照 ← diplóos「双倍的、对折的」= di-「二」+ -ploos「折」）",
+      "parts": [
+        {
+          "piece": "di-",
+          "meaning": "二、双（古希腊语）",
+          "en": "di- (double)"
+        },
+        {
+          "piece": "-plôme",
+          "meaning": "折叠（古希腊语 diplóos「对折」）",
+          "en": "-ple (fold / double)"
+        }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "diploma",
+        "note": "同源且含义一致，但法语 un diplôme 覆盖所有层次的毕业文凭、学位证与资格证（如 BAC、Licence、Master、DELF 证书）"
+      },
+      {
+        "en": "diplomat / double",
+        "note": "外交官（diplomate）最初就是随身携带「对折密封的国书（diplōma）」的使节！词源上还与 double（两倍／两折）相通"
+      }
+    ],
+    "memoryImage": "想象古希腊和古罗马时期，官方颁发的特许证明被郑重地「对折」（di- 二 + 折）盖上火漆印章交给持证人——后来对折的公文成了今日装在红绒封皮里、像小本子一样对折打开的「毕业文凭」（un diplôme）！头顶的 ô 不是脱落了 s，而是忠实标出希腊语长元音 ω（diplōma）。",
+    "simpleTip": "虽然词尾是 -e，但来自希腊语 -ma 的名词在法语里清一色是阳性（un diplôme、un problème、un système、un programme）！搭配：obtenir / passer un diplôme。",
+    "family": [
+      {
+        "word": "diplômé",
+        "zh": "获得文凭的；毕业生",
+        "relation": "派生形容词/名词",
+        "note": "求职简历高频词，如 être diplômé d’une grande école（毕业于法国高等专业学院）。"
+      },
+      {
+        "word": "double",
+        "zh": "双倍的、两折的",
+        "relation": "同源词",
+        "note": "和 diplôme 的希腊语源 diplóos 表达同样的「两折」画面。"
+      }
+    ]
+  },
+  "directeur": {
+    "breakdown": {
+      "formula": "directeur ← 拉丁语 dīrēctor = di- + rect-（引直）+ -eur（人）",
+      "latin": "借自拉丁语 dīrēctor（引导者、管理者 ← dīrigere「使笔直、引导」过去分词词干 dīrēct- + 施动者后缀 -tor）",
+      "parts": [
+        {
+          "piece": "di-",
+          "meaning": "彻底地、向各处",
+          "en": "di-"
+        },
+        {
+          "piece": "rect-",
+          "meaning": "笔直、引导、治理（← regere）",
+          "en": "rect- / direct"
+        },
+        {
+          "piece": "-eur",
+          "meaning": "施动者（人或器物）",
+          "en": "-or"
+        }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "director",
+        "note": "同源，在法语里除了公司「主管／经理／总监」外，还是中小学「校长」（le directeur d’école）的标准称呼；而电影导演在法语里最常用 le réalisateur，不要一见到 director 就全翻成 directeur！",
+        "falseFriend": true
+      }
+    ],
+    "memoryImage": "站在队伍最前面、用直尺把整条路线拉直（rect-）的人（-eur）：拉直学校方向的是「校长」，拉直公司航向的是「经理／主任」，放在名词后面当形容词（如 une idée directrice 指导思想、un fil directeur 主线），就是贯穿全文的那根定海神针！",
+    "simpleTip": "牢记阴性变化：-teur 变 -trice → une directrice（女校长／女经理），形容词阴性同样是 directrice（une ligne directrice 指导方针）。",
+    "family": [
+      {
+        "word": "diriger",
+        "zh": "领导、管理、引导",
+        "relation": "同根动词",
+        "note": "directeur 所做的动作，即「执掌方向、领导团队」。"
+      },
+      {
+        "word": "une direction",
+        "zh": "方向；管理层；指挥",
+        "relation": "同根名词",
+        "note": "从「方向」延伸到「把控方向的管理层办公室」。"
+      },
+      {
+        "word": "direct",
+        "zh": "直接的、直达的、直播的",
+        "relation": "同根形容词",
+        "note": "不绕弯子走直线，如 un train direct（直达列车）、en direct（现场直播）。"
+      },
+      {
+        "word": "un dirigeant",
+        "zh": "领导人、高管",
+        "relation": "同根名词",
+        "note": "多指国家领导人或大企业高层管理者，比 directeur 更宏观。"
+      }
+    ]
+  },
+  "direction": {
+    "breakdown": {
+      "formula": "direction ← 拉丁语 dīrēctiō = di- + rect-（引直）+ -ion",
+      "latin": "借自拉丁语 dīrēctiō, dīrēctiōnem（使成直线、引导、管理 ← dīrigere「引导」+ 动作名词后缀 -tiō）",
+      "parts": [
+        {
+          "piece": "di-",
+          "meaning": "彻底地、朝向",
+          "en": "di-"
+        },
+        {
+          "piece": "rect-",
+          "meaning": "直、引导（← regere）",
+          "en": "direct"
+        },
+        {
+          "piece": "-ion",
+          "meaning": "动作或结果名词后缀（阴性）",
+          "en": "-ion"
+        }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "direction / management",
+        "note": "英语 direction 主打「方向／指示」，而法语 la direction 除了「方向」，在公司、学校、酒店里极其高频地指「管理层／校方／总经理办公室」（相当于英语 the management）！",
+        "falseFriend": true
+      }
+    ],
+    "memoryImage": "画一个发光的箭头：指路牌上的箭头是空间「方向」（direction Lyon 往里昂方向）；掌舵控制船头朝向的动作是「指挥、领导」（sous la direction de 在……领导下）；坐在顶层办公室决定整个机构往哪儿走的那批人，干脆直接合称为 la direction（管理层）！",
+    "simpleTip": "法国地铁站牌看到 « Direction Château de Vincennes » 就是「开往文森城堡方向」；职场邮件里 « La direction vous informe que… » 则是「管理层通知您……」。",
+    "family": [
+      {
+        "word": "diriger",
+        "zh": "领导、指导、朝向",
+        "relation": "同根动词",
+        "note": "掌握 direction 的动作，加自反 se diriger vers 是「朝……走去」。"
+      },
+      {
+        "word": "un directeur",
+        "zh": "主任、经理、校长",
+        "relation": "同根名词",
+        "note": "负责 direction（管理部门）的负责人。"
+      },
+      {
+        "word": "directement",
+        "zh": "直接地、径直地",
+        "relation": "同根副词",
+        "note": "走一条笔直的 direction，不拐弯抹角。"
+      },
+      {
+        "word": "droit",
+        "zh": "笔直的；右边；权利",
+        "relation": "同源双生词",
+        "note": "droit 与 direct 源自同一个拉丁词 dīrēctus，共享「笔直不歪」的基因。"
+      }
+    ]
+  },
+  "discuter": {
+    "breakdown": {
+      "formula": "discuter ← 拉丁语 discutere = dis-（拆开）+ quatere（摇动、敲击）",
+      "latin": "借自拉丁语 discutere（原意「摇散、震开、逐层剖析」← dis-「向各方拆开」+ quatere「敲打、摇晃」）",
+      "parts": [
+        {
+          "piece": "dis-",
+          "meaning": "拆开、各方来回",
+          "en": "dis-"
+        },
+        {
+          "piece": "cut-",
+          "meaning": "敲击、晃动（← 拉丁语 quatere）",
+          "en": "-cuss (discuss / percussion)"
+        },
+        {
+          "piece": "-er",
+          "meaning": "动词后缀",
+          "en": "-ate"
+        }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "discuss / chat",
+        "note": "英语 discuss 往往带正式「讨论」色彩，但法语 discuter 在生活口语中特别轻松，经常就是朋友间喝咖啡「聊聊天」（On a discuté pendant deux heures）！而「吵架」千万别用 discuter，要用 se disputer",
+        "falseFriend": true
+      },
+      {
+        "en": "percussion / concussion",
+        "note": "和英语「打击乐器 percussion」「脑震荡 concussion」共享词根 quatere（敲击）：把观点拿出来来回碰撞敲打，就是 discuter"
+      }
+    ],
+    "memoryImage": "把一个话题像筛豆子一样放在筛子里来回晃动碰撞（dis- + quatere）：朋友坐在一起轻松碰撞日常琐事就是「闲聊」（discuter avec des amis），开会认真拆解方案是「讨论」（discuter d’un projet），对着价格或决定一锤一锤敲回去就是「讨价还价／质疑」（discuter le prix）。",
+    "simpleTip": "介词分清意思：discuter de + 话题 = 讨论某事（最常用）；直接及物 discuter + 决定/价格 = 质疑某项决定或砍价（如 sans discuter 毫不争辩地）。",
+    "family": [
+      {
+        "word": "une discussion",
+        "zh": "讨论、谈话、商谈",
+        "relation": "派生名词",
+        "note": "既可以是轻松愉快的聊天（une bonne discussion），也可以是严肃磋商。"
+      },
+      {
+        "word": "discutable",
+        "zh": "有争议的、值得商榷的",
+        "relation": "派生形容词",
+        "note": "字面「可以被质疑讨论的」，常用来委婉批评某决定站不住脚，如 un choix discutable。"
+      },
+      {
+        "word": "se disputer",
+        "zh": "吵架、争吵",
+        "relation": "易混区分词",
+        "note": "带情感冲突的「拌嘴吵架」用 se disputer，和平聊天讨论用 discuter。"
+      }
+    ],
+    "derivedCollocations": [
+      {
+        "word": "une discussion",
+        "pos": "阴性名词",
+        "intro": "discuter 与其派生名词在日常与职场的高频组合：",
+        "items": [
+          {
+            "fr": "discuter de tout et de rien",
+            "zh": "天南海北地闲聊"
+          },
+          {
+            "fr": "discuter le prix",
+            "zh": "讨价还价、砍价"
+          },
+          {
+            "fr": "lancer une discussion",
+            "zh": "发起一场讨论"
+          },
+          {
+            "fr": "sans discussion",
+            "zh": "不容置疑、没得商量"
+          }
+        ]
+      }
+    ],
+    "contrast": {
+      "title": "「discuter / se disputer」聊天讨论与吵架辨析",
+      "items": [
+        {
+          "fr": "discuter",
+          "zh": "聊天、讨论、商议",
+          "diff": "气氛通常友好或理性，可纯闲聊（Nous avons discuté au café.）"
+        },
+        {
+          "fr": "se disputer",
+          "zh": "争吵、吵架",
+          "diff": "带火药味的情绪冲突（Les voisins se disputent souvent.）"
+        }
+      ]
+    }
+  },
+  "disponible": {
+    "breakdown": {
+      "formula": "disponible ← 中世纪拉丁语 dispōnibilis = dis- + pōn(ere) + -ibilis",
+      "latin": "借自中世纪拉丁语 dispōnibilis（可供支配的 ← dispōnere「安排、配置」+ 形容词后缀 -bilis「可……的」）",
+      "parts": [
+        {
+          "piece": "dis-",
+          "meaning": "分开放妥、安排好",
+          "en": "dis-"
+        },
+        {
+          "piece": "pon-",
+          "meaning": "放置（拉丁语 pōnere）",
+          "en": "pose / position"
+        },
+        {
+          "piece": "-ible",
+          "meaning": "能够被……的",
+          "en": "-able / -ible"
+        }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "available / disposable",
+        "note": "超级警惕！英语 disposable 变成了「一次性的、用完即扔的」（法语「一次性的」是 jetable！）；而法语 disponible 是「可用的、有货的、人有空的」，完全等于英语 available！",
+        "falseFriend": true
+      }
+    ],
+    "memoryImage": "货物已经被妥妥地摆（pon-）在架子上任你取用，或者你的日程表上留出了一块空白格子随时待命：房间空着、商品有货、手机在线、人有空闲——全是 disponible；法国人发短信约时间甚至爱简写成 « Tu es dispo demain ? »！",
+    "simpleTip": "千万别把 disponible 当英语 disposable（一次性）用！口语超级常用缩略形式 dispo（Je suis dispo à 15 h 我下午三点有空）。",
+    "family": [
+      {
+        "word": "la disponibilité",
+        "zh": "可用性、空余时间、随和待命",
+        "relation": "派生名词",
+        "note": "职场邮件常问 « Quelles sont vos disponibilités ? »（您哪些时间段方便？）。"
+      },
+      {
+        "word": "disposer",
+        "zh": "布置；拥有、可支配",
+        "relation": "同源动词",
+        "note": "disposer de quelque chose 就是让某物处于自己 disponible 的掌控中。"
+      },
+      {
+        "word": "une disposition",
+        "zh": "安排、布局、支配权",
+        "relation": "同源名词",
+        "note": "短语 être à la disposition de quelqu’un 和 être disponible pour 意思几乎相通。"
+      }
+    ]
+  },
+  "disposition": {
+    "breakdown": {
+      "formula": "disposition ← 拉丁语 dispositiō = dis- + posit- + -ion",
+      "latin": "借自拉丁语 dispositiō, dispositiōnem（排列、布局、安排 ← dispōnere 的过去分词 dispositus + -iō）",
+      "parts": [
+        {
+          "piece": "dis-",
+          "meaning": "分开、合理排布",
+          "en": "dis-"
+        },
+        {
+          "piece": "posit-",
+          "meaning": "放置（拉丁语 pōnere 过去分词词干）",
+          "en": "posit (position)"
+        },
+        {
+          "piece": "-ion",
+          "meaning": "抽象名词后缀（阴性）",
+          "en": "-ion"
+        }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "disposal / layout / disposition",
+        "note": "英语里分散在好几个词里的意思，法语都打包进了 une disposition：可用支配（at your disposal = à votre disposition）、家具布局（layout）、心情性情（disposition）、法律条款（provisions）"
+      }
+    ],
+    "memoryImage": "从「怎么摆放」（dis- + posit-）这一张设计图生长出全套用法：摆在房间里的格局是「布局」（la disposition des meubles）；摆在你手边随你调用是「供支配」（à votre disposition）；提前摆好防患于未然的计划是「措施」（prendre des dispositions）；心里此刻摆出的状态则是「心情与倾向」（être de bonne disposition）。",
+    "simpleTip": "职场邮件黄金结尾句：Je reste à votre disposition pour toute information complémentaire.（如需更多信息，我随时效劳／随时听候联系。）",
+    "family": [
+      {
+        "word": "disposer",
+        "zh": "摆放；拥有、可支配",
+        "relation": "同根动词",
+        "note": "对应动词，和 disposition 共享布局与支配两大核心场景。"
+      },
+      {
+        "word": "disponible",
+        "zh": "可用的、有空的",
+        "relation": "同根形容词",
+        "note": "处于 à la disposition de 状态的人或物就是 disponible。"
+      },
+      {
+        "word": "un poste",
+        "zh": "岗位、职位；台、站",
+        "relation": "同源名词",
+        "note": "同样来自拉丁语 positus（被放置之处），安放一个人的位置就是「岗位」。"
+      }
+    ]
+  },
+  "divers": {
+    "breakdown": {
+      "formula": "divers ← 拉丁语 dīversus = dī-（向各方）+ versus（转向）",
+      "latin": "借自拉丁语 dīversus（朝向不同方向的、各异的 ← dīvertere「转向各方」过去分词 = dī-/dis- + vertere「转动、朝向」）",
+      "parts": [
+        {
+          "piece": "di-",
+          "meaning": "分开、向不同方向",
+          "en": "di- / dis-"
+        },
+        {
+          "piece": "vers",
+          "meaning": "转向、朝向（拉丁语 vertere）",
+          "en": "-verse (diverse / reverse)"
+        }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "diverse / various",
+        "note": "放名词前面时常翻作英语的 various / several（若干、种种，不加冠词：pour diverses raisons 出于种种原因）；放名词后面时强调「各不相同的、多元的」（diverse）"
+      },
+      {
+        "en": "universe / version / reverse",
+        "note": "同根 vertere（转向）：所有方向合成一个整体是 univers（宇宙），转向不同方向是 divers（多样）"
+      }
+    ],
+    "memoryImage": "十字路口一群人朝四面八方（di-）转过身走去（vers），方向各不相同——于是成了「各种各样的、迥异的」。在法国报纸里，那些没法归进政治、经济、体育正经栏目的奇闻轶事和社会小案，干脆被扔进同一个杂项筐里，叫做 les faits divers（社会新闻）！",
+    "simpleTip": "小心阴性变化与名词位置：阳性单复数同形 divers，阴性 diverse(s)；前置时不加 des（divers problèmes 若干问题），后置时表性质（des avis très divers 截然不同的看法）。",
+    "family": [
+      {
+        "word": "la diversité",
+        "zh": "多样性、多元化",
+        "relation": "派生名词",
+        "note": "现代社会与环保议题高频词，如 la diversité culturelle（文化多样性）、la biodiversité（生物多样性）。"
+      },
+      {
+        "word": "diversifier",
+        "zh": "使多样化、拓展多元化",
+        "relation": "派生动词",
+        "note": "由 divers + -fier（使变成）构成，如 diversifier ses activités（使业务多元化）。"
+      },
+      {
+        "word": "un univers",
+        "zh": "宇宙、世界、天地",
+        "relation": "反义同源词",
+        "note": "uni-（合一）+ vers（转向）= 万物归于一体（宇宙），正好与 di-vers（散向多方）成一对镜像！"
+      },
+      {
+        "word": "une version",
+        "zh": "版本；外译母语翻译",
+        "relation": "同源名词",
+        "note": "把一种语言「转」（vers-）成另一种语言，或故事转述出来的不同版本。"
+      }
+    ]
+  },
+  "division": {
+    "breakdown": {
+      "formula": "division ← 拉丁语 dīvīsiō = dīvidere（分开）词干 dīvīs- + -ion",
+      "latin": "借自拉丁语 dīvīsiō, dīvīsiōnem（分割、划分 ← dīvidere「分开、分隔」过去分词词干 dīvīs- + -iō）",
+      "parts": [
+        {
+          "piece": "divis-",
+          "meaning": "分开、割开（拉丁语 dīvidere）",
+          "en": "divide"
+        },
+        {
+          "piece": "-ion",
+          "meaning": "动作或结果名词后缀（阴性）",
+          "en": "-ion"
+        }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "division",
+        "note": "拼写和四重现代义与英语完全同步：数学「除法」、分工「划分」、人心「分裂」、以及军队「师」／企业「事业部」／足球「联赛级别」（la première division）"
+      },
+      {
+        "en": "individual",
+        "note": "英语 individual（法语 individu「个人」）正是 in-（不可）+ dividere（再分）——社会切到最后再也切不开了的最小单位，就是「个体」！"
+      }
+    ],
+    "memoryImage": "一把利落的尺刀把一个整体一分为二：算术本上把总数平分叫「除法」（une division）；把工作拆成不同工序叫「分工」（la division du travail）；把一个原本团结的团队切出裂缝叫「分裂」（semer la division）；切出来的每个大区块则成了公司「部门」、军队「师」或球赛「甲级/乙级联赛」。",
+    "simpleTip": "别只记得小学数学的「除法」！法语新闻里高频出现 la division du travail（劳动分工）、semer la division（挑拨分裂）和 en première division（在甲级联赛）。",
+    "family": [
+      {
+        "word": "diviser",
+        "zh": "除；划分、分割；使分裂",
+        "relation": "同根动词",
+        "note": "数学里「10 除以 2」说 dix divisé par deux；政治中也有「分而治之」diviser pour régner。"
+      },
+      {
+        "word": "un individu",
+        "zh": "个人、个体",
+        "relation": "同源词",
+        "note": "in-（不可）+ dividuus（可分），字面就是「不可再分割的最小单位」。"
+      },
+      {
+        "word": "individuel",
+        "zh": "个人的、单人的",
+        "relation": "同源形容词",
+        "note": "与 collectif（集体的）相对，如 un sport individuel（个人运动）、un billet individuel（单人票）。"
+      }
+    ]
+  },
+  "dix": {
+    "breakdown": {
+      "formula": "dix ← 古法语 dis ← 拉丁语 decem（十）",
+      "latin": "继承自拉丁语数词 decem（十），源自原始印欧语 *déḱm̥（与英语 ten 远古同源）",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "ten / decade / December / decimal",
+        "note": "拉丁语 decem 演变成法语口语的 dix，而书面与英语词保留了 dec-：decade（十年）、decimal（十进制），还有古罗马历法原本的第十个月 December（法语 décembre）！"
+      }
+    ],
+    "memoryImage": "一词三读的「变色龙数字」，死死记住这三条读音开关就能告别卡壳：1）单念或句尾时 x 读清音 [s]（J’en ai dix [dis]）；2）后面接辅音开头的名词时 x 彻底闭嘴（dix livres [di livʁ]）；3）后面接元音或哑音 h 时 x 温柔联诵成 [z]（dix euros [dizøʁo]、dix ans [dizɑ̃]）！",
+    "simpleTip": "dix 和 six 共享完全一样的「三副面孔读音规则」：单念 [s]、辅音前不发音、元音前联诵 [z]；另记 17–19 是十加七八九：dix-sept、dix-huit、dix-neuf。",
+    "family": [
+      {
+        "word": "dixième",
+        "zh": "第十；十分之一",
+        "relation": "派生序数词",
+        "note": "加 -ième 后词中 x 发浊音 [z]，读作 [dizjɛm]。"
+      },
+      {
+        "word": "une dizaine",
+        "zh": "十来个、大约十个",
+        "relation": "派生集合名词",
+        "note": "法语口语极爱用它说约数，如 une dizaine de minutes（十分钟左右）。"
+      },
+      {
+        "word": "décembre",
+        "zh": "十二月",
+        "relation": "同源词",
+        "note": "来自拉丁语 decem（十），因为古罗马最早以三月为一年的开头，十二月当时正是第十个月！"
+      },
+      {
+        "word": "dix-huit",
+        "zh": "十八",
+        "relation": "复合数词",
+        "note": "注意 dix-huit 和 dix-neuf 里 dix 接元音或浊辅音时发 [z] 音，而 dix-sept 里发 [s] 音。"
+      }
+    ]
+  },
+  "djibouti": {
+    "breakdown": {
+      "formula": "Djibouti ← 东非阿法尔语／索马里语传统地名（专有名词）",
+      "latin": "源自非洲之角当地语言地名，经 19 世纪法语拼写定型并传播至全球；关于其本土确切古义有多种地方词源说法（如关联阿法尔语 gabouti「棕榈纤维编席」或海角地形），尚无单一公认定论",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "Djibouti",
+        "note": "英语直接沿用了法语拼写 Djibouti（用 dj 拼写 [dʒ] 音），因为吉布提曾为法属领地，法语至今仍是其官方语言之一"
+      }
+    ],
+    "memoryImage": "位于红海入口「非洲之角」的法语圈战略港国：首都和国家同名，都叫 Djibouti！注意它在法语地理语法里有个特别礼遇——像新加坡（Singapour）或摩纳哥（Monaco）一样，前面通常不带定冠词，表示「在／去吉布提」直接说 à Djibouti！",
+    "simpleTip": "语法特例：Djibouti 通常不加冠词，用介词 à（Il habite à Djibouti / Il va à Djibouti），从那里回来用 de（Il revient de Djibouti）。",
+    "family": [
+      {
+        "word": "djiboutien",
+        "zh": "吉布提的；吉布提人",
+        "relation": "派生形容词/名词",
+        "note": "阴性双写 n 加 e 为 djiboutienne；作「吉布提人」讲时首字母大写（un Djiboutien）。"
+      },
+      {
+        "word": "l’Afrique",
+        "zh": "非洲",
+        "relation": "关联地理词",
+        "note": "吉布提地处东非（Afrique de l’Est），是法语国家组织（la Francophonie）成员国。"
+      },
+      {
+        "word": "africain",
+        "zh": "非洲的；非洲人",
+        "relation": "关联形容词",
+        "note": "与 djiboutien 同属地理国籍形容词，作形容词时一律小写。"
+      }
+    ]
+  },
+  "docteur": {
+    "breakdown": {
+      "formula": "docteur ← 拉丁语 doctor = doc(ēre)（教导）+ -tor（施动者）",
+      "latin": "借自拉丁语 doctor（教师、学者、有授课资格者 ← docēre「教导、传授」+ 施动者后缀 -tor）",
+      "parts": [
+        {
+          "piece": "doct-",
+          "meaning": "教导、学问（拉丁语 docēre）",
+          "en": "doc- (doctor / doctrine)"
+        },
+        {
+          "piece": "-eur",
+          "meaning": "施动者（……的人）",
+          "en": "-or"
+        }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "doctor",
+        "note": "直接同源，但法语里区分「称呼/头衔」与「职业」：当面叫医生或冠在姓前用 Docteur（Bonjour, docteur ! / le docteur Martin），而泛指「医生这个职业」时通常用 un médecin（Je suis médecin）！",
+        "falseFriend": true
+      },
+      {
+        "en": "document / doctrine",
+        "note": "原来 docteur 和 document 是亲兄弟！都来自拉丁语 docēre（教导）：能教导后人的学者是 docteur，用来教导和证明事实的材料就是 document"
+      }
+    ],
+    "memoryImage": "中世纪大学里，学问修到顶峰、有资格站在讲台上「教书育人」（docēre）的人才能获封 doctor（博士）；因为古代医学博士大多亲自悬壶济世，老百姓见了面就亲切尊称一声 « Docteur ! »——所以它既是学术头衔「博士」，又是医院里对医生的当面称呼！",
+    "simpleTip": "职场身份小坑：自我介绍说「我是医生」要说 Je suis médecin，而不是 *Je suis docteur（后者听起来更像「我有博士学位」）；但看病打招呼则说 Bonjour, docteur !",
+    "family": [
+      {
+        "word": "un doctorat",
+        "zh": "博士学位",
+        "relation": "派生名词",
+        "note": "法语高校最高学位，如 préparer / obtenir un doctorat（攻读／获得博士学位）。"
+      },
+      {
+        "word": "un document",
+        "zh": "文件、资料、证件",
+        "relation": "同源词",
+        "note": "同样源自拉丁语 docēre（教导、证明），最初指「用以教导和作证的文字依据」。"
+      },
+      {
+        "word": "un médecin",
+        "zh": "医生（职业名称）",
+        "relation": "关联职业词",
+        "note": "看病挂号常说 prendre rendez-vous chez le médecin，而当面称呼则叫 docteur。"
+      }
+    ],
+    "contrast": {
+      "title": "「docteur / médecin」医生与博士辨析",
+      "items": [
+        {
+          "fr": "docteur",
+          "zh": "（当面尊称）大夫／医生；（学位）博士",
+          "diff": "用于称呼（Bonjour, docteur ! / le Dr Dubois）或博士学位（docteur en droit 法学博士）"
+        },
+        {
+          "fr": "médecin",
+          "zh": "医生、医师（职业身份）",
+          "diff": "专指行医职业，如 Elle est médecin（她是医生）、un médecin généraliste（全科医生）"
+        }
+      ]
+    }
+  },
+  "document": {
+    "breakdown": {
+      "formula": "document ← 拉丁语 documentum = doc(ēre)（教导、证明）+ -mentum",
+      "latin": "借自拉丁语 documentum（教导、范例、证明材料 ← docēre「教导」+ 工具/结果后缀 -mentum）",
+      "parts": [
+        {
+          "piece": "docu-",
+          "meaning": "教导、证明（拉丁语 docēre）",
+          "en": "doc- (doctor)"
+        },
+        {
+          "piece": "-ment",
+          "meaning": "手段、载体、结果名词后缀",
+          "en": "-ment"
+        }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "document / file",
+        "note": "高度同源对应，从官方纸质证件、研究史料到电脑里的 Word/PDF 电子文档全都能叫 un document"
+      }
+    ],
+    "memoryImage": "和 docteur（博士）共用同一块词根砖 doc-（教导、证明）：能拿出白纸黑字「教你弄懂真相」或「向官方证明事实」的载体就是 un document——办签证带的是官方文件，做课题查的是历史资料，电脑桌面上存的是电子文档，拍成电影科普真相的则是 un documentaire（纪录片）！",
+    "simpleTip": "法国行政高频搭配：un document officiel（官方文件）、un document d’identité（身份证件）、envoyer un document en pièce jointe（用附件发送文档）。",
+    "family": [
+      {
+        "word": "un documentaire",
+        "zh": "纪录片",
+        "relation": "派生名词/形容词",
+        "note": "用真实影像资料（document）来记录和科普的影片，如 regarder un documentaire。"
+      },
+      {
+        "word": "documenter",
+        "zh": "收集资料佐证；记录（se documenter 查资料）",
+        "relation": "派生动词",
+        "note": "高频代动词 se documenter sur un sujet 表示「围绕某主题查资料做功课」。"
+      },
+      {
+        "word": "un docteur",
+        "zh": "博士；医生",
+        "relation": "同源词",
+        "note": "同样来自拉丁语 docēre（教导），一「人」一「物」完美配对记忆。"
+      }
+    ]
+  },
+  "doigt": {
+    "breakdown": {
+      "formula": "doigt ← 古法语 doit ← 拉丁语 digitus（手指、脚趾）",
+      "latin": "继承自拉丁语 digitus（手指、脚趾）；古法语原本老实拼作 doit，16 世纪学者为了向拉丁语 digitus 致敬，硬生生塞回了一个不发音的 g",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "digit / digital",
+        "note": "英语 digit（数字／手指）和 digital（数字的／手指的）直接借自拉丁语 digitus，因为人类最初就是掰着十根手指头（doigts）数数的！"
+      }
+    ],
+    "memoryImage": "看到 doigt 里那两个完全不发音的尾巴字母 g 和 t（整个词就读简单的 [dwa]！），别嫌它怪：那个沉默的 g 是 16 世纪法国学者为了让你认出它和拉丁语 digitus、英语 digital（数字/指纹）是亲兄弟而故意留下的「词源化石」！伸出手指头既能指人，也能在酒杯外壁比划一指宽的分量（un doigt de vin 一小口酒）。",
+    "simpleTip": "读音铁律：g 和 t 统统不发音，读作 [dwa]！两大超高频惯用语：à deux doigts de + 动词（差一点儿就……）；montrer du doigt（用手指指点／公开指责）。",
+    "family": [
+      {
+        "word": "digital",
+        "zh": "手指的；数字的",
+        "relation": "同源书面形容词",
+        "note": "保留了拉丁语 digit- 的原貌，une empreinte digitale 就是「指纹」（手指印）！"
+      },
+      {
+        "word": "un doigté",
+        "zh": "手法、分寸感、老练圆融的处事技巧",
+        "relation": "派生名词",
+        "note": "原指弹钢琴的「指法」，引申为处理棘手人际或谈判时的细腻分寸感（agir avec doigté）。"
+      },
+      {
+        "word": "le pouce",
+        "zh": "大拇指；英寸",
+        "relation": "关联部位词",
+        "note": "法语五指中最常用到的名称之一，也表示社交媒体上的「点赞」（un pouce bleu）。"
+      },
+      {
+        "word": "indiquer",
+        "zh": "指出、指示",
+        "relation": "语义关联词",
+        "note": "像伸出食指（index）指出方向一样，日常用于指路或标明信息。"
+      }
+    ]
+  },
+  "domaine": {
+    "breakdown": {
+      "formula": "domaine ← 古法语 demaine / domaine ← 拉丁语 dominium（领地、所有权）",
+      "latin": "继承自拉丁语 dominium（领主的所有权与辖地 ← dominus「主人、领主」← domus「家、房屋」）",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "domain / estate / field",
+        "note": "除了与英语 domain 一致的「学术/专业领域」「网络域名」，法语 un domaine 在现实生活中还极常指一片实实在在的「庄园、领地、酒庄」（如勃艮第酒标上必印的 Domaine…）！",
+        "falseFriend": true
+      },
+      {
+        "en": "dominate / domestic",
+        "note": "同源拉丁语 domus（家）与 dominus（家主）：统治支配叫 dominer，家里住所叫 domicile，女主人叫 dame / madame"
+      }
+    ],
+    "memoryImage": "古时候，一位封建领主（dominus）骑马巡视自己圈下的整片土地、葡萄园和城堡，那块归他做主的地盘叫 un domaine（庄园／酒庄）；把这片「由谁做主的地盘」搬到知识和职业世界里，就是你的「专业领域」（dans le domaine de…），搬到互联网上则是「域名」（un nom de domaine）！",
+    "simpleTip": "看到法国葡萄酒瓶上写着 « Domaine de la… »，那就是「某某酒庄」的意思；写作文表「在……领域」最地道的结构是 dans le domaine de + 名词。",
+    "family": [
+      {
+        "word": "dominer",
+        "zh": "支配、占主导、俯瞰",
+        "relation": "同源动词",
+        "note": "同来自 dominus（主人），既可指比赛中占优势，也可指山顶城堡俯瞰全城。"
+      },
+      {
+        "word": "un domicile",
+        "zh": "住所、住址",
+        "relation": "同源名词",
+        "note": "来自同一家族词核 domus（家），如 livraison à domicile（送货上门）。"
+      },
+      {
+        "word": "une dame",
+        "zh": "女士、贵妇",
+        "relation": "同源名词",
+        "note": "来自拉丁语 domina（女主人，dominus 的阴性形），与 madame（我的女主人）同源。"
+      },
+      {
+        "word": "domanial",
+        "zh": "国有的、庄园的",
+        "relation": "派生形容词",
+        "note": "去法国郊游常看到 une forêt domaniale（国有林地），正是昔日王室领地演变而来。"
+      }
+    ],
+    "derivedCollocations": [
+      {
+        "word": "un domaine",
+        "pos": "阳性名词",
+        "intro": "从职场领域到法国旅游酒庄的四大高频组合：",
+        "items": [
+          {
+            "fr": "dans le domaine de la santé / de l’art",
+            "zh": "在医疗健康／艺术领域"
+          },
+          {
+            "fr": "un domaine viticole",
+            "zh": "葡萄酒庄园"
+          },
+          {
+            "fr": "un nom de domaine",
+            "zh": "（互联网）域名"
+          },
+          {
+            "fr": "le domaine public",
+            "zh": "公共领域／公有版权领域"
+          }
+        ]
+      }
+    ]
+  },
+  "donc": {
+    "breakdown": {
+      "formula": "donc ← 古法语 dunc ← 通俗拉丁语 *dunc",
+      "latin": "继承自古法语 dunc，词源学一般认为源自通俗拉丁语 *dunc（可能由拉丁语 dum「当……时」与 tunc「那时」融合演变）",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "therefore / so / come on!",
+        "note": "不仅对应笛卡尔名言 Je pense, donc je suis（我思故我在）里的逻辑「因此」，在法语口语命令句和疑问句里还是极有感染力的语气助词（Viens donc ! 快过来吧！/ Dis donc ! 嘿，我说！）"
+      }
+    ],
+    "memoryImage": "一块「推演多米诺骨牌」：前面的条件一推倒，后面的结论顺理成章跟着倒下（Je pense, donc je suis）；而在法国人日常聊天里，donc 还会化身情绪助推器——催人时放命令式后面（Entre donc ! 快进来吧！），吃惊或招呼时脱口一句 « Dis donc ! »（天哪／嘿，你猜怎么着！）。",
+    "simpleTip": "发音细节：现代法语里 donc 末尾的 c 几乎总是发清晰爆破音 [dɔ̃k]（别吞掉 c！）；在句中常可插在动词后面（Il faut donc partir. 因此必须出发）。",
+    "family": [
+      {
+        "word": "alors",
+        "zh": "那么、那时、于是",
+        "relation": "关联连词/副词",
+        "note": "比 donc 更偏口语叙事推进或承接话题，而 donc 更偏严密因果推导。"
+      },
+      {
+        "word": "parce que",
+        "zh": "因为",
+        "relation": "因果配对词",
+        "note": "parce que 引出原因，donc 引出结果，法语绝不能在同一句里同时连用「因为……所以……」！"
+      },
+      {
+        "word": "car",
+        "zh": "因为（偏书面）",
+        "relation": "因果配对词",
+        "note": "和 donc 一样属于并列连词家族，一个向后解释原因，一个向前推出结论。"
+      }
+    ],
+    "contrast": {
+      "title": "「donc / alors」因果与承接辨析",
+      "items": [
+        {
+          "fr": "donc",
+          "zh": "因此、所以；快点吧（加强语气）",
+          "diff": "强调逻辑推理出的必然结论，常置于动词后（Il est tard, rentrons donc.）"
+        },
+        {
+          "fr": "alors",
+          "zh": "那么、于是、那时",
+          "diff": "口语高频，既可指时间「当时」，又常放句首顺势引出下一句话（Alors, on fait quoi ?）"
+        }
+      ]
+    }
+  },
+  "dos": {
+    "breakdown": {
+      "formula": "dos ← 拉丁语 dorsum（背、脊背）",
+      "latin": "继承自拉丁语 dorsum（人或动物的背部、山脊）；演变中词中 r 脱落、末尾 s 也不发音，仅读 [do]，但拉丁语 r 在派生词 dorsal 中完整保留",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "dorsal / dossier / endorse",
+        "note": "英语 dorsal（背部的，如鲨鱼背鳍 dorsal fin）、dossier（档案袋，直接借自法语，原指贴在卷宗「背面」的标签！）以及 endorse（背书 = 在支票背面签名）全都来自这个 dos / dorsum！"
+      }
+    ],
+    "memoryImage": "短小精悍的三个字母，读作圆润的 [do]（s 静音，单复数同形 un dos / des dos）：背在人后背上的是 un sac à dos（双肩包）；翻过来印在明信片或照片后面的那一面是 au dos de la carte；书架上冲外立着的那条脊梁也是 le dos du livre（书脊）！",
+    "simpleTip": "身体与日常必备短语：avoir mal au dos（背痛）；un sac à dos（双肩背包）；tourner le dos à quelqu’un（背弃／转身不理某人）；en avoir plein le dos（受够了、烦透了）。",
+    "family": [
+      {
+        "word": "un dossier",
+        "zh": "文件夹、档案、申请材料；椅背",
+        "relation": "派生名词",
+        "note": "既指椅子后面靠背的「椅背」，又因旧时公文背面贴标签而成了「整套档案材料」，如 un dossier d’inscription（注册材料）。"
+      },
+      {
+        "word": "dorsal",
+        "zh": "背部的、脊柱的",
+        "relation": "同源书面形容词",
+        "note": "直接还原拉丁语 dorsum 里的 r，如 une douleur dorsale（背部疼痛）。"
+      },
+      {
+        "word": "un sac à dos",
+        "zh": "双肩背包",
+        "relation": "复合名词",
+        "note": "旅行和上学天天要用的高频复合词，字面就是「挂在背上的袋子」。"
+      }
+    ],
+    "derivedCollocations": [
+      {
+        "word": "un dos",
+        "pos": "阳性名词",
+        "intro": "从日常生活到地道俗语的超高频搭配：",
+        "items": [
+          {
+            "fr": "avoir mal au dos",
+            "zh": "背痛、腰背疼"
+          },
+          {
+            "fr": "au dos de la photo / de l’enveloppe",
+            "zh": "在照片／信封背面"
+          },
+          {
+            "fr": "tourner le dos à quelqu’un",
+            "zh": "背过身去；抛弃、不理睬某人"
+          },
+          {
+            "fr": "en avoir plein le dos",
+            "zh": "（口语）受够了、忍无可忍"
+          }
+        ]
+      }
+    ]
+  },
+  "doucement": {
+    "breakdown": {
+      "formula": "doucement = douce（doux 的阴性）+ -ment（副词后缀）",
+      "latin": "由形容词 doux（温和的、轻柔的 ← 拉丁语 dulcis）的阴性形 douce 加上副词后缀 -ment（← 拉丁语 mente「以……心态/方式」）构成",
+      "parts": [
+        {
+          "piece": "douce",
+          "meaning": "轻柔的、温和的（doux 阴性）",
+          "en": "soft / gentle"
+        },
+        {
+          "piece": "-ment",
+          "meaning": "……地（副词后缀）",
+          "en": "-ly"
+        }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "gently / softly / slowly",
+        "note": "法语一个 doucement 同时把「动作轻一点、声音小一点、速度慢一点、态度温和一点」全柔化在一起，在生活对话里出现频率远高于英语 gently！"
+      }
+    ],
+    "memoryImage": "想象一只手轻轻往下压一压，把世界调成「柔声慢放模式」：关门太重说 « Doucement ! »（轻点儿！）；车开太快或工作太拼说 « Vas-y doucement ! »（慢点来、别着急！）；朋友问近况 « Ça va ? »，谦虚随和地回一句 « Tout doucement »，就是「马马虎虎，慢慢来呗」。",
+    "simpleTip": "法语日常减压金句：Vas-y doucement !（慢慢来，小心点！）；Doucement, mais sûrement（稳扎稳打，慢而稳）。",
+    "family": [
+      {
+        "word": "doux",
+        "zh": "柔软的、温和的、甜的、淡水的",
+        "relation": "词基形容词",
+        "note": "记住阴性是 douce（不是 *douse），所以副词顺理成章是 doucement。"
+      },
+      {
+        "word": "la douceur",
+        "zh": "温柔、轻柔、宜人、甜点（复数）",
+        "relation": "同根名词",
+        "note": "常见搭配 en douceur（柔和顺利地、不声不响地）和 la douceur de vivre（惬意舒适的生活）。"
+      },
+      {
+        "word": "adoucir",
+        "zh": "使柔和、缓和、软化（水质）",
+        "relation": "同根动词",
+        "note": "a- + doux + -ir，把刺耳、严厉或过硬的东西变柔和，如 adoucir le ton（放缓语气）。"
+      }
+    ]
+  },
+  "doux": {
+    "breakdown": {
+      "formula": "doux ← 古法语 dous ← 拉丁语 dulcis（甜的、柔和的）",
+      "latin": "继承自拉丁语 dulcis（甘甜的、柔和愉悦的）；词中 l 在辅音前元音化为 u（同 alter → autre、calidus → chaud），而阴性形 douce 完好保留了拉丁语的 c 音",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "sweet / soft / mild / fresh (water)",
+        "note": "和意大利语 dolce（La Dolce Vita《甜蜜的生活》）以及英语 dulcet（悦耳动听的）同源！一个 doux 打通五官体验：触觉「柔软」、听觉「轻柔」、味觉「甘甜/不辣」、气候「温和」、水质「淡水」（l’eau douce）"
+      }
+    ],
+    "memoryImage": "用五种感官一次性记住 doux 的「温柔舒适」宇宙：摸起来毛茸茸不扎手（un pull doux 柔软的毛衣），听起来悦耳不刺耳（une voix douce），吹在脸上不冷不热（un temps doux 温和天气），吃进嘴里微甜不呛不辣（un poivron doux 甜椒 / un vin doux 甜葡萄酒），喝起来不咸涩的河湖之水则是 l’eau douce（淡水）！",
+    "simpleTip": "必记不规则阴性：阳性单复数同形 doux（x 静音），阴性必须变 douce / douces！超市常见：beurre doux（无盐黄油，对照 beurre demi-sel 半盐黄油）、prix doux（实惠温和的价格）。",
+    "family": [
+      {
+        "word": "la douceur",
+        "zh": "柔和、温柔；气候宜人；甜食",
+        "relation": "派生名词",
+        "note": "由 doux 词干加抽象后缀 -eur 构成，表示柔和的质感或温柔的性情。"
+      },
+      {
+        "word": "doucement",
+        "zh": "轻轻地、慢慢地、温和地",
+        "relation": "派生副词",
+        "note": "由阴性形 douce + -ment 构成，日常口语超高频。"
+      },
+      {
+        "word": "adoucir",
+        "zh": "使缓和、柔化、淡化",
+        "relation": "派生动词",
+        "note": "让气氛、语气、光线或硬水变得更 doux。"
+      }
+    ],
+    "derivedCollocations": [
+      {
+        "word": "doux",
+        "pos": "形容词",
+        "intro": "法国超市、天气预报与日常对话最常见的地道组合：",
+        "items": [
+          {
+            "fr": "l’eau douce",
+            "zh": "淡水（对照 l’eau salée 咸水）"
+          },
+          {
+            "fr": "du beurre doux",
+            "zh": "无盐黄油"
+          },
+          {
+            "fr": "un climat / un temps doux",
+            "zh": "温和宜人的气候／天气"
+          },
+          {
+            "fr": "à prix doux",
+            "zh": "价格亲民、实惠"
+          }
+        ]
+      }
+    ]
+  },
+  "douze": {
+    "breakdown": {
+      "formula": "douze ← 古法语 doze ← 拉丁语 duodecim = duo（二）+ decem（十）",
+      "latin": "继承自拉丁语数词 duodecim（二加十 = 十二），与 onze（11）至 seize（16）共用拉丁语 decem 缩略而来的 -ze 尾音",
+      "parts": [
+        {
+          "piece": "dou-",
+          "meaning": "二（拉丁语 duo）",
+          "en": "two / duo"
+        },
+        {
+          "piece": "-ze",
+          "meaning": "十（拉丁语 decem 缩略）",
+          "en": "-teen / ten"
+        }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "dozen / twelve",
+        "note": "英语 dozen（一打，12 个）正是直接借自法语 une douzaine！记住一打鸡蛋 une douzaine d’œufs 就永远不会忘 douze = 12"
+      }
+    ],
+    "memoryImage": "一眼看穿法语 11 到 16 的秘密代码：onze、douze、treize、quatorze、quinze、seize 全是以 -ze（来自十 decem）收尾！dou（二）+ ze（十）就是十二——法国菜市场买生蚝和鸡蛋最爱按「一打」（une douzaine = 12 个）来算，一年也有 douze mois（十二个月）。",
+    "simpleTip": "报时间小习惯：法语日常里几乎不说 « douze heures » 来指中午十二点或午夜零点，而要说 midi（正午）和 minuit（午夜）！",
+    "family": [
+      {
+        "word": "une douzaine",
+        "zh": "一打、十二个左右",
+        "relation": "派生集合名词",
+        "note": "英语 dozen 的亲祖宗，法语里买鸡蛋、生蚝常用 une douzaine d’huîtres。"
+      },
+      {
+        "word": "douzième",
+        "zh": "第十二；十二分之一",
+        "relation": "派生序数词",
+        "note": "去掉末尾静音 e 加 -ième，如 le douzième arrondissement（巴黎十二区）。"
+      },
+      {
+        "word": "deux",
+        "zh": "二",
+        "relation": "同源数词",
+        "note": "douze 的前半部分正是拉丁语 duo（二）。"
+      },
+      {
+        "word": "dix",
+        "zh": "十",
+        "relation": "同源数词",
+        "note": "douze 尾巴上的 -ze 正是十（decem）压缩后的痕迹。"
+      }
+    ]
+  },
+  "droit": {
+    "breakdown": {
+      "formula": "droit ← 通俗拉丁语 drictus ← 古典拉丁语 dīrēctus（笔直的）",
+      "latin": "继承自通俗拉丁语 drictus（← 古典拉丁语 dīrēctus「直的、正的」，即 dīrigere 的过去分词），与书面借词 direct 是一对同源双生词",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "right / straight / law",
+        "note": "和英语 right 一样，droit 从「笔直不歪」自然长出了所有含义：笔直的（straight）、惯用的有力之手「右边的」（right）、合乎正道的「权利」（right）与「法律」（law）！"
+      },
+      {
+        "en": "direct / adroit",
+        "note": "英语 direct 是拉丁语 dīrēctus 的书面兄弟，而英语 adroit（灵巧机敏的）正是直接借自法语 adroit（字面「往右边／顺手」！）"
+      }
+    ],
+    "memoryImage": "画一条绝不弯曲的直线（dīrēctus）：走路不拐弯就是副词「笔直往前」（Allez tout droit !）；站姿端正、做人刚直不阿是形容词「直的、正直的」；大多数人最顺手、最正的那只手成了「右手边」（la main droite）；合乎公理正道、理直气壮拥有的资格就是名词「权利」（avoir le droit de），而把所有人的正道写进法典则成了「法律／法学」（étudier le droit）！",
+    "simpleTip": "超级易错对比：1）「直走」是 tout droit（副词不变，绝不加 e！）；2）「向右转」是 tourner à droite（加 e，阴性名词）；3）「有权做某事」是 avoir le droit de + 动词。",
+    "family": [
+      {
+        "word": "une droite",
+        "zh": "右边；右派；直线",
+        "relation": "阴性名词化",
+        "note": "省去名词 main（手）或 ligne（线）后独立出来的阴性名词。"
+      },
+      {
+        "word": "direct",
+        "zh": "直接的、直达的",
+        "relation": "同源双生词",
+        "note": "与 droit 来自完全相同的拉丁词 dīrēctus，一文一白分工明确。"
+      },
+      {
+        "word": "un endroit",
+        "zh": "地方、场所；正面",
+        "relation": "同根复合名词",
+        "note": "古法语 en + droit（正对的方位），引申为「地点」和衣服的「正面」（对照 l’envers 反面）。"
+      },
+      {
+        "word": "maladroit",
+        "zh": "笨手笨脚的、不得体的",
+        "relation": "同根形容词",
+        "note": "mal（不好）+ adroit（顺手灵巧），像用不顺手的手做事一样显得笨拙。"
+      }
+    ],
+    "derivedCollocations": [
+      {
+        "word": "droit",
+        "pos": "名词／形容词／副词",
+        "intro": "集指路、维权与学业于一身的五大超高频表达：",
+        "items": [
+          {
+            "fr": "Allez tout droit !",
+            "zh": "一直往前走！（副词不加 e）"
+          },
+          {
+            "fr": "avoir le droit de faire quelque chose",
+            "zh": "有权／被允许做某事"
+          },
+          {
+            "fr": "les droits de l’homme",
+            "zh": "人权"
+          },
+          {
+            "fr": "faire des études de droit",
+            "zh": "学法律、读法学专业"
+          },
+          {
+            "fr": "se tenir droit",
+            "zh": "站直／坐直"
+          }
+        ]
+      }
+    ],
+    "contrast": {
+      "title": "「tout droit / à droite」指路必背对比",
+      "items": [
+        {
+          "fr": "droit",
+          "zh": "笔直地（tout droit）；右边的；权利／法律",
+          "diff": "指路「一直向前」说 tout droit（不加 e）；作名词阳性表示权利或法学"
+        },
+        {
+          "fr": "droite",
+          "zh": "右边（à droite）；政治右派；几何直线",
+          "diff": "指路「向右转」说 tourner à droite（必须加 e，源自 la main droite）"
+        }
+      ]
+    }
+  },
+  "droite": {
+    "breakdown": {
+      "formula": "droite ← 形容词 droit 的阴性形式名词化（省略 main「手」或 ligne「线」）",
+      "latin": "源自短语 la main droite（右手）与 la ligne droite（直线）省略被修饰阴性名词而来，词源同 droit ← 拉丁语 dīrēctus",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "right (side / wing) / straight line",
+        "note": "不仅与英语 right 共享「右侧」与政治「右翼」（政治「左派/右派」一词正是 1789 年法国大革命国民议会里议员坐在议长左边 gauche 还是右边 droite 而诞生的！），在几何课里 une droite 还指「直线」"
+      }
+    ],
+    "memoryImage": "droite 的三个意思全是「省掉一个阴性名词」变出来的魔术：省掉「手」（la main droite）就是方位「右边」（à droite）；1789 年法国国民议会里，主张保守保王的议员齐刷刷坐在议长右手边，于是催生了全世界通用的政治词「右派」（la droite）；省掉「线」（la ligne droite）就成了数学里的「直线」（une droite）！",
+    "simpleTip": "指路两大金句：Tournez à droite（向右转）、C’est sur votre droite（就在您右手边）；切记不要说 *tourner à droit！",
+    "family": [
+      {
+        "word": "droit",
+        "zh": "笔直的；右边的；权利；法律",
+        "relation": "原词",
+        "note": "droite 的阳性原型，区分好 tout droit（直走）与 à droite（向右）。"
+      },
+      {
+        "word": "la gauche",
+        "zh": "左边；左派",
+        "relation": "反义配对词",
+        "note": "与 la droite 在方位（à gauche / à droite）和法国政治版图上永远成双成对。"
+      },
+      {
+        "word": "dresser",
+        "zh": "竖起、立直；起草；驯服",
+        "relation": "同源动词",
+        "note": "源自同一拉丁词根 dīrēctus，把东西「拉直立起来」，如 dresser une liste（列一张清单）。"
+      }
+    ]
+  },
+  "du": {
+    "breakdown": {
+      "formula": "du = de + le（古法语 del → l 元音化为 u → du）",
+      "latin": "由介词 de（拉丁语 dē）与阳性单数定冠词 le（拉丁语 illum）缩合而成；古法语拼作 del，辅音前 l 化为 u 演变为 du（与 à + le → al → au 同规律）",
+      "parts": [
+        {
+          "piece": "de",
+          "meaning": "的；从；表部分",
+          "en": "of / from / some"
+        },
+        {
+          "piece": "le",
+          "meaning": "阳性单数定冠词",
+          "en": "the (masc. sg.)"
+        }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "some / of the / from the",
+        "note": "遇到不可数食物/抽象概念（du pain 面包、du temps 时间），英语常光秃秃不加冠词或用 some，法语必须放部分冠词 du；遇到 de + le（来自/属于某阳性单数名词）则强制缩合为 du（绝不能写 *de le！）"
+      }
+    ],
+    "memoryImage": "法语语法里的「两栖小精灵」：站在不可数名词前面（咖啡、牛奶、勇气），它是「取其中一部分」的部分冠词（Je bois du café 我喝点咖啡）；站在需要介词 de 的位置碰到阳性单数 le 时，它俩立刻自动融合成 du（le nom du film 电影的名字、je viens du bureau 我刚从办公室回来）。",
+    "simpleTip": "三大避坑开关：1）阳性单数元音或哑音 h 开头不缩合，保留 de l’（de l’eau 水）；2）否定句 ne…pas 后，部分冠词 du 一律变回 de（Je ne bois pas de café）；3）别和带 ^ 的 dû（devoir 过去分词）混写！",
+    "family": [
+      {
+        "word": "des",
+        "zh": "（不定冠词复数／de + les 缩合）",
+        "relation": "复数对应词",
+        "note": "du 管阳性单数，des 管复数，共同承担「部分/不定」与「de 缩合」双重任务。"
+      },
+      {
+        "word": "au",
+        "zh": "（à + le 缩合）",
+        "relation": "平行缩合词",
+        "note": "和 du 走过完全相同的语音演变路：à + le → al → au；de + le → del → du。"
+      },
+      {
+        "word": "dû",
+        "zh": "应得的；归因于（devoir 过去分词）",
+        "relation": "同音异形词",
+        "note": "头顶小帽子 ^ 专门就是为了在书面上和冠词 du 拉开区别！"
+      }
+    ]
+  },
+  "dur": {
+    "breakdown": {
+      "formula": "dur ← 拉丁语 dūrus（坚硬的、严酷的、耐用的）",
+      "latin": "继承自拉丁语形容词 dūrus（坚硬的、顽强的、严厉的），也是动词 durer（持续、经久）的词源母亲",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "hard / tough / durable / endure",
+        "note": "英语 durable（耐用的）和 endure（忍耐）全来自拉丁语 dūrus——东西够「硬」（dur），才能扛住时间磨损而「持久」（durer / durable）！"
+      }
+    ],
+    "memoryImage": "一块敲起来邦邦响的硬石头（dūrus）：法棍放隔夜硬得啃不动是 du pain dur，鸡蛋煮老了叫 un œuf dur；把「硬邦邦、不好啃」搬到人生和工作上，难熬的一天是 une journée dure，苛刻不讲情面的老板是 un patron dur；放动词后面作不变副词，就是「拼命干、下狠劲」（travailler dur 努力工作）！",
+    "simpleTip": "作形容词时要性数配合（une épreuve dure 严峻的考验），作副词修饰动词时词尾永远不变（Elles travaillent dur 她们工作很拼）；另记口语高频赞叹 C’est dur !（真不容易／真难熬！）。",
+    "family": [
+      {
+        "word": "durer",
+        "zh": "持续、维持、经久耐用",
+        "relation": "同源动词",
+        "note": "源自同一词根 dūrus：足够坚硬才能经得住时间流逝，如 Le film dure deux heures。"
+      },
+      {
+        "word": "une durée",
+        "zh": "持续时间、时长、期限",
+        "relation": "同源名词",
+        "note": "常见于 durée de vie（寿命／保质期）和 une durée limitée（有限期限）。"
+      },
+      {
+        "word": "durable",
+        "zh": "持久的、耐用的、可持续的",
+        "relation": "同源形容词",
+        "note": "环保热词 le développement durable（可持续发展）正是出自这根「硬朗持久」的词核。"
+      },
+      {
+        "word": "durcir",
+        "zh": "变硬、使变硬；使（态度/政策）趋严",
+        "relation": "派生动词",
+        "note": "既可指水泥或奶酪硬化，也常用于新闻「收紧措施」durcir les règles。"
+      }
+    ],
+    "derivedCollocations": [
+      {
+        "word": "dur",
+        "pos": "形容词／副词",
+        "intro": "从餐桌到职场口语最常用的五个鲜活组合：",
+        "items": [
+          {
+            "fr": "travailler dur",
+            "zh": "拼命工作、刻苦努力（副词不变）"
+          },
+          {
+            "fr": "un œuf dur",
+            "zh": "全熟白煮蛋"
+          },
+          {
+            "fr": "être dur avec quelqu’un",
+            "zh": "对某人很严厉、苛刻"
+          },
+          {
+            "fr": "avoir la tête dure",
+            "zh": "固执、倔强（字面「脑袋硬」）"
+          },
+          {
+            "fr": "un disque dur",
+            "zh": "（电脑）硬盘"
+          }
+        ]
+      }
+    ],
+    "contrast": {
+      "title": "「dur / difficile」难熬与困难辨析",
+      "items": [
+        {
+          "fr": "dur",
+          "zh": "坚硬的；艰苦难熬的；严厉的",
+          "diff": "既表物理坚硬，又带「辛苦、吃力、让人难受」的情感重量（une vie dure 艰辛的生活）"
+        },
+        {
+          "fr": "difficile",
+          "zh": "困难的、复杂的；挑剔的",
+          "diff": "侧重智力或技术上「不容易做好」，没有物理坚硬义（un problème difficile 一道难题）"
+        }
+      ]
+    }
+  }
+}

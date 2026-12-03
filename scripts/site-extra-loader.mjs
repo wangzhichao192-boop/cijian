@@ -75,7 +75,8 @@ const IRREGULAR_EXTRA = {
  fasse: 'faire', fasses: 'faire', fassent: 'faire', fassions: 'faire', fassiez: 'faire', fera: 'faire', ferai: 'faire', feras: 'faire', ferons: 'faire', ferez: 'faire', feront: 'faire', ferais: 'faire', ferait: 'faire', ferions: 'faire', feriez: 'faire', feraient: 'faire', faisant: 'faire',
  sois: 'être', soit: 'être', soyons: 'être', soyez: 'être', soient: 'être', étant: 'être', sera: 'être', seras: 'être', serons: 'être', serez: 'être', serais: 'être', seraient: 'être', fus: 'être', fut: 'être', furent: 'être',
  aie: 'avoir', aies: 'avoir', ait: 'avoir', ayons: 'avoir', ayez: 'avoir', aient: 'avoir', ayant: 'avoir', aurai: 'avoir', auras: 'avoir', aura: 'avoir', aurons: 'avoir', aurez: 'avoir', auront: 'avoir', aurais: 'avoir', aurait: 'avoir', auraient: 'avoir', eus: 'avoir', eut: 'avoir', eurent: 'avoir',
- voie: 'voir', voies: 'voir', voient: 'voir', voyant: 'voir', verra: 'voir', verrai: 'voir', verrait: 'voir',
+ voir: 'voir', voie: 'voir', voies: 'voir', voient: 'voir', voyant: 'voir', verra: 'voir', verrai: 'voir', verras: 'voir', verrons: 'voir', verrez: 'voir', verront: 'voir', verrait: 'voir', verrais: 'voir', verraient: 'voir',
+ revoir: 'revoir', revoie: 'revoir', revoies: 'revoir', revoient: 'revoir', revoyant: 'revoir', reverrai: 'revoir', reverras: 'revoir', reverra: 'revoir', reverrons: 'revoir', reverrez: 'revoir', reverront: 'revoir', reverrais: 'revoir', reverrait: 'revoir', revu: 'revoir', revue: 'revoir', revus: 'revoir', revues: 'revoir',
  vienne: 'venir', viennes: 'venir', viennent: 'venir', viendra: 'venir', viendrait: 'venir', venant: 'venir',
  tienne: 'tenir', tiennes: 'tenir', tiennent: 'tenir', tiendra: 'tenir', tiendrait: 'tenir', tenant: 'tenir',
  prenne: 'prendre', prennes: 'prendre', prennent: 'prendre', prenant: 'prendre',
@@ -254,7 +255,7 @@ export function buildAutoSurfaceMap({allWordMeta, baseSurfaceMap, extraSurfaceHi
    if (mergedSurfaceMap[surface] || references[bare(surface)]) continue;
    const r = engine.resolve(txt, t.text, t.start, {components: true});
    if (r.known) continue;
-   const clitic = surface.replace(/-(?:le|la|les|moi|toi|lui|nous|vous|leur|en|y|il|elle|on|t-il|t-elle|t-on|ci|là)$/, '');
+   const clitic = surface.replace(/(?:-(?:t-)?(?:je|tu|il|elle|on|nous|vous|ils|elles|le|la|les|moi|toi|lui|leur|en|y|ci|là))+$/, '');
    const hit = formToMeta.get(norm) || formToMeta.get(surface) || (clitic !== surface ? formToMeta.get(clitic) : null) || extraSurfaceHints.get(norm) || extraSurfaceHints.get(surface);
    if (hit) {
     const targetKey = bare(hit.lemma);

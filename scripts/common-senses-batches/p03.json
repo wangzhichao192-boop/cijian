@@ -1,0 +1,1184 @@
+{
+  "bout": {
+    "pos": "名词·阳性",
+    "connection": "核心画面是「物体伸到最顶头的那一端」。从空间上的「末端、尽头」，自然切出切下来的一小截「一小块、一小段」；放到时间轴上，走到一段时间的尽头就是「过了……之后（au bout de）」；放到人的体力或耐心上，走到头就是「耗尽、到极限（à bout de）」。",
+    "senses": [
+      {
+        "meaning": "末端、尽头、顶头",
+        "pattern": "au bout de la rue / jusqu’au bout",
+        "form": "bout",
+        "fr": "La boulangerie se trouve tout au bout de la rue.",
+        "zh": "面包店就在这条街的最尽头。"
+      },
+      {
+        "meaning": "一小块、一小段、一点儿",
+        "pattern": "un bout de pain / un bout de papier / un bout de chemin",
+        "form": "bout",
+        "fr": "Tu peux me passer un bout de papier pour noter son numéro ?",
+        "zh": "你能递给我一张小纸片记一下他的号码吗？"
+      },
+      {
+        "meaning": "（时间）过了……之后",
+        "pattern": "au bout de + 时间段",
+        "form": "bout",
+        "fr": "Au bout de vingt minutes, le train est enfin arrivé.",
+        "zh": "过了二十分钟，火车终于进站了。"
+      },
+      {
+        "meaning": "（体力、耐心、过程的）极限、尽头",
+        "pattern": "être à bout de forces / venir à bout de",
+        "form": "bout",
+        "fr": "Après cette longue journée, je suis vraiment à bout de forces.",
+        "zh": "忙完这漫长的一天，我真是精疲力竭了。"
+      }
+    ]
+  },
+  "bouteille": {
+    "pos": "名词·阴性",
+    "connection": "从装水或美酒的「瓶子」出发：由于好酒需要装在瓶里慢慢陈年，口语里便用 avoir de la bouteille 形容人像陈年老酒一样「有阅历、老练」；而 la bouteille 也常借代「酒精、酗酒」。",
+    "senses": [
+      {
+        "meaning": "瓶子；一瓶（液体）",
+        "pattern": "une bouteille d’eau / ouvrir une bouteille de vin",
+        "form": "bouteille",
+        "fr": "N’oublie pas d’emporter une bouteille d’eau pour la marche.",
+        "zh": "别忘了带一瓶水去徒步。"
+      },
+      {
+        "meaning": "（口语·比喻）阅历、经验、老练",
+        "pattern": "avoir de la bouteille",
+        "form": "bouteille",
+        "fr": "Ce professeur a de la bouteille, il sait gérer toutes les classes.",
+        "zh": "这位老师很有经验，什么班级都能驾驭。"
+      },
+      {
+        "meaning": "（比喻）酒、酗酒",
+        "pattern": "tomber dans la bouteille / aimer la bouteille",
+        "form": "bouteille",
+        "fr": "Depuis la perte de son emploi, il a malheureusement sombré dans la bouteille.",
+        "zh": "失业以后，他不幸染上了酗酒的习惯。"
+      }
+    ]
+  },
+  "bras": {
+    "pos": "名词·阳性",
+    "connection": "核心意象是「从主体左右伸展出去的支臂」。在人体上是「手臂、胳膊」；移到家具和机械上是「扶手、机械臂」；移到自然地理上，从主河道或大海伸出去的分支就是「支流、海湾」。单复数同形，词尾 s 不发音。",
+    "senses": [
+      {
+        "meaning": "手臂、胳膊",
+        "pattern": "lever le bras / prendre quelqu’un dans ses bras",
+        "form": "bras",
+        "fr": "L’enfant court se jeter dans les bras de sa grand-mère.",
+        "zh": "孩子跑过去扑进奶奶的怀里。"
+      },
+      {
+        "meaning": "（椅子的）扶手；（机器的）机械臂、悬臂",
+        "pattern": "les bras d’un fauteuil / un bras mécanique",
+        "form": "bras",
+        "fr": "Il a posé son livre sur le bras du fauteuil avant de s’endormir.",
+        "zh": "他睡着前把书放在了扶手椅的扶手上。"
+      },
+      {
+        "meaning": "（河流的）支流、岔流；（海的）狭长海湾、海峡",
+        "pattern": "un bras de rivière / un bras de mer",
+        "form": "bras",
+        "fr": "Un petit bras de la Seine entoure cette île tranquille.",
+        "zh": "塞纳河的一条小支流环绕着这座安静的小岛。"
+      }
+    ]
+  },
+  "britannique": {
+    "pos": "形容词 / 名词·人称",
+    "connection": "同一个词身兼形容词与表国籍的名词两职：作形容词时首字母小写（britannique），泛指英国（联合王国）的；作名词指「英国人」时首字母必须大写（un/une Britannique），且阴阳性同形。",
+    "senses": [
+      {
+        "meaning": "（形）英国的、不列颠的",
+        "pos": "形容词",
+        "pattern": "la culture britannique / un passeport britannique",
+        "form": "britannique",
+        "fr": "J’adore l’humour britannique dans cette vieille série.",
+        "zh": "我很喜欢这部老剧里的英式幽默。"
+      },
+      {
+        "meaning": "（名）英国人（大写 B）",
+        "pos": "名词·人称",
+        "pattern": "un Britannique / les Britanniques",
+        "form": "Britanniques",
+        "fr": "De nombreux Britanniques viennent passer leurs vacances en Bretagne.",
+        "zh": "许多英国人会来布列塔尼度假。"
+      }
+    ]
+  },
+  "brosser": {
+    "pos": "动词",
+    "connection": "核心动作是「用刷子来回扫刷」。日常最常用于刷牙、梳头、刷衣服；把「刷子」换成画家的排笔在画布上快速几笔扫出轮廓，就引申出新闻与书面语高频义「粗略勾勒、简述（局势或画像）」。",
+    "senses": [
+      {
+        "meaning": "刷、刷洗；梳理（头发、牙齿等）",
+        "pattern": "se brosser les dents / brosser un manteau",
+        "form": "brosse",
+        "fr": "Je me brosse toujours les dents juste après le petit-déjeuner.",
+        "zh": "我总是吃完早饭就马上刷牙。"
+      },
+      {
+        "meaning": "简述、粗略勾勒（画像、概况、局势）",
+        "pattern": "brosser un portrait / brosser le tableau de",
+        "form": "brossé",
+        "fr": "Le journaliste a brossé un tableau très clair de la situation économique.",
+        "zh": "记者清晰地勾勒出了当前的经济形势。"
+      },
+      {
+        "meaning": "（口语·自反 se brosser）休想、白指望、没戏",
+        "pattern": "tu peux te brosser !",
+        "form": "brosser",
+        "fr": "S’il croit que je vais lui prêter ma voiture, il peut se brosser !",
+        "zh": "要是他以为我会把车借给他，那他可想得美！"
+      }
+    ]
+  },
+  "bruit": {
+    "pos": "名词·阳性",
+    "connection": "千万别以为 bruit 只等于「噪音」！它在法语里首先泛指一切「声响、响动」（比如脚步声、翻书声），当声响太大令人烦躁时才特指「噪音」；而人耳边悄悄流传的「风声」，就引申为「传闻、谣言」。",
+    "senses": [
+      {
+        "meaning": "声响、响动、声音（中性，不一定是噪音）",
+        "pattern": "un bruit de pas / sans bruit",
+        "form": "bruit",
+        "fr": "Elle a ouvert la porte sans faire le moindre bruit.",
+        "zh": "她悄悄打开了门，没发出一丁点儿声响。"
+      },
+      {
+        "meaning": "噪音、喧闹声、吵闹",
+        "pattern": "faire du bruit / le bruit de la rue",
+        "form": "bruit",
+        "fr": "Je ne peux pas dormir avec tout ce bruit dans la rue.",
+        "zh": "街上这么吵，我根本睡不着。"
+      },
+      {
+        "meaning": "传闻、风声、谣言",
+        "pattern": "le bruit court que... / faire courir un bruit",
+        "form": "bruit",
+        "fr": "Le bruit court que le directeur va bientôt changer de poste.",
+        "zh": "有风声说主任很快就要调岗了。"
+      }
+    ]
+  },
+  "but": {
+    "pos": "名词·阳性",
+    "connection": "原意是拉弓射箭时瞄准的「标靶」。放到生活与行动中，瞄准要去达成的就是「目标、目的」；放到足球等球类赛场上，瞄准去射的框是「球门」，把球送进框里得到的一分就是「进球」。",
+    "senses": [
+      {
+        "meaning": "目标、目的",
+        "pattern": "atteindre son but / dans le but de",
+        "form": "but",
+        "fr": "Il travaille tous les soirs dans le but de réussir son examen.",
+        "zh": "他每天晚上都在用功，目标就是通过考试。"
+      },
+      {
+        "meaning": "（球类）进球、得分",
+        "pattern": "marquer un but / encaisser un but",
+        "form": "but",
+        "fr": "L’équipe de France a marqué un but magnifique à la dernière minute.",
+        "zh": "法国队在最后一分钟打进了一记精彩的进球。"
+      },
+      {
+        "meaning": "（球类）球门",
+        "pattern": "le gardien de but / tirer au but",
+        "form": "but",
+        "fr": "Le gardien de but a arrêté le ballon d’une seule main.",
+        "zh": "守门员单手把球扑了出来。"
+      }
+    ]
+  },
+  "ça": {
+    "pos": "代词",
+    "connection": "ça 是 cela 的口语缩略形式，堪称法语口语的万能中性指示代词：既能直接指代「这／那／这件事」，也常用来复指泛泛提到的一类事物（甚至带亲昵或调侃语气指人），还能作无人称情景主语（类似英语 it）。",
+    "senses": [
+      {
+        "meaning": "这、那、这件事（指代事物或整句话）",
+        "pattern": "ça me plaît / comment ça va ?",
+        "form": "ça",
+        "fr": "Tu as vu ce film ? Moi, ça m’a beaucoup plu.",
+        "zh": "你看那部电影了吗？我特别喜欢。"
+      },
+      {
+        "meaning": "（复指泛指概念，带口语感）这东西、这种人",
+        "pattern": "les + 名词, ça + 单数动词",
+        "form": "ça",
+        "fr": "Les chats, ça adore dormir près du radiateur.",
+        "zh": "猫咪嘛，最喜欢靠在暖气边睡觉了。"
+      },
+      {
+        "meaning": "（无人称/情景主语）现在、已经、这样",
+        "pattern": "ça fait + 时间 + que / ça suffit",
+        "form": "Ça",
+        "fr": "Ça fait déjà trois ans que j’habite à Lyon.",
+        "zh": "我住在里昂已经三年了。"
+      }
+    ]
+  },
+  "cabine": {
+    "pos": "名词·阴性",
+    "connection": "核心画面是一个「独立封闭的功能性小空间」。在轮船和飞机上是供人休息或驾驶的「船舱、客舱、驾驶舱」；在陆地日常生活中则是商场「试衣间」、街边「电话亭」或电梯「轿厢」。",
+    "senses": [
+      {
+        "meaning": "船舱、机舱、驾驶舱",
+        "pattern": "une cabine de bateau / un bagage cabine",
+        "form": "cabine",
+        "fr": "Nous avons réservé une petite cabine avec hublot sur le ferry.",
+        "zh": "我们在渡轮上订了一间带舷窗的小船舱。"
+      },
+      {
+        "meaning": "小隔间（试衣间、电话亭、电梯轿厢等）",
+        "pattern": "une cabine d’essayage / une cabine d’ascenseur",
+        "form": "cabine",
+        "fr": "Excusez-moi, où se trouve la cabine d’essayage, s’il vous plaît ?",
+        "zh": "请问试衣间在哪里？"
+      }
+    ]
+  },
+  "cabinet": {
+    "pos": "名词·阳性",
+    "connection": "cabine 加上指小后缀 -et，原指「更私密的小房间」。私密空间用来接待病人或客户，就成了「诊所、事务所」；用来供部长和亲信密商国事，就成了「内阁、办公厅」；而最私密的日常小隔间，在旧式但仍常见的用法里便委婉指「厕所」。注意它不指英语里的厨房橱柜。",
+    "senses": [
+      {
+        "meaning": "（医生、律师等自由职业者的）诊所、事务所",
+        "pattern": "un cabinet médical / un cabinet d’avocats",
+        "form": "cabinet",
+        "fr": "J’ai rendez-vous au cabinet médical mardi matin à neuf heures.",
+        "zh": "我预约了周二上午九点去诊所看病。"
+      },
+      {
+        "meaning": "（政府的）内阁、部长办公厅",
+        "pattern": "le cabinet du ministre / un chef de cabinet",
+        "form": "cabinet",
+        "fr": "Le cabinet du ministre a publié un communiqué ce matin.",
+        "zh": "部长办公厅今天上午发布了一份公报。"
+      },
+      {
+        "meaning": "（多用复数 les cabinets）厕所、洗手间",
+        "pattern": "aller aux cabinets",
+        "form": "cabinets",
+        "fr": "Les cabinets se trouvent tout au fond du couloir, à gauche.",
+        "zh": "洗手间就在走廊最里面的左手边。"
+      }
+    ]
+  },
+  "café": {
+    "pos": "名词·阳性",
+    "connection": "既指杯子里那杯提神的「咖啡」，也直接借代人们坐下来喝咖啡聊天的社交场所「咖啡馆」；偶尔还用来形容像烘焙咖啡一样的「咖啡色」。",
+    "senses": [
+      {
+        "meaning": "咖啡（饮品、咖啡豆或咖啡粉）",
+        "pattern": "boire un café / un café allongé / du café moulu",
+        "form": "café",
+        "fr": "Je prends toujours un café noir sans sucre le matin.",
+        "zh": "我早上总是喝一杯不加糖的黑咖啡。"
+      },
+      {
+        "meaning": "咖啡馆",
+        "pattern": "aller au café / à la terrasse d’un café",
+        "form": "café",
+        "fr": "On se retrouve au petit café en face de la gare ?",
+        "zh": "我们在火车站对面那家小咖啡馆碰头怎么样？"
+      },
+      {
+        "meaning": "（作颜色修饰，不变性数）咖啡色的",
+        "pattern": "couleur café / des yeux café",
+        "form": "café",
+        "fr": "Elle porte un joli manteau café qui lui va très bien.",
+        "zh": "她穿了一件很好看的咖啡色大衣，非常衬她。"
+      }
+    ]
+  },
+  "cahier": {
+    "pos": "名词·阳性",
+    "connection": "原本指装订成册的一叠纸。在校园里是学生每天记笔记的「笔记本、练习本」；在出版、商业与工程领域，装订成册的专题或要求文件就成了「专刊」或「规格说明书（cahier des charges）」。",
+    "senses": [
+      {
+        "meaning": "笔记本、练习本",
+        "pattern": "un cahier d’exercices / écrire dans son cahier",
+        "form": "cahier",
+        "fr": "Ouvrez votre cahier à la page douze pour faire l’exercice.",
+        "zh": "请把练习本翻到第十二页做题。"
+      },
+      {
+        "meaning": "（报纸的）专刊、副刊；（项目的）说明书、要求书",
+        "pattern": "un cahier des charges / le cahier culture",
+        "form": "cahier",
+        "fr": "L’équipe doit respecter chaque point du cahier des charges.",
+        "zh": "团队必须遵守项目需求说明书上的每一项要求。"
+      }
+    ]
+  },
+  "caisse": {
+    "pos": "名词·阴性",
+    "connection": "拉丁语 capsa 本义是「盒子、箱子」。装货物的木箱是「箱子」；商店里专门装钱的箱子成了「收银台、收银机」；机构里集中管理公共资金的大钱箱成了「基金、社保局、储蓄所」；而口语里把人装在里面跑的铁壳子就幽默地成了「汽车」。",
+    "senses": [
+      {
+        "meaning": "箱子、板条箱、大盒",
+        "pattern": "une caisse en bois / ranger dans une caisse",
+        "form": "caisse",
+        "fr": "Il a rapporté une grande caisse de pommes du verger.",
+        "zh": "他从果园搬回来一大箱苹果。"
+      },
+      {
+        "meaning": "收银台、收银机",
+        "pattern": "passer à la caisse / payer à la caisse",
+        "form": "caisse",
+        "fr": "Il y a beaucoup de monde à la caisse ce samedi matin.",
+        "zh": "这个周六上午收银台排了好多人。"
+      },
+      {
+        "meaning": "基金、资金库；社保／补助／储蓄机构",
+        "pattern": "la caisse d’épargne / la Caisse d’allocations familiales",
+        "form": "caisse",
+        "fr": "Les étudiants étrangers peuvent demander une aide à la caisse d’allocations familiales.",
+        "zh": "外国留学生可以向家庭补助金管理局申请补贴。"
+      },
+      {
+        "meaning": "（口语）汽车、座驾",
+        "pattern": "une belle caisse / garer sa caisse",
+        "form": "caisse",
+        "fr": "Regarde la nouvelle caisse que Paul vient d’acheter !",
+        "zh": "快看保罗刚买的新车！"
+      }
+    ]
+  },
+  "calme": {
+    "pos": "形容词 / 名词·阳性",
+    "connection": "画面是夏日正午纹风不动的海面。作形容词时，形容外界环境是「安静的、平静的」，形容人的心境则是「冷静的、镇定的」；加上阳性冠词 le calme，就直接转作名词表示「宁静」或「镇定」。",
+    "senses": [
+      {
+        "meaning": "（形）安静的、平静的（环境、海面、天气）",
+        "pos": "形容词",
+        "pattern": "un quartier calme / une mer calme",
+        "form": "calme",
+        "fr": "Nous cherchons un appartement dans une rue calme.",
+        "zh": "我们想找一套位于安静街道的公寓。"
+      },
+      {
+        "meaning": "（形）冷静的、镇定的、温和的（人）",
+        "pos": "形容词",
+        "pattern": "rester calme / une voix calme",
+        "form": "calme",
+        "fr": "Reste calme, nous allons trouver une solution ensemble.",
+        "zh": "保持冷静，我们一起想办法解决。"
+      },
+      {
+        "meaning": "（名·阳）宁静、平静；镇定、沉着",
+        "pos": "名词·阳性",
+        "pattern": "le calme de la campagne / garder son calme",
+        "form": "calme",
+        "fr": "Malgré le retard du vol, elle a su garder son calme.",
+        "zh": "尽管航班延误了，她依然保持着沉着冷静。"
+      }
+    ]
+  },
+  "campagne": {
+    "pos": "名词·阴性",
+    "connection": "源自拉丁语「开阔的平原、田野」。日常生活中指城市之外的「乡村、农村」；而古代军队只有在开阔田野上才能安营扎寨打仗（partir en campagne 出征），于是「军事战役」又进一步引申出和平年代有组织、有声势的「宣传活动、竞选运动」。",
+    "senses": [
+      {
+        "meaning": "乡村、农村、乡下",
+        "pattern": "à la campagne / une maison de campagne",
+        "form": "campagne",
+        "fr": "Mes grands-parents vivent à la campagne, entourés de forêts.",
+        "zh": "我爷爷奶奶住在乡下，四周都是森林。"
+      },
+      {
+        "meaning": "宣传活动、竞选活动、社会运动",
+        "pattern": "une campagne électorale / une campagne publicitaire",
+        "form": "campagne",
+        "fr": "La mairie lance une campagne pour encourager le recyclage.",
+        "zh": "市政府发起了一项鼓励垃圾回收的宣传活动。"
+      },
+      {
+        "meaning": "军事战役、出征",
+        "pattern": "une campagne militaire / mener une campagne",
+        "form": "campagnes",
+        "fr": "Ce musée retrace les grandes campagnes militaires du XIXe siècle.",
+        "zh": "这座博物馆回顾了十九世纪的几场重大战役。"
+      }
+    ]
+  },
+  "canette": {
+    "pos": "名词·阴性",
+    "connection": "这是两个同形异源词的奇妙巧合：日常 99% 的场景下指装饮料的金属「易拉罐」（与英语 can 同源 + 指小尾 -ette）；在农场和动物词典里，它则是母鸭 cane 加指小尾变成的「小母鸭」。",
+    "senses": [
+      {
+        "meaning": "易拉罐；一罐饮料",
+        "pattern": "une canette de soda / ouvrir une canette",
+        "form": "canette",
+        "fr": "Il a acheté une canette de limonade fraîche au distributeur.",
+        "zh": "他在自动售货机买了一罐冰柠檬汽水。"
+      },
+      {
+        "meaning": "小母鸭（同形异源：cane + -ette）",
+        "pattern": "une jeune canette",
+        "form": "canettes",
+        "fr": "Trois petites canettes nagent tranquillement sur l’étang.",
+        "zh": "三只小母鸭正在池塘里悠闲地游水。"
+      }
+    ]
+  },
+  "capitaine": {
+    "pos": "名词·阳性／阴性",
+    "connection": "源自拉丁语「头、领头人」。不管是在大海上掌舵、绿茵场上带队，还是军队警察队伍里指挥一个中队，站在最前面领衔负责的人都叫 capitaine。",
+    "senses": [
+      {
+        "meaning": "船长、舰长",
+        "pattern": "le capitaine du navire / du bateau",
+        "form": "capitaine",
+        "fr": "Le capitaine annonce que le bateau arrivera au port dans une heure.",
+        "zh": "船长通知说船将在一小时后抵达港口。"
+      },
+      {
+        "meaning": "（运动队的）队长",
+        "pattern": "le capitaine de l’équipe",
+        "form": "capitaine",
+        "fr": "Notre capitaine motive toute l’équipe avant le début du match.",
+        "zh": "开赛前，我们的队长给全队鼓劲打气。"
+      },
+      {
+        "meaning": "（军队、警察、消防）上尉、中队长",
+        "pattern": "un capitaine de police / de l’armée",
+        "form": "capitaine",
+        "fr": "La capitaine de police mène l’enquête depuis deux semaines.",
+        "zh": "这位警队女上尉已经主持调查两周了。"
+      }
+    ]
+  },
+  "capitale": {
+    "pos": "名词·阴性 / 形容词（阳性 capital）",
+    "connection": "都围绕拉丁语 caput「头、首要」展开：原为 ville capitale（首要之城）省去 ville 成为阴性名词「首都」；排版里处于句首的「大写字母」也是阴性 une capitale；作为形容词 capital / capitale 则表示「极其重要、生死攸关的」，而阳性名词 un capital 指「资本」。",
+    "senses": [
+      {
+        "meaning": "（名·阴）首都、首府；……之都",
+        "pos": "名词·阴性",
+        "pattern": "la capitale d’un pays / la capitale de la gastronomie",
+        "form": "capitale",
+        "fr": "Lyon est souvent considérée comme la capitale de la gastronomie.",
+        "zh": "里昂常被誉为美食之都。"
+      },
+      {
+        "meaning": "（名·阴）大写字母",
+        "pos": "名词·阴性",
+        "pattern": "écrire en capitales",
+        "form": "capitales",
+        "fr": "Veuillez écrire votre nom de famille en lettres capitales sur le formulaire.",
+        "zh": "请在表格上用大写字母填写您的姓氏。"
+      },
+      {
+        "meaning": "（形·阴性形式）极其重要的、关键的；死刑的",
+        "pos": "形容词",
+        "pattern": "une décision capitale / la peine capitale",
+        "form": "capitale",
+        "fr": "Cette réunion joue un rôle d’une importance capitale pour le projet.",
+        "zh": "这次会议对项目来说具有至关重要的意义。"
+      },
+      {
+        "meaning": "（名·阳 un capital）资本、资金",
+        "pos": "名词·阳性",
+        "pattern": "un capital de départ / investir un capital",
+        "form": "capital",
+        "fr": "Ils ont réuni un petit capital pour ouvrir leur librairie.",
+        "zh": "他们筹集了一笔启动资金来开自己的书店。"
+      }
+    ]
+  },
+  "car": {
+    "pos": "连词 / 名词·阳性",
+    "connection": "一对完全同形异源的词：连词 car 来自拉丁语 quārē，意为「因为」（偏书面，绝不能放句首或单独回答 Pourquoi ?）；阳性名词 un car 则是 autocar 的简称，指「长途大巴、旅游客车」，千万别按英语 car 误解成小轿车！",
+    "senses": [
+      {
+        "meaning": "（连）因为、由于（偏书面，置于句中）",
+        "pos": "连词",
+        "pattern": "句子 A, car 句子 B",
+        "form": "car",
+        "fr": "Nous avons annulé la promenade, car il pleuvait très fort.",
+        "zh": "我们取消了散步，因为雨下得非常大。"
+      },
+      {
+        "meaning": "（名·阳）长途大巴、旅游客车",
+        "pos": "名词·阳性",
+        "pattern": "prendre le car / un car de tourisme",
+        "form": "car",
+        "fr": "Les élèves partent en voyage scolaire en car très tôt demain matin.",
+        "zh": "学生们明天一大早乘大巴去参加学校组织的旅行。"
+      }
+    ]
+  },
+  "carnet": {
+    "pos": "名词·阳性",
+    "connection": "字面是「装订在一起的小一叠纸」：空白装订起来揣在兜里写字的就是「记事本、小本子」；把十张地铁票、邮票或支票装订成一小本方便撕着用，就成了「一本联票、票本」。",
+    "senses": [
+      {
+        "meaning": "小本子、记事本、手册",
+        "pattern": "un carnet de notes / un carnet de voyage / un carnet de santé",
+        "form": "carnet",
+        "fr": "Elle note toutes ses idées de recettes dans un petit carnet rouge.",
+        "zh": "她把自己所有的菜谱灵感都记在一个红色小本子里。"
+      },
+      {
+        "meaning": "一本联票、票本（地铁票、邮票、支票等）",
+        "pattern": "un carnet de tickets / un carnet de timbres",
+        "form": "carnet",
+        "fr": "Je voudrais acheter un carnet de timbres pour la France, s’il vous plaît.",
+        "zh": "我想买一本法国境内用的邮票本。"
+      }
+    ]
+  },
+  "carré": {
+    "pos": "形容词 / 名词·阳性",
+    "connection": "源自拉丁语「四方的」。从几何形状「正方形的」自然生发出面积单位「平方的」和名词「正方形、小方块」；口语里又把「方方正正、有棱有角」比喻成人做事「利落严谨、规整靠谱」。",
+    "senses": [
+      {
+        "meaning": "（形）正方形的、方形的",
+        "pos": "形容词",
+        "pattern": "une table carrée / une pièce carrée",
+        "form": "carrée",
+        "fr": "Nous avons installé une petite table carrée sur le balcon.",
+        "zh": "我们在阳台上放了一张正方形的小桌子。"
+      },
+      {
+        "meaning": "（形）平方的",
+        "pos": "形容词",
+        "pattern": "un mètre carré / un kilomètre carré",
+        "form": "carrés",
+        "fr": "Son studio fait vingt-cinq mètres carrés et donne sur une cour.",
+        "zh": "她的单间公寓有二十五平方米，窗户朝向内院。"
+      },
+      {
+        "meaning": "（形·口语）严谨的、规整的、干脆靠谱的",
+        "pos": "形容词",
+        "pattern": "un travail carré / être carré",
+        "form": "carré",
+        "fr": "Avec Julie, tout est toujours très carré et bien organisé.",
+        "zh": "有朱莉在，所有事情都安排得井井有条、妥妥当当。"
+      },
+      {
+        "meaning": "（名·阳）正方形、小方块；平方",
+        "pos": "名词·阳性",
+        "pattern": "un carré de chocolat / dessiner un carré",
+        "form": "carré",
+        "fr": "Je prends toujours un carré de chocolat noir avec mon café.",
+        "zh": "我喝咖啡时总会配一小块黑巧克力。"
+      }
+    ]
+  },
+  "carton": {
+    "pos": "名词·阳性",
+    "connection": "源自「厚硬的纸板」。用纸板折出来的容器是「纸箱」；球场裁判掏出的硬纸牌是「红／黄牌」；射击场上的硬纸靶牌（faire un carton 打中靶心）又在口语里引申出「大获成功、爆火」！",
+    "senses": [
+      {
+        "meaning": "纸板、硬纸板（材料）",
+        "pattern": "une boîte en carton / du carton recyclé",
+        "form": "carton",
+        "fr": "Il faut plier les emballages en carton avant de les jeter dans la poubelle jaune.",
+        "zh": "把纸板包装扔进黄色回收桶前要先压平折好。"
+      },
+      {
+        "meaning": "纸箱、纸盒",
+        "pattern": "faire ses cartons / déballer un carton",
+        "form": "cartons",
+        "fr": "Nous commençons à faire nos cartons ce week-end pour le déménagement.",
+        "zh": "我们这周末就开始打包装箱准备搬家了。"
+      },
+      {
+        "meaning": "（体育）罚牌（红牌、黄牌）",
+        "pattern": "un carton jaune / un carton rouge",
+        "form": "carton",
+        "fr": "L’arbitre a donné un carton jaune au défenseur après cette faute.",
+        "zh": "那次犯规之后，裁判向后卫出示了一张黄牌。"
+      },
+      {
+        "meaning": "（口语）大获成功、轰动热门",
+        "pattern": "faire un carton",
+        "form": "carton",
+        "fr": "Cette nouvelle série française fait un véritable carton auprès du public.",
+        "zh": "这部新的法剧在观众中大获成功、火得不行。"
+      }
+    ]
+  },
+  "casque": {
+    "pos": "名词·阳性",
+    "connection": "核心画面是「扣在脑袋上保护或包住头耳的罩子」。骑车和工地上保护头部的硬罩是「头盔、安全帽」；跨在头顶罩住双耳听音乐的装置则是「头戴式耳机」。",
+    "senses": [
+      {
+        "meaning": "头盔、安全帽",
+        "pattern": "porter un casque à vélo / un casque de moto",
+        "form": "casque",
+        "fr": "Il est obligatoire pour les enfants de porter un casque à vélo.",
+        "zh": "儿童骑自行车必须戴头盔。"
+      },
+      {
+        "meaning": "头戴式耳机",
+        "pattern": "un casque audio / mettre son casque",
+        "form": "casque",
+        "fr": "Elle met son casque pour écouter un podcast dans le métro.",
+        "zh": "她在地铁里戴上头戴式耳机听播客。"
+      }
+    ]
+  },
+  "casserole": {
+    "pos": "名词·阴性",
+    "connection": "本义是灶台上带单手长柄的「煮锅」（绝不是英语里的砂锅炖菜！）。以前顽童恶作剧在猫狗尾巴上拴旧锅，跑起来叮当作响甩也甩不掉，于是口语里就用 traîner des casseroles 比喻人「背着甩不掉的丑闻或黑历史」。",
+    "senses": [
+      {
+        "meaning": "（长柄）煮锅、炖锅",
+        "pattern": "une casserole d’eau / faire chauffer dans une casserole",
+        "form": "casserole",
+        "fr": "Mets de l’eau à bouillir dans une grande casserole pour les pâtes.",
+        "zh": "拿口大煮锅烧点开水准备煮意面。"
+      },
+      {
+        "meaning": "（口语·比喻，常复数）丑闻、黑历史、把柄",
+        "pattern": "traîner des casseroles",
+        "form": "casseroles",
+        "fr": "Ce candidat traîne plusieurs casseroles financières qui inquiètent les électeurs.",
+        "zh": "这位候选人背着好几起财务丑闻，让选民很担忧。"
+      }
+    ]
+  },
+  "cause": {
+    "pos": "名词·阴性",
+    "connection": "源自拉丁语 causa「诉讼案件、理由」。一件事之所以发生的源头是「原因」；在法庭上据理力争的对象是「案件、立场」；放到社会公共领域，值得人们挺身而出捍卫的目标就升华为「事业」。",
+    "senses": [
+      {
+        "meaning": "原因、起因",
+        "pattern": "la cause d’un problème / à cause de",
+        "form": "cause",
+        "fr": "Les techniciens cherchent encore la cause de la panne de courant.",
+        "zh": "技术人员还在排查这次停电的原因。"
+      },
+      {
+        "meaning": "事业、公益或正义目标",
+        "pattern": "défendre une cause / une noble cause",
+        "form": "cause",
+        "fr": "Elle consacre son temps libre à une cause qui lui tient à cœur : la protection des océans.",
+        "zh": "她把业余时间投入到一项她非常珍视的事业中：保护海洋。"
+      },
+      {
+        "meaning": "（法律）案件、诉讼；立场、理由",
+        "pattern": "plaider une cause / avoir gain de cause",
+        "form": "cause",
+        "fr": "Après deux ans de procédure, les habitants ont finalement eu gain de cause.",
+        "zh": "经过两年的诉讼程序，居民们最终胜诉了。"
+      }
+    ]
+  },
+  "ce": {
+    "pos": "限定词 / 代词",
+    "connection": "法语最基础的指示词，身兼两大语法角色：放在名词前充当指示限定词「这／那」（随名词性数及首音变作 cet / cette / ces）；单独充当主语或引导关系从句则是中性指示代词「这／那／……的事情」。",
+    "senses": [
+      {
+        "meaning": "（限定词）这、那（后接辅音开头的阳性单数名词）",
+        "pos": "限定词",
+        "pattern": "ce + 阳性单数名词（另有 cet / cette / ces）",
+        "form": "ce",
+        "fr": "J’ai acheté ce livre dans une petite librairie du quartier.",
+        "zh": "我是在街区一家小书店买的这本书。"
+      },
+      {
+        "meaning": "（中性代词）这、那（常作 être 的主语）",
+        "pos": "代词",
+        "pattern": "c’est / ce sont / ce n’est pas",
+        "form": "Ce",
+        "fr": "Ce sont mes cousins qui arrivent de Marseille ce soir.",
+        "zh": "今晚从马赛过来的是我的表兄弟们。"
+      },
+      {
+        "meaning": "（中性代词，引导关系从句）……的事情、……的东西",
+        "pos": "代词",
+        "pattern": "ce qui / ce que / ce dont",
+        "form": "ce",
+        "fr": "Dis-moi exactement ce que tu penses de cette proposition.",
+        "zh": "把你对这个提议的真实想法告诉我。"
+      }
+    ]
+  },
+  "centaine": {
+    "pos": "名词·阴性",
+    "connection": "cent（一百）加概数后缀 -aine：日常最常用单数 une centaine de 表「大约一百个」，用复数 des centaines de 表「成百上千」；在算术里则指数字的「百位」。",
+    "senses": [
+      {
+        "meaning": "约一百个；成百上千（复数）",
+        "pattern": "une centaine de / des centaines de + 复数名词",
+        "form": "centaine",
+        "fr": "Une centaine de personnes ont assisté au concert dans le parc.",
+        "zh": "大约有一百人听了公园里的这场音乐会。"
+      },
+      {
+        "meaning": "（数学）百位、百位数",
+        "pattern": "le chiffre des centaines",
+        "form": "centaines",
+        "fr": "Dans le nombre quatre cent vingt, le quatre est le chiffre des centaines.",
+        "zh": "在数字四百二十里，四是百位上的数字。"
+      }
+    ]
+  },
+  "centre": {
+    "pos": "名词·阳性",
+    "connection": "源自圆规针尖扎出来的「圆心、正中央」。从空间几何上的「中心、市中心」，自然延伸到汇集同类服务和人流的「机构中心（购物中心、文化中心）」，以及政治光谱里位于左右翼之间的「中间派」。",
+    "senses": [
+      {
+        "meaning": "中心、中央、市中心",
+        "pattern": "au centre de / le centre-ville",
+        "form": "centre",
+        "fr": "Une vieille fontaine se dresse au centre de la place.",
+        "zh": "广场正中央矗立着一座古老的喷泉。"
+      },
+      {
+        "meaning": "（服务、商业、文体）中心、机构",
+        "pattern": "un centre commercial / un centre sportif / un centre médical",
+        "form": "centre",
+        "fr": "Ils vont souvent nager au centre sportif près de l’université.",
+        "zh": "他们经常去大学附近的体育中心游泳。"
+      },
+      {
+        "meaning": "（政治）中间派",
+        "pattern": "un parti du centre / voter au centre",
+        "form": "centre",
+        "fr": "Ce député appartient à un parti politique du centre.",
+        "zh": "这位议员属于一个中间派政党。"
+      }
+    ]
+  },
+  "céréale": {
+    "pos": "名词·阴性",
+    "connection": "源自罗马谷物女神 Ceres 的名字。在农业和烘焙里指小麦、大米、燕麦等「谷物、粮食作物」；而在日常早餐桌上，用复数 les céréales 则特指泡牛奶吃的「早餐麦片、谷物脆片」。",
+    "senses": [
+      {
+        "meaning": "谷物、粮食作物",
+        "pattern": "du pain aux céréales / la culture des céréales",
+        "form": "céréales",
+        "fr": "À la boulangerie, je préfère le pain aux céréales à la baguette classique.",
+        "zh": "去面包店时，比起经典法棍我更喜欢全谷物面包。"
+      },
+      {
+        "meaning": "（多用复数）早餐麦片、谷物脆片",
+        "pattern": "un bol de céréales / manger des céréales",
+        "form": "céréales",
+        "fr": "Les enfants mangent un bol de céréales avec du lait froid chaque matin.",
+        "zh": "孩子们每天早上都吃一碗冷牛奶泡麦片。"
+      }
+    ]
+  },
+  "certain": {
+    "pos": "形容词 / 代词",
+    "connection": "法语里最经典的位置变义词之一！放在名词**前面**时表示不确指的「某个、某种／某些」（复数 directement devant le nom，不加 des）；放在名词**后面**或作表语时才表示「确定的、无疑的」；复数 certains 还能单独作代词表「有些人」。",
+    "senses": [
+      {
+        "meaning": "（置于名词前）某个、某种；某些、一些",
+        "pos": "限定词／前置形容词",
+        "pattern": "un certain + 单数名词 / certains + 复数名词",
+        "form": "certains",
+        "fr": "J’aime beaucoup certains films français des années soixante.",
+        "zh": "我非常喜欢某些六十年代的法国电影。"
+      },
+      {
+        "meaning": "（作表语或置于名词后）确定的、肯定的、无疑的",
+        "pos": "形容词",
+        "pattern": "être certain de / que / un succès certain",
+        "form": "certain",
+        "fr": "Je suis certain qu’il a laissé ses clés sur la table de la cuisine.",
+        "zh": "我敢肯定他把钥匙落在厨房桌子上了。"
+      },
+      {
+        "meaning": "（复数代词）有些人、其中一部分",
+        "pos": "代词",
+        "pattern": "certains + 动词",
+        "form": "Certains",
+        "fr": "Certains préfèrent travailler le matin, d’autres sont plus efficaces le soir.",
+        "zh": "有些人喜欢早上工作，另一些人晚上效率更高。"
+      }
+    ]
+  },
+  "certainement": {
+    "pos": "副词",
+    "connection": "别被英语 certainly 误导！在单独回答或配否定词（certainement pas）时，它的确表示强硬的「当然、绝对」；但在日常陈述句里，法国人说 Il est certainement parti 往往不是百分百实锤，而是带推测语气的「很可能、八成、多半」！",
+    "senses": [
+      {
+        "meaning": "一定、当然、毫无疑问（尤用于应答或配 pas）",
+        "pattern": "certainement ! / certainement pas !",
+        "form": "Certainement",
+        "fr": "— Est-ce que tu accepterais cette offre injuste ? — Certainement pas !",
+        "zh": "——你会接受这个不公平的条件吗？——绝对不会！"
+      },
+      {
+        "meaning": "很可能、大概、多半（表示高度推测）",
+        "pattern": "动词 + certainement",
+        "form": "certainement",
+        "fr": "Il ne répond pas au téléphone, il est certainement encore en réunion.",
+        "zh": "他不接电话，多半还在开会呢。"
+      }
+    ]
+  },
+  "chaire": {
+    "pos": "名词·阴性",
+    "connection": "原本和 chaise（普通椅子）是同一个词！后来发音分化，chaise 专指日常座椅，保留古老 r 音的 chaire 则专门留给了庄严高贵的权威之座：教堂里神父站上去布道的「讲道坛」，以及大学里教授执掌的「教席、讲座教授职位」。",
+    "senses": [
+      {
+        "meaning": "（大学的）教席、讲座教授职位",
+        "pattern": "une chaire de philosophie / obtenir une chaire",
+        "form": "chaire",
+        "fr": "Cette chercheuse vient d’obtenir une chaire d’histoire moderne à l’université.",
+        "zh": "这位学者刚刚获得大学里的现代史教席。"
+      },
+      {
+        "meaning": "（教堂的）讲道坛、布道台；（旧式）讲台",
+        "pattern": "monter en chaire / prêcher en chaire",
+        "form": "chaire",
+        "fr": "Dans cette ancienne cathédrale, la chaire en bois sculpté date du XVIIe siècle.",
+        "zh": "在这座古老的大教堂里，那座木雕讲道坛建于十七世纪。"
+      }
+    ]
+  },
+  "chambre": {
+    "pos": "名词·阴性",
+    "connection": "源自拉丁语「拱顶封闭房间」。在日常住宅里，它不像英语 room 那样泛指所有房间，而是特指「卧室」或「酒店客房」（泛指房间要用 pièce）；在政治和商界，议员或代表们聚集议事的封闭大厅则称为「议院、商会」。",
+    "senses": [
+      {
+        "meaning": "卧室、睡房",
+        "pattern": "ranger sa chambre / une chambre d’enfant",
+        "form": "chambres",
+        "fr": "Cet appartement a un grand salon et deux chambres lumineuses.",
+        "zh": "这套公寓有一个大客厅和两间明亮的卧室。"
+      },
+      {
+        "meaning": "酒店客房",
+        "pattern": "réserver une chambre simple / double",
+        "form": "chambre",
+        "fr": "Nous avons réservé une chambre double avec vue sur la mer.",
+        "zh": "我们预订了一间海景双人客房。"
+      },
+      {
+        "meaning": "（政治、商业、法律）议院、商会、分庭",
+        "pattern": "la Chambre de commerce / une chambre du Parlement",
+        "form": "Chambre",
+        "fr": "La Chambre de commerce accompagne les jeunes créateurs d’entreprise.",
+        "zh": "商会为年轻的创业者提供指导和支持。"
+      }
+    ]
+  },
+  "chanter": {
+    "pos": "动词",
+    "connection": "核心画面是「发出悦耳有韵律的声音」：人发声是「唱歌」，鸟儿、公鸡、蝉发声是「鸣叫、啼鸣」；口语里如果一件事听起来让你心里像唱起歌一样舒坦，就说 si ça te chante（如果你乐意的话）。",
+    "senses": [
+      {
+        "meaning": "唱歌、演唱",
+        "pattern": "chanter une chanson / chanter juste",
+        "form": "chante",
+        "fr": "Il chante toujours sous la douche le matin.",
+        "zh": "他每天早上洗澡时总爱唱歌。"
+      },
+      {
+        "meaning": "（鸟、公鸡、蝉等）鸣叫、啼鸣",
+        "pattern": "les oiseaux chantent / le coq chante",
+        "form": "chantent",
+        "fr": "Au printemps, les oiseaux chantent dès le lever du soleil.",
+        "zh": "到了春天，天一亮鸟儿就开始鸣叫。"
+      },
+      {
+        "meaning": "（口语·无人称）合心意、乐意",
+        "pattern": "si ça te chante",
+        "form": "chante",
+        "fr": "On va au cinéma ce soir ; viens avec nous si ça te chante !",
+        "zh": "我们今晚去看电影，你要是乐意就一起来吧！"
+      }
+    ]
+  },
+  "chat": {
+    "pos": "名词·阳性",
+    "connection": "法语本土词 un chat（源自拉丁语 cattus）是大家最熟悉的「猫」（由此还派生出儿童「捉人游戏」jouer à chat，像猫抓老鼠一样）；而互联网时代借自英语的同形异源词 le chat（也拼作 tchat）则指「在线聊天、聊天室」。",
+    "senses": [
+      {
+        "meaning": "猫（阴性 une chatte）",
+        "pattern": "un chat noir / adopter un chat",
+        "form": "chat",
+        "fr": "Notre chat passe presque tout l’après-midi à dormir sur le canapé.",
+        "zh": "我们家的猫几乎整个下午都在沙发上睡觉。"
+      },
+      {
+        "meaning": "（儿童）捉人游戏",
+        "pattern": "jouer à chat / chat perché",
+        "form": "chat",
+        "fr": "Dans la cour de récréation, les enfants jouent à chat en riant.",
+        "zh": "课间休息时，孩子们在操场上笑着玩捉人游戏。"
+      },
+      {
+        "meaning": "（网络·英语借词，常读 /tʃat/）在线聊天、聊天窗口",
+        "pattern": "écrire dans le chat / un chat en ligne",
+        "form": "chat",
+        "fr": "Si votre micro ne marche pas, posez votre question dans le chat.",
+        "zh": "如果您的麦克风不好使，请在聊天窗口里提问。"
+      }
+    ]
+  },
+  "châtaigne": {
+    "pos": "名词·阴性",
+    "connection": "本义是外壳带尖刺的「栗子、板栗」。因为被板栗壳扎一下又痛又麻，法国人口语里便借用 prendre une châtaigne 来形容突然「挨了一记重拳」或「被电击麻了一下」。",
+    "senses": [
+      {
+        "meaning": "栗子、板栗",
+        "pattern": "ramasser des châtaignes / des châtaignes grillées",
+        "form": "châtaignes",
+        "fr": "En octobre, nous aimons ramasser des châtaignes dans la forêt.",
+        "zh": "十月份我们喜欢去森林里捡栗子。"
+      },
+      {
+        "meaning": "（口语）触电的一击；重拳、耳光",
+        "pattern": "prendre une châtaigne",
+        "form": "châtaigne",
+        "fr": "J’ai touché la porte métallique et je me suis pris une petite châtaigne !",
+        "zh": "我碰了一下金属门，结果被静电电了一下！"
+      }
+    ]
+  },
+  "château": {
+    "pos": "名词·阳性",
+    "connection": "原指中世纪贵族修筑的防御性「城堡、庄园豪宅」；在法国著名的葡萄酒产区（尤其是波尔多），许多顶级酒庄本身就坐落在历史庄园里，于是 château 也自然成了「葡萄酒庄」与「名庄酒」的代名词。",
+    "senses": [
+      {
+        "meaning": "城堡、宫殿、大型庄园宅邸",
+        "pattern": "un château fort / visiter un château",
+        "form": "château",
+        "fr": "Pendant nos vacances, nous avons visité le célèbre château de Chambord.",
+        "zh": "假期里我们参观了著名的香波堡。"
+      },
+      {
+        "meaning": "（尤指波尔多）葡萄酒庄、名庄酒",
+        "pattern": "un grand château bordelais",
+        "form": "château",
+        "fr": "Mon oncle a ouvert un excellent château de Bordeaux pour fêter l’anniversaire.",
+        "zh": "叔叔开了一瓶顶级的波尔多名庄酒来庆祝生日。"
+      }
+    ]
+  },
+  "chaud": {
+    "pos": "形容词 / 名词·阳性",
+    "connection": "核心感觉是「温度高、热乎乎的」：物理上是「热的、保暖的」；色彩与气氛上是「暖色调的、热烈的」；年轻人日常口语里则把「热血上头」引申成「跃跃欲试、乐意（être chaud）」，又把「烫手」引申成「棘手、难办（c’est chaud）」；作名词则指「热、暖和」。",
+    "senses": [
+      {
+        "meaning": "（形）热的、温暖的；保暖的",
+        "pos": "形容词",
+        "pattern": "un plat chaud / un pull chaud / il fait chaud",
+        "form": "chaud",
+        "fr": "Prends un manteau chaud, le vent est glacial ce soir.",
+        "zh": "穿件保暖的大衣吧，今晚风刺骨地冷。"
+      },
+      {
+        "meaning": "（形·比喻）热烈的、激烈的；暖色调的",
+        "pos": "形容词",
+        "pattern": "des couleurs chaudes / un débat chaud",
+        "form": "chaudes",
+        "fr": "J’aime les couleurs chaudes comme l’orange et le rouge dans un salon.",
+        "zh": "我喜欢客厅里用橙色和红色这样的暖色调。"
+      },
+      {
+        "meaning": "（形·口语）乐意的、积极的；棘手的、难办的",
+        "pos": "形容词",
+        "pattern": "être chaud pour / c’est chaud !",
+        "form": "chaud",
+        "fr": "— On va manger une pizza ce soir ? — Carrément, je suis chaud !",
+        "zh": "——今晚去吃披萨吗？——必须的，我超想去！"
+      },
+      {
+        "meaning": "（名·阳）热、暖和",
+        "pos": "名词·阳性",
+        "pattern": "avoir chaud / rester au chaud",
+        "form": "chaud",
+        "fr": "Quand il neige dehors, quel bonheur de rester bien au chaud chez soi !",
+        "zh": "外面下雪的时候，舒舒服服窝在暖和的家里真是太幸福了！"
+      }
+    ]
+  },
+  "chauffer": {
+    "pos": "动词",
+    "connection": "字面就是「使之变热」。做饭和供暖时是及物动词「加热、供暖」；太阳晒或水烧开时是不及物「变热、升温」；人烤火晒太阳用自反 se chauffer「取暖」；而气氛像水烧开一样沸腾起来时，口语一句 Ça chauffe ! 就表示「紧张起来了／嗨起来了」。",
+    "senses": [
+      {
+        "meaning": "（及物）加热；给……供暖",
+        "pattern": "chauffer de l’eau / chauffer une pièce",
+        "form": "chauffer",
+        "fr": "Je fais chauffer de la soupe pour le dîner.",
+        "zh": "我正在热晚饭要喝的汤。"
+      },
+      {
+        "meaning": "（不及物）变热、升温、发烫",
+        "pattern": "le soleil chauffe / le moteur chauffe",
+        "form": "chauffe",
+        "fr": "Mon ordinateur chauffe beaucoup quand je lance ce logiciel.",
+        "zh": "我一开这个软件，电脑就发烫得厉害。"
+      },
+      {
+        "meaning": "（自反 se chauffer）取暖；采用某种方式供暖",
+        "pattern": "se chauffer au soleil / au bois / à l’électricité",
+        "form": "chauffent",
+        "fr": "Dans cette vieille maison, ils se chauffent encore au bois en hiver.",
+        "zh": "在这座老房子里，他们冬天依然烧木柴取暖。"
+      },
+      {
+        "meaning": "（口语·比喻）气氛热烈起来、局势变得紧张",
+        "pattern": "ça chauffe !",
+        "form": "chauffe",
+        "fr": "Les deux équipes ne lâchent rien, ça chauffe dans les tribunes !",
+        "zh": "两支球队互不相让，看台上的气氛彻底燃起来了！"
+      }
+    ]
+  },
+  "chemin": {
+    "pos": "名词·阳性",
+    "connection": "核心画面是「脚踩出来通往某处的一条路」。具体指乡间或林间的「小路、路径」；放到出行语境里指「去某地的路线、路程」（en chemin 在路上）；抽离到人生和思考层面，就升华为「人生道路、途径、方法」。",
+    "senses": [
+      {
+        "meaning": "小路、小径、乡间道路",
+        "pattern": "un chemin de terre / un chemin de randonnée",
+        "form": "chemin",
+        "fr": "Nous avons suivi un petit chemin de terre jusqu’au lac.",
+        "zh": "我们沿着一条小土路一直走到了湖边。"
+      },
+      {
+        "meaning": "路线、路程、去某地的路",
+        "pattern": "demander son chemin / en chemin / faire chemin ensemble",
+        "form": "chemin",
+        "fr": "Excusez-moi, je suis perdu ; pourriez-vous m’indiquer le chemin de la gare ?",
+        "zh": "打扰一下，我迷路了，能给我指一下去火车站的路吗？"
+      },
+      {
+        "meaning": "（比喻）道路、途径、方向",
+        "pattern": "trouver son chemin / le chemin du succès",
+        "form": "chemin",
+        "fr": "Après plusieurs années d’hésitation, il a enfin trouvé son chemin.",
+        "zh": "犹豫了几年之后，他终于找到了自己的人生方向。"
+      }
+    ]
+  },
+  "cheminée": {
+    "pos": "名词·阴性",
+    "connection": "源自拉丁语「火炉」：在法语里，室内生火取暖的「壁炉」和屋顶上把烟排向天空的「烟囱」本就是连成一体的通道，所以共用同一个词 une cheminée——注意英语 chimney 只指烟囱，壁炉要另说 fireplace！",
+    "senses": [
+      {
+        "meaning": "壁炉（室内生火取暖处）",
+        "pattern": "un feu de cheminée / au coin de la cheminée",
+        "form": "cheminée",
+        "fr": "En hiver, nous adorons lire au coin de la cheminée.",
+        "zh": "冬天我们特别喜欢窝在壁炉旁看书。"
+      },
+      {
+        "meaning": "烟囱（屋顶或工厂排烟管道）",
+        "pattern": "la fumée de la cheminée / une cheminée d’usine",
+        "form": "cheminée",
+        "fr": "On voit une fine fumée blanche sortir de la cheminée du chalet.",
+        "zh": "可以看到一缕细细的白烟从木屋的烟囱里飘出来。"
+      }
+    ]
+  },
+  "chemise": {
+    "pos": "名词·阴性",
+    "connection": "本义是贴身包裹人上身的「衬衫」。法国办公室里，把一叠散页文件对折包裹在里面的纸质「文件夹」就像给文件穿了件衬衫一样，于是也顺理成章叫 une chemise！",
+    "senses": [
+      {
+        "meaning": "衬衫",
+        "pattern": "une chemise blanche / repasser une chemise",
+        "form": "chemise",
+        "fr": "Il a mis une chemise bleu clair pour son entretien d’embauche.",
+        "zh": "他穿了一件浅蓝色衬衫去参加求职面试。"
+      },
+      {
+        "meaning": "（办公文具）文件夹、纸质文件套",
+        "pattern": "une chemise cartonnée / ranger dans une chemise",
+        "form": "chemise",
+        "fr": "J’ai glissé tous tes contrats dans cette chemise verte.",
+        "zh": "我把你所有的合同都塞进这个绿色文件夹里了。"
+      }
+    ]
+  },
+  "cher": {
+    "pos": "形容词 / 副词",
+    "connection": "源自拉丁语「宝贵的、值钱的」，记住位置和词性铁律就能滴水不漏：放在名词**前**是情感上的「亲爱的」；放在名词**后**或作表语是标价上的「昂贵的」；跟在 coûter / payer / vendre 后作**副词**时表示「高价地、代价沉重地」，且**永远不变性数**！",
+    "senses": [
+      {
+        "meaning": "（形·置于名词后或作表语）昂贵的、贵的",
+        "pos": "形容词",
+        "pattern": "un restaurant cher / être cher",
+        "form": "chère",
+        "fr": "Les loyers augmentent et la vie devient très chère dans cette ville.",
+        "zh": "房租不断上涨，这座城市的生活成本变得很高。"
+      },
+      {
+        "meaning": "（形·置于名词前）亲爱的、敬爱的、珍贵的",
+        "pos": "形容词",
+        "pattern": "Cher ami / ma chère maman",
+        "form": "Cher",
+        "fr": "Cher Paul, merci beaucoup pour ta lettre qui m’a fait très plaisir.",
+        "zh": "亲爱的保罗，非常感谢你的来信，我读了特别开心。"
+      },
+      {
+        "meaning": "（副·不变性数）昂贵地、高价地；代价沉重地",
+        "pos": "副词",
+        "pattern": "coûter cher / payer cher",
+        "form": "cher",
+        "fr": "Ces chaussures coûtent cher, mais elles sont de très bonne qualité.",
+        "zh": "这双鞋很贵，不过质量非常好。"
+      }
+    ]
+  },
+  "chercher": {
+    "pos": "动词",
+    "connection": "源自「绕着圈四处搜寻」的画面：直接接宾语是「寻找」（千万别加 pour！）；搭配 aller / venir 表示跑一趟把人或物找回来，即高频生活义「去接（人）、去取（物）」；接 à + 不定式是「努力设法做」；口语里特意找人麻烦则是「招惹、找茬」。",
+    "senses": [
+      {
+        "meaning": "寻找、查找（直接及物，不加 pour）",
+        "pattern": "chercher quelque chose / quelqu’un",
+        "form": "cherche",
+        "fr": "Je cherche mes lunettes partout depuis dix minutes.",
+        "zh": "我到处找我的眼镜已经找了十分钟了。"
+      },
+      {
+        "meaning": "（aller / venir chercher）去接（人）、去取（物）",
+        "pattern": "aller chercher + 人或物",
+        "form": "chercher",
+        "fr": "Je vais chercher les enfants à l’école à seize heures trente.",
+        "zh": "我下午四点半去学校接孩子。"
+      },
+      {
+        "meaning": "（chercher à + 不定式）设法、试图、力求",
+        "pattern": "chercher à + 动词不定式",
+        "form": "cherche",
+        "fr": "Elle cherche à améliorer son accent en écoutant la radio chaque jour.",
+        "zh": "她每天听广播，力求改善自己的口音。"
+      },
+      {
+        "meaning": "（口语）招惹、挑衅、找茬",
+        "pattern": "chercher quelqu’un / arrête de me chercher",
+        "form": "chercher",
+        "fr": "Il est de mauvaise humeur aujourd’hui, évite de le chercher.",
+        "zh": "他今天心情不好，别去招惹他。"
+      }
+    ]
+  },
+  "chéri": {
+    "pos": "形容词 / 名词·阳性（阴性 chérie）",
+    "connection": "动词 chérir（珍爱）的过去分词，字面是「被深深珍爱着的」。修饰名词时是形容词「心爱的、珍爱的」；加上主有形容词 mon / ma 直接称呼伴侣或孩子，就是法语里最甜的高频爱称「亲爱的、宝贝」。",
+    "senses": [
+      {
+        "meaning": "（形）心爱的、深爱的、最喜爱的",
+        "pos": "形容词",
+        "pattern": "un enfant chéri / son livre chéri",
+        "form": "chéri",
+        "fr": "C’est son petit chat chéri, elle l’emmène partout en vacances.",
+        "zh": "这是她最疼爱的小猫，去哪儿度假都要带着它。"
+      },
+      {
+        "meaning": "（名）亲爱的、宝贝、爱人（阴性 une chérie）",
+        "pos": "名词·阳性／阴性",
+        "pattern": "mon chéri / ma chérie",
+        "form": "chérie",
+        "fr": "Bonjour ma chérie, tu as bien dormi ?",
+        "zh": "早安，亲爱的，你睡得好吗？"
+      }
+    ]
+  }
+}

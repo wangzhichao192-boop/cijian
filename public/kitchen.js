@@ -1,5 +1,5 @@
-import {bindWordPages} from './word-pages.js?v=20261202-s1';
-import {topicWordDetail} from './topics.js?v=20261129-drama2';
+import {bindWordPages} from './word-pages.js?v=20261203-s2';
+import {topicWordDetail} from './topics.js?v=20261203-s2';
 import {escapeHtml as esc} from './core.js?v=20261127-p1';
 import {playRecording,recordingFor,stopAudio} from './audio.js?v=20261129-drama2';
 const groups={methods:'烹饪方法',prep:'备菜动作',tools:'常用厨具',equipment:'厨房设备'};

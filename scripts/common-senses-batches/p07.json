@@ -1,0 +1,893 @@
+{
+  "eau": {
+    "pos": "名词·阴性",
+    "connection": "eau 的核心意象是「流动的液体水」：日常单数指饮用水或液体，放眼江河海洋常用复数 les eaux 表示「水域、水流」，而在香水调配传统中则用来命名各类淡香水与露水（eau de toilette / eau de parfum）。",
+    "senses": [
+      {
+        "meaning": "水（饮用水、自来水、液体）",
+        "pattern": "un verre d'eau / de l'eau fraîche",
+        "form": "eau",
+        "fr": "Tu peux m'apporter un verre d'eau fraîche, s'il te plaît ?",
+        "zh": "能麻烦你给我拿一杯凉水吗？"
+      },
+      {
+        "meaning": "（复数）水域、河水、水流",
+        "pattern": "les eaux de la rivière / les eaux internationales",
+        "form": "eaux",
+        "fr": "Les eaux de cette rivière sont très claires en été.",
+        "zh": "夏天这条河的水非常清澈。"
+      },
+      {
+        "meaning": "香水、花露水（调香类液体）",
+        "pattern": "une eau de toilette / une eau de parfum",
+        "form": "eau",
+        "fr": "Il a offert une eau de parfum à sa mère pour son anniversaire.",
+        "zh": "他送了妈妈一瓶香水作为生日礼物。"
+      }
+    ]
+  },
+  "école": {
+    "pos": "名词·阴性",
+    "connection": "école 源自「聚在一起学习讨论的地方」：最直接指具体的「学校」；同一批追随某种艺术或思想风格的人便构成「学派、流派」；在比喻中，让人成长历练的境遇也被称为人生的「学校」。",
+    "senses": [
+      {
+        "meaning": "学校、专门学院",
+        "pattern": "aller à l'école / une école de musique",
+        "form": "école",
+        "fr": "Les enfants vont à l'école à pied tous les matins.",
+        "zh": "孩子们每天早上步行去上学。"
+      },
+      {
+        "meaning": "学派、流派（思想、艺术、文学）",
+        "pattern": "une école de pensée / l'école impressionniste",
+        "form": "école",
+        "fr": "Ce musée présente plusieurs peintres de l'école impressionniste.",
+        "zh": "这家博物馆展出了多位印象派画家的作品。"
+      },
+      {
+        "meaning": "磨炼的场所、典范（比喻义）",
+        "pattern": "l'école de la vie / faire école",
+        "form": "école",
+        "fr": "Le sport collectif est une excellente école de patience et de respect.",
+        "zh": "团队运动是磨炼耐心与尊重的绝佳课堂。"
+      }
+    ]
+  },
+  "économique": {
+    "pos": "形容词",
+    "connection": "法语用同一个 économique 包办了英语的 economic 和 economical：往宏观看，涉及国家财政与市场运行就是「经济的」；落到日常消费上，帮你精打细算少花钱、省能耗的就是「划算的、节能的」。",
+    "senses": [
+      {
+        "meaning": "经济的、经济学的",
+        "pattern": "la situation économique / une crise économique",
+        "form": "économique",
+        "fr": "Ce journal analyse la situation économique en Europe.",
+        "zh": "这份报纸分析了欧洲的经济形势。"
+      },
+      {
+        "meaning": "划算的、省钱的、节能的",
+        "pattern": "une voiture économique / une solution économique",
+        "form": "économique",
+        "fr": "Prendre le train à l'avance est souvent plus économique que l'avion.",
+        "zh": "提前订火车票通常比坐飞机更省钱。"
+      }
+    ]
+  },
+  "écran": {
+    "pos": "名词·阳性",
+    "connection": "écran 最早指壁炉前用来遮挡热浪的「挡板、屏风」：现代用来投射影像与显示文字的面板成了「屏幕、银幕」；而阻隔阳光或视线的遮挡作用依然活跃，最常见的就是防晒霜 un écran solaire。",
+    "senses": [
+      {
+        "meaning": "屏幕、显示器、电影银幕",
+        "pattern": "un écran d'ordinateur / le grand écran",
+        "form": "écran",
+        "fr": "Ne passe pas trop de temps devant l'écran avant de dormir.",
+        "zh": "睡前别在屏幕前待太久。"
+      },
+      {
+        "meaning": "屏障、遮挡物；（防晒）防护霜",
+        "pattern": "un écran solaire / faire écran",
+        "form": "écran",
+        "fr": "N'oublie pas de mettre de l'écran solaire avant d'aller à la plage.",
+        "zh": "去海滩之前别忘了涂防晒霜。"
+      }
+    ]
+  },
+  "église": {
+    "pos": "名词·阴性",
+    "connection": "小写和大写清晰划分了具体与抽象两面：小写的 une église 是街区里能推门进去参观的「教堂建筑」，大写的 l'Église 则指整个「教会组织或教派机构」。",
+    "senses": [
+      {
+        "meaning": "教堂（建筑物，小写）",
+        "pattern": "une vieille église / la place de l'église",
+        "form": "église",
+        "fr": "Il y a une petite église en pierre au centre du village.",
+        "zh": "村子中央有一座石头砌成的小教堂。"
+      },
+      {
+        "meaning": "教会、宗教机构（常大写 l'Église）",
+        "pattern": "l'Église catholique / l'Église et l'État",
+        "form": "Église",
+        "fr": "En France, la loi de 1905 établit la séparation de l'Église et de l'État.",
+        "zh": "在法国，1905年法律确立了政教分离原则。"
+      }
+    ]
+  },
+  "électrique": {
+    "pos": "形容词",
+    "connection": "électrique 本义指靠电力驱动的「电动的、电力的」；把电流噼啪作响的高压感搬到社交和公共场合，就自然生发出了新闻与口语都很常见的比喻义——气氛「剑拔弩张、充满火药味或高度亢奋」。",
+    "senses": [
+      {
+        "meaning": "电的、电动的、用电驱动的",
+        "pattern": "une voiture électrique / une panne électrique",
+        "form": "électrique",
+        "fr": "Mon voisin vient d'acheter un vélo électrique pour aller au travail.",
+        "zh": "我邻居刚买了一辆电动自行车去上班。"
+      },
+      {
+        "meaning": "（比喻）剑拔弩张的、充满紧张或激情的",
+        "pattern": "une ambiance électrique / une atmosphère électrique",
+        "form": "électrique",
+        "fr": "L'ambiance était électrique dans le stade avant le dernier but.",
+        "zh": "在最后一个进球之前，球场里的气氛紧张得一触即发。"
+      }
+    ]
+  },
+  "électronique": {
+    "pos": "形容词 / 名词·阴性",
+    "connection": "électronique 跨形容词和阴性名词两类用法：作形容词修饰芯片、网络和数字产品（电子的）；直接戴上定冠词 l'électronique 就是一门学科或产业（电子学、电子行业）。",
+    "senses": [
+      {
+        "meaning": "（形）电子的、电子化的、数字的",
+        "pos": "形容词",
+        "pattern": "un courrier électronique / un appareil électronique",
+        "form": "électronique",
+        "fr": "J'ai reçu mon billet électronique par mail ce matin.",
+        "zh": "我今天早上通过邮件收到了电子票。"
+      },
+      {
+        "meaning": "（名·阴）电子学、电子技术、电子产业",
+        "pos": "名词·阴性",
+        "pattern": "étudier l'électronique / le secteur de l'électronique",
+        "form": "électronique",
+        "fr": "Sa sœur étudie l'électronique dans une école d'ingénieurs à Lyon.",
+        "zh": "她姐姐在里昂的一所工程师学院攻读电子学。"
+      }
+    ]
+  },
+  "elle": {
+    "pos": "代词",
+    "connection": "法语没有中性的「它」，一切阴性名词都由 elle 接管，而且 elle 身兼主语代词与重读代词两职——无论放在动词前当主语，还是放在介词后或强调结构里，词形都稳稳保持不变。",
+    "senses": [
+      {
+        "meaning": "（主语代词）她（指代女性）",
+        "pattern": "Elle + 动词",
+        "form": "Elle",
+        "fr": "Elle parle couramment français et espagnol.",
+        "zh": "她法语和西班牙语都说得很流利。"
+      },
+      {
+        "meaning": "（主语代词）它（指代阴性事物或概念）",
+        "pattern": "La maison ? Elle est...",
+        "form": "elle",
+        "fr": "Tu vois cette valise bleue ? Je trouve qu'elle est trop lourde.",
+        "zh": "你看到那个蓝色行李箱了吗？我觉得它太重了。"
+      },
+      {
+        "meaning": "（重读代词）她、它（用于介词后或强调）",
+        "pattern": "avec elle / chez elle / c'est elle",
+        "form": "elle",
+        "fr": "Nous dînons chez elle samedi soir.",
+        "zh": "我们周六晚上去她家吃晚饭。"
+      }
+    ]
+  },
+  "emballage": {
+    "pos": "名词·阳性",
+    "connection": "法语 -age 结尾的名词常同时表示「动作过程」和「动作产生的具体物」：emballage 既指包在商品外面的纸盒袋子（外包装），也指把货品打包装箱的这道工序。",
+    "senses": [
+      {
+        "meaning": "包装物、外包装、包装材料",
+        "pattern": "un emballage en carton / un emballage cadeau",
+        "form": "emballage",
+        "fr": "Ce magasin propose un emballage cadeau gratuit pour les livres.",
+        "zh": "这家店为图书提供免费的礼品包装。"
+      },
+      {
+        "meaning": "包装、打包（动作或工序）",
+        "pattern": "l'emballage des produits",
+        "form": "emballage",
+        "fr": "L'emballage des objets fragiles demande beaucoup de soin.",
+        "zh": "打包易碎物品需要格外细心。"
+      }
+    ]
+  },
+  "emploi": {
+    "pos": "名词·阳性",
+    "connection": "emploi 的共同底色是「投入使用」：公司把人投入岗位就是「工作、职位、就业」；把一个词、一台机器或一段时间投入合理利用就是「用法、使用」（如 mode d'emploi 使用说明书、emploi du temps 日程表）。",
+    "senses": [
+      {
+        "meaning": "工作、职位、就业",
+        "pattern": "chercher un emploi / un emploi à temps plein",
+        "form": "emploi",
+        "fr": "Il a trouvé un emploi dans une start-up juste après son stage.",
+        "zh": "实习刚结束，他就在一家初创公司找到了工作。"
+      },
+      {
+        "meaning": "使用、用法；时间安排",
+        "pattern": "un mode d'emploi / l'emploi d'un mot / un emploi du temps",
+        "form": "emploi",
+        "fr": "Lis bien le mode d'emploi avant d'allumer cette machine à café.",
+        "zh": "开这台咖啡机之前先仔细看看使用说明书。"
+      }
+    ]
+  },
+  "employé": {
+    "pos": "名词·阳/阴 / 形容词",
+    "connection": "employé 是动词 employer 的过去分词：名词化指「被公司雇用的人（职员、雇员）」；直接作形容词则承接 employer 的另一层含义，修饰词语或工具「被使用的、常用的」。",
+    "senses": [
+      {
+        "meaning": "（名）职员、雇员（阳性 un employé / 阴性 une employée）",
+        "pos": "名词·阳/阴",
+        "pattern": "un employé de banque / une employée de bureau",
+        "form": "employée",
+        "fr": "Une employée de la gare nous a indiqué le bon quai.",
+        "zh": "车站的一位女职员给我们指了正确的站台。"
+      },
+      {
+        "meaning": "（形）被使用的、被采用的",
+        "pos": "形容词",
+        "pattern": "un mot très employé / une méthode employée",
+        "form": "employée",
+        "fr": "Cette expression est très employée dans le français parlé.",
+        "zh": "这个表达在法语口语中非常常用。"
+      }
+    ]
+  },
+  "en": {
+    "pos": "介词 / 代词",
+    "connection": "en 由两个不同词源汇合而成：作介词（源自拉丁语 in）放在名词或现在分词前，表空间范围、交通方式、材质、语言、耗时或伴随动作；作代词（源自拉丁语 inde）永远紧贴在动词前面，替身指代「de + 名词」、数量或来源地点。",
+    "senses": [
+      {
+        "meaning": "（介）在……里、去……（阴性国名、月份、季节、年份、无冠词场所）",
+        "pos": "介词",
+        "pattern": "en France / en été / en classe",
+        "form": "en",
+        "fr": "Nous partons en Bretagne en juillet pour voir la mer.",
+        "zh": "我们七月去布列塔尼看海。"
+      },
+      {
+        "meaning": "（介）乘坐（封闭交通工具）；用（语言、材质）",
+        "pos": "介词",
+        "pattern": "en train / en français / en bois",
+        "form": "en",
+        "fr": "Je préfère voyager en train parce que c'est plus confortable.",
+        "zh": "我更喜欢坐火车旅行，因为更舒适。"
+      },
+      {
+        "meaning": "（介）在……时间内完成；一边……一边（副动词）",
+        "pos": "介词",
+        "pattern": "en dix minutes / en + 现在分词",
+        "form": "en",
+        "fr": "Il a lu tout le chapitre en vingt minutes en prenant des notes.",
+        "zh": "他一边记笔记一边用二十分钟读完了整章。"
+      },
+      {
+        "meaning": "（代）代替「de + 名词」或部分冠词、数量词后的名词",
+        "pos": "代词",
+        "pattern": "en vouloir / en prendre deux",
+        "form": "en",
+        "fr": "Ces pommes ont l'air délicieuses, je vais en prendre un kilo.",
+        "zh": "这些苹果看起来真好吃，我要买一公斤。"
+      },
+      {
+        "meaning": "（代）代替「de + 地点」（从那里）",
+        "pos": "代词",
+        "pattern": "en revenir / en sortir",
+        "form": "en",
+        "fr": "Tu vas à la boulangerie ? Non, j'en reviens tout juste.",
+        "zh": "你要去面包店吗？不，我刚从那儿回来。"
+      }
+    ]
+  },
+  "enchanté": {
+    "pos": "形容词 / 感叹词",
+    "connection": "enchanté 字面是「被魔法咒语迷住的」：童话里保留本义「施了魔法的」；用在心情上是欣喜若狂的「非常高兴」；落到法式社交开场白，则成了最经典礼貌的「幸会、很高兴认识您」。",
+    "senses": [
+      {
+        "meaning": "（感叹/客套）幸会、很高兴认识你",
+        "pos": "感叹词",
+        "pattern": "Enchanté(e) ! / Enchanté de faire votre connaissance",
+        "form": "Enchantée",
+        "fr": "Bonjour monsieur, je m'appelle Claire, enchantée de faire votre connaissance !",
+        "zh": "您好先生，我叫克莱尔，很高兴认识您！"
+      },
+      {
+        "meaning": "（形）非常高兴的、欣喜的",
+        "pos": "形容词",
+        "pattern": "être enchanté(e) de quelque chose",
+        "form": "enchantés",
+        "fr": "Les clients sont enchantés de la qualité de ce nouveau restaurant.",
+        "zh": "顾客们对这家新餐厅的品质赞不绝口、非常满意。"
+      },
+      {
+        "meaning": "（形）施了魔法的、奇幻迷人的",
+        "pos": "形容词",
+        "pattern": "une forêt enchantée / un château enchanté",
+        "form": "enchantée",
+        "fr": "Dans ce conte, le héros doit traverser une forêt enchantée.",
+        "zh": "在这个童话故事里，主人公必须穿越一片魔法森林。"
+      }
+    ]
+  },
+  "encore": {
+    "pos": "副词",
+    "connection": "encore 源自「直到此刻仍在延续」：状态一直没停是「仍然、还在」，动作续上一次是「再、又」，数量继续往上加是「更多」，加在比较级前是「更」，而和否定词 pas 结盟就反转为「到现在还没有」。",
+    "senses": [
+      {
+        "meaning": "仍然、还在（状态或动作持续）",
+        "pattern": "Il pleut encore / habiter encore",
+        "form": "encore",
+        "fr": "Il est minuit et la lumière est encore allumée dans son bureau.",
+        "zh": "都半夜十二点了，他办公室的灯还亮着。"
+      },
+      {
+        "meaning": "再一次、又（动作重复）",
+        "pattern": "encore une fois",
+        "form": "encore",
+        "fr": "Excusez-moi, pouvez-vous répéter encore une fois, plus lentement ?",
+        "zh": "打扰一下，您能放慢一点再重复一遍吗？"
+      },
+      {
+        "meaning": "再来一点、更多（数量追加）",
+        "pattern": "encore du / de la / un peu de",
+        "form": "encore",
+        "fr": "Tu veux encore un peu de thé avant de partir ?",
+        "zh": "临走前你还要再来点茶吗？"
+      },
+      {
+        "meaning": "更、愈发（加强比较级）",
+        "pattern": "encore plus / encore mieux",
+        "form": "encore",
+        "fr": "Ce deuxième film est encore meilleur que le premier.",
+        "zh": "这第二部电影比第一部还要精彩。"
+      },
+      {
+        "meaning": "（与 ne ... pas 连用）还没有",
+        "pattern": "ne ... pas encore",
+        "form": "encore",
+        "fr": "Je n'ai pas encore reçu de réponse à mon message.",
+        "zh": "我还没有收到对我那条消息的回复。"
+      }
+    ]
+  },
+  "endroit": {
+    "pos": "名词·阳性",
+    "connection": "endroit 由 en（在）+ droit（正、直）合成：目光正对着的一片空间就是日常最常用的「地方、地点」；而衣物、布料或纸张朝外正对着人的那一面，就是「正面」（与 envers 反面成对）。",
+    "senses": [
+      {
+        "meaning": "地方、地点、场所",
+        "pattern": "un bel endroit / un endroit calme",
+        "form": "endroit",
+        "fr": "Ce petit café près du parc est un endroit idéal pour lire.",
+        "zh": "公园旁这家小咖啡馆是个看书的理想去处。"
+      },
+      {
+        "meaning": "（衣物、布料、纸张的）正面",
+        "pattern": "à l'endroit / remettre à l'endroit",
+        "form": "endroit",
+        "fr": "Remets ton t-shirt à l'endroit, on voit toutes les coutures !",
+        "zh": "把你T恤翻回正面穿吧，缝线全都露在外面啦！"
+      }
+    ]
+  },
+  "enfant": {
+    "pos": "名词·阳/阴",
+    "connection": "enfant 既按年龄看，也按血缘和故土归属看：按年龄指未成年的「儿童、小孩」；按家庭关系指父母所生的「子女」（哪怕已经成年）；按出生地则可在书面语中称某地土生土长的人为「……之子」。",
+    "senses": [
+      {
+        "meaning": "儿童、小孩（未成年人）",
+        "pattern": "un / une enfant / les enfants",
+        "form": "enfants",
+        "fr": "Les enfants jouent au ballon dans la cour après le déjeuner.",
+        "zh": "午饭后孩子们在院子里踢球。"
+      },
+      {
+        "meaning": "儿女、子女（不限年龄）",
+        "pattern": "avoir des enfants / mes enfants",
+        "form": "enfants",
+        "fr": "Mes grands-parents ont quatre enfants qui vivent tous dans des villes différentes.",
+        "zh": "我祖父母有四个儿女，全都住在不同的城市。"
+      },
+      {
+        "meaning": "……之子、土生土长的本地人",
+        "pattern": "un enfant du pays / du quartier",
+        "form": "enfant",
+        "fr": "Tout le monde connaît ce boulanger, c'est un enfant du quartier.",
+        "zh": "这片街区人人都认识这位面包师，他是在这儿土生土长的。"
+      }
+    ]
+  },
+  "enfin": {
+    "pos": "副词 / 感叹词",
+    "connection": "enfin 字面是「走到尽头」：久等之后终于盼来结果是「总算、终于」；条分缕析时放到最后一点收尾是「最后」；而在法语口语里，说到一半觉得太绝对想往回收一收，也会顺口插一句 enfin，意思是「我是说、准确地说、反正吧」。",
+    "senses": [
+      {
+        "meaning": "终于、总算（经过等待或努力）",
+        "pattern": "arriver enfin / Enfin !",
+        "form": "enfin",
+        "fr": "Après trois mois d'attente, elle a enfin obtenu son visa.",
+        "zh": "等了三个月，她终于拿到了签证。"
+      },
+      {
+        "meaning": "最后（列举要点时收尾）",
+        "pattern": "D'abord..., ensuite..., et enfin...",
+        "form": "enfin",
+        "fr": "Nous visiterons d'abord le musée, ensuite le jardin, et enfin la cathédrale.",
+        "zh": "我们先参观博物馆，接着逛花园，最后去大教堂。"
+      },
+      {
+        "meaning": "（口语修正或缓和语气）我是说、准确地说、反正",
+        "pattern": "..., enfin, ...",
+        "form": "enfin",
+        "fr": "Il est très sérieux, enfin, un peu timide au début.",
+        "zh": "他很认真，嗯，我是说刚开始有点害羞。"
+      }
+    ]
+  },
+  "ennuyeux": {
+    "pos": "形容词",
+    "connection": "ennuyeux 涵盖英语 boring 和 annoying 的双重体验：让人提不起兴趣、昏昏欲睡是「无聊乏味」；打乱计划、让人皱眉犯愁的状况则是法语极常用的「麻烦的、讨厌的」。",
+    "senses": [
+      {
+        "meaning": "无聊的、枯燥乏味的",
+        "pattern": "un film ennuyeux / un discours ennuyeux",
+        "form": "ennuyeux",
+        "fr": "J'ai arrêté ce livre au bout de vingt pages, je le trouvais trop ennuyeux.",
+        "zh": "这本书我看了二十页就放下了，觉得太无聊了。"
+      },
+      {
+        "meaning": "麻烦的、令人头疼的、讨厌的",
+        "pattern": "C'est très ennuyeux de...",
+        "form": "ennuyeuse",
+        "fr": "Cette panne de métro est vraiment ennuyeuse, je vais être en retard.",
+        "zh": "这次地铁故障真讨厌，我要迟到了。"
+      }
+    ]
+  },
+  "ensemble": {
+    "pos": "副词 / 名词·阳性",
+    "connection": "ensemble 源自「聚拢在一处」：不带冠词作副词，指人们步调一致「一起」行动；前面加上阳性冠词 un / l'，就成了聚合成型的「整体、一套」，进一步具体指穿搭里的「套装」或音乐里的「乐团、重奏组」。",
+    "senses": [
+      {
+        "meaning": "（副）一起、共同",
+        "pos": "副词",
+        "pattern": "travailler ensemble / vivre ensemble",
+        "form": "ensemble",
+        "fr": "On prépare le dîner ensemble ce soir ?",
+        "zh": "咱们今晚一起做晚饭怎么样？"
+      },
+      {
+        "meaning": "（名·阳）整体、全部、一套、集合",
+        "pos": "名词·阳性",
+        "pattern": "dans l'ensemble / un ensemble de règles",
+        "form": "ensemble",
+        "fr": "Dans l'ensemble, le voyage s'est très bien passé malgré la pluie.",
+        "zh": "总体而言，尽管下了雨，这趟旅行还是非常顺利。"
+      },
+      {
+        "meaning": "（名·阳）套装（服饰）；乐团、重奏组",
+        "pos": "名词·阳性",
+        "pattern": "un bel ensemble / un ensemble de musique",
+        "form": "ensemble",
+        "fr": "Un petit ensemble de jazz jouait sur la place tout l'après-midi.",
+        "zh": "一支小型爵士乐团整个下午都在广场上演奏。"
+      }
+    ]
+  },
+  "entre": {
+    "pos": "介词",
+    "connection": "entre 像一根连线，精准框出两个端点或成员内部的范围：用于地点和时段是「在两者之间」；用于人群是「在彼此当中、私下之间」；用于权衡决策则是「在两项之间做选择」。",
+    "senses": [
+      {
+        "meaning": "在（两者）之间（空间、时间、数值区间）",
+        "pattern": "entre A et B / entre midi et deux heures",
+        "form": "entre",
+        "fr": "La librairie se trouve entre la pharmacie et la boulangerie.",
+        "zh": "书店在药店和面包店之间。"
+      },
+      {
+        "meaning": "在（成员、群体）当中、彼此之间",
+        "pattern": "entre amis / entre nous / entre collègues",
+        "form": "entre",
+        "fr": "Nous avons passé une soirée très détendue entre amis.",
+        "zh": "我们和朋友们一起度过了一个非常轻松的夜晚。"
+      },
+      {
+        "meaning": "在……与……之间（对比或选择）",
+        "pattern": "choisir / hésiter entre ... et ...",
+        "form": "entre",
+        "fr": "J'hésite encore entre le pull bleu et le pull vert.",
+        "zh": "我还在犹豫买蓝色毛衣还是绿色毛衣。"
+      }
+    ]
+  },
+  "entrée": {
+    "pos": "名词·阴性",
+    "connection": "entrée 统管一切「迈入第一步」的事物：踏进大楼和家门的第一处空间是「入口、玄关」；跨过检票口的资格是「入场、门票」；法餐落座后的第一道菜是「前菜」；翻开词典查到的每个词头则是「词条」。",
+    "senses": [
+      {
+        "meaning": "入口、大门、门厅玄关",
+        "pattern": "l'entrée du musée / dans l'entrée",
+        "form": "entrée",
+        "fr": "On se retrouve devant l'entrée principale du théâtre à dix-neuf heures.",
+        "zh": "我们晚上七点在剧院正门入口前碰面。"
+      },
+      {
+        "meaning": "进入、入场；门票、入场券",
+        "pattern": "l'entrée est gratuite / acheter deux entrées",
+        "form": "entrée",
+        "fr": "L'entrée du musée est gratuite le premier dimanche du mois.",
+        "zh": "每个月的第一个周日这家博物馆免费入场。"
+      },
+      {
+        "meaning": "（法餐）前菜、头道菜",
+        "pattern": "prendre une entrée / en entrée",
+        "form": "entrée",
+        "fr": "En entrée, je vais prendre la soupe à l'oignon, s'il vous plaît.",
+        "zh": "前菜请给我来一份洋葱汤。"
+      },
+      {
+        "meaning": "词条、条目（词典、资料库）",
+        "pattern": "une entrée de dictionnaire",
+        "form": "entrées",
+        "fr": "Ce dictionnaire de poche contient plus de trente mille entrées.",
+        "zh": "这本袖珍词典收录了三万多个词条。"
+      }
+    ]
+  },
+  "entreprise": {
+    "pos": "名词·阴性",
+    "connection": "entreprise 来自「亲手扛起某项事务（entreprendre）」：在现代经济社会中最常指具体注册运营的「企业、公司」；在较书面语境中仍保留本义，指一项颇具规模和难度的「事业、计划」。",
+    "senses": [
+      {
+        "meaning": "企业、公司",
+        "pattern": "une grande entreprise / créer une entreprise",
+        "form": "entreprise",
+        "fr": "Elle travaille depuis cinq ans dans une petite entreprise d'architecture.",
+        "zh": "她在一家小型建筑设计公司工作了五年。"
+      },
+      {
+        "meaning": "（较书面）事业、计划、艰巨的举措",
+        "pattern": "une entreprise difficile / ambitieuse",
+        "form": "entreprise",
+        "fr": "Restaurer ce vieux château en deux ans est une entreprise très ambitieuse.",
+        "zh": "在两年内修复这座古堡是一项极具雄心的计划。"
+      }
+    ]
+  },
+  "entretien": {
+    "pos": "名词·阳性",
+    "connection": "entretien 来自 entretenir（持续托住、维系）：两个人在桌前持续交换信息就是「面试、面谈、访谈」；定期给房屋、汽车或设备做检查打理不让它们损耗，就是「保养、维护」。两义在法国生活中同样超高频！",
+    "senses": [
+      {
+        "meaning": "面试、面谈、访谈",
+        "pattern": "un entretien d'embauche / passer un entretien",
+        "form": "entretien",
+        "fr": "J'ai un entretien d'embauche mardi matin pour un poste à Nantes.",
+        "zh": "我周二早上有场求职面试，应聘南特的一个岗位。"
+      },
+      {
+        "meaning": "保养、维护、维修（汽车、房屋、设备）",
+        "pattern": "l'entretien de la voiture / les frais d'entretien",
+        "form": "entretien",
+        "fr": "L'entretien régulier de ton vélo évite beaucoup de réparations coûteuses.",
+        "zh": "定期保养自行车能省去不少昂贵的修理费。"
+      }
+    ]
+  },
+  "envers": {
+    "pos": "介词 / 名词·阳性",
+    "connection": "envers 跨介词和阳性名词两类核心用法：作介词表心理方向，指「对待、对于某人」的态度与义务；作阳性名词指翻转过来的「反面、背面」（à l'envers），比喻义则指光鲜表象背后的「幕后真相、阴暗面」（l'envers du décor）。",
+    "senses": [
+      {
+        "meaning": "（介）对待、对于（人或事物的态度、感情、责任）",
+        "pos": "介词",
+        "pattern": "être gentil / reconnaissant envers quelqu'un",
+        "form": "envers",
+        "fr": "Elle s'est toujours montrée très patiente envers les débutants.",
+        "zh": "她对待初学者一向非常有耐心。"
+      },
+      {
+        "meaning": "（名·阳）反面、背面（与 endroit 相对）",
+        "pos": "名词·阳性",
+        "pattern": "à l'envers / mettre son pull à l'envers",
+        "form": "envers",
+        "fr": "Tu as mis tes chaussettes à l'envers dans ta précipitation.",
+        "zh": "你太匆忙，把袜子都穿反了。"
+      },
+      {
+        "meaning": "（名·阳，比喻）幕后真相、另一面、阴暗面",
+        "pos": "名词·阳性",
+        "pattern": "l'envers du décor",
+        "form": "envers",
+        "fr": "Ce documentaire montre l'envers du décor des grands restaurants parisiens.",
+        "zh": "这部纪录片展现了巴黎顶级餐厅光鲜背后的真实一面。"
+      }
+    ]
+  },
+  "envie": {
+    "pos": "名词·阴性",
+    "connection": "envie 从「盯着看而心生向往」生发出两层情绪：日常最高频的 avoir envie de 非常中性自然，就是单纯的「想做、想吃、渴望」；带有比较心态去看别人拥有的东西，才回归到与英语 envy 对应的「羡慕、嫉妒」。",
+    "senses": [
+      {
+        "meaning": "愿望、想要、兴致（高频短语 avoir envie de）",
+        "pattern": "avoir envie de + 名词 / 不定式",
+        "form": "envie",
+        "fr": "Il fait tellement beau aujourd'hui que j'ai envie d'aller marcher au bord du lac.",
+        "zh": "今天天气太好了，我好想去湖边散步。"
+      },
+      {
+        "meaning": "羡慕、嫉妒",
+        "pattern": "regarder avec envie / faire envie à quelqu'un",
+        "form": "envie",
+        "fr": "Ses photos de vacances en Italie font vraiment envie à tout le bureau.",
+        "zh": "她在意大利度假的照片让全办公室的人都羡慕不已。"
+      }
+    ]
+  },
+  "environnement": {
+    "pos": "名词·阳性",
+    "connection": "environnement 指「环绕着我们的一切条件」：放眼大自然就是「生态环境、环保」；缩小到具体的生活和职场空间，则指身边的「周围环境、工作或学习氛围」。",
+    "senses": [
+      {
+        "meaning": "自然环境、生态环境",
+        "pattern": "protéger l'environnement / le respect de l'environnement",
+        "form": "environnement",
+        "fr": "Trier ses déchets est un geste simple pour protéger l'environnement.",
+        "zh": "垃圾分类是保护环境的一个简单举动。"
+      },
+      {
+        "meaning": "周围环境、社会或工作氛围",
+        "pattern": "un environnement de travail / un environnement calme",
+        "form": "environnement",
+        "fr": "J'aime beaucoup mon nouveau poste, surtout grâce à l'environnement de travail.",
+        "zh": "我非常喜欢我的新岗位，尤其是这里的工作氛围。"
+      }
+    ]
+  },
+  "envoyer": {
+    "pos": "动词",
+    "connection": "envoyer 字面意思是「把人或物送上大路（en + voie）」：送上邮路或网络的是「寄送、发送」信件消息；派人出差、送孩子去学校是「派遣、送去」；体育或日常动作中把球或目光送出去则是「投掷、传出」。",
+    "senses": [
+      {
+        "meaning": "寄送、发送（信件、邮件、消息、包裹）",
+        "pattern": "envoyer un message / un mail / un colis",
+        "form": "envoyé",
+        "fr": "Je t'ai envoyé les photos de notre randonnée hier soir.",
+        "zh": "我昨晚把咱们徒步的照片发给你了。"
+      },
+      {
+        "meaning": "派、派遣、送某人去某处",
+        "pattern": "envoyer quelqu'un en mission / à l'école",
+        "form": "envoie",
+        "fr": "Son entreprise l'envoie souvent en déplacement à Bruxelles.",
+        "zh": "她公司经常派她去布鲁塞尔出差。"
+      },
+      {
+        "meaning": "投掷、传出、发出（球、信号、目光）",
+        "pattern": "envoyer le ballon / un signal",
+        "form": "envoie",
+        "fr": "Le gardien envoie le ballon loin devant vers son attaquant.",
+        "zh": "守门员一脚把球远远传给前面的前锋。"
+      }
+    ]
+  },
+  "épicerie": {
+    "pos": "名词·阴性",
+    "connection": "épicerie 源自中世纪的「香料铺」：走出门看到街角独立的小门店是「食品杂货店、便利小店」；走进法国大型超市里，头顶标牌写着 Épicerie sucrée / salée，指的就是「干货、零食与调味品货区」。",
+    "senses": [
+      {
+        "meaning": "食品杂货店、社区小超市",
+        "pattern": "l'épicerie du coin / aller à l'épicerie",
+        "form": "épicerie",
+        "fr": "Il n'y a plus de lait, je descends vite à l'épicerie du coin.",
+        "zh": "没牛奶了，我赶紧下楼去街角小杂货店买一瓶。"
+      },
+      {
+        "meaning": "杂货干货类商品；（超市）干货调味品区",
+        "pattern": "le rayon épicerie / épicerie fine",
+        "form": "épicerie",
+        "fr": "Tu trouveras l'huile d'olive et les pâtes au rayon épicerie salée.",
+        "zh": "你在咸味干货区就能找到橄榄油和意大利面。"
+      }
+    ]
+  },
+  "époque": {
+    "pos": "名词·阴性",
+    "connection": "époque 用来标定一段带着鲜明印记的岁月：大到历史长河里的「时代、朝代」，小到个人记忆中的「那时候」，还可以指自然界里某种农作物或活动集中出现的「时节、季节」。",
+    "senses": [
+      {
+        "meaning": "时代、历史时期",
+        "pattern": "une autre époque / à l'époque du Moyen Âge",
+        "form": "époque",
+        "fr": "Ce roman décrit la vie quotidienne à Paris à l'époque de la Révolution.",
+        "zh": "这部小说描绘了法国大革命时期巴黎的日常生活。"
+      },
+      {
+        "meaning": "（人生或某阶段的）那时候、时期",
+        "pattern": "à cette époque / à l'époque",
+        "form": "époque",
+        "fr": "À cette époque, je n'avais pas encore de téléphone portable.",
+        "zh": "那时候我还没有手机呢。"
+      },
+      {
+        "meaning": "时节、季节（特产上市或某活动时期）",
+        "pattern": "l'époque des cerises / des vendanges",
+        "form": "époque",
+        "fr": "En juin, c'est enfin l'époque des cerises et des abricots sur le marché.",
+        "zh": "到了六月，集市上终于迎来樱桃和杏子上市的时节。"
+      }
+    ]
+  },
+  "épreuve": {
+    "pos": "名词·阴性",
+    "connection": "épreuve 的内核是「检验成色」：考场和赛场上用来检验水平的单项是「考试科目、比赛项目」；生活里检验人意志力的风波是「考验、磨难」；而在出版与摄影里，正式定稿前用来检验质量的样张就是「校样、印样」。",
+    "senses": [
+      {
+        "meaning": "考试科目、测试环节；体育比赛项目",
+        "pattern": "une épreuve écrite / une épreuve sportive",
+        "form": "épreuve",
+        "fr": "L'épreuve de compréhension orale dure environ vingt-cinq minutes.",
+        "zh": "听力理解测试大约持续二十五分钟。"
+      },
+      {
+        "meaning": "考验、磨难、艰难经历",
+        "pattern": "traverser une dure épreuve / mettre à l'épreuve",
+        "form": "épreuve",
+        "fr": "Cette maladie a été une dure épreuve pour toute la famille.",
+        "zh": "这场病对全家人来说都是一次严峻的考验。"
+      },
+      {
+        "meaning": "（印刷、出版）校样、印样",
+        "pattern": "corriger les épreuves d'un livre",
+        "form": "épreuves",
+        "fr": "L'auteure relit les dernières épreuves de son roman avant l'impression.",
+        "zh": "女作者正在印刷前通读她小说的最后一份校样。"
+      }
+    ]
+  },
+  "équipe": {
+    "pos": "名词·阴性",
+    "connection": "équipe 源自「同乘一船、分工协作的水手班底」：搬进公司与科研就是「团队、小组」，搬进绿茵场和体育馆就是「运动队、球队」，而在医院、工厂里按班次轮换的一组工作人员也叫 une équipe。",
+    "senses": [
+      {
+        "meaning": "团队、工作小组",
+        "pattern": "travailler en équipe / l'esprit d'équipe",
+        "form": "équipe",
+        "fr": "J'aime travailler en équipe parce qu'on partage facilement de bonnes idées.",
+        "zh": "我喜欢团队合作，因为大家很容易碰撞出好点子。"
+      },
+      {
+        "meaning": "运动队、球队",
+        "pattern": "l'équipe de France / une équipe de football",
+        "form": "équipe",
+        "fr": "Toute la ville soutient l'équipe locale pour la finale de samedi.",
+        "zh": "全城都在为本地球队周六的决赛加油助威。"
+      },
+      {
+        "meaning": "（医院、工厂等）班次、轮班组",
+        "pattern": "l'équipe de nuit / l'équipe du matin",
+        "form": "équipe",
+        "fr": "L'équipe de nuit arrive à vingt-deux heures pour assurer la relève à l'hôpital.",
+        "zh": "夜班组晚上十点到医院接班。"
+      }
+    ]
+  },
+  "espagnol": {
+    "pos": "形容词 / 名词·阳性 / 名词·人称",
+    "connection": "和法语所有国籍语言词一样，espagnol 一词担三任，全靠大小写和冠词区分：小写修饰名词是形容词「西班牙的」；小写配阳性冠词指「西班牙语」；首字母大写配冠词才指活生生的「西班牙人」。",
+    "senses": [
+      {
+        "meaning": "（形）西班牙的、西班牙语的",
+        "pos": "形容词",
+        "pattern": "la cuisine espagnole / un film espagnol",
+        "form": "espagnole",
+        "fr": "Nous avons découvert la cuisine espagnole pendant notre séjour à Séville.",
+        "zh": "我们在塞维利亚逗留期间体验了西班牙美食。"
+      },
+      {
+        "meaning": "（名·阳）西班牙语（小写）",
+        "pos": "名词·阳性",
+        "pattern": "parler espagnol / apprendre l'espagnol",
+        "form": "espagnol",
+        "fr": "Elle apprend l'espagnol depuis deux ans pour voyager en Amérique latine.",
+        "zh": "为了去拉丁美洲旅行，她学西班牙语已经两年了。"
+      },
+      {
+        "meaning": "（名·人称）西班牙人（大写 Espagnol / Espagnole）",
+        "pos": "名词·人称",
+        "pattern": "un Espagnol / une Espagnole",
+        "form": "Espagnols",
+        "fr": "Les Espagnols dînent généralement plus tard que les Français.",
+        "zh": "西班牙人吃晚饭通常比法国人晚。"
+      }
+    ]
+  },
+  "espèce": {
+    "pos": "名词·阴性",
+    "connection": "espèce 来自「看得见的类别与样式」：日常泛指「种类、一种……」；自然科学中特指「生物物种」；而在中世纪，按法定样式铸造的真金白银硬币被叫作 des espèces，于是复数形式一路沿用成了今天收银台天天说的「现金」。",
+    "senses": [
+      {
+        "meaning": "种类、类型（常用于 une espèce de）",
+        "pattern": "une espèce de / toutes espèces de",
+        "form": "espèce",
+        "fr": "On entendait une espèce de bruit étrange dans le grenier.",
+        "zh": "阁楼里传来一种奇怪的声响。"
+      },
+      {
+        "meaning": "（生物）物种",
+        "pattern": "une espèce menacée / une espèce animale",
+        "form": "espèces",
+        "fr": "Ce parc naturel protège plusieurs espèces d'oiseaux rares.",
+        "zh": "这座自然公园保护着好几种珍稀鸟类物种。"
+      },
+      {
+        "meaning": "（复数 des espèces）现金、现钞",
+        "pattern": "payer en espèces / retirer des espèces",
+        "form": "espèces",
+        "fr": "Cette petite boulangerie n'accepte pas la carte, il faut payer en espèces.",
+        "zh": "这家小面包店不收银行卡，必须付现金。"
+      }
+    ]
+  },
+  "est": {
+    "pos": "名词·阳性 / 形容词",
+    "connection": "方位词 est（借自古英语 east，读 [ɛst]）既作阳性名词指「东方、东部」，也常作不变形容词跟在名词后表「东部的、朝东的」；务必与动词 être 的同形变位 il est（读 [ɛ]）区分开。",
+    "senses": [
+      {
+        "meaning": "（名·阳）东方、东部",
+        "pos": "名词·阳性",
+        "pattern": "à l'est / dans l'est de la France",
+        "form": "est",
+        "fr": "Strasbourg se trouve dans l'est de la France, près de la frontière allemande.",
+        "zh": "斯特拉斯堡位于法国东部，靠近德国边境。"
+      },
+      {
+        "meaning": "（形，不变性数）东部的、东边的",
+        "pos": "形容词",
+        "pattern": "la côte est / la partie est",
+        "form": "est",
+        "fr": "Un vent frais souffle aujourd'hui sur toute la côte est.",
+        "zh": "今天整片东海岸都吹着凉爽的风。"
+      }
+    ]
+  },
+  "état": {
+    "pos": "名词·阳性",
+    "connection": "état 与英语 state 同源，核心是「立在那里的状况」：小写 un état 指人、物或物理的「状态、状况」，并衍生出固定短语 être en état de（具备……状态/能力）；首字母大写 un État 则指屹立的政治实体「国家、政权或联邦州」。",
+    "senses": [
+      {
+        "meaning": "状态、状况（小写 un état）",
+        "pattern": "en bon état / l'état de santé",
+        "form": "état",
+        "fr": "J'ai acheté ce vélo d'occasion, mais il est en très bon état.",
+        "zh": "这辆自行车是我买二手的，但成色状态非常好。"
+      },
+      {
+        "meaning": "国家、国家政权、政府；联邦州（大写 un État）",
+        "pattern": "l'État français / un chef d'État / les États-Unis",
+        "form": "État",
+        "fr": "En France, l'État finance une grande partie des universités publiques.",
+        "zh": "在法国，国家资助了公立大学的大部分经费。"
+      },
+      {
+        "meaning": "（短语）具备……的状态或条件",
+        "pattern": "être en état de + 不定式",
+        "form": "état",
+        "fr": "Tu es trop fatigué ce soir, tu n'es pas en état de conduire.",
+        "zh": "你今晚太累了，状态不适合开车。"
+      }
+    ]
+  }
+}

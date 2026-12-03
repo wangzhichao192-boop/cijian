@@ -1,5 +1,5 @@
-import {createTopics} from './topics.js?v=20261129-drama2';
-import {createKitchen} from './kitchen.js?v=20261129-drama2';
+import {createTopics} from './topics.js?v=20261203-s2';
+import {createKitchen} from './kitchen.js?v=20261203-s2';
 import {stopAudio} from './audio.js?v=20261129-drama2';
 export function createTopicHub({translation,wordPages,prepareTopic=()=>Promise.resolve(true),assetVersion=''}){
  const body=createTopics({wordPages,assetVersion}),kitchen=createKitchen({translation,wordPages,assetVersion});let active=new URLSearchParams(location.search).get('topic')==='kitchen'?'kitchen':'body',host,ticket=0;

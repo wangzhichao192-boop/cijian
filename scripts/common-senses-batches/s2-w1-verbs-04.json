@@ -1,0 +1,1391 @@
+{
+  "lever": {
+    "pos": "动词",
+    "connection": "核心画面是「把东西往上抬起、离开原来的低位」：抬手抬头是 lever la main / les yeux，早上把自己从床上抬起来就是 se lever（起床），太阳或风升起来也是 se lever；把压在上面的限制或疑虑搬开，就引申出「解除、消除」；名词 le lever 则指「起床时刻」或「日出」。",
+    "senses": [
+      {
+        "pos": "动词",
+        "meaning": "举起、抬起（手、头、眼睛、物体）",
+        "pattern": "lever la main / la tête / les yeux",
+        "form": "lève",
+        "fr": "L’élève lève la main pour poser une question au professeur.",
+        "zh": "学生举起手向老师提问。"
+      },
+      {
+        "pos": "动词",
+        "meaning": "起床；站起来（反身动词，复合时态用 être）",
+        "pattern": "se lever tôt / se lever de table",
+        "form": "lève",
+        "fr": "En semaine, je me lève tous les matins à sept heures.",
+        "zh": "工作日我每天早上七点起床。"
+      },
+      {
+        "pos": "动词",
+        "meaning": "（太阳、月亮）升起；（风、雾）刮起、散开",
+        "pattern": "le soleil se lève / le vent se lève",
+        "form": "lève",
+        "fr": "En été, le soleil se lève très tôt sur la côte.",
+        "zh": "夏天，海边的太阳升得很早。"
+      },
+      {
+        "pos": "动词",
+        "meaning": "解除、取消（禁令、限制）；消除（疑虑）；（面团）发酵",
+        "pattern": "lever une interdiction / lever un doute",
+        "form": "levé",
+        "fr": "Son explication claire a vite levé tous nos doutes.",
+        "zh": "她清晰的解释很快消除了我们所有的疑虑。"
+      },
+      {
+        "pos": "名词·阳性",
+        "meaning": "起床时刻；日出（le lever）",
+        "pattern": "le lever du soleil / dès le lever",
+        "form": "lever",
+        "fr": "Nous sommes sortis sur la plage pour voir le lever du soleil.",
+        "zh": "我们走到沙滩上看日出。"
+      }
+    ]
+  },
+  "lire": {
+    "pos": "动词",
+    "connection": "核心动作是「逐字逐符号辨认并读懂其中的信息」：看书看报是阅读，出声念给别人听是朗读，面对地图、乐谱或眼神时是识读看懂，放到数码设备身上则成了读取或播放文件。",
+    "senses": [
+      {
+        "meaning": "阅读、看（书、报、文章、信息）",
+        "pattern": "lire un livre / le journal / un message",
+        "form": "lis",
+        "fr": "Je lis toujours quelques pages d’un roman avant de dormir.",
+        "zh": "睡前我总会读上几页小说。"
+      },
+      {
+        "meaning": "朗读、念出来",
+        "pattern": "lire à voix haute / lire une histoire à quelqu’un",
+        "form": "lit",
+        "fr": "Le soir, elle lit une petite histoire à sa fille.",
+        "zh": "晚上她会给女儿念一个小故事。"
+      },
+      {
+        "meaning": "识读、看懂（地图、乐谱、时间、神情）",
+        "pattern": "lire une carte / lire la musique / lire dans les yeux",
+        "form": "lire",
+        "fr": "Mon frère sait très bien lire une carte routière.",
+        "zh": "我哥哥很会看公路地图。"
+      },
+      {
+        "meaning": "（设备）读取、播放（文件、光盘、视频）",
+        "pattern": "lire un fichier / un disque / une vidéo",
+        "form": "lit",
+        "fr": "Ce logiciel lit facilement ce format de fichier audio.",
+        "zh": "这款软件可以轻松播放这种音频文件格式。"
+      }
+    ]
+  },
+  "manger": {
+    "pos": "动词",
+    "connection": "从最具体的「张嘴咀嚼进食」出发：带食物作宾语是吃某物，不带宾语直接表示吃饭用餐；引申到抽象事物时，像被一口口吃掉一样，表示消耗、吞噬预算，或紧张说话时含糊吞字。",
+    "senses": [
+      {
+        "meaning": "吃（某种食物）",
+        "pattern": "manger + 食物（常配部分冠词 du / de la / des）",
+        "form": "mange",
+        "fr": "À midi, je mange souvent une salade et un peu de pain.",
+        "zh": "中午我常吃一份沙拉和一点面包。"
+      },
+      {
+        "meaning": "吃饭、用餐（不及物）",
+        "pattern": "manger au restaurant / manger chez des amis",
+        "form": "mangeons",
+        "fr": "Ce soir, nous mangeons dans un petit bistrot près du parc.",
+        "zh": "今晚我们在公园附近的一家小酒馆吃饭。"
+      },
+      {
+        "meaning": "消耗、吞噬（钱、时间）；含糊吞字（manger ses mots）",
+        "pattern": "manger son budget / manger ses mots",
+        "form": "mange",
+        "fr": "Quand il parle trop vite, il mange la fin de ses mots.",
+        "zh": "他说得太快时，总会把词尾吞掉。"
+      }
+    ]
+  },
+  "manifester": {
+    "pos": "动词",
+    "connection": "核心画面是「把原本藏在里面的东西公开摆到明面上」：个人把兴趣、情绪或态度亮出来是「表现、表达」，大批人走上街头公开表达诉求是「游行示威」，换成反身 se manifester 则是症状、问题或某人自己「显现出来、主动露面」。",
+    "senses": [
+      {
+        "meaning": "表现出、显露出、表达（兴趣、感情、意愿）",
+        "pattern": "manifester de l’intérêt / sa joie / son désaccord",
+        "form": "manifesté",
+        "fr": "Plusieurs clients ont manifesté un grand intérêt pour ce projet.",
+        "zh": "好几位客户都对这个项目表现出了浓厚兴趣。"
+      },
+      {
+        "meaning": "参加游行示威、上街抗议",
+        "pattern": "manifester dans la rue / manifester contre + 名词",
+        "form": "manifestent",
+        "fr": "Des milliers d’étudiants manifestent aujourd’hui dans le centre-ville.",
+        "zh": "成千上万的学生今天在市中心游行示威。"
+      },
+      {
+        "meaning": "显现、发作；主动联系、露面（反身 se manifester）",
+        "pattern": "se manifester par / ne pas se manifester",
+        "form": "manifestez",
+        "fr": "Si vous êtes intéressé par cette offre, manifestez-vous avant vendredi.",
+        "zh": "如果您对这个岗位感兴趣，请在周五前主动联系我们。"
+      }
+    ]
+  },
+  "marcher": {
+    "pos": "动词",
+    "connection": "从双脚一步一步「踩踏迈进」的核心动作延展：人用双脚移动是走路，脚不小心落到某物上是踩到，机器零件像钟表一样一格格走起来就是正常运转、方案行得通；口语里一口答应「我也跟着走」就是赞同、成交。",
+    "senses": [
+      {
+        "meaning": "走路、步行、徒步",
+        "pattern": "marcher vite / marcher à pied / marcher pendant une heure",
+        "form": "marché",
+        "fr": "Nous avons marché pendant deux heures le long de la rivière.",
+        "zh": "我们沿着河边走了两个小时。"
+      },
+      {
+        "meaning": "（机器、系统、办法）正常运转、起作用、行得通",
+        "pattern": "ça marche / ne plus marcher",
+        "form": "marche",
+        "fr": "L’ascenseur ne marche pas ce matin, il faut prendre l’escalier.",
+        "zh": "今天早上电梯坏了，得走楼梯。"
+      },
+      {
+        "meaning": "踩到、踏上",
+        "pattern": "marcher sur + 名词",
+        "form": "marchez",
+        "fr": "Attention, ne marchez pas sur la pelouse fraîchement tondue.",
+        "zh": "小心，别踩在刚修剪过的草坪上。"
+      },
+      {
+        "meaning": "（口语）赞同、成交、没问题；吃这一套",
+        "pattern": "Ça marche ! / Je marche !",
+        "form": "marche",
+        "fr": "On se retrouve à dix-huit heures devant la gare ? — D’accord, ça marche !",
+        "zh": "我们六点在火车站前碰头？——好，没问题！"
+      }
+    ]
+  },
+  "mettre": {
+    "pos": "动词",
+    "connection": "mettre 的核心是「让物体、人或时间进入某个位置或状态」：把物放到桌上或袋里是放，把衣服放到身上是穿戴，把一段时长放进行程里是花费时间，把电器调到工作状态是打开，把自己放进某个动作里（se mettre à）就是开始动手做。",
+    "senses": [
+      {
+        "meaning": "放、放置、摆放（进/上某处）",
+        "pattern": "mettre quelque chose sur / dans + 地点 / mettre la table",
+        "form": "mets",
+        "fr": "Je mets toujours mes clés dans la petite poche de mon sac.",
+        "zh": "我总是把钥匙放在包的小口袋里。"
+      },
+      {
+        "meaning": "穿、戴（衣服、鞋、帽子、眼镜）",
+        "pattern": "mettre un manteau / des chaussures / ses lunettes",
+        "form": "Mets",
+        "fr": "Mets ton écharpe, il fait beaucoup plus froid dehors.",
+        "zh": "戴上围巾吧，外面冷多了。"
+      },
+      {
+        "meaning": "花费、需要（多少时间做某事）",
+        "pattern": "mettre + 时长 + pour / à + 不定式",
+        "form": "met",
+        "fr": "Le train met environ deux heures pour aller de Paris à Lyon.",
+        "zh": "火车从巴黎到里昂大约需要两个小时。"
+      },
+      {
+        "meaning": "打开、放（音乐、电视、暖气）",
+        "pattern": "mettre la musique / la radio / le chauffage",
+        "form": "mettre",
+        "fr": "Tu peux mettre un peu de musique pendant qu’on cuisine ?",
+        "zh": "我们做饭的时候，你能放点音乐吗？"
+      },
+      {
+        "meaning": "使处于某种状态（搭配介词 en / à）",
+        "pattern": "mettre en colère / mettre au courant / mettre en place",
+        "form": "mis",
+        "fr": "Sa remarque injuste l’a vraiment mis en colère.",
+        "zh": "他那句不公平的话真把她惹火了。"
+      },
+      {
+        "meaning": "开始做某事；站到／坐到某处（反身 se mettre）",
+        "pattern": "se mettre à + 不定式或名词 / se mettre au travail",
+        "form": "mis",
+        "fr": "Tout à coup, il s’est mis à pleuvoir très fort.",
+        "zh": "突然间下起了大雨。"
+      }
+    ]
+  },
+  "mijoter": {
+    "pos": "动词",
+    "connection": "从法式炖锅里「盖上盖子小火慢慢煨出香味」的画面，俏皮地引申到人际口语里——像关起门慢慢闷着一锅主意一样，表示「暗中筹划、盘算、酝酿什么点子或惊喜」。",
+    "senses": [
+      {
+        "meaning": "小火慢炖、煨煮",
+        "pattern": "mijoter à feu doux / faire mijoter un plat",
+        "form": "mijote",
+        "fr": "Le bœuf bourguignon mijote doucement depuis deux heures.",
+        "zh": "勃艮第红酒炖牛肉已经小火慢炖了两个小时。"
+      },
+      {
+        "meaning": "（口语）暗中盘算、酝酿、密谋（惊喜或点子）",
+        "pattern": "mijoter quelque chose / Qu’est-ce que tu mijotes ?",
+        "form": "mijotes",
+        "fr": "Tu as un sourire mystérieux : qu’est-ce que tu nous mijotes pour samedi ?",
+        "zh": "你笑得这么神秘，周六你在给我们筹划什么惊喜呢？"
+      }
+    ]
+  },
+  "moderniser": {
+    "pos": "动词",
+    "connection": "由 moderne（现代的）直接派生动词：及物用法指主动对老旧设备、建筑或制度进行现代化升级改造，反身 se moderniser 则指某个城市、行业或企业顺应时代自行更新换代。",
+    "senses": [
+      {
+        "meaning": "使现代化、升级改造（设备、系统、设施）",
+        "pattern": "moderniser un réseau / une usine / un service",
+        "form": "moderniser",
+        "fr": "La ville va moderniser tout son réseau de transports en commun.",
+        "zh": "这座城市将全面升级改造公共交通网络。"
+      },
+      {
+        "meaning": "实现现代化、跟上时代（反身 se moderniser）",
+        "pattern": "se moderniser rapidement / grâce au numérique",
+        "form": "modernise",
+        "fr": "Cette vieille librairie se modernise en lançant un site de commande en ligne.",
+        "zh": "这家老书店通过推出网上下单网站实现了现代化转型。"
+      }
+    ]
+  },
+  "monter": {
+    "pos": "动词",
+    "connection": "所有义项共享「向上走、立起来」的立体方向：人往高处走是上楼爬山，踏进车厢是上车，温度物价往上爬是上涨（不及物均用 être）；后面接物品时转为及物「把东西搬上去」或「把散件架立起来组装／创办」（均改用 avoir）。",
+    "senses": [
+      {
+        "meaning": "上去、上楼、爬上（不及物，助动词用 être）",
+        "pattern": "monter au premier étage / monter sur la colline",
+        "form": "monté",
+        "fr": "Je suis monté au quatrième étage à pied pour faire un peu d’exercice.",
+        "zh": "为了稍微锻炼一下，我走楼梯上了五楼。"
+      },
+      {
+        "meaning": "上车、登船、上飞机（不及物，助动词用 être）",
+        "pattern": "monter dans le bus / le train / la voiture",
+        "form": "montez",
+        "fr": "Dépêchez-vous, montez vite dans le train avant que les portes ne ferment !",
+        "zh": "快点，趁车门还没关赶紧上火车！"
+      },
+      {
+        "meaning": "（价格、气温、水位、音量）上升、上涨",
+        "pattern": "les prix montent / monter le son",
+        "form": "montée",
+        "fr": "La température est montée jusqu’à trente degrés cet après-midi.",
+        "zh": "今天下午气温升到了三十度。"
+      },
+      {
+        "meaning": "把……搬上去、提上去（及物，助动词改用 avoir）",
+        "pattern": "monter les valises / les courses",
+        "form": "monté",
+        "fr": "Il a monté toutes les valises dans la chambre.",
+        "zh": "他把所有行李箱都搬进了楼上房间。"
+      },
+      {
+        "meaning": "组装、搭起；创办、筹建（及物，助动词用 avoir）",
+        "pattern": "monter un meuble / une tente / une entreprise",
+        "form": "monter",
+        "fr": "Nous avons mis une heure à monter cette nouvelle armoire.",
+        "zh": "我们花了一个小时才组装好这个新衣柜。"
+      },
+      {
+        "meaning": "骑（马）；排演（戏剧）、剪辑（影片）",
+        "pattern": "monter à cheval / monter un film / une pièce",
+        "form": "monte",
+        "fr": "Depuis son enfance, elle monte à cheval tous les dimanches.",
+        "zh": "从小到大，她每个周日都会去骑马。"
+      }
+    ]
+  },
+  "montrer": {
+    "pos": "动词",
+    "connection": "核心动作是「把某个对象摆到对方眼前让其看见」：拿给别人看是展示出示，伸手指过去是指路指出，拿事实和数据摆在面前是表明证明，而反身 se montrer 则是把自己的一面展现在别人面前，即「露面」或「表现得……」。",
+    "senses": [
+      {
+        "meaning": "给……看、展示、出示（证件、照片、物品）",
+        "pattern": "montrer quelque chose à quelqu’un",
+        "form": "montrer",
+        "fr": "Peux-tu me montrer les photos de ton voyage en Bretagne ?",
+        "zh": "你能给我看看你去布列塔尼旅行的照片吗？"
+      },
+      {
+        "meaning": "指给……看、指出（方向、人或位置）",
+        "pattern": "montrer le chemin / montrer du doigt",
+        "form": "montré",
+        "fr": "Un passant très aimable nous a montré le chemin de la gare.",
+        "zh": "一位非常热心的路人给我们指了去火车站的路。"
+      },
+      {
+        "meaning": "表明、证明、显露出",
+        "pattern": "montrer que + 从句 / montrer son intérêt",
+        "form": "montre",
+        "fr": "Cette étude montre que le télétravail change nos habitudes.",
+        "zh": "这项研究表明远程办公正在改变我们的习惯。"
+      },
+      {
+        "meaning": "表现得……；露面、现身（反身 se montrer）",
+        "pattern": "se montrer + 形容词（patient / généreux / efficace）",
+        "form": "montré",
+        "fr": "Malgré le retard du vol, il s’est montré très calme.",
+        "zh": "尽管航班延误了，他还是表现得非常冷静。"
+      }
+    ]
+  },
+  "naître": {
+    "pos": "动词",
+    "connection": "核心画面是「生命或事物第一次来到世上」：用在人和动物身上是出生，用在想法、项目、感情或河流源头时，则自然引申为诞生、产生或发源。",
+    "senses": [
+      {
+        "meaning": "（人、动物）出生（复合过去时用 être）",
+        "pattern": "être né(e) à + 地点 / en + 年份",
+        "form": "née",
+        "fr": "Ma grand-mère est née dans un petit village du sud de la France.",
+        "zh": "我外婆出生在法国南部的一个小村庄。"
+      },
+      {
+        "meaning": "（想法、项目、感情、河流）诞生、产生、发源",
+        "pattern": "naître de + 名词 / voir naître",
+        "form": "né",
+        "fr": "Ce beau projet est né d’une simple discussion entre amis.",
+        "zh": "这个很棒的项目源自朋友们之间一次随意的聊天。"
+      }
+    ]
+  },
+  "noter": {
+    "pos": "动词",
+    "connection": "从「随手做个标记（note）」出发，延伸出三个极常用的日常场景：拿笔写下来备忘是记下，在心里划重点发现某事是注意到，老师在考卷顶上写下分数作标记则是评分打分。",
+    "senses": [
+      {
+        "meaning": "记下、记录、做笔记",
+        "pattern": "noter une adresse / un numéro / un rendez-vous",
+        "form": "note",
+        "fr": "Attends une seconde, je note ton nouveau numéro dans mon téléphone.",
+        "zh": "等一下，我把你的新号码记在手机里。"
+      },
+      {
+        "meaning": "注意到、留意到（书面或正式表述）",
+        "pattern": "noter que + 从句 / il faut noter que",
+        "form": "note",
+        "fr": "On note une nette baisse des températures depuis hier soir.",
+        "zh": "人们注意到从昨晚开始气温明显下降。"
+      },
+      {
+        "meaning": "给……打分、评分（考试、服务、餐厅）",
+        "pattern": "noter un devoir / noter sur vingt",
+        "form": "noté",
+        "fr": "Les clients ont très bien noté ce restaurant sur Internet.",
+        "zh": "客人们在网上给这家餐厅打了很高的分。"
+      }
+    ]
+  },
+  "obtenir": {
+    "pos": "动词",
+    "connection": "由 ob-（朝向目标）+ tenir（握住）构成，核心强调「经过申请、努力、协商或操作之后，终于拿到手」：拿到证件文凭是获得，谈成回复或同意是得到，实验或工序产出某结果则是制得。",
+    "senses": [
+      {
+        "meaning": "获得、取得（证件、文凭、职位、成绩）",
+        "pattern": "obtenir un visa / un diplôme / un rendez-vous",
+        "form": "obtenu",
+        "fr": "Après trois mois de démarches, elle a enfin obtenu son visa.",
+        "zh": "经过三个月的申请手续，她终于拿到了签证。"
+      },
+      {
+        "meaning": "得到、争取到（答复、同意、信息、好结果）",
+        "pattern": "obtenir une réponse / l’accord de quelqu’un",
+        "form": "obtenir",
+        "fr": "Nous espérons obtenir une réponse claire avant la fin de la semaine.",
+        "zh": "我们希望在这周末之前得到一个明确的答复。"
+      },
+      {
+        "meaning": "制得、调出、得出（混合物、效果或数据）",
+        "pattern": "obtenir un mélange / un bon résultat",
+        "form": "obtenir",
+        "fr": "Mélangez bien la farine et les œufs pour obtenir une pâte lisse.",
+        "zh": "把面粉和鸡蛋充分搅匀，以得到细腻顺滑的面糊。"
+      }
+    ]
+  },
+  "occuper": {
+    "pos": "动词",
+    "connection": "核心画面是「抢先占住一个位置、时间或注意力」：人或东西占着座位或时段是占用，人占着工作岗位是担任，某事占住别人的心思精力是使忙碌；变成反身 s’occuper de 则是「让自己全心投入去打理某事或某人」，即照看、负责、处理。",
+    "senses": [
+      {
+        "meaning": "占用（空间、座位、时间）",
+        "pattern": "occuper une place / toute la journée",
+        "form": "occupe",
+        "fr": "Ce grand canapé occupe presque la moitié du salon.",
+        "zh": "这张大沙发占了差不多半个客厅。"
+      },
+      {
+        "meaning": "担任（职位、职务）；居住于、占领（场所）",
+        "pattern": "occuper un poste / un appartement",
+        "form": "occupe",
+        "fr": "Depuis l’an dernier, elle occupe un poste de responsable marketing.",
+        "zh": "从去年起，她担任市场主管一职。"
+      },
+      {
+        "meaning": "使……有事做、让……忙起来（打发时间）",
+        "pattern": "occuper les enfants / occuper son temps libre",
+        "form": "occuper",
+        "fr": "J’ai apporté des jeux de société pour occuper les enfants pendant le trajet.",
+        "zh": "我带了桌游，好让孩子们在路上有点事做。"
+      },
+      {
+        "meaning": "照看、负责、处理；忙于（反身 s’occuper de）",
+        "pattern": "s’occuper de quelqu’un / de quelque chose",
+        "form": "occupe",
+        "fr": "Ne t’inquiète pas pour les billets de train, je m’en occupe ce soir.",
+        "zh": "火车票别担心，今晚我来负责搞定。"
+      }
+    ]
+  },
+  "offrir": {
+    "pos": "动词",
+    "connection": "核心画面是「双手慷慨地把好东西端到面前」：主动免费送给别人是赠送或请客，地方或岗位自带好条件是提供、呈现出；端给自己享受（s’offrir）就是犒劳自己买东西，机会自己端到眼前（s’offrir à）则是机会来临。",
+    "senses": [
+      {
+        "meaning": "赠送、送（礼物）；请客买单",
+        "pattern": "offrir un cadeau / un café à quelqu’un",
+        "form": "offert",
+        "fr": "Pour son anniversaire, ses amis lui ont offert un beau vélo.",
+        "zh": "她过生日时，朋友们送了她一辆漂亮的自行车。"
+      },
+      {
+        "meaning": "提供、给予（机会、工作、条件）；呈现（风景）",
+        "pattern": "offrir une occasion / offrir une belle vue sur",
+        "form": "offre",
+        "fr": "La terrasse de cet hôtel offre une vue magnifique sur la mer.",
+        "zh": "这家酒店的露台可以看到绝美的海景。"
+      },
+      {
+        "meaning": "犒劳自己、给自己买（反身 s’offrir）",
+        "pattern": "s’offrir des vacances / un bon repas",
+        "form": "offrir",
+        "fr": "Après ce gros projet, je vais m’offrir un week-end à la montagne.",
+        "zh": "做完这个大项目后，我要犒劳自己去山里度个周末。"
+      },
+      {
+        "meaning": "（机会、出路）呈现在眼前、出现（反身 s’offrir à）",
+        "pattern": "une occasion / une possibilité s’offre à quelqu’un",
+        "form": "offre",
+        "fr": "Une occasion pareille ne s’offre pas tous les jours.",
+        "zh": "这样的好机会可不是天天都有的。"
+      }
+    ]
+  },
+  "organiser": {
+    "pos": "动词",
+    "connection": "核心画面是「像人体器官协同工作一样，把人、时间和事务安排得井井有条」：筹划一场聚会或旅行是组织筹办，把日程和书桌理顺是规划整理，大家各自商量怎么分工配合则是反身 s’organiser。",
+    "senses": [
+      {
+        "meaning": "组织、筹办（活动、会议、旅行、聚会）",
+        "pattern": "organiser une fête / un voyage / une réunion",
+        "form": "organisons",
+        "fr": "Nous organisons une petite fête samedi soir pour son départ.",
+        "zh": "我们周六晚上为他的离别办一个小聚会。"
+      },
+      {
+        "meaning": "安排、规划、整理得井井有条",
+        "pattern": "organiser sa journée / son travail / son temps",
+        "form": "organiser",
+        "fr": "Avec un agenda clair, j’arrive mieux à organiser ma semaine.",
+        "zh": "有了一份清晰的日程表，我能更好地安排一周的工作。"
+      },
+      {
+        "meaning": "自行安排、分工配合（反身 s’organiser）",
+        "pattern": "s’organiser pour + 不定式",
+        "form": "organiser",
+        "fr": "On va s’organiser pour que chacun apporte un plat différent.",
+        "zh": "咱们分工安排一下，每人带一道不一样的菜。"
+      }
+    ]
+  },
+  "oublier": {
+    "pos": "动词",
+    "connection": "核心都是「脑子里一时没想起来」：没想起信息是忘记，出门时没想起带走物品就是把东西落在某处，没想起要执行的动作则是忘记去做某事（oublier de）。",
+    "senses": [
+      {
+        "meaning": "忘记、记不起（名字、信息、往事）",
+        "pattern": "oublier un nom / une date / quelqu’un",
+        "form": "oublié",
+        "fr": "Pardon, j’ai complètement oublié le nom de ce réalisateur.",
+        "zh": "抱歉，我彻底忘了那位导演的名字。"
+      },
+      {
+        "meaning": "忘带、不小心落在某处",
+        "pattern": "oublier quelque chose + 地点（chez soi / dans le bus）",
+        "form": "oublié",
+        "fr": "Zut, j’ai oublié mon parapluie dans le métro ce matin !",
+        "zh": "糟了，我今天早上把雨伞落在地铁上了！"
+      },
+      {
+        "meaning": "忘记去做某事、疏忽漏掉（后接 de + 不定式）",
+        "pattern": "oublier de + 不定式",
+        "form": "oublie",
+        "fr": "N’oublie pas d’éteindre la lumière avant de quitter le bureau.",
+        "zh": "离开办公室之前别忘了关灯。"
+      }
+    ]
+  },
+  "ouvrir": {
+    "pos": "动词",
+    "connection": "核心画面是「把封闭的口子敞开，让通道连通」：物理上推开门窗拆包裹、拧开水龙头，生活中商店开门迎客、主人应门迎客、银行开户或开启讨论，反身 s’ouvrir 则指门花自动绽开或人敞开心扉。",
+    "senses": [
+      {
+        "meaning": "打开、推开、拆开；拧开（水龙头/煤气）",
+        "pattern": "ouvrir la fenêtre / un colis / le robinet",
+        "form": "ouvrir",
+        "fr": "Il fait chaud ici, est-ce que je peux ouvrir la fenêtre ?",
+        "zh": "这儿好热，我能把窗户打开吗？"
+      },
+      {
+        "meaning": "开门营业、开放（商店、博物馆、展览）",
+        "pattern": "ouvrir à + 时间 / ouvrir ses portes",
+        "form": "ouvre",
+        "fr": "La boulangerie du coin ouvre tous les jours à sept heures.",
+        "zh": "街角那家面包店每天七点开门营业。"
+      },
+      {
+        "meaning": "开设、开立（账户、店铺）；开启（讨论、道路）",
+        "pattern": "ouvrir un compte / un restaurant / la discussion",
+        "form": "ouvrir",
+        "fr": "À mon arrivée en France, j’ai dû ouvrir un compte bancaire.",
+        "zh": "刚到法国时，我得先开一个银行账户。"
+      },
+      {
+        "meaning": "开门让人进来、应门",
+        "pattern": "ouvrir la porte à quelqu’un / aller ouvrir",
+        "form": "ouvrir",
+        "fr": "On a sonné à la porte, tu peux aller ouvrir s’il te plaît ?",
+        "zh": "有人按门铃了，请你去开一下门好吗？"
+      },
+      {
+        "meaning": "自动打开、绽放；敞开心扉（反身 s’ouvrir）",
+        "pattern": "la porte s’ouvre / s’ouvrir à quelqu’un",
+        "form": "ouvrent",
+        "fr": "Les portes du métro s’ouvrent automatiquement à chaque station.",
+        "zh": "地铁车门每到一站都会自动打开。"
+      }
+    ]
+  },
+  "parcourir": {
+    "pos": "动词",
+    "connection": "字面是「从头到尾跑一遍（par- + courir）」：双脚从头跑到尾是走遍、行经一段路程，目光从头扫到尾是快速浏览一篇文章，一阵寒意或情绪从头窜到尾则是掠过、传遍全身。",
+    "senses": [
+      {
+        "meaning": "走遍、行经、跑完（一段距离或一片地区）",
+        "pattern": "parcourir + 距离 / 地区",
+        "form": "parcouru",
+        "fr": "Cet été, ils ont parcouru plus de cinq cents kilomètres à vélo.",
+        "zh": "今年夏天，他们骑自行车跑了五百多公里。"
+      },
+      {
+        "meaning": "快速浏览、扫读（报纸、邮件、报告）",
+        "pattern": "parcourir un article / un journal / une liste",
+        "form": "parcours",
+        "fr": "Chaque matin, je parcours les grands titres du journal en buvant mon café.",
+        "zh": "每天早上我边喝咖啡边浏览报纸的大标题。"
+      },
+      {
+        "meaning": "（寒意、震动、思绪）掠过、传遍",
+        "pattern": "un frisson parcourt + 身体部位或人群",
+        "form": "parcouru",
+        "fr": "À l’annonce de la victoire, un immense frisson a parcouru toute la salle.",
+        "zh": "宣布获胜的那一刻，全场一阵激动沸腾。"
+      }
+    ]
+  },
+  "parler": {
+    "pos": "动词",
+    "connection": "以「开口说出可交流的话语」为核心，靠后面搭配的成分精准分工：接 à 是跟谁说话，接 de 是谈论什么话题，直接接语言名词是会讲某种语言，反身 se parler 是互相来往交谈，而事物 parler à quelqu’un 则是打动人心、引发共鸣。",
+    "senses": [
+      {
+        "meaning": "说话、讲话、交谈",
+        "pattern": "parler à quelqu’un / parler doucement / fort",
+        "form": "parler",
+        "fr": "Pouvez-vous parler un peu moins vite, s’il vous plaît ?",
+        "zh": "请问您能说得稍微慢一点吗？"
+      },
+      {
+        "meaning": "谈论、说起、提到（某个话题）",
+        "pattern": "parler de quelque chose / de quelqu’un",
+        "form": "parlé",
+        "fr": "Hier soir, nous avons longtemps parlé de nos projets d’été.",
+        "zh": "昨晚我们聊了很久夏天的计划。"
+      },
+      {
+        "meaning": "会说、讲（某种语言，语言名词前不加冠词）",
+        "pattern": "parler français / anglais / couramment une langue",
+        "form": "parle",
+        "fr": "Elle parle couramment français, anglais et espagnol.",
+        "zh": "她能流利地说英语、法语和西班牙语。"
+      },
+      {
+        "meaning": "互相交谈（se parler）；打动某人、引起共鸣（parler à）",
+        "pattern": "se parler / ce film me parle beaucoup",
+        "form": "parle",
+        "fr": "Cette chanson me parle beaucoup, elle me rappelle mon enfance.",
+        "zh": "这首歌很打动我，让我想起了自己的童年。"
+      }
+    ]
+  },
+  "partir": {
+    "pos": "动词",
+    "connection": "核心画面是「干脆地脱离原处、向前启动」：人离开家或某城是动身出发，火车飞机离站是发车起飞，活动或故事拉开序幕是开始起步，污渍疼痛离开布料和身体是消退去掉，连委婉说人离开人世也是 partir。",
+    "senses": [
+      {
+        "meaning": "离开、动身、出发（不及物，助动词用 être）",
+        "pattern": "partir de + 起点 / partir pour + 终点 / partir en vacances",
+        "form": "partons",
+        "fr": "Nous partons demain matin très tôt pour Lyon.",
+        "zh": "我们明天一大早动身去里昂。"
+      },
+      {
+        "meaning": "（火车、飞机、轮船）发车、起飞、开出",
+        "pattern": "le train / l’avion part à + 时间",
+        "form": "part",
+        "fr": "Dépêche-toi, notre train part dans dix minutes !",
+        "zh": "快点，我们的火车十分钟后就开了！"
+      },
+      {
+        "meaning": "开始、启动、从……出发（思考或起跑）",
+        "pattern": "C’est parti ! / partir du principe que / partir de zéro",
+        "form": "parti",
+        "fr": "Tout le monde est prêt ? Alors c’est parti !",
+        "zh": "大家都准备好了吗？那我们开始吧！"
+      },
+      {
+        "meaning": "（污渍、味道、疼痛）去掉、消退、洗掉",
+        "pattern": "la tache ne part pas / la douleur est partie",
+        "form": "partie",
+        "fr": "Heureusement, la tache de café sur ma chemise est partie au lavage.",
+        "zh": "幸好衬衫上的咖啡渍一洗就掉了。"
+      },
+      {
+        "meaning": "从……算起（à partir de）；去世（委婉用法）",
+        "pattern": "à partir de + 时间或地点 / partir doucement",
+        "form": "partir",
+        "fr": "Le magasin sera ouvert tous les dimanches à partir du mois prochain.",
+        "zh": "从下个月起，这家店每周日都会营业。"
+      }
+    ]
+  },
+  "passer": {
+    "pos": "动词",
+    "connection": "从「迈步跨过一条线」生出法语最庞大的多义网：人跨过某地是经过、顺道去（不及物用 être）；跨过一段时光是度过，跨进考场是参加考试（注意不是考过！），把物跨过桌面是递给（及物均用 avoir）；时光自然流走是流逝，事件在时间线上走过（se passer）就是发生。",
+    "senses": [
+      {
+        "meaning": "经过、路过；顺道去（不及物，助动词用 être）",
+        "pattern": "passer par + 地点 / passer chez quelqu’un",
+        "form": "passé",
+        "fr": "En rentrant du travail, je suis passé à la boulangerie.",
+        "zh": "下班回家路上，我顺道去了趟面包店。"
+      },
+      {
+        "meaning": "度过（时间、假期、时光）（及物，助动词用 avoir）",
+        "pattern": "passer une bonne soirée / passer deux jours à + 地点",
+        "form": "passé",
+        "fr": "Nous avons passé un merveilleux week-end au bord de la mer.",
+        "zh": "我们在海边度过了一个非常美妙的周末。"
+      },
+      {
+        "meaning": "参加（考试、面试、驾照考核——≠ 通过！）",
+        "pattern": "passer un examen / un entretien / le permis",
+        "form": "passe",
+        "fr": "Mon frère passe son examen de français mardi matin.",
+        "zh": "我哥哥周二上午参加法语考试。"
+      },
+      {
+        "meaning": "递给、传给；打（电话）",
+        "pattern": "passer quelque chose à quelqu’un / passer un coup de fil",
+        "form": "passer",
+        "fr": "Tu peux me passer le sel, s’il te plaît ?",
+        "zh": "请你把盐递给我一下好吗？"
+      },
+      {
+        "meaning": "（时间）流逝；（电影、节目）上映、播出",
+        "pattern": "le temps passe vite / ce film passe à la télé",
+        "form": "passe",
+        "fr": "Comme le temps passe vite quand on est en vacances !",
+        "zh": "度假的时候时间过得真快啊！"
+      },
+      {
+        "meaning": "发生、进行（反身 se passer）",
+        "pattern": "Qu’est-ce qui se passe ? / Tout s’est bien passé",
+        "form": "passé",
+        "fr": "Ton entretien d’hier s’est bien passé ?",
+        "zh": "你昨天的面试进行得顺利吗？"
+      }
+    ]
+  },
+  "payer": {
+    "pos": "动词",
+    "connection": "核心画面是「掏钱把账结清」：结清商品和账单直接接宾语（不加 pour），给员工结清劳务是付工资，抢着替朋友结账是请客，花钱给自己买好东西是 se payer；引申到抽象层面，为过错结账是付出代价，努力结出硕果则是见效、有回报。",
+    "senses": [
+      {
+        "meaning": "支付、付钱买、结账（直接接商品，不加 pour）",
+        "pattern": "payer l’addition / payer par carte / en espèces",
+        "form": "payer",
+        "fr": "Excusez-moi, est-ce que je peux payer par carte bancaire ?",
+        "zh": "请问我可以刷银行卡付款吗？"
+      },
+      {
+        "meaning": "付工资、付报酬给（某人）",
+        "pattern": "payer un employé / être bien payé",
+        "form": "payé",
+        "fr": "C’est un travail fatigant, mais il est plutôt bien payé.",
+        "zh": "这份工作挺累的，但薪水相当不错。"
+      },
+      {
+        "meaning": "请客；花钱给自己买（反身 se payer）",
+        "pattern": "payer un verre à quelqu’un / se payer un voyage",
+        "form": "paie",
+        "fr": "C’est mon anniversaire aujourd’hui, je vous paie tous un café !",
+        "zh": "今天我过生日，我请大家喝咖啡！"
+      },
+      {
+        "meaning": "付出代价；有回报、见成效",
+        "pattern": "payer son erreur / ses efforts finissent par payer",
+        "form": "payer",
+        "fr": "Des mois de révisions régulières ont fini par payer.",
+        "zh": "几个月的规律复习终于有了回报。"
+      }
+    ]
+  },
+  "penser": {
+    "pos": "动词",
+    "connection": "底层意象是「在脑中天平上反复称量、掂量」：掂量后得出判断是认为（penser que），把心神投向某人某事是想到、惦记（penser à），对某物掂量出评价是觉得怎么样（penser de），安静地反复权衡则是思考、打算。",
+    "senses": [
+      {
+        "meaning": "认为、觉得（表达观点）",
+        "pattern": "penser que + 从句（否定和疑问常配虚拟式）",
+        "form": "pense",
+        "fr": "Je pense que ce train arrive à quatorze heures.",
+        "zh": "我觉得这趟火车下午两点到。"
+      },
+      {
+        "meaning": "想到、想念、惦记；记得去做（penser à）",
+        "pattern": "penser à quelqu’un / penser à + 不定式",
+        "form": "Pense",
+        "fr": "Pense à prendre ton manteau, le temps va changer ce soir.",
+        "zh": "记得带上外套，今晚要变天。"
+      },
+      {
+        "meaning": "对……有某种看法、评价（penser de）",
+        "pattern": "Qu’est-ce que tu penses de… / en penser",
+        "form": "penses",
+        "fr": "Qu’est-ce que tu penses de cette nouvelle exposition ?",
+        "zh": "你觉得这个新展览怎么样？"
+      },
+      {
+        "meaning": "思考、动脑筋；打算做某事",
+        "pattern": "penser calmement / penser + 不定式",
+        "form": "pense",
+        "fr": "Je pense partir quelques jours en montagne au mois d’août.",
+        "zh": "我打算八月份去山里待几天。"
+      }
+    ]
+  },
+  "perdre": {
+    "pos": "动词",
+    "connection": "核心画面是「原本握在手里或拥有的东西滑落消失了」：物件不见是弄丢，时间白白溜走是浪费，比赛落败是输掉，体重速度往下掉是减少，方向感彻底滑走（se perdre）则是迷路。",
+    "senses": [
+      {
+        "meaning": "丢失、遗失、失去",
+        "pattern": "perdre ses clés / son emploi / patience",
+        "form": "perdu",
+        "fr": "J’ai cherché partout, mais j’ai perdu mon billet de métro.",
+        "zh": "我到处都找遍了，还是把地铁票弄丢了。"
+      },
+      {
+        "meaning": "浪费、虚度（时间、机会）",
+        "pattern": "perdre son temps / perdre une occasion",
+        "form": "perdons",
+        "fr": "Ne perdons pas de temps, le musée ferme dans une heure.",
+        "zh": "别浪费时间了，博物馆一小时后就关门。"
+      },
+      {
+        "meaning": "输掉（比赛、游戏、官司）",
+        "pattern": "perdre un match / la partie",
+        "form": "perdu",
+        "fr": "Notre équipe a bien joué, même si elle a perdu le match.",
+        "zh": "我们队打得很好，尽管输掉了比赛。"
+      },
+      {
+        "meaning": "减少、减轻、下降（体重、速度、价值）",
+        "pattern": "perdre du poids / perdre de la vitesse",
+        "form": "perdu",
+        "fr": "Depuis qu’il fait du vélo tous les matins, il a perdu cinq kilos.",
+        "zh": "自从每天早上骑车以来，他瘦了五公斤。"
+      },
+      {
+        "meaning": "迷路、迷失方向（反身 se perdre）",
+        "pattern": "se perdre dans + 地点",
+        "form": "perdus",
+        "fr": "Sans téléphone, nous nous sommes vite perdus dans les petites rues.",
+        "zh": "没带手机，我们很快就在小巷子里迷路了。"
+      }
+    ]
+  },
+  "permettre": {
+    "pos": "动词",
+    "connection": "字面是「放行通过（per- + mettre）」：由人开绿灯放行是允许准许，由工具或条件打开通道是使成为可能；换成反身 se permettre 则是「给自己开绿灯」，既可客气表示冒昧做某事，也常指经济条件允许、负担得起。",
+    "senses": [
+      {
+        "meaning": "允许、准许（某人做某事）",
+        "pattern": "permettre à quelqu’un de + 不定式",
+        "form": "permettent",
+        "fr": "Ses parents ne lui permettent pas de rentrer après minuit.",
+        "zh": "她父母不允许她半夜以后回家。"
+      },
+      {
+        "meaning": "使……成为可能、让……得以做到",
+        "pattern": "permettre de + 不定式 / permettre + 名词",
+        "form": "permet",
+        "fr": "Cette carte permet de prendre tous les bus et les métros de la ville.",
+        "zh": "这张卡可以乘坐城里所有的公交和地铁。"
+      },
+      {
+        "meaning": "冒昧做某事、斗胆（礼貌客套，反身 se permettre de）",
+        "pattern": "Je me permets de + 不定式",
+        "form": "permets",
+        "fr": "Je me permets de vous écrire au sujet de notre rendez-vous de lundi.",
+        "zh": "冒昧给您写信，想确认一下我们周一的会面。"
+      },
+      {
+        "meaning": "负担得起、有条件享受（反身 se permettre）",
+        "pattern": "pouvoir / ne pas pouvoir se permettre + 名词或 de + 不定式",
+        "form": "permettre",
+        "fr": "Avec mon budget d’étudiant, je ne peux pas me permettre un hôtel de luxe.",
+        "zh": "以我学生的预算，住不起豪华酒店。"
+      }
+    ]
+  },
+  "perturber": {
+    "pos": "动词",
+    "connection": "核心画面是「把原本平顺有序的状态搅浑打乱」：用在交通、航班、信号和日程上，指干扰正常运行；用在人身上，则指打乱心情、睡眠或专注力，使心神不宁。",
+    "senses": [
+      {
+        "meaning": "干扰、扰乱（交通、运行、正常秩序）",
+        "pattern": "perturber le trafic / la circulation / le fonctionnement",
+        "form": "perturbe",
+        "fr": "La neige abondante perturbe fortement la circulation des trains ce matin.",
+        "zh": "今天早上的大雪严重干扰了列车运行。"
+      },
+      {
+        "meaning": "使心神不宁、打乱（情绪、睡眠、生活节奏）",
+        "pattern": "perturber quelqu’un / perturber le sommeil",
+        "form": "perturbé",
+        "fr": "Ce déménagement soudain a beaucoup perturbé le petit garçon.",
+        "zh": "这次突然搬家让这个小男孩很不安。"
+      }
+    ]
+  },
+  "plaire": {
+    "pos": "动词",
+    "connection": "核心画面与 aimer 方向相反，是「某人或某物散发魅力，让对方感到舒心愉悦」：单向合某人心意是 plaire à quelqu’un，喜欢待在某处过得舒心是 se plaire + 地点，双方互相看对眼是相互反身 se plaire，而礼貌用语 s’il vous plaît 字面就是「如果这令您高兴」。",
+    "senses": [
+      {
+        "meaning": "讨……喜欢、让……中意（事物/人作主语 + à qn）",
+        "pattern": "quelque chose / quelqu’un plaît à quelqu’un",
+        "form": "plu",
+        "fr": "Ce nouveau restaurant japonais nous a vraiment beaucoup plu.",
+        "zh": "我们真的非常喜欢这家新开的日料店。"
+      },
+      {
+        "meaning": "喜欢待在某地、在某处生活得舒心（反身 se plaire）",
+        "pattern": "se plaire à / dans + 地点",
+        "form": "plaît",
+        "fr": "Elle habite à Bordeaux depuis deux ans et elle s’y plaît énormément.",
+        "zh": "她在波尔多住了两年，非常喜欢那里的生活。"
+      },
+      {
+        "meaning": "彼此吸引、互相有好感（相互反身 se plaire）",
+        "pattern": "ils se plaisent / se plaire tout de suite",
+        "form": "plaisaient",
+        "fr": "Dès leur première rencontre, on voyait qu’ils se plaisaient beaucoup.",
+        "zh": "从第一次见面起，就看得出他们非常互相吸引。"
+      },
+      {
+        "meaning": "请、劳驾（固定礼貌句 s’il vous / te plaît）",
+        "pattern": "s’il vous plaît / s’il te plaît",
+        "form": "plaît",
+        "fr": "Un café allongé et un croissant, s’il vous plaît.",
+        "zh": "请给我一杯美式咖啡和一个牛角面包。"
+      }
+    ]
+  },
+  "pleuvoir": {
+    "pos": "动词",
+    "connection": "本义是天空落下雨滴（无人称 il pleut）；将「密密麻麻从天而降」的视觉搬到抽象事物上，就生动引申为问题、批评、鲜花或好消息如雨点般纷至沓来。",
+    "senses": [
+      {
+        "meaning": "下雨（无人称主语 il）",
+        "pattern": "il pleut / il a plu / il pleut des cordes",
+        "form": "pleut",
+        "fr": "Prends ton imperméable, il pleut sans arrêt depuis ce matin.",
+        "zh": "带上雨衣吧，从今天早上起雨就一直没停。"
+      },
+      {
+        "meaning": "（问题、消息、批评、鲜花）如雨点般落下、纷至沓来",
+        "pattern": "les questions / les critiques pleuvent",
+        "form": "pleuvaient",
+        "fr": "À la fin de la conférence, les questions pleuvaient de toute la salle.",
+        "zh": "讲座结束时，全场的问题如雨点般涌来。"
+      }
+    ]
+  },
+  "pomper": {
+    "pos": "动词",
+    "connection": "核心画面是「用水泵咕咚咕咚往外猛吸」：工程与生活里实指抽水泵送液体，口语里把对象换成人的精力和电量就成了「吸干、耗尽」，把对象换成别人的文章点子则俏皮地变成「照抄、抄袭」。",
+    "senses": [
+      {
+        "meaning": "抽水、抽吸、泵送（水、油、气体）",
+        "pattern": "pomper de l’eau / du pétrole",
+        "form": "pompé",
+        "fr": "Après l’orage, les pompiers ont pompé toute l’eau de la cave.",
+        "zh": "暴风雨过后，消防员把地下室里的水全部抽干了。"
+      },
+      {
+        "meaning": "（口语）吸干、耗尽（精力、电量、钱财）",
+        "pattern": "pomper l’énergie / la batterie",
+        "form": "pompe",
+        "fr": "Cette application de vidéo pompe toute la batterie de mon téléphone.",
+        "zh": "这个视频应用把我手机电量全耗光了。"
+      },
+      {
+        "meaning": "（口语）照抄、抄袭（作业、想法、文章）",
+        "pattern": "pomper sur quelqu’un / sur Internet",
+        "form": "pompé",
+        "fr": "Le professeur a tout de suite vu qu’il avait pompé son exposé sur Internet.",
+        "zh": "老师一眼就看出他的报告全是从网上抄的。"
+      }
+    ]
+  },
+  "poser": {
+    "pos": "动词",
+    "connection": "核心画面是「把拿在手里的东西轻轻停落、安放到支撑面上」：放下包和杯子是放置，铺贴地板门窗是安装，拍照站定造型是摆姿势，把问题摆上台面是提问或带来麻烦，而飞机鸟儿停落或人静心琢磨则是反身 se poser。",
+    "senses": [
+      {
+        "meaning": "放下、轻轻放到（平面上）",
+        "pattern": "poser quelque chose sur la table / par terre",
+        "form": "pose",
+        "fr": "Entre donc et pose ton manteau sur le canapé.",
+        "zh": "快进来吧，把外套放沙发上就行。"
+      },
+      {
+        "meaning": "提出（问题）；造成、带来（麻烦、困难）",
+        "pattern": "poser une question / poser un problème",
+        "form": "poser",
+        "fr": "Est-ce que je peux vous poser une petite question ?",
+        "zh": "请问我能问您一个小问题吗？"
+      },
+      {
+        "meaning": "安装、铺设（瓷砖、地板、窗户、墙纸）",
+        "pattern": "poser du parquet / une fenêtre / du papier peint",
+        "form": "posé",
+        "fr": "L’artisan a posé le nouveau parquet en deux jours.",
+        "zh": "师傅两天就把新木地板铺好了。"
+      },
+      {
+        "meaning": "摆姿势（拍照、当模特）",
+        "pattern": "poser pour une photo / un peintre",
+        "form": "pose",
+        "fr": "Toute la famille pose en souriant devant le château.",
+        "zh": "全家人都在城堡前微笑着摆好姿势拍照。"
+      },
+      {
+        "meaning": "（飞机、鸟）降落、停落；心里琢磨、静下来安顿（se poser）",
+        "pattern": "l’avion se pose / se poser une question",
+        "form": "pose",
+        "fr": "Je me pose encore beaucoup de questions sur mon avenir professionnel.",
+        "zh": "关于未来的职业规划，我心里还有很多疑问。"
+      }
+    ]
+  },
+  "poursuivre": {
+    "pos": "动词",
+    "connection": "由 pour-（一路到底）+ suivre（跟随）组成，自带「紧跟不放、坚持到底」的力度：沿着已有轨迹往前推是继续进行，紧咬逃跑者或目标是追赶追求，在法庭上紧追责任是起诉，事情自己延续下去则是反身 se poursuivre。",
+    "senses": [
+      {
+        "meaning": "继续进行、坚持推进（学业、工作、对话）",
+        "pattern": "poursuivre ses études / un projet / sa route",
+        "form": "poursuivre",
+        "fr": "Après sa licence, elle souhaite poursuivre ses études à Montréal.",
+        "zh": "本科毕业后，她想去蒙特利尔继续深造。"
+      },
+      {
+        "meaning": "追赶、追捕；不懈追求（目标、梦想）",
+        "pattern": "poursuivre quelqu’un / poursuivre un but",
+        "form": "poursuit",
+        "fr": "Le chien poursuit joyeusement la balle à travers tout le jardin.",
+        "zh": "小狗开心地满花园追着球跑。"
+      },
+      {
+        "meaning": "起诉、追究法律责任",
+        "pattern": "poursuivre quelqu’un en justice",
+        "form": "poursuivre",
+        "fr": "L’entreprise a décidé de poursuivre le fournisseur en justice.",
+        "zh": "公司决定在法庭上起诉这家供应商。"
+      },
+      {
+        "meaning": "（会议、活动、雨势）持续进行（反身 se poursuivre）",
+        "pattern": "se poursuivre jusqu’à + 时间",
+        "form": "poursuivent",
+        "fr": "Les travaux dans la rue se poursuivent jusqu’à la fin du mois.",
+        "zh": "街上的施工会一直持续到月底。"
+      }
+    ]
+  },
+  "pouvoir": {
+    "pos": "动词",
+    "connection": "核心都是「具备力量、条件或空间」：具备客观能力或条件是能够，得到对方准许或礼貌征询是可以，事情具备发生条件是可能，走到极限再无余力（n’en plus pouvoir）是受不了；直接名词化为阳性 le pouvoir，就是实打实的权力、政权与购买力。",
+    "senses": [
+      {
+        "pos": "动词",
+        "meaning": "能够、有条件做（强调客观能力或机会）",
+        "pattern": "pouvoir + 不定式",
+        "form": "peux",
+        "fr": "Si tu veux, je peux t’aider à porter tes cartons samedi.",
+        "zh": "如果你愿意，周六我可以帮你搬纸箱。"
+      },
+      {
+        "pos": "动词",
+        "meaning": "可以、获准、礼貌请求（条件式更委婉）",
+        "pattern": "Est-ce que je peux… / Pourriez-vous…",
+        "form": "Pourriez-vous",
+        "fr": "Pourriez-vous répéter votre adresse, s’il vous plaît ?",
+        "zh": "请问您能把地址再重复一遍吗？"
+      },
+      {
+        "pos": "动词",
+        "meaning": "可能、或许（表示推测）",
+        "pattern": "il peut + 不定式 / ça se peut",
+        "form": "peut",
+        "fr": "Prends un pull, il peut faire un peu frais en soirée.",
+        "zh": "带件毛衣吧，傍晚可能会有点凉。"
+      },
+      {
+        "pos": "动词",
+        "meaning": "受不了、筋疲力尽（固定否定 n’en plus pouvoir）",
+        "pattern": "ne plus en pouvoir / Je n’en peux plus !",
+        "form": "peux",
+        "fr": "Après cette semaine chargée, je n’en peux plus, j’ai besoin de dormir.",
+        "zh": "忙完这周我彻底撑不住了，急需大睡一觉。"
+      },
+      {
+        "pos": "名词·阳性",
+        "meaning": "权力、政权；力量、能力（le pouvoir）",
+        "pattern": "le pouvoir politique / le pouvoir d’achat",
+        "form": "pouvoir",
+        "fr": "Avec l’inflation, le pouvoir d’achat des familles a diminué.",
+        "zh": "受通胀影响，家庭的购买力下降了。"
+      }
+    ]
+  },
+  "préférer": {
+    "pos": "动词",
+    "connection": "字面是「把更中意的那一项摆到最前面（pré- + ferre）」：比较两个名词时用 préférer A à B，比较行动方案或表达主观意愿时则直接接动词不定式，或接 que + 虚拟式表示宁愿别人做某事。",
+    "senses": [
+      {
+        "meaning": "更喜欢（A 胜过 B，比较必须用介词 à）",
+        "pattern": "préférer + 名词 A + à + 名词 B",
+        "form": "préfère",
+        "fr": "Le matin, je préfère le thé vert au café.",
+        "zh": "早上我更喜欢喝绿茶而不是咖啡。"
+      },
+      {
+        "meaning": "宁愿、更希望（做某事，接不定式不加介词；接 que 用虚拟式）",
+        "pattern": "préférer + 不定式 / préférer que + 虚拟式",
+        "form": "préfère",
+        "fr": "Comme il pleut, je préfère rester tranquille à la maison ce soir.",
+        "zh": "既然在下雨，今晚我宁愿安安静静待在家里。"
+      }
+    ]
+  },
+  "prendre": {
+    "pos": "动词",
+    "connection": "核心画面是「伸手抓住、拿到自己手里」：具体拿物件是拿取，搭上交通工具是乘坐，餐桌上拿到嘴边是吃喝点餐，行程拿走一段时长是花费时间，心里抓定一个想法是做决定，而 prendre A pour B 则是脑子抓错了对象——把 A 误当成 B。",
+    "senses": [
+      {
+        "meaning": "拿、取、随手带上；拍（照）",
+        "pattern": "prendre un objet / prendre une photo",
+        "form": "Prends",
+        "fr": "Prends tes clés avant de fermer la porte d’entrée.",
+        "zh": "关大门前别忘了拿上钥匙。"
+      },
+      {
+        "meaning": "乘坐（交通工具）",
+        "pattern": "prendre le métro / le train / le bus / l’avion",
+        "form": "prends",
+        "fr": "Pour aller au centre-ville, je prends toujours le métro.",
+        "zh": "去市中心我总是坐地铁。"
+      },
+      {
+        "meaning": "吃、喝、点餐（饮料、餐点、药物）",
+        "pattern": "prendre un café / le petit-déjeuner / un médicament",
+        "form": "prendre",
+        "fr": "Bonjour, je vais prendre un croissant et un café crème.",
+        "zh": "您好，我要点一个牛角面包和一杯拿铁咖啡。"
+      },
+      {
+        "meaning": "花费（时间）；走、拐进（某条街道）",
+        "pattern": "ça prend + 时长 / prendre la première rue à gauche",
+        "form": "prend",
+        "fr": "À pied, le trajet jusqu’à l’université prend quinze minutes.",
+        "zh": "步行去大学要花十五分钟。"
+      },
+      {
+        "meaning": "做出（决定）、采取（措施）；买下",
+        "pattern": "prendre une décision / prendre son temps / Je prends ça",
+        "form": "pris",
+        "fr": "Après avoir réfléchi, nous avons pris la décision de déménager.",
+        "zh": "思考之后，我们做出了搬家的决定。"
+      },
+      {
+        "meaning": "把……误当成……；开始起作用／着火",
+        "pattern": "prendre quelqu’un pour / le feu prend",
+        "form": "pris",
+        "fr": "Dans la rue, quelqu’un m’a pris pour mon frère jumeau.",
+        "zh": "在街上有人把我误认成了我的双胞胎哥哥。"
+      }
+    ]
+  },
+  "préparer": {
+    "pos": "动词",
+    "connection": "核心画面是「在事情到来前（pré-）把一切安排妥当（parāre）」：提前备好饭菜或行李是准备物品，提前复习攻读考试是备考，反身 se préparer 则是把人自己的状态和心情调适到就绪。",
+    "senses": [
+      {
+        "meaning": "准备、做（饭菜、行李、材料、报告）",
+        "pattern": "préparer le dîner / sa valise / un exposé",
+        "form": "prépare",
+        "fr": "Mon père prépare un grand repas pour fêter l’arrivée du printemps.",
+        "zh": "我爸爸正在准备一顿大餐来庆祝春天的到来。"
+      },
+      {
+        "meaning": "备考、攻读准备（考试、文凭、比赛——直接及物不加 pour）",
+        "pattern": "préparer un examen / un concours / un diplôme",
+        "form": "prépare",
+        "fr": "Cette année, elle prépare sérieusement son examen de niveau B2.",
+        "zh": "今年她正在认真准备法语 B2 级别考试。"
+      },
+      {
+        "meaning": "自己做好准备、准备迎接（反身 se préparer）",
+        "pattern": "se préparer à + 不定式或名词 / se préparer pour",
+        "form": "prépare",
+        "fr": "Laisse-moi dix minutes, je me prépare et on y va !",
+        "zh": "给我十分钟，我收拾准备好咱们就出发！"
+      }
+    ]
+  },
+  "présenter": {
+    "pos": "动词",
+    "connection": "核心画面是「带到对方眼前（présent）」：把朋友或项目带到别人眼前是介绍，把票据证件递到查验者眼前是出示，事物把自身优缺点摆在眼前是呈现具有，主持人把节目带到观众眼前是主持，而把自己带到众人或考官眼前（se présenter）则是自我介绍、赴考或机会浮现。",
+    "senses": [
+      {
+        "meaning": "介绍（人、项目、想法）",
+        "pattern": "présenter quelqu’un / quelque chose à quelqu’un",
+        "form": "présente",
+        "fr": "Je te présente Claire, ma collègue du service informatique.",
+        "zh": "我给你介绍一下克莱尔，我信息部的同事。"
+      },
+      {
+        "meaning": "出示、递交（证件、票据、申请、歉意）",
+        "pattern": "présenter son billet / son passeport / ses excuses",
+        "form": "présenter",
+        "fr": "Veuillez présenter votre billet et votre pièce d’identité au contrôle.",
+        "zh": "检票时请出示您的车票和身份证件。"
+      },
+      {
+        "meaning": "呈现、具有（优势、风险、特征）；主持（节目）",
+        "pattern": "présenter un avantage / un risque / présenter une émission",
+        "form": "présente",
+        "fr": "Cette solution présente l’avantage d’être simple et économique.",
+        "zh": "这个方案的优点在于既简单又省钱。"
+      },
+      {
+        "meaning": "自我介绍；出席报到、参加（考试／竞选）（反身 se présenter）",
+        "pattern": "se présenter / se présenter à un examen / aux élections",
+        "form": "présenter",
+        "fr": "Bonjour, je vais me présenter rapidement avant de commencer le cours.",
+        "zh": "大家好，上课前我先简单做个自我介绍。"
+      },
+      {
+        "meaning": "（机会、问题）出现、摆在眼前（反身 se présenter）",
+        "pattern": "l’occasion / un problème se présente",
+        "form": "présente",
+        "fr": "Si l’occasion se présente, j’aimerais vraiment visiter le Québec.",
+        "zh": "如果以后有机会的话，我真的很想去魁北克看看。"
+      }
+    ]
+  },
+  "presser": {
+    "pos": "动词",
+    "connection": "核心画面是「施加向内的压力」：对水果和按钮施压是榨汁按压，对别人施压是催促，事情本身自带紧迫压力是不及物 ça presse，人被时间压着往前赶则是反身 se presser（赶紧）或形容词 pressé（赶时间）。",
+    "senses": [
+      {
+        "meaning": "榨（果汁）、挤压、按压",
+        "pattern": "presser une orange / un citron / un bouton",
+        "form": "presse",
+        "fr": "Chaque matin, je presse deux oranges fraîches pour le petit-déjeuner.",
+        "zh": "每天早上我都会鲜榨两个橙子配早餐。"
+      },
+      {
+        "meaning": "催促、督促（某人快点做某事）",
+        "pattern": "presser quelqu’un de + 不定式",
+        "form": "presse",
+        "fr": "Son chef le presse de rendre le rapport avant midi.",
+        "zh": "他的主管催着他在中午前交出报告。"
+      },
+      {
+        "meaning": "紧迫、刻不容缓（不及物，多用于 ça presse）",
+        "pattern": "ça presse / ça ne presse pas",
+        "form": "presse",
+        "fr": "Tu peux me rendre ce livre la semaine prochaine, ça ne presse pas.",
+        "zh": "这本书你下周还我就行，不着急。"
+      },
+      {
+        "meaning": "赶紧、抓紧时间；蜂拥挤在一起（反身 se presser）",
+        "pattern": "se presser de + 不定式 / Presse-toi !",
+        "form": "Presse-toi",
+        "fr": "Presse-toi un peu, sinon nous allons rater le début du film !",
+        "zh": "动作快点儿，不然咱们要错过电影开头了！"
+      }
+    ]
+  },
+  "prêter": {
+    "pos": "动词",
+    "connection": "核心画面是「把属于自己的东西暂时交给对方使用（= lend）」：把钱物借人用是借出，把自己的专注或臂膀借给别人是倾注注意、出手相助；引申为某种表达把空间留给误解或笑意（prêter à），反身 se prêter à 则是大方配合或场地很适合某用途。",
+    "senses": [
+      {
+        "meaning": "借出、借给（别人暂用，相当于英语 lend）",
+        "pattern": "prêter quelque chose à quelqu’un",
+        "form": "prêter",
+        "fr": "Est-ce que tu pourrais me prêter ton chargeur une demi-heure ?",
+        "zh": "你能把充电器借我用半小时吗？"
+      },
+      {
+        "meaning": "给予、倾注（注意、倾听、协助）",
+        "pattern": "prêter attention à / prêter main-forte à",
+        "form": "prêté",
+        "fr": "J’étais fatigué et je n’ai pas prêté attention à ce détail.",
+        "zh": "当时我太累了，没注意那个细节。"
+      },
+      {
+        "meaning": "引起、招致（误解、争议、微笑）；把某话/意图归于某人",
+        "pattern": "prêter à confusion / prêter à sourire",
+        "form": "prête",
+        "fr": "Cette phrase un peu vague prête facilement à confusion.",
+        "zh": "这句有点含糊的话很容易引起误解。"
+      },
+      {
+        "meaning": "适合于；欣然配合（反身 se prêter à）",
+        "pattern": "se prêter bien à + 名词 / se prêter au jeu",
+        "form": "prête",
+        "fr": "Ce grand jardin lumineux se prête parfaitement à un mariage en été.",
+        "zh": "这座宽敞明亮的大花园非常适合办夏日婚礼。"
+      }
+    ]
+  },
+  "prévoir": {
+    "pos": "动词",
+    "connection": "核心画面是「站在今天提前看到明天（pré- + voir）」：提前看清未来走势是预料预报，提前看清行程并定下来是计划安排，因提前预见变化而多留一手是事先备好，法律合同提前写明应对条款则是规定。",
+    "senses": [
+      {
+        "meaning": "预料、预测、预报（天气、变化、后果）",
+        "pattern": "la météo prévoit / prévoir que + 陈述式",
+        "form": "prévoit",
+        "fr": "La météo prévoit du grand soleil pour tout le week-end.",
+        "zh": "天气预报说整个周末都是大晴天。"
+      },
+      {
+        "meaning": "计划、安排、预计（行程、活动）",
+        "pattern": "prévoir de + 不定式 / prévoir une réunion",
+        "form": "prévu",
+        "fr": "Nous avons prévu de visiter le musée d’Orsay dimanche matin.",
+        "zh": "我们计划周日上午去参观奥赛博物馆。"
+      },
+      {
+        "meaning": "事先备好、留出（衣物、时间、预算余量）",
+        "pattern": "prévoir un pull / un budget / une marge",
+        "form": "Prévoyez",
+        "fr": "Prévoyez de bonnes chaussures, le sentier est assez raide.",
+        "zh": "请提前备好舒服的鞋，那条山路挺陡的。"
+      },
+      {
+        "meaning": "（法律、合同、规定）明文规定、作出安排",
+        "pattern": "la loi / le contrat prévoit + 名词或 que",
+        "form": "prévoit",
+        "fr": "Le contrat prévoit deux jours de télétravail par semaine.",
+        "zh": "合同规定每周可以远程办公两天。"
+      }
+    ]
+  },
+  "priver": {
+    "pos": "动词",
+    "connection": "核心画面是「把原本享有的东西隔开拿走」：外力让人失去资源、睡眠或权利是剥夺（priver qn de qch），自己狠心省着不享受是反身 se priver de，而过去分词 privé de 则表示「缺乏、被剥夺了……」（注意与同源形容词 privé「私人的」区分语境）。",
+    "senses": [
+      {
+        "meaning": "剥夺、使失去（权利、资源、享受）",
+        "pattern": "priver quelqu’un de quelque chose",
+        "form": "privés",
+        "fr": "La panne de courant nous a privés de chauffage toute la nuit.",
+        "zh": "停电让我们整晚都没暖气用。"
+      },
+      {
+        "meaning": "克制自己不享受、节衣缩食（反身 se priver de）",
+        "pattern": "se priver de + 名词 / Ne te prive pas !",
+        "form": "privent",
+        "fr": "Ils se privent de vacances cette année pour acheter leur appartement.",
+        "zh": "为了买房，他们今年忍痛放弃了度假。"
+      },
+      {
+        "meaning": "缺乏……的、被剥夺了……的（过去分词 privé de）",
+        "pattern": "être privé(e) de + 名词（sommeil / liberté）",
+        "form": "privé",
+        "fr": "Privé de sommeil pendant deux nuits, il n’arrivait plus à se concentrer.",
+        "zh": "连续两晚没睡好觉，他已经没法集中精力了。"
+      }
+    ]
+  },
+  "proposer": {
+    "pos": "动词",
+    "connection": "核心画面是「把一个想法、商品或人选端到对方面前供挑选（pro- + poser）」：朋友间端出点子是提议建议，商家机构端出菜品服务是提供推出，自己端出自己去帮忙（se proposer）是主动自荐，职场或交易中端出人选或报价则是推荐、出价。",
+    "senses": [
+      {
+        "meaning": "提议、建议（做某事）",
+        "pattern": "proposer à quelqu’un de + 不定式 / proposer que + 虚拟式",
+        "form": "propose",
+        "fr": "Je vous propose de faire une petite pause avant de continuer.",
+        "zh": "我建议咱们先稍微歇一会儿再继续。"
+      },
+      {
+        "meaning": "提供、推出（商品、服务、菜品、课程）",
+        "pattern": "proposer un menu / des cours / un service",
+        "form": "propose",
+        "fr": "Cette boulangerie propose d’excellents sandwiches végétariens le midi.",
+        "zh": "这家面包店中午提供非常好吃的素食三明治。"
+      },
+      {
+        "meaning": "主动提出、自荐帮忙（反身 se proposer）",
+        "pattern": "se proposer de + 不定式 / se proposer pour",
+        "form": "proposé",
+        "fr": "Mon voisin s’est gentiment proposé pour arroser mes plantes pendant mon voyage.",
+        "zh": "我邻居很热心地主动提出在我出远门期间帮我浇花。"
+      },
+      {
+        "meaning": "推荐、提名（人选）；开出（价格）",
+        "pattern": "proposer un candidat / proposer un prix",
+        "form": "proposé",
+        "fr": "L’agence nous a proposé un tarif très raisonnable pour le séjour.",
+        "zh": "旅行社为我们这次行程开出了一个很合理的价格。"
+      }
+    ]
+  }
+}
