@@ -8,7 +8,7 @@ import {RELAX_KEY,todayKey,dailyContent,chooseEpisode,catPath,valuesOf,choosePap
 import {createRelaxStore} from './relax-sync.js?v=20261127-p1';
 import {createReaderPlayer,recordingFor,playRecordings,stopAudio} from './audio.js?v=20261129-drama2';
 import {translateIcon,audioIcon,showSyncStatus} from './ui.js?v=20261127-p1';
-import {DRAMA_EPISODES,resolveDramaLineId} from './relax-drama.js?v=20261201-ep02';
+import {DRAMA_EPISODES,resolveDramaLineId} from './relax-drama.js?v=20261203-holmes';
 import {SUBTEXT_CARDS,PARIS_TRIVIA,CINEMA_CHANSON} from './relax-flanerie.js?v=20261127-p1';
 
 export {notes,cats,shop};
@@ -21,6 +21,7 @@ export function initRelax({qa=false,announce=()=>{}}={}){
  const player=createReaderPlayer(announce);
  let pane='drama',cornerTab='paper',flanerieTab='subtext',dramaEnding=null,dramaTrack='part1',dramaZhMode='follow',dramaRate=1.0,dramaActiveLineId=null;
  let ep=DRAMA_EPISODES.at(-1);
+ dramaRate=ep.chapters?.length ? 0.9 : 1;
  const revealedSubtext=new Set();
  let category='all',paper=null,savedOnly=false,catId=null,storyId=null,store,ready=false,currentDate=todayKey(),rendering=false,paintAgain=false,context=catContext(),meta={status:'正在连接…',ready:false,ops:[]};
  const V=()=>valuesOf(store?.get()||meta.ops);
@@ -32,7 +33,7 @@ export function initRelax({qa=false,announce=()=>{}}={}){
  host.innerHTML=`
   <div class="pause-navigation">
    <div class="pause-tabs" aria-label="轻松玩法">
-    ${[['drama','微型广播剧'],['flanerie','法国文化漫游'],['corner','纸条与 Moka']].map(([id,t])=>`<button data-pause="${id}" aria-pressed="${id==='drama'}" class="${id==='drama'?'selected':''}">${t}</button>`).join('')}
+    ${[['drama','广播剧'],['flanerie','法国文化漫游'],['corner','纸条与 Moka']].map(([id,t])=>`<button data-pause="${id}" aria-pressed="${id==='drama'}" class="${id==='drama'?'selected':''}">${t}</button>`).join('')}
    </div>
    <button id="relax-sync-status" class="sync-status" aria-label="休息区同步状态"></button>
   </div>
@@ -90,9 +91,11 @@ export function initRelax({qa=false,announce=()=>{}}={}){
   return ep.part1;
  }
  function dramaTrackLabel(){
+  if(ep.chapters)return ep.titleZh;
   return ep.endings.find(ending=>ending.id===dramaTrack)?.badge || `第一幕 · ${ep.part1Title}`;
  }
  function dramaTracks(){
+  if(ep.chapters)return [];
   return [
    {id:'part1',label:'第一幕',active:dramaTrack==='part1'},
    ...(ep.audio.endingASrc?[{id:'A',label:'结局 A',active:dramaTrack==='A'}]:[]),
@@ -153,10 +156,14 @@ export function initRelax({qa=false,announce=()=>{}}={}){
    src,
    title:dramaTrackLabel(),
    panelTitle:dramaTrackLabel(),
-   kicker:`微型广播剧 · ${ep.number}`,
+   kicker:`广播剧 · ${ep.number}`,
    status:`${ep.title} · 多角色情境配音`,
    subject:'广播剧',
-   rates:DRAMA_RATES,
+   rates:ep.chapters?[
+    {value:0.9,label:'正常 · 0.9×',shortLabel:'正常'},
+    {value:0.8,label:'慢速 · 0.8×',shortLabel:'慢速'},
+    DRAMA_RATES[0],
+   ]:DRAMA_RATES,
    defaultRate:dramaRate,
    tracks:dramaTracks(),
    onSelectTrack:track=>switchDramaTrack(track),
@@ -216,9 +223,19 @@ export function initRelax({qa=false,announce=()=>{}}={}){
    </div>`;
   }).join('');
 
+  const chaptersHtml=ep.chapters?.map((chapter,index,chapters)=>{
+   const lines=ep.part1.slice(chapter.fromLine,chapters[index+1]?.fromLine);
+   return `<section class="drama-script" aria-label="第 ${index+1} 场">
+    <h3>第 ${index+1} 场 · ${esc(chapter.title)}</h3>
+    ${renderScriptLines(lines,'part1')}
+   </section>`;
+  }).join('');
+  const chapterButtons=ep.chapters?.map((chapter,index)=>
+   `<button type="button" class="pill-opt" data-drama-part="part1" data-drama-seek="${chapter.start}" title="${esc(chapter.title)}">第 ${index+1} 场</button>`
+  ).join('');
   const warmupsHtml=ep.warmups?.length?`
    <details class="drama-warmups">
-    <summary>30 秒热身 · 本集 ${ep.warmups.length} 个地道口语（先扫一眼更好听懂）</summary>
+    <summary>${ep.chapters?'听力词句':`30 秒热身 · 本集 ${ep.warmups.length} 个地道口语（先扫一眼更好听懂）`}</summary>
     <div class="drama-warmup-grid">${ep.warmups.map(w=>`<div class="drama-warmup-chip"><strong lang="fr">${esc(w.fr)}</strong><span>${esc(w.zh)}</span>${w.tip?`<small>${esc(w.tip)}</small>`:''}</div>`).join('')}</div>
    </details>`:'';
 
@@ -235,11 +252,11 @@ export function initRelax({qa=false,announce=()=>{}}={}){
      <div class="drama-cast">${ep.cast.map(c=>`<span class="cast-chip" style="--spk:${c.color}"><i></i><strong>${esc(c.name)}</strong><small>${esc(c.role)}</small></span>`).join('')}</div>
     </header>
     <div class="drama-toolbar ${src?'':'drama-toolbar-pending'}">
-     ${src?`<div class="drama-track-pills" role="group" aria-label="切换音轨"><button type="button" class="pill-opt ${dramaTrack==='part1'?'is-active':''}" data-drama-track="part1">第一幕</button>${ep.audio.endingASrc?`<button type="button" class="pill-opt ${dramaTrack==='A'?'is-active':''}" data-drama-track="A">结局 A</button>`:''}${ep.audio.endingBSrc?`<button type="button" class="pill-opt ${dramaTrack==='B'?'is-active':''}" data-drama-track="B">结局 B</button>`:''}</div>`:`<div class="drama-audio-pending"><strong>🎙️ 广播剧多角色配音＋音效混音待确认</strong><span>已就绪试听脚本；现在可以先读脚本、点词查义并体验双结局！</span></div>`}
+     ${chapterButtons?`<div class="drama-track-pills" role="group" aria-label="从本场播放">${chapterButtons}</div>`:src?`<div class="drama-track-pills" role="group" aria-label="切换音轨"><button type="button" class="pill-opt ${dramaTrack==='part1'?'is-active':''}" data-drama-track="part1">第一幕</button>${ep.audio.endingASrc?`<button type="button" class="pill-opt ${dramaTrack==='A'?'is-active':''}" data-drama-track="A">结局 A</button>`:''}${ep.audio.endingBSrc?`<button type="button" class="pill-opt ${dramaTrack==='B'?'is-active':''}" data-drama-track="B">结局 B</button>`:''}</div>`:`<div class="drama-audio-pending"><strong>🎙️ 广播剧多角色配音＋音效混音待确认</strong><span>已就绪试听脚本；现在可以先读脚本、点词查义并体验双结局！</span></div>`}
      <button type="button" class="secondary drama-zh-btn ${dramaZhMode!=='off'?'is-active':''}" data-drama-toggle-zh data-zh-mode="${dramaZhMode}" aria-pressed="${dramaZhMode!=='off'}" title="${esc(dramaZhButtonTitle())}">${dramaZhButtonLabel()}</button>
     </div>
     ${warmupsHtml}
-    <section class="drama-script" aria-label="第一幕脚本">
+    ${chaptersHtml||`<section class="drama-script" aria-label="第一幕脚本">
      <p class="section-kicker">ACTE I · ${esc(ep.part1Title)}（播放时读到哪句翻哪句，点角色名可单句重播，点词直接查义）</p>
      ${renderScriptLines(ep.part1,'part1')}
     </section>
@@ -249,7 +266,7 @@ export function initRelax({qa=false,announce=()=>{}}={}){
      <div class="drama-ending-btns">
       ${ep.endings.map(e=>`<button type="button" class="drama-ending-btn ${dramaEnding===e.id?'is-chosen':''}" data-drama-ending="${e.id}"><strong>${esc(e.label)}</strong><span lang="fr">${esc(e.labelFr)}</span></button>`).join('')}
      </div>
-    </section>
+    </section>`}
     ${ending?`<section class="drama-script drama-ending-script" aria-label="${esc(ending.badge)}">
      <div class="drama-ending-head"><span class="drama-ep-badge">${esc(ending.badge)}</span><div class="drama-ending-tools">${dramaSrcFor(ending.id)?`<button type="button" class="secondary drama-play-ending" data-drama-seek="0" data-drama-part="${ending.id}">▶ 播放这个结局</button>`:''}<button type="button" class="text-btn" data-drama-ending="${ending.id==='A'?'B':'A'}">换看另一个结局 ↺</button></div></div>
      ${renderScriptLines(ending.lines,ending.id)}
@@ -356,6 +373,7 @@ export function initRelax({qa=false,announce=()=>{}}={}){
   if(!next||next===ep)return;
   player.hide('drama');
   ep=next;
+  dramaRate=ep.chapters?0.9:1;
   dramaTrack='part1';
   dramaEnding=null;
   dramaActiveLineId=null;
