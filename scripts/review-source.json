@@ -5151,6 +5151,56 @@
         "meaning": "带走、拿走物品",
         "context": "Elle demande : « Je peux les emporter ? »"
       }
+    ],
+    "r19": [
+      {
+        "wordId": "V1021",
+        "senseId": "V1021-meaning-01",
+        "meaning": "上午、上午这段时间",
+        "context": "Samedi, j’ai passé la matinée avec trois amis à faire un jeu d’orientation organisé par l’université Fudan."
+      },
+      {
+        "wordId": "V1172",
+        "senseId": "V1172-meaning-01",
+        "meaning": "团队、队伍",
+        "context": "Notre équipe devait trouver plusieurs endroits dans la ville."
+      },
+      {
+        "wordId": "V1124",
+        "senseId": "V1124-meaning-01",
+        "meaning": "地方、地点",
+        "context": "Notre équipe devait trouver plusieurs endroits dans la ville."
+      },
+      {
+        "wordId": "V1076",
+        "senseId": "V1076-meaning-01",
+        "meaning": "做某事有困难",
+        "context": "Au début, nous avions du mal à trouver nos mots."
+      },
+      {
+        "wordId": "V1116",
+        "senseId": "V1116-meaning-01",
+        "meaning": "词",
+        "context": "Au début, nous avions du mal à trouver nos mots."
+      },
+      {
+        "wordId": "V1251",
+        "senseId": "V1251-meaning-01",
+        "meaning": "对了；说起来",
+        "context": "« À propos, vous mangez souvent seuls à la fac, vous aussi ? »"
+      },
+      {
+        "wordId": "V0949",
+        "senseId": "V0949-meaning-01",
+        "meaning": "秘密、私下倾诉",
+        "context": "Sa confidence m’a ému."
+      },
+      {
+        "wordId": "V1227",
+        "senseId": "V1227-meaning-01",
+        "meaning": "使感动；触动",
+        "context": "Sa confidence m’a ému."
+      }
     ]
   }
 }

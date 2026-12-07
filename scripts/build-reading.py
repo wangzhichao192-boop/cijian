@@ -22,7 +22,7 @@ overview={}
 for line in record.split('## 学习事件总览',1)[1].split('<a id=',1)[0].splitlines():
  cells=[x.strip() for x in line.split('|')[1:-1]]
  if len(cells)==5:overview[cells[0]]=cells
-article_events={'01':'S001','02':'R002','03':'W001','04':'R004','05':'R005','06':'R006','08':'R008','09':'R009','10':'R010','11':'R012','12':'R013','13':'R014','14':'R015','15':'R016','16':'R017','17':'R018','18':'R019'}
+article_events={'01':'S001','02':'R002','03':'W001','04':'R004','05':'R005','06':'R006','08':'R008','09':'R009','10':'R010','11':'R012','12':'R013','13':'R014','14':'R015','15':'R016','16':'R017','17':'R018','18':'R019','19':'R020'}
 def completed(eid):
  cells=overview.get(eid,[])
  return bool(cells and ('全文已完成' in cells[3] or '已完成阅读' in cells[3]))
@@ -83,8 +83,8 @@ for file in sorted((workspace/'阅读文本').glob('*.md')):
   assert reference['paragraphs']==article['paragraphs'] and reference['questions']==article['questions'], 'Recheck answers after article edits: '+article['id']
   assert len(reference['answers'])==len(article['questions']) and all(x['fr'] and x['zh'] for x in reference['answers'])
   article['answers']=reference['answers']
- if num in ('11','12','13','14','15','16','17','18'):
-  article['titleZh']={'11':'大厅里的一局牌','12':'维克多的平面图','13':'正式照','14':'隔着两层楼煮汤','15':'车铃说谢谢','16':'在博物馆吃下午点心','17':'这里能钓鱼吗？','18':'咖啡馆里的面试'}[num]
+ if num in ('11','12','13','14','15','16','17','18','19'):
+  article['titleZh']={'11':'大厅里的一局牌','12':'维克多的平面图','13':'正式照','14':'隔着两层楼煮汤','15':'车铃说谢谢','16':'在博物馆吃下午点心','17':'这里能钓鱼吗？','18':'咖啡馆里的面试','19':'六个朋友，一份菜单'}[num]
   audio_index=json.loads((root/'public/audio-index.json').read_text())['recordings']
   article['audioStatus']='ready' if '\n\n'.join(article['paragraphs']) in audio_index else 'pending'
  article['eventId']=article_events.get(num)
