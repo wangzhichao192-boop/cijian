@@ -1164,5 +1164,47 @@
         "zh": "说到早到、回答顾客、老板借此开始面试即可。"
       }
     ]
+  },
+  "r19": {
+    "paragraphs": [
+      "Vendredi soir, je suis arrivé à Shanghai pour un concours d’informatique. Samedi, j’ai passé la matinée avec trois amis à faire un jeu d’orientation organisé par l’université Fudan. Notre équipe devait trouver plusieurs endroits dans la ville. Dans la rue Duolun, nous sommes tombés sur une exposition. Cette fois, personne n’a demandé combien de points on pouvait gagner.",
+      "Devant un tableau, un ami m’a demandé quel détail j’avais remarqué en premier. J’ai montré un petit chat près d’une fenêtre. « Un chat ? Pour moi, c’est une chaussure ! » Voilà ce que j’aime à Shanghai : même avec une passion un peu rare, on peut trouver des gens qui la partagent. Et parfois, on regarde le même tableau sans voir la même chose.",
+      "Le soir, nous étions six à table, tous d’anciens camarades de lycée. Au début, nous avions du mal à trouver nos mots. Chacun regardait le menu, même après la commande. Puis un ami a posé le sien. « À propos, vous mangez souvent seuls à la fac, vous aussi ? »",
+      "Sa confidence m’a ému. Moi aussi, je connaissais beaucoup de monde à l’université, mais nos déjeuners au lycée me manquaient. Je le lui ai dit. Alors les autres ont commencé à raconter leurs histoires, parfois tous en même temps. Une heure plus tôt, on cherchait ses mots. Maintenant, on cherchait comment en placer un entre deux éclats de rire."
+    ],
+    "questions": [
+      "Pourquoi les quatre amis parcourent-ils la ville samedi matin ?",
+      "Vrai ou faux ? Les amis regardent encore le menu parce qu’ils doivent choisir un plat. Justifiez.",
+      "Quel détail du tableau fait discuter les deux amis ?",
+      "Racontez la matinée en deux phrases en utilisant « équipe » et « endroit ».",
+      "Avec « avoir du mal à », racontez comment le dîner a commencé.",
+      "Quelle question a changé le dîner ? Racontez la réaction du narrateur."
+    ],
+    "answers": [
+      {
+        "fr": "B. Ils participent à un jeu d’orientation.",
+        "zh": "四人组队，按活动要求寻找地点。"
+      },
+      {
+        "fr": "Faux. Ils ont déjà commandé.",
+        "zh": "菜已经点过了。菜单这个细节写出了大家刚见面时的拘谨。"
+      },
+      {
+        "fr": "Près de la fenêtre, l’un voit un chat et l’autre une chaussure.",
+        "zh": "他们指的是窗边同一个细节。"
+      },
+      {
+        "fr": "Notre équipe cherchait plusieurs endroits dans Shanghai. Dans la rue Duolun, nous avons découvert une exposition.",
+        "zh": "两句交代任务和意外发现。"
+      },
+      {
+        "fr": "Nous avions du mal à trouver nos mots. Nous regardions le menu alors que nous avions déjà commandé.",
+        "zh": "avoir du mal à 后接不定式。第二句可用自己的话描述菜单的细节。"
+      },
+      {
+        "fr": "Un ami a demandé aux autres s’ils mangeaient souvent seuls à la fac. Sa confidence a ému le narrateur, qui a parlé des déjeuners au lycée.",
+        "zh": "先说朋友问起独自吃饭，再说叙述者也开始讲真心话。"
+      }
+    ]
   }
 }

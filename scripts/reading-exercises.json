@@ -2620,5 +2620,101 @@
         }
       }
     ]
+  },
+  "r19": {
+    "revision": 1,
+    "paragraphs": [
+      "Vendredi soir, je suis arrivé à Shanghai pour un concours d’informatique. Samedi, j’ai passé la matinée avec trois amis à faire un jeu d’orientation organisé par l’université Fudan. Notre équipe devait trouver plusieurs endroits dans la ville. Dans la rue Duolun, nous sommes tombés sur une exposition. Cette fois, personne n’a demandé combien de points on pouvait gagner.",
+      "Devant un tableau, un ami m’a demandé quel détail j’avais remarqué en premier. J’ai montré un petit chat près d’une fenêtre. « Un chat ? Pour moi, c’est une chaussure ! » Voilà ce que j’aime à Shanghai : même avec une passion un peu rare, on peut trouver des gens qui la partagent. Et parfois, on regarde le même tableau sans voir la même chose.",
+      "Le soir, nous étions six à table, tous d’anciens camarades de lycée. Au début, nous avions du mal à trouver nos mots. Chacun regardait le menu, même après la commande. Puis un ami a posé le sien. « À propos, vous mangez souvent seuls à la fac, vous aussi ? »",
+      "Sa confidence m’a ému. Moi aussi, je connaissais beaucoup de monde à l’université, mais nos déjeuners au lycée me manquaient. Je le lui ai dit. Alors les autres ont commencé à raconter leurs histoires, parfois tous en même temps. Une heure plus tôt, on cherchait ses mots. Maintenant, on cherchait comment en placer un entre deux éclats de rire."
+    ],
+    "items": [
+      {
+        "id": "r19-v1-m1",
+        "group": "mixed",
+        "type": "choice",
+        "fr": "Pourquoi les quatre amis parcourent-ils la ville samedi matin ?",
+        "zh": "星期六上午，四位朋友为什么要在城里走动？",
+        "options": [
+          "Ils cherchent un restaurant.",
+          "Ils participent à un jeu d’orientation.",
+          "Ils organisent une exposition."
+        ],
+        "answer": {
+          "fr": "B. Ils participent à un jeu d’orientation.",
+          "zh": "四人组队，按活动要求寻找地点。",
+          "evidence": "Samedi, j’ai passé la matinée avec trois amis à faire un jeu d’orientation organisé par l’université Fudan."
+        }
+      },
+      {
+        "id": "r19-v1-m2",
+        "group": "mixed",
+        "type": "true-false",
+        "fr": "Vrai ou faux ? Les amis regardent encore le menu parce qu’ils doivent choisir un plat. Justifiez.",
+        "zh": "判断并给出依据：他们还在看菜单，因为还要选菜。",
+        "options": [
+          "Vrai",
+          "Faux"
+        ],
+        "answer": {
+          "fr": "Faux. Ils ont déjà commandé.",
+          "zh": "菜已经点过了。菜单这个细节写出了大家刚见面时的拘谨。",
+          "evidence": "Chacun regardait le menu, même après la commande."
+        }
+      },
+      {
+        "id": "r19-v1-m3",
+        "group": "mixed",
+        "type": "short-answer",
+        "fr": "Quel détail du tableau fait discuter les deux amis ?",
+        "zh": "画上的哪个细节让两人有了不同的看法？",
+        "options": [],
+        "answer": {
+          "fr": "Près de la fenêtre, l’un voit un chat et l’autre une chaussure.",
+          "zh": "他们指的是窗边同一个细节。",
+          "evidence": "J’ai montré un petit chat près d’une fenêtre."
+        }
+      },
+      {
+        "id": "r19-v1-e1",
+        "group": "expression",
+        "type": "recall",
+        "fr": "Racontez la matinée en deux phrases en utilisant « équipe » et « endroit ».",
+        "zh": "用 équipe 和 endroit 回忆上午的定向活动。",
+        "options": [],
+        "answer": {
+          "fr": "Notre équipe cherchait plusieurs endroits dans Shanghai. Dans la rue Duolun, nous avons découvert une exposition.",
+          "zh": "两句交代任务和意外发现。",
+          "evidence": "Notre équipe devait trouver plusieurs endroits dans la ville."
+        }
+      },
+      {
+        "id": "r19-v1-e2",
+        "group": "expression",
+        "type": "recall",
+        "fr": "Avec « avoir du mal à », racontez comment le dîner a commencé.",
+        "zh": "用 avoir du mal à 回忆晚饭刚开始时的气氛。",
+        "options": [],
+        "answer": {
+          "fr": "Nous avions du mal à trouver nos mots. Nous regardions le menu alors que nous avions déjà commandé.",
+          "zh": "avoir du mal à 后接不定式。第二句可用自己的话描述菜单的细节。",
+          "evidence": "Au début, nous avions du mal à trouver nos mots."
+        }
+      },
+      {
+        "id": "r19-v1-e3",
+        "group": "expression",
+        "type": "recall",
+        "fr": "Quelle question a changé le dîner ? Racontez la réaction du narrateur.",
+        "zh": "哪一句话改变了餐桌上的气氛？请接着讲讲叙述者的反应。",
+        "options": [],
+        "answer": {
+          "fr": "Un ami a demandé aux autres s’ils mangeaient souvent seuls à la fac. Sa confidence a ému le narrateur, qui a parlé des déjeuners au lycée.",
+          "zh": "先说朋友问起独自吃饭，再说叙述者也开始讲真心话。",
+          "evidence": "Sa confidence m’a ému."
+        }
+      }
+    ]
   }
 }

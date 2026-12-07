@@ -499,5 +499,28 @@
     "preservesPitch": true,
     "sha256": "3280a50cc4dec59b871fd8f59cc981d4cf874f03c0974567235e639b4dbd8b78",
     "method": "Word timestamps matched to the full French recording"
+  },
+  "r19": {
+    "src": "audio/ee61a4f3c559a20e6e01.mp3",
+    "paragraphs": [
+      "Vendredi soir, je suis arrivé à Shanghai pour un concours d’informatique. Samedi, j’ai passé la matinée avec trois amis à faire un jeu d’orientation organisé par l’université Fudan. Notre équipe devait trouver plusieurs endroits dans la ville. Dans la rue Duolun, nous sommes tombés sur une exposition. Cette fois, personne n’a demandé combien de points on pouvait gagner.",
+      "Devant un tableau, un ami m’a demandé quel détail j’avais remarqué en premier. J’ai montré un petit chat près d’une fenêtre. « Un chat ? Pour moi, c’est une chaussure ! » Voilà ce que j’aime à Shanghai : même avec une passion un peu rare, on peut trouver des gens qui la partagent. Et parfois, on regarde le même tableau sans voir la même chose.",
+      "Le soir, nous étions six à table, tous d’anciens camarades de lycée. Au début, nous avions du mal à trouver nos mots. Chacun regardait le menu, même après la commande. Puis un ami a posé le sien. « À propos, vous mangez souvent seuls à la fac, vous aussi ? »",
+      "Sa confidence m’a ému. Moi aussi, je connaissais beaucoup de monde à l’université, mais nos déjeuners au lycée me manquaient. Je le lui ai dit. Alors les autres ont commencé à raconter leurs histoires, parfois tous en même temps. Une heure plus tôt, on cherchait ses mots. Maintenant, on cherchait comment en placer un entre deux éclats de rire."
+    ],
+    "paragraphStarts": [
+      0,
+      20.04,
+      38.3,
+      52.84
+    ],
+    "duration": 69.956,
+    "voice": "Hugo from Paris",
+    "model": "eleven_v4",
+    "normalPlaybackRate": 0.9,
+    "slowPlaybackRate": 0.8,
+    "preservesPitch": true,
+    "sha256": "3280a50cc4dec59b871fd8f59cc981d4cf874f03c0974567235e639b4dbd8b78",
+    "method": "Word timestamps matched to the full French recording"
   }
 }
