@@ -1,0 +1,79 @@
+[
+  {
+    "key": "belle-sœur",
+    "lemma": "une belle-sœur",
+    "pos": "阴性名词",
+    "referenceOnly": true,
+    "meaning": "嫂子、弟妹、大姑姐、小姨子（复数 des belles-sœurs；由 belle + sœur 构成，对应男性姻亲 un beau-frère）",
+    "fr": "Ma belle-sœur adore la pâtisserie et prépare toujours un gâteau maison pour les repas de famille.",
+    "zh": "我嫂子特别喜欢烘焙，每次家庭聚餐总会亲手做一个自制蛋糕。",
+    "form": "belle-sœur",
+    "forms": ["belle-sœur", "belles-sœurs"]
+  },
+  {
+    "key": "conscience",
+    "lemma": "la conscience",
+    "pos": "阴性名词",
+    "referenceOnly": true,
+    "meaning": "意识、觉察（prendre conscience de 意识到）；良知、良心（avoir bonne conscience 问心无愧；源自拉丁语 con- + scientia「共同知道」，与 science 同源）",
+    "fr": "En vivant à l’étranger, j’ai pris conscience de la richesse de ma propre culture.",
+    "zh": "在国外生活的经历让我意识到了自身文化的深厚底蕴。",
+    "form": "conscience",
+    "forms": ["conscience", "consciences"]
+  },
+  {
+    "key": "insomnie",
+    "lemma": "une insomnie",
+    "pos": "阴性名词",
+    "referenceOnly": true,
+    "meaning": "失眠、失眠症（由否定前缀 in- + 拉丁语 somnus「睡眠」构成，与 le sommeil 同源；常用 faire une insomnie / souffrir d’insomnie）",
+    "fr": "La veille d’un examen important, il m’arrive parfois de faire une insomnie.",
+    "zh": "在重要考试前一天晚上，我有时会出现失眠。",
+    "form": "insomnie",
+    "forms": ["insomnie", "insomnies"]
+  },
+  {
+    "key": "sanitaire",
+    "lemma": "sanitaire",
+    "pos": "形容词 / 阳性复数名词",
+    "referenceOnly": true,
+    "meaning": "公共卫生的、医疗卫生的（une crise sanitaire 公共卫生危机，源自拉丁语 sānus「健康」，与 la santé 同源）；作阳性复数名词 les sanitaires 指公共场所的「卫生间、盥洗设施」",
+    "fr": "Les sanitaires se trouvent au fond du couloir, juste à droite de l’accueil.",
+    "zh": "卫生间在走廊尽头，就在前台右侧。",
+    "form": "sanitaires",
+    "forms": ["sanitaire", "sanitaires"]
+  },
+  {
+    "key": "sensation",
+    "lemma": "une sensation",
+    "pos": "阴性名词",
+    "referenceOnly": true,
+    "meaning": "身体感官的感觉、体验（une sensation de froid / de liberté；源自拉丁语 sentīre，与 sentir、sentiment 同源）；也指「轰动（faire sensation）」",
+    "fr": "J’aime cette sensation de fraîcheur quand on ouvre la fenêtre tôt le matin en été.",
+    "zh": "我喜欢夏天一大早推开窗时扑面而来的那种清凉感觉。",
+    "form": "sensation",
+    "forms": ["sensation", "sensations"]
+  },
+  {
+    "key": "sentimental",
+    "lemma": "sentimental",
+    "pos": "形容词",
+    "referenceOnly": true,
+    "meaning": "情感的、感情生活的（la vie sentimentale、une valeur sentimentale 情感纪念价值）；多愁善感的（阴性 sentimentale，阳性复数 sentimentaux；由 sentiment 派生）",
+    "fr": "Cette vieille montre ne coûte pas cher, mais elle a une grande valeur sentimentale pour moi.",
+    "zh": "这块旧手表并不值钱，但对我来说有着很深的情感纪念价值。",
+    "form": "sentimentale",
+    "forms": ["sentimental", "sentimentale", "sentimentaux", "sentimentales"]
+  },
+  {
+    "key": "type",
+    "lemma": "un type",
+    "pos": "阳性名词",
+    "referenceOnly": true,
+    "meaning": "类型、型号、样式（quel type de logement / de contrat）；口语中常指某位男性「家伙、哥们儿」（un type sympa 挺不错的人）",
+    "fr": "Quel type de musique écoutes-tu le plus souvent quand tu travailles ou révises ?",
+    "zh": "你工作或者复习的时候，最常听哪种类型的音乐？",
+    "form": "type",
+    "forms": ["type", "types"]
+  }
+]

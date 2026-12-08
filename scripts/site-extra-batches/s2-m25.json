@@ -1,0 +1,13 @@
+[
+  {
+    "key": "salle de bain",
+    "lemma": "une salle de bain",
+    "pos": "阴性名词",
+    "meaning": "浴室、洗澡间（亦拼作 une salle de bains；配备浴缸或淋浴与洗手台，在法国住宅里常与马桶间 les toilettes 分开）",
+    "fr": "Dans cet appartement ancien, la salle de bain et les toilettes sont dans deux pièces séparées.",
+    "zh": "在这套老式公寓里，浴室和马桶间是分开在两个房间里的。",
+    "form": "salle de bain",
+    "forms": ["salle de bain", "salle de bains", "salles de bain", "salles de bains"],
+    "referenceOnly": true
+  }
+]

@@ -68,9 +68,10 @@ test('dictionary senses pair their own examples with translations and family not
   const item=wordPages.render({lemma});
   const {html,w}=item;
   const explanation=bundle.wordNotes[w?.id||lemma]?.explanation;
-  assert.ok(html.includes(escapeHtml(explanation?.memory||word.connection)),lemma);
+  assert.ok(html.includes(escapeHtml(word.connection)) || (explanation?.memory && html.includes(escapeHtml(explanation.memory))),lemma);
+  const senseTag=word.senses.length===1?'h3':'summary';
   for(const sense of word.senses){
-   assert.ok(html.includes('<summary>'+escapeHtml(sense.meaning)+'</summary>'),lemma);
+   assert.ok(html.includes(`<${senseTag}>`+escapeHtml(sense.meaning)+`</${senseTag}>`),lemma);
    assert.equal(bundle.translations[sense.fr],sense.zh);
    assert.ok(Object.values(bundle.curated[sense.fr]).some(r=>r.lemma===lemma && r.meaning===sense.meaning));
   }

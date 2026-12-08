@@ -1,0 +1,473 @@
+{
+  "sortie": {
+    "breakdown": {
+      "formula": "动词 sortir（出去、走出）的阴性过去分词名词化 → une sortie（出口；外出活动；电影/新书发行上映）",
+      "latin": "由法语 sortir 直接转化而来（英语军事词 sortie「突围出击」正借自法语！）",
+      "parts": []
+    },
+    "englishLinks": [
+      { "en": "exit / outing / release", "note": "从「走出去」自然串起三大日常义：地铁和商场绿牌上的「出口」（sortie de secours 紧急出口）、周末约朋友玩或学校郊游的「外出活动」（une sortie scolaire / entre amis），以及电影专辑和书籍正式面向公众的「上映/发行」（la date de sortie 上映日期）！" }
+    ],
+    "memoryImage": "抬头找地铁站里写着 Sortie 的蓝白指示牌走上地面，周末再约朋友来一场 une sortie au cinéma，顺便看一部刚刚上映的新片（la sortie d’un film）——全都围着「走出门、推向外界」转！",
+    "simpleTip": "阴性名词。三大高频场景：sortie de secours（紧急出口）、une sortie culturelle / scolaire（文化外出/学校郊游）、la sortie d’un film / d’un livre（电影上映/新书出版）；反义词是 une entrée（入口）。",
+    "family": [
+      { "word": "sortir", "zh": "出去、拿出、上映出版", "note": "直接源头动词" },
+      { "word": "une entrée", "zh": "入口；前菜；入场门票", "note": "直接反义搭档" },
+      { "word": "une promenade", "zh": "散步、兜风", "note": "休闲外出关联词" }
+    ]
+  },
+  "soupe": {
+    "breakdown": {
+      "formula": "古日耳曼语 *suppa（浇上热肉汁的面包片）→ 晚期拉丁语 suppa → 古法语 sope → une soupe（汤）",
+      "latin": "借自日耳曼语词根，后经古法语传入英语变成 soup（中世纪欧洲人吃晚饭真就是拿热汤泡硬面包，甚至英语 supper「晚饭」和法语 souper「夜宵/晚餐」都从这碗汤来！）",
+      "parts": []
+    },
+    "englishLinks": [
+      { "en": "soup", "note": "与英语 soup 完全同源！法国最经典的国民名菜就是 la soupe à l’oignon（芝士焗洋葱汤——表面浮着一片烤脆法棍再盖满融化奶酪，完美重现当年「汤泡面包」的词源画面！）" }
+    ],
+    "memoryImage": "端起一碗热气腾腾的法式洋葱汤（une soupe à l’oignon），上面飘着一片吸满浓汁的烤面包——这正是 soupe 最古老的字面意思！如果某人脾气急得一点就着，法语幽默形容为 être soupe au lait（像滚牛奶汤一样一沸就溢）！",
+    "simpleTip": "阴性名词。餐饮细分：une soupe 日常最通用（常带蔬菜颗粒或块），un potage 偏细腻打碎的浓汤/菜汤，un velouté 则是加奶油打得丝绒般顺滑的浓汤。",
+    "family": [
+      { "word": "un bol", "zh": "碗", "note": "盛汤常用餐具（un bol de soupe）" },
+      { "word": "une cuillère", "zh": "勺子、汤匙（une cuillère à soupe）", "note": "喝汤和食谱计「一大勺」必用搭配" },
+      { "word": "chaud", "zh": "热的、温暖的", "note": "餐饮搭配形容词" }
+    ]
+  },
+  "soustraction": {
+    "breakdown": {
+      "formula": "sous-（从下面、暗中，拉丁语 sub-）+ tract-（抽拉、拖走，拉丁语 trahere）+ -ion → 从总量底下抽走一部分 → une soustraction（减法；扣除）",
+      "latin": "晚期拉丁语 subtractiō（源自 sub- + trahere「抽离、减去」——与法语 soustraire、extraire、train 全共享词根 trahere「拉」！）",
+      "parts": [
+        { "piece": "sous-", "meaning": "在下面、悄悄抽离（sub-）", "en": "sub-" },
+        { "piece": "-tract-", "meaning": "拉、抽走（拉丁语 trahere）", "en": "subtract / extract" },
+        { "piece": "-ion", "meaning": "阴性名词后缀", "en": "-ion" }
+      ]
+    },
+    "englishLinks": [
+      { "en": "subtraction", "note": "与英语 subtraction 完全同源！记住法语把拉丁前缀 sub- 演化成 sous-，拼成 soustraction（中间多了个 s）。小学四则运算凑齐四姐妹：addition（加）、soustraction（减）、multiplication（乘）、division（除）！" }
+    ],
+    "memoryImage": "从一摞十本书里「从下面抽走（sous-tract）」三本，剩下七本就是一场 une soustraction（10 - 3 = 7）！",
+    "simpleTip": "阴性名词；对应动词为 soustraire（减去、扣除）。日常口算读减号用 moins（dix moins trois font sept）。",
+    "family": [
+      { "word": "une addition", "zh": "加法；餐馆账单", "note": "四则运算反义搭档" },
+      { "word": "une multiplication", "zh": "乘法", "note": "四则运算搭档" },
+      { "word": "un calcul", "zh": "计算、算术", "note": "数学大类词" }
+    ]
+  },
+  "soutien": {
+    "breakdown": {
+      "formula": "动词 soutenir（= sous- 在下方 + tenir 握住撑住 → 从下面稳稳托住）去掉词尾构成的阳性名词 → un soutien（支持、声援、扶持；辅导）",
+      "latin": "由法语 soutenir（← 拉丁语 sustinēre）派生（英语 sustain「支撑/维持」同源！）",
+      "parts": [
+        { "piece": "sou-", "meaning": "在下面（sous / sub-）", "en": "sub- / sus-" },
+        { "piece": "-tien", "meaning": "托住、握紧（tenir）", "en": "tain (sustain)" }
+      ]
+    },
+    "englishLinks": [
+      { "en": "support / backing / tutoring", "note": "对应英语 support！从物理上「从下面稳稳托起」，自然延伸到精神上的「鼓励声援」（un grand soutien moral）、团队或公众的「支持」（apporter son soutien），以及法国中小学极常见的「课后学业辅导」（un cours de soutien / le soutien scolaire）！" }
+    ],
+    "memoryImage": "伸出双手在下方（sous）稳稳托住（tenir）即将倾倒的柱子或正处低谷的朋友——那股让人踏实的支撑力就是 un soutien！",
+    "simpleTip": "阳性名词。必背搭配：apporter son soutien à qqn（给予某人支持）、le soutien scolaire（课后学业辅导）、un soutien moral / financier（精神/经济支持）。",
+    "family": [
+      { "word": "soutenir", "zh": "支持、支撑、赞成", "note": "直接源头动词" },
+      { "word": "tenir", "zh": "握住、保持、支撑", "note": "底层同源动词" },
+      { "word": "une aide", "zh": "帮助、援助", "note": "日常近义词" }
+    ]
+  },
+  "souvenir": {
+    "breakdown": {
+      "formula": "拉丁语 subvenīre（sub- 从下悄悄 + venīre 来到 → 往事从记忆深处悄悄涌上心头）→ 法语动词 se souvenir 不定式名词化 → un souvenir（回忆；纪念品）",
+      "latin": "拉丁语 subvenīre（法语动词不定式直接转作阳性名词，与 un plaisir、un sourire 同构！）",
+      "parts": [
+        { "piece": "sou-", "meaning": "从底下悄悄升起（sub-）", "en": "sub-" },
+        { "piece": "-venir", "meaning": "来到、浮现（venir）", "en": "vene (intervene)" }
+      ]
+    },
+    "englishLinks": [
+      { "en": "memory / souvenir", "note": "英语直接借走了法语 souvenir，但只留了「旅游纪念品」这一个意思！在法语里，un souvenir 更核心高频的意思其实是脑海里的「一段回忆、往事」（un bon souvenir 美好回忆、un souvenir d’enfance 童年回忆）！" }
+    ],
+    "memoryImage": "旅途中带回一枚埃菲尔铁塔冰箱贴（un souvenir 纪念品），每次在厨房看见它，当年塞纳河畔的晚风就悄悄「涌上心头（sou-venir）」变成一段闪亮的 un bon souvenir（回忆）！",
+    "simpleTip": "阳性名词。务必区分：un souvenir（可数：某一段具体的往事/回忆，或旅游纪念品）vs la mémoire（不可数：大脑的「记忆力」或电脑内存）。高频短语：en souvenir de（为了纪念……）、garder un bon souvenir de（对……留下美好回忆）。",
+    "family": [
+      { "word": "se souvenir", "zh": "记得、回忆起（se souvenir de）", "note": "直接源头反身动词" },
+      { "word": "la mémoire", "zh": "记忆力、记性；内存", "note": "核心辨析词" },
+      { "word": "venir", "zh": "来", "note": "底层同源动词" }
+    ],
+    "contrast": {
+      "title": "un souvenir vs la mémoire（回忆 vs 记忆力）",
+      "items": [
+        { "fr": "un souvenir", "zh": "一段具体回忆；旅游纪念品", "diff": "可数，指装在脑海里的一幕幕往事或带回的纪念物：J’ai de très bons souvenirs de ce voyage（我对那次旅行留有非常美好的回忆）" },
+        { "fr": "la mémoire", "zh": "记忆力、记性；电脑内存", "diff": "指记住事情的能力或存储空间：avoir une bonne mémoire（记性好）、de mémoire（凭记忆）" }
+      ]
+    }
+  },
+  "spectacle": {
+    "breakdown": {
+      "formula": "拉丁语 spectāculum（供人观看的演出或奇观，源自 spectāre「注视、观看」）→ un spectacle（演出、舞台秀；壮观景象）",
+      "latin": "拉丁语 spectāculum（与 spectateur「观众」、spectaculaire「壮观的」、respecter「尊重」共享拉丁「看」词根 spec-！）",
+      "parts": [
+        { "piece": "spect-", "meaning": "观看、注视（spectāre）", "en": "spectator / inspect" },
+        { "piece": "-acle", "meaning": "阳性场所/事物名词后缀", "en": "-acle" }
+      ]
+    },
+    "englishLinks": [
+      { "en": "show / performance / sight", "note": "英语 spectacle 偏「奇观」或旧词「眼镜」，但法语 un spectacle 是文化生活第一高频词，统称话剧、脱口秀、马戏、魔术、舞蹈等各类现场「舞台演出」（aller voir un spectacle 去看演出、une salle de spectacle 演出厅）！" }
+    ],
+    "memoryImage": "剧场灯光暗下、红幕拉开，满场观众（les spectateurs）屏息「凝视（spect-）」台上的歌舞与魔术——那就是 un spectacle！推开山屋窗看见漫天晚霞，也能赞叹 Quel magnifique spectacle !（多壮丽的景象！）",
+    "simpleTip": "阳性名词。文化娱乐高频搭配：voir un spectacle（看演出）、un spectacle de danse / d’humour（舞蹈演出/单口喜剧秀）、une salle de spectacle（剧场/演艺厅）。",
+    "family": [
+      { "word": "un théâtre", "zh": "剧院、话剧", "note": "演出场所搭档" },
+      { "word": "un public", "zh": "观众、公众", "note": "观看演出的群体" },
+      { "word": "regarder", "zh": "看、观看", "note": "动作关联词" }
+    ]
+  },
+  "sport": {
+    "breakdown": {
+      "formula": "古法语 desport（消遣、娱乐，字面「把心带离日常劳作」）→ 借入英语缩略为 sport → 19 世纪法语又把 sport 借回本土专指「体育运动」！",
+      "latin": "经典的「英法双向回流词」：源自古法语 desport，赴英改造成 sport 后重返法国！",
+      "parts": []
+    },
+    "englishLinks": [
+      { "en": "sport", "note": "和英语 sport 一模一样，甚至连它老祖宗都是古法语！注意日常地道说法：法语说「做运动/健身」固定用单数部分冠词 faire du sport（绝不说 *faire des sports 来泛指锻炼），结尾 t 完全静音读 [spɔʁ]！" }
+    ],
+    "memoryImage": "古法语 desport 漂洋过海到英国健身房练出一身肌肉，变回短小精干的 sport 跳回塞纳河畔：faire du sport（做运动）、une salle de sport（健身房）、les sports d’hiver（冬季滑雪运动）！",
+    "simpleTip": "阳性名词（末尾 t 静音读 [spɔʁ]）。核心搭配：faire du sport（做运动、锻炼身体）、un sport collectif / individuel（团体/个人运动）、une salle de sport（健身房）、sportif / sportive（爱运动的；运动员）。",
+    "family": [
+      { "word": "sportif", "zh": "体育的、爱运动的；运动员", "note": "高频同源形容词与名词" },
+      { "word": "une équipe", "zh": "球队、团队", "note": "团体运动高频词" },
+      { "word": "un match", "zh": "比赛、球赛", "note": "体育赛事高频词" }
+    ]
+  },
+  "stage": {
+    "breakdown": {
+      "formula": "拉丁语 stāre（站立、停留）→ 古法语 estage（停留期限、居住期间）→ 中世纪拉丁语 stagium（在某机构驻留实习期）→ un stage（实习、短期集中培训）",
+      "latin": "拉丁语 stāre（驻留——和 étage「楼层」竟是同一支古法语 estage 分化出的亲兄弟！）",
+      "parts": []
+    },
+    "englishLinks": [
+      { "en": "internship / training course (⚠️ faux ami ≠ theatre stage!)", "note": "头号假朋友警报！英语 stage 指「舞台」或「阶段」，但法语「舞台」叫 une scène，「阶段」叫 une étape！法语 un stage 99% 指大学生进企业做的「实习」（faire un stage en entreprise）或周末/假期参加的「短期特训班」（un stage de cuisine / de voile）！" }
+    ],
+    "memoryImage": "别看到 stage 就想到剧场舞台！想象法国大学生抱着简历四处找实习（chercher un stage），进公司签实习协议、成为一名实习生（un/une stagiaire），或者暑假报一个五天油画集训班（un stage de peinture）！",
+    "simpleTip": "阳性名词。法国求学求职超高频词：faire un stage（做实习）、trouver un stage（找实习）、un/une stagiaire（实习生/学员）、un stage intensif（强化集训班）。",
+    "family": [
+      { "word": "un étage", "zh": "楼层", "note": "意想不到的同源亲兄弟（均来自古法语 estage）" },
+      { "word": "une étape", "zh": "阶段、行程一站", "note": "防 faux ami 对照词（对应英语 stage 的「阶段」义）" },
+      { "word": "une entreprise", "zh": "公司、企业", "note": "实习高频场景" }
+    ],
+    "contrast": {
+      "title": "un stage vs une étape（防英语 stage 假朋友）",
+      "items": [
+        { "fr": "un stage", "zh": "实习；短期培训班", "diff": "指在企业实习或参加集中课程：Elle fait un stage de six mois dans un cabinet d’architecture（她在一家建筑事务所实习六个月）" },
+        { "fr": "une étape", "zh": "阶段、步骤；旅途一站", "diff": "对应英语 stage/step 的「阶段」义：C’est une étape essentielle du projet（这是项目至关重要的一步）" }
+      ]
+    }
+  },
+  "station": {
+    "breakdown": {
+      "formula": "拉丁语 statiō（停驻站立之处，源自 stāre「站立、停留」）→ 古法语 estation → une station（地铁/电车站；加油站；度假胜地；电台）",
+      "latin": "拉丁语 statiō（与 état「状态/国家」、stationner「停放车辆」共享词根 stāre「站立停驻」！）",
+      "parts": [
+        { "piece": "stat-", "meaning": "站立、停靠（拉丁语 stāre）", "en": "station / static" },
+        { "piece": "-ion", "meaning": "阴性场所/行为名词后缀", "en": "-ion" }
+      ]
+    },
+    "englishLinks": [
+      { "en": "metro station / petrol station / resort (⚠️ 火车站用 gare！)", "note": "出行必记分工：大火车站和长途汽车总站叫 une gare（la gare de Lyon），而市内地铁站叫 une station de métro，公交站常叫 un arrêt de bus，加油站叫 une station-service，滑雪或海滨度假胜地叫 une station de ski / balnéaire！" }
+    ],
+    "memoryImage": "车辆或人「停驻（stat-）」下来的地方都是 une station：坐巴黎地铁数还有几站下车（descendre à la prochaine station），开车没油找 une station-service，冬天去阿尔卑斯滑雪住 une station de ski！",
+    "simpleTip": "阴性名词。务必区分三类站点：une gare（火车站）、une station de métro / tramway（地铁/有轨电车站）、un arrêt de bus（公交车站）。",
+    "family": [
+      { "word": "une gare", "zh": "火车站", "note": "交通站点必辨析搭档" },
+      { "word": "un métro", "zh": "地铁", "note": "最高频搭配（une station de métro）" },
+      { "word": "un arrêt", "zh": "公交站；停止", "note": "公交站常用词（un arrêt de bus）" }
+    ],
+    "contrast": {
+      "title": "une station vs une gare vs un arrêt（法语各类「站」）",
+      "items": [
+        { "fr": "une station", "zh": "地铁站、电车站、加油站、度假胜地", "diff": "用于地铁、有轨电车、服务站与度假区：la station Châtelet、une station-service、une station de ski" },
+        { "fr": "une gare", "zh": "火车站、长途客运总站", "diff": "乘高铁或城际列车必去：la gare du Nord（巴黎北站）、aller à la gare（去火车站）" },
+        { "fr": "un arrêt", "zh": "公交车站、临时停靠站", "diff": "街边公交站牌：un arrêt de bus（公交站）、descendre au prochain arrêt（下一站下车）" }
+      ]
+    }
+  },
+  "stylo": {
+    "breakdown": {
+      "formula": "stylographe（带墨水的书写笔，源自拉丁语 stilus「古代刻写尖笔」+ 希腊语 gráphein「书写」）的日常截短词 → un stylo（笔、钢笔、圆珠笔）",
+      "latin": "词根 stilus 既生出书写工具 un stylo，也生出文风时尚的 un style（「笔锋」→ 风格！）",
+      "parts": [
+        { "piece": "styl-", "meaning": "刻写笔、笔锋（拉丁语 stilus）", "en": "stylus / style" }
+      ]
+    },
+    "englishLinks": [
+      { "en": "pen / stylus", "note": "与英语触控笔 stylus 和风格 style 同源！在现代法语里 un stylo 泛指一切带墨水的日常书写笔：圆珠笔叫 un stylo-bille（或直接 un stylo），钢笔可细说 un stylo-plume，铅笔则是 un crayon！" }
+    ],
+    "memoryImage": "古罗马人拿金属尖笔（stilus）在蜡板上刻字，下笔轻重见文风（un style），手里的笔本身则进化成了文具盒里的 un stylo！借笔直接说：Tu peux me prêter un stylo ?（能借我支笔吗？）",
+    "simpleTip": "阳性名词（以 -o 结尾的截短词，复数加 s 成 des stylos）。文具区分：un stylo（钢笔/圆珠笔/签字笔）vs un crayon（铅笔）。",
+    "family": [
+      { "word": "un style", "zh": "风格、文风、款式", "note": "隐藏同源兄弟（拉丁语 stilus「笔锋」→ 风格！）" },
+      { "word": "un crayon", "zh": "铅笔", "note": "文具盒直接对照词" },
+      { "word": "écrire", "zh": "写、书写", "note": "核心动作动词" }
+    ]
+  },
+  "sud": {
+    "breakdown": {
+      "formula": "古英语/日耳曼语 sūþ（南）→ 古法语 su / sud → 现代法语 le sud（南方、南部）",
+      "latin": "与 le nord、l’est、l’ouest 一样，均于中世纪借自古英语/日耳曼航海方位词！",
+      "parts": []
+    },
+    "englishLinks": [
+      { "en": "south", "note": "直接对应英语 south！重要发音区别：词尾 d 在 le nord [nɔʁ] 里完全静音，但在现代标准法语 le sud [syd] 里清晰发音！" }
+    ],
+    "memoryImage": "对法国人来说，partir dans le Sud（去法国南部）几乎等于阳光、薰衣草、蝉鸣和地中海度假的代名词——同时牢记发音反差：le nord 尾音 d 不读，le sud 尾音 d 读得清脆响亮 [syd]！",
+    "simpleTip": "阳性名词，现代标准音读 [syd]（尾音 d 发音）。方向小写（au sud de Lyon 里昂以南），特指法国南部地区或地球南方区域时常大写（les vacances dans le Sud）。",
+    "family": [
+      { "word": "le nord", "zh": "北方、北部", "note": "反义方位搭档（注意 nord 尾音 d 静音！）" },
+      { "word": "l’est", "zh": "东方、东部", "note": "方位四件套" },
+      { "word": "l’ouest", "zh": "西方、西部", "note": "方位四件套" }
+    ]
+  },
+  "suisse": {
+    "breakdown": {
+      "formula": "德语瑞士古核心州名 Schwyz → 法语化为 la Suisse（瑞士）；小写形容词 suisse（瑞士的）；大写名词 un Suisse / une Suissesse（瑞士人）",
+      "latin": "源自 13 世纪瑞士联邦发起州之一 Schwyz（英语 Switzerland 也来自同一地名！）",
+      "parts": []
+    },
+    "englishLinks": [
+      { "en": "Switzerland / Swiss", "note": "牢记法语地理国籍三件套规则：① 阴性国名 la Suisse（去/在瑞士说 en Suisse，来自瑞士说 de Suisse）；② 形容词小写 suisse（un fromage suisse / un couteau suisse 瑞士军刀）；③ 瑞士人大写 un Suisse，且女性注意特殊后缀 une Suissesse！" }
+    ],
+    "memoryImage": "雪山、巧克力和一把多功能「瑞士军刀」（un couteau suisse）——因为瑞士西部的日内瓦、洛桑全说法语，学法语迟早会聊到 en Suisse（在瑞士）！顺带一提，法语里说「像瑞士人一样独自悄悄吃好东西」还有个好玩老词 faire suisse，现代最常用的复合词则是 un couteau suisse（瑞士军刀/多面手）。",
+    "simpleTip": "① 阴性国名 la Suisse（en Suisse 在/去瑞士）；② 形容词男女同形 suisse（une montre suisse 瑞士手表）；③ 国民名词阳性 un Suisse，阴性特殊变体为 une Suissesse！",
+    "family": [
+      { "word": "la France", "zh": "法国", "note": "邻国搭档（同样阴性用 en France）" },
+      { "word": "un pays", "zh": "国家", "note": "上位概念词" },
+      { "word": "une montagne", "zh": "山、山区", "note": "阿尔卑斯地理关联词" }
+    ]
+  },
+  "suite": {
+    "breakdown": {
+      "formula": "通俗拉丁语 *sequita（动词 sequī「跟随」的阴性过去分词名词化）→ 古法语 siute → une suite（后续、接续、续集；酒店套房；数学数列）",
+      "latin": "拉丁语 sequī（跟随——与 suivre「跟随」、ensuite「然后」、séquence「序列」全同源！）",
+      "parts": []
+    },
+    "englishLinks": [
+      { "en": "continuation / sequel / suite", "note": "英语直接借了法语 suite（酒店套房/音乐组曲）！但法语日常最高频的其实是它本义「紧跟着来的后续」：连载文章末尾的 À suivre（未完待续）、电影的 une suite（续集）、口语必背 tout de suite（马上立刻）和 par la suite（后来/随后）！" }
+    ],
+    "memoryImage": "像火车车厢一节紧跟着（suivre）前一节：故事后面接着演的是 la suite de l’histoire（后续情节），酒店里一间连着一间相通的大房间是 une suite（套房），现在这一秒紧跟着立刻做就是 tout de suite（马上）！",
+    "simpleTip": "阴性名词。五大必背短语：tout de suite（立刻、马上）、par la suite（后来、接着）、à la suite de（继……之后、由于）、trois jours de suite（连续三天）、donner suite à（对……给予跟进/回应）。",
+    "family": [
+      { "word": "suivre", "zh": "跟随、关注、修读（课程）", "note": "直接同源动词" },
+      { "word": "ensuite", "zh": "然后、接着", "note": "en + suite 合成的高频连接副词" },
+      { "word": "un résultat", "zh": "结果、后果", "note": "语义关联词（les suites d’un accident 事故后续影响）" }
+    ]
+  },
+  "superficie": {
+    "breakdown": {
+      "formula": "拉丁语 superficiēs = super-（在上面）+ faciēs（面容、表层）→ 暴露在最上面的平面大小 → une superficie（面积、占地面积）",
+      "latin": "拉丁语 superficiēs（由 super- + faciēs 合成，与 surface「表面/面积」、face「脸/面」、superficiel「肤浅的」完全同源！）",
+      "parts": [
+        { "piece": "super-", "meaning": "在……上方、表面", "en": "super-" },
+        { "piece": "-ficie", "meaning": "面、外貌（拉丁语 faciēs）", "en": "surface / superficial" }
+      ]
+    },
+    "englishLinks": [
+      { "en": "surface area / area", "note": "跟英语 superficial（表面的/肤浅的）同词根！在法国租房看房、地理课介绍国土大小时，表示多少平方米（mètres carrés）或平方公里的「面积」最常用 une superficie 或 une surface！" }
+    ],
+    "memoryImage": "俯视一块土地或一套公寓最上面铺开的那一层「表层平面（super-ficiēs）」，拿卷尺量出它是 45 平方米——那就是 sa superficie（占地/使用面积）！",
+    "simpleTip": "阴性名词。租房和地理高频搭配：une superficie de 50 m²（50 平方米的面积）、la superficie d’un pays / d’un appartement（国家/公寓的面积）；日常租房也常与 une surface 互换。",
+    "family": [
+      { "word": "une surface", "zh": "表面；面积", "note": "同源高频近义词（sur + face）" },
+      { "word": "une face", "zh": "脸、正面、一面", "note": "底层同源词（拉丁语 faciēs）" },
+      { "word": "un appartement", "zh": "公寓", "note": "租房看面积高频场景" }
+    ]
+  },
+  "supermarché": {
+    "breakdown": {
+      "formula": "super-（超级、超大）+ marché（市场、集市）→ 仿照英语 supermarket 造出的现代合成词 → un supermarché（超市）",
+      "latin": "20 世纪中期法语由 super- + marché 仿译英语 supermarket 构成",
+      "parts": [
+        { "piece": "super-", "meaning": "超级、大型", "en": "super-" },
+        { "piece": "marché", "meaning": "市场、集市", "en": "market" }
+      ]
+    },
+    "englishLinks": [
+      { "en": "supermarket", "note": "字面直译就是 supermarket！记住法国逛街买菜的零售三梯队：巷口迷你小超市叫 une supérette（如 Carrefour City），市区常规超市叫 un supermarché，郊区带巨大停车场、连家电轮胎都卖的巨无霸大卖场叫 un hypermarché！" }
+    ],
+    "memoryImage": "把露天集市（le marché）的所有生鲜货架全都装进一栋开着空调、推着购物车自助结账的大楼里，就是 un supermarché（faire ses courses au supermarché 去超市采购）！",
+    "simpleTip": "阳性名词。高频搭配：aller au supermarché（去超市）、faire ses courses au supermarché（去超市买日常用品）；注意别和露天农贸集市 le marché 混用。",
+    "family": [
+      { "word": "un marché", "zh": "露天集市、菜市场；商业市场", "note": "直接构词基础词" },
+      { "word": "un rayon", "zh": "超市货架区", "note": "超市内部必备导航词" },
+      { "word": "un magasin", "zh": "商店、店铺", "note": "零售上位词" }
+    ]
+  },
+  "surprise": {
+    "breakdown": {
+      "formula": "动词 surprendre（= sur- 突然压上 + prendre 抓住 → 出其不意地抓住/使惊讶）的阴性过去分词名词化 → une surprise（惊喜、意外、惊讶）",
+      "latin": "由法语 surprendre 派生（后经古法语整词借入英语变成 surprise！）",
+      "parts": [
+        { "piece": "sur-", "meaning": "突然覆盖/压上", "en": "sur-" },
+        { "piece": "-prise", "meaning": "抓住、拿住（prendre 的阴性过去分词）", "en": "prize / enterprise" }
+      ]
+    },
+    "englishLinks": [
+      { "en": "surprise", "note": "英语 surprise 就是完完整整从法语借过去的！注意在法语里 une surprise 既可以是开心的「惊喜」（une bonne surprise / faire une surprise 给某人准备惊喜），也可以是坏的「意外惊吓」（une mauvaise surprise）！" }
+    ],
+    "memoryImage": "趁朋友毫无防备（sur-prendre），偷偷推开门捧出点着蜡烛的生日蛋糕喊一声 « Surprise ! »——记住「给人制造惊喜」用 faire une surprise à qqn，而「出其不意地」是 par surprise！",
+    "simpleTip": "阴性名词。核心搭配：faire une surprise à qqn（给某人一个惊喜）、Quelle bonne surprise !（真是个好惊喜！）、à ma grande surprise（令我大吃一惊的是）、prendre qqn par surprise（出其不意打某人个措手不及）。",
+    "family": [
+      { "word": "surprendre", "zh": "使惊讶、出其不意地撞见", "note": "直接源头动词" },
+      { "word": "prendre", "zh": "拿、取、抓住", "note": "底层核心动词" },
+      { "word": "étonné", "zh": "惊讶的、吃惊的", "note": "近义情绪形容词" }
+    ]
+  },
+  "tabac": {
+    "breakdown": {
+      "formula": "加勒比海泰诺原住民语言 → 西班牙语 tabaco → 法语 le tabac（烟草；法国街头的「烟草杂货店」）",
+      "latin": "16 世纪随美洲航路经西班牙语传入法语（词尾 c 完全静音，读 [ta.ba]！）",
+      "parts": []
+    },
+    "englishLinks": [
+      { "en": "tobacco / French tobacconist shop", "note": "与英语 tobacco 同源！在法国生活必懂一项街头常识：挂着鲜红色菱形招牌的 un tabac（全称 un bureau de tabac）不只是烟店，它还是买邮票、地铁票、刮刮乐彩票、充话费甚至缴交通罚单的全能街角杂货店！" }
+    ],
+    "memoryImage": "走在巴黎街头看见一块悬在半空的红色菱形牌子（法国人叫它 la carotte），推门进去就是 un tabac——同时记住一个口语高频爽词：faire un tabac（原意演艺圈爆火 → 「大获成功、红透半边天」！）",
+    "simpleTip": "阳性名词，注意词尾 c 不发音，读 [ta.ba]！日常搭配：arrêter le tabac（戒烟）、un bureau de tabac / un tabac（法国烟草杂货店）、faire un tabac（大受欢迎、爆红）。",
+    "family": [
+      { "word": "fumer", "zh": "吸烟、抽烟", "note": "直接关联动词" },
+      { "word": "un café", "zh": "咖啡；咖啡馆（un café-tabac）", "note": "法国常见「咖啡兼烟草店」组合" },
+      { "word": "un timbre", "zh": "邮票", "note": "在法国 tabac 最常顺手买的物品之一" }
+    ]
+  },
+  "table": {
+    "breakdown": {
+      "formula": "拉丁语 tabula（平整木板、写字板、清单板）→ 古法语 table → une table（桌子、餐桌；表格、目录）",
+      "latin": "拉丁语 tabula（英语 table 直接借自古法语，与 tableau「黑板/油画」、tablette「平板电脑/巧克力排」同源！）",
+      "parts": []
+    },
+    "englishLinks": [
+      { "en": "table", "note": "与英语 table 完全同源！但记住法语里两个实用分工：① 书桌/办公桌通常专叫 un bureau，而 une table 主指「餐桌、圆桌、茶几（une table basse）」；② 喊全家人开饭最地道的一声就是 « À table ! »（「开饭啦！」）！" }
+    ],
+    "memoryImage": "拉丁语的「一块平木板（tabula）」摆上四条腿（les pieds de la table）就成了全家人围坐的餐桌：饭前摆碗筷叫 mettre la table，饭后收拾桌子叫 débarrasser la table，把书目整整齐齐排成表叫 la table des matières（目录）！",
+    "simpleTip": "阴性名词。居家餐桌四连必背：À table !（开饭啦！）、se mettre à table（入座吃饭；口语也指「坦白招供」）、mettre la table（摆餐具）、réserver une table（在餐厅订座）。",
+    "family": [
+      { "word": "un tableau", "zh": "黑板、画作、统计表格", "note": "同源指小派生词" },
+      { "word": "une chaise", "zh": "椅子", "note": "家具核心搭档" },
+      { "word": "un bureau", "zh": "书桌、办公桌；办公室", "note": "易混家具辨析（书桌用 bureau，餐桌用 table）" }
+    ]
+  },
+  "tâche": {
+    "breakdown": {
+      "formula": "中世纪拉丁语 taxa（规定的份额/定额，源自 taxāre「核定、估算」）→ 古法语 tasche → 脱落 s 戴尖帽 â → une tâche（任务、活儿、职责）",
+      "latin": "拉丁语 taxāre（尖帽 â 还原成 as → 直接对应英语 task「任务」，与 tax「税额」竟是远亲！）",
+      "parts": []
+    },
+    "englishLinks": [
+      { "en": "task / chore (🚨 尖帽 â 还原 as = task；无尖帽 tache = 污渍！)", "note": "法语最值钱的一顶小帽子！戴尖帽的 une tâche（还原 s 就是英语 task）=「任务、活儿」（les tâches ménagères 家务活、une tâche difficile 艰巨任务）；一旦忘写尖帽变成 une tache，立刻变成衣服上的「污渍、斑点」（une tache de café 咖啡渍）！" }
+    ],
+    "memoryImage": "把尖帽 â 当成一块「压在肩膀上的任务牌」：戴着帽子的 une tâche 是待办清单上要完成的一项工作（task）；没戴帽子的 une tache 则是滴在白衬衫上的一块黑点（污渍）！",
+    "simpleTip": "阴性名词（一定写尖帽 â！）。常见搭配：les tâches ménagères / quotidiennes（家务活/日常杂务）、accomplir une tâche（完成一项任务）、s’atteler à une tâche（着手干一件活）。",
+    "family": [
+      { "word": "un travail", "zh": "工作、劳动、作业", "note": "上位近义词" },
+      { "word": "une mission", "zh": "使命、专项任务", "note": "较正式或带委派色彩的近义词" },
+      { "word": "le ménage", "zh": "家务、打扫", "note": "高频搭配概念（les tâches ménagères）" }
+    ]
+  },
+  "taille": {
+    "breakdown": {
+      "formula": "动词 tailler（裁剪、修剪，源自晚期拉丁语 tāliāre「切开、截枝」）去掉词尾构成的阴性名词 → une taille（尺码、尺寸、身高、腰围）",
+      "latin": "由法语 tailler 派生（英语 tailor「裁缝」和 detail「细节——字面切分出的小块」全来自同一词根！）",
+      "parts": []
+    },
+    "englishLinks": [
+      { "en": "size / height / waist", "note": "逛法国服装店第一必备词！从裁缝「量体裁剪（tailler）」一路串起三个维度：衣服「尺码」（Quelle est votre taille ? 您穿几码？）、人的「身高」（de taille moyenne 中等个头）和身体最细处的「腰/腰围」（un tour de taille 腰围）！注意：买鞋的「鞋码」专叫 une pointure，不用 taille！" }
+    ],
+    "memoryImage": "裁缝（le tailleur）拿着软尺围着客人量了一圈：量上下高度是身高，量中间一圈是腰围，最终定下衣服标签上的 S / M / L 尺码——统统叫 une taille！",
+    "simpleTip": "阴性名词。购物必记分工：衣服、裤子尺码用 une taille（Vous avez ce pull en taille M ? 这件毛衣有 M 码吗？），鞋子尺码专门用 une pointure（Je fais du 39 我穿 39 码鞋）。",
+    "family": [
+      { "word": "un vêtement", "zh": "衣服、服装", "note": "买衣选码场景搭档" },
+      { "word": "un détail", "zh": "细节、详情", "note": "隐藏同源词（dé- + tailler「细分切开」）" },
+      { "word": "grand", "zh": "大的、高个子的", "note": "身高尺寸常用形容词（de grande taille）" }
+    ]
+  },
+  "tante": {
+    "breakdown": {
+      "formula": "拉丁语 amita（姑母）→ 古法语 ante → 儿童牙牙学语叠音叫「ta-ante」在词首粘上 t- → une tante（姑姑、阿姨、婶婶、舅妈）",
+      "latin": "拉丁语 amita（英语 aunt 借自古法语未加 t- 的旧形 ante，法语则演变成了叠音后的 tante！）",
+      "parts": []
+    },
+    "englishLinks": [
+      { "en": "aunt", "note": "把法语 tante 去掉开头的 t，剩下的 ante 就是英语 aunt 的亲源！跟中文细分成姑、姨、婶、舅妈不同，法语只要是父母的姐妹或叔舅的妻子，一律统称 une tante（小孩子口语亲昵喊 tata 或 tatie）！" }
+    ],
+    "memoryImage": "古法语本来叫 ante，小宝宝喊着喊着变成了叠音 ta-ante → tante（就像小朋友现在爱喊 tata 一样萌）！成对记住长辈和晚辈四件套：un oncle / une tante（叔舅 / 姑姨）对应 un neveu / une nièce（侄甥 / 侄甥女）！",
+    "simpleTip": "阴性名词。亲属配对记忆：mon oncle et ma tante（我叔叔和阿姨 / 舅舅和舅妈）；小孩子撒娇常称 tata 或 tatie。",
+    "family": [
+      { "word": "un oncle", "zh": "叔叔、伯伯、舅舅、姑父、姨夫", "note": "直接对应的阳性亲属词" },
+      { "word": "une nièce", "zh": "侄女、外甥女", "note": "对应的晚辈称谓" },
+      { "word": "un cousin", "zh": "堂/表兄弟", "note": "姑姨家孩子称谓" }
+    ]
+  },
+  "tasse": {
+    "breakdown": {
+      "formula": "波斯语 ṭās（小碗、金属杯）→ 阿拉伯语 ṭāsa → 经中世纪地中海贸易传入古法语 tasse → une tasse（带把手的茶杯、咖啡杯）",
+      "latin": "来自阿拉伯语借词（就像 café「咖啡」、sucre「糖」一样随东方贸易进入欧洲餐桌！）",
+      "parts": []
+    },
+    "englishLinks": [
+      { "en": "cup (with handle, for tea/coffee)", "note": "法语把「杯子」按材质和用途分得清清楚楚：喝咖啡、喝热茶带把手的瓷杯叫 une tasse（une tasse de café / de thé），喝水喝酒的透明玻璃杯叫 un verre，吃麦片或喝一大碗热巧克力的无柄大碗叫 un bol！" }
+    ],
+    "memoryImage": "咖啡（café）、白糖（sucre）和手里端着的带耳小瓷杯（une tasse），竟然全是当年跟着阿拉伯商船一起登陆地中海的同批好朋友！记住地道口语：Ce n’est pas ma tasse de thé = 「这不对我胃口/我不太感冒」！",
+    "simpleTip": "阴性名词。餐桌量词搭配：une tasse de café / de thé（一杯咖啡/茶，注意用 de 表内容物），une tasse à café（一只咖啡杯，用 à 表用途！）。",
+    "family": [
+      { "word": "un verre", "zh": "玻璃杯；玻璃", "note": "无把手透明杯子对照词" },
+      { "word": "un bol", "zh": "碗", "note": "法国早餐喝热饮也爱用的大碗" },
+      { "word": "un café", "zh": "咖啡", "note": "最高频搭配（une tasse de café）" }
+    ],
+    "contrast": {
+      "title": "une tasse vs un verre vs un bol（法语日常三种「杯/碗」）",
+      "items": [
+        { "fr": "une tasse", "zh": "茶杯、咖啡杯（带把手瓷杯）", "diff": "喝热茶或咖啡：Je prends volontiers une tasse de thé vert（我很乐意来一杯绿茶）" },
+        { "fr": "un verre", "zh": "玻璃杯（喝水、果汁、葡萄酒）", "diff": "无把手玻璃饮具：un verre d’eau（一杯水）、prendre un verre（一起小酌一杯）" },
+        { "fr": "un bol", "zh": "碗（早餐热饮、汤、麦片）", "diff": "法国人早上常端大碗喝牛奶咖啡或热巧克力：un bol de chocolat chaud" }
+      ]
+    }
+  },
+  "technicien": {
+    "breakdown": {
+      "formula": "technique（技术、工艺）+ -ien（专业从业者后缀）→ 掌握专门操作与维修技术的人 → un technicien（技术员、技师、工程师）",
+      "latin": "由法语 technique（← 希腊语 tékhnē「技艺」）+ 职业后缀 -ien 派生（阴性双写 n 成 une technicienne！）",
+      "parts": [
+        { "piece": "techn-", "meaning": "技术、工艺（希腊语 tékhnē）", "en": "tech / technique" },
+        { "piece": "-icien", "meaning": "专业人员后缀（阴性 -icienne）", "en": "-ician" }
+      ]
+    },
+    "englishLinks": [
+      { "en": "technician", "note": "与英语 technician 完全同源！家里宽带断了、暖气坏了，法国运营商派上门检修的那位师傅就是 le technicien（或 la technicienne），而剧场里管灯光音响、实验室里操作仪器的也统称 technicien！" }
+    ],
+    "memoryImage": "宽带盒突然亮红灯，打完客服电话约好周三上午等 un technicien（维修技术员）背着工具包上门——构词套路跟 musicien（音乐家）、pharmacien（药剂师）、informaticien（IT 人员）完全同款！",
+    "simpleTip": "阳性 un technicien，阴性双写 n 为 une technicienne（读音尾音 n 发清晰 [njɛn]）。",
+    "family": [
+      { "word": "une technique", "zh": "技术、技巧、方法", "note": "直接构词来源" },
+      { "word": "une technologie", "zh": "科技、技术学", "note": "同源希腊词根 techn-" },
+      { "word": "réparer", "zh": "修理、修复", "note": "常见工作内容动词" }
+    ]
+  },
+  "technique": {
+    "breakdown": {
+      "formula": "希腊语 tékhnē（手艺、技艺、技巧）→ tekhnikós（属于专门技艺的）→ 法语 une technique（技术、技巧、方法） / technique（技术的、专业操作上的）",
+      "latin": "源自古希腊语 τέχνη（技艺、巧手——也是 technologie「科技」、architecte「建筑师」的共同词根！）",
+      "parts": [
+        { "piece": "techn-", "meaning": "技艺、手艺（希腊语 tékhnē）", "en": "tech / technical" },
+        { "piece": "-ique", "meaning": "名词或形容词后缀", "en": "-ic / -ique" }
+      ]
+    },
+    "englishLinks": [
+      { "en": "technique / technical", "note": "一词身兼英语 technique（名词「技巧/方法」）和 technical（形容词「技术的」：un problème technique 技术故障、une fiche technique 技术参数表）两重角色！" }
+    ],
+    "memoryImage": "从厨师切洋葱不流泪的小「诀窍」（une bonne technique），到地铁广播里常听见的「技术故障」（un problème technique），再到现代工业工艺——全都源自古希腊工匠灵巧的「手艺（tékhnē）」！",
+    "simpleTip": "① 阴性名词 une technique（技巧、方法、工艺：une technique de respiration 呼吸技巧）；② 形容词男女同形 technique（技术的：un incident technique 技术故障、un lycée technique 技术高中）。",
+    "family": [
+      { "word": "un technicien", "zh": "技术员、技师", "note": "同源职业名词" },
+      { "word": "une technologie", "zh": "科技、现代技术", "note": "同源词（偏重现代科技体系，technique 更偏具体方法技巧）" },
+      { "word": "une méthode", "zh": "方法、体系", "note": "近义词（偏重整体步骤思路）" }
+    ]
+  }
+}

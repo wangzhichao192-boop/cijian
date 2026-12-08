@@ -1,0 +1,162 @@
+{
+  "habitude": {
+    "pos": "阴性名词",
+    "connection": "源自「反复保持的行为方式」，最常与 avoir / prendre / perdre 及 d’habitude（平时）搭配。",
+    "senses": [
+      { "meaning": "习惯、惯常做法", "pattern": "avoir l’habitude de + 不定式 / prendre l’habitude de / d’habitude（通常）", "fr": "D’habitude, je bois un café le matin, mais aujourd’hui j’ai choisi un thé.", "zh": "平时我早上都喝咖啡，但今天选了茶。", "form": "habitude" }
+    ]
+  },
+  "hâte": {
+    "pos": "阴性名词",
+    "connection": "核心意象是「急切赶时间」：行为上是「匆忙、仓促（à la hâte）」，情绪上则是满怀期待的「迫不及待（avoir hâte de）」。",
+    "senses": [
+      { "meaning": "急切、迫不及待（固定高频表达 avoir hâte de）", "pattern": "avoir hâte de + 动词不定式 / que + 虚拟式", "fr": "J’ai vraiment hâte de découvrir cette petite île cet été !", "zh": "我真是迫不及待想今年夏天去探索那座小岛！", "form": "hâte" },
+      { "meaning": "匆忙、仓促（à la hâte / en toute hâte）", "pattern": "à la hâte / en toute hâte", "fr": "Il a griffonné son numéro à la hâte avant de monter dans le train.", "zh": "上火车前他匆匆忙忙写下了自己的号码。", "form": "hâte" }
+    ]
+  },
+  "hauteur": {
+    "pos": "阴性名词",
+    "connection": "从垂直空间尺寸「高度/高处」，自然引申出能力水准「胜任（à la hauteur）」、音乐「音高」以及「居高临下的傲慢」。",
+    "senses": [
+      { "meaning": "高度、海拔、高处", "pattern": "mesurer la hauteur / prendre de la hauteur（站高看全局）", "fr": "Ce vieil arbre atteint presque vingt mètres de hauteur.", "zh": "这棵老树足足有将近二十米高。", "form": "hauteur" },
+      { "meaning": "水平、水准、胜任（固定搭配 être à la hauteur）", "pattern": "être à la hauteur (de + 名词)", "fr": "Le spectacle était vraiment à la hauteur de sa réputation.", "zh": "这场演出真的名副其实，不负盛名。", "form": "hauteur" }
+    ]
+  },
+  "heure": {
+    "pos": "阴性名词",
+    "connection": "既度量 60 分钟的「时长（小时）」，又标示钟面上的「时刻（几点）」，并构成大量高频时间短语。",
+    "senses": [
+      { "meaning": "小时（时长单位）", "pattern": "une heure / deux heures de + 活动", "fr": "Il faut environ deux heures de train pour aller de Paris à Lyon.", "zh": "坐火车从巴黎去里昂大约需要两小时。", "form": "heures" },
+      { "meaning": "点钟、时刻、时间（问几点及准点表达）", "pattern": "Quelle heure est-il ? / à huit heures / à l’heure（准时）/ tout à l’heure", "fr": "Ne t’inquiète pas, le bus arrive presque toujours à l’heure.", "zh": "别担心，这班公交几乎总是准点到站。", "form": "heure" }
+    ]
+  },
+  "histoire": {
+    "pos": "阴性名词",
+    "connection": "一词兼管英语的 history 和 story：既有宏大的「历史学科/过往」，也有生动的「故事」，在口语里还常指「麻烦事、借口」或「为了图个（histoire de）」。",
+    "senses": [
+      { "meaning": "历史、历史学", "pattern": "l’histoire de France / un cours d’histoire", "fr": "Elle s’intéresse beaucoup à l’histoire de l’architecture européenne.", "zh": "她对欧洲建筑史非常感兴趣。", "form": "histoire" },
+      { "meaning": "故事、经历、情节", "pattern": "raconter une histoire / une belle histoire", "fr": "Chaque soir, il lit une courte histoire à ses enfants avant de dormir.", "zh": "每天晚上睡前他都会给孩子们读一个小故事。", "form": "histoire" },
+      { "meaning": "（口语）麻烦事、纠葛；图个、就为了（histoire de + 不定式）", "pattern": "C’est toute une histoire / histoire de + 不定式", "fr": "Sortons marcher dix minutes, histoire de nous aérer un peu l’esprit !", "zh": "咱们出去走十分钟吧，图个透透气换换脑子！", "form": "histoire" }
+    ]
+  },
+  "hiver": {
+    "pos": "阳性名词",
+    "connection": "指一年四季中的「冬天、冬季」（读 [i.vɛʁ]，搭配介词 en hiver）。",
+    "senses": [
+      { "meaning": "冬天、冬季（在冬天用 en hiver）", "pattern": "l’hiver / en hiver / un hiver doux ou rigoureux", "fr": "En hiver, j’adore boire une bonne soupe chaude en rentrant chez moi.", "zh": "冬天回到家后我最爱喝一碗热腾腾的好汤。", "form": "hiver" }
+    ]
+  },
+  "homme": {
+    "pos": "阳性名词",
+    "connection": "日常对话最常指「成年男子、男人」，抽象与文献语境则指广义的「人类、人」。",
+    "senses": [
+      { "meaning": "男人、成年男子；丈夫/伴侣（口语 mon homme）", "pattern": "un homme / un jeune homme / un homme d’affaires", "fr": "Un homme très serviable m’a aidée à monter ma valise dans le train.", "zh": "一位很热心的男士帮我把行李箱搬上了火车。", "form": "homme" },
+      { "meaning": "人类、人（广义总称）", "pattern": "les droits de l’homme / l’homme et la nature", "fr": "Depuis toujours, l’homme observe le ciel et les étoiles.", "zh": "自古以来，人类就一直在仰望天空和星辰。", "form": "homme" }
+    ]
+  },
+  "hôpital": {
+    "pos": "阳性名词",
+    "connection": "指综合医疗机构「医院」（复数 hôpitaux，常搭配 à l’hôpital）。",
+    "senses": [
+      { "meaning": "医院（复数 des hôpitaux）", "pattern": "à l’hôpital / aller à l’hôpital", "fr": "Ma tante travaille comme infirmière dans un grand hôpital à Marseille.", "zh": "我姑姑在马赛一家大医院当护士。", "form": "hôpital" }
+    ]
+  },
+  "humain": {
+    "pos": "形容词 / 阳性名词",
+    "connection": "作形容词涵盖客观的「人类的」与温情的「有人情味的、人道的」；作名词指「人类成员」。",
+    "senses": [
+      { "pos": "形容词", "meaning": "人的、人类的（阴性 humaine）", "pattern": "le corps humain / un être humain / les ressources humaines", "fr": "La voix humaine reste l’instrument le plus expressif qui existe.", "zh": "人类的声音依然是世上最具表现力的乐器。", "form": "humaine" },
+      { "pos": "形容词", "meaning": "有人情味的、仁厚的、人之常情的", "pattern": "c’est humain / un geste humain", "fr": "Faire une petite erreur quand on est fatigué, c’est tout à fait humain.", "zh": "累的时候犯点小错，这完全是人之常情。", "form": "humain" },
+      { "pos": "名词·阳性", "meaning": "人、人类成员", "pattern": "un humain / les humains", "fr": "Les humains ont toujours cherché à raconter des histoires autour du feu.", "zh": "人类向来喜欢围着火堆讲故事。", "form": "humains" }
+    ]
+  },
+  "idée": {
+    "pos": "阴性名词",
+    "connection": "涵盖脑中闪现的「主意、点子」、对事物的「概念/印象」以及「想法、观点」。",
+    "senses": [
+      { "meaning": "主意、点子、想法", "pattern": "avoir une bonne idée / changer d’idée / Bonne idée !", "fr": "Aller pique-niquer au bord de la rivière dimanche, quelle bonne idée !", "zh": "周日去河边野餐，这主意真棒！", "form": "idée" },
+      { "meaning": "概念、印象、头绪（aucune idée / se faire une idée）", "pattern": "n’avoir aucune idée de / se faire une idée", "fr": "Je n’ai aucune idée de l’heure à laquelle ferme cette petite boutique.", "zh": "我完全不知道这家小店几点关门。", "form": "idée" }
+    ]
+  },
+  "immeuble": {
+    "pos": "阳性名词",
+    "connection": "源自「不可移动的（immobilis）」，日常最常指多层「公寓楼、大楼」，法律上也指「不动产」。",
+    "senses": [
+      { "meaning": "楼房、公寓楼、大厦（整栋建筑）", "pattern": "un immeuble ancien / habiter dans le même immeuble", "fr": "Notre appartement se trouve au troisième étage d’un vieil immeuble calme.", "zh": "我们的公寓在一栋安静的老楼三楼。", "form": "immeuble" }
+    ]
+  },
+  "imprévu": {
+    "pos": "阳性名词 / 形容词",
+    "connection": "由 im- + prévu（未预料到）构成，作名词是极高频的「突发状况/临时变故」，作形容词指「意料之外的」。",
+    "senses": [
+      { "pos": "名词·阳性", "meaning": "突发状况、意外变故、临时状况", "pattern": "avoir un imprévu / sauf imprévu（除非有变故）", "fr": "Excuse-moi, j’ai un petit imprévu et je vais arriver dix minutes plus tard.", "zh": "不好意思，我临时有点小状况，会晚十分钟到。", "form": "imprévu" },
+      { "pos": "形容词", "meaning": "意料之外的、突如其来的（阴性 imprévue）", "pattern": "une visite imprévue / une dépense imprévue", "fr": "Une pluie imprévue nous a obligés à finir le repas à l’intérieur.", "zh": "一场突如其来的雨逼得我们只好进屋吃完这顿饭。", "form": "imprévue" }
+    ]
+  },
+  "indication": {
+    "pos": "阴性名词",
+    "connection": "由 indiquer 派生，指具体的「指示、指路说明、提示」，也指迹象或医学「适应症」。",
+    "senses": [
+      { "meaning": "指示、说明、提示、指路信息", "pattern": "suivre les indications / donner une indication", "fr": "Grâce à vos indications très claires, nous avons trouvé le musée tout de suite.", "zh": "多亏您清楚的指路说明，我们一下子就找到了博物馆。", "form": "indications" }
+    ]
+  },
+  "infinitif": {
+    "pos": "阳性名词 / 形容词",
+    "connection": "语法术语，指不受人称、数和时态限定的「动词原形（不定式）」。",
+    "senses": [
+      { "meaning": "（语法）动词不定式、动词原形", "pattern": "à l’infinitif / un verbe à l’infinitif", "fr": "Après une préposition comme « pour » ou « sans », le verbe reste à l’infinitif.", "zh": "在 pour 或 sans 这类介词后面，动词要保持不定式原形。", "form": "infinitif" }
+    ]
+  },
+  "infirmier": {
+    "pos": "阳性名词",
+    "connection": "医疗专业「护士」（阴性 une infirmière），也可用作形容词表「护理的」。",
+    "senses": [
+      { "meaning": "护士、护理人员（阴性 une infirmière）", "pattern": "un infirmier / une infirmière", "fr": "L’infirmière est venue prendre sa température avec un grand sourire.", "zh": "护士面带灿烂的微笑过来给他量体温。", "form": "infirmière" }
+    ]
+  },
+  "information": {
+    "pos": "阴性名词",
+    "connection": "法语中完全可数（une information 一条消息）；复数 les informations（口语 les infos）专指电视、广播或媒体「新闻」。",
+    "senses": [
+      { "meaning": "信息、消息、资料（可数：une / des informations）", "pattern": "chercher / vérifier une information", "fr": "Vous trouverez toutes les informations pratiques sur le site de la mairie.", "zh": "您可以在市政厅官网上查到所有实用信息。", "form": "informations" },
+      { "meaning": "新闻、时事报道（复数 les informations，口语简称 les infos）", "pattern": "regarder / écouter les informations (les infos)", "fr": "Le soir, mes parents regardent souvent les informations à vingt heures.", "zh": "晚上我爸妈经常八点看新闻。", "form": "informations" }
+    ]
+  },
+  "informatique": {
+    "pos": "阴性名词 / 形容词",
+    "connection": "由 information + automatique 合成，作名词指「计算机科学、IT 领域」，作形容词指「电脑的、信息技术的」。",
+    "senses": [
+      { "pos": "名词·阴性", "meaning": "信息技术、计算机科学、IT 行业", "pattern": "l’informatique / étudier ou travailler dans l’informatique", "fr": "Mon cousin étudie l’informatique à l’université depuis trois ans.", "zh": "我表哥在大学学计算机科学已经三年了。", "form": "informatique" },
+      { "pos": "形容词", "meaning": "计算机的、电脑的、信息技术的", "pattern": "un outil informatique / un problème informatique", "fr": "À cause d’une panne informatique, la vente des billets a pris un peu de retard.", "zh": "由于电脑系统故障，售票耽误了一会儿。", "form": "informatique" }
+    ]
+  },
+  "ingénieur": {
+    "pos": "阳性名词",
+    "connection": "指各领域专业「工程师」（女性常用 une ingénieure），在法国亦代表高等工程师学校学历头衔。",
+    "senses": [
+      { "meaning": "工程师（女性可用 une ingénieure）", "pattern": "un ingénieur informatique / une école d’ingénieurs", "fr": "Sa sœur est ingénieure et travaille sur les énergies renouvelables.", "zh": "她姐姐是一名工程师，从事可再生能源工作。", "form": "ingénieure" }
+    ]
+  },
+  "inondation": {
+    "pos": "阴性名词",
+    "connection": "源自「波浪漫入（in- + onde）」，既指江河暴雨造成的「洪水泛滥」，也指室内的「漏水淹房」。",
+    "senses": [
+      { "meaning": "洪水、水灾、淹水", "pattern": "une inondation / en cas d’inondation", "fr": "Après trois jours de fortes pluies, plusieurs routes sont fermées à cause des inondations.", "zh": "连下三天暴雨后，好几条公路因洪水泛滥而封闭。", "form": "inondations" }
+    ]
+  },
+  "inscription": {
+    "pos": "阴性名词",
+    "connection": "源自「写进名册（in + script）」，现代日常最常指「报名、注册、登记」，另保留「碑文、题字」之义。",
+    "senses": [
+      { "meaning": "报名、注册、登记（学校、课程、活动、网站）", "pattern": "les frais d’inscription / l’inscription en ligne", "fr": "L’inscription à la bibliothèque municipale est gratuite pour tous les étudiants.", "zh": "市立图书馆的办证注册对所有学生免费。", "form": "inscription" },
+      { "meaning": "题字、铭文、刻字", "pattern": "une vieille inscription sur la pierre", "fr": "On devine encore une vieille inscription gravée au-dessus de la porte.", "zh": "门楣上方还能隐约辨认出一行古老的刻字。", "form": "inscription" }
+    ]
+  },
+  "instituteur": {
+    "pos": "阳性名词",
+    "connection": "法国传统称呼「小学教师」（阴性 une institutrice，今官方亦称 professeur des écoles）。",
+    "senses": [
+      { "meaning": "小学教师（阴性 une institutrice）", "pattern": "un instituteur / une institutrice", "fr": "Je garde un souvenir très tendre de mon institutrice de première année.", "zh": "我对一年级的小学女老师留着十分温暖的回忆。", "form": "institutrice" }
+    ]
+  }
+}

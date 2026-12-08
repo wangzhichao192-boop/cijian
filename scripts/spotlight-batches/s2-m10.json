@@ -1,0 +1,1298 @@
+{
+  "bière": {
+    "breakdown": {
+      "formula": "① 啤酒：中古荷兰语 bier / 德语 Bier（15 世纪借入）→ 法语 une bière；② 同形异源（灵柩、棺材）：法兰克语 *bera（担架）→ 古法语 biere → 法语 une bière",
+      "latin": "非拉丁语继承词：啤酒义借自日耳曼语（取代了源自高卢-拉丁语 cervesia 的古法语无酒花麦酒 cervoise）；同形棺材义源自法兰克语 *bera",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "beer",
+        "note": "同源近亲！15 世纪含啤酒花的新式酿法从佛兰德斯与德语区传入法国，日耳曼语词 bier/Bier 顺势进入法语成为 bière。"
+      },
+      {
+        "en": "bier",
+        "note": "法语另有一个同形同性（同为阴性）的异源词 une bière「灵柩、棺材」，正对应英语 bier（停尸架），源自法兰克语「担架」——所以 mise en bière 是「入殓」，绝非「泡啤酒」！"
+      }
+    ],
+    "memoryImage": "夏日傍晚坐在法国露台，向服务员招手点一杯冰凉生啤：« Une bière pression, s’il vous plaît ! »（或直接喊 un demi）。同时留个心眼记牢法语最著名的黑色幽默同形词：la mise en bière 指「装入棺材（入殓）」，因为古代抬灵柩的担架也演变成了 bière！",
+    "simpleTip": "阴性名词（une bière / de la bière），读 [bjɛʁ]；在法国酒吧点小杯生啤（约 250 ml）习惯直接说 un demi，点生啤说 une bière pression，无酒精啤酒是 une bière sans alcool。",
+    "family": [
+      {
+        "word": "une brasserie",
+        "zh": "啤酒酿造厂；法式小酒馆、简餐厅",
+        "relation": "同族词",
+        "note": "源自古法语 brasser（酿造啤酒），如今在法国街头常指供应啤酒与热菜的传统酒馆"
+      },
+      {
+        "word": "un vin",
+        "zh": "葡萄酒",
+        "relation": "同语场",
+        "note": "法国餐桌上最常与啤酒并列的饮品"
+      },
+      {
+        "word": "un alcool",
+        "zh": "酒、酒精、烈酒",
+        "relation": "上位词",
+        "note": "常见搭配 une bière sans alcool（无醇啤酒）"
+      },
+      {
+        "word": "une boisson",
+        "zh": "饮料、饮品",
+        "relation": "上位词",
+        "note": "点单高频总称"
+      }
+    ]
+  },
+  "billet": {
+    "breakdown": {
+      "formula": "古法语 billette（小纸条、短文书，源自拉丁语 bulla「印章、官方文书」演变出的 bille + 指小后缀 -ette）→ 法语 un billet",
+      "latin": "溯源至拉丁语 bulla（印章、盖印文书），经古法语指小词 billette 改为阳性形式 billet",
+      "parts": [
+        {
+          "piece": "bill-",
+          "meaning": "文书、票据（源自拉丁语 bulla 印章文书）",
+          "en": "bill / bulletin"
+        },
+        {
+          "piece": "-et",
+          "meaning": "阳性指小后缀",
+          "en": "-et"
+        }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "bill / bulletin",
+        "note": "同源家族！拉丁语 bulla（印章文书）既衍生出英语 bill（钞票/账单）和 bulletin（简报），也通过古法语指小词成为法语 billet。"
+      },
+      {
+        "en": "billet",
+        "note": "假朋友提醒！英语借去的 billet 多指「军营宿营地、派驻岗位」，而法语 un billet 日常几乎全指「车票/机票/门票」或「纸币钞票」！",
+        "falseFriend": true
+      }
+    ],
+    "memoryImage": "脑中浮现一张盖着印记的小纸片（billet）：揣进钱包付账的是 un billet de vingt euros（20 欧元纸币），检票口递给乘务员的是 un billet de train / d’avion（火车票、机票），过去悄悄塞进信封的短情书叫 un billet doux，如今网上发一篇短文也叫 un billet de blog（博文）！",
+    "simpleTip": "阳性名词（un billet），词尾 t 不发音，读 [bi.jɛ]；买票别和 ticket 混用：长途火车/飞机/演出/博物馆票用 un billet，市内地铁公交单次票、购物小票多用 un ticket。",
+    "family": [
+      {
+        "word": "une billetterie",
+        "zh": "售票处、票务系统",
+        "relation": "派生名词",
+        "note": "billet + -erie，博物馆或官网买票的入口都叫 billetterie"
+      },
+      {
+        "word": "un ticket",
+        "zh": "地铁公交票、小票、收据",
+        "relation": "近义辨析",
+        "note": "短途市内车票和超市购物小票（ticket de caisse）用它"
+      },
+      {
+        "word": "une pièce",
+        "zh": "硬币；房间；戏剧",
+        "relation": "反义词",
+        "note": "付款时与 billet（纸币）成对：un billet（纸币）vs une pièce（硬币）"
+      },
+      {
+        "word": "une carte",
+        "zh": "卡、交通卡、地图、菜单",
+        "relation": "同语场",
+        "note": "出行刷卡（carte de transport）或刷银行卡（payer par carte）"
+      }
+    ],
+    "contrast": {
+      "title": "「车票/门票」辨析：un billet vs un ticket",
+      "items": [
+        {
+          "fr": "un billet",
+          "zh": "火车票、机票、演出/展览票；钞票",
+          "diff": "用于长途交通（billet de train / d’avion）、演出或博物馆门票，以及纸币（billet de banque）"
+        },
+        {
+          "fr": "un ticket",
+          "zh": "地铁/公交票、购物小票、号码牌",
+          "diff": "用于市内短途公交地铁单次票（ticket de métro / de bus）、购物收银小票（ticket de caisse）"
+        }
+      ]
+    }
+  },
+  "biologie": {
+    "breakdown": {
+      "formula": "希腊语 bíos（生命）+ -logía（学科、研究）→ 1802 年法语科学构词 la biologie",
+      "latin": "现代学术复合词（1802 年由法国博物学家拉马克等启用），由古希腊语 βίος（生命）+ -λογία（学问、论述）拼合",
+      "parts": [
+        {
+          "piece": "bio-",
+          "meaning": "生命、生物（希腊语 bíos）",
+          "en": "bio- / biography"
+        },
+        {
+          "piece": "-logie",
+          "meaning": "学科、研究（希腊语 -logía）",
+          "en": "-logy"
+        }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "biology",
+        "note": "完全同源的国际科学词汇！记住万能后缀换算：法语阴性学科词尾 -logie 精准对应英语 -logy（psychologie, écologie, technologie）。"
+      }
+    ],
+    "memoryImage": "拆成两块秒懂：bio-（跳动的生命）+ -logie（系统学问）= 生物学！注意中文里说「生物」常既指「生物学」又指「活着的生物体」，但在法语里 la biologie 只指学科或医学化验（如街头常见的 laboratoire de biologie médicale 医学检验室），活生生的生物体则叫 un être vivant！",
+    "simpleTip": "凡以 -logie 结尾的学科名词一律为阴性（la biologie），读 [bjɔ.lɔ.ʒi]；学生口语常简称 la bio（生物课），但超市食品标签上的 bio 是另一个词 biologique（有机的）的简称！",
+    "family": [
+      {
+        "word": "biologique",
+        "zh": "生物学的；有机的、无公害的",
+        "relation": "派生形容词",
+        "note": "商品上常见的 bio（有机食品）正是它的截短词"
+      },
+      {
+        "word": "un biologiste",
+        "zh": "生物学家、医学检验师",
+        "relation": "派生名词",
+        "note": "阴阳同形：un / une biologiste"
+      },
+      {
+        "word": "une biographie",
+        "zh": "传记",
+        "relation": "同族词",
+        "note": "同源前缀 bio-（生命）+ -graphie（书写）= 写下某人的一生"
+      },
+      {
+        "word": "la chimie",
+        "zh": "化学",
+        "relation": "同语场",
+        "note": "校园里常与生物并列的自然科学学科"
+      }
+    ]
+  },
+  "bœuf": {
+    "breakdown": {
+      "formula": "拉丁语 bovem（公牛、牛，bōs 的宾格）→ 古法语 boef / buef → 法语 un bœuf",
+      "latin": "拉丁语 bōs, bovis（牛、公牛，宾格 bovem）",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "beef",
+        "note": "1066 年诺曼征服的活化石！英语把古法语 boef 借去专指餐桌上的「牛肉（beef）」，地里养的牛则沿用古英语 ox / cow；法语则至今一词两用，既指「阉公牛」又指「牛肉」。"
+      },
+      {
+        "en": "bovine",
+        "note": "同源！英语 bovine 和法语 bovin（牛科的）皆直接来自拉丁语词干 bov-。"
+      }
+    ],
+    "memoryImage": "一头壮实敦厚的公牛（un bœuf）走进法式小馆的炖锅，就成了经典名菜 le bœuf bourguignon（勃艮第红酒炖牛肉）！更有趣的是，乐手们凑在一起随兴玩音乐叫 faire un bœuf（即兴合奏），形容演出反响爆炸则说 un effet bœuf（轰动效应）——「牛」劲十足！",
+    "simpleTip": "必背发音陷阱：单数 un bœuf 词尾 f 清晰发音，读 [bœf]；复数 des bœufs 词尾 f 和 s 全都静音，且元音收圆读 [bø]！与 un œuf [œf] / des œufs [ø] 完全同规律！拼写勿忘连字 œ。",
+    "family": [
+      {
+        "word": "une vache",
+        "zh": "母牛、奶牛",
+        "relation": "同语场",
+        "note": "牧场里的母牛叫 vache，端上餐盘的牛肉叫 du bœuf"
+      },
+      {
+        "word": "un veau",
+        "zh": "小牛、小牛肉",
+        "relation": "同语场",
+        "note": "法式经典菜 blanquette de veau（奶油炖小牛肉）的主角"
+      },
+      {
+        "word": "un porc",
+        "zh": "猪、猪肉",
+        "relation": "同语场",
+        "note": "词尾 c 不发音 [pɔʁ]，常见于肉类词汇"
+      },
+      {
+        "word": "un œuf",
+        "zh": "鸡蛋、蛋",
+        "relation": "同语场",
+        "note": "与 bœuf 共享奇特读音律：单数 f 发音，复数 f 与 s 均静音"
+      }
+    ]
+  },
+  "bois": {
+    "breakdown": {
+      "formula": "法兰克语 *bosk（灌木丛、林地）→ 晚期拉丁语 boscus → 古法语 bois → 法语 un bois",
+      "latin": "源自日耳曼语（法兰克语 *bosk），经中世纪拉丁语 boscus 进入法语",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "bush / ambush",
+        "note": "源自同一日耳曼词根 *bosk（与英语 bush 同源）！英语 ambush（埋伏）正借自古法语 embuschier（躲进树林 en + bois）；连乐器英语 oboe 也借自法语 hautbois（高音木管）！"
+      }
+    ],
+    "memoryImage": "先看到一片鸟语花香的小树林（un bois，如巴黎西郊著名的 le bois de Boulogne），再把林中的树干锯成木料打家具、烧壁炉，材质依然叫 du bois（木头、木材）！连雄鹿头上像树杈般分枝的鹿角，法语也诗意地叫作 les bois d’un cerf。",
+    "simpleTip": "阳性名词（un bois / du bois），单复数同形，词尾 s 不发音（读 [bwa]）；表材质用 en bois（une table en bois 木桌）；规模上 un bois（小树林）通常小于大片森林 une forêt。",
+    "family": [
+      {
+        "word": "boisé",
+        "zh": "林木繁茂的；带木质香调的",
+        "relation": "派生形容词",
+        "note": "既可形容山坡林木葱郁（un parc boisé），也常形容红酒/香水的木质香气"
+      },
+      {
+        "word": "une forêt",
+        "zh": "大片森林",
+        "relation": "近义辨析",
+        "note": "面积比 bois 更大，且只指森林不指木材材质"
+      },
+      {
+        "word": "un arbre",
+        "zh": "树、树木",
+        "relation": "同语场",
+        "note": "单棵树是 un arbre，成片树林是 un bois"
+      },
+      {
+        "word": "un meuble",
+        "zh": "家具",
+        "relation": "同语场",
+        "note": "高频搭配 un meuble en bois（木制家具）"
+      }
+    ],
+    "contrast": {
+      "title": "「树林与森林」辨析：un bois vs une forêt",
+      "items": [
+        {
+          "fr": "un bois",
+          "zh": "小树林、林地；木材/木头",
+          "diff": "面积相对较小（如郊外或公园林地），且同时可作不可数名词指「木头材质（en bois）」"
+        },
+        {
+          "fr": "une forêt",
+          "zh": "森林、大林区",
+          "diff": "面积广阔茂密（la forêt amazonienne），仅指森林地貌，不表示木材"
+        }
+      ]
+    }
+  },
+  "boîte": {
+    "breakdown": {
+      "formula": "古希腊语 pyxís（黄杨木小盒）→ 晚期拉丁语 *buxida → 古法语 boiste → 法语 une boîte（尖帽 î 标记脱落的 s）",
+      "latin": "通俗拉丁语 *buxida（变自拉丁语 pyxis < 希腊语 πυξίς「黄杨木匣」）",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "box",
+        "note": "完全同源！英语 box 与法语 boîte 皆溯源至希腊语「黄杨木小盒（pyxís）」。法语尖帽 î 正记录着古法语 boiste 里脱落的字母 s！"
+      }
+    ],
+    "memoryImage": "画一个四四方方能装东西的硬盒子（une boîte）：厨房里装沙丁鱼的铁罐头是 une boîte de conserve，楼下收信的是 une boîte aux lettres（信箱），电子收件箱是 une boîte mail；法国人口语里脑洞大开，把每天钻进去上班的「公司」戏称为 ma boîte，把晚上钻进去蹦迪的「夜店」叫 une boîte (de nuit)——全都是装人的盒子！",
+    "simpleTip": "阴性名词（une boîte），读 [bwat]（1990 新正字法也接受不戴尖帽的 boite）；四大必背搭配：une boîte aux lettres（信箱）、une boîte de conserve（罐头）、une boîte de nuit / aller en boîte（夜店/去蹦迪）、une grande boîte（口语：大公司）。",
+    "family": [
+      {
+        "word": "emboîter",
+        "zh": "嵌套、卡合；紧跟其后（emboîter le pas）",
+        "relation": "派生动词",
+        "note": "en- + boîte，像套盒一样严丝合缝地拼进去"
+      },
+      {
+        "word": "une entreprise",
+        "zh": "企业、公司",
+        "relation": "近义辨析",
+        "note": "口语 une boîte（公司）的标准正式对应词"
+      },
+      {
+        "word": "un carton",
+        "zh": "纸箱、硬纸板",
+        "relation": "近义辨析",
+        "note": "搬家打包用的大纸箱叫 un carton，小盒/铁罐/礼盒叫 une boîte"
+      },
+      {
+        "word": "un sac",
+        "zh": "包、袋子",
+        "relation": "同语场",
+        "note": "软质袋子用 sac，有固定边界的盒罐用 boîte"
+      }
+    ],
+    "contrast": {
+      "title": "「盒子与纸箱」辨析：une boîte vs un carton",
+      "items": [
+        {
+          "fr": "une boîte",
+          "zh": "盒子、铁罐、信箱；（口语）公司/夜店",
+          "diff": "不限材质（木盒、塑料盒、铁皮罐头、礼品盒皆可），生活语义覆盖极广"
+        },
+        {
+          "fr": "un carton",
+          "zh": "纸箱、硬纸板",
+          "diff": "专指瓦楞纸板做的搬家纸箱或大包装箱（faire ses cartons 打包搬家）"
+        }
+      ]
+    }
+  },
+  "bol": {
+    "breakdown": {
+      "formula": "英语 bowl（大圆碗）→ 18 世纪法语借词 un bol（口语「运气」义为 19 世纪俚语演变）",
+      "latin": "非拉丁语继承词：餐具义 18 世纪借自英语 bowl（最初用于调配潘趣酒的大碗）",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "bowl",
+        "note": "18 世纪直接借自英语 bowl 并按法语拼读习惯简化为 bol！法国人吃早餐极爱端起一个大圆碗（un bol）喝热巧克力或泡奶咖啡。"
+      }
+    ],
+    "memoryImage": "法式清晨的标志画面：双手捧着一只圆鼓鼓的大碗（un bol）喝热牛奶咖啡，吃一碗麦片（un bol de céréales）；周末走出闷热的房间深吸一口山野清风，法语形象地说 prendre un bon bol d’air（字面「来一大碗空气」= 出去透透气）！转到日常口语里，没赶上末班车时法国人常一摊手：« Pas de bol ! »（真倒霉！）。",
+    "simpleTip": "阳性名词（un bol），词尾 l 清晰发音，读 [bɔl]；记住两个超加分的地道表达：un bol d’air（出门呼吸新鲜空气/散散心）和口语 avoir du bol / pas de bol（走运 / 倒霉）。",
+    "family": [
+      {
+        "word": "une tasse",
+        "zh": "（带把手的）茶杯、咖啡杯",
+        "relation": "近义辨析",
+        "note": "日常饮品容器辨析：无把手的大碗用 bol，带耳小杯用 tasse"
+      },
+      {
+        "word": "une assiette",
+        "zh": "盘子、碟子",
+        "relation": "同语场",
+        "note": "餐桌常见餐具"
+      },
+      {
+        "word": "un verre",
+        "zh": "玻璃杯",
+        "relation": "同语场",
+        "note": "喝水、果汁或葡萄酒用 verre"
+      },
+      {
+        "word": "la chance",
+        "zh": "运气、好运",
+        "relation": "近义辨析",
+        "note": "口语 avoir du bol 的中性标准说法是 avoir de la chance"
+      }
+    ],
+    "contrast": {
+      "title": "「早餐器皿」辨析：un bol vs une tasse",
+      "items": [
+        {
+          "fr": "un bol",
+          "zh": "碗、大圆碗",
+          "diff": "无把手、口径较大的圆碗，法国人早餐常用来盛麦片、热牛奶咖啡或喝汤"
+        },
+        {
+          "fr": "une tasse",
+          "zh": "（带把手的）茶杯、咖啡杯",
+          "diff": "带手柄的杯子，用于喝茶或意式浓缩咖啡（une tasse de thé / de café）"
+        }
+      ]
+    }
+  },
+  "bombe": {
+    "breakdown": {
+      "formula": "古希腊语 bómbos（低沉轰鸣声）→ 拉丁语 bombus → 意大利语 bomba → 17 世纪法语 une bombe",
+      "latin": "经意大利语 bomba 借入，溯源至拉丁语 bombus / 希腊语 βόμβος（拟声词：轰隆巨响）",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "bomb / bombshell",
+        "note": "完全同源！有趣的是，除了「炸弹」，法语也像英语 bombshell 一样，口语用 une bombe 形容「惊艳全场的火辣美人」；此外在法国超市里 une bombe 还高频指「加压喷雾罐（aerosol）」！"
+      }
+    ],
+    "memoryImage": "这个词骨子里藏着一声低沉拟声「轰（bómbos）！」：瞬间爆响的是 une bombe（炸弹），新闻里震撼舆论的重磅消息叫 l’effet d’une bombe；到了日常生活里，把气体高压封进金属罐一按嗤嗤喷射的涂鸦喷漆或防蚊喷雾也叫 une bombe（喷雾罐），而车开得飞快则叫 rouler à toute bombe（全速疾驰）！",
+    "simpleTip": "阴性名词（une bombe），鼻化音 [bɔ̃b]；千万别只联想到军事武器——日常中 une bombe de peinture（喷漆罐）、une bombe anti-moustiques（驱蚊喷雾）和 à toute bombe（飞快地）都非常实用。",
+    "family": [
+      {
+        "word": "bombarder",
+        "zh": "轰炸；（比喻）狂发消息/问题轰炸",
+        "relation": "派生动词",
+        "note": "日常可用 bombarder quelqu’un de questions（连珠炮似地追问某人）"
+      },
+      {
+        "word": "exploser",
+        "zh": "爆炸、激增、爆发",
+        "relation": "同语场",
+        "note": "常见搭配 faire exploser（引爆）"
+      },
+      {
+        "word": "une explosion",
+        "zh": "爆炸、暴增",
+        "relation": "同语场",
+        "note": "名词形式，也常比喻价格或数量激增"
+      },
+      {
+        "word": "un danger",
+        "zh": "危险",
+        "relation": "同语场",
+        "note": "安全警示语境常用词"
+      }
+    ]
+  },
+  "bonbon": {
+    "breakdown": {
+      "formula": "bon（好吃的）+ bon（叠词重复，源自 17 世纪孩童口语）→ 法语 un bonbon",
+      "latin": "法语内部构词：将源自拉丁语 bonus 的形容词 bon 叠说成名词（17 世纪初见于宫廷育儿记录）",
+      "parts": [
+        {
+          "piece": "bon",
+          "meaning": "好吃的、美味的",
+          "en": "good / bonus"
+        },
+        {
+          "piece": "bon",
+          "meaning": "叠词重复（模拟孩童连声赞美「好好吃！」）",
+          "en": "reduplication"
+        }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "bonbon",
+        "note": "英语直接照搬了法语词 bonbon！但英语里多指精致的夹心巧克力糖，而法语 un bonbon 泛指一切软糖、硬糖、水果糖等所有糖果（对应美式 candy / 英式 sweet）。"
+      }
+    ],
+    "memoryImage": "画面萌到立刻记住：小朋友尝了一颗甜滋滋的糖，拍手连喊两声 « Bon ! Bon ! »（好吃！好吃！）——两声合体就诞生了法语的 un bonbon（糖果）！更逗的是，口语里还有个反差感极强的习语 coûter bonbon（贵得肉疼、花一大笔钱），一听就忘不掉！",
+    "simpleTip": "阳性名词（un bonbon），两个鼻化元音读作 [bɔ̃.bɔ̃]；复数 des bonbons 词尾 s 不发音。牢记口语副词用法：Ça coûte bonbon !（这可贵得要命！）。",
+    "family": [
+      {
+        "word": "bon",
+        "zh": "好的、好吃的",
+        "relation": "同族词",
+        "note": "bonbon 的构词本字，叠用成糖果名"
+      },
+      {
+        "word": "le sucre",
+        "zh": "糖、食糖",
+        "relation": "同语场",
+        "note": "糖果里的甜味原料"
+      },
+      {
+        "word": "sucré",
+        "zh": "甜的、含糖的",
+        "relation": "同语场",
+        "note": "与 salé（咸的）成对，形容糖果点心口味"
+      },
+      {
+        "word": "un gâteau",
+        "zh": "蛋糕、点心",
+        "relation": "同语场",
+        "note": "同属甜食语场的高频词"
+      }
+    ]
+  },
+  "bord": {
+    "breakdown": {
+      "formula": "日耳曼语（法兰克语 *bord / 中古荷兰语 boord，船舷、木板边缘）→ 古法语 bort → 法语 un bord",
+      "latin": "非拉丁语继承词：源自法兰克语 *bord（木板、船侧沿），航海用法后受荷兰语 boord 强化",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "board / border",
+        "note": "同源家族！源自日耳曼语「木板/船舷」：登船登机 à bord 正对应英语 on board；英语 border（边界）更是借自法语派生词 bordure！"
+      }
+    ],
+    "memoryImage": "先画一艘帆船高高立起的船舷（le bord）：跨过船舷走进舱内就是 à bord（在船上/飞机上/车上）；顺着船沿向外望，水陆相接处是 au bord de la mer / du lac（海边、湖边），桌沿、杯沿、路边全是 le bord；要是情绪到了崩溃边沿，法语就说 être au bord des larmes（眼泪快掉下来了）！",
+    "simpleTip": "阳性名词（un bord），词尾 d 不发音，读 [bɔʁ]；必背三大黄金结构：au bord de（在……边上 / 濒临……）、à bord (de)（在船/机/车上）、un tableau de bord（汽车仪表盘 / 数据看板）。",
+    "family": [
+      {
+        "word": "une bordure",
+        "zh": "边缘、镶边、路缘石",
+        "relation": "派生名词",
+        "note": "bord + -ure，英语 border 的直接来源"
+      },
+      {
+        "word": "déborder",
+        "zh": "溢出、满出来；忙得不可开交",
+        "relation": "派生动词",
+        "note": "dé- + bord，字面「越过容器边缘」；être débordé = 忙翻了"
+      },
+      {
+        "word": "aborder",
+        "zh": "靠岸；上前搭话；探讨（某话题）",
+        "relation": "派生动词",
+        "note": "à + bord，字面「靠向岸边/边缘」，B1 写作必会动词 aborder un sujet"
+      },
+      {
+        "word": "un côté",
+        "zh": "侧面、一边、方面",
+        "relation": "近义辨析",
+        "note": "bord 重最外沿界线，côté 重左右侧面与方面"
+      }
+    ],
+    "contrast": {
+      "title": "「边」的辨析：un bord vs un côté",
+      "items": [
+        {
+          "fr": "un bord",
+          "zh": "边缘、沿口、水岸；船/机舱内",
+          "diff": "强调物体的最外缘线或水陆交界（au bord du lac 湖边；le bord du verre 杯沿；à bord 在船上）"
+        },
+        {
+          "fr": "un côté",
+          "zh": "侧面、一边、方面",
+          "diff": "强调左右两侧或事物的一面（à côté de 在……旁边；de l’autre côté 在另一边）"
+        }
+      ]
+    }
+  },
+  "bouche": {
+    "breakdown": {
+      "formula": "拉丁语 bucca（鼓起的脸颊 → 通俗拉丁语转指「嘴」）→ 古法语 boche / bouche → 法语 une bouche",
+      "latin": "拉丁语 bucca（原义「脸颊」，在通俗拉丁语中取代古典词 ōs 成为罗曼语族「嘴」的通用词）",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "buccal / amuse-bouche",
+        "note": "英语医学词 buccal（口腔的）同源自拉丁语 bucca；国际餐饮界更是直接借用法语 amuse-bouche（餐前开胃小点，字面「逗乐嘴巴」）！"
+      }
+    ],
+    "memoryImage": "嘴巴（une bouche）既是品尝美味的入口，也是传声开口的通道：闻到香味直咽口水叫 avoir l’eau à la bouche（垂涎欲滴），震惊到张大嘴合不拢叫 rester bouche bée（目瞪口呆），好口碑口口相传是 le bouche-à-oreille；甚至巴黎街头吞吐人流的地下入口，也被形象地称作 une bouche de métro（地铁口）！",
+    "simpleTip": "阴性名词（une bouche），读 [buʃ]；注意对象区分：人的嘴用 la bouche，猫狗猛兽的嘴常用 la gueule，鸟嘴用 le bec！高频实用词：une bouche de métro（地铁口）。",
+    "family": [
+      {
+        "word": "une bouchée",
+        "zh": "一口（食物的量）",
+        "relation": "派生名词",
+        "note": "bouche + -ée（表容量后缀），ne faire qu’une bouchée de 一口吃掉"
+      },
+      {
+        "word": "oral",
+        "zh": "口头的、口腔的",
+        "relation": "同语场",
+        "note": "源自古典拉丁语表示「嘴」的另一个词 ōs（ōris），与口语继承词 bouche 分工互补"
+      },
+      {
+        "word": "une lèvre",
+        "zh": "嘴唇",
+        "relation": "同语场",
+        "note": "常作复数 les lèvres，面部近邻器官"
+      },
+      {
+        "word": "une dent",
+        "zh": "牙齿",
+        "relation": "同语场",
+        "note": "口腔部位高频词，avoir une dent contre qqn 对某人有成见"
+      }
+    ]
+  },
+  "boucherie": {
+    "breakdown": {
+      "formula": "boucher（肉贩，源自古法语 boc「公山羊」→ bouchier「宰卖山羊肉者」）+ -erie（店铺、行业后缀）→ une boucherie",
+      "latin": "古法语 bouchier（源自 *boc「公山羊」，现代法语 bouc）+ 店铺后缀 -erie（注意：与 bouche「嘴」毫无词源关系！）",
+      "parts": [
+        {
+          "piece": "boucher",
+          "meaning": "肉贩、屠夫（古法语原指宰卖公山羊者）",
+          "en": "butcher"
+        },
+        {
+          "piece": "-erie",
+          "meaning": "店铺、作坊或行业后缀",
+          "en": "-ery (butchery / bakery)"
+        }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "butchery / butcher",
+        "note": "英语 butcher 和 butchery 正借自古法语 bouchier / boucherie！很多人误以为它跟「嘴 bouche」有关，其实词源藏着一只「公山羊（古法语 boc）」——中世纪肉贩最初以宰卖山羊肉得名！"
+      }
+    ],
+    "memoryImage": "沿着法国小镇的石板路逛街，记住万能店铺后缀 -erie：买法棍进 la boulangerie，买奶酪进 la fromagerie，买新鲜牛羊肉则推开 la boucherie（肉店）的门——进大超市找鲜肉柜台，头顶标牌写的也是 Boucherie！此外在新闻或夸张口语里，它还能比喻「惨烈屠杀、一片血腥（une vraie boucherie）」。",
+    "simpleTip": "阴性名词（所有 -erie 店铺词皆为阴性），读 [buʃ.ʁi]；说「去肉店」用 aller à la boucherie（或说去肉店老板那儿 aller chez le boucher）。法国街头常把卖生肉的 boucherie 与卖火腿香肠熟肉的 charcuterie 分得很清！",
+    "family": [
+      {
+        "word": "un boucher",
+        "zh": "肉贩、肉店老板",
+        "relation": "同族词",
+        "note": "阴性 une bouchère；注意区别同形异源动词 boucher（堵住、塞住）"
+      },
+      {
+        "word": "une charcuterie",
+        "zh": "熟肉店、火腿香肠铺",
+        "relation": "近义辨析",
+        "note": "法国街头常与 boucherie 合开，专售火腿、香肠、肉酱等熟肉制品"
+      },
+      {
+        "word": "une boulangerie",
+        "zh": "面包店",
+        "relation": "同语场",
+        "note": "同后缀 -erie 经典法式小店"
+      },
+      {
+        "word": "la viande",
+        "zh": "肉、肉类",
+        "relation": "同语场",
+        "note": "肉店里售卖的主角"
+      }
+    ],
+    "contrast": {
+      "title": "法国街头肉铺辨析：une boucherie vs une charcuterie",
+      "items": [
+        {
+          "fr": "une boucherie",
+          "zh": "生鲜肉店、超市鲜肉区",
+          "diff": "专卖生鲜牛、羊、小牛肉等生肉（对应厨师/店主 un boucher）"
+        },
+        {
+          "fr": "une charcuterie",
+          "zh": "熟肉店、猪肉制品铺",
+          "diff": "专卖火腿（jambon）、香肠（saucisson）、肉酱（pâté）等熟制与腌制肉食"
+        }
+      ]
+    }
+  },
+  "été": {
+    "breakdown": {
+      "formula": "① 夏天：拉丁语 aestātem（夏季、暑热）→ 古法语 esté → 法语 un été；② 同形异源过去分词（être 的过去分词）：拉丁语 stātum（站立）→ 古法语 esté → été",
+      "latin": "拉丁语 aestās, aestātis（夏季，与 aestus「炎热」同源）；动词 être 的过去分词 été 则源自另一词根拉丁语 stāre「站立」",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "estival",
+        "note": "英语书面词 estival（夏季的）与法语 estival 共享拉丁词根 aestās，完好保留了古法语 esté 里脱落的字母 s！而同形的过去分词 été 来自拉丁语 stāre（同英语 stand / state），纯属音变撞车。"
+      }
+    ],
+    "memoryImage": "阳光滚烫的拉丁词根 aestās（炎热）化作了清爽的 l’été（夏天），记住法国一年四季（printemps, été, automne, hiver）清一色都是阳性名词！背熟这句经典双胞胎同框句，一秒分清两个 été：« Cet été, j’ai été à la mer. »（今年夏天，我去了海边）——前一个是名词「夏天」，后一个是 être 的过去分词！",
+    "simpleTip": "阳性名词（un été / cet été，元音前必须用 cet 而非 ce！）；说「在夏天」用 en été（不加冠词）。遇到 avoir + été 时它是动词 être 的过去分词，别看成「夏天」！",
+    "family": [
+      {
+        "word": "estival",
+        "zh": "夏季的、暑期的",
+        "relation": "派生形容词",
+        "note": "拉丁书面派生词，保留古法语 esté 的 s（如 les vacances estivales 暑假）"
+      },
+      {
+        "word": "un hiver",
+        "zh": "冬天、冬季",
+        "relation": "反义词",
+        "note": "同为阳性名词，en hiver（注意词尾 r 发音 [i.vɛʁ]）"
+      },
+      {
+        "word": "un printemps",
+        "zh": "春天、春季",
+        "relation": "同语场",
+        "note": "四季中唯一用 au printemps（其余三季全用 en）"
+      },
+      {
+        "word": "un automne",
+        "zh": "秋天、秋季",
+        "relation": "同语场",
+        "note": "同为阳性名词，en automne（词中 m 不发音 [o.tɔn]）"
+      }
+    ]
+  },
+  "étranger": {
+    "breakdown": {
+      "formula": "拉丁语 extrāneus（外部的、外来的 < extrā「在外面」）→ 古法语 estrange + -ier → 中古法语 estranger → 法语 étranger",
+      "latin": "源自拉丁语 extrāneus（外来的，出自 extrā「在……之外」），经古法语派生后缀 -ier 形成",
+      "parts": [
+        {
+          "piece": "étrang-",
+          "meaning": "外部的、外来的（源自拉丁语 extrā-）",
+          "en": "strange / extra-"
+        },
+        {
+          "piece": "-er",
+          "meaning": "形容词/人称名词后缀（阴性 -ère）",
+          "en": "-er"
+        }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "stranger",
+        "note": "半假朋友警报！英语 stranger 正借自古法语 estrangier，但英语只指「陌生人」；法语 un étranger 第一高频义是「外国人」，其次才是「陌生人/外人」，而形容词 étranger 指「外国的（une langue étrangère 外语）」，绝不是「奇怪的（étrange）」！",
+        "falseFriend": true
+      },
+      {
+        "en": "extra- / external",
+        "note": "词首 é- 来自古法语 es- ← 拉丁语 ex-/extrā（外部），因此「国外」就是国境之外的 l’étranger。"
+      }
+    ],
+    "memoryImage": "抓住词根 extrā（界线外面）：跨出国境线的地方是 l’étranger（国外，如 partir à l’étranger 出国），来自别国或不属于这圈子的人是 un étranger / une étrangère（外国人、外人），别的国家的语言与文凭就是 une langue étrangère / un diplôme étranger——记住，少掉词尾 r 的 étrange 才是「奇怪的」！",
+    "simpleTip": "阴性变 étrangère（注意重音符 è，读 [e.tʁɑ̃.ʒɛʁ]）；一词三用分清冠词与词性：à l’étranger（在国外/出国）、un/une étranger(ère)（外国人/陌生人）、une langue étrangère（外语）。别和 étrange（奇怪的）混淆！",
+    "family": [
+      {
+        "word": "étrange",
+        "zh": "奇怪的、奇异的、不可思议的",
+        "relation": "同族词",
+        "note": "同一拉丁词根的孪生兄弟，少词尾 r，语义转向「古怪、奇怪」"
+      },
+      {
+        "word": "un inconnu",
+        "zh": "陌生人、不认识的人",
+        "relation": "近义辨析",
+        "note": "日常单指「素不相识的陌生人」时用 inconnu 更不易误解为「外国人」"
+      },
+      {
+        "word": "un pays",
+        "zh": "国家、故乡",
+        "relation": "同语场",
+        "note": "常见搭配 un pays étranger（外国）"
+      },
+      {
+        "word": "international",
+        "zh": "国际的",
+        "relation": "同语场",
+        "note": "涉外交流高频形容词"
+      }
+    ],
+    "contrast": {
+      "title": "一字之差辨析：étranger vs étrange",
+      "items": [
+        {
+          "fr": "étranger",
+          "zh": "外国的；外国人、陌生人；l’étranger 国外",
+          "diff": "阴性 étrangère，重「外部的、非本国的」（une langue étrangère 外语；vivre à l’étranger 住在国外）"
+        },
+        {
+          "fr": "étrange",
+          "zh": "奇怪的、古怪的、反常的",
+          "diff": "阴阳同形，重「离奇、让人费解」（une histoire étrange 一个奇怪的故事；un bruit étrange 奇怪的声响）"
+        }
+      ]
+    }
+  },
+  "étudiant": {
+    "breakdown": {
+      "formula": "étudier（学习、研究 < 古法语 estudier < 拉丁语 studium「钻研、热忱」）+ -ant（现在分词人称后缀）→ un étudiant",
+      "latin": "动词 étudier（源自拉丁语 studēre / studium「专心钻研」）的现在分词名词化",
+      "parts": [
+        {
+          "piece": "étudi-",
+          "meaning": "学习、攻读（源自拉丁语 studium）",
+          "en": "study"
+        },
+        {
+          "piece": "-ant",
+          "meaning": "现在分词/人称后缀（阴性 -ante）",
+          "en": "-ent / -ing"
+        }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "student",
+        "note": "完美同源！再次印证「法语词首 é- ↔ 英语 s-」音变律（étudiant ↔ student、étude ↔ study、école ↔ school）！但注意范围差：英语 student 涵盖大中小学生，法语 un étudiant 通常专指大学生或高等教育学生！"
+      }
+    ],
+    "memoryImage": "一眼就能认出它的英语亲戚 student，但踏进法国教育体系必须分清阶段：小学、初中、高中生全都叫 un élève，只有高中毕业跨进大学或高等学院（université / grande école）的大门，才正式升级为 un étudiant / une étudiante（大学生）！",
+    "simpleTip": "阴性直接加 e 变 une étudiante（词尾 t 由静音变为发音：[e.ty.djɑ̃] → [e.ty.djɑ̃t]）；自我介绍说身份时不加冠词：Je suis étudiant(e) en français. 亦可作形容词：la vie étudiante（大学生活）、une carte étudiante（学生证）。",
+    "family": [
+      {
+        "word": "étudier",
+        "zh": "学习、攻读、研究",
+        "relation": "派生动词",
+        "note": "原形动词，étudier le droit / la médecine（攻读法律/医学）"
+      },
+      {
+        "word": "une étude",
+        "zh": "学习、研究；（复数）大学学业",
+        "relation": "同族词",
+        "note": "faire des études（读大学、深造）是高频固定搭配"
+      },
+      {
+        "word": "un élève",
+        "zh": "中小学生、学员",
+        "relation": "近义辨析",
+        "note": "中小学学生和兴趣班学员用 élève，大学生用 étudiant"
+      },
+      {
+        "word": "une université",
+        "zh": "大学",
+        "relation": "同语场",
+        "note": "étudiant 就读的主要场所（口语常叫 la fac）"
+      }
+    ],
+    "contrast": {
+      "title": "「学生」身份辨析：un étudiant vs un élève",
+      "items": [
+        {
+          "fr": "un étudiant",
+          "zh": "大学生、高校学生",
+          "diff": "专指在大学或高等学院攻读高等教育的学生（阴性 une étudiante），也可作形容词（tarif étudiant 学生票价）"
+        },
+        {
+          "fr": "un élève",
+          "zh": "中小学生、课程学员",
+          "diff": "指小学、初中、高中生，或某门技艺的学员（如驾校学员、钢琴学生；阴阳同形 un/une élève）"
+        }
+      ]
+    }
+  },
+  "euro": {
+    "breakdown": {
+      "formula": "Europe（欧洲）截短取开头音节 → 1995 年定名共同货币 un euro",
+      "latin": "1995 年欧盟马德里峰会正式定名，截取自地名 Europe（溯源至拉丁语 Eurōpa < 希腊语 Eurṓpē）",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "euro",
+        "note": "国际通用货币名，拼写与英语完全相同，但读音大不同！法语 eu 读圆唇 [ø]，绝不读英语的 [ˈjʊəroʊ]——地道法语读作 [ø.ʁo]！"
+      }
+    ],
+    "memoryImage": "站在巴黎面包店柜台前买一根刚出炉的法棍，老板微笑报价：« Un euro vingt ! »（1 欧 20 分！）——记住在法国日常报价格时，零头后面的 centimes（欧分）常直接省去不说，且复数 euros 书写时记得加上 s！",
+    "simpleTip": "阳性名词（un euro），读 [ø.ʁo]；复数必须加 s（dix euros），与前面数字常发生联诵：deux euros [dø.z‿ø.ʁo]、six euros [si.z‿ø.ʁo]、vingt euros [vɛ̃.t‿ø.ʁo]！",
+    "family": [
+      {
+        "word": "l’Europe",
+        "zh": "欧洲",
+        "relation": "同族词",
+        "note": "euro 一词的直接来源地名"
+      },
+      {
+        "word": "européen",
+        "zh": "欧洲的；欧洲人",
+        "relation": "同族词",
+        "note": "l’Union européenne（欧盟）使用欧元的国家组成 la zone euro（欧元区）"
+      },
+      {
+        "word": "un centime",
+        "zh": "欧分（1/100 欧元）",
+        "relation": "同语场",
+        "note": "欧元辅币单位，50 欧分是 cinquante centimes"
+      },
+      {
+        "word": "un prix",
+        "zh": "价格、奖品",
+        "relation": "同语场",
+        "note": "购物问价高频词"
+      }
+    ]
+  },
+  "europe": {
+    "breakdown": {
+      "formula": "古希腊语 Eurṓpē（Εὐρώπη，神话公主与古地名）→ 拉丁语 Eurōpa → 法语 l’Europe",
+      "latin": "拉丁语 Eurōpa，借自古希腊语 Εὐρώπη（早期仅指希腊本土一部分，后扩展至整片大陆；更古老的词源学界尚无定论）",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "Europe",
+        "note": "拼写与英语完全相同，但法语里始终为阴性专有名词（l’Europe），读音也不是英语的 [ˈjʊərəp]，而是圆唇的 [ø.ʁɔp]！"
+      }
+    ],
+    "memoryImage": "古希腊神话里，被化作白牛的宙斯带往克里特岛的公主 Eurṓpē，让这片大陆得名 l’Europe！顺手掌握法语大洲的省心铁律：世界各大洲在法语里清一色是阴性（l’Europe, l’Asie, l’Afrique, l’Amérique），所以「去欧洲 / 在欧洲」永远痛快地用 en Europe（不带冠词）！",
+    "simpleTip": "阴性专有名词（l’Europe，首字母大写），读 [ø.ʁɔp]；所有大洲名称皆阴性，「在/去欧洲」用 en Europe，「来自欧洲」用 d’Europe。新闻中 l’Europe 也常代指「欧盟」。",
+    "family": [
+      {
+        "word": "européen",
+        "zh": "欧洲的；un Européen 欧洲人",
+        "relation": "派生形容词",
+        "note": "形容词小写，指人的名词首字母大写"
+      },
+      {
+        "word": "un euro",
+        "zh": "欧元",
+        "relation": "派生名词",
+        "note": "截取自 Europe 词头的欧洲共同货币"
+      },
+      {
+        "word": "la France",
+        "zh": "法国",
+        "relation": "同语场",
+        "note": "同为阴性地理专名，搭配 en France"
+      },
+      {
+        "word": "un pays",
+        "zh": "国家",
+        "relation": "同语场",
+        "note": "常见搭配 les pays d’Europe（欧洲各国）"
+      }
+    ]
+  },
+  "européen": {
+    "breakdown": {
+      "formula": "拉丁语 Eurōpa（欧洲）→ 新拉丁语 europaeanus → 法语 européen（形容词）/ un Européen（欧洲人）",
+      "latin": "改编自新拉丁语 europaeanus（由 Eurōpa 加后缀构成），接入法语规则后缀 -éen",
+      "parts": [
+        {
+          "piece": "europ-",
+          "meaning": "欧洲（源自拉丁语 Eurōpa）",
+          "en": "Europe"
+        },
+        {
+          "piece": "-éen",
+          "meaning": "形容词与居民名词后缀（阴性 -éenne）",
+          "en": "-ean"
+        }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "European",
+        "note": "完全同源，但要防住最经典的大小写陷阱！英语里 European 无论作形容词还是名词都大写，而法语里形容词 européen 一律小写，只有指「欧洲人」的名词 un Européen / une Européenne 才大写首字母！"
+      }
+    ],
+    "memoryImage": "抬头看布鲁塞尔欧盟总部飘扬的蓝底金星旗：l’Union européenne（欧盟，形容词小写 e），生活在欧盟旗帜下的是数亿 Européens（欧洲人，名词大写 E）！留意词尾双 e 上方的尖音符 é：阳性读鼻音 [ø.ʁɔ.pe.ɛ̃]，阴性双写 n 变 européenne，鼻音消退读 [ø.ʁɔ.pe.ɛn]！",
+    "simpleTip": "两大必考规则：① 大小写区分：形容词小写（une ville européenne），指人的名词大写（un Européen）；② 阴性双写 n：européen → européenne（如 l’Union européenne 欧盟）。",
+    "family": [
+      {
+        "word": "l’Europe",
+        "zh": "欧洲",
+        "relation": "同族词",
+        "note": "词源地名，阴性专名"
+      },
+      {
+        "word": "un euro",
+        "zh": "欧元",
+        "relation": "同族词",
+        "note": "欧洲共同货币"
+      },
+      {
+        "word": "une union",
+        "zh": "联盟、联合",
+        "relation": "固定搭配",
+        "note": "必背专名：l’Union européenne（欧洲联盟，简称 l’UE）"
+      },
+      {
+        "word": "français",
+        "zh": "法国的；un Français 法国人",
+        "relation": "同语场",
+        "note": "同样遵守「形容词与语言小写，国籍居民名词大写」铁律"
+      }
+    ]
+  },
+  "événement": {
+    "breakdown": {
+      "formula": "拉丁语 ēvenīre（ē- 向外 + venīre 来 → 发生、显现）+ 法语名词后缀 -ment → un événement",
+      "latin": "16 世纪法语构词（早作 esvenement），源自拉丁语 ēvenīre（走出来、发生，参见 ēventus）+ 后缀 -ment",
+      "parts": [
+        {
+          "piece": "é-",
+          "meaning": "出来、向外（拉丁语 ē-/ex-）",
+          "en": "e- / ex-"
+        },
+        {
+          "piece": "ven-",
+          "meaning": "来（拉丁语 venīre，同法语 venir）",
+          "en": "event / intervene"
+        },
+        {
+          "piece": "-ment",
+          "meaning": "阳性抽象名词后缀",
+          "en": "-ment"
+        }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "event",
+        "note": "完美同源！英语直接借了拉丁分词 ēventus 成 event，法语则加上最爱用的名词后缀 -ment 成了 événement，同样身兼「历史大事件」与「文化体育盛会」两重核心义。"
+      }
+    ],
+    "memoryImage": "拆开字面就是「走出来（é-ven-）的一件事（-ment）」：写进史书的是 un événement historique（历史事件），城市广场办的音乐节或展览是 un événement culturel（文化活动）；要是听说朋友家迎来了 un heureux événement（一件大喜事），恭喜，在法语里这几乎专指「生宝宝啦」！",
+    "simpleTip": "阳性名词（凡 -ment 结尾名词几乎皆为阳性）；著名拼读错位：传统拼作两个尖音 événement，但第二个 é 实际读开口音 [ɛ]（[e.vɛn.mɑ̃]），因此 1990 新正字法也正式允许写为 évènement！",
+    "family": [
+      {
+        "word": "venir",
+        "zh": "来、来到",
+        "relation": "同族词",
+        "note": "核心同源动词词根 ven-，撑起整个大词族"
+      },
+      {
+        "word": "un avenir",
+        "zh": "未来、前途",
+        "relation": "同族词",
+        "note": "à + venir「将要到来之事」，与 événement 共享词根"
+      },
+      {
+        "word": "un souvenir",
+        "zh": "回忆、纪念品",
+        "relation": "同族词",
+        "note": "sous + venir「从心底浮上来之事」"
+      },
+      {
+        "word": "une fête",
+        "zh": "节日、派对、庆典",
+        "relation": "同语场",
+        "note": "节庆活动常用近义语场词"
+      }
+    ]
+  },
+  "excuse": {
+    "breakdown": {
+      "formula": "excuser（原谅、免责 < 拉丁语 excūsāre = ex- 脱离 + causa 指控）→ 派生阴性名词 une excuse",
+      "latin": "由动词 excuser 反生而来，溯源至拉丁语 excūsāre（使免受指控：ex-「免除」+ causa「罪名、事由」）",
+      "parts": [
+        {
+          "piece": "ex-",
+          "meaning": "脱离、免除（拉丁语 ex-）",
+          "en": "ex-"
+        },
+        {
+          "piece": "cus-",
+          "meaning": "指控、缘由（拉丁语 causa）",
+          "en": "cause / accuse"
+        }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "excuse",
+        "note": "拼写与英语完全相同，但要留心重心差异！英语 excuse 日常偏「借口、托词」，而法语里用复数 des excuses（如 présenter ses excuses）最常指真诚郑重的「道歉、歉意」（对应英语 apology），单数 une excuse 才多指「借口」！"
+      }
+    ],
+    "memoryImage": "词根藏着一幅法庭画面：ex-（摆脱）+ causa（指控）。做错事诚恳求对方免除责怪，法语习惯打包成复数说 présenter / faire ses excuses（致歉）或 Toutes mes excuses !（万分抱歉！）；如果只是找个理由推脱开溜，单数 une excuse 就秒变「借口」（trouver une excuse）！",
+    "simpleTip": "阴性名词（une excuse），读 [ɛk.skyz]；单复数分义窍门：复数 excuses 多表真诚「道歉、歉意」（présenter ses excuses），单数 une excuse 多表「借口、托词」（une mauvaise excuse 蹩脚借口）。",
+    "family": [
+      {
+        "word": "excuser",
+        "zh": "原谅、宽恕；s’excuser 道歉",
+        "relation": "同族词",
+        "note": "词源动词，日常最高频的礼貌语 Excusez-moi ! / Je m’excuse."
+      },
+      {
+        "word": "une cause",
+        "zh": "原因、缘由、事业",
+        "relation": "同族词",
+        "note": "同一拉丁词根 causa（事由、案件）"
+      },
+      {
+        "word": "accuser",
+        "zh": "指责、控告",
+        "relation": "反义词",
+        "note": "ad- + causa「把罪名加到头上」，与 excuser 恰好构成词源正反面！"
+      },
+      {
+        "word": "un pardon",
+        "zh": "原谅、宽恕；Pardon ! 抱歉",
+        "relation": "近义辨析",
+        "note": "请求原谅或借过时的高频礼貌词"
+      }
+    ]
+  },
+  "explication": {
+    "breakdown": {
+      "formula": "拉丁语 explicātiō（展开、阐释 < ex- 向外 + plicāre 折叠 + -ātiō）→ 法语 une explication",
+      "latin": "借自古典拉丁语 explicātiō（展开褶皱、详细解释），源自 explicāre（ex-「展开」+ plicāre「折叠」）",
+      "parts": [
+        {
+          "piece": "ex-",
+          "meaning": "向外打开（拉丁语 ex-）",
+          "en": "ex-"
+        },
+        {
+          "piece": "plic-",
+          "meaning": "折叠（拉丁语 plicāre）",
+          "en": "complicate / ply"
+        },
+        {
+          "piece": "-ation",
+          "meaning": "阴性行为/结果名词后缀",
+          "en": "-ation"
+        }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "explanation / explication",
+        "note": "拼写小陷阱！英语常用 explanation（来自「铺平」explānāre），而法语用 explication（来自「展开褶皱」explicāre，对应英语书面词 explication）——千万别受英语影响错写成 ~~explanation~~！"
+      }
+    ],
+    "memoryImage": "想象把一张叠得密密麻麻的折纸地图在桌上一点点展开（ex- + plic-），藏在折痕里的路线顿时一清二楚——这就是 une explication（解释、说明）！老师黑板前条理清晰的讲解是 une explication claire，两个人闹了误会坐下来把话摊开说透，也叫 avoir une explication avec quelqu’un。",
+    "simpleTip": "阴性名词（所有 -tion 结尾名词均为阴性），读 [ɛk.spli.ka.sjɔ̃]；牢记拼写是 ex-plic-ation（和动词 expliquer 一致），不要受英语 explanation 误导！高频搭配：donner / demander une explication。",
+    "family": [
+      {
+        "word": "expliquer",
+        "zh": "解释、说明、阐明",
+        "relation": "派生动词",
+        "note": "高频对应动词，s’expliquer 表「解释清楚/得以解释」"
+      },
+      {
+        "word": "compliqué",
+        "zh": "复杂的、麻烦的",
+        "relation": "反义词",
+        "note": "com- + plic-「合折在一起」，与 ex- + plic-「摊开说明」构成精准词根对立！"
+      },
+      {
+        "word": "simple",
+        "zh": "简单的、朴素的",
+        "relation": "同族词",
+        "note": "sem-（一）+ plic-（折），只折一层所以简单，同一词根家族"
+      },
+      {
+        "word": "un exemple",
+        "zh": "例子、榜样",
+        "relation": "同语场",
+        "note": "作解释说明时最常搭配（par exemple 例如）"
+      }
+    ]
+  },
+  "exposition": {
+    "breakdown": {
+      "formula": "拉丁语 expositiō（ex- 向外 + pōnere 放置 + -itiō）→ 古法语 esposicion → 法语 une exposition",
+      "latin": "经古法语 esposicion 演变并回归拉丁拼写，源自拉丁语 expositiō（摆出来展示、暴露）",
+      "parts": [
+        {
+          "piece": "ex-",
+          "meaning": "向外、出来（拉丁语 ex-）",
+          "en": "ex-"
+        },
+        {
+          "piece": "pos-",
+          "meaning": "放置、摆放（拉丁语 pōnere / posit-）",
+          "en": "pose / position"
+        },
+        {
+          "piece": "-ition",
+          "meaning": "阴性名词后缀",
+          "en": "-ition"
+        }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "exhibition / exposure / exposition",
+        "note": "一词三吃！法语一个 exposition 同时包揽了英语三个常用词：美术馆的「展览（exhibition）」、晒太阳或摄影的「暴露/曝光（exposure）」、以及租房看采光的「房屋朝向（exposition plein sud 正南朝向）」！"
+      }
+    ],
+    "memoryImage": "字面就是把东西「摆放到外面（ex- + pos-）」：把画作摆进美术馆让人欣赏是 une exposition（展览，巴黎人聊天几乎一律简称 une expo！）；把自己或胶片置于阳光风雨之下是「暴露、曝光」（l’exposition au soleil）；租房看房东广告写着 belle exposition sud，那是在夸房子「正南朝向，采光极佳」！",
+    "simpleTip": "阴性名词（-tion 结尾全为阴性），读 [ɛk.spo.zi.sjɔ̃]；日常口语超常用简称 une expo（aller voir une expo 去看展）；看法国租房广告别忘了它还指「房屋朝向」！",
+    "family": [
+      {
+        "word": "exposer",
+        "zh": "展出、陈列；阐述；使暴露",
+        "relation": "派生动词",
+        "note": "对应动词，常见于艺术展与新闻报道"
+      },
+      {
+        "word": "une position",
+        "zh": "位置、姿势、立场",
+        "relation": "同族词",
+        "note": "共享拉丁词根 pos-（放置）"
+      },
+      {
+        "word": "un musée",
+        "zh": "博物馆、美术馆",
+        "relation": "同语场",
+        "note": "看展览最常去的场所（注意 musée 以 -ée 结尾却是阳性！）"
+      },
+      {
+        "word": "un tableau",
+        "zh": "画作、油画；黑板、表格",
+        "relation": "同语场",
+        "note": "美术展览里最常见的展品"
+      }
+    ]
+  },
+  "fac": {
+    "breakdown": {
+      "formula": "faculté（大学学院、学部 < 拉丁语 facultās「能力」）口语截短取首音节 → une fac",
+      "latin": "现代法语口语截短词（apocope），截自 faculté（源自拉丁语 facultās，中世纪演变为大学分科「学院」）",
+      "parts": [
+        {
+          "piece": "fac",
+          "meaning": "faculté（学院、大学）的口语截短形式",
+          "en": "faculty / uni"
+        }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "faculty",
+        "note": "假朋友提醒！虽然 fac 截自与英语 faculty 同源的 faculté，但英语 faculty 常指「全体教职员工」，而法国学生口中的 la fac 则是「大学校园 / 某学院」的最地道日常说法（相当于英语的 uni / college）！",
+        "falseFriend": true
+      }
+    ],
+    "memoryImage": "在法国大学里几乎听不到学生天天一本正经说 « Je vais à l’université »，大家脱口而出的永远是 « Je vais à la fac ! »（我去大学 / 去学校啦！）——把长词 faculté 爽快砍剩最利落的 fac，既可以指整个公立大学，也可以细分专业学院（la fac de droit 法学院、la fac de médecine 医学院）！",
+    "simpleTip": "阴性名词（承袭原词 une faculté 的阴性：la fac），词尾 c 清晰发音，读 [fak]；日常口语说 aller à la fac，但写正式简历或邮件时请换回全称 l’université 或 la faculté。",
+    "family": [
+      {
+        "word": "une faculté",
+        "zh": "（大学的）学院、学部；能力、官能",
+        "relation": "同族词",
+        "note": "fac 的完整原词，正式场合与书面用语"
+      },
+      {
+        "word": "une université",
+        "zh": "大学",
+        "relation": "近义辨析",
+        "note": "中性正式的「大学」说法，与口语 la fac 形成语体搭档"
+      },
+      {
+        "word": "un étudiant",
+        "zh": "大学生",
+        "relation": "同语场",
+        "note": "在 la fac 上课的高校学生"
+      },
+      {
+        "word": "un cours",
+        "zh": "课程、一节课",
+        "relation": "同语场",
+        "note": "高频校园搭配 avoir cours à la fac（在大学有课）"
+      }
+    ],
+    "contrast": {
+      "title": "「大学」语体辨析：la fac vs l’université",
+      "items": [
+        {
+          "fr": "une fac",
+          "zh": "大学、学院（口语）",
+          "diff": "faculté 的口语截短词，日常聊天最高频，既泛指公立大学也指具体学院（aller à la fac；la fac de droit）"
+        },
+        {
+          "fr": "une université",
+          "zh": "大学（中性/正式）",
+          "diff": "标准中性与正式书面词，用于官方校名、新闻与简历（l’université de Bordeaux）"
+        }
+      ]
+    }
+  },
+  "face": {
+    "breakdown": {
+      "formula": "拉丁语 faciēs（外貌、形态、脸）→ 通俗拉丁语 facia → 古法语 face → 法语 une face",
+      "latin": "拉丁语 faciēs（外表、面容，与动词 facere「塑造、制作」同源）",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "face",
+        "note": "超级重要的日常半假朋友！英语 face 虽借自古法语，但英语日常说人的「脸」都用 face，而法语说人的脸庞几乎全用 le visage！法语 la face 更常指「物体的面/表面（硬币正面 pile ou face）」「在对面（en face de）」以及「直面困难（faire face à）」！",
+        "falseFriend": true
+      }
+    ],
+    "memoryImage": "把 la face 想成「朝外正对着你的那一面」：抛硬币猜正反面叫 pile ou face，阿尔卑斯山陡峭的北坡叫 la face nord，站在马路对面望向面包店是 en face de la boulangerie，咬牙迎战难题叫 faire face à un problème——至于夸朋友「容光焕发、笑脸灿烂」，记得换成 le visage！",
+    "simpleTip": "阴性名词（une face），读 [fas]；日常避坑：说「人脸」首选 le visage，face 主攻四大必背高频短语：en face de（在……对面）、face à（面对）、faire face à（应对/直面）、de face（从正面看）。",
+    "family": [
+      {
+        "word": "un visage",
+        "zh": "（人的）脸庞、面容",
+        "relation": "近义辨析",
+        "note": "形容人脸长相、表情时的日常第一选择"
+      },
+      {
+        "word": "une façade",
+        "zh": "建筑正面、外立面；表面文章",
+        "relation": "同族词",
+        "note": "经意大利语 facciata 借入，同源自拉丁语 facia"
+      },
+      {
+        "word": "une surface",
+        "zh": "表面、面积",
+        "relation": "同族词",
+        "note": "sur-（上面）+ face（面），位于最上方的那一面"
+      },
+      {
+        "word": "effacer",
+        "zh": "擦掉、删除、抹去",
+        "relation": "派生动词",
+        "note": "ex- + face，把表面的痕迹彻底抹平（擦黑板、删文件都用它！）"
+      }
+    ],
+    "contrast": {
+      "title": "「脸与面」核心辨析：une face vs un visage",
+      "items": [
+        {
+          "fr": "un visage",
+          "zh": "（人的）脸、面容、神情",
+          "diff": "日常形容人的脸庞、气色和表情时几乎一律用它（un visage souriant 微笑的脸；laver son visage 洗脸）"
+        },
+        {
+          "fr": "une face",
+          "zh": "（物体的）面、正面；对面、面对",
+          "diff": "高频用于物体表面、硬币正面（pile ou face）、方位（en face de）与应对（faire face à）；指人脸多见于医学、正面视角（de face）或口语"
+        }
+      ]
+    }
+  }
+}

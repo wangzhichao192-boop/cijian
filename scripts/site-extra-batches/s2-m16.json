@@ -1,0 +1,35 @@
+[
+  {
+    "key": "avril",
+    "lemma": "avril",
+    "pos": "阳性名词",
+    "referenceOnly": true,
+    "meaning": "四月（源自拉丁语 Aprīlis，词尾 l 清晰发音 [a.vʁil]；四月一日愚人节在法国叫 le poisson d’avril「四月鱼」）",
+    "fr": "Au mois d’avril, les parcs sont pleins de fleurs et les journées deviennent plus douces.",
+    "zh": "到了四月份，公园里开满了花，天气也渐渐暖和起来。",
+    "form": "avril",
+    "forms": ["avril"]
+  },
+  {
+    "key": "époux",
+    "lemma": "un époux",
+    "pos": "阳性名词",
+    "referenceOnly": true,
+    "meaning": "丈夫、配偶（阴性 une épouse，复数 les époux 指夫妇双方；源自拉丁语 spōnsus「许婚者」，偏书面、行政表格或正式婚礼场合使用，日常口语多用 un mari）",
+    "fr": "Lors de la cérémonie à la mairie, le maire a déclaré les deux jeunes gens époux.",
+    "zh": "在市政厅的仪式上，市长宣布这对年轻人正式结为夫妇。",
+    "form": "époux",
+    "forms": ["époux", "épouse", "épouses"]
+  },
+  {
+    "key": "météorologie",
+    "lemma": "la météorologie",
+    "pos": "阴性名词",
+    "referenceOnly": true,
+    "meaning": "气象学（由古希腊语 metéōros「高悬空中的」+ -logía「学说」构成，日常口语几乎全截短为阴性简称 la météo「天气预报/天气状况」）",
+    "fr": "Elle s’intéresse à la météorologie depuis qu’elle a visité une station météo en montagne.",
+    "zh": "自从参观过一座高山气象站之后，她就对气象学产生了浓厚兴趣。",
+    "form": "météorologie",
+    "forms": ["météorologie"]
+  }
+]

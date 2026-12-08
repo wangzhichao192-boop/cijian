@@ -1,0 +1,379 @@
+{
+  "rendez-vous": {
+    "pos": "阳性复合名词（单复数同形：des rendez-vous）",
+    "connection": "日常高频万能词，既指看医生、办居留、谈工作的正式「预约/会面」，也指朋友聚会和恋人的「约会」（常配 prendre / avoir / donner rendez-vous）。",
+    "senses": [
+      { "meaning": "预约、会面、约会（单复数同形）", "pattern": "prendre rendez-vous（预约）/ avoir rendez-vous avec qqn / donner rendez-vous à qqn", "fr": "J’ai pris rendez-vous chez le dentiste jeudi matin à neuf heures et demie.", "zh": "我预约了周四早上九点半去看牙医。", "form": "rendez-vous" }
+    ]
+  },
+  "rendre la monnaie": {
+    "pos": "消费固定动词短语",
+    "connection": "付现结账时收银员把多余的零钱退回给顾客——「找零、找钱」（间接宾语用 à：rendre la monnaie à un client）。",
+    "senses": [
+      { "meaning": "找零、找钱（现金结账）", "pattern": "rendre la monnaie (à qqn) / Gardez la monnaie !（不用找了！）", "fr": "La boulangère m’a rendu la monnaie sur mon billet de dix euros avec un grand sourire.", "zh": "面包店女老板笑眯眯地把十欧元纸币的零钱找给了我。", "form": "monnaie" }
+    ]
+  },
+  "répondre à": {
+    "pos": "固定动词搭配",
+    "connection": "法语 répondre 接被回应的对象（人、问题、邮件、电话）必须带介词 à（区别英语直接及物 answer a question），复合时态用 avoir。",
+    "senses": [
+      { "meaning": "回答（问题）、回复（消息）、接听（电话）", "pattern": "répondre à une question / à un message / au téléphone", "fr": "Désolé pour le délai, je viens seulement de voir ton courriel et je réponds à ta question.", "zh": "抱歉回复晚了，我刚刚才看到你的邮件，现在来回答你的问题。", "form": "réponds" },
+      { "meaning": "符合、满足（期待、需求、标准）", "pattern": "répondre aux attentes / répondre à un besoin", "fr": "Ce nouveau service de navette répond parfaitement aux besoins des habitants du quartier.", "zh": "这项新的接驳车服务完美满足了街区居民的需求。", "form": "répond" }
+    ]
+  },
+  "restaurant gastronomique": {
+    "pos": "阳性名词短语",
+    "connection": "专指讲究精致摆盘、选材考究与名厨手艺的法式「高级美食餐厅」（如米其林星级餐厅，区别日常平价小酒馆 un bistro / une brasserie）。",
+    "senses": [
+      { "meaning": "高级美食餐厅、精致法餐厅", "pattern": "un restaurant gastronomique / dîner dans un restaurant gastronomique", "fr": "Pour fêter ses trente ans, ses parents l’ont invitée dans un petit restaurant gastronomique à Lyon.", "zh": "为了庆祝她三十岁生日，她爸妈请她去里昂一家小巧的高级法餐厅吃了顿饭。", "form": "gastronomique" }
+    ]
+  },
+  "restaurant universitaire": {
+    "pos": "阳性名词短语",
+    "connection": "法国高校为学生提供补贴平价正餐的「大学食堂」（全法大学生口语几乎都简称 le resto U [ʁɛs.to y]！）。",
+    "senses": [
+      { "meaning": "大学食堂（学生口语简称 le resto U）", "pattern": "manger au restaurant universitaire / au resto U", "fr": "Entre deux cours, presque tous les étudiants déjeunent ensemble au restaurant universitaire.", "zh": "两节课之间，几乎所有大学生都会一起在大学食堂吃午饭。", "form": "universitaire" }
+    ]
+  },
+  "retourner chez soi": {
+    "pos": "动词短语",
+    "connection": "表达「回到自己家里」（注意 chez soi 中的反身代词随主语变化：chez moi / chez toi / chez lui / chez elle / chez nous；日常更常用 rentrer chez soi）。",
+    "senses": [
+      { "meaning": "回到自己家中、回家", "pattern": "retourner chez moi / toi / lui / elle / soi（对比 rentrer chez soi）", "fr": "Après cette longue journée sous la pluie, j’avais vraiment hâte de retourner chez moi au chaud.", "zh": "在雨里奔波了一整天后，我真是迫不及待想回到温暖的家里。", "form": "retourner" }
+    ]
+  },
+  "réussir à + infinitif": {
+    "pos": "固定动词结构",
+    "connection": "后接动词不定式时必须用介词 à，意为「成功做到某事、设法办成某事」（而直接接「考试/一道菜」等名词时则不加 à：réussir un examen / réussir un gâteau！）。",
+    "senses": [
+      { "meaning": "成功做到……、设法办成……", "pattern": "réussir à + 动词不定式（否定：ne pas réussir à 没能做到）", "fr": "En suivant bien la notice, nous avons finalement réussi à monter l’armoire tout seuls.", "zh": "照着说明书一步步来，我们最终靠自己成功装好了衣柜。", "form": "réussi" }
+    ]
+  },
+  "réussir un examen": {
+    "pos": "校园固定动词短语",
+    "connection": "直接及物（不加介词 à！），意为「通过考试、考过」（对比 passer un examen 仅指「参加考试」，未必考过；没考过用 rater / échouer à un examen）。",
+    "senses": [
+      { "meaning": "通过考试、考及格（区别 passer un examen 参加考试）", "pattern": "réussir un examen / réussir son bac / son permis", "fr": "Elle a révisé sérieusement pendant un mois et elle a réussi son examen de français avec brio.", "zh": "她认真复习了一个月，非常出色地通过了法语考试。", "form": "réussi" }
+    ]
+  },
+  "royaume-uni": {
+    "pos": "阳性专有名词",
+    "connection": "英国正式国名「联合王国」（大不列颠及北爱尔兰联合王国）；因为是辅音开头的阳性国名，说「在/去英国」用 au Royaume-Uni，「来自英国」用 du Royaume-Uni。",
+    "senses": [
+      { "meaning": "英国、联合王国（在/去英国用 au Royaume-Uni）", "pattern": "le Royaume-Uni / au Royaume-Uni / venir du Royaume-Uni", "fr": "Avec le train Eurostar, on peut aller facilement de Paris au Royaume-Uni en un peu plus de deux heures.", "zh": "坐欧洲之星列车，两个多小时就能轻松从巴黎抵达英国。", "form": "Royaume-Uni" }
+    ]
+  },
+  "s'habituer à": {
+    "pos": "代词式动词固定搭配",
+    "connection": "表示逐步适应新环境、新气候或新生活节奏——「习惯于……」（后接名词、重读人称代词或动词不定式；复合时态用 être：je me suis habitué à…）。",
+    "senses": [
+      { "meaning": "习惯于……、逐渐适应……", "pattern": "s’habituer à + 名词 / 动词不定式", "fr": "Les premiers jours étaient surprenants, mais on s’habitue très vite au rythme paisible de cette île.", "zh": "头几天还有点新奇不适应，但人很快就会习惯这座小岛宁静的节奏。", "form": "habitue" }
+    ]
+  },
+  "s'il vous plaît": {
+    "pos": "礼貌固定表达",
+    "connection": "法语社交第一黄金礼貌语「请、劳驾」（字面「如果合您心意的话」；对熟人、朋友或小孩用 tu 时换作 s’il te plaît，常缩写为 SVP / STP）。",
+    "senses": [
+      { "meaning": "请、劳驾、麻烦您（对熟人用 s’il te plaît）", "pattern": "…, s’il vous plaît / …, s’il te plaît", "fr": "Un café allongé et un verre d’eau, s’il vous plaît.", "zh": "请问要一杯美式淡咖啡和一杯水。", "form": "plaît" }
+    ]
+  },
+  "s'occuper de": {
+    "pos": "代词式动词固定搭配",
+    "connection": "日常万能高频词：对人、宠物、花草意为「照顾、照料」，对事务、项目意为「负责处理、经手办理」（复合时态用 être；用 en 代替 de + 事物：Je m’en occupe ! 包在我身上！）。",
+    "senses": [
+      { "meaning": "照顾、照料（孩子、宠物、植物）", "pattern": "s’occuper des enfants / du chat / des plantes", "fr": "Pendant notre voyage, notre voisin s’occupe gentiment de nourrir le chat et d’arroser les fleurs.", "zh": "我们旅行期间，邻居热心地帮我们喂猫和浇花。", "form": "occupe" },
+      { "meaning": "负责处理、经手操办（事务、任务）", "pattern": "s’occuper de + 事务 / Je m’en occupe !（我来办！）", "fr": "Ne t’inquiète pas pour les billets de train, je m’occupe de tout réserver ce soir.", "zh": "别担心火车票的事，今晚我来负责把一切订好。", "form": "occupe" }
+    ]
+  },
+  "sac à main": {
+    "pos": "阳性复合名词",
+    "connection": "专指随身挎在肩上或拎在手里的「手提包、女士拎包/挎包」（区分双肩背包 un sac à dos 和购物袋 un sac de courses；复数 des sacs à main）。",
+    "senses": [
+      { "meaning": "手提包、随身挎包", "pattern": "un sac à main en cuir / chercher ses clés dans son sac à main", "fr": "Elle cherche partout ses clés de maison au fond de son grand sac à main.", "zh": "她正在大号手提包底部到处翻找家里钥匙。", "form": "sac" }
+    ]
+  },
+  "salade de fruits": {
+    "pos": "阴性名词短语",
+    "connection": "切块拌匀的清爽甜品「水果沙拉」（fruits 固定作复数；法餐里常作为轻盈的餐后甜点）。",
+    "senses": [
+      { "meaning": "水果沙拉", "pattern": "une salade de fruits frais", "fr": "Pour le dessert, j’ai coupé des fraises, des kiwis et des pêches pour faire une salade de fruits.", "zh": "甜点我切了草莓、猕猴桃和桃子，做了一道水果沙拉。", "form": "salade" }
+    ]
+  },
+  "salon de coiffure": {
+    "pos": "阳性名词短语",
+    "connection": "正式指「理发店、美发沙龙」（口语日常更常说 aller chez le coiffeur / la coiffeuse「去理发店」）。",
+    "senses": [
+      { "meaning": "理发店、美发沙龙（口语常说 chez le coiffeur）", "pattern": "un salon de coiffure / aller chez le coiffeur", "fr": "Un nouveau salon de coiffure très lumineux vient d’ouvrir au coin de notre avenue.", "zh": "我们大道拐角处刚新开了一家非常明亮的理发店。", "form": "coiffure" }
+    ]
+  },
+  "sans arrêt": {
+    "pos": "方式副词短语",
+    "connection": "生动强调某个动作持续不断、毫不间歇——「不停地、一直、接连不断地」（近义 tout le temps、sans cesse）。",
+    "senses": [
+      { "meaning": "不停地、一直、接连不断地", "pattern": "动词 + sans arrêt（如 pleuvoir / parler / sonner sans arrêt）", "fr": "Il a plu sans arrêt toute la matinée, mais le ciel commence enfin à s’éclaircir.", "zh": "整个上午雨下个不停，不过天空终于开始放晴了。", "form": "arrêt" }
+    ]
+  },
+  "sans parler": {
+    "pos": "方式短语",
+    "connection": "字面「不说话、默默地」（sans + 不定式表达「没有做某事」）；另有高频延伸结构 sans parler de + 名词 = 「更不用说……、还没算上……」。",
+    "senses": [
+      { "meaning": "不说话、一声不吭地；更不用说（sans parler de）", "pattern": "sans parler / sans parler de + 名词（更别提……）", "fr": "Fatigués mais heureux, ils ont marché longtemps au bord de la mer sans parler.", "zh": "又累又满足，他们沿着海边默默走了很长一段路。", "form": "parler" }
+    ]
+  },
+  "sans sucre": {
+    "pos": "餐饮定语/方式短语",
+    "connection": "咖啡馆点饮品和超市看食品标签高频表达——「不加糖的、无糖的」（反义 avec du sucre 加糖）。",
+    "senses": [
+      { "meaning": "不加糖、无糖的", "pattern": "un café sans sucre / du thé sans sucre / sans sucre ajouté（无添加糖）", "fr": "Pour moi, un expresso bien chaud et sans sucre, s’il vous plaît.", "zh": "请问我要一杯滚烫的不加糖浓缩咖啡。", "form": "sucre" }
+    ]
+  },
+  "se brosser les dents": {
+    "pos": "代词式日常动词短语",
+    "connection": "法语洗漱动作的典型语法规律：用自反代词 se 标明对自己做动作，身体部位前面只用定冠词 les（不用所有格 *ses dents！）。",
+    "senses": [
+      { "meaning": "刷牙（身体部位用定冠词 les，不用所有格）", "pattern": "se brosser les dents（我刷牙：je me brosse les dents）", "fr": "Les enfants se brossent les dents tous les soirs juste avant de lire leur histoire.", "zh": "孩子们每天晚上睡前听故事之前都会刷牙。", "form": "brossent" }
+    ]
+  },
+  "se confier à": {
+    "pos": "代词式动词固定搭配",
+    "connection": "表示敞开心扉把心事、烦恼或秘密说给信任的人听——「向某人倾诉、吐露心声」（复合时态用 être）。",
+    "senses": [
+      { "meaning": "向某人倾诉、吐露心事", "pattern": "se confier à un ami / à sa sœur / à quelqu’un", "fr": "Quand elle a un gros souci, elle aime se confier à sa meilleure amie autour d’un thé.", "zh": "每当她有大烦心事时，她就喜欢一边喝茶一边向闺蜜倾诉。", "form": "confier" }
+    ]
+  },
+  "se diriger vers": {
+    "pos": "代词式动词固定搭配",
+    "connection": "描述人、车辆或目光移动的走向——「朝……方向走去、驶向、走向」（比 aller vers 更有明确奔向目标的画面感）。",
+    "senses": [
+      { "meaning": "朝……走去、驶向、走向……", "pattern": "se diriger vers la sortie / vers le centre-ville / vers le nord", "fr": "Dès que le train s’est arrêté, les voyageurs se sont dirigés calmement vers la sortie.", "zh": "火车一停稳，旅客们就从容地朝出口走去。", "form": "dirigés" }
+    ]
+  },
+  "se fier à": {
+    "pos": "代词式动词固定搭配",
+    "connection": "表示把判断或安心托付给某人、直觉或资料——「信任某人、信赖、听信……」（常用否定警告：Ne te fie pas aux apparences ! 别光看外表！）。",
+    "senses": [
+      { "meaning": "信任、信赖、凭……作判断", "pattern": "se fier à qqn / se fier à son intuition / Ne pas se fier aux apparences", "fr": "Tu peux vraiment te fier à ses conseils, il connaît très bien cette région montagneuse.", "zh": "你完全可以信赖他的建议，他对这片山区了如指掌。", "form": "fier" }
+    ]
+  },
+  "se laver les mains": {
+    "pos": "代词式日常动词短语",
+    "connection": "同 se brosser les dents，自反结构后接定冠词 les mains 表示「洗手」（饭前必说 Va te laver les mains !；另有成语 s’en laver les mains「撒手不管、推卸责任」）。",
+    "senses": [
+      { "meaning": "洗手（身体部位用定冠词 les mains）", "pattern": "se laver les mains au savon / avant de passer à table", "fr": "Pense à bien te laver les mains avec du savon avant de couper les fruits.", "zh": "切水果之前记得先用肥皂好好洗洗手。", "form": "laver" }
+    ]
+  },
+  "se mettre en grève": {
+    "pos": "社会新闻固定动词短语",
+    "connection": "强调从正常上班转入罢工的起点动作——「开始罢工、发起罢工」（对比持续状态 être en grève 正在罢工中）。",
+    "senses": [
+      { "meaning": "开始罢工、发动罢工", "pattern": "se mettre en grève pour demander …", "fr": "Pour demander de meilleures conditions de travail, le personnel du musée s’est mis en grève jeudi.", "zh": "为了争取更好的工作条件，博物馆工作人员周四开始罢工。", "form": "grève" }
+    ]
+  },
+  "se remettre de": {
+    "pos": "代词式动词固定搭配",
+    "connection": "表示从生病、疲惫、受惊、失落或自然灾害中慢慢缓过来——「从……中恢复过来、痊愈、缓过神来」（复合时态用 être）。",
+    "senses": [
+      { "meaning": "从（疾病、打击、惊吓、疲惫）中恢复、缓过来", "pattern": "se remettre d’une grippe / d’une émotion / d’un long voyage", "fr": "Il lui a fallu presque une semaine entière pour bien se remettre de sa mauvaise grippe.", "zh": "他花了差不多整整一周才从那场重感冒里彻底恢复过来。", "form": "remettre" }
+    ]
+  },
+  "se rendre compte": {
+    "pos": "高频心理动词短语",
+    "connection": "表示忽然察觉、明白过来——「意识到、发觉」（接名词用 de，接完整从句用 que；注意过去分词 rendu 在复合时态中恒不变位，因为 compte 是直接宾语：Elle s’est rendu compte que…！）。",
+    "senses": [
+      { "meaning": "意识到、发觉、察觉到", "pattern": "se rendre compte de + 名词 / se rendre compte que + 陈述式从句", "fr": "En arrivant devant la porte, je me suis rendu compte que j’avais oublié mes clés au bureau.", "zh": "走到家门口时，我才意识到把钥匙忘在办公室了。", "form": "compte" }
+    ]
+  },
+  "se souvenir de": {
+    "pos": "代词式动词固定搭配",
+    "connection": "日常表达「记得、想起」的核心动词（必须带介词 de；复合时态用 être，如 je me suis souvenu de…；对比 se rappeler 直接及物不带 de：je me rappelle cette histoire！）。",
+    "senses": [
+      { "meaning": "记得、想起、回忆起（必须接 de）", "pattern": "se souvenir de + 人/事物/不定式（用 en 代替 de + 事物：Je m’en souviens !）", "fr": "Est-ce que tu te souviens encore du nom de ce petit café où nous allions après les cours ?", "zh": "你还记得我们以前下课后常去的那家小咖啡馆的名字吗？", "form": "souviens" }
+    ]
+  },
+  "situé à côté de la gare sncf": {
+    "pos": "旅行/租房固定描述短语",
+    "connection": "法国酒店介绍与租房广告常见方位句，意为「位于法国国家铁路（SNCF）火车站旁边」（SNCF 是法国国营铁路公司简称，读 [ɛs.ɛn.se.ɛf]）。",
+    "senses": [
+      { "meaning": "位于法国国铁火车站旁边", "pattern": "être situé(e) à côté de la gare SNCF", "fr": "Notre hôtel, situé à côté de la gare SNCF, est très pratique pour prendre le premier train du matin.", "zh": "我们的酒店紧邻法国国铁火车站，赶早班火车特别方便。", "form": "gare" }
+    ]
+  },
+  "soit... soit...": {
+    "pos": "选择并列连词结构",
+    "connection": "清晰列出两个（或多个）备选方案让对方二选一——「要么……要么……、或者……或者……」（注意此处 soit 末尾 t 通常清晰发音 [swat] 或 [swa]）。",
+    "senses": [
+      { "meaning": "要么……要么……、或者……或者……", "pattern": "soit + 选项 A, soit + 选项 B", "fr": "Pour aller à Bordeaux samedi, on prend soit le train du matin, soit la voiture ensemble.", "zh": "周六去波尔多，我们要么坐早班火车，要么一起开车去。", "form": "soit" }
+    ]
+  },
+  "soupe de lentilles": {
+    "pos": "阴性餐饮名词短语",
+    "connection": "法国与地中海冬季家常暖身浓汤——「扁豆汤」（lentilles 用复数，常搭配胡萝卜和香料慢炖）。",
+    "senses": [
+      { "meaning": "扁豆汤（冬季家常浓汤）", "pattern": "une soupe de lentilles chaude / aux légumes", "fr": "Par ce temps glacial, j’ai préparé une bonne soupe de lentilles aux carottes pour ce soir.", "zh": "这么冷的天，我为今晚煮了一锅香浓的胡萝卜扁豆汤。", "form": "lentilles" }
+    ]
+  },
+  "stage d'été": {
+    "pos": "阳性名词短语",
+    "connection": "既指大学生暑假进公司积累经验的「暑期实习」，也指青少年或成年人夏天参加的「暑期短期兴趣集训班（如帆船、戏剧、语言班）」。",
+    "senses": [
+      { "meaning": "暑期实习；暑期短期培训班", "pattern": "faire un stage d’été / s’inscrire à un stage d’été", "fr": "Cet étudiant en informatique a décroché un stage d’été très formateur dans une jeune entreprise.", "zh": "这名计算机专业学生拿到了一份在初创公司里非常锻炼人的暑期实习。", "form": "stage" }
+    ]
+  },
+  "suite à": {
+    "pos": "正式介词短语",
+    "connection": "公文、邮件、交通公告和新闻里极常见的因果与顺承连接词——「继……之后、因……而起、由于……」（正式书面可用 à la suite de 替代）。",
+    "senses": [
+      { "meaning": "因……、由于……、继……之后（常用于公告、邮件、新闻）", "pattern": "suite à + 名词（如 suite à une panne / suite à notre conversation）", "fr": "Suite à notre entretien téléphonique d’hier, je vous envoie en pièce jointe le dossier complet.", "zh": "继我们昨天的电话沟通之后，我随邮件附件发您完整材料。", "form": "Suite" }
+    ]
+  },
+  "sur le plan de": {
+    "pos": "书面介词短语",
+    "connection": "作文、讨论与汇报里把话题切入某一维度的利器——「在……方面、从……角度来看」（接形容词时可直接省去 de：sur le plan professionnel / personnel 在职业/个人层面）。",
+    "senses": [
+      { "meaning": "在……方面、从……层面上看", "pattern": "sur le plan de + 名词 / sur le plan + 形容词", "fr": "Sur le plan de l’organisation, ce festival local a fait d’énormes progrès cette année.", "zh": "在组织安排方面，今年这场本地音乐节取得了巨大进步。", "form": "plan" }
+    ]
+  },
+  "sur place": {
+    "pos": "地点固定副词短语",
+    "connection": "两大日常超高频义：① 餐饮店点单必听 « Sur place ou à emporter ? »（在这儿吃「堂食」还是打包带走？）；② 旅游和报道里指「在当地、到现场」。",
+    "senses": [
+      { "meaning": "（餐厅、面包店）堂食、在店里吃（反义 à emporter 打包）", "pattern": "Sur place ou à emporter ?", "fr": "Un sandwich au fromage et un jus de pomme, s’il vous plaît. — C’est pour manger sur place ?", "zh": "请问要一份奶酪三明治和一杯苹果汁。——是在店里堂食吗？", "form": "place" },
+      { "meaning": "在当地、在现场、到达目的地后", "pattern": "acheter des billets sur place / voir sur place", "fr": "Ne réservez pas toutes les visites à l’avance, on pourra décider tranquillement sur place.", "zh": "别把所有景点参观都提前订死，到了当地再慢慢决定就行。", "form": "place" }
+    ]
+  },
+  "sur terre": {
+    "pos": "地点固定短语",
+    "connection": "根据语境指「在地球上/人世间」（大写 sur Terre 时专指地球行星）或相对海洋天空的「在陆地上」（常见成语 garder les pieds sur terre 脚踏实地）。",
+    "senses": [
+      { "meaning": "在地球上、在世上；在陆地上；脚踏实地（les pieds sur terre）", "pattern": "sur Terre / sur terre / garder les pieds sur terre（脚踏实地）", "fr": "Malgré son immense succès, ce musicien a su garder les pieds sur terre.", "zh": "尽管取得了巨大成功，这位音乐人依然懂得保持脚踏实地。", "form": "terre" }
+    ]
+  },
+  "surtout": {
+    "pos": "强调副词",
+    "connection": "日常口语和写作高频强调词——「尤其、特别是、最重要的是」；在否定祈使句中 surtout ne … pas 用来加强叮嘱「千万别……」！",
+    "senses": [
+      { "meaning": "尤其、特别是、主要是", "pattern": "surtout + 名词/状语/que 从句", "fr": "J’aime toute la cuisine méditerranéenne, surtout les plats aux légumes grillés et à l’huile d’olive.", "zh": "我喜欢所有地中海菜系，尤其是烤蔬菜配橄榄油的菜肴。", "form": "surtout" },
+      { "meaning": "（配否定祈使句）千万不要、切记别……", "pattern": "Surtout, ne + 动词 + pas … !", "fr": "Surtout, n’oublie pas ton parapluie, la météo prévoit de gros nuages cet après-midi !", "zh": "千万别忘了带伞，天气预报说今天下午会有大片乌云！", "form": "Surtout" }
+    ]
+  },
+  "table voisine": {
+    "pos": "阴性名词搭配",
+    "connection": "餐厅、咖啡馆或自习室里指紧挨着自己的「邻桌、隔壁那桌」（voisine 为形容词阴性形式，与阴性 table 配合）。",
+    "senses": [
+      { "meaning": "邻桌、隔壁桌", "pattern": "à la table voisine / les clients de la table voisine", "fr": "À la table voisine, deux vieux amis riaient de bon cœur en évoquant leurs souvenirs d’école.", "zh": "在邻桌，两位老朋友聊起上学时的回忆，开怀大笑。", "form": "voisine" }
+    ]
+  },
+  "tant pis": {
+    "pos": "口语感叹固定表达",
+    "connection": "遇到小遗憾、错过机会或没办法时耸耸肩自我安慰的国民口语——「那就算了吧、没办法、倒霉也只好如此」（直接反义是 tant mieux「太好了、那最好不过」；接 pour + 人 = 活该/对他不好）。",
+    "senses": [
+      { "meaning": "那就算了、没办法、只好作罢（反义 tant mieux 太好了）", "pattern": "Tant pis ! / Tant pis pour + 人或事", "fr": "Le musée ferme dans dix minutes ? Tant pis, nous reviendrons le visiter tranquillement demain matin.", "zh": "博物馆十分钟后就关门了？算啦，我们明早再来悠闲地逛吧。", "form": "pis" }
+    ]
+  },
+  "tasse de café": {
+    "pos": "阴性餐饮短语",
+    "connection": "法语容器量词搭配的典范：用 de 连接容器与饮品内容物，表示「一杯咖啡」（对比 une tasse à café 用 à 表示「一只装咖啡用的杯子」）。",
+    "senses": [
+      { "meaning": "一杯咖啡（注意 de 表量与内容，à 表用途）", "pattern": "une tasse de café / boire une tasse de café", "fr": "Rien ne vaut une bonne tasse de café chaud pour commencer doucement la journée.", "zh": "没有什么比喝上一杯香浓的热咖啡更能惬意地开启一天了。", "form": "tasse" }
+    ]
+  },
+  "tel que": {
+    "pos": "举例/比较固定结构",
+    "connection": "书面与演讲中极地道的举例连接词「例如、诸如」，注意 tel 必须与前面被举例的名词保持性数配合（tel / telle / tels / telles que）；也可表「像……那样、按原样」。",
+    "senses": [
+      { "meaning": "例如、诸如（tel 须与前文名词性数配合）", "pattern": "复数名词 + tels que / telles que + 例子", "fr": "Dans cette vallée, on cultive des fruits d’été tels que les pêches, les abricots et les cerises.", "zh": "在这片山谷里种植着桃子、杏子和樱桃等夏季水果。", "form": "tels" },
+      { "meaning": "如同……那样、照原样", "pattern": "tel(le) qu’il/elle est（保持原本的样子）", "fr": "Laisse ce vieux meuble en bois tel qu’il est, ses petites marques lui donnent tout son charme.", "zh": "把这件老木头家具保持原样就好，上面的小痕迹正是它迷人之处。", "form": "tel" }
+    ]
+  },
+  "tenir compte de": {
+    "pos": "固定动词短语",
+    "connection": "做决定、写方案或议论文的高频词组——「考虑到、顾及、把……纳入考量」（注意接从句时常补上 du fait que：tenir compte du fait que…；区别 se rendre compte de 仅指「意识到事实」，tenir compte de 则指「在决定中顾及某因素」）。",
+    "senses": [
+      { "meaning": "考虑到、顾及、将……纳入考量", "pattern": "tenir compte de + 名词 / tenir compte du fait que + 从句", "fr": "Pour fixer la date du voyage, il faut tenir compte des vacances scolaires et du budget de chacun.", "zh": "确定旅行日期时，必须考虑到学校假期和每个人的预算。", "form": "compte" }
+    ]
+  },
+  "tirer la langue": {
+    "pos": "动作固定短语",
+    "connection": "字面指调皮做鬼脸或看医生检查喉咙时的「伸舌头、吐舌头」；口语中也可生动比喻累得上气不接下气、或月底手头拮据「捉襟见肘」。",
+    "senses": [
+      { "meaning": "吐舌头、伸出舌头；（口语比喻）累喘了、手头拮据", "pattern": "tirer la langue (à qqn)", "fr": "Le médecin a demandé au petit garçon d’ouvrir grand la bouche et de tirer la langue.", "zh": "医生让小男孩张大嘴巴伸出舌头看看。", "form": "langue" }
+    ]
+  },
+  "tomber en panne": {
+    "pos": "故障固定动词短语",
+    "connection": "强调机器、汽车、网络、暖气或电梯从正常突然「坏掉、抛锚、出故障」（复合时态用 être：La machine est tombée en panne；对比状态 être en panne 坏着）。",
+    "senses": [
+      { "meaning": "出故障、坏掉、汽车抛锚", "pattern": "tomber en panne / tomber en panne d’essence / de batterie", "fr": "Juste avant de rentrer chez nous, notre vieille voiture est tombée en panne près du rond-point.", "zh": "眼看就要到家了，我们的老车却在环岛附近抛锚了。", "form": "panne" }
+    ]
+  },
+  "tomber malade": {
+    "pos": "健康固定动词短语",
+    "connection": "强调健康状态突然转变——「生病、病倒」（复合时态用 être，tomber 按主语性数配合；区别持续状态 être malade 生着病）。",
+    "senses": [
+      { "meaning": "生病、病倒了", "pattern": "tomber malade（复合过去时：je suis tombé(e) malade）", "fr": "Quelle malchance, elle est tombée malade la veille de son départ pour l’Italie !", "zh": "真不走运，她竟然在出发去意大利的前一天病倒了！", "form": "malade" }
+    ]
+  },
+  "tourner à droite": {
+    "pos": "指路固定动词短语",
+    "connection": "日常指路核心动作——「向右转、右拐」（同样常用 prendre la première rue à droite 在第一个路口右转）。",
+    "senses": [
+      { "meaning": "右转、向右拐", "pattern": "tourner à droite au feu / après la boulangerie", "fr": "Au bout de l’avenue, tournez à droite juste après le cinéma : la poste est à cinquante mètres.", "zh": "走到大道尽头，过了电影院立刻右转：走五十米就是邮局。", "form": "droite" }
+    ]
+  },
+  "tourner à gauche": {
+    "pos": "指路固定动词短语",
+    "connection": "日常指路核心动作——「向左转、左拐」（与 tourner à droite、aller tout droit 组成指路三件套）。",
+    "senses": [
+      { "meaning": "左转、向左拐", "pattern": "tourner à gauche au carrefour / au coin de la rue", "fr": "Traversez le petit pont en pierre puis tournez tout de suite à gauche le long du canal.", "zh": "穿过那座小石桥，然后立刻左转沿着运河走。", "form": "gauche" }
+    ]
+  },
+  "tout de suite": {
+    "pos": "时间副词短语",
+    "connection": "日常口语高频词——「马上、立刻、这就来」（在电话或餐馆里回应呼叫常说 J’arrive tout de suite ! 马上到！；注意读音常连读成 [tut.sɥit]）。",
+    "senses": [
+      { "meaning": "马上、立刻、立即", "pattern": "tout de suite / J’arrive tout de suite ! / À tout de suite !（待会儿马上见！）", "fr": "Attends-moi en bas, je mets mes chaussures et je descends tout de suite !", "zh": "你在楼下等我一下，我穿上鞋马上就下来！", "form": "suite" }
+    ]
+  },
+  "tout droit": {
+    "pos": "方向副词短语",
+    "connection": "指路和行车常用「笔直向前、一直往前」（tout 作副词修饰 droit 不变性数，常配 aller / continuer / filer tout droit）。",
+    "senses": [
+      { "meaning": "一直向前、笔直往前", "pattern": "aller tout droit / continuer tout droit", "fr": "Continuez tout droit pendant deux minutes et vous verrez la mer juste devant vous.", "zh": "一直往前走两分钟，你就会看到大海正对着你。", "form": "droit" }
+    ]
+  },
+  "tout le monde": {
+    "pos": "集合代词短语",
+    "connection": "日常最常用的「所有人、大家」；语法必考铁律：虽然语义指很多人，但因为核心词 monde 是阳性单数，后面的动词和形容词永远按第三人称阳性单数配合（Tout le monde est content !）！",
+    "senses": [
+      { "meaning": "所有人、大家（动词与形容词恒用阳性单数！）", "pattern": "Tout le monde + 第三人称单数动词 / dire bonjour à tout le monde", "fr": "Tout le monde est arrivé à l’heure, nous pouvons donc commencer la réunion dès maintenant.", "zh": "大家都准时到了，那我们现在就可以开会了。", "form": "monde" }
+    ]
+  },
+  "trouver + objet + adjectif": {
+    "pos": "评价观点固定句型",
+    "connection": "表达个人主观感受「觉得某人/某事怎么样」最地道的法语结构（比反复说 je pense que c’est… 更轻巧自然；形容词必须与宾语保持性数配合！）。",
+    "senses": [
+      { "meaning": "觉得某人/某物怎么样（形容词须与宾语性数配合）", "pattern": "trouver + 宾语 + 形容词（如 Je trouve cette idée excellente）", "fr": "Comment tu trouves ce nouveau quartier ? — Je le trouve vraiment calme et très agréable.", "zh": "你觉得这个新街区怎么样？——我觉得它既安静又非常宜居。", "form": "trouve" }
+    ]
+  },
+  "venir de": {
+    "pos": "最近过去时固定结构",
+    "connection": "法语极其高频的「最近过去时（passé récent）」标志：venir（现在时/未完成过去时）+ de + 动词不定式 = 「刚刚做完某事」，此处 venir 是助动词，不再表示「来」的实义！",
+    "senses": [
+      { "meaning": "刚刚做了某事（最近过去时，后接不定式）", "pattern": "venir（现在时）+ de + 动词不定式（刚刚……）；venais de + 不定式（当时刚……）", "fr": "Tu arrives pile au bon moment, la tarte aux pommes vient tout juste de sortir du four !", "zh": "你来得太巧了，苹果派刚刚从烤箱里端出来！", "form": "vient" }
+    ]
+  },
+  "voie ferrée": {
+    "pos": "阴性名词短语",
+    "connection": "字面「铺铁的道路」，专指供火车、高铁和城际列车行驶的「铁路线、铁轨」（交通公告中与 les voies 交替使用）。",
+    "senses": [
+      { "meaning": "铁路线、铁路轨道", "pattern": "traverser une voie ferrée / des travaux sur la voie ferrée", "fr": "Le sentier de randonnée longe pendant deux kilomètres une ancienne voie ferrée transformée en piste cyclable.", "zh": "这条徒步小径沿着一条改造成自行车道的旧铁路线延伸了两公里。", "form": "ferrée" }
+    ]
+  },
+  "vouloir bien + infinitif": {
+    "pos": "礼貌/意愿固定表达",
+    "connection": "加副词 bien 后语气大为缓和：陈述句表「很愿意、乐意答应（Je veux bien ! 我愿意/好呀）」，疑问句则变成客气周到的礼貌请求「您愿意/能否麻烦您……？」。",
+    "senses": [
+      { "meaning": "愿意、乐意做……（Je veux bien ! 好呀，我愿意）", "pattern": "Je veux bien + 不定式 / Oui, je veux bien !", "fr": "Tu veux encore un peu de thé chaud ? — Oui, je veux bien, merci beaucoup !", "zh": "你还要再来点热茶吗？——好呀，我很乐意，多谢！", "form": "veux" },
+      { "meaning": "（疑问句）您愿意/能否麻烦您……？（正式礼貌请求）", "pattern": "Voulez-vous bien / Voudriez-vous bien + 动词不定式 ?", "fr": "Voudriez-vous bien patienter deux minutes pendant que je vérifie votre réservation ?", "zh": "能麻烦您稍等两分钟，我核对一下您的预订吗？", "form": "Voudriez-vous" }
+    ]
+  }
+}

@@ -1,0 +1,408 @@
+{
+  "non seulement... mais aussi...": {
+    "pos": "并列递进连接结构",
+    "connection": "用于连接两个并列递进的成分或分句，意为「不仅……而且……」，前后连接的词性或语法结构须保持对称；后半部分也常写作 mais … aussi 或更书面的 mais encore。",
+    "senses": [
+      { "meaning": "不仅……而且……（连接递进的形容词、名词、动词或分句）", "pattern": "non seulement + A, mais aussi + B / non seulement … mais + 成分 + aussi", "fr": "Ce petit restaurant est non seulement très bon, mais aussi vraiment abordable.", "zh": "这家小餐馆不仅味道很好，而且价格非常亲民。", "form": "seulement" }
+    ]
+  },
+  "opération de pompage": {
+    "pos": "阴性名词短语",
+    "connection": "新闻报道与防汛抢险语境中的常用表达，指用抽水泵排干积水或地下室洪水的「抽水作业」，常与动词 effectuer / mener / poursuivre（实施、开展、继续）搭配使用。",
+    "senses": [
+      { "meaning": "抽水作业、排水抢险工作（常以复数出现）", "pattern": "une opération de pompage / effectuer des opérations de pompage", "fr": "Après les fortes pluies d’hier, les pompiers poursuivent les opérations de pompage dans le quartier.", "zh": "昨天下完暴雨后，消防员们正在街区里继续开展抽水作业。", "form": "pompage" }
+    ]
+  },
+  "ordonnance médicale": {
+    "pos": "阴性名词短语",
+    "connection": "指医生看诊后开具的「医疗处方、药方」（日常去药房拿药时直接简说 une ordonnance 也很常见）；法语里凭处方买药说 sur ordonnance，非处方药则说 sans ordonnance。",
+    "senses": [
+      { "meaning": "医疗处方、医生药方（药房常用 sur ordonnance 凭处方 / sans ordonnance 非处方）", "pattern": "une ordonnance médicale / délivrer un médicament sur ordonnance", "fr": "Pour acheter ces antibiotiques à la pharmacie, vous devez présenter une ordonnance médicale.", "zh": "在药房买这类抗生素，您必须出示医生开的医疗处方。", "form": "ordonnance" }
+    ]
+  },
+  "ou... ou...": {
+    "pos": "选择连词结构",
+    "connection": "用于强调二选一的互斥关系，意为「要么……要么……、不是……就是……」（语气比单个 ou 更干脆，常与 soit… soit… 互换，日常口语也常说 ou bien… ou bien…）。",
+    "senses": [
+      { "meaning": "要么……要么……、不是……就是……（二选一的排他选择）", "pattern": "ou + A, ou + B / ou bien + A, ou bien + B（近义：soit… soit…）", "fr": "Demain matin, ou nous prenons le train de sept heures, ou nous partons en voiture.", "zh": "明天早上，我们要么坐七点的火车，要么开车出发。", "form": "ou" }
+    ]
+  },
+  "oublier de faire quelque chose": {
+    "pos": "动词固定搭配",
+    "connection": "表示「忘记要做某事、漏掉了原本该做的动作」，oublier 后接动词不定式时必须加介词 de；否定祈使句 n’oublie pas de / n’oubliez pas de 在提醒别人时极为高频。",
+    "senses": [
+      { "meaning": "忘记做某事、漏做某事（接动词原形必用介词 de）", "pattern": "oublier de + 动词不定式 / N’oublie pas de + 动词不定式", "fr": "N’oublie pas de fermer toutes les fenêtres avant de sortir de l’appartement.", "zh": "离开公寓出门之前，别忘了把所有窗户关好。", "form": "oublie" }
+    ]
+  },
+  "oublier quelque chose": {
+    "pos": "动词搭配",
+    "connection": "oublier 直接及物接名词（不加介词 de），既可表示把随身物品「忘带了、落在了某处」，也表示脑子里「记不起、遗忘」某人或某事。",
+    "senses": [
+      { "meaning": "忘带某物、把东西落在某处", "pattern": "oublier + 物品名词 (+ chez soi / dans le bus)", "fr": "Zut, j’ai oublié mon parapluie dans le bus ce matin en descendant à l’arrêt.", "zh": "糟了，今天早上在站点下车时我把雨伞落在公交车上了。", "form": "oublié" },
+      { "meaning": "忘记、记不起（姓名、日期、细节或经历）", "pattern": "oublier un nom / une date / un rendez-vous", "fr": "Je suis vraiment désolé, j’ai complètement oublié le titre de ce livre passionnant.", "zh": "真不好意思，我把那本精彩书的书名给忘得一干二净了。", "form": "oublié" }
+    ]
+  },
+  "par ailleurs": {
+    "pos": "副词短语",
+    "connection": "新闻、报告与正式交流中常用的衔接语，常置于句首或动词后，用于顺畅补充另一条信息「此外、另外」，也可引出另一角度「另一方面」。",
+    "senses": [
+      { "meaning": "此外、另外、再者（补充附加信息，偏正式或新闻语体）", "pattern": "Par ailleurs, + 句子 / 动词 + par ailleurs", "fr": "La bibliothèque sera fermée lundi matin ; par ailleurs, la salle de lecture restera accessible l’après-midi.", "zh": "图书馆周一上午闭馆；此外，阅览室下午仍会正常开放。", "form": "ailleurs" },
+      { "meaning": "另一方面、从别的方面来看（补充对照情况）", "pattern": "mais … par ailleurs / par ailleurs, …", "fr": "Ce travail demande beaucoup d’énergie, mais il offre par ailleurs une grande liberté d’horaires.", "zh": "这份工作很费精力，但另一方面它也提供了很自由的时间安排。", "form": "ailleurs" }
+    ]
+  },
+  "parachute": {
+    "pos": "阳性复合名词",
+    "connection": "指高空跳伞或空投使用的「降落伞」（阳性 un parachute），「跳伞」常用 sauter en parachute 或 faire du parachute；新闻中还常出现 un parachute doré 比喻高管离职时的「金色降落伞（高额补偿金）」。",
+    "senses": [
+      { "meaning": "降落伞（常用搭配：sauter en parachute 跳伞、ouvrir son parachute 打开降落伞）", "pattern": "un parachute / sauter en parachute / faire du parachute", "fr": "Avant de sauter en parachute pour la première fois, il a longuement vérifié son équipement.", "zh": "第一次跳伞之前，他仔仔细细检查了一遍装备。", "form": "parachute" }
+    ]
+  },
+  "parapluie": {
+    "pos": "阳性复合名词",
+    "connection": "日常必备的「雨伞」，虽然词尾是 -e 但属于阳性名词（un parapluie），复数直接加 -s（des parapluies）；常见搭配有 prendre / ouvrir / fermer son parapluie。",
+    "senses": [
+      { "meaning": "雨伞（阳性名词 un parapluie）", "pattern": "un parapluie / prendre son parapluie / ouvrir un parapluie", "fr": "Le ciel devient très gris, prends ton parapluie avant de partir travailler.", "zh": "天变得很阴沉，出门上班前把你的雨伞带上吧。", "form": "parapluie" }
+    ]
+  },
+  "parasol": {
+    "pos": "阳性复合名词",
+    "connection": "指插在沙滩、花园或露天咖啡座上遮挡烈日的大型「遮阳伞、太阳伞」（阳性 un parasol）；个人手持的小遮阳伞在法语里通常另说 une ombrelle。",
+    "senses": [
+      { "meaning": "遮阳伞、大太阳伞（常用于海滩、庭院或户外餐桌）", "pattern": "un parasol / à l’ombre d’un parasol / installer un parasol", "fr": "Sur la plage, toute la famille s’est installée à l’ombre d’un grand parasol bleu.", "zh": "在海滩上，全家人都在一把大蓝色遮阳伞的阴凉下坐了下来。", "form": "parasol" }
+    ]
+  },
+  "paratonnerre": {
+    "pos": "阳性复合名词",
+    "connection": "指安装在建筑物顶部、防止雷击的「避雷针」（阳性 un paratonnerre，复数 des paratonnerres），偶尔也用于比喻替团队或他人「挡箭牌、顶雷的人」。",
+    "senses": [
+      { "meaning": "避雷针（阳性名词 un paratonnerre）", "pattern": "un paratonnerre / installer un paratonnerre sur le toit", "fr": "Comme cette vieille tour domine toute la vallée, on a posé un paratonnerre sur son toit.", "zh": "由于这座古塔俯瞰整个山谷，人们在它的屋顶上装了一根避雷针。", "form": "paratonnerre" }
+    ]
+  },
+  "parce que": {
+    "pos": "原因连词短语",
+    "connection": "法语最核心的「因为」，专门用来回答 pourquoi 并引出对方尚不知道的新原因，通常位于主句之后（在元音或哑音 h 前省音成 parce qu’；放句首说明双方已知原因则更常用 comme）。",
+    "senses": [
+      { "meaning": "因为、由于（后接直陈式从句，常位于主句后或单独回答 pourquoi）", "pattern": "… parce que / parce qu’ + 主语 + 动词", "fr": "Nous sommes restés à la maison cet après-midi parce qu’il pleuvait très fort.", "zh": "今天下午我们待在家里，因为外面雨下得很大。", "form": "parce" }
+    ]
+  },
+  "pas du tout": {
+    "pos": "否定副词短语",
+    "connection": "用来把否定语气加强到极致——「一点也不、完全不」；既可嵌入完整否定句（ne … pas du tout），也可在对话中单用作礼貌否认或回应致歉「完全没有、一点也不打扰」。",
+    "senses": [
+      { "meaning": "一点也不、完全不（强化句中否定语气）", "pattern": "ne + 动词 + pas du tout", "fr": "Ce film d’action ne m’a pas du tout plu, je l’ai trouvé beaucoup trop bruyant.", "zh": "这部动作片我一点也不喜欢，我觉得它实在太吵了。", "form": "tout" },
+      { "meaning": "完全不、绝没有、一点也没关系（单用回应疑问或致歉）", "pattern": "Pas du tout ! / Mais non, pas du tout !", "fr": "Excuse-moi, je te dérange peut-être ? — Mais non, pas du tout, entre donc !", "zh": "不好意思，我是不是打扰到你了？——哪儿的话，一点也没有，快进来吧！", "form": "tout" }
+    ]
+  },
+  "pas encore": {
+    "pos": "否定副词短语",
+    "connection": "表示某事截至目前「还没有」发生或完成，同时暗含说话人预期之后会发生；可单独简短回答，或在完整句中构成 ne … pas encore（复合时态里常夹在助动词与过去分词之间）。",
+    "senses": [
+      { "meaning": "还没有、尚未（预期接下来仍会发生）", "pattern": "ne + 动词 + pas encore / Pas encore !（单独作答）", "fr": "Le colis n’est pas encore arrivé, mais la poste annonce une livraison pour demain.", "zh": "包裹还没有送到，但邮局通知说明天派件。", "form": "encore" }
+    ]
+  },
+  "passer du temps à table": {
+    "pos": "动词固定搭配",
+    "connection": "法国饮食文化里的经典表达，意为「在餐桌旁花时间、围坐慢慢用餐聊天」（注意 à table 无冠词，强调正在餐桌边用餐聚谈的状态）。",
+    "senses": [
+      { "meaning": "在餐桌旁消磨时光、围坐餐桌慢慢用餐聊天", "pattern": "passer du temps / des heures à table (en famille / entre amis)", "fr": "Le dimanche midi, les Français aiment passer du temps à table en famille pour discuter.", "zh": "周日中午，法国人喜欢和家人一起在餐桌旁慢慢吃顿饭、聊聊天。", "form": "table" }
+    ]
+  },
+  "passer prendre quelqu'un": {
+    "pos": "口语动词短语",
+    "connection": "非常地道的日常口语表达，意为「顺路去接某人、绕道过去接上某人」（passer 后直接接不定式 prendre，中间不加介词；顺路去拿东西也可说 passer prendre quelque chose）。",
+    "senses": [
+      { "meaning": "顺路去接某人（常指开车或途中顺道接人同行）", "pattern": "passer prendre qqn (chez lui / devant la gare / à + 时间)", "fr": "Ne prends pas le bus, je passe te prendre chez toi à dix-neuf heures en voiture.", "zh": "别坐公交了，我晚上七点开车顺路去你家接你。", "form": "prendre" }
+    ]
+  },
+  "penser à": {
+    "pos": "动词固定搭配",
+    "connection": "超高频介词搭配，核心是把注意力投向某人或某事——「想到、惦记、记得做、考虑」（切勿与 penser de「对……的看法」混用；代词替换时，指人用 à lui/elle，指事物或动作则用 y：j’y pense）。",
+    "senses": [
+      { "meaning": "想到、想念、惦记某人或某事（指事物用 y 替代）", "pattern": "penser à qqn / qqch（替换：penser à lui / y penser）", "fr": "Quand j’écoute cette vieille chanson, je pense toujours à nos vacances en Bretagne.", "zh": "每次听这首老歌，我都会想起我们在布列塔尼度过的假期。", "form": "pense" },
+      { "meaning": "记得做某事、别忘了（后接动词不定式）", "pattern": "penser à + 动词不定式（祈使句：Pense à… 记得……）", "fr": "Pense à prendre ton passeport et tes billets avant de fermer la valise.", "zh": "合上行李箱前，记得把护照和机票带上。", "form": "Pense" },
+      { "meaning": "考虑、打算（某个方案或行动）", "pattern": "penser à + 名词 / 动词不定式", "fr": "Depuis quelques mois, nous pensons sérieusement à déménager plus près de la mer.", "zh": "这几个月来，我们一直在认真考虑搬到离海更近的地方去住。", "form": "pensons" }
+    ]
+  },
+  "perdre du temps": {
+    "pos": "固定动词短语",
+    "connection": "表示「浪费时间、白白耽误工夫」（后接动作时用介词 à：perdre du temps à + 不定式；在否定句或 sans 后，部分冠词 du 须变为 de：ne pas perdre de temps）。",
+    "senses": [
+      { "meaning": "浪费时间、耽误工夫（否定：ne pas perdre de temps）", "pattern": "perdre du temps (à + 不定式) / sans perdre de temps（毫不耽搁）", "fr": "Partons tout de suite pour ne pas perdre de temps dans les embouteillages du soir.", "zh": "咱们现在就出发吧，免得在晚高峰堵车里浪费时间。", "form": "perdre" }
+    ]
+  },
+  "personne agréable": {
+    "pos": "阴性名词搭配",
+    "connection": "用来温和夸赞一个人「随和好相处、令人觉得舒服愉快」；特别注意名词 personne 恒为阴性，即便形容男性也必须配阴性冠词 une（形容词 agréable 阴阳同形）。",
+    "senses": [
+      { "meaning": "随和好相处、令人愉快的人（personne 恒为阴性，男女通用）", "pattern": "une personne agréable / une personne très agréable à vivre", "fr": "Notre nouveau collègue est vraiment une personne agréable, toujours calme et souriante.", "zh": "我们的新同事真是个特别随和讨喜的人，总是心态平和、面带微笑。", "form": "agréable" }
+    ]
+  },
+  "petit déjeuner": {
+    "pos": "阳性复合名词",
+    "connection": "指每天早上的第一顿饭「早餐、早饭」（阳性 un petit déjeuner，也可带连字符写作 petit-déjeuner，复数 des petits déjeuners）；口语里经常亲切简称为 le petit déj’。",
+    "senses": [
+      { "meaning": "早餐、早饭（阳性 un petit déjeuner；口语简称 le petit déj’）", "pattern": "le petit déjeuner / prendre son petit déjeuner / petit déjeuner inclus", "fr": "Dans ce petit hôtel, le petit déjeuner est servi sur la terrasse dès sept heures.", "zh": "在这家小酒店里，早餐从七点起就在露台上供应。", "form": "déjeuner" }
+    ]
+  },
+  "peu à peu": {
+    "pos": "副词短语",
+    "connection": "描写渐进式变化的高频副词短语，意为「逐渐地、一点一点地、慢慢地」，常放在动词之后或句首（与 petit à petit 近义，语气略偏清晰书面）。",
+    "senses": [
+      { "meaning": "逐渐地、一点一点地、慢慢地", "pattern": "动词 + peu à peu / Peu à peu, + 句子（近义：petit à petit）", "fr": "Avec de la pratique régulière, son français devient peu à peu plus fluide et naturel.", "zh": "随着持续练习，她的法语一点一点变得越来越流利自然。", "form": "peu" }
+    ]
+  },
+  "peut-être": {
+    "pos": "语气副词",
+    "connection": "表达猜测或委婉语气「也许、可能」：放在句中紧跟动词（复合时态夹在助动词和过去分词之间）或单用答复；放句首时口语常加 que 接直陈式（Peut-être qu’il viendra），书面语则常主谓倒装（Peut-être viendra-t-il）。",
+    "senses": [
+      { "meaning": "也许、可能、大概（置于句中修饰动词，或单用作答）", "pattern": "动词 + peut-être / Peut-être !", "fr": "Il va peut-être neiger cette nuit, les températures ont beaucoup baissé depuis ce matin.", "zh": "今天夜里也许会下雪，气温从早上起降了好多。", "form": "peut-être" },
+      { "meaning": "或许、说不定（放句首配 que 引出推测，后接直陈式而非虚拟式）", "pattern": "Peut-être que + 主语 + 直陈式动词", "fr": "Peut-être qu’elle a simplement oublié son téléphone dans sa voiture.", "zh": "说不定她只是把手机忘在车里了。", "form": "Peut-être" }
+    ]
+  },
+  "photo de famille": {
+    "pos": "阴性名词短语",
+    "connection": "指一家人团聚拍下的「全家福、家庭合影」（photo 为阴性名词 une photo，日常常与 prendre / faire une photo de famille 搭配）。",
+    "senses": [
+      { "meaning": "全家福、家庭合影", "pattern": "une photo de famille / prendre une photo de famille", "fr": "Avant de couper le gâteau d’anniversaire, tout le monde s’est réuni pour la photo de famille.", "zh": "在切生日蛋糕之前，大家聚到一起拍了张全家福。", "form": "famille" }
+    ]
+  },
+  "photo de mariage": {
+    "pos": "阴性名词短语",
+    "connection": "指婚礼现场拍摄的「婚礼照片、婚纱照」（谈论整套纪念照片时通常用复数 les photos de mariage）。",
+    "senses": [
+      { "meaning": "婚礼照片、婚纱照（常作复数 les photos de mariage）", "pattern": "une photo de mariage / un album de photos de mariage", "fr": "Ma sœur nous a montré hier soir l’album de ses photos de mariage dans le jardin.", "zh": "我姐姐昨晚给我们看了她在花园里拍的那本婚礼相册。", "form": "mariage" }
+    ]
+  },
+  "pire": {
+    "pos": "不规则比较级形容词 / 阳性名词",
+    "connection": "形容词 mauvais（坏的、糟糕的）的不规则比较级「更糟的、更坏的」，加定冠词 le / la / les pire(s) 即最高级「最坏的、最糟糕的」（阴阳同形，复数加 -s）；也可名词化作 le pire 表示「最坏的情况」。",
+    "senses": [
+      { "meaning": "更坏的、更糟糕的（mauvais 的不规则比较级，阴阳同形）", "pattern": "être pire que + 名词/句子 / de pire en pire（越来越糟）", "fr": "La circulation ce vendredi soir est encore pire que d’habitude à cause de la pluie.", "zh": "因为下雨，这个周五晚上的交通比平时还要糟糕。", "form": "pire" },
+      { "meaning": "最坏的、最糟糕的（最高级）；最糟的事（阳性名词 le pire）", "pattern": "le / la pire + 名词 / le pire, c’est que…（最糟的是……）/ au pire（大不了）", "fr": "Le pire, c’est que nous n’avons même pas pensé à vérifier l’horaire du dernier train.", "zh": "最糟糕的是，我们甚至都没想起来核对末班火车的时刻表。", "form": "pire" }
+    ]
+  },
+  "plein de + nom": {
+    "pos": "口语数量短语",
+    "connection": "日常口语中极高频的数量表达，相当于 beaucoup de「很多……、一大堆……」，此时 plein 保持词形不变且后面直接接无冠词名词；注意区分形容词结构 être plein(e) de（装满……），后者必须随主语性数变化。",
+    "senses": [
+      { "meaning": "很多……、一大堆……（口语数量表达，plein 不变形，后接无冠词名词）", "pattern": "plein de + 无冠词名词（plein de monde / plein d’idées / plein de temps）", "fr": "Nous avons pris plein de photos et découvert plein de petits cafés sympas pendant le voyage.", "zh": "旅途中我们拍了好多照片，还发现了许多氛围很棒的小咖啡馆。", "form": "plein" }
+    ]
+  },
+  "plus tard que d'habitude": {
+    "pos": "时间比较副词短语",
+    "connection": "用于把当次时间点与平日作息作对比——「比平时更晚」（由比较级 plus tard 与固定短语 d’habitude 组合而成，反义为 plus tôt que d’habitude 比平时更早）。",
+    "senses": [
+      { "meaning": "比平时更晚、比往常迟", "pattern": "动词 + plus tard que d’habitude（反义：plus tôt que d’habitude）", "fr": "Comme il y avait une réunion imprévue, je suis rentré un peu plus tard que d’habitude.", "zh": "因为临时开了个会，我今天回家比平时稍微晚了一点。", "form": "habitude" }
+    ]
+  },
+  "poisson cuit à la vapeur": {
+    "pos": "阳性饮食名词短语",
+    "connection": "中餐菜单与健康饮食中非常实用的表达「清蒸鱼」（cuit 须随前面名词性数配合，如 des légumes cuits à la vapeur 清蒸蔬菜；à la vapeur 表示「清蒸」这一烹调方式）。",
+    "senses": [
+      { "meaning": "清蒸鱼（à la vapeur 表示「清蒸」烹调法）", "pattern": "un poisson cuit à la vapeur / des légumes cuits à la vapeur", "fr": "Pour le dîner, nous avons préparé un poisson cuit à la vapeur avec du gingembre et du riz.", "zh": "晚饭我们配着姜丝和米饭做了一道清蒸鱼。", "form": "vapeur" }
+    ]
+  },
+  "pomme de terre": {
+    "pos": "阴性复合名词",
+    "connection": "法语最标准的「土豆、马铃薯」（阴性 une pomme de terre，复数只变 pomme：des pommes de terre，terre 始终单数）；日常买菜做饭的口语里也常直接说 une patate / des patates。",
+    "senses": [
+      { "meaning": "土豆、马铃薯（阴性，复数 des pommes de terre；口语常说 une patate）", "pattern": "des pommes de terre sautées（煎土豆）/ de la purée de pommes de terre（土豆泥）", "fr": "J’ai acheté deux kilos de pommes de terre au marché pour préparer un gratin ce soir.", "zh": "我在集市上买了两公斤土豆，准备今晚做一道焗烤土豆。", "form": "pommes" }
+    ]
+  },
+  "porter sur": {
+    "pos": "动词固定搭配",
+    "connection": "用于说明讨论、考试、研究、调查或报道的核心议题——「涉及、关于、以……为主题」（偏正式或书面常用，其现在分词结构 portant sur 经常直接作后置定语修饰报告、问题或法规）。",
+    "senses": [
+      { "meaning": "涉及、关于、以……为内容或主题（常用于题目、研究、讨论或报告）", "pattern": "porter sur + 主题 / une étude portant sur + 名词", "fr": "L’examen oral de demain portera sur les trois chapitres étudiés ce mois-ci.", "zh": "明天的口试将围绕本月学过的三个章节展开。", "form": "portera" },
+      { "meaning": "（选择、视线、讨论焦点）落在……上、集中在……上", "pattern": "son choix porte sur… / le débat porte sur…", "fr": "Finalement, notre choix a porté sur le petit appartement lumineux près du parc.", "zh": "最终，我们的选择落在了公园附近那套采光很好的小公寓上。", "form": "porté" }
+    ]
+  },
+  "poser une question": {
+    "pos": "固定动词短语",
+    "connection": "表达「提一个问题、发问」的标准法语搭配——切记法语必须用 poser 而绝不说 *demander une question；向某人提问用 poser une question à qqn，代动词 se poser des questions 则表「心里琢磨、犯嘀咕」。",
+    "senses": [
+      { "meaning": "提一个问题、向某人发问（固定用 poser，不用 demander）", "pattern": "poser une question à qqn / poser des questions sur qqch", "fr": "Si un point reste flou, n’hésitez surtout pas à poser une question pendant le cours.", "zh": "如果还有哪里不清楚，上课时千万别客气，随时提问。", "form": "poser" },
+      { "meaning": "心里琢磨、自问、感到疑惑（代动词 se poser des questions）", "pattern": "se poser une question / se poser des questions sur + 名词", "fr": "Sans réponse depuis trois jours, elle commence à se poser des questions.", "zh": "三天没收到回复，她开始心里犯嘀咕了。", "form": "poser" }
+    ]
+  },
+  "pour le moment": {
+    "pos": "时间副词短语",
+    "connection": "表示「目前、暂时、眼下」，隐含着情况之后可能还会变化，常放句首或句末（与 pour l’instant 近义，日常对话和新闻都很高频）。",
+    "senses": [
+      { "meaning": "目前、暂时、眼下（暗示以后可能变化，近义 pour l’instant）", "pattern": "Pour le moment, + 句子 / … pour le moment", "fr": "Pour le moment, nous louons un studio en centre-ville avant de chercher plus grand.", "zh": "目前我们先在市中心租了一间单间公寓，之后再找大一点的房子。", "form": "moment" }
+    ]
+  },
+  "prendre connaissance de": {
+    "pos": "正式动词短语",
+    "connection": "公务邮件、行政通知与新闻中非常得体的表达，意为「查阅、获知、了解（文件、通知、消息或规定）」（de 后接名词，且 connaissance 固定无冠词）。",
+    "senses": [
+      { "meaning": "获知、了解、仔细查阅（信件、公告、规定或数据，偏正式）", "pattern": "prendre connaissance de + 名词（un dossier / une lettre / un règlement）", "fr": "J’ai bien pris connaissance de votre message et je vous répondrai avant vendredi.", "zh": "我已仔细阅知您的来信，会在周五之前给您答复。", "form": "connaissance" }
+    ]
+  },
+  "prendre des photos": {
+    "pos": "固定动词短语",
+    "connection": "法语最常用的「拍照、照相」表达（也常说 faire des photos）；拍单张用 prendre une photo，给某人或某物拍照可说 prendre qqn / qqch en photo 或 prendre une photo de qqn / qqch。",
+    "senses": [
+      { "meaning": "拍照、照相", "pattern": "prendre des photos / prendre une photo de + 名词 / prendre qqn en photo", "fr": "Lors de notre promenade au bord du fleuve, nous avons pris des photos du coucher de soleil.", "zh": "在河边散步的时候，我们拍了好些日落的照片。", "form": "photos" }
+    ]
+  },
+  "prendre froid": {
+    "pos": "固定动词短语",
+    "connection": "日常实用表达「受凉、着凉」（注意 froid 无冠词，不可说 *prendre un froid）；提醒人保暖常说 ne pas prendre froid，注意与表示当下感觉冷的 avoir froid 区分。",
+    "senses": [
+      { "meaning": "受凉、着凉（易引发感冒，区别于 avoir froid 感觉冷）", "pattern": "prendre froid / attraper froid（口语近义）", "fr": "Mets une écharpe en sortant ce soir, le vent est glacial et tu risques de prendre froid.", "zh": "今晚出门戴条围巾吧，风冷得刺骨，你小心着凉。", "form": "froid" }
+    ]
+  },
+  "prendre l'avion": {
+    "pos": "交通固定动词短语",
+    "connection": "表示「坐飞机、搭飞机出行」的标准搭配（法语用 prendre + 定冠词表示搭乘公共交通工具，如 prendre le train / le métro / l’avion；作方式状语则改用介词 en：voyager en avion）。",
+    "senses": [
+      { "meaning": "搭飞机、乘飞机（注意与方式状语 en avion 区分）", "pattern": "prendre l’avion (pour + 目的地)（对比：voyager en avion）", "fr": "Pour aller voir sa famille au Canada, elle prend l’avion deux fois par an.", "zh": "为了去加拿大看望家人，她每年坐两次飞机。", "form": "avion" }
+    ]
+  },
+  "prendre le déjeuner": {
+    "pos": "饮食动词短语",
+    "connection": "表示「吃午饭、用午餐」，与直接用动词 déjeuner 同义（借助 prendre 时常更方便加定语或强调方式，如 prendre un déjeuner rapide / prendre son déjeuner）。",
+    "senses": [
+      { "meaning": "吃午餐、用午饭（日常单用动词 déjeuner 也很常见）", "pattern": "prendre le / son déjeuner / prendre un déjeuner léger", "fr": "Quand il fait beau, beaucoup de collègues prennent leur déjeuner sur les bancs du parc.", "zh": "天气好的时候，很多同事都会在公园的长椅上吃午饭。", "form": "déjeuner" }
+    ]
+  },
+  "prendre le dîner": {
+    "pos": "饮食动词短语",
+    "connection": "表示「吃晚饭、用晚餐」，日常口语单用动词 dîner 更为简洁自然，而搭配 prendre 则便于具体描述用餐方式、时间或地点（如 prendre son dîner en terrasse）。",
+    "senses": [
+      { "meaning": "吃晚餐、用晚饭（口语单说 dîner 更简洁常见）", "pattern": "prendre le / son dîner / prendre un dîner au restaurant", "fr": "En été, nous aimons prendre notre dîner tard sur la terrasse quand l’air fraîchit.", "zh": "夏天的时候，我们喜欢等傍晚空气凉快下来再在露台上吃晚饭。", "form": "dîner" }
+    ]
+  },
+  "prendre le petit déjeuner": {
+    "pos": "饮食固定动词短语",
+    "connection": "表达「吃早餐」最地道最标准的说法（不同于午餐 déjeuner 和晚餐 dîner，法语日常几乎不用 petit déjeuner 作动词，必须搭配 prendre：prendre le / son petit déjeuner）。",
+    "senses": [
+      { "meaning": "吃早餐、用早饭（最地道表达，常配定冠词 le 或主有形容词）", "pattern": "prendre le / son petit déjeuner (à + 时间 / avec + 食物)", "fr": "Chaque matin, je prends mon petit déjeuner vers sept heures avec un bol de thé vert.", "zh": "每天早上七点左右，我都配着一大碗绿茶吃早饭。", "form": "déjeuner" }
+    ]
+  },
+  "prendre sa température": {
+    "pos": "医疗固定表达",
+    "connection": "就医与居家护理高频表达，意为「给自己量体温」（用主有形容词 ma / ta / sa 表示量自己的；帮他人量体温则换定冠词 la 并加对象：prendre la température à qqn / de qqn）。",
+    "senses": [
+      { "meaning": "量自己的体温（帮别人量则说 prendre la température à / de qqn）", "pattern": "prendre sa température / prendre la température à un enfant", "fr": "Comme il avait très chaud au front, il a pris sa température avant d’appeler le médecin.", "zh": "因为额头摸起来很烫，他在给医生打电话前先量了自己的体温。", "form": "température" }
+    ]
+  },
+  "près de": {
+    "pos": "介词短语",
+    "connection": "核心表空间临近「在……附近、靠近……」（注意 de 须与 le / les 缩合为 du / des），也高频用于数字或时间前表示「将近、接近、差不多」（反义为 loin de 远离……）。",
+    "senses": [
+      { "meaning": "在……附近、靠近……（注意缩合 près du / des）", "pattern": "près du / de la / de l’ / des + 地点（反义：loin de）", "fr": "Nous avons trouvé une petite chambre calme tout près du jardin botanique.", "zh": "我们在植物园紧挨着的地方找到了一间安静的小房间。", "form": "près" },
+      { "meaning": "将近、接近、几乎达到（用于数量、时间或比例前）", "pattern": "près de + 数字 / 时间长度（如 près de deux heures 将近两小时）", "fr": "Le train a attendu près de quarante minutes à cause d’un problème technique sur la voie.", "zh": "因为铁轨出现技术故障，火车等了将近四十分钟。", "form": "près" }
+    ]
+  },
+  "près de la gare": {
+    "pos": "地点介词短语",
+    "connection": "出行、问路与订酒店时最高频的位置表达「在火车站附近」（gare 为阴性，故用 de la；可加 tout 强化为 tout près de la gare 就在火车站紧旁边）。",
+    "senses": [
+      { "meaning": "在火车站附近（可加强为 tout près de la gare 紧邻火车站）", "pattern": "habiter / séjourner / se trouver près de la gare", "fr": "Comme notre train part très tôt demain, nous avons réservé un hôtel près de la gare.", "zh": "因为明天的火车发车很早，我们订了一家在火车站附近的酒店。", "form": "gare" }
+    ]
+  },
+  "présenter ses excuses à quelqu'un pour quelque chose": {
+    "pos": "礼貌固定表达",
+    "connection": "正式、书面与职场中最得体的道歉句型「因某事向某人致歉」（excuses 几乎恒用复数；在郑重场合用 Je vous présente toutes mes excuses 比直接说 je m’excuse 更显礼貌诚恳）。",
+    "senses": [
+      { "meaning": "因某事向某人致歉、正式道歉（excuses 恒用复数，偏正式礼貌）", "pattern": "présenter (toutes) ses excuses à qqn pour + 名词 / avoir + 过去分词", "fr": "Je vous présente toutes mes excuses pour ce retard imprévu dans l’envoi du dossier.", "zh": "材料发送出现意外延迟，我谨向您致以诚挚的歉意。", "form": "excuses" }
+    ]
+  },
+  "produit laitier": {
+    "pos": "阳性名词短语",
+    "connection": "统称牛奶、酸奶、奶酪、黄油等「乳制品」（阳性 un produit laitier，超市购物与日常营养建议中大多以复数 des produits laitiers 出现）。",
+    "senses": [
+      { "meaning": "乳制品、奶制品（常作复数 les produits laitiers）", "pattern": "un produit laitier / consommer des produits laitiers", "fr": "En France, les produits laitiers occupent une grande place dans l’alimentation quotidienne.", "zh": "在法国，乳制品在日常饮食中占有很重要的地位。", "form": "laitiers" }
+    ]
+  },
+  "produit local": {
+    "pos": "阳性名词搭配",
+    "connection": "指本地区生产或出产的「当地产品、本地农副特产」（阳性 un produit local；注意复数时形容词 local 变为不规则复数：des produits locaux）。",
+    "senses": [
+      { "meaning": "当地产品、本地特产（复数注意变形：des produits locaux）", "pattern": "un produit local / acheter des produits locaux au marché", "fr": "Ce chef prépare toute sa carte avec des produits locaux achetés chez les fermiers voisins.", "zh": "这位主厨整份菜单都采用从周边农户那里采购的本地食材。", "form": "locaux" }
+    ]
+  },
+  "profiter de": {
+    "pos": "动词固定搭配",
+    "connection": "高频实用动词搭配，后必接介词 de：既可积极表示「好好享受、尽情体验（时光、天气、假期）」，也可中性或略带贬义表示「抓住、利用（机会、折扣，甚至占某人便宜）」（用 en 替代 de + 事物）。",
+    "senses": [
+      { "meaning": "好好享受、尽情体验（阳光、假期、时光或相聚）", "pattern": "profiter du soleil / de la vie / de ses amis（代词替换：en profiter）", "fr": "Il fait tellement doux aujourd’hui qu’on devrait profiter du beau temps pour marcher au bord du lac.", "zh": "今天天气这么温和，咱们应该趁着好天气去湖边走走享受一下。", "form": "profiter" },
+      { "meaning": "抓住、利用（机会、优惠或顺便的时机；也可含贬义「占……便宜」）", "pattern": "profiter d’une occasion (pour + 不定式) / profiter de la gentillesse de qqn", "fr": "J’ai profité de mon passage à Lyon pour rendre visite à une ancienne camarade.", "zh": "我趁着路过里昂的机会，顺道去看望了一位老同学。", "form": "profité" }
+    ]
+  },
+  "profiter de ses vacances": {
+    "pos": "固定动词短语",
+    "connection": "日常寒暄与祝福中的高频表达「好好享受假期、充分利用假期」（注意法语里表示休假的 vacances 永远是阴性复数，主有形容词恒用 mes / tes / ses / nos / vos / leurs）。",
+    "senses": [
+      { "meaning": "好好享受假期、充分利用假期（vacances 恒为复数）", "pattern": "profiter de ses vacances (pour + 不定式) / Profite bien de tes vacances !", "fr": "Profite bien de tes vacances en montagne pour te reposer et couper un peu du travail !", "zh": "好好享受你在山里的假期，放松休息一下，暂时抛开工作吧！", "form": "vacances" }
+    ]
+  },
+  "progresser en français": {
+    "pos": "动词固定搭配",
+    "connection": "表达在法语学习上取得提升——「在法语方面进步、法语水平提高」（法语表示在某语言或学科上的进步与专长，介词固定用 en 且后接语言名不加冠词，如 progresser en anglais）。",
+    "senses": [
+      { "meaning": "在法语方面取得进步、提高法语水平（语言/学科前用 en 且无冠词）", "pattern": "progresser en + 语言/学科（如 progresser vite en français）", "fr": "En écoutant des podcasts chaque matin, tu vas progresser en français beaucoup plus vite.", "zh": "每天早上听一听法语播客，你的法语会进步得快得多。", "form": "progresser" }
+    ]
+  },
+  "quelqu'un": {
+    "pos": "不定代词",
+    "connection": "指代不确定的某个人——「某人、有人」（恒视作阳性单数，谓语用第三人称单数，区别于指事物的 quelque chose）；用形容词修饰 quelqu’un 时，中间必须加介词 de 且形容词保持阳性单数（quelqu’un de gentil）。",
+    "senses": [
+      { "meaning": "某人、有人（作主语时动词用第三人称单数）", "pattern": "quelqu’un + 动词单数 / demander à quelqu’un", "fr": "Quelqu’un a laissé un petit mot sur ton bureau pendant que tu étais en réunion.", "zh": "你开会的时候，有人在你的办公桌上留了一张小纸条。", "form": "Quelqu’un" },
+      { "meaning": "某个具备某种特质的人（接形容词必用 de + 阳性单数形容词）", "pattern": "quelqu’un de + 阳性单数形容词（如 quelqu’un de sérieux / de sympa）", "fr": "Elle cherche quelqu’un de patient et fiable pour l’aider à rénover son atelier.", "zh": "她正在找一个有耐心又靠谱的人帮她翻新工作室。", "form": "quelqu’un" }
+    ]
+  },
+  "quelque": {
+    "pos": "不定限定词 / 副词",
+    "connection": "单数 quelque 偏书面，意为「某个、一点儿」；日常最常见的是复数 quelques + 复数名词，表少量可数「几个、一些」；放在数字前作不变副词时（偏书面），意为「大约、左右」。",
+    "senses": [
+      { "meaning": "几个、一些、若干（复数 quelques + 复数名词，日常最高频）", "pattern": "quelques + 复数名词（quelques minutes / quelques amis / quelques jours）", "fr": "Nous avons encore quelques minutes avant le départ du train, prenons vite un café.", "zh": "火车发车前我们还有几分钟，赶紧买杯咖啡吧。", "form": "quelques" },
+      { "meaning": "某个、一点儿（单数，常用于固定表达或书面语）；大约（放数字前不变）", "pattern": "quelque temps（一段时间）/ quelque part（在某处）/ quelque vingt ans（约二十年）", "fr": "Il a travaillé quelque temps à Marseille avant de revenir s’installer près de sa famille.", "zh": "他在马赛工作过一段时间，后来又搬回家人附近定居了。", "form": "quelque" }
+    ]
+  },
+  "quelque chose": {
+    "pos": "不定代词短语",
+    "connection": "指代不确定的事物、事情或内容——「某事、某物、一点东西」；尽管 chose 单独看是阴性，但整个短语 quelque chose 恒作阳性单数，后接形容词必须加介词 de 且用阳性单数形式（quelque chose de bon）。",
+    "senses": [
+      { "meaning": "某事、某物、某种东西（作主语时恒为阳性单数）", "pattern": "quelque chose / trouver quelque chose / vouloir dire quelque chose（意思是）", "fr": "Tu as oublié quelque chose dans l’entrée : ton écharpe grise est restée sur la chaise.", "zh": "你在玄关落了东西：你的灰色围巾还留在椅子上呢。", "form": "chose" },
+      { "meaning": "某种……的东西或事情（接形容词必用 de + 阳性单数形容词）", "pattern": "quelque chose de + 阳性单数形容词（如 quelque chose de simple / d’intéressant）", "fr": "Ce soir, j’ai envie de cuisiner quelque chose de simple et chaud pour toute la famille.", "zh": "今晚我想给全家人做点简单又暖胃的菜。", "form": "chose" }
+    ]
+  },
+  "quelques-uns": {
+    "pos": "不定代词（复数）",
+    "connection": "是限定词 quelques 对应的独立代词形式，用来指代前文提过的一批人或事物中的「几个、其中一些」（阳性复数 quelques-uns，阴性复数 quelques-unes；指代部分事物时常搭配副代词 en）。",
+    "senses": [
+      { "meaning": "几个、其中一些、少数几个（阳性 quelques-uns / 阴性 quelques-unes）", "pattern": "quelques-uns / quelques-unes de + 名词 / en + 动词 + quelques-uns", "fr": "Parmi tous ces romans anciens, j’en ai déjà lu quelques-uns pendant les vacances.", "zh": "在所有这些经典小说里，我假期时已经读过其中几本了。", "form": "quelques-uns" }
+    ]
+  },
+  "rayon des produits laitiers": {
+    "pos": "阳性超市名词短语",
+    "connection": "在法国超市或大卖场购物找货架时的实用表达「乳制品区、奶制品货架区」（un rayon 指超市里的分区通道，如 rayon boulangerie 面包区、rayon fruits et légumes 蔬果区）。",
+    "senses": [
+      { "meaning": "（超市）乳制品区、奶制品货架", "pattern": "au rayon des produits laitiers / le rayon frais（冷藏生鲜区）", "fr": "Tu trouveras le beurre demi-sel et les yaourts tout au fond, au rayon des produits laitiers.", "zh": "你往最里面走，在乳制品区就能找到微咸黄油和酸奶。", "form": "rayon" }
+    ]
+  },
+  "regarder la télé": {
+    "pos": "口语动词短语",
+    "connection": "日常最地道的「看电视」表达（télé 是阴性名词 télévision 的高频缩略形式；法语说「看电视」固定用 regarder 而非 voir，并带定冠词 la）。",
+    "senses": [
+      { "meaning": "看电视（télé 为 télévision 的日常口语简称）", "pattern": "regarder la télé / la télévision / allumer ou éteindre la télé", "fr": "Après une longue journée de travail, il aime se détendre un peu en regardant la télé.", "zh": "忙完一整天的工作后，他喜欢看会儿电视稍微放松一下。", "form": "télé" }
+    ]
+  },
+  "région à majorité musulmane": {
+    "pos": "阴性名词短语",
+    "connection": "地理、人文与国际新闻报道中的标准客观表述，意为「穆斯林占多数的地区」（介词 à 引导特征定语 à majorité + 形容词，同类结构还有 un pays à majorité francophone 以法语人口为主的国家）。",
+    "senses": [
+      { "meaning": "穆斯林人口占多数的地区（新闻与地理常用表述）", "pattern": "une région à majorité musulmane / un pays à majorité + 形容词", "fr": "Ce reportage présente les traditions musicales d’une région à majorité musulmane d’Asie centrale.", "zh": "这篇专题报道介绍了中亚一个穆斯林人口占多数地区的音乐传统。", "form": "majorité" }
+    ]
+  },
+  "région musulmane": {
+    "pos": "阴性名词短语",
+    "connection": "地理与历史文化语境中的常用搭配，意为「穆斯林地区、伊斯兰文化区」（阴性名词 région 要求形容词 musulman 阴性配合为 musulmane）。",
+    "senses": [
+      { "meaning": "穆斯林地区、伊斯兰文化地区（musulmane 与阴性名词 région 配合）", "pattern": "une région musulmane / des régions musulmanes", "fr": "Dans cette région musulmane, les marchés s’animent particulièrement le soir pendant le ramadan.", "zh": "在这个穆斯林地区，斋月期间集市到了晚上显得格外热闹。", "form": "musulmane" }
+    ]
+  }
+}

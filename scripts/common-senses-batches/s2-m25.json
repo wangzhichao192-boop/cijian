@@ -1,0 +1,514 @@
+{
+  "technologie": {
+    "pos": "阴性名词",
+    "connection": "源自古希腊语「技艺＋系统论述（tekhno-logía）」，现代法语既泛指依托科学发展的「高新科技与数字技术」，也可指某一专门领域的「技术工艺体系」。",
+    "senses": [
+      {
+        "meaning": "科技、现代技术（尤指数字、电子及尖端科学应用）",
+        "pattern": "les nouvelles technologies / la technologie de pointe（尖端科技）",
+        "fr": "Les nouvelles technologies ont profondément changé notre façon de travailler et de communiquer.",
+        "zh": "新兴科技深刻地改变了我们的工作和沟通方式。",
+        "form": "technologies"
+      },
+      {
+        "meaning": "（某一行业的）技术体系、工艺",
+        "pattern": "une technologie propre（清洁技术）/ la technologie médicale",
+        "fr": "Cette jeune entreprise développe une technologie propre pour produire de l’électricité solaire.",
+        "zh": "这家初创企业正在研发一种利用太阳能发电的清洁技术。",
+        "form": "technologie"
+      }
+    ]
+  },
+  "télé": {
+    "pos": "阴性名词（télévision 的口语简称）",
+    "connection": "法语日常口语最常用的「电视」，兼指电视节目与电视媒体（la télé），以及客厅里的家用电视机。",
+    "senses": [
+      {
+        "meaning": "电视节目、电视媒体（日常多用定冠词 la télé）",
+        "pattern": "regarder la télé / à la télé（在电视上）/ passer à la télé（上电视）",
+        "fr": "Le dimanche soir, j’aime bien regarder un bon film à la télé sous une couverture.",
+        "zh": "周日晚上我喜欢裹着毯子在电视上看一部好电影。",
+        "form": "télé"
+      },
+      {
+        "meaning": "电视机（家用电器）",
+        "pattern": "allumer la télé / éteindre la télé / acheter une télé",
+        "fr": "Peux-tu baisser un peu le son de la télé ? Je passe un coup de fil dans le couloir.",
+        "zh": "你能把电视声音调小一点吗？我在走廊里打个电话。",
+        "form": "télé"
+      }
+    ]
+  },
+  "téléphone": {
+    "pos": "阳性名词",
+    "connection": "由「远方（télé-）＋声音（-phone）」组成，指远程传声的「电话机、手机」设备，也用于表达「通话状态与电话联系的方式」。",
+    "senses": [
+      {
+        "meaning": "电话机、手机（通信设备）",
+        "pattern": "un téléphone portable（手机）/ un téléphone fixe（座机）/ répondre au téléphone",
+        "fr": "J’ai oublié mon téléphone à la maison ce matin et je n’ai vu aucun message de la journée.",
+        "zh": "我今天早上把手机忘在家里了，一整天都没看到任何消息。",
+        "form": "téléphone"
+      },
+      {
+        "meaning": "通话、电话联系方式",
+        "pattern": "être au téléphone（正在通电话）/ par téléphone / un coup de téléphone（一通电话）",
+        "fr": "Vous pouvez réserver une table en ligne ou simplement par téléphone avant midi.",
+        "zh": "您可以在网上订座，也可以中午前直接打电话预订。",
+        "form": "téléphone"
+      }
+    ]
+  },
+  "télévision": {
+    "pos": "阴性名词",
+    "connection": "源自「远方（télé-）＋视觉影像（vision）」，在正式与新闻语境中既指「电视广播媒体与节目」，也指家用「电视机」设备。",
+    "senses": [
+      {
+        "meaning": "电视广播、电视媒体与节目",
+        "pattern": "regarder la télévision / à la télévision / travailler à la télévision",
+        "fr": "Mon grand-père regarde les informations à la télévision tous les soirs à vingt heures.",
+        "zh": "我爷爷每天晚上八点都会看电视新闻。",
+        "form": "télévision"
+      },
+      {
+        "meaning": "电视机（接收设备，口语多用 la télé）",
+        "pattern": "allumer la télévision / une télévision neuve",
+        "fr": "Ils ont installé la nouvelle télévision sur le mur du salon juste en face du canapé.",
+        "zh": "他们把新电视机装在了客厅沙发正对面的墙上。",
+        "form": "télévision"
+      }
+    ]
+  },
+  "température": {
+    "pos": "阴性名词",
+    "connection": "源自拉丁语「冷热调和（temperātūra）」，现代法语用于衡量天气与物体的「气温、温度」，在医疗语境中专指人体「体温」并委婉指代「发烧」。",
+    "senses": [
+      {
+        "meaning": "气温、环境或物体的温度",
+        "pattern": "les températures baissent / à température ambiante（在室温下）/ une température douce",
+        "fr": "En automne, la température baisse vite dès que le soleil se couche derrière les collines.",
+        "zh": "秋天一到，太阳刚落到山丘后面，气温就降得很快。",
+        "form": "température"
+      },
+      {
+        "meaning": "人体体温；发烧（委婉表达 avoir de la température）",
+        "pattern": "prendre sa température（量体温）/ avoir de la température（发烧）",
+        "fr": "L’enfant a les joues très rouges, je vais lui prendre la température tout de suite.",
+        "zh": "孩子脸颊通红，我马上给他量一下体温。",
+        "form": "température"
+      }
+    ]
+  },
+  "tempête": {
+    "pos": "阴性名词",
+    "connection": "源自拉丁语「恶劣天气（tempestās）」，核心指伴随猛烈大风的「风暴、暴风雨、暴风雪」，也常比喻引发强烈震动的「轩然大波、风波」。",
+    "senses": [
+      {
+        "meaning": "风暴、暴风雨、暴风雪（以强风为特征的恶劣天气）",
+        "pattern": "une violente tempête / une tempête de neige（暴风雪）/ essuyer une tempête",
+        "fr": "Les bateaux sont restés au port toute la journée à cause d’une violente tempête sur la côte.",
+        "zh": "由于海岸边刮起猛烈风暴，船只一整天都停靠在港湾里。",
+        "form": "tempête"
+      },
+      {
+        "meaning": "（比喻）轩然大波、激烈风潮",
+        "pattern": "provoquer une tempête / une tempête dans un verre d’eau（小题大做）",
+        "fr": "Cette décision inattendue a provoqué une véritable tempête de critiques dans la presse.",
+        "zh": "这项出人意料的决定在媒体界掀起了一场真正的批评风波。",
+        "form": "tempête"
+      }
+    ]
+  },
+  "temps": {
+    "pos": "阳性名词（单复数同形，读 [tɑ̃]）",
+    "connection": "源自拉丁语「时节（tempus）」，在法语中一体串联起抽象流逝的「时间」、抬头可见的「天气」、历史「时代」以及语法中的动词「时态」。",
+    "senses": [
+      {
+        "meaning": "时间、空闲、光阴",
+        "pattern": "avoir le temps de / prendre son temps（慢慢来）/ passer du temps / à temps（及时）",
+        "fr": "Prends ton temps pour relire le texte, nous avons encore vingt minutes avant le début du cours.",
+        "zh": "慢慢来，仔细把课文再读一遍，离上课还有二十分钟呢。",
+        "form": "temps"
+      },
+      {
+        "meaning": "天气、气候状况（日常多用单数）",
+        "pattern": "Quel temps fait-il ? / il fait beau temps / le mauvais temps",
+        "fr": "Nous avons eu beaucoup de chance, il a fait un temps magnifique pendant toute la semaine à Lyon.",
+        "zh": "我们运气太好了，在里昂待的这一整周天气都好极了。",
+        "form": "temps"
+      },
+      {
+        "meaning": "时代、时期；频率与同步表达",
+        "pattern": "de temps en temps（偶尔）/ en même temps（同时）/ au temps de（在……时代）",
+        "fr": "Même si j’habite loin, je retourne de temps en temps voir mes anciens camarades de lycée.",
+        "zh": "尽管我住得远，还是会时不时回去看看以前的高中老同学。",
+        "form": "temps"
+      },
+      {
+        "meaning": "（语法）动词时态；（音乐/体育）节拍、回合",
+        "pattern": "les temps du passé（过去时态）/ un temps composé（复合时态）",
+        "fr": "Dans cette leçon, nous révisons la différence entre deux temps du passé très utiles.",
+        "zh": "在这节课里，我们复习两个非常实用的过去时态之间的区别。",
+        "form": "temps"
+      }
+    ]
+  },
+  "terme": {
+    "pos": "阳性名词",
+    "connection": "源自拉丁语「界碑、终点（terminus）」，引申出时间上的「期限与终点」、语言上精准界定概念的「词语与术语」，以及复数下的「人际关系与合同条款」。",
+    "senses": [
+      {
+        "meaning": "词语、术语、精准措辞",
+        "pattern": "un terme technique / en d’autres termes（换句话说）/ choisir ses termes",
+        "fr": "Le médecin m’a expliqué mon diagnostic avec des termes simples et faciles à comprendre.",
+        "zh": "医生用简单易懂的词句向我解释了诊断结果。",
+        "form": "termes"
+      },
+      {
+        "meaning": "期限、终点、阶段（常用于短/中/长期或终止）",
+        "pattern": "à court terme（短期）/ à long terme（长期）/ mettre un terme à（结束、终止）",
+        "fr": "Apprendre une langue demande de la patience, mais les efforts paient vraiment à long terme.",
+        "zh": "学一门语言需要耐心，但从长远来看，付出真的会有回报。",
+        "form": "terme"
+      },
+      {
+        "meaning": "（多作复数）人际关系、交情；合同条款",
+        "pattern": "être en bons termes avec qqn（与某人关系融洽）/ les termes d’un accord",
+        "fr": "Malgré son départ dans une autre ville, elle reste en très bons termes avec son ancienne équipe.",
+        "zh": "尽管她去了别的城市发展，和原来的团队关系依然非常融洽。",
+        "form": "termes"
+      }
+    ]
+  },
+  "terrasse": {
+    "pos": "阴性名词",
+    "connection": "由 terre（土地）派生，原指整平的高台地面，现代日常指咖啡馆和餐馆摆在街边的「露天座位区」，以及住宅或屋顶开阔的「露台」。",
+    "senses": [
+      {
+        "meaning": "（咖啡馆、餐馆的）露天座位区",
+        "pattern": "en terrasse / s’installer en terrasse / à la terrasse d’un café",
+        "fr": "Il fait enfin doux aujourd’hui, on boit notre café en terrasse au soleil ?",
+        "zh": "今天天气终于暖和了，咱们去露天座晒着太阳喝咖啡吧？",
+        "form": "terrasse"
+      },
+      {
+        "meaning": "（住宅或建筑屋顶的）露台、室外平台",
+        "pattern": "une grande terrasse / dîner sur la terrasse",
+        "fr": "En été, toute la famille dîne presque chaque soir sur la terrasse donnant sur le jardin.",
+        "zh": "夏天的时候，全家人几乎每天晚上都在朝向花园的露台上吃晚饭。",
+        "form": "terrasse"
+      }
+    ]
+  },
+  "terre": {
+    "pos": "阴性名词",
+    "connection": "源自拉丁语 terra，从小到大依次涵盖花盆农田里的「泥土、土壤、土地」、脚下或海边的「地面、陆地」，以及大写专名下的蓝色行星「地球（la Terre）」。",
+    "senses": [
+      {
+        "meaning": "地球（作行星专名常大写 la Terre）",
+        "pattern": "la planète Terre / faire le tour de la Terre / sur Terre",
+        "fr": "La Terre met un peu plus de trois cent soixante-cinq jours pour tourner autour du Soleil.",
+        "zh": "地球绕太阳公转一周需要三百六十五天多一点。",
+        "form": "Terre"
+      },
+      {
+        "meaning": "地面、陆地（相对于天空或海洋）",
+        "pattern": "par terre（在地上）/ revenir sur terre / la terre ferme（陆地）",
+        "fr": "Fais attention, ton écharpe vient de tomber par terre près de la porte d’entrée.",
+        "zh": "小心点，你的围巾刚才掉在入口门旁的地板上了。",
+        "form": "terre"
+      },
+      {
+        "meaning": "泥土、土壤、耕地与田产",
+        "pattern": "de la terre / cultiver la terre / une plante en terre",
+        "fr": "Après la pluie de cette nuit, la terre du potager est bien humide et sent très bon.",
+        "zh": "昨晚下过一场雨后，菜园里的泥土湿润极了，闻起来很清新。",
+        "form": "terre"
+      }
+    ]
+  },
+  "test": {
+    "pos": "阳性名词（单复数均读 [tɛst]）",
+    "connection": "经古法语试金坩埚入英后再回流法语，日常用于能力分级的「小测验、测评」、医院或实验室的「医学检测」以及产品性能的「试用检验」。",
+    "senses": [
+      {
+        "meaning": "能力测评、定级测试、小测验",
+        "pattern": "passer un test / un test de niveau（分班定级测试）/ un test en ligne",
+        "fr": "Avant de choisir ton groupe de français, tu passeras un court test de niveau lundi matin.",
+        "zh": "在分法语班之前，你周一早上要先做一个简短的水平定级测试。",
+        "form": "test"
+      },
+      {
+        "meaning": "医学检测、试验、试用检验",
+        "pattern": "faire un test médical / un test négatif / un test de qualité",
+        "fr": "Le laboratoire m’a envoyé les résultats de mon test sanguin dès le lendemain matin.",
+        "zh": "检验室第二天一早就把我的验血检测结果发给了我。",
+        "form": "test"
+      }
+    ]
+  },
+  "tête": {
+    "pos": "阴性名词",
+    "connection": "源自拉丁语「陶罐（testa）」，从具体的身体部位「头、脑袋」，延伸至口语里生动传神的「脸色神情」、排在最前的「领先位置」以及装满想法的「头脑理智」。",
+    "senses": [
+      {
+        "meaning": "头、脑袋（人体部位）",
+        "pattern": "avoir mal à la tête（头疼）/ hocher la tête（点头）/ de la tête aux pieds",
+        "fr": "J’ai passé trop d’heures devant l’écran aujourd’hui et j’ai un peu mal à la tête.",
+        "zh": "我今天对着屏幕待了太长时间，头有点隐隐作痛。",
+        "form": "tête"
+      },
+      {
+        "meaning": "脸色、神情、表情（口语高频）",
+        "pattern": "faire la tête（生闷气、拉长脸）/ avoir une bonne tête（面相和善、气色不错）/ faire une drôle de tête",
+        "fr": "Pourquoi est-ce que tu fais la tête depuis ce matin ? Il s’est passé quelque chose ?",
+        "zh": "你从今天早上起怎么一直板着脸生闷气呀？发生什么事了吗？",
+        "form": "tête"
+      },
+      {
+        "meaning": "领头位置、前端；头脑、理智",
+        "pattern": "être en tête（领先）/ en tête de liste（名列榜首）/ garder la tête froide（保持冷静）",
+        "fr": "Malgré le stress de la finale, notre coureuse est restée en tête jusqu’à la ligne d’arrivée.",
+        "zh": "尽管决赛压力很大，我们的女跑手一路领先直到终点线。",
+        "form": "tête"
+      }
+    ]
+  },
+  "thé": {
+    "pos": "阳性名词（读 [te]）",
+    "connection": "经荷兰语溯源至中国闽南语「茶（tê）」，指泡饮的「茶水、茶叶」，也常见于下午茶社交场所（un salon de thé）。",
+    "senses": [
+      {
+        "meaning": "茶、茶叶、茶水",
+        "pattern": "un thé vert（绿茶）/ un thé noir（红茶）/ une tasse de thé / un salon de thé（茶室甜品店）",
+        "fr": "Après le déjeuner, j’aime bien boire une grande tasse de thé vert bien chaud.",
+        "zh": "午饭后我喜欢喝一大杯热腾腾的绿茶。",
+        "form": "thé"
+      }
+    ]
+  },
+  "théâtre": {
+    "pos": "阳性名词",
+    "connection": "源自古希腊语「观众观看之处（théatron）」，指上演现场舞台剧的「剧院」、作为艺术门类的「戏剧、话剧」，以及书面语里事件发生的「舞台、发生地」。",
+    "senses": [
+      {
+        "meaning": "剧院、剧场（上演话剧等舞台表演的场所，≠ 电影院）",
+        "pattern": "aller au théâtre / le théâtre municipal / une salle de théâtre",
+        "fr": "Ce petit théâtre du quartier programme chaque mois des spectacles très originaux.",
+        "zh": "街区里这家小剧院每个月都会排演非常有创意的剧目。",
+        "form": "théâtre"
+      },
+      {
+        "meaning": "戏剧、话剧（表演艺术与剧本）",
+        "pattern": "une pièce de théâtre（一部话剧）/ faire du théâtre / aimer le théâtre",
+        "fr": "Depuis la rentrée, ma sœur fait du théâtre tous les jeudis soir dans une association.",
+        "zh": "自从开学以来，我妹妹每周四晚上都在一家协会里学演话剧。",
+        "form": "théâtre"
+      },
+      {
+        "meaning": "（书面比喻）事件的发生地、舞台",
+        "pattern": "être le théâtre de（成为……的发生地）",
+        "fr": "Cette grande place historique a été le théâtre de nombreuses célébrations populaires.",
+        "zh": "这座宏伟的历史广场曾是无数民众庆典上演的舞台。",
+        "form": "théâtre"
+      }
+    ]
+  },
+  "thermomètre": {
+    "pos": "阳性名词",
+    "connection": "由古希腊语「热（thermo-）＋测量仪（-mètre）」合成，既指测量天气室温的「温度计」，也指生病时量体温的「体温计」。",
+    "senses": [
+      {
+        "meaning": "温度计、体温计",
+        "pattern": "un thermomètre médical / le thermomètre affiche … degrés",
+        "fr": "Ce matin, le thermomètre accroché sur le balcon n’affichait que deux degrés.",
+        "zh": "今天早上挂在阳台上的温度计只显示两度。",
+        "form": "thermomètre"
+      }
+    ]
+  },
+  "tiroir": {
+    "pos": "阳性名词",
+    "connection": "由动词 tirer（拉、抽出）加器物后缀 -oir 构成，指书桌、橱柜里用手拉出的储物「抽屉」。",
+    "senses": [
+      {
+        "meaning": "抽屉（桌柜里的推拉储物格）",
+        "pattern": "ouvrir un tiroir / fermer le tiroir / le premier tiroir du bureau",
+        "fr": "Les clés de rechange sont rangées dans le deuxième tiroir du meuble près de la fenêtre.",
+        "zh": "备用钥匙收在靠窗那张柜子的第二个抽屉里。",
+        "form": "tiroir"
+      }
+    ]
+  },
+  "toilette": {
+    "pos": "阴性名词（单数指梳洗，找厕所必用复数 les toilettes！）",
+    "connection": "源自 toile（布）+ -ette，从铺放梳妆品的小布演变为日常「洗漱、梳洗、宠物清洁」动作，也用于「洗漱包、淡香水、卫生纸」等盥洗搭配。",
+    "senses": [
+      {
+        "meaning": "洗漱、梳洗、清洁仪容（人或动物）",
+        "pattern": "faire sa toilette（洗漱；猫咪舔毛清洁）/ une trousse de toilette（洗漱包）",
+        "fr": "Tous les matins après son petit-déjeuner, notre chat s’installe au soleil pour faire sa toilette.",
+        "zh": "每天早上吃完早饭后，我们家的猫都会卧在太阳底下舔毛梳理自己。",
+        "form": "toilette"
+      },
+      {
+        "meaning": "盥洗用品修饰语；盛装打扮、精致着装（较书面）",
+        "pattern": "du papier toilette（卫生纸）/ de l’eau de toilette（淡香水）/ une belle toilette",
+        "fr": "N’oublie pas de glisser ta trousse de toilette dans la valise avant de partir à la gare.",
+        "zh": "去火车站之前别忘了把你的洗漱包塞进行李箱。",
+        "form": "toilette"
+      }
+    ]
+  },
+  "toilettes": {
+    "pos": "阴性复数名词",
+    "connection": "由 toilette（梳洗打扮）的复数形式委婉演变为如厕空间，现代法语中固定作阴性复数指代公共或居家「卫生间、厕所」。",
+    "senses": [
+      {
+        "meaning": "卫生间、厕所、洗手间（固定阴性复数）",
+        "pattern": "aller aux toilettes / Où sont les toilettes ? / les toilettes publiques",
+        "fr": "Excusez-moi, pourriez-vous me dire où sont les toilettes, s’il vous plaît ?",
+        "zh": "打扰一下，请问您能告诉我卫生间在哪里吗？",
+        "form": "toilettes"
+      }
+    ]
+  },
+  "tomate": {
+    "pos": "阴性名词",
+    "connection": "经西班牙语借自美洲纳瓦特尔语 tomatl，日常指餐桌和地中海菜肴中极常见的蔬果「西红柿、番茄」。",
+    "senses": [
+      {
+        "meaning": "西红柿、番茄",
+        "pattern": "des tomates cerises（圣女果）/ une sauce tomate（番茄酱汁）/ une salade de tomates",
+        "fr": "Au marché, j’ai acheté un kilo de tomates bien mûres pour préparer une sauce maison.",
+        "zh": "我在集市上买了一公斤熟透的西红柿，准备自制番茄酱汁。",
+        "form": "tomates"
+      }
+    ]
+  },
+  "tour": {
+    "pos": "阴性名词（塔楼） / 阳性名词（一圈、轮次、把戏）",
+    "connection": "同形不同源的双性核心词：阴性 une tour 来自拉丁语 turris（高塔、摩天楼）；阳性 un tour 与 tourner（转）同族，贯通「绕一圈闲逛、轮流次序、环游」以及「魔术戏法」。",
+    "senses": [
+      {
+        "pos": "名词·阴性",
+        "meaning": "塔、塔楼、高层大楼（如埃菲尔铁塔 la tour Eiffel）",
+        "pattern": "la tour Eiffel / une tour médiévale / monter en haut de la tour",
+        "fr": "Depuis le dernier étage de la tour, on aperçoit presque tous les ponts de la ville.",
+        "zh": "从这座高塔的顶层望去，几乎能看到全城所有的桥梁。",
+        "form": "tour"
+      },
+      {
+        "pos": "名词·阳性",
+        "meaning": "一圈、短途散步游逛、环游（如环法赛 le Tour de France）",
+        "pattern": "faire un tour（逛一逛）/ faire le tour du monde（环游世界）/ un tour en ville",
+        "fr": "Après le repas, nous sommes sortis faire un petit tour dans le quartier pour prendre l’air.",
+        "zh": "吃完饭后，我们出门在街区里溜达了一小圈透透气。",
+        "form": "tour"
+      },
+      {
+        "pos": "名词·阳性",
+        "meaning": "轮次、顺序、回合",
+        "pattern": "à mon tour（轮到我了）/ à tour de rôle（轮流）/ le premier tour（第一轮）",
+        "fr": "Attends encore une minute, c’est bientôt ton tour de passer au guichet.",
+        "zh": "再等一分钟，很快就要轮到你去窗口办理了。",
+        "form": "tour"
+      },
+      {
+        "pos": "名词·阳性",
+        "meaning": "魔术戏法、花招、恶作剧",
+        "pattern": "un tour de magie（魔术）/ jouer un tour à qqn（捉弄某人）",
+        "fr": "Le magicien a surpris tous les enfants avec un tour de cartes vraiment impressionnant.",
+        "zh": "魔术师表演了一个特别令人惊叹的纸牌戏法，把所有孩子都惊呆了。",
+        "form": "tour"
+      }
+    ]
+  },
+  "trafic": {
+    "pos": "阳性名词（词尾 c 发音读 [tʁa.fik]）",
+    "connection": "源自意大利语「交易（traffico）」，在现代法语中分化为两大常用义：公共交通与道路的「实时运行与客货流量」（本身中性，≠ 堵车），以及法律新闻里的「非法走私、贩卖」。",
+    "senses": [
+      {
+        "meaning": "（地铁、铁路、航空、公路的）交通运行状况、车流与客流量",
+        "pattern": "le trafic ferroviaire / le trafic est normal / perturbé（运行正常/受阻）",
+        "fr": "Une annonce en gare indique que le trafic des trains est légèrement perturbé à cause du vent.",
+        "zh": "火车站广播通知说，受大风影响，列车运行略微受阻。",
+        "form": "trafic"
+      },
+      {
+        "meaning": "非法交易、走私、贩卖",
+        "pattern": "un trafic illégal / lutter contre le trafic",
+        "fr": "La police a mis fin à un important trafic d’objets anciens à la frontière.",
+        "zh": "警方在边境捣毁了一起重大古董走私案。",
+        "form": "trafic"
+      }
+    ]
+  },
+  "train": {
+    "pos": "阳性名词",
+    "connection": "由 traîner（拖、拉）演变而来，核心指机车牵引连成一串的「火车、列车」，也保留「行进势头」的抽象义，衍生出高频进行体句型 être en train de（正在做某事）及生活水准（train de vie）。",
+    "senses": [
+      {
+        "meaning": "火车、列车",
+        "pattern": "prendre le train / un train direct / rater son train（误车）",
+        "fr": "Nous prenons le train de huit heures quinze demain matin pour arriver à Bordeaux avant midi.",
+        "zh": "我们明天早上坐八点十五分的火车，好在中午前抵达波尔多。",
+        "form": "train"
+      },
+      {
+        "meaning": "正在做……（进行体固定结构 être en train de + 不定式）",
+        "pattern": "être en train de + inf.（正在做某事）",
+        "fr": "Je ne peux pas te répondre maintenant, je suis en train de préparer le dîner.",
+        "zh": "我现在没法回你消息，我正在做晚饭呢。",
+        "form": "train"
+      },
+      {
+        "meaning": "行进速度、步调；生活水平（le train de vie）",
+        "pattern": "à ce train-là（照这个速度/势头）/ le train de vie（生活水准）",
+        "fr": "À ce train-là, nous aurons terminé de ranger tout l’appartement avant ce soir.",
+        "zh": "照这个进度下去，我们今天傍晚前就能把整套公寓收拾完。",
+        "form": "train"
+      }
+    ]
+  },
+  "trajet": {
+    "pos": "阳性名词（词尾 t 静音读 [tʁa.ʒɛ]）",
+    "connection": "源自拉丁语「横跨投送（trājectus）」，专指从确定起点到确定终点之间的「一段路程、车程、通勤行程」以及所走的行驶路线。",
+    "senses": [
+      {
+        "meaning": "（从一地到另一地的）路程、车程、通勤行程",
+        "pattern": "un trajet de … minutes / faire le trajet en métro / pendant le trajet（在路上）",
+        "fr": "Mon trajet quotidien entre la maison et l’université dure environ vingt-cinq minutes en tramway.",
+        "zh": "我每天从家到大学坐有轨电车的通勤路程大约二十五分钟。",
+        "form": "trajet"
+      },
+      {
+        "meaning": "行驶路线、单程或往返航程",
+        "pattern": "un trajet direct / un trajet aller-retour（往返行程）/ vérifier le trajet",
+        "fr": "Pour gagner du temps, nous avons choisi le trajet le plus direct sur la carte.",
+        "zh": "为了省时间，我们在地图上选了最直达的路线。",
+        "form": "trajet"
+      }
+    ]
+  },
+  "transport": {
+    "pos": "阳性名词（词尾 t 静音读 [tʁɑ̃s.pɔʁ]）",
+    "connection": "由 transporter（跨过搬运）派生，既指人货位移的「运输与交通方式」，作复数时更是法国日常高频词「公共交通系统（les transports en commun）」。",
+    "senses": [
+      {
+        "meaning": "运输、运送；交通方式",
+        "pattern": "un moyen de transport（交通工具）/ le transport de marchandises（货运）",
+        "fr": "Le vélo est devenu mon moyen de transport préféré pour circuler en centre-ville.",
+        "zh": "自行车已经成了我在市中心出行最喜欢的交通工具。",
+        "form": "transport"
+      },
+      {
+        "meaning": "（常用复数）公共交通工具、公交地铁系统",
+        "pattern": "les transports en commun（公共交通）/ prendre les transports（坐公交地铁）",
+        "fr": "Les jours de pluie, je laisse le vélo au garage et je prends les transports en commun.",
+        "zh": "下雨天我就把自行车留在车库里，改乘公共交通出行。",
+        "form": "transports"
+      }
+    ]
+  }
+}

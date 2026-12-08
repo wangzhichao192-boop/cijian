@@ -1,0 +1,1493 @@
+{
+  "réalité": {
+    "breakdown": {
+      "formula": "拉丁语 rēs（事物）→ 晚期拉丁语 reālis（真实的）→ 中古拉丁语 reālitās → 法语 une réalité（现实、实际情况）；现代直观对应 réel + -ité",
+      "latin": "拉丁词根 rēs（实实在在的事物）既是 réel / réalité 的根，也藏在 république（rēs pūblica「公共事务」）里！",
+      "parts": [
+        {
+          "piece": "réel / réal-",
+          "meaning": "真实的、客观存在的（拉丁语 rēs「事物」→ reālis）",
+          "en": "real"
+        },
+        {
+          "piece": "-ité",
+          "meaning": "阴性抽象性质名词后缀",
+          "en": "-ity"
+        }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "reality / real",
+        "note": "拼写与词义高度对应（-ité ↔ -ity）。表达「实际上、其实」时法语高频用 en réalité（对应英语 in reality / actually），千万别误用假朋友 actuellement（目前、眼下）！"
+      },
+      {
+        "en": "realize",
+        "falseFriend": true,
+        "note": "同族动词 réaliser 是半假朋友：英语 realize 偏重「意识到」，而法语 réaliser 首要指「实现计划、拍摄电影」（un projet / un film），书面语表「意识到」更常用 se rendre compte de。"
+      }
+    ],
+    "memoryImage": "古罗马人把眼前摸得着、实打实的「事物」叫做 rēs，由它长出的 réalité 就是「事物本来的真实模样」。聊着聊着想把话题拉回地面时，法国人最爱说 « En réalité... »（说到底/其实……）；鼓起勇气直面难题则叫 « faire face à la réalité »（正视现实）。",
+    "simpleTip": "以 -té / -ité 结尾的名词几乎全是阴性（une réalité）；口语必背衔接语 en réalité（其实、实际上），复数 les réalités 常指具体的「客观现实、国情处境」。",
+    "family": [
+      {
+        "word": "réel",
+        "zh": "真实的、实际的（阴性 réelle）",
+        "relation": "同族词",
+        "note": "对应的核心形容词，如 un problème réel（真实存在的问题）"
+      },
+      {
+        "word": "réellement",
+        "zh": "真正地、确实地",
+        "relation": "派生副词",
+        "note": "由阴性 réelle + -ment 构成，语气比 vraiment 更偏书面笃定"
+      },
+      {
+        "word": "réaliser",
+        "zh": "实现；执导（电影）；意识到",
+        "relation": "派生动词",
+        "note": "réaliser un rêve（实现梦想），réaliser un film（执导影片）"
+      },
+      {
+        "word": "réaliste",
+        "zh": "现实的、务实的；现实主义者",
+        "relation": "派生形容词",
+        "note": "如 un objectif réaliste（切合实际的目标）"
+      },
+      {
+        "word": "une république",
+        "zh": "共和国",
+        "relation": "同族词",
+        "note": "来自拉丁语 rēs pūblica（公共事务），与 réalité 共享词根 rēs"
+      }
+    ],
+    "contrast": {
+      "title": "「现实／真相／事实」辨析",
+      "items": [
+        {
+          "fr": "une réalité",
+          "zh": "现实、客观实际情况",
+          "diff": "与幻想、梦想或虚拟世界相对，强调客观存在的状态（en réalité 实际上）"
+        },
+        {
+          "fr": "une vérité",
+          "zh": "真相、真理、真话",
+          "diff": "与谎言或谬误相对，侧重陈述是否属实（dire la vérité 说真话）"
+        },
+        {
+          "fr": "un fait",
+          "zh": "具体事实、已经发生的事",
+          "diff": "侧重可查证的单个客观事件或证据（en fait 事实上、un fait divers 社会新闻）"
+        }
+      ]
+    }
+  },
+  "reconditionnement": {
+    "breakdown": {
+      "formula": "re-（重新）+ conditionn(er)（包装、调理使处于良好状态，源自拉丁语 condiciō「状态、条件」）+ -ment（阳性动作/结果后缀）→ un reconditionnement（翻新整备、重新包装）",
+      "latin": "拉丁语 condiciō（状态、契约条件）→ 法语 condition → 动词 conditionner（包装、调理）→ reconditionner（翻新、再封装）",
+      "parts": [
+        {
+          "piece": "re-",
+          "meaning": "再次、重新",
+          "en": "re-"
+        },
+        {
+          "piece": "conditionn-",
+          "meaning": "调理状态、封装打包（conditionner）",
+          "en": "condition"
+        },
+        {
+          "piece": "-ment",
+          "meaning": "阳性动作或过程名词后缀",
+          "en": "-ment"
+        }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "reconditioning / refurbishing",
+        "note": "字面直通英语 reconditioning；在法国买二手电子产品（如智能手机、电脑）时，法语的 reconditionnement / reconditionné 正对应英语电商常说的 refurbishing / refurbished（官方翻新整备）！"
+      },
+      {
+        "en": "condition",
+        "note": "词身正中央藏着英语老熟人 condition（状况、条件），reconditionner 就是把用过的产品「重新调回完好状态」。"
+      }
+    ],
+    "memoryImage": "走进一家环保电子产品翻新中心：工程师把回收来的旧手机拆开，更换全新电池、深度清洁、跑完几十项检测后再重新装盒上市——这套让旧物「恢复良好状态（condition）」重获新生的整套流程，就是 un reconditionnement。在法国日常消费里，买一台 un téléphone reconditionné（翻新机）既省钱又环保！",
+    "simpleTip": "阳性名词（-ment 结尾几乎全为阳性）；既用于二手电子家电的「翻新整备」，也用于食品、药品或货物的「重新包装/分装」；日常购物最高频见到其过去分词形容词 reconditionné(e)。",
+    "family": [
+      {
+        "word": "reconditionner",
+        "zh": "翻新整备；重新包装",
+        "relation": "派生动词",
+        "note": "直接母词，如 reconditionner un ordinateur（翻新一台电脑）"
+      },
+      {
+        "word": "reconditionné",
+        "zh": "翻新的、整备过的（阴性 reconditionnée）",
+        "relation": "派生形容词",
+        "note": "法国二手数码电商最高频标签，如 un smartphone reconditionné"
+      },
+      {
+        "word": "une condition",
+        "zh": "条件；状况、状态",
+        "relation": "同族词",
+        "note": "词根名词，à condition de（只要、以……为条件）"
+      },
+      {
+        "word": "conditionner",
+        "zh": "包装、分装；影响、制约",
+        "relation": "同族词",
+        "note": "工业语境指「打包封装」，心理/社会语境指「制约塑造」"
+      }
+    ],
+    "contrast": {
+      "title": "「翻新／回收／修理」循环经济辨析",
+      "items": [
+        {
+          "fr": "un reconditionnement",
+          "zh": "翻新整备、重新封装",
+          "diff": "对二手整机全面检测、清洁、换件并重新包装上市，保持整件商品继续流通使用"
+        },
+        {
+          "fr": "un recyclage",
+          "zh": "回收利用、循环再生",
+          "diff": "将废旧物品拆解回炉制成原材料，再造新产品，不再保留原物形态"
+        },
+        {
+          "fr": "une réparation",
+          "zh": "修理、维修",
+          "diff": "针对已损坏的局部故障进行修复，让原物主继续正常使用"
+        }
+      ]
+    }
+  },
+  "reconnaissance": {
+    "breakdown": {
+      "formula": "reconnaître（认出、承认、感激；拉丁语 recognōscere「再次认识」）现在分词词干 reconnaiss- + -ance（阴性抽象名词后缀）→ une reconnaissance",
+      "latin": "拉丁语 re-（再次）+ cognōscere（认识、知晓）→ recognōscere → 古法语 reconoissance → 法语 une reconnaissance",
+      "parts": [
+        {
+          "piece": "re-",
+          "meaning": "再次、回头",
+          "en": "re-"
+        },
+        {
+          "piece": "connaiss-",
+          "meaning": "认识、知晓（connaître 词干）",
+          "en": "cogn- / know"
+        },
+        {
+          "piece": "-ance",
+          "meaning": "阴性抽象名词后缀",
+          "en": "-ance"
+        }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "recognition",
+        "note": "同源于拉丁语 recognōscere！英语里的 facial recognition（人脸识别）、voice recognition（语音识别）和 professional recognition（职业认可）在法语里全都用 la reconnaissance。"
+      },
+      {
+        "en": "reconnaissance",
+        "falseFriend": true,
+        "note": "英语直接借了法语原词，但在英语里几乎只剩下军事或地理的「侦察、勘察（recon）」一义；法语里它日常最核心的用法反而是「感激」、「认可」和「技术识别」，千万别只按英语窄义去理解！"
+      }
+    ],
+    "memoryImage": "一根主线把四大义项全串起来——「再次认明并郑重承认」：刷脸解锁时系统认出你的脸，是「识别（reconnaissance faciale）」；上司和同行肯定你的付出，是「认可（reconnaissance professionnelle）」；心里记着并承认别人帮过的忙，就是「感激（en signe de reconnaissance）」；先派人去把陌生地形摸清认明，则是「侦察、勘察（partir en reconnaissance）」！",
+    "simpleTip": "阴性名词（-ance 结尾几乎全为阴性）；表「对某人的感激」固定搭配 de la reconnaissance envers quelqu’un 或 en signe de reconnaissance（聊表谢意）；表「人脸/语音识别」是 la reconnaissance faciale / vocale。",
+    "family": [
+      {
+        "word": "reconnaître",
+        "zh": "认出、辨认；承认；感激",
+        "relation": "派生动词",
+        "note": "核心母动词，一词串联认人、认错、认可等义"
+      },
+      {
+        "word": "reconnaissant",
+        "zh": "感激的、心怀谢意的（阴性 reconnaissante）",
+        "relation": "派生形容词",
+        "note": "常搭配 être reconnaissant à quelqu’un de quelque chose"
+      },
+      {
+        "word": "une connaissance",
+        "zh": "认识；知识；熟人",
+        "relation": "同族词",
+        "note": "去掉前缀 re-，高频短语 faire connaissance（结识）"
+      },
+      {
+        "word": "connaître",
+        "zh": "认识、了解、熟悉",
+        "relation": "同族词",
+        "note": "核心词基动词（源自拉丁语 cognōscere），加上前缀 re- 就是 reconnaître"
+      }
+    ],
+    "contrast": {
+      "title": "「感激／感恩／致谢」辨析",
+      "items": [
+        {
+          "fr": "la reconnaissance",
+          "zh": "感激；认可、承认；识别；侦察",
+          "diff": "义项最丰富，表感激时自然通用（en signe de reconnaissance），同时涵盖社会认可与技术识别"
+        },
+        {
+          "fr": "la gratitude",
+          "zh": "感恩之情、深切谢意",
+          "diff": "专指发自肺腑的深厚感恩，语气较庄重书面，没有认可或识别义"
+        },
+        {
+          "fr": "un remerciement",
+          "zh": "致谢的话、谢辞",
+          "diff": "侧重口头说出口或书信中写出来的「感谢表达」，极常用复数 des remerciements"
+        }
+      ]
+    }
+  },
+  "récupération": {
+    "breakdown": {
+      "formula": "拉丁语 recuperātiō（重新取回、夺回、恢复）→ 法语 une récupération；现代直观对应 récupérer + -ation",
+      "latin": "借自拉丁语 recuperātiō（来自 recuperāre「重新拿回、复原」，拉丁词源与 re- + capere「抓取」有关）",
+      "parts": [
+        {
+          "piece": "récupér-",
+          "meaning": "取回、回收、恢复（récupérer）",
+          "en": "recuperate / recover"
+        },
+        {
+          "piece": "-ation",
+          "meaning": "阴性行为或过程名词后缀",
+          "en": "-ation"
+        }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "recuperation / recovery",
+        "note": "同源于拉丁语 recuperāre！英语 recuperation 多偏指病后「康复休养」，而法语 récupération 接地气得多：快递自提、旧物雨水回收、跑完步喘口气恢复体力，甚至加班换来的「调休补休」，全都叫它！"
+      }
+    ],
+    "memoryImage": "抓住同一个动作画面——「把原本属于自己，或差点白白流失掉的东西重新收回来」：去驿站把包裹「取回（récupération d’un colis）」，把雨水或旧木料「收集再利用（récupération d’eau de pluie）」，剧烈运动后让心率呼吸「缓过来（temps de récupération）」，加班后把休息日「补回来（journée de récupération）」！",
+    "simpleTip": "阴性名词（-tion 结尾几乎全为阴性）；法国职场超常用 journée de récupération（补休/调休日），口语常亲切简称 une récup；新闻里则常指政客「借机收割舆论（récupération politique）」。",
+    "family": [
+      {
+        "word": "récupérer",
+        "zh": "取回、去接（人）；回收；恢复体力；补休",
+        "relation": "派生动词",
+        "note": "法国日常生活超高频动词：récupérer les enfants à l’école（去学校接孩子）"
+      },
+      {
+        "word": "récupérable",
+        "zh": "可回收的；可挽回的、可修复的",
+        "relation": "派生形容词",
+        "note": "动词词干 + -able，反义词 irrécupérable（无可救药的、无法挽回的）"
+      }
+    ],
+    "contrast": {
+      "title": "「取回回收 vs 循环再生」辨析",
+      "items": [
+        {
+          "fr": "une récupération",
+          "zh": "取回；旧物/雨水收集再用；体力恢复；补休",
+          "diff": "强调把物件、资源、精力或时间重新收回来或直接再利用，不改变其工业原料形态"
+        },
+        {
+          "fr": "un recyclage",
+          "zh": "垃圾分类回收利用；职业再培训",
+          "diff": "专指把废旧材料送去加工再造成新原料的工业循环，以及职场技能的回炉进修"
+        }
+      ]
+    }
+  },
+  "recyclage": {
+    "breakdown": {
+      "formula": "re-（再次）+ cycl(e)（循环、圆环 ← 古希腊语 kúklos「圆圈、轮子」）+ -age（阳性行为/过程后缀）→ un recyclage",
+      "latin": "动词 recycler（re- + cycle ← 拉丁语 cyclus ← 古希腊语 kúklos「圆环」）+ 阳性名词后缀 -age",
+      "parts": [
+        {
+          "piece": "re-",
+          "meaning": "再次、重新",
+          "en": "re-"
+        },
+        {
+          "piece": "cycl-",
+          "meaning": "圆环、周期循环（古希腊语 kúklos）",
+          "en": "cycle"
+        },
+        {
+          "piece": "-age",
+          "meaning": "阳性行为或过程名词后缀",
+          "en": "-age"
+        }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "recycling / cycle",
+        "note": "词根完全同源！除了共享环保「回收利用」义之外，别忽略法语 recyclage 的职场高频义：un stage de recyclage 指「职业再培训、回炉进修」，让专业技能重新进入新循环！"
+      }
+    ],
+    "memoryImage": "看一眼垃圾桶上那三个首尾相连的绿色循环箭头（un cycle）：塑料瓶、纸箱和玻璃瓶送进分类通道，重新「回到生命周期里」变成新材料，这就是环保的 le recyclage；同样地，工作几年后回炉参加新技能培训，让自己重新满血跟上行业变化，法国人也管它叫 un recyclage！",
+    "simpleTip": "阳性名词（-age 结尾绝大多数为阳性）；谈环保常配 le tri sélectif（垃圾分类）和 les déchets recyclables（可回收物）；谈职场进修说 suivre un recyclage（参加再培训）。",
+    "family": [
+      {
+        "word": "recycler",
+        "zh": "回收利用；使接受再培训（se recycler 转行/进修）",
+        "relation": "派生动词",
+        "note": "对应动词，se recycler 在职场常指「进修转行」"
+      },
+      {
+        "word": "recyclable",
+        "zh": "可回收利用的",
+        "relation": "派生形容词",
+        "note": "如 un emballage recyclable（可回收包装）"
+      },
+      {
+        "word": "un cycle",
+        "zh": "周期、循环；大学学习阶段",
+        "relation": "同族词",
+        "note": "核心词根名词，源自古希腊语 kúklos（圆环）"
+      },
+      {
+        "word": "une bicyclette",
+        "zh": "自行车",
+        "relation": "同族词",
+        "note": "bi-（两个）+ cycle（轮子），和 recyclage 共享同一个「轮/环」词根"
+      }
+    ]
+  },
+  "réduction": {
+    "breakdown": {
+      "formula": "拉丁语 reductiō（拉回、缩减，源自 re-「往回」+ dūcere「引导、拉动」）→ 法语 une réduction（折扣、减少）",
+      "latin": "借自拉丁语 reductiō（对应拉丁动词 redūcere → 法语 réduire「减少、降低」）",
+      "parts": [
+        {
+          "piece": "ré-",
+          "meaning": "往回、向后拉",
+          "en": "re-"
+        },
+        {
+          "piece": "duct-",
+          "meaning": "拉动、引导（拉丁语 dūcere）",
+          "en": "duct / duce"
+        },
+        {
+          "piece": "-ion",
+          "meaning": "阴性动作或结果名词后缀",
+          "en": "-ion"
+        }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "reduction / reduce",
+        "note": "完全同源！但实用频率上有个大亮点：法语里 une réduction 是逛街买票最日常的「折扣、优惠」（如法国铁路 SNCF 的 une carte de réduction 优惠卡），相当于英语里的 discount + reduction 二合一！"
+      }
+    ],
+    "memoryImage": "想象一只手把原本高高在上的数字「往回拉低（re- + dūcere）」：把标价往下拉就是买买买最爱的「折扣减价（une réduction de 20 %）」；把垃圾量、开支和碳排放往下拉就是「缩减减少（la réduction des déchets）」；在法餐灶台前把葡萄酒酱汁小火慢熬收干浓缩，大厨也管这叫 une réduction！",
+    "simpleTip": "阴性名词（-tion 结尾几乎全为阴性）；法国出行购物必背：une carte de réduction（打折卡/优惠卡）、bénéficier d’une réduction（享受优惠）、avoir une réduction sur + 商品。",
+    "family": [
+      {
+        "word": "réduire",
+        "zh": "减少、降低；缩小；使熬浓",
+        "relation": "派生动词",
+        "note": "对应核心动词，如 réduire sa consommation（减少消耗）"
+      },
+      {
+        "word": "réduit",
+        "zh": "减少的、优惠的、狭小的（阴性 réduite）",
+        "relation": "派生形容词",
+        "note": "买博物馆和景点票必认标签：tarif réduit（优惠票价）"
+      },
+      {
+        "word": "conduire",
+        "zh": "驾驶、引领、导致",
+        "relation": "同族词",
+        "note": "同源于拉丁语 dūcere（引导），con-（一起）+ duire → 带领驾驶"
+      },
+      {
+        "word": "traduire",
+        "zh": "翻译；体现",
+        "relation": "同族词",
+        "note": "同源于拉丁语 dūcere（引导），tra-（跨过）+ duire → 跨语转换"
+      }
+    ],
+    "contrast": {
+      "title": "「打折优惠」三剑客辨析",
+      "items": [
+        {
+          "fr": "une réduction",
+          "zh": "折扣、减价、优惠",
+          "diff": "最通用的减价词，适用于优惠卡、学生票、满减和商家让利（une réduction de 30 %）"
+        },
+        {
+          "fr": "les soldes",
+          "zh": "（夏/冬）法定打折季清仓",
+          "diff": "恒为阳性复数，专指法国政府每年冬夏两季规定日期内的全场清仓大甩卖"
+        },
+        {
+          "fr": "une promotion",
+          "zh": "限时促销活动（口语 une promo）",
+          "diff": "商家随时自行推出的特价推广，比如买二送一或周末特惠（en promotion）"
+        }
+      ]
+    }
+  },
+  "région": {
+    "breakdown": {
+      "formula": "拉丁语 regiō, regiōnem（方向、拉直的界线 → 划定的疆域，源自 regere「拉直、治理」）→ 法语 une région（地区、大区）",
+      "latin": "借自拉丁语 regiō（词根 regere「拉直、划界、统领」，与 règle 尺/规则、roi 国王、diriger 引导同出一源！）",
+      "parts": [
+        {
+          "piece": "rég-",
+          "meaning": "划界、引导、统领（拉丁语 regere）",
+          "en": "reg- / reign"
+        },
+        {
+          "piece": "-ion",
+          "meaning": "阴性名词后缀",
+          "en": "-ion"
+        }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "region / regional",
+        "note": "拼写和核心含义与英语完全一致；记住背后的拉丁动作 regere（画直线界定范围），就能把 région（大区）、règle（直尺/规则）和 roi（国王）串成一条清晰词根线！"
+      }
+    ],
+    "memoryImage": "古罗马测绘师拉直准绳（regere）在土地上划定疆界，圈出的整片风土人情就是 une région。在今天的法国，它既可以指笼统的「某个地区（la région parisienne 巴黎地区）」，更是法国最高一级的正式地方行政区「大区」（法国本土共 13 个大区，如布列塔尼、普罗旺斯，每个大区下辖若干个省 département）！",
+    "simpleTip": "阴性名词；「在某地区」固定用介词 dans（dans la région / dans cette région）；牢记法国地方区划从小到大：commune（市镇）< département（省）< région（大区）。",
+    "family": [
+      {
+        "word": "régional",
+        "zh": "地区的、大区的（阴性 régionale，阳性复数 régionaux）",
+        "relation": "派生形容词",
+        "note": "法国区域快车 TER 全称正是 Train Express Régional！"
+      },
+      {
+        "word": "une règle",
+        "zh": "规则；直尺",
+        "relation": "同族词",
+        "note": "同源于拉丁语 regere（拉直、治理）"
+      },
+      {
+        "word": "un roi",
+        "zh": "国王",
+        "relation": "同族词",
+        "note": "来自拉丁语 rēx（统治者），同样出自词根 regere"
+      }
+    ],
+    "contrast": {
+      "title": "法国地理区划「大区／省／街区」辨析",
+      "items": [
+        {
+          "fr": "une région",
+          "zh": "地区；法国最高级行政「大区」",
+          "diff": "面积最大，法国本土共 13 个大区（如 la Bretagne），负责区域铁路 TER 与高中等事务"
+        },
+        {
+          "fr": "un département",
+          "zh": "（法国行政）省",
+          "diff": "大区下辖的二级行政区，各有两位数字编号（如巴黎 75 省、罗讷河口省 13 省）"
+        },
+        {
+          "fr": "un quartier",
+          "zh": "街区、社区",
+          "diff": "城市内部充满生活气息的局部片区（如巴黎的 le Quartier latin 拉丁区）"
+        }
+      ]
+    }
+  },
+  "règle": {
+    "breakdown": {
+      "formula": "拉丁语 rēgula（木直尺 → 衡量对错的准则，源自 regere「拉直、引导」）→ 古法语 reule / regle → 法语 une règle（规则、直尺、例假）",
+      "latin": "半通俗借自拉丁语 rēgula（直尺、准绳；既是英语 rule / ruler 的源头，也是法语 régulier / réglementation 的亲祖宗！）",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "rule / ruler / regular",
+        "note": "一键打通英语三个高频词！拉丁语 rēgula 经古法语进入英语分化成了 rule（规则）和 ruler（直尺），学术词根则留作 regular（有规律的）；法语干脆用一个 une règle 把「直尺」和「规则」全包圆了！"
+      }
+    ],
+    "memoryImage": "拿出一把木直尺（une règle）在纸上画一条笔直的线：画图写字靠它量尺寸，社会生活、棋牌游戏和法语语法也靠这把无形的尺子定规矩，于是尺子就成了「规则（les règles du jeu）」。再加上女性生理期每月像尺规一样「按周期规律」到来，复数 les règles 在法语里也是最自然日常的「月经、例假」！",
+    "simpleTip": "阴性名词；三大必背固定表达：en règle（合规、证件手续齐全）、en règle générale（一般而言）、les règles du jeu（游戏规则）；指「例假」时必须用复数 avoir ses règles。",
+    "family": [
+      {
+        "word": "régler",
+        "zh": "调节、校准；解决；结账付款",
+        "relation": "派生动词",
+        "note": "注意重音变闭音符 é：régler un problème（解决问题）、régler l’addition（买单）"
+      },
+      {
+        "word": "un règlement",
+        "zh": "规章制度；付款结算",
+        "relation": "派生名词",
+        "note": "如 le règlement intérieur（内部规章）、un règlement par carte（刷卡支付）"
+      },
+      {
+        "word": "régulier",
+        "zh": "有规律的、定期的、规则的（阴性 régulière）",
+        "relation": "派生形容词",
+        "note": "保留了拉丁原貌 rēgul-，如 un verbe régulier（规则动词）"
+      },
+      {
+        "word": "la régularité",
+        "zh": "规律性、稳定性、准点率",
+        "relation": "派生名词",
+        "note": "如 la régularité des trains（列车准点率）"
+      }
+    ],
+    "contrast": {
+      "title": "「规则／法律／规章」辨析",
+      "items": [
+        {
+          "fr": "une règle",
+          "zh": "规则、准则；直尺",
+          "diff": "泛指具体条文、语法规则、游戏规则或生活惯例，同时指文具直尺"
+        },
+        {
+          "fr": "une loi",
+          "zh": "法律、法规；自然定律",
+          "diff": "国家立法机构颁布、具有最高强制效力的成文法律（respecter la loi 守法）"
+        },
+        {
+          "fr": "un règlement",
+          "zh": "成套规章制度；付款结算",
+          "diff": "某机构、学校、公寓或赛事制定的具体管理细则（le règlement intérieur）"
+        }
+      ]
+    }
+  },
+  "régularité": {
+    "breakdown": {
+      "formula": "régul(ier)（有规律的 ← 拉丁语 rēgulāris，来自 rēgula「尺子、规则」）+ -ité（阴性性质后缀）→ une régularité",
+      "latin": "由形容词 régulier 派生（追溯至拉丁语 rēgula「直尺、准绳」），加抽象后缀 -ité 表示「按规律稳定持续的状态」",
+      "parts": [
+        {
+          "piece": "régul-",
+          "meaning": "合乎尺规、有规律的（拉丁语 rēgula「尺/规则」）",
+          "en": "regular"
+        },
+        {
+          "piece": "-ité",
+          "meaning": "阴性抽象性质名词后缀",
+          "en": "-ity"
+        }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "regularity / regular",
+        "note": "完美同源（-ité ↔ -ity）。特别提醒法国生活高频场景：在火车站公告和法国铁路 SNCF 报告里，la régularité des trains 是固定专业表达，专门指列车的「准点率与运行稳定性」！"
+      }
+    ],
+    "memoryImage": "想象节拍器「滴答、滴答」绝不乱拍的稳定节奏，或是每天分毫不差准点进站的法国高铁——像用直尺（rēgula）量出来一样匀称、守时、持之以恒的特质，就是 la régularité。学语言最怕三天打鱼两天晒网，法语老师最常夸奖的学习品质正是 travailler avec régularité（有规律地坚持练习）！",
+    "simpleTip": "阴性名词；高频状语短语 avec régularité（有规律地、持之以恒地）相当于副词 régulièrement；交通语境翻成「准点率/运行稳定性」最地道，行政语境则指「合规性」。",
+    "family": [
+      {
+        "word": "régulier",
+        "zh": "有规律的、定期的、匀称的（阴性 régulière）",
+        "relation": "同族词",
+        "note": "核心形容词，如 un entraînement régulier（定期训练）"
+      },
+      {
+        "word": "régulièrement",
+        "zh": "有规律地、定期地、经常",
+        "relation": "派生副词",
+        "note": "日常对话高频副词，如 faire du sport régulièrement"
+      },
+      {
+        "word": "irrégulier",
+        "zh": "不规则的、不规律的（阴性 irrégulière）",
+        "relation": "反义词",
+        "note": "否定前缀 ir- + régulier，如 un verbe irrégulier（不规则动词）"
+      },
+      {
+        "word": "une règle",
+        "zh": "规则；直尺",
+        "relation": "同族词",
+        "note": "同一词根家族的起点名词"
+      }
+    ]
+  },
+  "remerciement": {
+    "breakdown": {
+      "formula": "remercier（感谢、道谢；由 re- + merci ← 拉丁语 mercēs「报酬、恩惠」构成）+ -ment（阳性动作/结果后缀）→ un remerciement",
+      "latin": "拉丁语 mercēs（报酬 → 教会拉丁语「恩惠、怜悯」）→ 法语 merci（谢谢）→ 动词 remercier → un remerciement（谢意、致谢辞）",
+      "parts": [
+        {
+          "piece": "re-",
+          "meaning": "回报、加强",
+          "en": "re-"
+        },
+        {
+          "piece": "merci-",
+          "meaning": "恩惠、谢意（merci ← 拉丁语 mercēs）",
+          "en": "mercy"
+        },
+        {
+          "piece": "-ment",
+          "meaning": "阳性动作或表达名词后缀",
+          "en": "-ment"
+        }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "mercy",
+        "note": "隐藏在词身中央的历史彩蛋：拉丁语 mercēs 原指「报酬」，后来演化成「恩慈、怜悯」，借入英语变成 mercy；而在法语里，古人说 « votre merci »（承蒙您的恩惠）久而久之成了日常的「谢谢 merci」，再派生出正式致谢名词 remerciement！"
+      }
+    ],
+    "memoryImage": "把口头上轻巧的一声 merci 认真写进邮件落款、装进答谢信封，或者印在毕业论文和书籍扉页的「致谢页」上，就变成了郑重温暖的 des remerciements。写正式法语邮件时，法国人特别偏爱用复数 « Avec tous mes remerciements »（谨致诚挚谢意），仿佛捧上一整束满满当当的谢意！",
+    "simpleTip": "阳性名词，实战中极常以复数 remerciements 出现；职场邮件必背套语：Avec mes remerciements anticipés（先致谢忱）、en remerciement de...（作为对……的答谢）。",
+    "family": [
+      {
+        "word": "remercier",
+        "zh": "感谢、向某人道谢（remercier quelqu’un de / pour）",
+        "relation": "派生动词",
+        "note": "直接母动词，切记直接及物接人：Je vous remercie（不是 à vous！）"
+      },
+      {
+        "word": "merci",
+        "zh": "谢谢、多谢",
+        "relation": "同族词",
+        "note": "法语最核心礼貌词，藏在 remerciement 的正中间"
+      }
+    ]
+  },
+  "repas": {
+    "breakdown": {
+      "formula": "拉丁语 pāstus（喂养、食物，源自 pāscere「放牧、喂食」）→ 古法语 repast（一顿餐食）→ 法语 un repas（一餐、正餐；s 不发音）",
+      "latin": "由前缀 re- + 古法语 past（食物 ← 拉丁语 pāstus）合成；早期拼作 repast，现代脱落了 t，词尾 s 永远静音 [ʁə.pa]！",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "repast / pasture",
+        "note": "英语书面词 repast（餐食）直接借自古法语 repast，甚至还完整保留了法语后来省掉的字母 t！同源于拉丁语 pāscere（喂食放牧）的还有英语 pasture（牧场）和 pastor（牧羊人/牧师）。"
+      }
+    ],
+    "memoryImage": "在法国文化里，un repas 绝不只是匆匆塞进肚子的燃料，而是一场坐下来好好分享的餐桌仪式：早午晚三餐总称 les trois repas de la journée，周末全家人围坐长桌聊上三个小时叫 un repas de famille，谈合作吃顿饭则是 un repas d’affaires！",
+    "simpleTip": "阳性名词，以 -s 结尾单复数完全同形（un repas / des repas），词尾 s 永不发音 [ʁə.pa]！「吃一顿饭」地道搭配 prendre un repas，「做饭」说 préparer le repas。",
+    "family": [
+      {
+        "word": "un plat",
+        "zh": "一道菜、主菜；盘子",
+        "relation": "相关词",
+        "note": "一顿饭（un repas）往往由前菜、主菜（un plat）和甜点组成（语义关联，非同源）"
+      },
+      {
+        "word": "le déjeuner",
+        "zh": "午餐、午饭",
+        "relation": "相关词",
+        "note": "法国一日三餐中的午间正餐（语义关联，非同源）"
+      },
+      {
+        "word": "le dîner",
+        "zh": "晚餐、晚饭",
+        "relation": "相关词",
+        "note": "法国最讲究轻松聚聊的晚间正餐（语义关联，非同源）"
+      }
+    ],
+    "contrast": {
+      "title": "「一餐／一道菜／食物」辨析",
+      "items": [
+        {
+          "fr": "un repas",
+          "zh": "一顿饭、正餐、饭局",
+          "diff": "指整场用餐过程或早午晚一整顿饭（trois repas par jour、un repas de famille）"
+        },
+        {
+          "fr": "un plat",
+          "zh": "一道菜、主菜",
+          "diff": "指餐桌上端上来的一道具体菜肴（un plat chaud 热菜、le plat du jour 今日特菜）"
+        },
+        {
+          "fr": "la nourriture",
+          "zh": "食物、食品、伙食（不可数）",
+          "diff": "泛指所有能吃的东西和食粮总称，不按「顿」计数"
+        }
+      ]
+    }
+  },
+  "repos": {
+    "breakdown": {
+      "formula": "晚期拉丁语 repausāre（停歇下来，由 re- + pausāre「暂停」）→ 法语 reposer → 逆生阳性名词 un repos（休息、静置；s 不发音）",
+      "latin": "词源彩蛋：reposer / repos 真正源自晚期拉丁语 pausāre（暂停，同 pause！），并非来自拉丁语 pōnere（放置），仅因拼写相近才在历史上与 poser 家族合流！",
+      "parts": [
+        {
+          "piece": "re-",
+          "meaning": "退回、舒缓下来",
+          "en": "re-"
+        },
+        {
+          "piece": "pos-",
+          "meaning": "停歇、暂停（晚期拉丁语 pausāre，同 pause）",
+          "en": "pause / repose"
+        }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "repose / pause",
+        "note": "英语典雅词 repose（静息、安歇）直接借自法语 repos；而藏在它骨子里的老祖宗正是天天用的 pause（暂停）——给忙碌的生活按下暂停键，就是 le repos！"
+      }
+    ],
+    "memoryImage": "忙完满满一周的工作，轻轻按下身心的「暂停键（pausāre）」：瘫在沙发上放空是人的「休息（un jour de repos 休息日）」；揉好可丽饼面糊盖上布静置半小时叫 laisser la pâte au repos；连机器待机、火山休眠也能用 au repos 来形容！",
+    "simpleTip": "阳性名词，词尾 s 静音读 [ʁə.po]；千万别和动词变位 je/il repose（带词尾 -e、发 [z] 音）混拼！必背表达：avoir besoin de repos（需要休息）、un jour de repos（休息日）、bon repos（好好休息）。",
+    "family": [
+      {
+        "word": "se reposer",
+        "zh": "休息、歇息",
+        "relation": "派生动词",
+        "note": "日常最常用的对应代动词：Repose-toi bien !（好好歇着！）"
+      },
+      {
+        "word": "reposer",
+        "zh": "放回；使得到休息；取决于（reposer sur）",
+        "relation": "同族词",
+        "note": "名词 repos 的直接母动词，注意与 se reposer 的及物区别"
+      },
+      {
+        "word": "reposant",
+        "zh": "令人放松的、使人安宁惬意的（阴性 reposante）",
+        "relation": "派生形容词",
+        "note": "如 un week-end reposant（让人彻底放松的周末）"
+      },
+      {
+        "word": "une pause",
+        "zh": "暂停、工间/课间小憩",
+        "relation": "同族词",
+        "note": "同源于晚期拉丁语 pausāre（暂停），是 repos 的亲兄弟！"
+      }
+    ],
+    "contrast": {
+      "title": "「休息／小憩／假期」辨析",
+      "items": [
+        {
+          "fr": "le repos",
+          "zh": "休息、休养、休息日",
+          "diff": "泛指身心暂停劳作的休养状态，以及每周例行休息日（jour de repos）"
+        },
+        {
+          "fr": "une pause",
+          "zh": "短暂小憩、工间/课间休息",
+          "diff": "指工作或学习中途停下来喘口气的小段空隙（faire une pause café 喝杯咖啡歇歇）"
+        },
+        {
+          "fr": "les vacances",
+          "zh": "假期、寒暑假、年假",
+          "diff": "恒为阴性复数，指连续多天甚至数周不用上班上学的正式长假"
+        }
+      ]
+    }
+  },
+  "restaurant": {
+    "breakdown": {
+      "formula": "动词 restaurer（使恢复元气、修复 ← 拉丁语 restaurāre）现在分词 restaurant（令人复原的）→ 凝固为阳性名词 un restaurant（餐馆）",
+      "latin": "拉丁语 restaurāre（重新建立、使恢复精力）→ 法语 restaurer → 现在分词 restaurant（最初指帮行人回血的「滋补高汤」，后指卖饭菜的馆子！）",
+      "parts": [
+        {
+          "piece": "restaur-",
+          "meaning": "修复、恢复精力（restaurer ← 拉丁语 restaurāre）",
+          "en": "restore"
+        },
+        {
+          "piece": "-ant",
+          "meaning": "现在分词转化的阳性名词后缀（令人……的）",
+          "en": "-ant"
+        }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "restaurant / restore",
+        "note": "英语的 restaurant 完完整整借自法语！把 restaurant 和英语 restore（恢复、复原）连起来，一眼看穿餐馆的浪漫起源——「让饿扁了的旅人恢复元气（restore）的地方」！"
+      }
+    ],
+    "memoryImage": "18 世纪的巴黎街头，饥寒交迫的行人推开店门，店主端上一碗热气腾腾的滋补高汤，专门帮人「恢复体力（restaurer）」，大家管这种回血热汤叫 un restaurant——久而久之，这家卖热汤热菜的小馆子就成了传遍全球的 restaurant！今天法国人约饭时更常亲切简称它 un resto！",
+    "simpleTip": "阳性名词；去馆子吃饭说 aller au restaurant / manger au restaurant；口语超高频简称 un resto（On va au resto ? 下馆子吗？）；法国大学食堂叫 le restaurant universitaire（简称 le RU）。",
+    "family": [
+      {
+        "word": "restaurer",
+        "zh": "修复（古迹/画作）；恢复精力（se restaurer 进餐）",
+        "relation": "派生动词",
+        "note": "源头动词，反身用法 se restaurer 意为「吃点东西补充体力」"
+      },
+      {
+        "word": "la restauration",
+        "zh": "餐饮业；文物修复",
+        "relation": "派生名词",
+        "note": "la restauration rapide 就是「快餐业」"
+      },
+      {
+        "word": "un restaurateur",
+        "zh": "餐馆老板、餐饮经营者；修复师（阴性 une restauratrice）",
+        "relation": "派生名词",
+        "note": "既可指开餐厅的店主，也可指修复名画古建筑的工匠"
+      },
+      {
+        "word": "un resto",
+        "zh": "餐馆、馆子（口语简称）",
+        "relation": "同族词",
+        "note": "法国日常朋友约饭出镜率极高，也常见于公益组织 les Restos du Cœur"
+      }
+    ],
+    "contrast": {
+      "title": "法国街头「餐馆／酒馆／咖啡馆」辨析",
+      "items": [
+        {
+          "fr": "un restaurant",
+          "zh": "餐馆、正餐厅",
+          "diff": "按正式午晚餐时段营业（通常 12h–14h、19h–22h），主打整套正餐菜品"
+        },
+        {
+          "fr": "une brasserie",
+          "zh": "法式全天候酒馆餐馆",
+          "diff": "最初指啤酒坊，如今是气氛热闹、几乎全天连续供餐的传统法式大众餐馆"
+        },
+        {
+          "fr": "un café",
+          "zh": "咖啡馆",
+          "diff": "主打咖啡饮品、牛角包和轻简餐，是法国人日常看报会友的城市客厅"
+        }
+      ]
+    }
+  },
+  "retard": {
+    "breakdown": {
+      "formula": "晚期拉丁语 retardāre（拖慢、推迟，由 re-「往后拉」+ tardus「缓慢的、晚的」）→ 法语 retarder → 逆生阳性名词 un retard（迟到、延误）",
+      "latin": "由动词 retarder 逆生而来，核心词根为拉丁语 tardus（迟缓的、晚的，同法语副词 tard「晚」）",
+      "parts": [
+        {
+          "piece": "re-",
+          "meaning": "向后拉拽、滞后",
+          "en": "re-"
+        },
+        {
+          "piece": "tard",
+          "meaning": "晚、迟缓（拉丁语 tardus）",
+          "en": "tardy"
+        }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "retard",
+        "falseFriend": true,
+        "note": "重大文化与用法警报！英语中 retard 作名词已演变成严重冒犯性的禁忌词；而在法语里 un retard 百分百是礼貌中性的日常高频词，专指「迟到、晚点、进度落后」（火车晚点、上班迟到天天说），放心大胆使用！"
+      },
+      {
+        "en": "tardy",
+        "note": "共享拉丁词根 tardus（迟缓），与法语 tard（晚）及 retard（迟到）一脉相承。"
+      }
+    ],
+    "memoryImage": "想象一只手把时钟指针「往后拽住（re- + tard）」：人没按约定时间赶到叫「迟到（être en retard）」，火车高铁比时刻表晚进站叫「晚点（avoir dix minutes de retard）」，学习或工程落下进度叫「滞后（prendre du retard）」，拼命补回来则是 rattraper son retard！",
+    "simpleTip": "阳性名词，词尾 d 静音 [ʁə.taʁ]；必背三大句型：être en retard（迟到）、avoir 15 minutes de retard（晚点/迟到 15 分钟，注意用动词 avoir）、avec du retard（推迟地）。反义是 être en avance（提前）和 être à l’heure（准时）。",
+    "family": [
+      {
+        "word": "retarder",
+        "zh": "推迟、耽搁；钟表走慢",
+        "relation": "派生动词",
+        "note": "Ma montre retarde de cinq minutes.（我的表慢了五分钟。）"
+      },
+      {
+        "word": "tard",
+        "zh": "晚、迟（副词）",
+        "relation": "同族词",
+        "note": "核心同源词，如 Il est tard（很晚了）、plus tard（稍后）"
+      },
+      {
+        "word": "tardif",
+        "zh": "迟来的、晚到的、晚熟的（阴性 tardive）",
+        "relation": "派生形容词",
+        "note": "如 une réaction tardive（迟来的反应）、un printemps tardif（晚来的春天）"
+      },
+      {
+        "word": "un retardataire",
+        "zh": "迟到者、落后者（阴性 une retardataire）",
+        "relation": "派生名词",
+        "note": "指总是姗姗来迟或最后才行动的人"
+      }
+    ],
+    "contrast": {
+      "title": "「迟到延误／提前／期限」辨析（含假朋友预警）",
+      "items": [
+        {
+          "fr": "un retard",
+          "zh": "迟到、晚点、进度落后",
+          "diff": "对应英语的 delay / lateness，常搭 être en retard、avoir dix minutes de retard"
+        },
+        {
+          "fr": "un délai",
+          "zh": "期限、所需时间、交货期",
+          "diff": "经典假朋友！不是英语的「延误 delay」，而是规定的「时限」（dans un délai de trois jours 三天之内）"
+        },
+        {
+          "fr": "une avance",
+          "zh": "提前、领先；预付款",
+          "diff": "与 retard 正相反：être en avance（提前到）、avoir de l’avance（进度超前）"
+        }
+      ]
+    }
+  },
+  "riz": {
+    "breakdown": {
+      "formula": "古东方稻米贸易词 → 古希腊语 óruza → 拉丁语 orȳza → 意大利语 riso / 古法语 ris → 法语 le riz（大米、米饭；z 不发音）",
+      "latin": "经地中海商路辗转传入的古希腊-拉丁借词 orȳza；16 世纪法语将词尾 s 改拼为 z，但 z 完全静音，读作 [ʁi]！",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "rice / risotto",
+        "note": "英语 rice、意式烩饭 risotto 和法语 le riz 是同一条古丝绸之路稻米词的三兄弟！注意法语 le riz 一词包揽生「大米」和熟「米饭」。"
+      }
+    ],
+    "memoryImage": "一粒雪白的稻米沿着古代丝绸之路一路西行，名字从悠长的 óruza 缩成精致可爱的三个字母 riz——神奇的是它读作 [ʁi]，和「我笑（je ris）」完全同音！看到一碗热腾腾的白米饭（un bol de riz）就开心得笑起来，想忘都忘不掉！",
+    "simpleTip": "阳性不可数名词，词尾 z 必须静音 [ʁi]！吃米饭用部分冠词 manger du riz；高频搭配：un bol de riz（一碗米饭）、un grain de riz（一粒米）、du riz complet（糙米）、du riz au lait（法式牛奶米布丁）。",
+    "family": [
+      {
+        "word": "une rizière",
+        "zh": "稻田、水稻田",
+        "relation": "派生名词",
+        "note": "riz + 场地后缀 -ière，如 les rizières en terrasses（梯田）"
+      },
+      {
+        "word": "un risotto",
+        "zh": "意式烩饭",
+        "relation": "同族词",
+        "note": "直接借自意大利语 riso（大米）的派生词，与法语 riz 亲缘同源"
+      }
+    ]
+  },
+  "robot": {
+    "breakdown": {
+      "formula": "捷克语 robota（苦役、强制劳作）→ 1920年捷克科幻剧《R.U.R.》首创新词 robot → 法语 un robot（机器人、厨房料理机；t 不发音）",
+      "latin": "法语里少见的斯拉夫语族现代国际借词（由捷克画家约瑟夫·恰佩克构想、作家卡雷尔·恰佩克借戏剧风靡全球）；词尾 t 在法语里静音读 [ʁɔ.bo]！",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "robot / robotics",
+        "note": "拼写与英语相同，但有两大法语特色：一是法语结尾 t 不发音 [ʁɔ.bo]；二是法国人家里厨房说的 un robot（全称 un robot de cuisine），通常指「多功能厨师机/料理机」，不是科幻人形机器人！"
+      }
+    ],
+    "memoryImage": "1920 年布拉格的剧场灯光亮起，帮人类扛下繁重「苦役（robota）」的人造机械劳工第一次登上舞台，从此全世界学会了 robot。如今在法国生活，它不仅活跃在科技工厂和扫地界（un robot aspirateur），更常稳稳坐在厨房台面上——法国家庭最爱用 un robot de cuisine 几秒钟打好南瓜浓汤或揉好面团！",
+    "simpleTip": "阳性名词，词尾 t 静音读 [ʁɔ.bo]（但派生词 robotique 里的 t 要清晰发音！）；记住法国厨房常见义 un robot de cuisine / ménager（料理机/厨师机），扫地机器人叫 un robot aspirateur。",
+    "family": [
+      {
+        "word": "la robotique",
+        "zh": "机器人技术、机器人学（作形容词「机器人的」）",
+        "relation": "派生名词",
+        "note": "这里的 t 清晰发音 [ʁɔ.bɔ.tik]"
+      },
+      {
+        "word": "robotiser",
+        "zh": "使机器人化、使自动化",
+        "relation": "派生动词",
+        "note": "如 robotiser une usine（使工厂自动化）"
+      }
+    ]
+  },
+  "roman": {
+    "breakdown": {
+      "formula": "通俗拉丁语 rōmānicē（用罗马民间白话）→ 古法语 romanz（通俗罗曼语 → 用白话写成的长篇故事）→ 法语 un roman（长篇小说）",
+      "latin": "源自拉丁语 Rōmānus（罗马的）；中世纪相对古典拉丁文（latīnē），用民间通俗罗曼语（romanz）写就的骑士叙事作品就称作 un roman，最终收束为现代「长篇小说」！",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "romance / Roman",
+        "falseFriend": true,
+        "note": "极易踩坑的英法语义分岔！英语 romance 借自古法语 romanz 后偏向「浪漫爱情」，而法语 un roman 泛指所有体裁的「长篇小说」（侦探、科幻、历史全叫 roman），真正对应英语里的 novel！（⚠️ 别把法语 une nouvelle 当成长篇小说，那是「短篇小说 / 消息」！）"
+      }
+    ],
+    "memoryImage": "中世纪城堡壁炉边，说书人放下枯燥的拉丁文羊皮卷，改用老百姓听得懂的民间白话（romanz）讲述跌宕起伏的传奇故事——「白话长篇故事」一步步演变成了今天的「长篇小说（un roman）」。平时朋友发来一屏幕超长文字消息，法国人还会笑着调侃：« Tu m’as écrit tout un roman ! »（你给我写了部大长篇啊！）",
+    "simpleTip": "作名词为阳性（un roman 长篇小说）；作形容词 roman / romane 指「罗曼语族的（les langues romanes）」或「罗马式建筑的（une église romane）」！牢记长短篇分工：un roman（长篇小说）vs une nouvelle（短篇小说）。",
+    "family": [
+      {
+        "word": "un romancier",
+        "zh": "小说家（阴性 une romancière）",
+        "relation": "派生名词",
+        "note": "专门创作长篇小说的作家，如 un célèbre romancier français"
+      },
+      {
+        "word": "romanesque",
+        "zh": "小说般的、富有传奇色彩的",
+        "relation": "派生形容词",
+        "note": "形容跌宕起伏、宛如小说情节的人生或故事"
+      },
+      {
+        "word": "romantique",
+        "zh": "浪漫的、浪漫主义的",
+        "relation": "同族词",
+        "note": "由 roman 衍生并经英语 romantic 回借，充满诗意情感色彩"
+      }
+    ],
+    "contrast": {
+      "title": "「长篇小说／短篇小说／童话故事」辨析",
+      "items": [
+        {
+          "fr": "un roman",
+          "zh": "长篇小说（对应英语 novel）",
+          "diff": "篇幅较长、人物与情节饱满的虚构作品，涵盖侦探（roman policier）、科幻等各类体裁"
+        },
+        {
+          "fr": "une nouvelle",
+          "zh": "短篇小说；消息、新闻",
+          "diff": "假朋友提醒！不是英语的 novel，而是结构精悍的「短篇小说」（short story），也常指消息"
+        },
+        {
+          "fr": "un conte",
+          "zh": "童话、民间传说、寓言故事",
+          "diff": "常带奇幻色彩与口头传统（un conte de fées 童话故事）"
+        }
+      ]
+    }
+  },
+  "route": {
+    "breakdown": {
+      "formula": "晚期拉丁语 (via) rupta（劈开出来的路，源自 rumpere「破开、劈开」）→ 古法语 rote → 法语 une route（公路、路线、路途）",
+      "latin": "省略名词 via（路）后保留阴性过去分词 rupta（破开的）；所以 route 和英语 rupture（破裂）、interrupt（打断）竟是亲戚——最初指在山林荒野中劈开的一条大道！",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "route / routine / rupture",
+        "note": "英语 route（路线）和 routine（日常惯例，原指走熟的老路）均直接借自法语；追溯拉丁语 rupta，它还与 rupture（破开）同源——都是硬生生「劈出一条通行之路」！"
+      }
+    ],
+    "memoryImage": "古代修路人挥动工具在丛林乱石里「劈开（rupta）」一条连接城镇的大道，这就是城外宽阔的「公路（la route）」。开车出发叫 prendre la route（上路），送别远行朋友最温暖的一句告别是 « Bonne route ! »（一路顺风！），走错方向或想岔了则是 faire fausse route！",
+    "simpleTip": "阴性名词；告别自驾或远行者必说 Bonne route !；记住路网分工：城际通车的大公路用 une route（高速 l’autoroute），城里两旁有房子商店的街道用 une rue，林间乡野窄小路用 un chemin。",
+    "family": [
+      {
+        "word": "une autoroute",
+        "zh": "高速公路",
+        "relation": "派生名词",
+        "note": "auto-（汽车）+ route，法国高速路标常标为 A1、A6 等"
+      },
+      {
+        "word": "routier",
+        "zh": "公路的、道路交通的；长途卡车司机（阴性 routière）",
+        "relation": "派生形容词",
+        "note": "常见搭配 la sécurité routière（道路交通安全）、une carte routière（公路图）"
+      },
+      {
+        "word": "une routine",
+        "zh": "日常惯例、千篇一律的生活套路",
+        "relation": "派生名词",
+        "note": "字面「反复走出的老路」，如 casser la routine（打破单调日常）"
+      }
+    ],
+    "contrast": {
+      "title": "「公路／街道／小路」辨析",
+      "items": [
+        {
+          "fr": "une route",
+          "zh": "公路、大道；路线、路途",
+          "diff": "多指城镇之外连接各地的通车大路，或抽象行程方向（en route 在路上、Bonne route 一路顺风）"
+        },
+        {
+          "fr": "une rue",
+          "zh": "（城镇里的）街道",
+          "diff": "指城市或村镇内两旁有房屋商铺的街巷，表达「在街上」固定用 dans la rue"
+        },
+        {
+          "fr": "un chemin",
+          "zh": "小路、小径；道路、途径",
+          "diff": "乡间、林间或山里较窄的步行路，也常用于比喻（en chemin 途中、le bon chemin 正路）"
+        }
+      ]
+    }
+  },
+  "rue": {
+    "breakdown": {
+      "formula": "拉丁语 rūga（皱纹、细长折痕 → 晚期拉丁语「两排房屋间的道路」）→ 古法语 rue → 法语 une rue（街道）",
+      "latin": "拉丁语 rūga 原指「皱褶、犁沟般的细线」，在晚期通俗拉丁语中形象转指城镇里夹在两排房屋中间的细长街道！（注意：与动词 se ruer「猛冲」← 拉丁语 ruere 完全不同源！）",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "street",
+        "note": "英语日常「街道」用来自拉丁语 strāta（铺石路）的 street，与法语 rue 不同源；记住在法语里说「在街上」必须用介词 dans（dans la rue），仿佛被两旁房屋稳稳围在里面！"
+      },
+      {
+        "en": "rue",
+        "falseFriend": true,
+        "note": "纯拼写撞车陷阱！英语里有个偏书面的动词 rue（懊悔，属日耳曼词源），和法语的阴性名词 une rue（街道）没有任何词源与语义关系。"
+      }
+    ],
+    "memoryImage": "从高空俯瞰一座法国老城，两排红瓦石头房子挤在一起，中间夹出一道细长的「大皱褶（rūga）」——走进这道充满面包香、咖啡香和脚步声的狭长空间，就是 une rue（街道）。因为整个人被两排楼房包在里面，所以法语说「在街上」永远是 dans la rue，绝不用 sur！",
+    "simpleTip": "阴性名词；必考介词铁律：「在街上」必须说 dans la rue（不是 sur la rue！）；报家庭住址时常省介词直说 J’habite rue Victor-Hugo 或 au 15, rue Pasteur；小巷弄堂叫 une ruelle。",
+    "family": [
+      {
+        "word": "une ruelle",
+        "zh": "小巷、胡同、窄弄堂",
+        "relation": "派生名词",
+        "note": "rue + 阴性指小后缀 -elle，描绘古镇里蜿蜒窄小的石板小巷"
+      },
+      {
+        "word": "un trottoir",
+        "zh": "人行道、街边便道",
+        "relation": "相关词",
+        "note": "街道两侧供行人步行的便道（语义场景关联，非同源）"
+      }
+    ],
+    "contrast": {
+      "title": "法国城市「街道／大道／环城大道」辨析",
+      "items": [
+        {
+          "fr": "une rue",
+          "zh": "普通街道",
+          "diff": "最常见的基础城镇道路，两旁林立民居与小店（dans la rue 在街上、une rue piétonne 步行街）"
+        },
+        {
+          "fr": "une avenue",
+          "zh": "林荫大道、主干大街",
+          "diff": "比 rue 更宽阔笔直，两侧常种有行道树，往往通向广场或城市地标"
+        },
+        {
+          "fr": "un boulevard",
+          "zh": "环城大道、宽阔大街",
+          "diff": "源自荷兰语「堡垒」，历史上多沿拆除后的古城墙修建，宽敞繁华（如 les Grands Boulevards）"
+        }
+      ]
+    }
+  },
+  "sac": {
+    "breakdown": {
+      "formula": "古闪米特语（麻布袋）→ 古希腊语 sákkos → 拉丁语 saccus（粗布袋、麻袋）→ 古法语 sac → 法语 un sac（袋子、随身包）",
+      "latin": "经地中海商船贸易传遍欧洲的古老词汇（拉丁语 saccus）；词尾 c 在现代法语中清晰发音 [sak]！",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "sack / sac",
+        "note": "直接同源于拉丁语 saccus！但用法宽窄差异很大：英语 sack 多指大麻袋、编织袋（平时背包手提包说 bag），而法语一个 un sac 统统搞定——从手提包、双肩包到购物袋、睡袋全用它！"
+      }
+    ],
+    "memoryImage": "把 un sac 想象成法语里万能的「软包积木」：背在背上就是双肩包（un sac à dos），拎在手里就是女式手提包（un sac à main），钻进去露营过夜就是睡袋（un sac de couchage），装垃圾就是垃圾袋（un sac poubelle）——出门远行前收拾行李叫 faire son sac！",
+    "simpleTip": "阳性名词，词尾 c 必须清晰发音 [sak]！记清介词规律：à 多表佩戴方式或用途（sac à dos / sac à main），de 表装的东西或场景（sac de sport / sac de couchage），en 表材质（un sac en toile 帆布袋）。",
+    "family": [
+      {
+        "word": "un sachet",
+        "zh": "小袋子、小包装、茶包",
+        "relation": "派生名词",
+        "note": "sac + 阳性指小后缀 -et，如 un sachet de thé（一袋茶包）"
+      },
+      {
+        "word": "une sacoche",
+        "zh": "挎包、公文包、自行车驮包",
+        "relation": "派生名词",
+        "note": "经意大利语 saccoccia 借入的同源词，常指装电脑或骑行用的硬挺挎包"
+      },
+      {
+        "word": "un sac à dos",
+        "zh": "双肩背包",
+        "relation": "固定搭配",
+        "note": "字面「背在背上的包」，学生与徒步旅行者必备"
+      }
+    ],
+    "contrast": {
+      "title": "「软包袋子／行李箱／小包装袋」辨析",
+      "items": [
+        {
+          "fr": "un sac",
+          "zh": "包、袋子（双肩包、手提包、购物袋等）",
+          "diff": "统称各类软质容器，涵盖日常随身包、购物袋与垃圾袋"
+        },
+        {
+          "fr": "une valise",
+          "zh": "行李箱、旅行箱",
+          "diff": "指有骨架或硬壳、适合长途出行拖拉的旅行箱（faire sa valise 整理行李箱）"
+        },
+        {
+          "fr": "un sachet",
+          "zh": "小袋、小包装袋",
+          "diff": "小巧轻薄的独立小袋，如 un sachet de thé（茶包）、un sachet de sucre（小糖包）"
+        }
+      ]
+    },
+    "derivedCollocations": [
+      {
+        "word": "un sac",
+        "pos": "阳性名词",
+        "intro": "法语日常最常用的「包与袋」组合，记住一套通吃出行与居家场景：",
+        "items": [
+          {
+            "fr": "un sac à dos",
+            "zh": "双肩背包"
+          },
+          {
+            "fr": "un sac à main",
+            "zh": "（女式）手提包、手袋"
+          },
+          {
+            "fr": "un sac de sport",
+            "zh": "运动包、健身包"
+          },
+          {
+            "fr": "un sac de couchage",
+            "zh": "（露营用）睡袋"
+          },
+          {
+            "fr": "un sac poubelle",
+            "zh": "垃圾袋"
+          },
+          {
+            "fr": "faire son sac",
+            "zh": "收拾背包、打包行囊"
+          }
+        ]
+      }
+    ]
+  },
+  "saison": {
+    "breakdown": {
+      "formula": "拉丁语 satiō, satiōnem（播种、农事好时令，源自 serere「播种」）→ 古法语 seson → 法语 une saison（季节、时令、季）",
+      "latin": "继承自拉丁语 satiō（播种时节）；古人最关心何时适合下种，于是「农事时令」先演变成春夏秋冬「四季」，再衍生出旅游淡旺季、赛季、剧集「季」以及动词 assaisonner「调味」！",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "season / seasonal",
+        "note": "英语 season 直接借自古法语 seson / saison！更绝的是，英语里 season（给食物调味）也源自古法语同族动词 assaisonner——本义正是「让食材达到最佳时令熟成风味」！"
+      }
+    ],
+    "memoryImage": "春风吹过农田，农夫看准天时撒下种子（satiō），这份「顺应天时的节点」就长成了今天的 saison。逛法国农贸市场，摊主最爱夸自家蔬果 « C’est de saison ! »（正应季！）；错峰去海边度假叫 hors saison（淡季）；周末窝在沙发追剧则是连刷一整季 toute la saison！",
+    "simpleTip": "阴性名词；生活出行必背四大高频表达：de saison（应季的、当季的）、hors saison（淡季的、反季的）、la haute / basse saison（旅游旺季/淡季）、la mi-saison（春秋换季时节）。",
+    "family": [
+      {
+        "word": "saisonnier",
+        "zh": "季节性的；季节工（阴性 saisonnière）",
+        "relation": "派生形容词",
+        "note": "如 un travail saisonnier（季节性工作）、les fruits saisonniers"
+      },
+      {
+        "word": "assaisonner",
+        "zh": "给菜肴调味、拌调料",
+        "relation": "派生动词",
+        "note": "冷门却超妙的亲生派生词：原指「使食物进入恰当时令风味」，如 assaisonner une salade（拌沙拉调味）！"
+      },
+      {
+        "word": "le printemps",
+        "zh": "春天、春季",
+        "relation": "相关词",
+        "note": "四季之首，注意介词用 au printemps（其余三季均用 en）"
+      }
+    ]
+  },
+  "salade": {
+    "breakdown": {
+      "formula": "通俗拉丁语 (herba) salāta（加盐拌过的嫩叶菜，源自拉丁语 sāl「盐」）→ 古普罗旺斯语/北意大利语 salada / salata → 法语 une salade",
+      "latin": "由拉丁语 sāl（盐）派生的通俗拉丁语 salāta（撒了盐的菜叶）经南方借入法语；和 le sel（盐）、salé（咸的）以及 un salaire（工资）竟然都是亲戚！",
+      "parts": [
+        {
+          "piece": "sal-",
+          "meaning": "盐、加盐调味（拉丁语 sāl「盐」）",
+          "en": "salt / salad"
+        },
+        {
+          "piece": "-ade",
+          "meaning": "源自南方罗曼语 -ata 的阴性名词后缀",
+          "en": "-ade"
+        }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "salad / salt",
+        "note": "英语 salad 借自法语 salade，和 salt（盐）、salary（工资）流着同一条「盐（sāl）」的血脉！但记住一个地道法语独有口语义：复数 des salades 指「胡扯、鬼话、瞎编的借口」（raconter des salades）！"
+      }
+    ],
+    "memoryImage": "古罗马人吃新鲜嫩绿叶菜时喜欢撒一点珍贵的盐和橄榄油，这道「加盐拌的生菜叶（herba salāta）」就成了今天的 salade！在法国，买一整颗生菜和在餐馆点拌好的沙拉都叫 une salade；而把真假是非胡乱拌在一起糊弄人的话，法国人则笑着叫它 raconter des salades（瞎编胡扯）！",
+    "simpleTip": "阴性名词；点菜买菜注意双义：去菜场说 acheter une salade 常指买「一整颗生菜」，餐厅点拌好的清口绿叶沙拉叫 une salade verte；装沙拉的大碗叫 un saladier。",
+    "family": [
+      {
+        "word": "un saladier",
+        "zh": "沙拉大碗、拌菜大盆",
+        "relation": "派生名词",
+        "note": "salade + 容器后缀 -ier，法国家庭餐桌常备大碗"
+      },
+      {
+        "word": "le sel",
+        "zh": "盐、食盐",
+        "relation": "同族词",
+        "note": "直接继承拉丁语 sāl，是 salade 的真正词源起点"
+      },
+      {
+        "word": "salé",
+        "zh": "咸的、加了盐的；价格昂贵的（阴性 salée）",
+        "relation": "同族词",
+        "note": "如 une crêpe salée（咸味可丽饼）、une addition salée（贵得肉疼的账单）"
+      },
+      {
+        "word": "un salaire",
+        "zh": "工资、薪水",
+        "relation": "同族词",
+        "note": "同样源自拉丁语 sāl（盐），原指古罗马发给士兵的「买盐津贴」！"
+      }
+    ]
+  },
+  "salaire": {
+    "breakdown": {
+      "formula": "拉丁语 salārium（购盐津贴 → 官兵薪俸，由 sāl「盐」+ -ārium 构成）→ 古法语 salaire → 法语 un salaire（工资、薪金）",
+      "latin": "源自拉丁语 sāl（盐）+ -ārium（补贴/用途后缀）；古代盐是保鲜保命的硬通货，古罗马的「盐钱」演变成了今天每月发到手的工资！",
+      "parts": [
+        {
+          "piece": "sal-",
+          "meaning": "盐（拉丁语 sāl，古代珍贵必需品）",
+          "en": "salt / sal-"
+        },
+        {
+          "piece": "-aire",
+          "meaning": "与……相关的补贴/名词后缀（拉丁语 -ārium）",
+          "en": "-ary"
+        }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "salary / salt",
+        "note": "英语 salary 直接借自古法语 salaire！记住「盐（sāl）→ 买盐钱（salārium）→ 工资（salaire）」，一下子把法语 le sel（盐）、salé（咸的）、une salade（沙拉）和 un salaire（工资）全串成一家人！"
+      }
+    ],
+    "memoryImage": "古罗马没有冰箱，食盐（sāl）就是能保存肉类、维持生命的硬通货。帝国定期发给士兵和官员的「购盐津贴（salārium）」，一路演化成了现代打工人的「工资（un salaire）」。在法国找工作谈薪水时，一定要看清两个决定钱包厚度的词：le salaire brut（税前工资）和真正落袋为安的 le salaire net（税后实发工资）！",
+    "simpleTip": "阳性名词（un salaire）；领工资最地道搭配 toucher un salaire 或 gagner un salaire；法国职场必认：salaire brut（税前）、salaire net（税后）、une augmentation de salaire（涨薪）。",
+    "family": [
+      {
+        "word": "un salarié",
+        "zh": "受薪员工、工薪族（阴性 une salariée）",
+        "relation": "派生名词",
+        "note": "法国劳动法与新闻里指代「企业雇员/上班族」的最常用词"
+      },
+      {
+        "word": "salarial",
+        "zh": "工资的、薪酬的（阴性 salariale，阳性复数 salariaux）",
+        "relation": "派生形容词",
+        "note": "如 les négociations salariales（薪酬谈判）、la masse salariale（工资总额）"
+      },
+      {
+        "word": "le sel",
+        "zh": "盐、食盐",
+        "relation": "同族词",
+        "note": "拉丁语 sāl 同源词根，揭开 salaire 的「盐钱」身世"
+      },
+      {
+        "word": "une salade",
+        "zh": "沙拉；生菜",
+        "relation": "同族词",
+        "note": "同样来自拉丁语 sāl（加盐拌的生菜），和 salaire 是趣味十足的词源双胞胎"
+      }
+    ],
+    "contrast": {
+      "title": "「工资／总收入／发薪工钱」辨析",
+      "items": [
+        {
+          "fr": "un salaire",
+          "zh": "工资、薪金（雇员定期薪水）",
+          "diff": "最正式标准，专指受雇于雇主按月领取的劳动报酬（salaire brut / net、toucher un salaire）"
+        },
+        {
+          "fr": "un revenu",
+          "zh": "收入、所得（常作复数 les revenus）",
+          "diff": "范围最广，涵盖工资、自由职业进账、房租、利息分红等全部经济来源（impôt sur le revenu 所得税）"
+        },
+        {
+          "fr": "une paie",
+          "zh": "薪水、工钱；发薪日",
+          "diff": "偏日常口语，最常见于固定搭配 une fiche de paie（工资条）、le jour de paie（发薪日）"
+        }
+      ]
+    }
+  },
+  "salle": {
+    "breakdown": {
+      "formula": "古法兰克语 *sal（城堡主厅、大厅，同德语 Saal）→ 古法语 sale → 法语 une salle（厅、专用功能房间；双写 l 以区别形容词 sale「脏的」）",
+      "latin": "源自日耳曼语族（古法兰克语 *sal「大厅」），并非拉丁词源！拼写中刻意双写 ll，把阴性名词 une salle（房间/厅）和同音形容词 sale（脏的）清晰分开！",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "salon / hall",
+        "note": "英语借自法语的 salon（沙龙、美发厅）正是 salle 的同源大号兄弟（经意大利语指大后缀 salone「大客厅」而来）！⚠️ 记住：法语 une salle 负责各类功能厅室，切勿拿 une chambre（卧室）去叫教室或客厅！"
+      }
+    ],
+    "memoryImage": "从中世纪领主城堡里宽敞明亮的主厅（*sal）走入现代生活，une salle 变成了法语最万能的「功能房间积木」：洗澡的房间是 salle de bain，吃饭的是 salle à manger，上课的是 salle de classe，撸铁健身的是 salle de sport，看电影的是 salle de cinéma，连医院候诊室都是 salle d’attente——记住一个 salle，一口气解锁整栋楼！",
+    "simpleTip": "阴性名词，务必双写 ll（une salle 厅/房间 vs 形容词 sale 脏的，读音完全同为 [sal]！）；牢记房屋三词分工：une salle（功能专用厅室）、une pièce（按间数算的「一间房」）、une chambre（专指睡觉的「卧室/客房」）。",
+    "family": [
+      {
+        "word": "un salon",
+        "zh": "客厅、起居室；沙龙；大型展览会",
+        "relation": "同族词",
+        "note": "源自意大利语 salone（大厅，同源于古法兰克语 *sal），既指家里客厅也指书展车展（le Salon du livre）"
+      },
+      {
+        "word": "sale",
+        "zh": "脏的、肮脏的；讨厌的（形容词）",
+        "relation": "易混词",
+        "note": "与 une salle 完全同音 [sal]，毫无词源关系但极易拼混，务必对比牢记！"
+      }
+    ],
+    "contrast": {
+      "title": "法语「房间」核心三词辨析",
+      "items": [
+        {
+          "fr": "une salle",
+          "zh": "功能厅室、大厅、专用房间",
+          "diff": "后面几乎总跟具体用途（salle de bain 浴室、salle de classe 教室、salle de sport 健身房）"
+        },
+        {
+          "fr": "une pièce",
+          "zh": "（住宅的）一间房、房间总数",
+          "diff": "租房买房数房间数量必用（un appartement de trois pièces 三室公寓），也指硬币或话剧"
+        },
+        {
+          "fr": "une chambre",
+          "zh": "卧室、酒店客房",
+          "diff": "专指有床供人睡觉休息的房间（une chambre d’hôtel 酒店房间），绝不用于教室或会议室"
+        }
+      ]
+    },
+    "derivedCollocations": [
+      {
+        "word": "une salle",
+        "pos": "阴性名词",
+        "intro": "法语最实用的「功能房间积木」，居家、校园与公共场所全覆盖：",
+        "items": [
+          {
+            "fr": "une salle de bain(s)",
+            "zh": "浴室、洗手间"
+          },
+          {
+            "fr": "une salle à manger",
+            "zh": "餐厅、饭厅"
+          },
+          {
+            "fr": "une salle de classe",
+            "zh": "教室"
+          },
+          {
+            "fr": "une salle de sport",
+            "zh": "健身房、体育馆（口语常简称 la salle）"
+          },
+          {
+            "fr": "une salle d’attente",
+            "zh": "候诊室、候车室"
+          },
+          {
+            "fr": "une salle de réunion",
+            "zh": "会议室"
+          },
+          {
+            "fr": "une salle de cinéma / concert",
+            "zh": "电影院影厅 / 音乐厅"
+          }
+        ]
+      }
+    ]
+  }
+}

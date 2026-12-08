@@ -94,15 +94,24 @@ export function buildWordHelpShards(data,bundle,wordKnowledge=null){
 }
 
 export function buildLookupIndex({data,bundle,wordKnowledge,enrollableKeys=[]}){
- const surface=Object.create(null);
- for(const [form,row] of Object.entries(wordKnowledge?.surfaceMap||{})){
-  if(!row?.lemma)continue;
-  surface[form]=row.reason?[row.lemma,row.pos||'',row.meaning||'',row.reason]:[row.lemma,row.pos||'',row.meaning||''];
- }
  const refs=Object.create(null);
  for(const [key,ref] of Object.entries(wordKnowledge?.references||{})){
   if(!ref?.lemma)continue;
   refs[key]=[ref.lemma,ref.pos||'',ref.summary||ref.meaning||''];
+ }
+ const surface=Object.create(null);
+ for(const [form,row] of Object.entries(wordKnowledge?.surfaceMap||{})){
+  if(!row?.lemma)continue;
+  const pos=row.pos||'',meaning=row.meaning||'';
+  const rk=bare(row.lemma);
+  const ref=refs[rk];
+  if(ref&&ref[0]===row.lemma&&ref[1]===pos&&ref[2]===meaning){
+   if(!row.reason)surface[form]=rk;
+   else if(row.reason===`句中形式 ${form} → ${row.lemma}`)surface[form]=[rk];
+   else surface[form]=[rk,row.reason];
+  }else{
+   surface[form]=row.reason?[row.lemma,pos,meaning,row.reason]:[row.lemma,pos,meaning];
+  }
  }
  const dataKeys=new Set((data.words||[]).map(w=>bare(w.word)));
  const known=new Set();

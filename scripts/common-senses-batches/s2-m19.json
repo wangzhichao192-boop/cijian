@@ -1,0 +1,185 @@
+{
+  "pantalon": {
+    "pos": "阳性名词（注意：单数即指「一条长裤」）",
+    "connection": "法语把两条裤腿视为一件整体衣物，因此一条长裤用阳性单数 un pantalon（不像英语 trousers/pants 用复数）。",
+    "senses": [
+      { "meaning": "长裤（单数指一条裤子）", "pattern": "un pantalon noir / porter un pantalon / essayer un pantalon", "fr": "Il fait plus frais ce matin, j’ai mis un pantalon chaud et un pull.", "zh": "今天早上凉快多了，我穿了一条厚长裤和一件毛衣。", "form": "pantalon" }
+    ]
+  },
+  "papier": {
+    "pos": "阳性名词",
+    "connection": "从书写印刷用的材质「纸张」，延伸为贴墙的「壁纸（papier peint）」，在复数形式 les papiers 里则高频指代「官方身份证件」。",
+    "senses": [
+      { "meaning": "纸、纸张；包装纸/壁纸", "pattern": "une feuille de papier / du papier recyclé / du papier peint（壁纸）", "fr": "Est-ce que tu as une petite feuille de papier pour noter son numéro ?", "zh": "你有一小张纸能记一下他的号码吗？", "form": "papier" },
+      { "meaning": "（复数 les papiers）身份证件、官方证明文件", "pattern": "les papiers d’identité / avoir ses papiers sur soi", "fr": "Vérifie bien que tu as tous tes papiers avant de partir à l’aéroport.", "zh": "去机场前好好检查一下你的证件是不是都带齐了。", "form": "papiers" }
+    ]
+  },
+  "paravent": {
+    "pos": "阳性名词",
+    "connection": "字面「挡风板」，日常指可折叠移动用来隔断空间或挡风的「屏风」，偶尔比喻用来遮掩真相的「幌子」。",
+    "senses": [
+      { "meaning": "屏风、折扇隔断、挡风板", "pattern": "un paravent en bois / derrière un paravent", "fr": "Ils ont installé un joli paravent en bois pour séparer le bureau du salon.", "zh": "他们摆了一架漂亮的木头屏风，把书房区域和客厅隔开。", "form": "paravent" }
+    ]
+  },
+  "parent": {
+    "pos": "阳性名词（阴性 une parente）",
+    "connection": "与英语不同：单数 un parent 在日常法语中主要指「亲戚、亲属」，也可在正式语境指「父母一方」；复数 les parents 则多指「父母」。",
+    "senses": [
+      { "meaning": "亲属、亲戚（单数常见义）", "pattern": "un parent proche / un parent éloigné（近亲/远亲）", "fr": "Pour son mariage, elle a invité ses amis et plusieurs parents venus de Lyon.", "zh": "婚礼上她邀请了自己的朋友和几位从里昂赶来的亲戚。", "form": "parents" },
+      { "meaning": "父母之一、家长（多见于学校或行政用语）", "pattern": "un parent d’élève（学生家长）/ un parent seul（单亲家长）", "fr": "Au moins un parent doit signer cette autorisation avant la sortie scolaire.", "zh": "校外参观前，至少要有一位家长在这份同意书上签字。", "form": "parent" }
+    ]
+  },
+  "parents": {
+    "pos": "阳性复数名词",
+    "connection": "日常交流中加所有格（mes / tes / ses parents）或定冠词（les parents），默认指「父母、双亲」。",
+    "senses": [
+      { "meaning": "父母、双亲", "pattern": "mes parents / habiter chez ses parents / les parents d’élèves", "fr": "Dimanche, je vais déjeuner chez mes parents en banlieue.", "zh": "周日我去郊区我爸妈家吃午饭。", "form": "parents" }
+    ]
+  },
+  "passager": {
+    "pos": "阳性名词 / 形容词（阴性 passagère）",
+    "connection": "源自「经过（passage）」：指人时是旅途中搭乘交通工具的「乘客」，形容事物时则是匆匆经过、很快消散的「短暂的、暂时的」。",
+    "senses": [
+      { "pos": "名词·人称", "meaning": "乘客、旅客（阴性 une passagère）", "pattern": "les passagers du train / de l’avion / du bateau", "fr": "Les passagers du vol pour Marseille sont priés de se présenter à la porte douze.", "zh": "前往马赛航班的乘客请前往十二号登机口。", "form": "passagers" },
+      { "pos": "形容词", "meaning": "短暂的、暂时的、一阵子的（阴性 passagère）", "pattern": "une pluie passagère / une fatigue passagère", "fr": "Ne t’inquiète pas, ce n’est qu’une petite averse passagère, le soleil revient déjà.", "zh": "别担心，这只是一阵短促的阵雨，太阳马上就出来了。", "form": "passagère" }
+    ]
+  },
+  "passant": {
+    "pos": "阳性名词 / 形容词（阴性 passante）",
+    "connection": "源自 passer（走过）：作名词指街头路过的「行人、路人」，作形容词修饰街道时指「行人络绎不绝的、热闹的」。",
+    "senses": [
+      { "pos": "名词·人称", "meaning": "行人、过路人（阴性 une passante）", "pattern": "demander à un passant / les passants dans la rue", "fr": "Comme mon téléphone n’avait plus de batterie, j’ai demandé mon chemin à un passant.", "zh": "因为我手机没电了，我就向一位路人问了路。", "form": "passant" },
+      { "pos": "形容词", "meaning": "（街道、地段）行人多的、热闹繁华的（阴性 passante）", "pattern": "une rue passante / un quartier très passant", "fr": "Cette petite librairie est idéalement située dans une rue très passante.", "zh": "这家小书店位置极佳，开在一条人来人往的热闹街上。", "form": "passante" }
+    ]
+  },
+  "patient": {
+    "pos": "阳性名词 / 形容词（阴性 patiente）",
+    "connection": "同源于拉丁语「承受、忍耐（patī）」：在医疗场合指接受诊治的「患者」，作性格形容词指沉得住气的「有耐心的」。",
+    "senses": [
+      { "pos": "名词·人称", "meaning": "患者、就诊病人（阴性 une patiente）", "pattern": "recevoir un patient / rassurer une patiente", "fr": "Cette dentiste prend toujours le temps de bien expliquer chaque soin à ses patients.", "zh": "这位牙医总是耐心花时间向她的患者把每项治疗解释清楚。", "form": "patients" },
+      { "pos": "形容词", "meaning": "耐心的、沉得住气的（阴性 patiente，反义 impatient）", "pattern": "être patient avec qqn / rester patient", "fr": "Il faut être très patient quand on apprend à jouer d’un nouvel instrument.", "zh": "学习一门新乐器的时候必须非常有耐心。", "form": "patient" }
+    ]
+  },
+  "pâtisserie": {
+    "pos": "阴性名词",
+    "connection": "由 pâte（面团）衍生出三层紧密相连的意思：卖甜点的「糕点店」、柜台里的「精致甜点」、以及烘焙这门「西点手艺」。",
+    "senses": [
+      { "meaning": "糕点店、甜品店", "pattern": "aller à la pâtisserie / une boulangerie-pâtisserie", "fr": "J’adore l’odeur du beurre chaud quand je passe devant cette pâtisserie.", "zh": "每次路过这家糕点店，我都超爱那股温热的黄油香气。", "form": "pâtisserie" },
+      { "meaning": "（可数）糕点、法式甜点；（不可数）西点烘焙手艺", "pattern": "acheter des pâtisseries / faire de la pâtisserie", "fr": "Le week-end, il adore faire de la pâtisserie et tester de nouvelles recettes de tartes.", "zh": "周末他特别喜欢做烘焙甜点，尝试各种新的水果挞配方。", "form": "pâtisserie" }
+    ]
+  },
+  "patron": {
+    "pos": "阳性名词（阴性 une patronne）",
+    "connection": "日常最核心含义是发工资管事的「老板、东家」（≠ 英语「顾客」）；在裁缝手艺里还保留了原始「样板」义，指「服装裁剪纸样」。",
+    "senses": [
+      { "meaning": "老板、雇主、店主（阴性 une patronne）", "pattern": "le patron du café / mon patron / travailler pour un bon patron", "fr": "Le patron de ce petit bistro connaît presque tous ses habitués par leur prénom.", "zh": "这家小餐馆的老板几乎叫得出所有熟客的名字。", "form": "patron" },
+      { "meaning": "（缝纫裁剪）纸样、样板", "pattern": "un patron de couture / suivre un patron", "fr": "Ma tante coud ses propres robes en suivant des patrons anciens.", "zh": "我阿姨照着老式裁剪纸样自己缝裙子。", "form": "patrons" }
+    ]
+  },
+  "pays": {
+    "pos": "阳性名词（单复数同形，读 [pe.i]）",
+    "connection": "源自拉丁语「乡区（pāgus）」，大可指整个主权「国家」，小可指拥有共同地域风貌与文化的「地区、故乡」。",
+    "senses": [
+      { "meaning": "国家（地理与日常交流首选）", "pattern": "un pays étranger / voyager dans un autre pays / les Pays-Bas（荷兰）", "fr": "Quel pays aimerais-tu visiter en priorité l’année prochaine ?", "zh": "明年你最想优先去哪个国家旅游？", "form": "pays" },
+      { "meaning": "地区、地方、故乡", "pattern": "le Pays basque / le mal du pays（思乡）/ un fromage du pays（本地特产奶酪）", "fr": "Après deux ans à l’étranger, il commence parfois à avoir un peu le mal du pays.", "zh": "在国外待了两年后，他有时开始有点想家了。", "form": "pays" }
+    ]
+  },
+  "paysage": {
+    "pos": "阳性名词",
+    "connection": "从眼前铺开的自然或人文「风景、景观」，引申到艺术中的「风景画」和摄影排版中的「横向（横屏）格式」。",
+    "senses": [
+      { "meaning": "风景、景色、景观", "pattern": "un beau paysage / admirer le paysage / un paysage de montagne", "fr": "Depuis la fenêtre du train, on admire un magnifique paysage de collines vertes.", "zh": "从火车车窗望出去，可以欣赏到一片壮丽的青山风景。", "form": "paysage" },
+      { "meaning": "（摄影、打印排版）横向格式、横屏模式（反义 portrait 竖向）", "pattern": "en mode paysage / au format paysage", "fr": "Tourne ton téléphone en mode paysage pour mieux voir toute la vallée sur la photo.", "zh": "把手机横过来调成横屏模式，这样照片里能更好地拍下整片山谷。", "form": "paysage" }
+    ]
+  },
+  "pelouse": {
+    "pos": "阴性名词",
+    "connection": "专指人工修剪养护的平整绿草地——庭院或公园「草坪」，以及足球/橄榄球场的「草皮」。",
+    "senses": [
+      { "meaning": "草坪；体育场草皮", "pattern": "tondre la pelouse（割草坪）/ s’asseoir sur la pelouse / Pelouse interdite", "fr": "Au printemps, les étudiants aiment lire et pique-niquer sur la grande pelouse du parc.", "zh": "春天的时候，学生们喜欢在公园的大草坪上看书野餐。", "form": "pelouse" }
+    ]
+  },
+  "père": {
+    "pos": "阳性名词",
+    "connection": "核心义是家庭中的「父亲」，在文化称谓里也见于「圣诞老人（le Père Noël）」「神父」及某领域的「奠基之父」。",
+    "senses": [
+      { "meaning": "父亲、爸爸（向他人提及常用 mon père）", "pattern": "mon père / un père de famille / le Père Noël（圣诞老人）", "fr": "C’est mon père qui m’a appris à faire du vélo quand j’avais six ans.", "zh": "是我爸爸在我六岁的时候教会我骑自行车的。", "form": "père" }
+    ]
+  },
+  "période": {
+    "pos": "阴性名词",
+    "connection": "指时间轴上界定清晰的一段「时期、阶段」，或周期性往复的「周期、旺季/淡季」。",
+    "senses": [
+      { "meaning": "时期、时段、阶段", "pattern": "une période difficile / la période des examens / une période d’essai（试用期）", "fr": "Juillet et août forment la période la plus animée dans cette petite station balnéaire.", "zh": "七月和八月是这座海滨小城最热闹的时段。", "form": "période" }
+    ]
+  },
+  "personnage": {
+    "pos": "阳性名词（恒阳性，不因角色性别变阴性）",
+    "connection": "最常指书籍、戏剧或影视作品里的「人物角色」，也可指历史上或现实中极具分量或个性的「知名人物/妙人」。",
+    "senses": [
+      { "meaning": "（小说、戏剧、电影的）人物、角色", "pattern": "le personnage principal（主角）/ un personnage secondaire", "fr": "Dans cette pièce de théâtre, mon personnage préféré est le vieux libraire malicieux.", "zh": "在这部话剧里，我最喜欢的角色是那位机灵的老书店老板。", "form": "personnage" },
+      { "meaning": "（历史或现实中的）大人物、有特色的人物", "pattern": "un personnage historique / un personnage célèbre", "fr": "Ce documentaire raconte la vie d’un personnage historique encore trop peu connu.", "zh": "这部纪录片讲述了一位至今仍鲜为人知的历史人物的生平。", "form": "personnage" }
+    ]
+  },
+  "personne": {
+    "pos": "阴性名词 / 否定代词",
+    "connection": "带冠词作名词时恒为阴性「人、个人」；不带冠词搭配 ne（或单独回答）时摇身变为否定代词「没有人」。",
+    "senses": [
+      { "pos": "名词·阴性", "meaning": "人、个人（无论男女均用阴性配合）", "pattern": "une personne / une table pour quatre personnes / en personne（亲自）", "fr": "Bonjour, nous aimerions réserver une table pour trois personnes ce soir.", "zh": "您好，我们想预订今晚三位客人的位子。", "form": "personnes" },
+      { "pos": "否定代词", "meaning": "没有人、谁也不（搭配 ne … personne，作主语按阳性单数变位）", "pattern": "ne … personne / Personne ne … / Il n’y a personne", "fr": "J’ai sonné deux fois à la porte, mais personne n’a répondu.", "zh": "我按了两次门铃，但没有人应门。", "form": "personne" }
+    ]
+  },
+  "personnel": {
+    "pos": "阳性集合名词 / 形容词（阴性 personnelle）",
+    "connection": "作集合名词指公司、酒店或医院的「全体工作人员」（单数统称），作形容词则指属于私人的「个人的、亲身的」。",
+    "senses": [
+      { "pos": "名词·阳性（集合单数）", "meaning": "全体员工、工作人员", "pattern": "le personnel de l’hôtel / un membre du personnel / réservé au personnel", "fr": "Tout le personnel de l’hôpital a été très attentif et bienveillant avec nous.", "zh": "医院全体医护工作人员对我们都非常细心周到。", "form": "personnel" },
+      { "pos": "形容词", "meaning": "个人的、私人的（阴性 personnelle）", "pattern": "un avis personnel / des affaires personnelles / un ordinateur personnel", "fr": "À titre personnel, je préfère travailler dans un espace calme le matin.", "zh": "就我个人而言，我更喜欢早上在安静的空间里工作。", "form": "personnel" }
+    ]
+  },
+  "perturbation": {
+    "pos": "阴性名词",
+    "connection": "核心都是「打乱正常秩序」：交通广播里指「运行受扰/延误」，气象预报里指带来阴雨大风的「低压天气系统」。",
+    "senses": [
+      { "meaning": "干扰、混乱、（交通）运行受扰", "pattern": "des perturbations sur la ligne / provoquer des perturbations", "fr": "En raison de travaux sur les voies, des perturbations sont annoncées ce week-end.", "zh": "由于铁轨施工，本周末预计会出现运行受扰。", "form": "perturbations" },
+      { "meaning": "（气象）天气扰动、带来风雨的低压槽", "pattern": "une perturbation pluvieuse / l’arrivée d’une perturbation", "fr": "Une nouvelle perturbation venue de l’Atlantique apportera de la pluie dès demain.", "zh": "一股来自大西洋的新低压天气系统将从明天起带来降雨。", "form": "perturbation" }
+    ]
+  },
+  "peur": {
+    "pos": "阴性名词",
+    "connection": "表示内心的「害怕、恐惧、担心」，法语用 avoir peur 表示自己怕，用 faire peur à 表示吓到别人。",
+    "senses": [
+      { "meaning": "害怕、恐惧、惊怕", "pattern": "avoir peur de / faire peur à qqn / de peur de + 不定式（生怕）", "fr": "Mon petit frère n’a plus du tout peur de nager dans le grand bassin.", "zh": "我弟弟现在一点也不怕在深水池里游泳了。", "form": "peur" }
+    ]
+  },
+  "pharmacie": {
+    "pos": "阴性名词",
+    "connection": "既指街头带绿色十字标志的「药房」，也指「药学专业」及家中存放常备药的「医药箱」。",
+    "senses": [
+      { "meaning": "药房、药店；家庭药箱", "pattern": "aller à la pharmacie / une pharmacie de garde（值班药房）", "fr": "Je passe vite à la pharmacie acheter des pansements avant qu’elle ferme.", "zh": "趁药房还没关门，我赶紧去买点创可贴。", "form": "pharmacie" },
+      { "meaning": "药学（学科专业）", "pattern": "faire des études de pharmacie", "fr": "Sa grande sœur termine sa dernière année d’études de pharmacie à Bordeaux.", "zh": "她姐姐正在波尔多读药学专业的最后一年。", "form": "pharmacie" }
+    ]
+  },
+  "phonétique": {
+    "pos": "阴性名词 / 形容词",
+    "connection": "围绕人声发音系统：作名词指「语音学」及语言教材中的「语音训练」，作形容词指「语音的、表音的」。",
+    "senses": [
+      { "pos": "名词·阴性", "meaning": "语音学；教材中的语音练习板块", "pattern": "un cours de phonétique / travailler sa phonétique", "fr": "Ce semestre, nous faisons vingt minutes de phonétique au début de chaque cours.", "zh": "这学期每次课一开始我们都要练二十分钟语音。", "form": "phonétique" },
+      { "pos": "形容词", "meaning": "语音的、音标的", "pattern": "une transcription phonétique / l’alphabet phonétique", "fr": "Ce dictionnaire indique toujours la transcription phonétique juste à côté du mot.", "zh": "这本词典总是在单词旁边直接标出国际音标。", "form": "phonétique" }
+    ]
+  },
+  "photo": {
+    "pos": "阴性名词（photographie 的常用简称）",
+    "connection": "日常交流中远比全称 photographie 常用，涵盖实体或电子「照片」以及「摄影」活动。",
+    "senses": [
+      { "meaning": "照片、相片；摄影（faire de la photo）", "pattern": "prendre une photo / un appareil photo（相机）/ une photo d’identité（证件照）", "fr": "Nous avons pris une belle photo de groupe devant la cathédrale au coucher du soleil.", "zh": "日落时分我们在大教堂前拍了一张漂亮的合照。", "form": "photo" }
+    ]
+  },
+  "phrase": {
+    "pos": "阴性名词",
+    "connection": "指语法完整的一句「句子」（≠ 英语「短语 phrase」），日常也泛指口头或书面的「一句话」。",
+    "senses": [
+      { "meaning": "句子、一句话（= 英语 sentence）", "pattern": "faire une phrase / une phrase courte / répéter la phrase", "fr": "Pouvez-vous répéter la dernière phrase un peu plus lentement, s’il vous plaît ?", "zh": "请问您能把最后那句话稍微慢一点再重复一遍吗？", "form": "phrase" }
+    ]
+  }
+}

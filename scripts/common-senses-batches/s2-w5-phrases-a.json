@@ -1,0 +1,402 @@
+{
+  "/ une après-midi": {
+    "pos": "名词·阳性或阴性",
+    "connection": "指中午饭后到傍晚之间的「下午」；法语中阳性 un après-midi 与阴性 une après-midi 均正确常用，复数形式不变（des après-midi）。",
+    "senses": [
+      { "meaning": "下午、午后（阳性 un 或阴性 une 均可，复数不变形）", "pattern": "cet après-midi / une belle après-midi / tous les après-midi", "fr": "Cet après-midi, nous allons lire tranquillement au parc après le déjeuner.", "zh": "今天下午吃过午饭后，我们去公园安静地看会儿书。", "form": "après-midi" }
+    ]
+  },
+  "/ une élève": {
+    "pos": "名词·阴阳同形",
+    "connection": "专指幼儿园、小学、初中、高中在读学生及各类技能课程学员（大学在读生则用 un étudiant / une étudiante）。",
+    "senses": [
+      { "meaning": "中小学生；课程学员（靠冠词 un / une 区分性别）", "pattern": "un bon élève / une élève sérieuse / les élèves de la classe", "fr": "Les élèves de cette classe préparent une petite pièce de théâtre pour la fin de l’année.", "zh": "这个班的学生们正在为年底排练一部小话剧。", "form": "élèves" }
+    ]
+  },
+  "/ une fleuriste": {
+    "pos": "名词·阴阳同形",
+    "connection": "指卖花、插花的花艺师与花店老板；法语中表示「去花店」习惯直接说 aller chez le fleuriste。",
+    "senses": [
+      { "meaning": "花商、花艺师；花店（chez le fleuriste）", "pattern": "chez le fleuriste / un bouquet de chez la fleuriste", "fr": "En rentrant du travail, je vais passer chez le fleuriste acheter des tulipes pour maman.", "zh": "下班回家路上，我去花店给妈妈买一束郁金香。", "form": "fleuriste" }
+    ]
+  },
+  "/ une journaliste": {
+    "pos": "名词·阴阳同形",
+    "connection": "指在报社、电台、电视台或网络媒体从事采访与撰稿的「记者」，男女同形只换冠词。",
+    "senses": [
+      { "meaning": "记者、新闻工作者（un / une journaliste）", "pattern": "une journaliste de radio / un article de journaliste", "fr": "La journaliste a posé trois questions très précises à la maire après la conférence.", "zh": "发布会结束后，女记者向市长提了三个非常切中要害的问题。", "form": "journaliste" }
+    ]
+  },
+  "/ une malade": {
+    "pos": "名词·阴阳同形",
+    "connection": "由形容词 malade 名词化而来，指身体欠佳、正在生病的人（强调患病状态，医患就诊关系则更常用 un patient）。",
+    "senses": [
+      { "meaning": "病人、生病的人（un / une malade）", "pattern": "rendre visite à un malade / soigner les malades", "fr": "Les infirmiers veillent attentivement sur chaque malade tout au long de la nuit.", "zh": "护士们整夜细心照看着每一位病人。", "form": "malade" }
+    ]
+  },
+  "/ une médecin": {
+    "pos": "名词·阳性或阴性",
+    "connection": "指持有执业资格的「医生」，传统作阳性 un médecin，当代法语也通用阴性 une médecin；说「去看医生」习惯说 aller chez le médecin。",
+    "senses": [
+      { "meaning": "医生、医师（看病固定说 aller chez le médecin）", "pattern": "aller chez le médecin / un médecin généraliste（全科医生）", "fr": "Si ta toux ne passe pas d’ici jeudi, prends vite rendez-vous chez le médecin.", "zh": "如果你的咳嗽到周四还没好，赶紧去医生那儿挂个号吧。", "form": "médecin" }
+    ]
+  },
+  "/ une secrétaire": {
+    "pos": "名词·阴阳同形",
+    "connection": "日常指负责文书、日程和接待的「秘书、行政助理」，也可指政党或国际组织的「秘书长（secrétaire général）」。",
+    "senses": [
+      { "meaning": "秘书、行政助理；秘书长", "pattern": "la secrétaire du directeur / le secrétaire général", "fr": "La secrétaire m’a confirmé par courriel l’heure exacte de notre entretien.", "zh": "秘书通过邮件向我确认了面试的确切时间。", "form": "secrétaire" }
+    ]
+  },
+  "/ une touriste": {
+    "pos": "名词·阴阳同形",
+    "connection": "指外出观光游览的「游客、旅行者」，男女同形靠冠词区分；口语里 en touriste 还可调侃「毫无准备、像来旅游一样」。",
+    "senses": [
+      { "meaning": "游客、观光客（un / une touriste）", "pattern": "accueillir les touristes / en touriste（口语：毫无准备地）", "fr": "En été, des milliers de touristes viennent photographier les vieux ponts de la ville.", "zh": "夏天有成千上万的游客前来拍摄这座城市的古桥。", "form": "touristes" }
+    ]
+  },
+  "à ce moment-là": {
+    "pos": "时间副词短语",
+    "connection": "用指示词 ce + -là 把时间锚定在叙述中的过去或假设「那一刻、那时」（对比表示眼下的 en ce moment）。",
+    "senses": [
+      { "meaning": "在那个时候、就在那一刻", "pattern": "À ce moment-là, + 句子（常配未完成过去时或复合过去时）", "fr": "À ce moment-là, la pluie s’est arrêtée et un bel arc-en-ciel est apparu.", "zh": "就在那一刻，雨停了，天边出现了一道美丽的彩虹。", "form": "moment-là" }
+    ]
+  },
+  "à cette époque-là": {
+    "pos": "时间副词短语",
+    "connection": "回望较早的历史阶段或个人往昔岁月，表示「在那个年代、当年」，常与未完成过去时（imparfait）连用描写背景习惯。",
+    "senses": [
+      { "meaning": "在那个年代、当年、当时", "pattern": "À cette époque-là, + 未完成过去时", "fr": "À cette époque-là, presque personne n’avait encore de téléphone portable.", "zh": "在那个年代，几乎还没有人拥有手机。", "form": "époque-là" }
+    ]
+  },
+  "à côté de": {
+    "pos": "介词短语",
+    "connection": "核心表空间相邻「在……旁边」（注意 de 与 le/les 缩合为 du/des），口语也常引申为「跟……相比」或「偏离要点（à côté de la plaque）」。",
+    "senses": [
+      { "meaning": "在……旁边、紧挨着……", "pattern": "à côté du / de la / de l’ / des + 名词", "fr": "La petite boulangerie se trouve juste à côté de la pharmacie verte.", "zh": "那家小面包店就在绿色药房的正旁边。", "form": "côté" },
+      { "meaning": "与……相比；偏离（à côté de la plaque 跑题/答非所问）", "pattern": "à côté de + 名词（相比之下）/ tomber à côté", "fr": "À côté de son nouveau bureau spacieux, l’ancien paraît vraiment minuscule.", "zh": "和他宽敞的新办公室比起来，以前那间显得真小。", "form": "côté" }
+    ]
+  },
+  "à l'époque": {
+    "pos": "时间副词短语",
+    "connection": "不加 -là 同样常指「当年、那时、在那个时期」，也可以接 de 构成 à l’époque de + 名词（在……时代）。",
+    "senses": [
+      { "meaning": "当年、在那个时期；在……时代（à l’époque de）", "pattern": "à l’époque / à l’époque de + 名词", "fr": "À l’époque, nous habitions tous les deux dans un petit studio près du canal.", "zh": "那时候我们俩都住在运河边的一间小单间公寓里。", "form": "époque" }
+    ]
+  },
+  "à la façon de": {
+    "pos": "介词短语",
+    "connection": "表示行为、风格或做法「仿照……的样子、以……的方式」，与 à la manière de 近义。",
+    "senses": [
+      { "meaning": "以……的方式、仿照……的风格", "pattern": "à la façon de + 名词/人名", "fr": "Il adore cuisiner les légumes lentement, à la façon de sa grand-mère provençale.", "zh": "他最喜欢照着普罗旺斯奶奶的做法慢火炖蔬菜。", "form": "façon" }
+    ]
+  },
+  "à la fois... et...": {
+    "pos": "并列连接结构",
+    "connection": "用于强调两种性质、感受或功能同时存在——「既……又……、同时……并且……」。",
+    "senses": [
+      { "meaning": "既……又……、同时兼具……和……", "pattern": "à la fois + 形容词/名词/动词 + et + 同类成分", "fr": "Ce nouveau sac à dos est à la fois léger, solide et très élégant.", "zh": "这款新双肩包既轻便又结实，而且非常雅致。", "form": "fois" }
+    ]
+  },
+  "à la place de": {
+    "pos": "介词短语",
+    "connection": "既指具体「代替某人/某物」，也常以 à ta / votre place 的形式用来提出换位思考的建议（常配条件式现在时）。",
+    "senses": [
+      { "meaning": "代替……、取代……；处于……的立场（à ma/ta place）", "pattern": "à la place de + 名词 / À ta place, je + 条件式", "fr": "Comme je suis malade, Paul va animer la réunion à ma place cet après-midi.", "zh": "因为我生病了，今天下午保罗会替我主持会议。", "form": "place" }
+    ]
+  },
+  "à part": {
+    "pos": "介词短语 / 副词短语",
+    "connection": "字面「分在一旁」：作介词表「除……之外」，作副词或定语则表「单独分开、另算」及「与众不同（à part）」。",
+    "senses": [
+      { "meaning": "除……之外、撇开……（不计在内）", "pattern": "à part + 名词/代词 / à part ça（除此之外）", "fr": "À part une petite averse vers midi, nous avons eu du soleil toute la journée.", "zh": "除了中午左右下了阵小雨，我们一整天都晒着太阳。", "form": "part" },
+      { "meaning": "单独、另行、与众不同的", "pattern": "mettre à part（单独放好）/ un cas à part（特例）/ plaisanterie à part（言归正传）", "fr": "Mets ton passeport à part dans la poche intérieure pour le retrouver tout de suite.", "zh": "把你的护照单独放在内侧口袋里，方便马上找到。", "form": "part" }
+    ]
+  },
+  "à partir de": {
+    "pos": "介词短语",
+    "connection": "标明时间、价格、地点或原材料的起点——「从……起、自……开始、以……为基础」。",
+    "senses": [
+      { "meaning": "从……开始、自……起（时间、地点、最低起点）", "pattern": "à partir de + 时间/日期/数字/地点", "fr": "À partir de lundi prochain, la bibliothèque restera ouverte jusqu’à vingt heures.", "zh": "从下周一开始，图书馆将一直开放到晚上八点。", "form": "partir" },
+      { "meaning": "以……为原料/基础制成或展开", "pattern": "fabriqué à partir de + 材料 / à partir de cet exemple", "fr": "Ce savon doux est fabriqué à partir d’huile d’olive et de lavande.", "zh": "这块温和香皂是以橄榄油和薰衣草为原料制成的。", "form": "partir" }
+    ]
+  },
+  "à pied": {
+    "pos": "方式副词短语",
+    "connection": "固定单数无冠词表达交通方式「步行、走路」（绝不加复数 s，对比 en bus / en voiture / à vélo）。",
+    "senses": [
+      { "meaning": "步行、走路（固定单数）", "pattern": "aller à pied / rentrer à pied / à dix minutes à pied", "fr": "Le musée n’est qu’à dix minutes à pied de l’hôtel, inutile de prendre le bus.", "zh": "博物馆离酒店走路只要十分钟，没必要坐公交。", "form": "pied" }
+    ]
+  },
+  "à propos": {
+    "pos": "口语话语标记 / 介词短语",
+    "connection": "单用时在对话里灵巧切换或顺带提起新话题「对了、说起来」；加 de 成 à propos de 表示「关于……」。",
+    "senses": [
+      { "meaning": "对了、说起来、顺便一提（转换话题）", "pattern": "Ah, à propos, + 句子", "fr": "À propos, tu as eu des nouvelles de Claire depuis son retour de Montréal ?", "zh": "对了，克莱尔从蒙特利尔回来之后你有她的消息吗？", "form": "propos" },
+      { "meaning": "关于……、谈到……（à propos de）", "pattern": "à propos de + 名词/代词", "fr": "Nous avons longuement discuté à propos de l’organisation du voyage d’été.", "zh": "我们关于暑期旅行的安排聊了很久。", "form": "propos" }
+    ]
+  },
+  "agence de voyages": {
+    "pos": "阴性固定名词短语",
+    "connection": "专门代办机票、酒店和旅游行程的「旅行社」（注意 voyages 常作复数）。",
+    "senses": [
+      { "meaning": "旅行社", "pattern": "une agence de voyages / passer par une agence de voyages", "fr": "Pour ce premier séjour au Japon, mes parents ont préféré réserver avec une agence de voyages.", "zh": "第一次去日本旅行，我爸妈更愿意通过旅行社预订。", "form": "agence" }
+    ]
+  },
+  "agent / une agente": {
+    "pos": "名词（阳性 un agent，阴性 une agente）",
+    "connection": "泛指履行特定公职、安保、交通服务或商业中介职能的「工作人员、执勤人员、代理人/经纪人」（依后缀定语明确行业）。",
+    "senses": [
+      { "meaning": "工作人员、执勤人员；经纪人、代理人", "pattern": "un agent de sécurité（保安）/ un agent immobilier（房产中介）/ une agente d’accueil", "fr": "Un agent de la gare nous a gentiment indiqué le quai de notre correspondance.", "zh": "车站的一位工作人员热心地给我们指明了换乘站台。", "form": "agent" }
+    ]
+  },
+  "agent de police": {
+    "pos": "阳性名词短语",
+    "connection": "指街头执勤、维护治安与交通的「警察、警员」（现代亦常用 un policier / une policière）。",
+    "senses": [
+      { "meaning": "警察、警务人员", "pattern": "un agent de police / demander à un agent de police", "fr": "Un agent de police aide les enfants à traverser devant l’école chaque matin.", "zh": "每天早上都有一位警员在学校门前护送孩子们过马路。", "form": "police" }
+    ]
+  },
+  "aller à l'école": {
+    "pos": "动词短语",
+    "connection": "表示孩子日常「去上学、念书」（介词 à + 定冠词 l’），去大学则说 aller à l’université 或 aller à la fac。",
+    "senses": [
+      { "meaning": "去上学、就读", "pattern": "aller à l’école à pied / en bus", "fr": "En France, la plupart des enfants commencent à aller à l’école maternelle dès trois ans.", "zh": "在法国，大多数孩子三岁起就开始上幼儿园了。", "form": "école" }
+    ]
+  },
+  "aller à la guerre": {
+    "pos": "固定动词短语",
+    "connection": "历史叙事与新闻中的固定表达，意为「去打仗、奔赴战场、参战」。",
+    "senses": [
+      { "meaning": "去打仗、上战场、参战", "pattern": "aller à la guerre / partir à la guerre", "fr": "Dans ce roman historique, deux frères très proches doivent aller à la guerre en 1914.", "zh": "在这部历史小说里，感情深厚的两兄弟在 1914 年不得不走上战场。", "form": "guerre" }
+    ]
+  },
+  "aller au concert": {
+    "pos": "动词短语",
+    "connection": "表示「去听音乐会、去看演唱会」（à + le 缩合为 au；指具体某场演出也常用 aller à un concert）。",
+    "senses": [
+      { "meaning": "去听音乐会、去看演唱会", "pattern": "aller au concert / aller à un concert de jazz", "fr": "Samedi soir, je vais au concert avec mes cousins dans la nouvelle salle de musique.", "zh": "周六晚上我和表亲们一起去新音乐厅听音乐会。", "form": "concert" }
+    ]
+  },
+  "aller bien à quelqu'un": {
+    "pos": "动词固定搭配",
+    "connection": "aller 用作「相配、合适」时的超高频表达：主语是衣物、颜色、发型或时间安排，间接宾语 à + 人表示「穿在某人身上很好看/对某人正合适」。",
+    "senses": [
+      { "meaning": "（衣物、颜色、发型）非常适合某人、穿戴好看", "pattern": "Cela te / vous va très bien ! / Cette couleur lui va bien", "fr": "Essaie cette veste bleue, cette couleur te va vraiment très bien !", "zh": "试试这件蓝夹克，这个颜色穿在你身上真好看！", "form": "va" },
+      { "meaning": "（时间、方案）对某人合适、方便", "pattern": "Est-ce que jeudi à dix heures vous va ?", "fr": "Si mardi soir ne te va pas, on peut facilement décaler le dîner à mercredi.", "zh": "如果周二晚上你不方便，我们可以轻松把晚饭改到周三。", "form": "va" }
+    ]
+  },
+  "aller tout droit": {
+    "pos": "指路动词短语",
+    "connection": "问路指路第一必备表达，意为「一直往前直走」（tout droit 里的 tout 作副词不变化，后常接 jusqu’à 直到……）。",
+    "senses": [
+      { "meaning": "一直往前走、直行", "pattern": "Allez tout droit jusqu’au feu / au carrefour", "fr": "Pour rejoindre la gare, allez tout droit pendant trois cents mètres puis tournez à gauche.", "zh": "去火车站的话，一直往前直走三百米然后左转。", "form": "droit" }
+    ]
+  },
+  "aller voir quelqu'un": {
+    "pos": "动词短语",
+    "connection": "口语极自然的表达，意为「去看望、拜访某人」或「去找某人谈事」（比书面语 rendre visite à 更亲切常用）。",
+    "senses": [
+      { "meaning": "去看望某人、拜访某人、去找某人", "pattern": "aller voir ses parents / un ami / le médecin", "fr": "Dimanche après-midi, nous allons voir mes grands-parents dans leur petite maison de campagne.", "zh": "周日下午我们要去乡下小屋看望爷爷奶奶。", "form": "voir" }
+    ]
+  },
+  "amérique du nord": {
+    "pos": "阴性专有名词",
+    "connection": "指包含加拿大、美国、墨西哥等的「北美洲」；表「在/去北美」省冠词用 en Amérique du Nord。",
+    "senses": [
+      { "meaning": "北美洲（在/去北美用 en Amérique du Nord）", "pattern": "l’Amérique du Nord / en Amérique du Nord", "fr": "L’érable est un arbre emblématique des grandes forêts d’Amérique du Nord.", "zh": "枫树是北美洲广袤森林中的标志性树种。", "form": "Amérique" }
+    ]
+  },
+  "après avoir + participe passé": {
+    "pos": "语法固定结构（过去不定式）",
+    "connection": "连接先后发生的两个动作，意为「在做完……之后」（主句与从属动作主语必须相同；以 être 作助动词的动词须改用 après être + 过去分词并配合主语性数）。",
+    "senses": [
+      { "meaning": "在做完某事之后（要求前后主语一致）", "pattern": "après avoir + 过去分词（être 类动词用 après être + 过去分词）", "fr": "Après avoir fermé son ordinateur, elle a préparé une grande tasse de tisane.", "zh": "关掉电脑之后，她泡了一大杯草本花茶。", "form": "avoir" }
+    ]
+  },
+  "au bord de": {
+    "pos": "介词短语",
+    "connection": "空间上指紧贴水岸或边缘「在……边上、沿着……边」，抽象上也常构成「濒临、快要……（au bord des larmes 快哭了）」。",
+    "senses": [
+      { "meaning": "在……边上、沿着……岸边", "pattern": "au bord de la mer / du lac / de la route", "fr": "Nous avons passé un week-end très reposant dans un petit chalet au bord du lac.", "zh": "我们在湖边的一座小木屋里度过了一个非常惬意的周末。", "form": "bord" },
+      { "meaning": "（抽象）濒临、快要……", "pattern": "au bord des larmes（快哭了）/ au bord de l’épuisement（精疲力竭边缘）", "fr": "Émue par cette belle surprise, elle était presque au bord des larmes.", "zh": "被这份美好的惊喜感动得她几乎快要落泪了。", "form": "bord" }
+    ]
+  },
+  "au début": {
+    "pos": "时间副词短语",
+    "connection": "用于对比事情的前后变化——「起初、一开始」（接具体对象时加 de：au début de l’année 年初、au début du film 电影开头）。",
+    "senses": [
+      { "meaning": "起初、一开始；在……开头（au début de）", "pattern": "Au début, … / au début de + 名词", "fr": "Au début, j’avais un peu de mal à comprendre l’accent du sud, mais maintenant ça va beaucoup mieux.", "zh": "起初我听懂南方口音有点吃力，但现在好多了。", "form": "début" }
+    ]
+  },
+  "au lieu de": {
+    "pos": "介词短语",
+    "connection": "表示替代或反差选择——「代替……、而不是……、本该……却……」，后可接名词或动词不定式（接从句用 au lieu que + 虚拟式）。",
+    "senses": [
+      { "meaning": "代替……、而不是……、不……反而……", "pattern": "au lieu de + 名词 / 动词不定式", "fr": "Au lieu de prendre le métro bondé, nous avons préféré rentrer tranquillement à pied.", "zh": "与其去挤人满为患的地铁，我们宁愿悠闲地走回家。", "form": "lieu" }
+    ]
+  },
+  "au moins": {
+    "pos": "副词短语",
+    "connection": "既用于限定数量下限「至少、起码」，也常在口语里带一丝宽慰语气表示「好歹、至少还……」（反义 au plus 至多）。",
+    "senses": [
+      { "meaning": "至少、起码（数量下限）；好歹（宽慰语气）", "pattern": "au moins + 数字 / Au moins, + 句子", "fr": "Il faut compter au moins quarante minutes pour rejoindre l’aéroport en tramway.", "zh": "坐有轨电车去机场至少得预留四十分钟。", "form": "moins" }
+    ]
+  },
+  "au mois d'août": {
+    "pos": "时间固定短语",
+    "connection": "表达「在八月」（法国全国传统的暑假度假高峰月），与更简短的 en août 完全同义；月份首字母小写，août 现代常读 [ut] 或 [u]。",
+    "senses": [
+      { "meaning": "在八月（同 en août）", "pattern": "au mois d’août / en août", "fr": "Au mois d’août, beaucoup de petits commerces parisiens ferment pendant deux ou trois semaines.", "zh": "到了八月份，巴黎许多街边小店都会关门休假两三周。", "form": "août" }
+    ]
+  },
+  "au moment de": {
+    "pos": "介词短语",
+    "connection": "锁定某个关键节点「正要……时、在……之际」，后接名词或动词不定式（接完整从句用 au moment où）。",
+    "senses": [
+      { "meaning": "在……之际、正要……的时候", "pattern": "au moment de + 名词 / 不定式（从句用 au moment où）", "fr": "Au moment de payer l’addition, il s’est aperçu qu’il avait laissé sa carte chez lui.", "zh": "正要结账的时候，他才发现自己把银行卡忘在家里了。", "form": "moment" }
+    ]
+  },
+  "au printemps": {
+    "pos": "时间固定短语",
+    "connection": "四季表达中唯一的介词特例：因为 printemps 以辅音 p 开头且为阳性，说「在春天」固定用 au printemps（而夏秋冬均用 en été / en automne / en hiver）。",
+    "senses": [
+      { "meaning": "在春天、春季里", "pattern": "au printemps（对比 en été / en automne / en hiver）", "fr": "Au printemps, les cerisiers en fleurs transforment toute l’avenue du parc.", "zh": "到了春天，盛开的樱花树把整个公园大道装点一新。", "form": "printemps" }
+    ]
+  },
+  "au revoir": {
+    "pos": "道别固定表达",
+    "connection": "法语最通用得体的道别语「再见」（字面「直到再次相见」），正式、商务和日常熟人之间全部适用。",
+    "senses": [
+      { "meaning": "再见、回头见（通用礼貌道别）", "pattern": "Au revoir ! / dire au revoir à qqn（向某人道别）", "fr": "Merci beaucoup pour votre accueil chaleureux, au revoir et bonne fin de journée !", "zh": "非常感谢您的热情招待，再见，祝您今天余下时间愉快！", "form": "revoir" }
+    ]
+  },
+  "au sommet de": {
+    "pos": "介词短语",
+    "connection": "空间上指「在山峰或建筑的最顶端」，比喻义常用于表示事业、名望或情绪达到「巅峰状态」。",
+    "senses": [
+      { "meaning": "在……顶端、在……山顶；（比喻）处于……的巅峰", "pattern": "au sommet de la montagne / au sommet de sa carrière", "fr": "Après trois heures de montée, nous avons pique-niqué face aux nuages au sommet de la colline.", "zh": "爬了三个小时后，我们在山丘顶端迎着云海吃了野餐。", "form": "sommet" }
+    ]
+  },
+  "aujourd'hui": {
+    "pos": "时间副词",
+    "connection": "既指具体这一天「今天」（介于 hier 昨天与 demain 明天之间），也常广义指「如今、当今时代」。",
+    "senses": [
+      { "meaning": "今天、今日", "pattern": "aujourd’hui / jusqu’à aujourd’hui（直到今天）", "fr": "Il fait beaucoup plus doux aujourd’hui qu’hier matin.", "zh": "今天天气比昨天早上暖和多了。", "form": "aujourd’hui" },
+      { "meaning": "如今、当今、现代社会", "pattern": "de nos jours / aujourd’hui / les jeunes d’aujourd’hui", "fr": "Aujourd’hui, on peut travailler à distance depuis presque n’importe quelle ville.", "zh": "如今人们几乎可以从任何一座城市远程办公。", "form": "Aujourd’hui" }
+    ]
+  },
+  "autant de… que…": {
+    "pos": "比较级固定结构",
+    "connection": "用于比较两个名词的数量相等——「和……同样多的……」（注意 autant de 后名词不加冠词；比较形容词或副词相等则用 aussi … que）。",
+    "senses": [
+      { "meaning": "与……一样多的……（修饰名词，无冠词）", "pattern": "autant de + 名词 + que (de + 名词)", "fr": "Cette année, il y a autant de soleil en Bretagne que dans le sud !", "zh": "今年布列塔尼的阳光和法国南部一样充足！", "form": "autant" }
+    ]
+  },
+  "aux alentours de": {
+    "pos": "介词短语",
+    "connection": "表示空间上的「在……周边、附近一带」，也常用于时间或数字表示「大约在……左右」（alentours 恒用复数）。",
+    "senses": [
+      { "meaning": "在……周围/附近；（时间、数量）大约在……左右", "pattern": "aux alentours de + 地点 / 时间 / 数字", "fr": "Le train devrait arriver aux alentours de dix-huit heures si tout roule bien.", "zh": "如果一路顺利，火车大约会在十八点左右到达。", "form": "alentours" }
+    ]
+  },
+  "avec plaisir": {
+    "pos": "社交固定表达",
+    "connection": "法语最温暖大方的礼貌回应之一：既可在对方请求帮忙或发出邀请时爽快答应「非常乐意」，也可在对方道谢时回答「不客气/乐意效劳」。",
+    "senses": [
+      { "meaning": "很乐意、欣然答应；不客气（回应感谢）", "pattern": "Avec plaisir ! / Avec grand plaisir !", "fr": "Tu veux venir goûter ma tarte aux fraises dimanche ? — Oui, avec grand plaisir !", "zh": "周日你想来尝尝我做的草莓挞吗？——好呀，非常乐意！", "form": "plaisir" }
+    ]
+  },
+  "avoir besoin de": {
+    "pos": "固定动词短语",
+    "connection": "表达「需要某物或需要做某事」的第一高频结构（注意 de 后接动词不定式或名词；泛指不可数名词时省冠词：j’ai besoin d’aide）。",
+    "senses": [
+      { "meaning": "需要……、必须……", "pattern": "avoir besoin de + 名词 / 动词不定式（用 en 代替 de + 事物）", "fr": "Avant de partir en randonnée, j’ai vraiment besoin d’acheter de meilleures chaussures.", "zh": "去徒步之前，我确实需要买一双更好穿的鞋。", "form": "besoin" }
+    ]
+  },
+  "avoir du mal à": {
+    "pos": "固定动词短语",
+    "connection": "注意中间有部分冠词 du：表示「做某事有困难、费劲、难以……」（后接不定式；切勿与无 du 的 avoir mal à「身体某处疼」混用！）。",
+    "senses": [
+      { "meaning": "难以……、做某事很吃力/有困难", "pattern": "avoir du mal à + 动词不定式（否定：n’avoir aucun mal à）", "fr": "Après ce long voyage en avion, j’ai encore un peu de mal à dormir à la bonne heure.", "zh": "长途飞行之后，我按正常时间入睡还是有点困难。", "form": "mal" }
+    ]
+  },
+  "avoir envie de": {
+    "pos": "固定动词短语",
+    "connection": "比直接说 je veux 更柔和自然地表达内心念头「想要……、很想做……」（接名词时泛指不加冠词：j’ai envie d’un café / de chocolat）。",
+    "senses": [
+      { "meaning": "想要……、很想做……", "pattern": "avoir envie de + 动词不定式 / 名词", "fr": "Il fait tellement beau que j’ai envie de manger une glace sur la terrasse.", "zh": "天气这么好，我好想在露台上吃一个冰淇淋。", "form": "envie" }
+    ]
+  },
+  "avoir faim": {
+    "pos": "固定动词短语",
+    "connection": "法语用 avoir（而不是 être）搭配无冠词名词表示生理感受——「饿了」（绝不说 *je suis faim；强调「很饿」用 avoir très faim 或 avoir une faim de loup 饿得像狼一样）。",
+    "senses": [
+      { "meaning": "饿、肚子饿（用 avoir，绝不用 être）", "pattern": "avoir faim / avoir très faim / avoir une petite faim", "fr": "Il est déjà treize heures trente et je commence à avoir vraiment très faim !", "zh": "都已经一点半了，我开始觉得真饿得不行了！", "form": "faim" }
+    ]
+  },
+  "avoir hâte de + infinitif": {
+    "pos": "固定动词短语",
+    "connection": "表达满心期待、按捺不住的喜悦「迫不及待想……、热切期盼……」，邮件结尾和朋友聊天里极地道（注意 h 为嘘音 h，不连诵）。",
+    "senses": [
+      { "meaning": "迫不及待想……、热切期待……", "pattern": "avoir hâte de + 动词不定式（或 avoir hâte que + 虚拟式）", "fr": "J’ai vraiment hâte de te revoir et de découvrir ton nouvel appartement !", "zh": "我真是迫不及待想再见到你，顺便参观你的新公寓！", "form": "hâte" }
+    ]
+  },
+  "avoir le choix": {
+    "pos": "固定动词短语",
+    "connection": "表达「有选择余地、可以挑选」，在否定句里尤其高频：ne pas avoir le choix = 「别无选择、没办法」。",
+    "senses": [
+      { "meaning": "有选择余地；（否定）别无选择", "pattern": "avoir le choix entre … et … / ne pas avoir le choix", "fr": "Dans cette boulangerie, on a vraiment le choix entre dix sortes de pains différents.", "zh": "在这家面包店里，有十种不同的面包任你挑选，选择真丰富。", "form": "choix" }
+    ]
+  },
+  "avoir lieu": {
+    "pos": "固定动词短语",
+    "connection": "表达活动、会议、节庆或事件「举行、举办、发生」（主语是事件本身，后常接时间地点状语；注意 lieu 无冠词）。",
+    "senses": [
+      { "meaning": "举行、举办、发生（主语为活动或事件）", "pattern": "avoir lieu + 时间 / 地点（否定：n’avoir pas lieu 取消不举行）", "fr": "La fête de la musique a lieu chaque année le vingt et un juin dans toute la France.", "zh": "法国音乐节每年六月二十一日在全国各地举行。", "form": "lieu" }
+    ]
+  },
+  "avoir mal à": {
+    "pos": "固定动词短语",
+    "connection": "就医和日常最核心的疼痛表达「身体某部位疼」（注意 à + 定冠词缩合：au dos 背疼、à la tête 头疼、à l’oreille 耳朵疼、aux dents 牙疼；中间不加 du）。",
+    "senses": [
+      { "meaning": "身体某部位疼痛（搭配定冠词 au / à la / à l’ / aux）", "pattern": "avoir mal au / à la / à l’ / aux + 身体部位", "fr": "J’ai passé toute la journée devant l’écran et j’ai un peu mal aux yeux ce soir.", "zh": "我一整天都盯着屏幕，今晚眼睛有点疼。", "form": "mal" }
+    ]
+  },
+  "avoir soif": {
+    "pos": "固定动词短语",
+    "connection": "与 avoir faim 同构，用 avoir + 无冠词名词表达生理感受「口渴、想喝水」（比喻义 avoir soif de + 名词 = 渴望……，如 avoir soif d’apprendre 渴望学习）。",
+    "senses": [
+      { "meaning": "渴、口渴；（比喻）渴望（avoir soif de）", "pattern": "avoir soif / avoir très soif / avoir soif de + 名词", "fr": "Après deux heures de marche sous le soleil, nous avons tous très soif.", "zh": "在太阳底下走了两个小时后，我们大家都很渴。", "form": "soif" }
+    ]
+  },
+  "avoir un rendez-vous avec quelqu'un": {
+    "pos": "固定动词短语",
+    "connection": "表示「与某人有约（公务会面、看医生或朋友约会）」；预约挂号则用 prendre rendez-vous。",
+    "senses": [
+      { "meaning": "与某人有约、约好见面", "pattern": "avoir rendez-vous / avoir un rendez-vous avec qqn à + 时间", "fr": "Désolé, je dois partir tôt parce que j’ai un rendez-vous avec ma conseillère à seize heures.", "zh": "抱歉我得早走，因为我下午四点和我的顾问有约。", "form": "rendez-vous" }
+    ]
+  },
+  "bande dessinée": {
+    "pos": "阴性复合名词",
+    "connection": "法国与比利时文化中的「第九艺术」——带格漫画书（如《丁丁历险记》《阿斯泰利克斯》），日常口语几乎人人简称 une BD [be.de]！",
+    "senses": [
+      { "meaning": "漫画、连环画（口语高频简称 une BD）", "pattern": "une bande dessinée / lire des bandes dessinées / un festival de BD", "fr": "Mon frère collectionne des bandes dessinées francophones depuis qu’il est au collège.", "zh": "我弟弟从上初中起就一直在收藏法语漫画书。", "form": "bandes" }
+    ]
+  },
+  "beaucoup": {
+    "pos": "数量与程度副词",
+    "connection": "高频万能程度/数量词：修饰动词（紧跟动词或助动词后）表「非常、很」；接名词时恒用 beaucoup de + 无冠词名词（绝不说 *beaucoup des）；还可加强比较级（beaucoup plus 得多）。注意绝不能在前面加 très（不说 *très beaucoup）！",
+    "senses": [
+      { "meaning": "许多、很多（接名词固定用 beaucoup de，不加冠词）", "pattern": "beaucoup de + 无冠词名词 / beaucoup de monde（很多人）", "fr": "Il y a beaucoup de fleurs colorées sur le balcon depuis le début du mois de mai.", "zh": "从五月初以来，阳台上开满了许多五颜六色的花。", "form": "beaucoup" },
+      { "meaning": "非常、很、得多（修饰动词或比较级）", "pattern": "aimer beaucoup / merci beaucoup / beaucoup plus / beaucoup mieux", "fr": "Merci beaucoup pour tes conseils, mon texte est beaucoup plus clair maintenant !", "zh": "非常感谢你的建议，我的文章现在清晰多了！", "form": "beaucoup" }
+    ]
+  },
+  "bien que": {
+    "pos": "让步连词短语",
+    "connection": "表示转折让步「尽管、虽然」，语法上最核心的铁律是其后必须接虚拟式（subjonctif），且在元音或哑音 h 前省音成 bien qu’。",
+    "senses": [
+      { "meaning": "尽管、虽然（后必接虚拟式 subjonctif）", "pattern": "bien que + 虚拟式（对比 malgré + 名词）", "fr": "Bien qu’il fasse un peu frais ce matin, nous prenons notre café sur le balcon.", "zh": "尽管今早有点凉，我们还是在阳台上喝了咖啡。", "form": "Bien" }
+    ]
+  }
+}

@@ -1,0 +1,1641 @@
+{
+  "salon": {
+    "breakdown": {
+      "formula": "意大利语 salone（大房间、大厅，由 sala「厅堂」+ 意大利语表「大」的后缀 -one 构成）→ 17 世纪借入法语 un salon（客厅；沙龙；展览会）",
+      "latin": "意大利语 sala 源自日耳曼语 *sal（宽敞大厅，和法语本土词 une salle 同源）；-on 承自意大利语指大后缀 -one（并非法语常见指小后缀 -on！）",
+      "parts": [
+        {
+          "piece": "sal-",
+          "meaning": "厅堂、大房间（意大利语 sala，同源 une salle）",
+          "en": "hall / salle"
+        },
+        {
+          "piece": "-on",
+          "meaning": "来自意大利语表「大」的后缀 -one（如同 ballon、carton）",
+          "en": "augmentative -one"
+        }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "salon",
+        "falseFriend": true,
+        "note": "半假朋友提醒！英语借去 salon 后几乎专指美发美容店或文艺沙龙；在现代法语里，un salon 第一高频日常义是家里的「客厅（living room）」，其次才指理发店（un salon de coiffure）、茶室（un salon de thé）和大型专业展会！"
+      }
+    ],
+    "memoryImage": "周末午后推开家门，阳光洒在客厅沙发和茶几上（dans le salon），一家人窝在一起聊聊天；画面往外放大到城市里，爱美的人去理发沙龙（un salon de coiffure），书迷和车迷则涌进宽敞的博览大厅逛书展（le Salon du livre）或车展（le Salon de l’auto）——一脉相承都是「敞亮待客的大厅」！",
+    "simpleTip": "阳性名词（un salon）；最容易和 une salle 混淆：家里的「客厅」说 le salon，而「餐厅/浴室/教室/电影厅」都用阴性 une salle（une salle à manger / une salle de bain / une salle de classe）。",
+    "family": [
+      {
+        "word": "une salle",
+        "zh": "（特定功能的）厅、室、大厅",
+        "relation": "同族词",
+        "note": "同源于日耳曼词根 *sal，如 une salle de bain、une salle de cinéma"
+      },
+      {
+        "word": "un séjour",
+        "zh": "起居室、客餐厅；逗留、旅居",
+        "relation": "同族词",
+        "note": "租房广告中常与 salon 并用，指宽敞的起居空间"
+      },
+      {
+        "word": "une pièce",
+        "zh": "房间、居室；硬币；戏剧",
+        "relation": "同族词",
+        "note": "计算几室几厅的核心词（un appartement de trois pièces）"
+      },
+      {
+        "word": "un canapé",
+        "zh": "沙发",
+        "relation": "同族词",
+        "note": "法国家庭客厅里的主角家具"
+      }
+    ],
+    "contrast": {
+      "title": "un salon vs une salle vs un séjour",
+      "items": [
+        {
+          "fr": "un salon",
+          "zh": "客厅；沙龙门店；大型博览会",
+          "diff": "家里摆沙发、待客休闲的客厅；也指理发店/茶室（salon de coiffure / de thé）与车展书展"
+        },
+        {
+          "fr": "une salle",
+          "zh": "特定功能房间、礼堂、厅",
+          "diff": "几乎总带用途说明：une salle à manger（餐厅）、une salle de bain（浴室）、une salle de classe（教室）"
+        },
+        {
+          "fr": "un séjour",
+          "zh": "起居室（亦称 salle de séjour）；逗留",
+          "diff": "房产描述中常指客厅与餐区合为一体的公共生活区，同时也是日常高频词「旅居/停留」"
+        }
+      ]
+    }
+  },
+  "samedi": {
+    "breakdown": {
+      "formula": "通俗拉丁语 *sambatī diēs（晚期拉丁语 sabbatī diēs「安息日之日」的鼻音化变体）→ 古法语 samedi → 法语 samedi（星期六）",
+      "latin": "希伯来语 šabbāṯ（安息、歇息）→ 希腊语 sábbaton → 拉丁语 sabbatum / *sambatum + diēs（日；与 lundi..vendredi 词尾 -di 完全一致）",
+      "parts": [
+        {
+          "piece": "same-",
+          "meaning": "安息日（源自晚期拉丁语 *sambatum ← 希伯来语 šabbāṯ）",
+          "en": "Sabbath"
+        },
+        {
+          "piece": "-di",
+          "meaning": "日、天（拉丁语 diēs）",
+          "en": "-day"
+        }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "Saturday / Sabbath / sabbatical",
+        "note": "英语 Saturday 保留了古罗马行星名「土星日（Sāturnī diēs，对应中文/日语土曜日）」，而法语 samedi、西班牙语 sábado、德语 Samstag 都改采希伯来语「安息日（Sabbath）」！英语「学术休假年」sabbatical 也来自同一词源！"
+      }
+    ],
+    "memoryImage": "辛苦工作五天，终于盼来词源里写满「安息歇脚」的星期六（samedi）！法国小镇清早的露天农贸集市热热闹闹开张，街角咖啡馆露台坐满聊天的熟人——这才是属于周六的松弛节奏！",
+    "simpleTip": "阳性名词，星期首字母小写；口语通常吞掉中间的 e 读作 [sam.di]！记清冠词区别：samedi（无冠词）= 这/下周六（单次）；le samedi（加 le）= 每周六（习惯：Le samedi matin, je vais au marché）。",
+    "family": [
+      {
+        "word": "un sabbat",
+        "zh": "安息日（宗教概念）",
+        "relation": "同族词",
+        "note": "保留了 samedi 词源里原本的 b 拼写"
+      },
+      {
+        "word": "vendredi",
+        "zh": "星期五（金星之日）",
+        "relation": "同族词",
+        "note": "前一天，同含拉丁词尾 -di"
+      },
+      {
+        "word": "dimanche",
+        "zh": "星期日（主日）",
+        "relation": "同族词",
+        "note": "后一天，拉丁语 diēs（di-）跑到了词头"
+      },
+      {
+        "word": "un week-end",
+        "zh": "周末（周六与周日）",
+        "relation": "同族词",
+        "note": "日常搭配：bon week-end、ce week-end"
+      }
+    ]
+  },
+  "sandwich": {
+    "breakdown": {
+      "formula": "英语 sandwich（得名于 18 世纪英国第四代桑威奇伯爵 John Montagu, 4th Earl of Sandwich）→ 19 世纪借入法语 un sandwich（三明治、法棍夹心面包）",
+      "latin": "现代英语人名/地名借词（无拉丁词源；地名 Sandwich 源自古英语 Sandwīc「沙地集镇/港口」）；进入法语后定为阳性名词",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "sandwich",
+        "note": "直接借自英语且拼写完全一致，但藏着超真实的法式饮食差异！英语 sandwich 脑海里浮现的是两片方吐司，而你在法国面包房买到的 un sandwich，十有八九是一整根酥脆的半截法棍，里面抹上黄油夹火腿（un jambon-beurre）！"
+      }
+    ],
+    "memoryImage": "传说 18 世纪英国桑威奇伯爵迷恋打牌、不肯离开牌桌，便叫仆人把肉片夹在两片面包里免得弄脏手指。这个发明跨过英吉利海峡到了法国，立刻和国民美食法棍联手，变成上班族和学生午休最爱的面包房神器：un sandwich au jambon、un sandwich au poulet！",
+    "simpleTip": "阳性名词（un sandwich）；复数推荐写 des sandwichs（传统亦可写 des sandwiches）；在面包房点馅料必须用介词 au / à la / aux（如 un sandwich au fromage / au thon，不用 de）。",
+    "family": [
+      {
+        "word": "une baguette",
+        "zh": "法式长棍面包；细棍、筷子",
+        "relation": "同族词",
+        "note": "法国面包房制作三明治最经典的面包基底"
+      },
+      {
+        "word": "le pain",
+        "zh": "面包",
+        "relation": "同族词",
+        "note": "两片吐司做的三明治叫 un sandwich au pain de mie"
+      },
+      {
+        "word": "un jambon",
+        "zh": "火腿",
+        "relation": "同族词",
+        "note": "法国国民第一三明治：un jambon-beurre（火腿黄油法棍）"
+      },
+      {
+        "word": "un fromage",
+        "zh": "奶酪、芝士",
+        "relation": "同族词",
+        "note": "高频点餐：un sandwich au fromage"
+      },
+      {
+        "word": "un repas",
+        "zh": "一顿饭、正餐",
+        "relation": "同族词",
+        "note": "赶时间常拿三明治解决午饭（un repas rapide）"
+      }
+    ]
+  },
+  "santé": {
+    "breakdown": {
+      "formula": "拉丁语 sānitātem（sānitās「健康、完好」的宾格，由形容词 sānus「健康的」+ 抽象名词后缀 -tās 构成）→ 古法语 santé → 法语 la santé（健康；干杯！）",
+      "latin": "拉丁语 sānus（健康健全的 → 法语 sain / saine）+ -tās（阴性抽象后缀 → 法语 -té，对应英语 -ty）",
+      "parts": [
+        {
+          "piece": "san-",
+          "meaning": "健康、健全（拉丁语 sānus）",
+          "en": "sane / sanitary"
+        },
+        {
+          "piece": "-té",
+          "meaning": "阴性抽象状态后缀（拉丁语 -tās）",
+          "en": "-ty"
+        }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "sanity",
+        "falseFriend": true,
+        "note": "同源假朋友警报！两者都源自拉丁语 sānitās，但英语 sanity 词义缩窄为「神志清醒、理智」，而法语 la santé 始终指最广义的「身心健康（health）」，绝不能把「健康」按英语直译成 sanity！"
+      },
+      {
+        "en": "sanitary / sane",
+        "note": "英语 sanitary（卫生的）与法语 sanitaire 同出一源，都能帮你想起拉丁词根 sān-「健康洁净」！"
+      }
+    ],
+    "memoryImage": "餐桌上朋友们举起酒杯轻轻一碰，眼神对视、齐声喊出 « Santé ! » 或 « À ta santé ! »——法国人祝酒不先喊发财，最先祝的是「愿你健康」！而在生活里，定期运动、好好睡觉，就是 faire attention à sa santé（爱护自己的健康）。",
+    "simpleTip": "阴性名词（-té 结尾的抽象名词几乎全是阴性：la santé、la liberté）；「身体健康」固定用介词 en：être en bonne santé（不用 dans）；碰杯祝酒日常喊 « Santé ! » 或更礼貌的 « À votre santé ! »。",
+    "family": [
+      {
+        "word": "sain",
+        "zh": "健康的、有益健康的（阴性 saine）",
+        "relation": "同族词",
+        "note": "同源于拉丁语 sānus：une alimentation saine（健康饮食）"
+      },
+      {
+        "word": "sanitaire",
+        "zh": "公共卫生的、医疗卫生的；卫生间（复数 les sanitaires）",
+        "relation": "派生形容词",
+        "note": "高频新闻与生活词：une crise sanitaire（公共卫生危机）"
+      },
+      {
+        "word": "la maladie",
+        "zh": "疾病、生病",
+        "relation": "反义词",
+        "note": "la santé 的直接反面概念"
+      },
+      {
+        "word": "soigner",
+        "zh": "治疗、照料、细心呵护",
+        "relation": "同族词",
+        "note": "守护健康的核心动作"
+      },
+      {
+        "word": "un médecin",
+        "zh": "医生",
+        "relation": "同族词",
+        "note": "un professionnel de santé（医护人员）代表"
+      }
+    ],
+    "contrast": {
+      "title": "la santé vs la forme vs le bien-être",
+      "items": [
+        {
+          "fr": "la santé",
+          "zh": "健康；医疗卫生；干杯！（感叹）",
+          "diff": "指客观的身体与心理健康状况及公共医疗（être en bonne santé、un bilan de santé 体检）"
+        },
+        {
+          "fr": "la forme",
+          "zh": "体能状态、精神头儿",
+          "diff": "偏重当下精力充沛、状态在线（être en pleine forme 精神抖擞、状态极佳，口语寒暄高频）"
+        },
+        {
+          "fr": "le bien-être",
+          "zh": "身心舒适、幸福感、康养",
+          "diff": "强调生活质量与内心愉悦的综合感受（le bien-être au travail 职场幸福感）"
+        }
+      ]
+    }
+  },
+  "science": {
+    "breakdown": {
+      "formula": "拉丁语 scientia（知识、学问，源自现在分词 sciēns ← 动词 scīre「知道、认识」）→ 古法语 science → 法语 une science（科学、学科）",
+      "latin": "拉丁语 scīre（知道）+ 抽象阴性后缀 -entia（→ 法语 -ence；同样藏在 la conscience「良知/意识」里！）",
+      "parts": [
+        {
+          "piece": "sci-",
+          "meaning": "知道、认知（拉丁语 scīre）",
+          "en": "sci- (science / omniscient)"
+        },
+        {
+          "piece": "-ence",
+          "meaning": "阴性抽象名词后缀（拉丁语 -entia）",
+          "en": "-ence"
+        }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "science / conscience / conscious",
+        "note": "英语 science 直接从古法语借去，拼写分毫不差！更妙的是顺藤摸瓜能记住 la conscience（con-「共同」+ science「知道」→ 内心共同知晓的「良知/意识」），一下子打通两个大词！"
+      }
+    ],
+    "memoryImage": "古罗马人把「零散知道一件事」叫 scīre，把经过观察、实验和逻辑整理成系统的学问叫 scientia。今天从物理、生物（les sciences naturelles）到社会学、政治学（les sciences humaines et sociales），乃至科幻电影（un film de science-fiction），全都装在 une science 的大伞下面！",
+    "simpleTip": "阴性名词（une science）；在法国教育体系里，les sciences（复数）不仅指理工理科，也包含 les sciences humaines（人文科学）和 les sciences politiques（政治学，巴黎政治学院就简称 Sciences Po）！",
+    "family": [
+      {
+        "word": "scientifique",
+        "zh": "科学的；科学家（作名词 un / une scientifique）",
+        "relation": "派生形容词",
+        "note": "la recherche scientifique（科学研究）"
+      },
+      {
+        "word": "la conscience",
+        "zh": "意识、觉察；良知、良心",
+        "relation": "同族词",
+        "note": "con- + science，共享拉丁动词 scīre「知道」"
+      },
+      {
+        "word": "la recherche",
+        "zh": "研究、科研；寻找",
+        "relation": "同族词",
+        "note": "科学探索的核心搭档名词"
+      },
+      {
+        "word": "un chercheur",
+        "zh": "科研人员、研究员（阴性 une chercheuse）",
+        "relation": "同族词",
+        "note": "法语表达「科学家/科研工作者」最常用词之一"
+      },
+      {
+        "word": "une expérience",
+        "zh": "科学实验；个人经历",
+        "relation": "同族词",
+        "note": "faire une expérience（做实验）"
+      }
+    ],
+    "contrast": {
+      "title": "la science vs la connaissance vs le savoir",
+      "items": [
+        {
+          "fr": "la science",
+          "zh": "科学；某一门系统学科",
+          "diff": "强调经过系统研究、有理论与方法支撑的科学体系或学科（les sciences physiques、la science politique）"
+        },
+        {
+          "fr": "la connaissance",
+          "zh": "具体知识、掌握的技能；熟人",
+          "diff": "常作复数 des connaissances 指某人学到掌握的具体知识（avoir des connaissances en droit）"
+        },
+        {
+          "fr": "le savoir",
+          "zh": "学识、广博见识、技艺",
+          "diff": "偏重长期沉淀下来的学养或本领（le savoir-faire 专业技艺、le savoir-vivre 待人礼仪）"
+        }
+      ]
+    }
+  },
+  "séance": {
+    "breakdown": {
+      "formula": "古法语 séant（坐着，古动词 seoir「坐/适宜」的现在分词 ← 拉丁语 sedēre「坐」）+ 抽象名词后缀 -ance → une séance（一场放映、一次课程/训练、一次会议）",
+      "latin": "拉丁语 sedēre（坐；与法语 s’asseoir「坐下」、un siège「座位」同源），最初指「坐在一起开会或就座的一整段时间」",
+      "parts": [
+        {
+          "piece": "sé-",
+          "meaning": "就座、坐着（古动词 seoir ← 拉丁语 sedēre）",
+          "en": "sit / session"
+        },
+        {
+          "piece": "-ance",
+          "meaning": "阴性抽象/行为名词后缀",
+          "en": "-ance"
+        }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "séance",
+        "falseFriend": true,
+        "note": "头号搞笑假朋友！英语借去 séance 后几乎专指点着蜡烛联系亡灵的「招魂会/降神会」；在现代法语里 une séance 完全没有灵异色彩，而是日常最高频的「电影场次（la séance de 20 h）、一节健身/瑜伽课（une séance de sport）、一次拍摄或议会会议」！（法语说招魂会必须明说 une séance de spiritisme）"
+      },
+      {
+        "en": "session / seat",
+        "note": "词义上正对应英语 session / screening，而且英语 session、seat 和法语 séance、s’asseoir 远祖都是同一个「坐（*sed-）」字！"
+      }
+    ],
+    "memoryImage": "想象电影院灯光缓缓暗下，观众们各自「落座（sedēre）」准备好迎接银幕亮起——从开场到字幕落幕这一整个时段，就是 une séance de cinéma！把画面移到健身房、摄影棚或议会厅，凡是有明确开场与散场的一整场活动，统统都能叫 une séance！",
+    "simpleTip": "阴性名词（une séance）；千万别被英语「招魂会」带偏！日常三大高频必会：la séance de 19 h 30（七点半那场电影）、une séance de sport / de yoga（一次健身/瑜伽训练）、une séance photo（一次摄影拍摄）。",
+    "family": [
+      {
+        "word": "s’asseoir",
+        "zh": "坐下",
+        "relation": "同族词",
+        "note": "共享拉丁词根 sedēre「坐」"
+      },
+      {
+        "word": "un siège",
+        "zh": "座位、座椅；总部",
+        "relation": "同族词",
+        "note": "同源于拉丁语「坐（sed-）」词族"
+      },
+      {
+        "word": "une réunion",
+        "zh": "会议、聚会",
+        "relation": "同族词",
+        "note": "职场开会常用词，与正式议会 séance 呼应"
+      },
+      {
+        "word": "un cours",
+        "zh": "课程、一堂课",
+        "relation": "同族词",
+        "note": "学校授课用 cours，单次训练/放映用 séance"
+      },
+      {
+        "word": "un entraînement",
+        "zh": "训练、锻炼",
+        "relation": "同族词",
+        "note": "高频组合：une séance d’entraînement（一次训练课）"
+      }
+    ],
+    "contrast": {
+      "title": "une séance vs un cours vs une réunion",
+      "items": [
+        {
+          "fr": "une séance",
+          "zh": "一场（电影）、一次（训练/理疗/拍摄）、一次（正式会议）",
+          "diff": "强调从开场到结束的一整场活动时间单元（la séance de 20 h、une séance de sport、lever la séance 休会）"
+        },
+        {
+          "fr": "un cours",
+          "zh": "一门课程、一堂课",
+          "diff": "侧重老师讲授、系统学习的教学课程（un cours de français、un cours de piano）"
+        },
+        {
+          "fr": "une réunion",
+          "zh": "会议、聚会",
+          "diff": "侧重团队、公司或社团成员聚在一起商讨议题（une réunion d’équipe、en réunion 正在开会）"
+        }
+      ]
+    }
+  },
+  "secret": {
+    "breakdown": {
+      "formula": "拉丁语 sēcrētus（被分开放到一旁的、隐秘的，源自 sēcernere = sē-「分开」+ cernere「筛分/辨别」）→ 中古法语 secret → 法语 un secret（秘密）/ secret, secrète（秘密的）",
+      "latin": "拉丁语 sē-（撇开、脱离，同 sécur- 中的 sē-）+ cernere（筛分、区分，过去分词 crētus）；从公开讨论里「筛出来藏到一旁」的东西便是秘密！",
+      "parts": [
+        {
+          "piece": "se-",
+          "meaning": "分开、放到一旁（拉丁语 sē-）",
+          "en": "se- (separate)"
+        },
+        {
+          "piece": "-cret",
+          "meaning": "筛分、隔开（拉丁语 cernere 的分词词干 crēt-）",
+          "en": "-creet (discreet / discern)"
+        }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "secret / secretary / discreet / discern",
+        "note": "英语 secret 直接继承自法语！顺手一串全收：帮上司保管机密的人就是 un secrétaire（秘书），懂得守口如瓶、行事审慎的人则是 discret（拉丁语同根词根 cernere「分辨隔开」）！"
+      }
+    ],
+    "memoryImage": "好朋友凑到耳边压低声音说：« Je te confie un secret, mais promets-moi de le garder ! »（我告诉你个秘密，答应我一定要保密！）。词源就像把一颗珍贵的小石子从大堆公开的闲聊里「单挑出来藏进衣袋（sē-cernere）」；厨房大厨手里那味不外传的独家香料，也叫 le secret de la recette（秘诀）！",
+    "simpleTip": "阳性名词（un secret，词尾 t 静音 [sə.kʁɛ]），作形容词时阴性加重音符变成 secrète [sə.kʁɛt]！高频短语：garder un secret（保守秘密）、en secret（私下里、暗中）、un code secret（密码）；形容人 être secret / secrète 意思是「深藏不露、不爱吐露心事」。",
+    "family": [
+      {
+        "word": "secrètement",
+        "zh": "秘密地、暗中、悄悄地",
+        "relation": "派生副词",
+        "note": "由阴性形容词 secrète + -ment 构成"
+      },
+      {
+        "word": "un secrétaire",
+        "zh": "秘书；秘书长；古典写字台",
+        "relation": "派生名词",
+        "note": "原指替尊长掌管机密文书的亲信"
+      },
+      {
+        "word": "cacher",
+        "zh": "隐藏、隐瞒",
+        "relation": "同族词",
+        "note": "常见搭配：cacher un secret（隐瞒秘密）"
+      },
+      {
+        "word": "discret",
+        "zh": "谨慎的、低调的、守口如瓶的（阴性 discrète）",
+        "relation": "同族词",
+        "note": "同源于拉丁动词 cernere（辨别/隔开）"
+      },
+      {
+        "word": "un mystère",
+        "zh": "谜团、神秘未知之事",
+        "relation": "同族词",
+        "note": "secret 是有人知道但不说，mystère 往往是大家都还没解开的谜"
+      }
+    ]
+  },
+  "secrétaire": {
+    "breakdown": {
+      "formula": "中世纪拉丁语 sēcrētārius（掌管机密的人，由 sēcrētum「秘密」+ 表示从业者的后缀 -ārius 构成）→ 古法语 secretaire → 法语 un / une secrétaire（秘书；秘书长；写字台）",
+      "latin": "中世纪拉丁语 sēcrētārius（先指君主或大臣身边保管机密信函的亲信文官，后来既演变成现代办公「秘书」，又指带暗格抽屉的古典「写字台」）",
+      "parts": [
+        {
+          "piece": "secrét-",
+          "meaning": "机密、秘密（源自 secret ← 拉丁语 sēcrētum）",
+          "en": "secret"
+        },
+        {
+          "piece": "-aire",
+          "meaning": "从事某事务的人或器物后缀（拉丁语 -ārius）",
+          "en": "-ary"
+        }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "secretary / secretaire",
+        "note": "与英语 secretary 完全同源且双轨并行：既指公司诊所里的行政秘书，也指高规格头衔 le secrétaire général（秘书长）！注意一个小区分：法国政府里的 un secrétaire d’État（国务秘书）通常相当于副部长级别，不同于美国的「国务卿」！"
+      }
+    ],
+    "memoryImage": "回到中世纪宫廷，国王最信任的亲信坐在一张装有隐藏抽屉的木桌前，替他起草并锁好国家机密文件——这个「守密之人」叫 secrétaire，连他面前那张带翻盖暗格的古典书桌也被顺手叫做 un secrétaire！到了现代，诊所前台帮你约医生（la secrétaire médicale）、大机构处理日程文件的行政骨干，全都继承了这个古老头衔。",
+    "simpleTip": "指人时阴阳性同形，靠冠词区分性别：un secrétaire（男秘书）/ une secrétaire（女秘书），词尾不另加 e！但指家具「古典写字台」时永远阳性（un secrétaire）；办公地点「秘书处/行政室」叫 un secrétariat。",
+    "family": [
+      {
+        "word": "un secret",
+        "zh": "秘密；秘诀",
+        "relation": "同族词",
+        "note": "secrétaire 的核心词基来源"
+      },
+      {
+        "word": "un secrétariat",
+        "zh": "秘书处、行政办公室、秘书工作",
+        "relation": "派生名词",
+        "note": "大学交材料、医院挂号常去的地方（passer au secrétariat）"
+      },
+      {
+        "word": "un assistant",
+        "zh": "助理、助手（阴性 une assistante）",
+        "relation": "同族词",
+        "note": "现代企业更常用 un assistant de direction（高管助理）"
+      },
+      {
+        "word": "un dossier",
+        "zh": "档案、文件夹、案卷",
+        "relation": "同族词",
+        "note": "行政秘书日常管理的核心对象"
+      },
+      {
+        "word": "un bureau",
+        "zh": "办公室；办公桌",
+        "relation": "同族词",
+        "note": "日常工作场所，与古典写字台 un secrétaire 区分"
+      }
+    ],
+    "contrast": {
+      "title": "un / une secrétaire vs un secrétariat vs un assistant",
+      "items": [
+        {
+          "fr": "un secrétaire",
+          "zh": "秘书、秘书长（女 une secrétaire）；古典写字台（恒阳性）",
+          "diff": "指具体从事文秘、接待、日程协调或担任秘书长职务的人（也可指带翻盖抽屉的古典书桌）"
+        },
+        {
+          "fr": "un secrétariat",
+          "zh": "秘书处、行政办公室",
+          "diff": "指机构、部门或办公地点（le secrétariat de l’université 大学教务行政处），不指人"
+        },
+        {
+          "fr": "un assistant",
+          "zh": "助理、助手（阴性 une assistante）",
+          "diff": "现代职场中常替代 secrétaire 用来称呼管理或专业协助岗位（assistant administratif / de direction）"
+        }
+      ]
+    }
+  },
+  "sécurité": {
+    "breakdown": {
+      "formula": "拉丁语 sēcūritās（免于忧虑、安全，由 sē-「无、脱离」+ cūra「忧虑、操心」+ -tās 构成）→ 14 世纪文人借入法语 la sécurité（安全、安保）",
+      "latin": "拉丁语 sēcūrus（无忧无虑的）造就了法语一对奇妙的「同源异形姐妹」：民间口语慢慢磨短成了 sûr / la sûreté，文人照原样从书本借入成了 la sécurité！",
+      "parts": [
+        {
+          "piece": "sé-",
+          "meaning": "脱离、没有（拉丁语 sē-）",
+          "en": "se- (without)"
+        },
+        {
+          "piece": "-cur-",
+          "meaning": "忧虑、操心、照料（拉丁语 cūra）",
+          "en": "cure / care"
+        },
+        {
+          "piece": "-ité",
+          "meaning": "阴性抽象名词后缀（拉丁语 -itās）",
+          "en": "-ity"
+        }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "security / safety / sure",
+        "note": "法语 la sécurité 一词挑起英语两个高频词的大梁：既管防盗安保的 security（le contrôle de sécurité 机场安检、la sécurité informatique 网络安全），又管人身与交通平安的 safety（une ceinture de sécurité 安全带、la sécurité routière 交通安全）！"
+      }
+    ],
+    "memoryImage": "上车第一件事咔哒扣好安全带（la ceinture de sécurité），起飞前空乘微笑演示安全须知（les consignes de sécurité），过机场排着队走过安检门（le contrôle de sécurité）——一切让你「放下心中忧虑（sē-cūra）」的防护网，全叫 la sécurité！在法国生活，它更是大家最离不开的国家医保体系 la Sécurité sociale（口语亲切简称 la Sécu）！",
+    "simpleTip": "阴性名词（-té 结尾几乎皆阴性）；固定搭配：être en sécurité（处于安全中）、une ceinture de sécurité（安全带）、la Sécurité sociale（法国社会医保体系，口语必听懂 la Sécu！）。",
+    "family": [
+      {
+        "word": "sûr",
+        "zh": "安全的、可靠的；确信的（阴性 sûre）",
+        "relation": "同族词",
+        "note": "拉丁语 sēcūrus 经民间口语演变而来的同源异形词！"
+      },
+      {
+        "word": "la sûreté",
+        "zh": "稳妥、可靠；治安/核安全（偏专门或书面）",
+        "relation": "同族词",
+        "note": "与 la sécurité 同出一源的民间演变姐妹词"
+      },
+      {
+        "word": "sécuriser",
+        "zh": "使安全、加强安保、令安心",
+        "relation": "派生动词",
+        "note": "sécuriser un site web（加固网站安全）"
+      },
+      {
+        "word": "protéger",
+        "zh": "保护、防护",
+        "relation": "同族词",
+        "note": "保障安全的核心动词"
+      },
+      {
+        "word": "un danger",
+        "zh": "危险",
+        "relation": "反义词",
+        "note": "直接对立短语：en danger vs en sécurité"
+      }
+    ],
+    "contrast": {
+      "title": "la sécurité vs la sûreté vs le danger",
+      "items": [
+        {
+          "fr": "la sécurité",
+          "zh": "安全、安保、防护；社会保障（la Sécu）",
+          "diff": "现代法语最通用首选词，包揽交通安全、安全带、机场安检、网络安全与法国社保"
+        },
+        {
+          "fr": "la sûreté",
+          "zh": "稳妥可靠；国家治安/核防恐安全",
+          "diff": "与 sécurité 同源但语域偏书面或专业（la sûreté de l’État 国家安全、par mesure de sûreté 稳妥起见）"
+        },
+        {
+          "fr": "un danger",
+          "zh": "危险、隐患",
+          "diff": "直接反义词：être en danger（身处险境）正好对照 être en sécurité（安然无恙）"
+        }
+      ]
+    }
+  },
+  "semaine": {
+    "breakdown": {
+      "formula": "基督教晚期拉丁语 septimāna (diērum)（由 septem「七」衍生的「七天一组」）→ 古法语 semaine → 法语 une semaine（一周、星期）",
+      "latin": "拉丁语 septem（七 → 法语 sept）经法语口语长期简化，中间的 -pt- 融化脱落，留下干净轻巧的 semaine（对照西班牙语 semana、意大利语 settimana 就能一眼看穿演变链！）",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "week / seven / September",
+        "note": "英语用日耳曼词 week，而法语 semaine 的骨子里藏着数字「七（sept）」！把三个拉丁数字「七」串起来一起记：sept（7）→ une semaine（7 天 = 一周）→ septembre（古罗马历第 7 月）！"
+      }
+    ],
+    "memoryImage": "翻开手账本，从周一 lundi 到周日 dimanche 刚好排成七格（septimāna → une semaine）！工作日周一到周五紧锣密鼓赶通勤叫 en semaine，到了周六日才切换进 le week-end；至于每周固定打卡两次法语课，就说 deux fois par semaine！",
+    "simpleTip": "阴性名词（une semaine）；必分清两个超高频介词：par semaine = 每周（表频率：trois fois par semaine）；en semaine = 在工作日/平时（相对周末：En semaine, je travaille）；「上周/下周」带定冠词：la semaine dernière / la semaine prochaine。",
+    "family": [
+      {
+        "word": "sept",
+        "zh": "七（数字 7）",
+        "relation": "同族词",
+        "note": "semaine 背后的数字词源（拉丁语 septem）"
+      },
+      {
+        "word": "hebdomadaire",
+        "zh": "每周一次的；周刊、周报",
+        "relation": "同族词",
+        "note": "来自希腊语「七（hebdomás）」，正好补上 semaine 的形容词空位！"
+      },
+      {
+        "word": "un week-end",
+        "zh": "周末",
+        "relation": "反义词",
+        "note": "与 en semaine（工作日）形成一周生活节奏对比"
+      },
+      {
+        "word": "une quinzaine",
+        "zh": "两周左右；约十五个",
+        "relation": "同族词",
+        "note": "法语口语说「大约两周」常爱用 une quinzaine de jours（十五天）！"
+      },
+      {
+        "word": "un mois",
+        "zh": "月、一个月",
+        "relation": "同族词",
+        "note": "上一级日历时间单位"
+      }
+    ]
+  },
+  "sentiment": {
+    "breakdown": {
+      "formula": "动词 sentir（感受、感知，源自拉丁语 sentīre）+ 阳性抽象名词后缀 -ment（拉丁语 -mentum）→ 古法语 sentement → 现代法语 un sentiment（情感、感受、直觉）",
+      "latin": "拉丁语 sentīre（感觉、察觉、心领神会）+ -mentum；把动词 sentir 所「感受到的东西」凝固成可以诉说的名词对象，就是 un sentiment",
+      "parts": [
+        {
+          "piece": "senti-",
+          "meaning": "感受、感知（动词 sentir ← 拉丁语 sentīre）",
+          "en": "sense / feel"
+        },
+        {
+          "piece": "-ment",
+          "meaning": "阳性抽象结果后缀（拉丁语 -mentum）",
+          "en": "-ment"
+        }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "sentiment",
+        "falseFriend": true,
+        "note": "语义侧重陷阱！英语 sentiment 偏书面、怀旧，甚至常让人联想到「矫情/多愁善感（sentimental）」；而在现代法语里，un sentiment 是最核心、最自然的「情感、感情、感受、印象（feeling）」——表白说 J’ai des sentiments pour toi（我对你动心了），委婉表达直觉也天天说 J’ai le sentiment que...（我感觉……）！"
+      }
+    ],
+    "memoryImage": "做完一个熬夜筹备的项目，长舒一口气，心里涌起满满的成就与欣慰（un sentiment de fierté / de soulagement）；或是悄悄喜欢上一个人，鼓起勇气向对方坦白自己的心意（avouer ses sentiments）——不同于一闪而过的瞬间激动，sentiment 是留在心底、能慢慢品味的深层感受。",
+    "simpleTip": "阳性名词（-ment 结尾名词几乎清一色阳性！）；记住两个超级地道 B1 句型：avoir le sentiment que + 陈述式（觉得/有种感觉……，比 je pense que 更细腻温和）；avoir des sentiments pour qqn（对某人有爱慕之情）。",
+    "family": [
+      {
+        "word": "sentir",
+        "zh": "感觉、感到；闻起来、闻到",
+        "relation": "同族词",
+        "note": "sentiment 的核心母动词（se sentir bien 感觉很好）"
+      },
+      {
+        "word": "sentimental",
+        "zh": "情感的、感情生活的；多愁善感的（阴性 sentimentale）",
+        "relation": "派生形容词",
+        "note": "la vie sentimentale（感情生活）、une valeur sentimentale（情感纪念价值）"
+      },
+      {
+        "word": "sensible",
+        "zh": "敏感的、感性的；明显的",
+        "relation": "同族词",
+        "note": "同源于拉丁词根 sent-（注意：不是英语 sensible「明智的」！）"
+      },
+      {
+        "word": "une émotion",
+        "zh": "（瞬间的）情绪、激动、感动",
+        "relation": "同族词",
+        "note": "比 sentiment 更强调突如其来、外露强烈的情绪波动"
+      },
+      {
+        "word": "une sensation",
+        "zh": "感官感觉、身体体验；轰动",
+        "relation": "同族词",
+        "note": "同源于拉丁语 sentīre，侧重冷热痛痒等感官体验"
+      }
+    ],
+    "contrast": {
+      "title": "un sentiment vs une émotion vs une sensation",
+      "items": [
+        {
+          "fr": "un sentiment",
+          "zh": "内心情感、深层感受、直觉印象",
+          "diff": "偏持久深沉的内心体验或爱意（un sentiment de sécurité、des sentiments amoureux），也表直觉（avoir le sentiment que）"
+        },
+        {
+          "fr": "une émotion",
+          "zh": "瞬间情绪、激动、感动",
+          "diff": "强调受外界触发而突然涌上心头的即时反应（惊喜、恐惧、感动落泪：être submergé par l’émotion）"
+        },
+        {
+          "fr": "une sensation",
+          "zh": "身体感官体验、知觉",
+          "diff": "偏重五官和躯体直接接受到的生理感觉（une sensation de froid 寒冷感、une sensation de vertige 眩晕感）"
+        }
+      ]
+    }
+  },
+  "septembre": {
+    "breakdown": {
+      "formula": "拉丁语 September (mēnsis)（由 septem「七」+ 古罗马月份词尾 -ber 构成）→ 借入法语 septembre（九月）",
+      "latin": "古罗马最早的历法从春季三月（Mārtius）算起，因此第 7 个月叫 September（七月）；后来古罗马在岁首补进了 1 月和 2 月，它向后挪成第 9 个月，却永远保留了数字「7」的名字！",
+      "parts": [
+        {
+          "piece": "sept-",
+          "meaning": "七（拉丁语 septem，古罗马旧历第 7 月）",
+          "en": "seven / Sept-"
+        },
+        {
+          "piece": "-embre",
+          "meaning": "古罗马月份名词尾（拉丁语 -ember）",
+          "en": "-ember"
+        }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "September / seven",
+        "note": "和英语 September 同源且共用同一个古罗马「顺延两位」彩蛋：septembre（7→9月）、octobre（8→10月）、novembre（9→11月）、décembre（10→12月）！注意法语结尾拼 -bre 且首字母小写！"
+      }
+    ],
+    "memoryImage": "八月绵长的暑假刚画上句号，九月初全法国瞬间切换进「返校返工季（la rentrée de septembre）」：文具店挤满挑新本子的学生，巴黎地铁重新变得摩肩接踵，梧桐树叶悄悄染上第一缕初秋金黄！",
+    "simpleTip": "阳性名词，月份首字母一律小写；特别注意发音对比：数字 sept 里的 p 不发音 [sɛt]，但月份 septembre 里的 p 必须清晰读出 [sɛp.tɑ̃bʁ]！表达「在九月」用 en septembre 或 au mois de septembre。",
+    "family": [
+      {
+        "word": "sept",
+        "zh": "七（数字 7）",
+        "relation": "同族词",
+        "note": "septembre 背后的拉丁数词词根（注意 sept 中 p 静音，septembre 中 p 发音！）"
+      },
+      {
+        "word": "août",
+        "zh": "八月",
+        "relation": "同族词",
+        "note": "前一个月（法国传统全国放假月）"
+      },
+      {
+        "word": "octobre",
+        "zh": "十月",
+        "relation": "同族词",
+        "note": "后一个月（同理源自拉丁语「八」octō！）"
+      },
+      {
+        "word": "la rentrée",
+        "zh": "九月开学季、暑期后返工复学",
+        "relation": "同族词",
+        "note": "法国九月最具代表性的文化关键词"
+      },
+      {
+        "word": "l’automne",
+        "zh": "秋天、秋季",
+        "relation": "同族词",
+        "note": "九月下旬秋分正式步入秋季"
+      }
+    ]
+  },
+  "serveur": {
+    "breakdown": {
+      "formula": "动词 servir（服务、端送饭菜，源自拉丁语 servīre）+ 施动者/设备阳性后缀 -eur（阴性 -euse）→ un serveur / une serveuse（服务员；电脑服务器）",
+      "latin": "拉丁语 servīre（效力、伺候）→ 法语 servir + -eur；凡是负责把食物、数据或球「端送/提供给对方」的人或机器，都自然叫 un serveur",
+      "parts": [
+        {
+          "piece": "serv-",
+          "meaning": "服务、端送（动词 servir ← 拉丁语 servīre）",
+          "en": "serve"
+        },
+        {
+          "piece": "-eur",
+          "meaning": "做该动作的人或设备后缀（阴性 -euse）",
+          "en": "-er (server)"
+        }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "server / waiter",
+        "note": "与英语 server 构词完全平行！既指餐厅咖啡馆里端盘子的服务员（对应英式英语 waiter / waitress），也指互联网世界 24 小时响应请求的「服务器（un serveur informatique）」！"
+      }
+    ],
+    "memoryImage": "巴黎街角露天咖啡馆里，系着长围裙的服务员单手稳稳托起摆满咖啡杯和可颂的圆托盘穿梭在餐桌间（un serveur / une serveuse）；把场景切进数据中心机房，日夜不停向全球用户端送网页和文件的机器同样忠实履行「服务职责」——un serveur informatique！",
+    "simpleTip": "阳性 un serveur，女性服务员变作 une serveuse（电脑服务器则固定阳性 un serveur）；在法国餐厅千万别喊过时且失礼的 « Garçon ! »，轻轻举手眼神示意说 « Excusez-moi, s’il vous plaît ! » 才最地道体面。",
+    "family": [
+      {
+        "word": "servir",
+        "zh": "服务、上菜、端饭；起作用、用来做……",
+        "relation": "同族词",
+        "note": "核心母动词（servir le repas 上菜、servir à 用来……）"
+      },
+      {
+        "word": "un service",
+        "zh": "服务；帮忙；机构部门",
+        "relation": "同族词",
+        "note": "同族名词，注意区分人（serveur）与服务/部门（service）"
+      },
+      {
+        "word": "un client",
+        "zh": "顾客、客户（阴性 une cliente）",
+        "relation": "同族词",
+        "note": "服务员对接的服务对象"
+      },
+      {
+        "word": "un vendeur",
+        "zh": "售货员、店员（阴性 une vendeuse）",
+        "relation": "同族词",
+        "note": "同用 -eur / -euse 构词，专指商店卖货人员"
+      },
+      {
+        "word": "un pourboire",
+        "zh": "小费",
+        "relation": "同族词",
+        "note": "字面「拿去买酒喝的钱」，服务特别贴心时留给服务员的零钱"
+      }
+    ],
+    "contrast": {
+      "title": "un serveur vs un vendeur vs un cuisinier",
+      "items": [
+        {
+          "fr": "un serveur",
+          "zh": "餐厅/咖啡馆服务员（女 une serveuse）；电脑服务器",
+          "diff": "专指餐饮场所点单、上菜、结账的侍者，以及 IT 领域的服务器"
+        },
+        {
+          "fr": "un vendeur",
+          "zh": "商店售货员、销售员（女 une vendeuse）",
+          "diff": "服装店、面包房、书店等零售场所接待顾客的店员，绝不能把商店店员叫成 serveur！"
+        },
+        {
+          "fr": "un cuisinier",
+          "zh": "厨师（女 une cuisinière）",
+          "diff": "在后厨掌勺做菜的人；主厨常称 un chef"
+        }
+      ]
+    }
+  },
+  "service": {
+    "breakdown": {
+      "formula": "拉丁语 servitium（奴仆的劳役、为人效力，由 servus「仆人」/ servīre「服务」+ 抽象后缀 -itium 构成）→ 古法语 servise → 法语 un service（服务、帮忙、部门、成套餐具）",
+      "latin": "拉丁语 servitium（效力与服侍）；词义一路温柔升级，从「替人办事」拓展出日常的「帮个忙」、公共的「服务」、公司医院里的「科室部门」与餐桌上的「整套餐具」",
+      "parts": [
+        {
+          "piece": "serv-",
+          "meaning": "服务、效力（拉丁语 servīre）",
+          "en": "serve"
+        },
+        {
+          "piece": "-ice",
+          "meaning": "阳性抽象/集合名词后缀（拉丁语 -itium）",
+          "en": "-ice (service)"
+        }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "service / favor / department",
+        "note": "拼写与英语 service 完全一样，但法语里它比英语更能干！有三个超高频场景英语会换词、法语却全都用 un service：(1) 帮个忙（rendre service / demander un service = favor）；(2) 公司或医院的部门科室（le service client / le service des urgences = department）；(3) 设备故障牌子上的 hors service（= out of order）！"
+      }
+    ],
+    "memoryImage": "在法国生活的每一天都在和 un service 打交道：找邻居借梯子先礼貌问一句 « Je peux te demander un service ? »（能请你帮个忙吗？）；地铁扶梯停了挂着牌子 « Hors service »（故障停用）；进大公司谈工作要找对科室（le service informatique IT 部门）；餐馆账单底下印着 « Service compris »（已含服务费）！",
+    "simpleTip": "阳性名词（un service）；四组救命高频搭配必刻进大脑：rendre service à qqn（帮某人忙）、demander un service à qqn（请某人帮忙）、hors service（设备故障停用）、service compris（法国餐厅账单已含服务费）。",
+    "family": [
+      {
+        "word": "servir",
+        "zh": "服务、上菜；用来做……（servir à）",
+        "relation": "同族词",
+        "note": "同源核心动词"
+      },
+      {
+        "word": "un serveur",
+        "zh": "服务员（阴性 une serveuse）；服务器",
+        "relation": "同族词",
+        "note": "同族施动者名词"
+      },
+      {
+        "word": "une aide",
+        "zh": "帮助、援助、补助",
+        "relation": "同族词",
+        "note": "与 rendre service 语义相近，偏重实质协助"
+      },
+      {
+        "word": "un département",
+        "zh": "法国行政「省」；大学院系",
+        "relation": "同族词",
+        "note": "注意区分：公司业务部门通常说 service，法国地理省和大学系说 département"
+      },
+      {
+        "word": "utile",
+        "zh": "有用的、有帮助的",
+        "relation": "同族词",
+        "note": "常用搭配：rendre de grands services（帮上大忙/很有用处）"
+      }
+    ],
+    "contrast": {
+      "title": "un service vs une aide vs un département",
+      "items": [
+        {
+          "fr": "un service",
+          "zh": "帮忙、服务、公司/医院部门科室",
+          "diff": "既指朋友间的「帮个小忙」（demander / rendre un service），也指企业或医院的具体科室（le service des urgences 急诊科）"
+        },
+        {
+          "fr": "une aide",
+          "zh": "援助、协助、经济补助",
+          "diff": "侧重实打实的帮扶、救援或资金支持（demander de l’aide 求助、une aide financière 财政补助）"
+        },
+        {
+          "fr": "un département",
+          "zh": "（法国行政）省；（大学）院系",
+          "diff": "不要受英语 department 误导把公司部门全叫 département！法国日常说公司人事/财务部更常用 le service RH / le service comptabilité"
+        }
+      ]
+    }
+  },
+  "siècle": {
+    "breakdown": {
+      "formula": "拉丁语 saeculum（一代人的寿命、一个时代、一百年；世俗尘世）→ 古法语 secle / siecle → 法语 un siècle（世纪、一百年）",
+      "latin": "拉丁语 saeculum 最初指大约「一代人/一个纪元」，基督教拉丁语又借它指代短暂的「尘世/现世」（从而派生出英语 secular「世俗的」），现代法语主要定格为精确的一百年「世纪」",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "secular / century",
+        "note": "英语说「一百年」借了另一条拉丁根 centuria → century，而法语保留了拉丁语 saeculum → siècle！不过英语里的 secular（世俗的、非宗教的）以及法语形容词 séculaire（百年历史的、古老的），全都是 un siècle 的亲骨肉！"
+      }
+    ],
+    "memoryImage": "漫步在巴黎玛黑区或拉丁区，抬头看见建筑门楣上刻着罗马数字：au XVIIIe siècle（十八世纪，即法国人最引以为傲的启蒙时代 le siècle des Lumières）！而在轻松口语里，只要好久没见老朋友，法国人就会夸张地抱住你喊：« Ça fait un siècle qu’on ne s’est pas vus ! »（咱们简直有一个世纪没见啦！）",
+    "simpleTip": "阳性名词（un siècle）；法语标世纪的铁规：用介词 au + 罗马数字序数词（au XIXe siècle 十九世纪、au XXIe siècle 二十一世纪，注意 18xx 年代是 XIXe 十九世纪，别算错一位！）。",
+    "family": [
+      {
+        "word": "séculaire",
+        "zh": "历经百年的、古老的；世俗的",
+        "relation": "派生形容词",
+        "note": "直接由拉丁词根 saecul- 派生：un chêne séculaire（百年老橡树）"
+      },
+      {
+        "word": "une époque",
+        "zh": "时代、时期",
+        "relation": "同族词",
+        "note": "偏重文化历史氛围的「时代」，不严格限定 100 年"
+      },
+      {
+        "word": "l’histoire",
+        "zh": "历史；故事",
+        "relation": "同族词",
+        "note": "谈论历史变迁的高频搭档"
+      },
+      {
+        "word": "une année",
+        "zh": "一年（强调时段与经历）",
+        "relation": "同族词",
+        "note": "100 années = 1 siècle"
+      }
+    ],
+    "contrast": {
+      "title": "un siècle vs une époque vs une année",
+      "items": [
+        {
+          "fr": "un siècle",
+          "zh": "世纪、一百年；（口语夸张）好久好久",
+          "diff": "精确百年时间单位，书写常配罗马数字（au XXe siècle）；口语夸张表漫长等待（ça fait un siècle）"
+        },
+        {
+          "fr": "une époque",
+          "zh": "时代、时期、那阵子",
+          "diff": "不按整百年划分，按社会风貌或人生阶段界定（à cette époque 在那个时代、une belle époque 美好年代）"
+        },
+        {
+          "fr": "une année",
+          "zh": "一年、整年；年代（复数）",
+          "diff": "一年时光；复数 les années 90 表示「九十年代」"
+        }
+      ]
+    }
+  },
+  "sncf": {
+    "breakdown": {
+      "formula": "Société nationale des chemins de fer français（法国国家铁路公司）四词首字母缩写 → la SNCF（1937 年全法铁路国有整合时正式定名）",
+      "latin": "现代法语专名首字母缩略词（sigle）：核心词 Société（公司）为阴性，因此整组缩写固定作阴性 la SNCF",
+      "parts": [
+        {
+          "piece": "S",
+          "meaning": "Société（公司，阴性，决定整个缩写为阴性）",
+          "en": "Company / Society"
+        },
+        {
+          "piece": "N",
+          "meaning": "nationale（国家的、全国的）",
+          "en": "National"
+        },
+        {
+          "piece": "C",
+          "meaning": "chemins de fer（铁路，字面「铁之路」）",
+          "en": "Railways"
+        },
+        {
+          "piece": "F",
+          "meaning": "français（法国的）",
+          "en": "French"
+        }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "French National Railways / TGV",
+        "note": "没有直接英语拼写对应词，记住法语铁路系统的三大招牌缩写就能在法国畅行无阻：la SNCF（法国国铁总公司，逐字母读 [ɛs.ɛn.se.ɛf]）、le TGV（高速列车 Train à Grande Vitesse）和 le TER（大区区间列车）！"
+      }
+    ],
+    "memoryImage": "拖着行李箱走进巴黎里昂火车站（Gare de Lyon），大厅里响起那段全法国人都耳熟能详的四音符车站广播提示音 « do-sol-la-mi »，紧接着大屏幕跳出车次与站台号——从飞驰南下的高速 TGV 到穿梭外省小镇的 TER，背后都是 la SNCF！",
+    "simpleTip": "阴性专有名词（la SNCF，因为首字母代表阴性词 Société！）；发音必须逐字母读清晰：[ɛs.ɛn.se.ɛf]；日常极高频表达：un billet SNCF（国铁车票）、une carte de réduction SNCF（国铁打折卡）。",
+    "family": [
+      {
+        "word": "un train",
+        "zh": "火车、列车",
+        "relation": "同族词",
+        "note": "法国国铁运营的核心交通工具"
+      },
+      {
+        "word": "une gare",
+        "zh": "火车站",
+        "relation": "同族词",
+        "note": "乘坐 SNCF 列车必去的站点（区别于地铁站 une station）"
+      },
+      {
+        "word": "un billet",
+        "zh": "车票、门票；纸币",
+        "relation": "同族词",
+        "note": "高频搭配：réserver un billet sur le site de la SNCF"
+      },
+      {
+        "word": "une société",
+        "zh": "公司、企业；社会",
+        "relation": "同族词",
+        "note": "SNCF 首字母 S 的完整原词"
+      },
+      {
+        "word": "le fer",
+        "zh": "铁；熨斗",
+        "relation": "同族词",
+        "note": "法语把铁路诗意地称作 le chemin de fer（铁之路）！"
+      }
+    ]
+  },
+  "sœur": {
+    "breakdown": {
+      "formula": "拉丁语 soror（姐妹，源自原始印欧语 *swésōr）→ 古法语主格 suer → 现代法语 une sœur（姐姐、妹妹；修女）",
+      "latin": "拉丁语 soror（女性同胞）；现代法语规范书写使用连字 œ（sœur），学术派生词则保留完整拉丁词干 soror-（如英语 sorority「女生联谊会」）",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "sister / sorority",
+        "note": "表面看着不像，其实英语 sister（经日耳曼语分支）和法语 sœur（经拉丁语 soror 分支）是失散几千年的同一远古印欧词源 *swésōr！而美国大学里的女生联谊会 sorority 直接沿用了拉丁语 soror 词干，一眼就把 sœur 钉牢！"
+      }
+    ],
+    "memoryImage": "法语不像中文那样把「姐姐」和「妹妹」拆成两个字，而是统一亲切地叫 une sœur：比你年长的叫 ma grande sœur（或偏书面的 ma sœur aînée），比你年幼的叫 ma petite sœur（或 ma sœur cadette）；另外在法国文化与历史上，修道院里身穿素袍助人的天主教修女也尊称 une sœur（如家喻户晓的慈善家 Sœur Emmanuelle）！",
+    "simpleTip": "阴性名词（une sœur），注意规范连字拼写 œ，读作 [sœʁ]；区分大小姐/妹妹加修饰语：ma grande sœur（姐姐）、ma petite sœur（妹妹）；姻亲「嫂子/弟妹/大姑姐/小姨子」统称 une belle-sœur。",
+    "family": [
+      {
+        "word": "un frère",
+        "zh": "哥哥、弟弟、兄弟",
+        "relation": "同族词",
+        "note": "与 une sœur 组成日常最核心的手足配对（frères et sœurs 兄弟姐妹）"
+      },
+      {
+        "word": "une belle-sœur",
+        "zh": "嫂子、弟妹、大姑姐、小姨子",
+        "relation": "派生名词",
+        "note": "字面「美丽的姐妹」，法语所有同辈女性姻亲一词全包！"
+      },
+      {
+        "word": "une famille",
+        "zh": "家庭、家人",
+        "relation": "同族词",
+        "note": "家庭成员主题核心词"
+      },
+      {
+        "word": "une mère",
+        "zh": "母亲",
+        "relation": "同族词",
+        "note": "核心女性亲属称谓"
+      },
+      {
+        "word": "une fille",
+        "zh": "女儿；女孩",
+        "relation": "同族词",
+        "note": "家庭关系基础词"
+      }
+    ]
+  },
+  "soif": {
+    "breakdown": {
+      "formula": "拉丁语 sitim（sitis「口渴」的宾格）→ 古法语 soi / soit → 受 -f 尾词类推演变定型为现代法语 une soif（口渴；渴望）",
+      "latin": "拉丁语 sitis（渴，宾格 sitim）；古法语后期补入词尾 -f 并在现代法语中保留清晰发音 [swaf]",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "thirst / thirsty",
+        "note": "没有同源拼写桥梁（英语用日耳曼词 thirst），但一定要盯紧英语母语者和学习者头号语法坑！英语说 I am thirsty（be + 形容词），法语绝对禁止说 « Je suis soif »——必须用动词 avoir + 无冠词名词：J’ai soif !（字面「我拥有口渴」），和 avoir faim（饿）、avoir sommeil（困）一模一样！"
+      }
+    ],
+    "memoryImage": "盛夏顶着烈日爬完半座山，喉咙干得冒烟，冲进山脚小店大喊一声 « J’ai tellement soif ! »，痛快灌下一大杯冰凉的矿泉水！把这份对水的急切渴望移进精神世界，想要自由、想要知识的炙热心愿就成了 avoir soif de liberté / avoir soif de savoir（求知若渴）！",
+    "simpleTip": "阴性名词（une soif），词尾 f 必须清晰发音 [swaf]！铁律：说「渴了」永远用 avoir soif（无冠词），说「很渴」用副词 très：J’ai très soif（绝不说 « Je suis soif »，也不要说 « J’ai beaucoup soif »！）。",
+    "family": [
+      {
+        "word": "assoiffé",
+        "zh": "口渴难耐的；极度渴望的（阴性 assoiffée）",
+        "relation": "派生形容词",
+        "note": "a- + soif + -é：字面「渴极了的」，如 assoiffé de justice（渴望正义）"
+      },
+      {
+        "word": "la faim",
+        "zh": "饥饿",
+        "relation": "同族词",
+        "note": "最佳搭档：avoir faim et soif（又饿又渴）"
+      },
+      {
+        "word": "boire",
+        "zh": "喝、饮用",
+        "relation": "同族词",
+        "note": "解渴的核心动词（boire un verre d’eau）"
+      },
+      {
+        "word": "l’eau",
+        "zh": "水",
+        "relation": "同族词",
+        "note": "口渴时最先想到的饮品"
+      },
+      {
+        "word": "une boisson",
+        "zh": "饮料、饮品",
+        "relation": "同族词",
+        "note": "une boisson fraîche（冷饮）"
+      }
+    ],
+    "contrast": {
+      "title": "la soif vs la faim vs l’envie",
+      "items": [
+        {
+          "fr": "la soif",
+          "zh": "口渴；强烈渴望",
+          "diff": "配 avoir 且无冠词：avoir soif（渴了）、avoir soif de + 名词（渴求……，如 la liberté）"
+        },
+        {
+          "fr": "la faim",
+          "zh": "饥饿、肚子饿",
+          "diff": "同样配 avoir 无冠词：avoir faim（饿了）、mourir de faim（饿扁了），与 avoir soif 成对记忆"
+        },
+        {
+          "fr": "l’envie",
+          "zh": "想要、渴望、念头",
+          "diff": "配 avoir envie de + 动词原形或名词，泛指心里想做某事或想要某物（J’ai envie de boire un thé）"
+        }
+      ]
+    }
+  },
+  "soir": {
+    "breakdown": {
+      "formula": "拉丁语副词 sērō（晚、在较晚的时候，源自形容词 sērus「晚的、迟的」）→ 古法语 soir → 法语 un soir（晚上、傍晚）",
+      "latin": "拉丁语 sērō（晚些时候，同源意大利语 sera「晚上」）；从副词「晚」名词化为一天里较晚的时段「晚上」",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "evening / soirée",
+        "note": "英语 evening 是日耳曼词，但英语直接借走了 soir 的姐妹词 soirée！记住一见 soir 立刻联想到每天傍晚脱口而出的问候语 bonsoir（bon + soir = 晚上好）！"
+      }
+    ],
+    "memoryImage": "夕阳落到屋顶后面，街灯一盏盏亮起来：今晚怎么安排（ce soir）、昨晚看了什么片（hier soir）、每天下班后习惯散散步（le soir）——un soir 就像日历与时钟上的「晚间坐标点」，帮你利落定位某件事发生在晚上！",
+    "simpleTip": "阳性名词（un soir）；牢记与 une soirée 的黄金分工：定位具体某晚或每天习惯用 un soir（ce soir 今晚、demain soir 明晚、le soir 每晚、à 20 h du soir 晚上八点）；要强调度过一整个晚上或举办晚间派对，才换阴性 une soirée！",
+    "family": [
+      {
+        "word": "une soirée",
+        "zh": "一整个晚上；晚会、派对",
+        "relation": "派生名词",
+        "note": "soir + 时段后缀 -ée，强调持续过程或晚间活动"
+      },
+      {
+        "word": "bonsoir",
+        "zh": "晚上好（傍晚后见面问候语）",
+        "relation": "同族词",
+        "note": "bon + soir，见面打招呼用；告别道别则要说 Bonne soirée !"
+      },
+      {
+        "word": "un matin",
+        "zh": "早晨、早上",
+        "relation": "反义词",
+        "note": "du matin au soir（从早到晚）"
+      },
+      {
+        "word": "la nuit",
+        "zh": "夜晚、黑夜",
+        "relation": "同族词",
+        "note": "紧接在 soir 之后的深夜入睡时段"
+      },
+      {
+        "word": "le dîner",
+        "zh": "晚餐、晚饭",
+        "relation": "同族词",
+        "note": "晚上时段的核心日常餐次"
+      }
+    ],
+    "contrast": {
+      "title": "un soir vs une soirée vs une nuit",
+      "items": [
+        {
+          "fr": "un soir",
+          "zh": "晚上、傍晚（时间点或习惯）",
+          "diff": "用于给事件定时间坐标：ce soir（今晚）、hier soir（昨晚）、le soir（每晚）、à huit heures du soir"
+        },
+        {
+          "fr": "une soirée",
+          "zh": "一整个晚上（过程）；晚会、派对",
+          "diff": "强调从傍晚到睡前的持续时光与体验（toute la soirée、Bonne soirée !），也专指晚间聚会活动"
+        },
+        {
+          "fr": "une nuit",
+          "zh": "夜晚、深夜、黑夜",
+          "diff": "指天完全黑透、休息睡觉的夜间时段（cette nuit 今夜、passer une bonne nuit 睡个好觉）"
+        }
+      ]
+    }
+  },
+  "soirée": {
+    "breakdown": {
+      "formula": "soir（晚上，源自拉丁语 sērō）+ 阴性时段/容量后缀 -ée → une soirée（一整个晚上；晚间聚会/派对）",
+      "latin": "法语内部高频构词规律：时间点名词 + -ée = 充满内容与经历的一整段时光（jour → journée、matin → matinée、an → année、soir → soirée）！",
+      "parts": [
+        {
+          "piece": "soir",
+          "meaning": "晚上（拉丁语 sērō）",
+          "en": "evening"
+        },
+        {
+          "piece": "-ée",
+          "meaning": "阴性「完整时段/内容量」后缀",
+          "en": "full span of..."
+        }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "soirée",
+        "falseFriend": true,
+        "note": "语体跑偏的半假朋友！英语借用 soirée 后显得特别优雅考究，专指穿着礼服的「高雅晚宴/沙龙聚会」；而在现代法语里，une soirée 既平常又百搭——既可以是穿着睡衣宅家追剧的一整晚（une soirée télé），也可以是热闹的大学生轰趴（une soirée étudiante），傍晚道别更天天挂在嘴边：« Bonne soirée ! »"
+      }
+    ],
+    "memoryImage": "傍晚六点离开面包房或公司，店员和同事总会笑着冲你挥手说 « Bonne soirée ! »（祝你度过一个愉快的晚上！）——这句话里饱含了从下班到入睡的整段惬意时光。周末约三五好友带点小吃和音乐聚在家里聊到深夜，就是一场最地道的 une soirée entre amis！",
+    "simpleTip": "阴性名词（-ée 结尾名词绝大多数为阴性）；务必牢记礼仪铁律：晚上见面打招呼说 « Bonsoir ! »，晚上分别道别说 « Bonne soirée ! »（千万别在道别时说成 « Bon soir ! »！）。",
+    "family": [
+      {
+        "word": "un soir",
+        "zh": "晚上、傍晚（时间点）",
+        "relation": "同族词",
+        "note": "soirée 的词基，用于 ce soir / le soir 等时间定位"
+      },
+      {
+        "word": "une journée",
+        "zh": "一整天、白天时光",
+        "relation": "同族词",
+        "note": "同模式 -ée 构词：Bonne journée !（祝白天愉快！）"
+      },
+      {
+        "word": "une matinée",
+        "zh": "一整个上午；剧院日场",
+        "relation": "同族词",
+        "note": "同模式 -ée 构词（faire la grasse matinée 睡懒觉）"
+      },
+      {
+        "word": "une fête",
+        "zh": "节日、庆典、派对",
+        "relation": "同族词",
+        "note": "规模更大、不限于晚间的庆祝活动"
+      },
+      {
+        "word": "bonsoir",
+        "zh": "晚上好（见面问候）",
+        "relation": "同族词",
+        "note": "与告别语 Bonne soirée ! 精准分工"
+      }
+    ],
+    "contrast": {
+      "title": "une soirée vs un soir vs une fête",
+      "items": [
+        {
+          "fr": "une soirée",
+          "zh": "一整个晚上的时光；晚会、派对",
+          "diff": "既强调整晚的经历与时长（passer une bonne soirée、Bonne soirée !），也指晚上办的聚会/电影夜/派对"
+        },
+        {
+          "fr": "un soir",
+          "zh": "晚上（时间点或每天习惯）",
+          "diff": "不指派对活动，只标明时间坐标（ce soir、demain soir、le soir、à 21 h du soir）"
+        },
+        {
+          "fr": "une fête",
+          "zh": "节日、庆典、大型庆祝派对",
+          "diff": "可指公共节日（la fête nationale 国庆节）或生日/主题狂欢派对，时间不限于晚上"
+        }
+      ]
+    }
+  },
+  "soleil": {
+    "breakdown": {
+      "formula": "通俗拉丁语 *sōliculus（古典拉丁语 sōl「太阳」的小称形式）→ 古法语 soleil → 法语 un soleil（太阳；阳光）",
+      "latin": "古典拉丁语单音节 sōl 太短，容易与拉丁语 solum「地面 → 法语 un sol」撞音，通俗拉丁语因此选用更响亮饱满的小称 *sōliculus，演变成今天的 soleil！（而学术词 solaire「太阳的」则直接沿用古典词根 sōl-）",
+      "parts": [
+        {
+          "piece": "sol-",
+          "meaning": "太阳（拉丁语 sōl）",
+          "en": "solar"
+        },
+        {
+          "piece": "-eil",
+          "meaning": "源自通俗拉丁语小称后缀 -iculus（同 sommeil 的 -eil）",
+          "en": "diminutive suffix"
+        }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "solar / solstice / parasol",
+        "note": "英语太阳用日耳曼词 sun，但许多科技与生活词汇都藏着法语 soleil 的拉丁原根 sōl：solar（太阳的 = 法语 solaire）、solstice（夏至/冬至），还有超形象的 parasol（para-「挡住」+ sol「太阳」→ 遮阳伞，法语里同样叫 un parasol）！"
+      }
+    ],
+    "memoryImage": "春天第一抹暖阳照在街角咖啡馆的露天椅子上，法国人立刻眯起眼睛摘下外套，把脸迎向阳光（se mettre au soleil 晒太阳）！戴上墨镜（des lunettes de soleil）、涂好防晒霜（de la crème solaire），别一不小心晒脱皮吃了个「太阳一巴掌」——un coup de soleil（晒伤）！",
+    "simpleTip": "阳性名词（un soleil，读作 [sɔ.lɛj]）；说「今天出太阳/大晴天」必用部分冠词 du：Il y a du soleil !；千万别把 un soleil（太阳）和同根不同源的 un sol（地面/地板，来自拉丁语 solum）看混！",
+    "family": [
+      {
+        "word": "solaire",
+        "zh": "太阳的、太阳能的；阳光开朗的",
+        "relation": "派生形容词",
+        "note": "保留古典词根 sōl-：de la crème solaire（防晒霜）、l’énergie solaire（太阳能）"
+      },
+      {
+        "word": "ensoleillé",
+        "zh": "阳光明媚的、采光充足的（阴性 ensoleillée）",
+        "relation": "派生形容词",
+        "note": "en- + soleil + -é：un appartement très ensoleillé（采光极好的公寓）"
+      },
+      {
+        "word": "un parasol",
+        "zh": "遮阳伞、沙滩大阳伞",
+        "relation": "同族词",
+        "note": "字面「挡太阳（para- + sol）」，和 parapluie（挡雨伞）一对双胞胎！"
+      },
+      {
+        "word": "la lumière",
+        "zh": "光线、光亮、灯光",
+        "relation": "同族词",
+        "note": "太阳带来的光芒：la lumière du soleil"
+      },
+      {
+        "word": "la lune",
+        "zh": "月亮、月球",
+        "relation": "同族词",
+        "note": "日月成对：le soleil et la lune"
+      }
+    ]
+  },
+  "sommeil": {
+    "breakdown": {
+      "formula": "通俗拉丁语 *somniculus（古典拉丁语 somnus「睡眠」的小称形式）→ 古法语 sumeil / someil → 法语 le sommeil（睡眠、睡意）",
+      "latin": "跟 soleil（← *sōliculus）走的是完全平行的语音演变轨迹！古典拉丁语 somnus（睡眠）一方面加小称变出 le sommeil，另一方面自身也留在了法语 un somme（打个小盹儿）以及学术词 insomnie、somnoler 中",
+      "parts": [
+        {
+          "piece": "somm-",
+          "meaning": "睡眠（拉丁语 somnus）",
+          "en": "insomnia / somnolent"
+        },
+        {
+          "piece": "-eil",
+          "meaning": "源自通俗拉丁语小称后缀 -iculus（与 soleil 完全同构）",
+          "en": "diminutive suffix"
+        }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "insomnia / somnolent / sleep",
+        "note": "英语「睡觉」用日耳曼词 sleep，但医学与书面词汇全共享法语 sommeil 的拉丁词根 somnus：insomnia（失眠 = une insomnie）、somnolent（昏昏欲睡的 = somnolent）！语法警报：说「我困了」绝对不能按英语 I am sleepy 译成 « Je suis sommeil »，必须用 avoir：J’ai sommeil !"
+      }
+    ],
+    "memoryImage": "午夜刚过，书页上的字开始微微重影，上下眼皮直打架——这就是「睡意袭来（avoir sommeil / tomber de sommeil）」；要是喝多了浓缩咖啡翻来覆去睡不着，叫 ne pas trouver le sommeil（找不到睡眠/睡不着）或遭遇 une insomnie（失眠）！",
+    "simpleTip": "阳性名词（le sommeil，读作 [sɔ.mɛj]）；核心句型永远用 avoir 且不加冠词：J’ai sommeil（我困了）、J’ai très sommeil（我困极了，用 très 不用 beaucoup！）；注意与拼写极像的 un sommet（山顶/峰会）分家，末尾 -eil 是「睡」，-et 是「顶」！",
+    "family": [
+      {
+        "word": "dormir",
+        "zh": "睡觉、睡眠",
+        "relation": "同族词",
+        "note": "对应最日常动作动词（bien dormir 睡得好）"
+      },
+      {
+        "word": "s’endormir",
+        "zh": "入睡、睡着",
+        "relation": "同族词",
+        "note": "从 avoir sommeil（困）进入 dormir（睡）的瞬间动作"
+      },
+      {
+        "word": "une insomnie",
+        "zh": "失眠、失眠症",
+        "relation": "同族词",
+        "note": "in-（无）+ 拉丁语 somnus（睡眠），faire une insomnie 失眠"
+      },
+      {
+        "word": "somnoler",
+        "zh": "打瞌睡、半睡半醒、昏昏欲睡",
+        "relation": "同族词",
+        "note": "保留拉丁词根 somn-，听课或乘车打盹极传神"
+      },
+      {
+        "word": "la fatigue",
+        "zh": "疲劳、劳累",
+        "relation": "同族词",
+        "note": "常伴随睡意出现，但「累」和「困」在法语里分工清晰"
+      }
+    ],
+    "contrast": {
+      "title": "le sommeil vs la fatigue vs le rêve",
+      "items": [
+        {
+          "fr": "le sommeil",
+          "zh": "睡眠；睡意、困倦",
+          "diff": "指睡觉状态或「想睡觉」的困意（avoir sommeil 困了、manquer de sommeil 缺觉）"
+        },
+        {
+          "fr": "la fatigue",
+          "zh": "疲惫、劳累",
+          "diff": "指体力或精力耗尽的累（être fatigué 累了），有时身体很累却未必有睡意"
+        },
+        {
+          "fr": "un rêve",
+          "zh": "梦；梦想",
+          "diff": "睡眠过程中做的梦（faire un rêve），也广泛引申为清醒时的理想抱负"
+        }
+      ]
+    }
+  },
+  "sommet": {
+    "breakdown": {
+      "formula": "古法语 som（最高点、顶端，源自拉丁语 summum「最高处」← 形容词 summus「最高的」）+ 阳性小称后缀 -et → 古法语 somet → 现代法语 un sommet（山顶、巅峰、峰会、顶点）",
+      "latin": "拉丁语 summus（最高处；也派生出法语 la somme「总数/金额」，因为古罗马人习惯把一列数字相加的总数写在最顶端！）+ -et",
+      "parts": [
+        {
+          "piece": "somm-",
+          "meaning": "最高处、顶端（拉丁语 summus / 古法语 som）",
+          "en": "summit / sum"
+        },
+        {
+          "piece": "-et",
+          "meaning": "阳性小称名词后缀",
+          "en": "-et"
+        }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "summit / sum",
+        "note": "英语 summit 直接借自古法语 somet！两种最酷的用法英法高度一致：一是登山者奋力攀登的「山峰顶端（le sommet du mont Blanc）」，二是各国最高领导人围坐谈判的「国际峰会（un sommet sur le climat）」！"
+      }
+    ],
+    "memoryImage": "徒步数小时终于跨过最后一道碎石坡，站上阿尔卑斯雪山的尖顶（atteindre le sommet），云海在脚下翻涌！把这座「最高点」搬进人生、体育和国际新闻：职业生涯如日中天是 au sommet de sa carrière，强强碰撞是 un match au sommet，各国首脑共商气候大事则是 un sommet mondial！",
+    "simpleTip": "阳性名词（un sommet，词尾 t 静音 [sɔ.mɛ]）；固定介词短语 au sommet de（在……顶端/巅峰）；小心三组长得极像却毫不相干的词：un sommet（顶端/峰会）、le sommeil（睡眠）、une somme（金额/总数，以及打盹 un somme）。",
+    "family": [
+      {
+        "word": "une montagne",
+        "zh": "山、高山、山区",
+        "relation": "同族词",
+        "note": "高山必谈其顶：le sommet d’une montagne"
+      },
+      {
+        "word": "une somme",
+        "zh": "金额、总数、总和",
+        "relation": "同族词",
+        "note": "同源于拉丁语 summus「最高处」（古罗马人把合计数记在账栏顶端！）"
+      },
+      {
+        "word": "haut",
+        "zh": "高的；顶部（作名词 le haut）",
+        "relation": "同族词",
+        "note": "表达空间高处最日常的基础词"
+      },
+      {
+        "word": "une hauteur",
+        "zh": "高度；高处",
+        "relation": "同族词",
+        "note": "être à la hauteur（胜任、配得上）"
+      },
+      {
+        "word": "une colline",
+        "zh": "小山丘、山岗",
+        "relation": "同族词",
+        "note": "比 montagne 矮缓的山丘（au sommet de la colline）"
+      }
+    ],
+    "contrast": {
+      "title": "un sommet vs le haut vs une somme",
+      "items": [
+        {
+          "fr": "un sommet",
+          "zh": "山顶、峰顶；巅峰；最高层峰会；几何顶点",
+          "diff": "强调尖锐突出或意义非凡的「最高极点」（le sommet d’une montagne、un sommet européen、au sommet de son art）"
+        },
+        {
+          "fr": "haut",
+          "zh": "高的；作名词 le haut 指「上方、上部、上衣」",
+          "diff": "日常空间方位词，泛指楼梯顶、书架上层或页面顶部（en haut de l’escalier、en haut de la page）"
+        },
+        {
+          "fr": "une somme",
+          "zh": "总和、金额（如 une somme d’argent）",
+          "diff": "虽与 sommet 同源于拉丁语 summus，但现代法语指加总出来的「数目/款项」，拼写少一个 t 且为阴性"
+        }
+      ]
+    }
+  },
+  "sorte": {
+    "breakdown": {
+      "formula": "拉丁语 sortem（sors「抽签用的签、分到的份额/类别」的宾格）→ 经罗曼语/古法语演变定型为阴性 une sorte（种类、方式）",
+      "latin": "拉丁语 sors（抽签、命运、划分所得的一类）在法语里一分为二：阳性 un sort 专指抽签定下的「命运/魔咒」，阴性 une sorte 专指归类分出的「种类/方式」！",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "sort / assort / consortium",
+        "note": "英语表示「种类」的名词 sort 正是直接从古法语 sorte 借去的！用法也神似英语 a sort of / all sorts of：法语 une sorte de + 无冠词名词 =「一种……/有点像……」，toutes sortes de =「各种各样的……」！注意区分：法语动词「整理分类」不说 *sorter，而说 trier / classer！"
+      }
+    ],
+    "memoryImage": "在异国集市尝到一道叫不上名字的特色小吃，向朋友形容它长什么样，最自然脱口而出的就是：« C’est une sorte de crêpe salée ! »（那是一种咸味可丽饼似的吃的！）。往句法里再进一步，表达「想方设法让事情按某种方式实现」，法语同样用它搭出黄金连词：faire en sorte de / de sorte que！",
+    "simpleTip": "阴性名词（une sorte），千万别和阳性 un sort（命运/抽签，如 tirer au sort 抽签）混淆！四大实用结构闭眼背：une sorte de + 无冠词名词（一种……）、toutes sortes de（各种各样的）、en quelque sorte（在某种程度上、可以说）、faire en sorte de + 动词原形（设法做到……）。",
+    "family": [
+      {
+        "word": "un sort",
+        "zh": "命运、境遇；咒语；抽签（tirer au sort）",
+        "relation": "同族词",
+        "note": "同源于拉丁语 sors 的阳性孪生词，一字之差、阴阳有别！"
+      },
+      {
+        "word": "un genre",
+        "zh": "体裁、风格、类型；性别/词性",
+        "relation": "同族词",
+        "note": "聊电影音乐风格和口语「这种类型」的高频近义词"
+      },
+      {
+        "word": "un type",
+        "zh": "类型、型号；（口语）家伙、那个人",
+        "relation": "同族词",
+        "note": "偏客观标准分类的「类型/型号」"
+      },
+      {
+        "word": "une espèce",
+        "zh": "物种、品种；一种（une espèce de）；现金（en espèces）",
+        "relation": "同族词",
+        "note": "生物学物种或带主观评价色彩的「一种」"
+      }
+    ],
+    "contrast": {
+      "title": "une sorte vs un genre vs un type",
+      "items": [
+        {
+          "fr": "une sorte",
+          "zh": "种类、一种（常带「有点像……」的温和描述）",
+          "diff": "日常最百搭中性，常用于 une sorte de + 无冠词名词（une sorte de gâteau）与 toutes sortes de（各种各样）"
+        },
+        {
+          "fr": "un genre",
+          "zh": "风格、体裁、种类；词性/性别",
+          "diff": "偏重文艺流派与个人口味（quel genre de musique / de film ?），口语也可作「差不多、就像」"
+        },
+        {
+          "fr": "un type",
+          "zh": "型号、客观分类的类型；（口语）某家伙",
+          "diff": "偏正式或技术化归类（quel type de logement / de contrat ?），口语单独指人表示「那个家伙（un type sympa）」"
+        }
+      ]
+    }
+  }
+}

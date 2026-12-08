@@ -1,0 +1,916 @@
+{
+  "pantalon": {
+    "breakdown": {
+      "formula": "意大利语 Pantalone（威尼斯即兴喜剧里爱穿红紧身长裤的富商角色）→ 法语 un pantalon（长裤）",
+      "latin": "17 世纪借自意大利语 Pantalone（由戏服穿戴演变为现代日常「长裤」的通名）",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "trousers / pants / pantaloons",
+        "note": "英语旧词 pantaloons 和美式 pants 同源！关键语法差别：英语 pants / trousers 永远用复数，但法语一条裤子是阳性单数 un pantalon（复数 des pantalons 是指「好几条裤子」）！"
+      }
+    ],
+    "memoryImage": "记住那位威尼斯喜剧角色 Pantalone 的一双大长腿：法语把两条裤腿看成一个整体，所以买一条裤子直接说 un pantalon（单数！），绝不说 *des pantalons* 来指一条裤子！",
+    "simpleTip": "阳性单数名词（un pantalon noir 一条黑裤子）；穿牛仔裤说 un jean，穿短裤说 un short，同样都是阳性单数！",
+    "family": [
+      {
+        "word": "une jambe",
+        "zh": "腿；裤腿",
+        "note": "搭配词（une jambe de pantalon 裤腿）"
+      },
+      {
+        "word": "un vêtement",
+        "zh": "衣服、服装",
+        "note": "服饰大类词"
+      },
+      {
+        "word": "une chemise",
+        "zh": "衬衫",
+        "note": "日常穿搭搭档"
+      }
+    ]
+  },
+  "papier": {
+    "breakdown": {
+      "formula": "希腊语 pápyros（古埃及尼罗河畔的纸莎草）→ 拉丁语 papȳrus → 古法语 papier → un papier（纸；证件）",
+      "latin": "经中世纪拉丁语 papȳrus 源自古希腊语 πάπυρος（英语 paper 正是从古法语 papier 借入！）",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "paper / ID papers",
+        "note": "与英语 paper 完全同源！注意两点实用法语习惯：数「一张纸」常用 une feuille de papier；而复数 les papiers / mes papiers 在法国日常和警察查验时几乎专指「身份证件/护照居留证」！"
+      }
+    ],
+    "memoryImage": "从古埃及纸莎草（papyrus）压成的白纸 du papier，变成贴满墙壁的壁纸 du papier peint，再变成法国人出门必带的一叠「官方证件」ses papiers d’identité（没有合法居留的人在新闻里就叫 les sans-papiers）！",
+    "simpleTip": "阳性名词。常见搭配：une feuille de papier（一张纸）、du papier toilette（卫生纸）、les papiers (d’identité)（身份证件）、sur le papier（纸面上/理论上）。",
+    "family": [
+      {
+        "word": "une feuille",
+        "zh": "一张纸（une feuille de papier）；树叶",
+        "note": "数「张」时的核心搭配词"
+      },
+      {
+        "word": "un document",
+        "zh": "文件、证件",
+        "note": "正式场合的近义词"
+      },
+      {
+        "word": "un journal",
+        "zh": "报纸",
+        "note": "纸媒关联词"
+      }
+    ]
+  },
+  "paravent": {
+    "breakdown": {
+      "formula": "意大利语 paravento = parare（抵挡、防护）+ vento（风）→ 法语 un paravent（挡风板、折扇屏风）",
+      "latin": "借自意大利语 paravento，与法语同款构词 parapluie（挡雨伞）、parasol（遮阳伞）一脉相承！",
+      "parts": [
+        {
+          "piece": "para-",
+          "meaning": "抵挡、防备（parer / parare）",
+          "en": "parry / parasol"
+        },
+        {
+          "piece": "-vent",
+          "meaning": "风（le vent）",
+          "en": "vent / wind"
+        }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "folding screen / windbreak",
+        "note": "看透构词前缀 para-（防/挡），一串法语词全打通：para-vent（挡风 → 屏风）、para-pluie（挡雨 → 雨伞）、para-sol（挡太阳 → 遮阳伞）、para-chute（防坠落 → 降落伞）！"
+      }
+    ],
+    "memoryImage": "字面就是「挡风（para-vent）」！最初是摆在屋里或门边挡穿堂风的折叠木板，如今也常用来隔断空间、保护隐私的「屏风」，还可以比喻替人打掩护的「幌子」。",
+    "simpleTip": "阳性名词（末尾 t 静音读 [pa.ʁa.vɑ̃]）。可按 para- + 自然元素 家族整体记：un paravent（屏风）、un parapluie（雨伞）。",
+    "family": [
+      {
+        "word": "le vent",
+        "zh": "风",
+        "note": "核心构词成分"
+      },
+      {
+        "word": "un parapluie",
+        "zh": "雨伞",
+        "note": "同构 para-（防挡）家族词"
+      }
+    ]
+  },
+  "parent": {
+    "breakdown": {
+      "formula": "拉丁语 parēns（源自 parere「生育、产下」的现在分词 → 父母、长辈）→ 法语 un parent（亲属、亲戚；复数常指父母）",
+      "latin": "拉丁语 parēns（生育者；派生的阴性抽象名词 la parenté 即「亲属关系」）",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "relative / parent (⚠️ 半假朋友！)",
+        "note": "半假朋友提醒！ 英语单数 a parent 专指「父亲或母亲其中之一」；但法语单数 un parent / une parente 在日常里更常指「一位亲戚/亲属」（un parent proche 近亲），只有复数 mes parents 才默认指「我爸妈」！"
+      }
+    ],
+    "memoryImage": "单复数视角自动缩放：复数 mes parents 聚焦家里的「爸爸妈妈」，而单数 un parent éloigné 则放大到整个家族里的「远房亲戚」（现代行政表格里也会用 un parent 指「父母一方/监护人」）！",
+    "simpleTip": "阳性 un parent，阴性 une parente。想明确说「我的父母」用复数 mes parents；想说「我的一个亲戚」说 un membre de ma famille 或 un parent。",
+    "family": [
+      {
+        "word": "les parents",
+        "zh": "父母、双亲",
+        "note": "最常用的复数形式"
+      },
+      {
+        "word": "une famille",
+        "zh": "家庭、家族",
+        "note": "亲属概念核心词"
+      },
+      {
+        "word": "un père",
+        "zh": "父亲",
+        "note": "父母之一"
+      }
+    ]
+  },
+  "parents": {
+    "breakdown": {
+      "formula": "parent（拉丁语 parēns「生育者」）的复数形式 → les parents（父母、双亲）",
+      "latin": "拉丁语 parentēs（父母亲）",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "parents",
+        "note": "与英语 parents 完全对应！在法语里记住亲属大礼包：les parents（父母）、les grands-parents（祖父母/外祖父母）、les beaux-parents（公婆/岳父母或继父母）！"
+      }
+    ],
+    "memoryImage": "一家人的核心称呼组合：mes parents（我爸妈）、mes grands-parents（爷爷奶奶/外公外婆）、une réunion de parents d’élèves（学校家长会）——注意末尾的 ts 全不发音，读 [pa.ʁɑ̃]！",
+    "simpleTip": "人称复数名词（常带所有格 mes parents / ses parents 或定冠词 les parents）。注意法语的 les beaux-parents 既指公婆/岳父母，也可指再婚后的继父继母。",
+    "family": [
+      {
+        "word": "un parent",
+        "zh": "亲属；父母之一",
+        "note": "单数原形（注意单数常指亲戚）"
+      },
+      {
+        "word": "un père",
+        "zh": "父亲",
+        "note": "家庭成员"
+      },
+      {
+        "word": "une mère",
+        "zh": "母亲",
+        "note": "家庭成员"
+      }
+    ]
+  },
+  "passager": {
+    "breakdown": {
+      "formula": "passage（经过、通道）+ -er（人/属性后缀）→ 路过旅途中的人 un passager（乘客）；顺路经过一下的 → 短暂的",
+      "latin": "由法语 passage（← passer「经过」← 通俗拉丁语 *passāre「迈步走过」）派生",
+      "parts": [
+        {
+          "piece": "passag-",
+          "meaning": "经过、通行（passage）",
+          "en": "passage"
+        },
+        {
+          "piece": "-er",
+          "meaning": "名词/形容词后缀（阴性 -ère）",
+          "en": "-er"
+        }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "passenger / fleeting",
+        "note": "英语 passenger 直接借自古法语 passager（后来口语里多塞了个鼻音 n）！除了飞机火车里的「乘客」，它作形容词还超常用来形容天气或情绪「短暂的、一阵子的」（une pluie passagère 阵雨）！"
+      }
+    ],
+    "memoryImage": "飞机客舱里系好安全带、只是「途经（passer）」这一程的旅人就是 un passager / une passagère；一阵乌云飘过下完就晴的阵雨，也叫 une averse passagère（短暂阵雨）！",
+    "simpleTip": "名词阴性加重音符号变 une passagère；形容词同样变 passagère（un problème passager 暂时的小问题）。火车/地铁里也常听见 un voyageur（旅客）。",
+    "family": [
+      {
+        "word": "un passage",
+        "zh": "通过、通道、段落",
+        "note": "直接同源名词"
+      },
+      {
+        "word": "passer",
+        "zh": "经过、度过、递给",
+        "note": "家族核心动词"
+      },
+      {
+        "word": "un voyageur",
+        "zh": "旅客、旅行者",
+        "note": "交通场景近义词（法铁 SNCF 广播极常用）"
+      }
+    ]
+  },
+  "passant": {
+    "breakdown": {
+      "formula": "动词 passer（经过、走过）的现在分词 passant 名词化 → 街上经过的人 → un passant（行人、路人）",
+      "latin": "法语 passer + 现在分词后缀 -ant（形容词义「行人往来多的、热闹的」）",
+      "parts": [
+        {
+          "piece": "pass-",
+          "meaning": "走过、经过（passer）",
+          "en": "pass"
+        },
+        {
+          "piece": "-ant",
+          "meaning": "动作发出者/分词后缀",
+          "en": "-ing / -ant"
+        }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "passer-by / busy (street)",
+        "note": "正好对应英语 passer-by（路人）！注意它还能当形容词修饰街道：une rue passante 不是「正在走过的街」，而是「车水马龙、行人络绎不绝的繁华街道」！"
+      }
+    ],
+    "memoryImage": "在巴黎街角迷路了，拦下一位正「走过（passer）」的路人问路——那就是 un passant（女性 une passante）；而行人川流不息的商业街则是 une rue très passante！",
+    "simpleTip": "名词阴性为 une passante；常见场景：demander son chemin à un passant（向路人问路）；区分 un piéton（强调「步行者」，相对于汽车司机，如 passage piéton 斑马线）。",
+    "family": [
+      {
+        "word": "passer",
+        "zh": "经过、路过",
+        "note": "直接源头动词"
+      },
+      {
+        "word": "un passage",
+        "zh": "通道、经过",
+        "note": "同源名词（passage piéton 人行横道）"
+      },
+      {
+        "word": "une rue",
+        "zh": "街道",
+        "note": "形容词义高频搭配（une rue passante）"
+      }
+    ]
+  },
+  "patient": {
+    "breakdown": {
+      "formula": "拉丁语 patiēns（动词 patī「承受、忍耐」的现在分词）→ 承受病痛接受治疗的人 un patient（患者）；能沉住气等待的人 patient（耐心的）",
+      "latin": "拉丁语 patiēns（忍受者，也是 passion「强烈情感/受难」的同源词！）",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "patient",
+        "note": "拼写与英语 100% 相同，而且同样身兼「病人/患者」和「耐心的」两职！发音注意词中 -ti- 读 [sj]，整词读 [pa.sjɑ̃]（阴性 patiente 读 [pa.sjɑ̃t]）！"
+      }
+    ],
+    "memoryImage": "词源里的「承受（patī）」一箭双雕：在医院里忍受病痛、等待医生诊治的是 un patient / une patiente（患者）；在队伍里不急不躁、沉得住气的性格是 être patient（有耐心）！",
+    "simpleTip": "名词阴性 une patiente，形容词阴性 patiente（反义 impatient 不耐烦的）。区分：un malade 泛指生病的人，un patient 强调医患关系中的「就医患者/就诊者」。",
+    "family": [
+      {
+        "word": "un médecin",
+        "zh": "医生",
+        "note": "医患场景核心搭档"
+      },
+      {
+        "word": "malade",
+        "zh": "生病的；病人",
+        "note": "近义辨析词（重「患病状态」而非就诊关系）"
+      },
+      {
+        "word": "attendre",
+        "zh": "等待",
+        "note": "「耐心等待」语义关联词"
+      }
+    ],
+    "contrast": {
+      "title": "un patient vs un malade（患者 vs 病人）",
+      "items": [
+        {
+          "fr": "un patient",
+          "zh": "患者、就诊者（医患视角）",
+          "diff": "强调正在接受医生/牙医/医院照护的人：Le médecin reçoit son prochain patient（医生接诊下一位患者）"
+        },
+        {
+          "fr": "un malade",
+          "zh": "生病的人、病人（健康状态）",
+          "diff": "侧重身体处于生病状态：rendre visite à un ami malade（看望生病的朋友）"
+        }
+      ]
+    }
+  },
+  "pâtisserie": {
+    "breakdown": {
+      "formula": "pâte（面团，尖帽 â 标示脱落的 s → 英语 paste）→ pâtisser（制作甜点）+ -erie（店铺/手艺/制品后缀）→ une pâtisserie（糕点店；甜点）",
+      "latin": "源自法语 pâte（← 晚期拉丁语 pasta「面糊/面团」；英语 pastry 也是古法语同源词！）",
+      "parts": [
+        {
+          "piece": "pât-",
+          "meaning": "面团、酥皮（pâte，â = as）",
+          "en": "paste / pastry"
+        },
+        {
+          "piece": "-isserie",
+          "meaning": "甜点制作、店铺或成品后缀",
+          "en": "-ery"
+        }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "pastry shop / pastry",
+        "note": "尖帽规则秒配对：pât- 还原成 past- → 英语 pastry！在法国街头，la boulangerie 主卖法棍面包，而 la pâtisserie 主卖闪电泡芙、水果挞、马卡龙等精致甜点——很多街角小店招牌直接写 Boulangerie-Pâtisserie！"
+      }
+    ],
+    "memoryImage": "推开挂着金色招牌的 pâtisserie，玻璃柜里摆满闪闪发光的甜点（des pâtisseries）：一个词身兼三职——「糕点店」「单块精致糕点」和「烘焙甜点这门手艺（faire de la pâtisserie）」！",
+    "simpleTip": "阴性名词；甜点师是 un pâtissier / une pâtissière。注意法语常把可颂、巧克力面包归为 viennoiseries，把蛋糕挞类归为 pâtisseries。",
+    "family": [
+      {
+        "word": "une boulangerie",
+        "zh": "面包店",
+        "note": "法国街头常合二为一的搭档店铺"
+      },
+      {
+        "word": "un gâteau",
+        "zh": "蛋糕",
+        "note": "最经典的糕点品类"
+      },
+      {
+        "word": "une tarte",
+        "zh": "水果挞、派",
+        "note": "法式甜点店常客"
+      }
+    ]
+  },
+  "patron": {
+    "breakdown": {
+      "formula": "拉丁语 patrōnus（庇护者、保护人，源自 pater「父亲」）→ 古法语 patron → un patron（老板、雇主；服装纸样）",
+      "latin": "拉丁语 patrōnus（本指像父亲一样提供庇护的掌权者，后来指店东和雇主）",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "boss / employer (⚠️ faux ami ≠ customer!)",
+        "note": "经典假朋友！ 英语 patron 常指「常客/赞助人」，但法语日常的 un patron / une patronne 99% 指的是「老板、东家、上司」（比如餐厅老板、公司老板）！顺带一提，英语 pattern（样板/纸样）正是源自法语 patron 的另一义「裁剪纸样」！"
+      }
+    ],
+    "memoryImage": "从拉丁语「一家之父（pater）」演变成一家小店或一家公司里「拍板发工资的人」——那就是 le patron（女老板 la patronne）！在法式小餐馆里常能听见熟客热情地喊 « Bonjour, patron ! »（老板好！）。",
+    "simpleTip": "阳性 un patron，阴性 une patronne（双写 n！）。职场上也常用 un chef（主管/上司）或 un directeur（经理/总监）；想说「顾客」用 un client，千万别用 patron。",
+    "family": [
+      {
+        "word": "un père",
+        "zh": "父亲",
+        "note": "底层同源词（拉丁语 pater）"
+      },
+      {
+        "word": "un chef",
+        "zh": "主管、领导；主厨",
+        "note": "职场近义词"
+      },
+      {
+        "word": "un client",
+        "zh": "顾客、客户",
+        "note": "防 faux ami 对照词（英语 patron 常指它）"
+      }
+    ]
+  },
+  "pays": {
+    "breakdown": {
+      "formula": "拉丁语 pāgus（乡村、地方区域）→ 通俗拉丁语 pāgēnsis → 古法语 païs → 现代法语 un pays（国家；地区、故乡）",
+      "latin": "拉丁语 pāgus（地方乡土；同根还生出 paysage「风景」和 paysan「农民」！）",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "country / region / homeland",
+        "note": "发音陷阱提醒：pays 绝不是「佩斯」，而是拆成两个清脆音节 [pe.i]（ay 等于 ai + i，末尾 s 完全静音且单复数同形）！"
+      }
+    ],
+    "memoryImage": "把 pays 拆回古法语 pa-ïs 就再也不会读错 [pe.i]！大可以指整个主权「国家」（un pays européen），小可以指带着浓厚乡土风情的「地区/故乡」（le Pays basque 巴斯克地区、avoir le mal du pays 患思乡病）！",
+    "simpleTip": "阳性名词，单复数同形（un pays / plusieurs pays），读 [pe.i]。avoir le mal du pays（想家/思乡）和 un produit du pays（当地特产）是极地道的高频表达。",
+    "family": [
+      {
+        "word": "un paysage",
+        "zh": "风景、景色",
+        "note": "pays + -age（眼前的整片土地风貌）"
+      },
+      {
+        "word": "une nation",
+        "zh": "民族、国民共同体",
+        "note": "「国家」概念辨析词"
+      },
+      {
+        "word": "un État",
+        "zh": "国家（政治主权/政府）",
+        "note": "「国家」概念辨析词"
+      }
+    ]
+  },
+  "paysage": {
+    "breakdown": {
+      "formula": "pays（地方、乡野土地）+ -age（整体状态/范围后缀）→ 眼前铺展的一整片地域风光 → un paysage（风景、景观）",
+      "latin": "16 世纪法语由 pays + -age 造出（原为绘画术语「风景画」，后来泛指一切自然与城市风光）",
+      "parts": [
+        {
+          "piece": "pays-",
+          "meaning": "土地、乡野（un pays）",
+          "en": "peasant (同根)"
+        },
+        {
+          "piece": "-age",
+          "meaning": "阳性集合/整体名词后缀",
+          "en": "-age"
+        }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "landscape / scenery",
+        "note": "和英语 landscape 思路完全一致（land + -scape = pays + -age）！甚至连手机和打印设置里的「横向排版」也一模一样：法语叫 format / mode paysage（对应竖向 portrait）！"
+      }
+    ],
+    "memoryImage": "站在山顶放眼望去，整片 pays（乡土大地）框进画幅里就是 un paysage（风景）！发声延续 pays 的规则，读 [pe.i.zaʒ]（s 在两个元音间浊化成 [z]）！",
+    "simpleTip": "阳性名词（读 [pe.i.zaʒ]）。常用搭配：un paysage magnifique / varié（壮丽/多变的风景）、un paysage urbain（城市景观）、en mode paysage（横屏/横向模式）。",
+    "family": [
+      {
+        "word": "un pays",
+        "zh": "国家、地区",
+        "note": "直接构词词干"
+      },
+      {
+        "word": "une vue",
+        "zh": "视野、景观、看法",
+        "note": "近义词（偏向从某个窗口/角度看到的景致）"
+      },
+      {
+        "word": "la nature",
+        "zh": "大自然",
+        "note": "语义关联词"
+      }
+    ]
+  },
+  "pelouse": {
+    "breakdown": {
+      "formula": "拉丁语 pilōsus（多毛的、茸茸的，源自 pilus「毛发」）→ 法国南部方言/古法语 pelouse（长满细密短草的地面）→ une pelouse（草坪）",
+      "latin": "经奥克语/南部方言源自拉丁语 pilōsus（竟与 poil「毛发」同源！）",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "lawn / pitch (grass)",
+        "note": "法国公园和球场里超常见！逛卢森堡公园常能看见小牌子写着 Pelouse interdite（草坪禁止进入）或 Pelouse autorisée（可以坐躺的开放草坪）！"
+      }
+    ],
+    "memoryImage": "想象一片修剪得平平整整、踩上去软乎乎像「绿绒毛（pilōsus）」一样密实的地毯——那就是 une pelouse！割草机割草坪叫 tondre la pelouse，球场绿茵草皮也叫 la pelouse。",
+    "simpleTip": "阴性名词。公园必备认牌：Pelouse interdite / Pelouse autorisée；家务表达：tondre la pelouse（修剪草坪）。泛指「青草/野草」用 l’herbe。",
+    "family": [
+      {
+        "word": "un jardin",
+        "zh": "花园、公园",
+        "note": "常见场景词"
+      },
+      {
+        "word": "un parc",
+        "zh": "公园",
+        "note": "常见场景词"
+      },
+      {
+        "word": "vert",
+        "zh": "绿色的",
+        "note": "视觉关联词"
+      }
+    ]
+  },
+  "père": {
+    "breakdown": {
+      "formula": "拉丁语 pater（父亲）→ 古法语 pedre → 现代法语 un père（父亲；拉丁词干 pater- 保留在正式词 paternel 里）",
+      "latin": "拉丁语 pater（与英语 father 共享极古老的印欧语词根 *ph₂tḗr！）",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "father / paternal",
+        "note": "与英语 father 和 paternal（法语 paternel）同源！记住法语里一对绝配称呼：正式或向别人介绍说 mon père（我父亲），当面亲切叫爸爸说 papa！"
+      }
+    ],
+    "memoryImage": "对比法语和拉丁语的演变捷径：pater → père，māter → mère，frāter → frère——拉丁语中间的 -t- 在法语口语里软化消失，留下一个优雅的开音符 è！圣诞节家喻户晓的圣诞老人就是 le Père Noël！",
+    "simpleTip": "阳性名词。注意文化礼仪：外人面前介绍常用 mon père（我爸爸），直接喊爸爸才用 Papa；le Père Noël（圣诞老人）、un grand-père（爷爷/外公）、un beau-père（公公/岳父/继父）。",
+    "family": [
+      {
+        "word": "papa",
+        "zh": "爸爸（亲昵称呼）",
+        "note": "日常亲切称呼"
+      },
+      {
+        "word": "une mère",
+        "zh": "母亲",
+        "note": "同源音变拍档（māter → mère）"
+      },
+      {
+        "word": "un frère",
+        "zh": "兄弟",
+        "note": "同源音变拍档（frāter → frère）"
+      }
+    ]
+  },
+  "période": {
+    "breakdown": {
+      "formula": "希腊语 períodos = peri-（围绕、一圈）+ hodós（路、行程）→ 绕满一圈的周期 → 拉丁语 periodus → une période（时期、时段、周期）",
+      "latin": "经拉丁语 periodus 源自古希腊语 περίοδος（巡回一圈 → 一段完整的时间区间）",
+      "parts": [
+        {
+          "piece": "péri-",
+          "meaning": "围绕、四周",
+          "en": "perimeter / peripheral"
+        },
+        {
+          "piece": "-ode",
+          "meaning": "路径、进程（希腊语 hodós）",
+          "en": "method / episode"
+        }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "period",
+        "note": "与英语 period 完全同源！但注意两点区分：标点符号「句号」在法语叫 un point（不是 période！），学校一节课叫 un cours / une heure de cours，而 une période 专指时间上的「时期、阶段、旺季/淡季」！"
+      }
+    ],
+    "memoryImage": "在时间轴上用铅笔「画圈（peri-）」圈出一段有头有尾的区间，就是 une période！比如 une période difficile（困难时期）、la période des vacances（假期时段）、en période de soldes（打折季期间）！",
+    "simpleTip": "阴性名词（在时间与周期义上为阴性 une période）。旅游和新闻高频搭配：une période d’essai（试用期）、en période scolaire（上学期间/非寒暑假）、pendant cette période（在这段时间里）。",
+    "family": [
+      {
+        "word": "une époque",
+        "zh": "时代、年代",
+        "note": "近义词（通常比 période 时间跨度更宏观历史化）"
+      },
+      {
+        "word": "un moment",
+        "zh": "时刻、一阵子",
+        "note": "较短的时间片刻"
+      },
+      {
+        "word": "une durée",
+        "zh": "持续时间、时长",
+        "note": "偏重时间长度"
+      }
+    ]
+  },
+  "personnage": {
+    "breakdown": {
+      "formula": "personne（人、角色）+ -age（身份/人物后缀）→ un personnage（虚构故事中的人物角色；有分量的大人物）",
+      "latin": "由法语 personne + -age 构成（永远是阳性名词 un personnage，哪怕演的是女性角色！）",
+      "parts": [
+        {
+          "piece": "personn-",
+          "meaning": "人、角色（personne）",
+          "en": "person"
+        },
+        {
+          "piece": "-age",
+          "meaning": "阳性名词后缀",
+          "en": "-age"
+        }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "character (fiction) / public figure",
+        "note": "看电影读小说最常用它对应英语 character（角色：le personnage principal 主角）！千万别把英语 character 直译成法语 caractère（caractère 指「性格」或「文字字符」，不指小说角色！）"
+      }
+    ],
+    "memoryImage": "翻开小说或走进影院，粉墨登场的「角色」就是 un personnage（哪怕主角是个女侦探，语法上依然用阳性 un personnage fascinant）；现实里如果夸某人 « Quel personnage ! »，意思是「这人真是个妙人/颇具传奇色彩的人物」！",
+    "simpleTip": "恒为阳性（un personnage，即使指女性角色也不变阴性）。记住这对高频避坑区分：un personnage = 小说/电影角色；le caractère = 性格脾气/字体字符。",
+    "family": [
+      {
+        "word": "une personne",
+        "zh": "人（恒阴性）",
+        "note": "直接构词来源"
+      },
+      {
+        "word": "un rôle",
+        "zh": "角色、作用",
+        "note": "演艺场景搭档（jouer un rôle 扮演角色）"
+      },
+      {
+        "word": "un roman",
+        "zh": "长篇小说",
+        "note": "文学场景搭档"
+      }
+    ]
+  },
+  "personne": {
+    "breakdown": {
+      "formula": "拉丁语 persōna（古罗马演员戴的戏剧面具 → 扮演的角色 → 活生生的个人）→ une personne（人；作否定代词时 = 没有人）",
+      "latin": "拉丁语 persōna（原指舞台面具，进而演化为「个人、人格」）",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "person / nobody",
+        "note": "与英语 person 同源！但有两个法语专属必背规则：① 作名词 une personne 永远是阴性（哪怕指高大壮汉也要说 une personne sympathique）；② 不加冠词和 ne 连用变成否定代词 ne ... personne = 没有人（nobody）！"
+      }
+    ],
+    "memoryImage": "同一拼写两副面孔：戴上冠词 une personne 是「一个人」（永远穿阴性外衣，比如 *trois personnes* 三个人）；摘掉冠词配 ne（或单独回答）则瞬间清空房间变成 Personne !（「没人！」——类似拉丁语演变出的幽默反差，就像 rien 原本是「东西」后来变「什么也没有」！）",
+    "simpleTip": "① 作名词恒为阴性（une personne âgée 一位老人、pour deux personnes 两人份）；② 作代词表「没有人」且视作阳性单数（Personne n’est venu 没人来；Je ne connais personne ici 我这儿谁都不认识）。",
+    "family": [
+      {
+        "word": "un personnage",
+        "zh": "角色、人物",
+        "note": "personne + -age（恒阳性）"
+      },
+      {
+        "word": "personnel",
+        "zh": "个人的；全体员工",
+        "note": "同源形容词与集合名词"
+      },
+      {
+        "word": "quelqu’un",
+        "zh": "某人、有人",
+        "note": "代词义「没有人」的直接反义词"
+      }
+    ]
+  },
+  "personnel": {
+    "breakdown": {
+      "formula": "拉丁语 persōnālis（属于个人的，源自 persōna）→ 形容词 personnel（个人的、私人的）→ 阳性集合名词 le personnel（全体工作人员、员工）",
+      "latin": "借自晚期拉丁语 persōnālis（后被英语原封不动借走成 personnel！）",
+      "parts": [
+        {
+          "piece": "personn-",
+          "meaning": "人、个人（personne）",
+          "en": "person"
+        },
+        {
+          "piece": "-el",
+          "meaning": "形容词后缀（阴性 -elle）",
+          "en": "-al"
+        }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "staff / personnel; personal",
+        "note": "一词对应英语里拼写分开的两个词：personal（形容词「个人的/私人的」，阴性 personnelle）和 personnel（集合名词「全体员工/职员」）！"
+      }
+    ],
+    "memoryImage": "推开写着 « Réservé au personnel »（员工专用/闲人免进）的后门——注意 le personnel 是把整个单位的员工打包成一个单数整体（Le personnel est très accueillant 员工们都很热情），不能用 *un personnel* 去数「单个员工」！",
+    "simpleTip": "① 作形容词阴性双写 l：personnel / personnelle（une question personnelle 私人问题、un avis personnel 个人意见）；② 作名词是阳性集合单数 le personnel（全体员工），想指「一名员工」请说 un membre du personnel 或 un employé。",
+    "family": [
+      {
+        "word": "une personne",
+        "zh": "人",
+        "note": "源头名词"
+      },
+      {
+        "word": "un employé",
+        "zh": "员工、雇员",
+        "note": "数「单个员工」时替代 le personnel 的可数名词"
+      },
+      {
+        "word": "une équipe",
+        "zh": "团队、小组",
+        "note": "职场集合名词搭档"
+      }
+    ]
+  },
+  "perturbation": {
+    "breakdown": {
+      "formula": "per-（彻底、完全）+ turb-（搅乱、骚动，拉丁语 turbāre）+ -ation → 把原本井然有序的运行彻底搅乱 → une perturbation（受扰、干扰、延误混乱）",
+      "latin": "拉丁语 perturbātiō（源自 per- + turbāre「把清澈平静搅浑」——与 troubler「打扰/使浑浊」同根！）",
+      "parts": [
+        {
+          "piece": "per-",
+          "meaning": "彻底、完全",
+          "en": "per-"
+        },
+        {
+          "piece": "turb-",
+          "meaning": "搅动、混乱（turbāre）",
+          "en": "turbulence / disturb"
+        },
+        {
+          "piece": "-ation",
+          "meaning": "阴性抽象名词后缀",
+          "en": "-ation"
+        }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "disruption / disturbance / weather front",
+        "note": "跟英语 turbulence（气流颠簸）和 disturb（打扰）同词根！在法国坐地铁、公交、火车几乎必听的广播词就是 des perturbations sur la ligne（线路运行受扰/晚点停运），天气预报里它还指「带来风雨的低压天气系统」！"
+      }
+    ],
+    "memoryImage": "法国通勤族每天早起最怕在地铁 App 上刷到的一句红字：« Trafic perturbé / De fortes perturbations sont prévues »（交通受扰/预计出现严重运行干扰）——整条线路原本准点的节奏一下子被搅乱（per-turb）！",
+    "simpleTip": "阴性名词，交通和气象新闻常以复数出现：des perturbations（运行受扰）、sans perturbation（运行正常无干扰）；动词是 perturber（打乱、干扰）。",
+    "family": [
+      {
+        "word": "un retard",
+        "zh": "晚点、迟到",
+        "note": "交通受扰最常见后果"
+      },
+      {
+        "word": "une panne",
+        "zh": "故障、抛锚",
+        "note": "导致运行受扰的常见原因"
+      },
+      {
+        "word": "un trafic",
+        "zh": "交通流量、行车运行",
+        "note": "法铁/地铁高频搭档"
+      }
+    ]
+  },
+  "peur": {
+    "breakdown": {
+      "formula": "拉丁语 pavor（惊恐、颤栗，源自 pavēre「受惊发抖」）→ 古法语 paor → 现代法语 la peur（害怕、恐惧）",
+      "latin": "拉丁语 pavor（惊怕；读音注意 eu 发开音 [pœʁ]）",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "fear / fright",
+        "note": "英语说 *I am afraid* 用 be 动词，但法语把恐惧当成心里「握着的一团害怕」，必须用动词 avoir：J’ai peur !（我害怕！），千万别说 *Je suis peur*！"
+      }
+    ],
+    "memoryImage": "用一双动词分清「谁怕」和「谁吓人」：自己心里发怵是 avoir peur (de)（我怀着害怕：J’ai peur du noir 我怕黑）；别人或鬼片吓到你是 faire peur à quelqu’un（给我制造害怕：Tu m’as fait peur ! 你吓我一跳！）！",
+    "simpleTip": "阴性名词。四大必背句型：avoir peur de + 名词/不定式（害怕……）、faire peur à qqn（吓到某人）、de peur de + 不定式（生怕……）、avoir une peur bleue（吓得脸色发青/吓坏了）。",
+    "family": [
+      {
+        "word": "un danger",
+        "zh": "危险",
+        "note": "引起恐惧的关联词"
+      },
+      {
+        "word": "inquiet",
+        "zh": "担心的、不安的",
+        "note": "程度轻于 peur 的焦虑情绪词"
+      },
+      {
+        "word": "le courage",
+        "zh": "勇气",
+        "note": "反义概念词"
+      }
+    ]
+  },
+  "pharmacie": {
+    "breakdown": {
+      "formula": "希腊语 pharmakeía（配药、用药，源自 phármakon「药物」）→ 拉丁语 pharmacia → 古法语 farmacie → une pharmacie（药房；药学）",
+      "latin": "经拉丁语源自古希腊语 φάρμακον（药剂；ph 遵循希腊借词规律读作 [f]！）",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "pharmacy / chemist",
+        "note": "与英语 pharmacy 拼写和意思几乎完全一致！记住法国街头的视觉路标：只要看到闪烁的霓虹绿十字架，那就是 une pharmacie——而且法国药房不仅抓处方药，还是买法式药妆护肤品的宝地！"
+      }
+    ],
+    "memoryImage": "夜里在法国城市散步，远远望见一盏发亮的绿色十字霓虹灯，走过去准是 une pharmacie！里面穿白大褂帮你配药、给用药建议的是 le pharmacien / la pharmacienne，家里常备创可贴和退烧药的小药箱也叫 la pharmacie familiale！",
+    "simpleTip": "阴性名词（ph 发 [f]，读 [faʁ.ma.si]）。记住周末或深夜急诊值班药房叫 une pharmacie de garde；买处方药需要医生开的 une ordonnance（处方）。",
+    "family": [
+      {
+        "word": "un médicament",
+        "zh": "药品、药物",
+        "note": "药房里买的核心物品"
+      },
+      {
+        "word": "un médecin",
+        "zh": "医生",
+        "note": "医疗看病场景搭档"
+      },
+      {
+        "word": "un hôpital",
+        "zh": "医院",
+        "note": "医疗场所搭档"
+      }
+    ]
+  },
+  "phonétique": {
+    "breakdown": {
+      "formula": "希腊语 phōnḗ（声音、人声）+ -tique（学科/属性后缀）→ 研究人声发音规律的学问 → la phonétique（语音学、语音练习）",
+      "latin": "借自希腊语 phōnētikós（发声的；词根 phon- 串起 téléphone、francophone、symphonie！）",
+      "parts": [
+        {
+          "piece": "phon-",
+          "meaning": "声音、人声（希腊语 phōnḗ）",
+          "en": "phone / phonics"
+        },
+        {
+          "piece": "-étique",
+          "meaning": "学科或形容词后缀",
+          "en": "-etic"
+        }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "phonetics / phonetic",
+        "note": "与英语 phonetics 同源！法语教材里每隔几页就会冒出一栏 Phonétique，专门带你练小舌音 [ʁ]、鼻化元音 [ɑ̃ / ɔ̃ / ɛ̃] 和连诵（la liaison）！"
+      }
+    ],
+    "memoryImage": "词根 phon- 就像一只自带话筒的小喇叭：把声音传到远方是 télé-phone（电话），研究嘴巴舌头怎么发出每个音节的课就是 la phonétique（语音学/语音训练）！",
+    "simpleTip": "作名词阴性（la phonétique 语音学、faire de la phonétique 练语音）；作形容词男女同形（une transcription phonétique 音标转写、l’alphabet phonétique international 国际音标）。",
+    "family": [
+      {
+        "word": "un téléphone",
+        "zh": "电话、手机",
+        "note": "同含希腊词根 phon-（声音）"
+      },
+      {
+        "word": "un son",
+        "zh": "声音、音素",
+        "note": "法语本土日常词「声音」"
+      },
+      {
+        "word": "prononcer",
+        "zh": "发音、读出",
+        "note": "语音练习核心动词"
+      }
+    ]
+  },
+  "photo": {
+    "breakdown": {
+      "formula": "photographie 的日常截短词 = 希腊语 phōto-（光）+ graph-（画、写）→ 「用光影写下的画」→ une photo（照片）",
+      "latin": "由 19 世纪新造希腊词根合成词 photographie 缩略而来（保留原词的阴性性别！）",
+      "parts": [
+        {
+          "piece": "photo-",
+          "meaning": "光线（希腊语 phōtós）",
+          "en": "photo- / photon"
+        }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "photo / photograph",
+        "note": "与英语 photo 一模一样！注意两点法语地道细节：① 尽管结尾是 -o，因为是阴性词 photographie 的简称，所以它是阴性 une photo（复数直接加 s 成 des photos）；②「拍照」固定说 prendre une photo（用 prendre）！"
+      }
+    ],
+    "memoryImage": "按一下快门，光线（photo-）瞬间把笑脸「画（graph-）」在画面上！旅游时请路人帮忙合影，直接礼貌地问：« Vous pouvez nous prendre en photo, s’il vous plaît ? »（请问您能帮我们拍张照吗？）",
+    "simpleTip": "阴性名词（虽然以 -o 结尾，因为源自阴性 la photographie，类似 une radio、une moto！）。核心搭配：prendre une photo（拍照片）、un appareil photo（照相机，注意 photo 在此不变复数）、une photo d’identité（证件照）。",
+    "family": [
+      {
+        "word": "un appareil",
+        "zh": "设备、相机（un appareil photo）",
+        "note": "「照相机」必备搭配词"
+      },
+      {
+        "word": "une image",
+        "zh": "图像、画面",
+        "note": "视觉类近义词"
+      },
+      {
+        "word": "un souvenir",
+        "zh": "回忆、纪念品",
+        "note": "旅行留影关联词"
+      }
+    ]
+  },
+  "phrase": {
+    "breakdown": {
+      "formula": "希腊语 phrásis（说话方式、措辞，源自 phrázein「表达、说明」）→ 拉丁语 phrasis → une phrase（句子、一句话）",
+      "latin": "经拉丁语 phrasis 源自古希腊语 φράσις（与英语 phrase 同源，但现代词义大小不一样！）",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "sentence (⚠️ faux ami ≠ English phrase!)",
+        "note": "头号英语学习者假朋友！ 英语 phrase 只是没主谓的「短语/词组」，而法语 une phrase 才是带句号的完整「句子（sentence）」！相反，法语里说「短语/词组」通常用 une expression 或 un groupe de mots！"
+      }
+    ],
+    "memoryImage": "排好法语语言尺子从小到大：une lettre（字母）→ un mot（单词）→ une expression（词组/短语）→ une phrase（完整的一句话！）→ un paragraphe（段落）——千万别被英语 phrase 带偏成半截词组！",
+    "simpleTip": "阴性名词。课堂高频搭配：faire une phrase（造个句子）、une phrase simple / complexe（简单句/复合句）、une phrase interrogative（疑问句）、sans faire de phrases（直截了当、不绕弯子）。",
+    "family": [
+      {
+        "word": "un mot",
+        "zh": "词、单词",
+        "note": "构成句子的下一级单位"
+      },
+      {
+        "word": "une expression",
+        "zh": "短语、习惯表达",
+        "note": "对应英语 phrase（词组）的真正法语词！"
+      },
+      {
+        "word": "un texte",
+        "zh": "文章、正文",
+        "note": "由句子组成的更高一级单位"
+      }
+    ],
+    "contrast": {
+      "title": "une phrase vs une expression（避免英语 phrase 假朋友）",
+      "items": [
+        {
+          "fr": "une phrase",
+          "zh": "完整的句子（= 英语 sentence）",
+          "diff": "有大写开头和句号/问号结尾的整句话：Relisez cette phrase à voix haute（把这句话大声再读一遍）"
+        },
+        {
+          "fr": "une expression",
+          "zh": "短语、习语、固定表达（= 英语 phrase / idiom）",
+          "diff": "固定搭配或词组：C’est une expression française très courante（这是一个很常见的法语表达）"
+        }
+      ]
+    }
+  }
+}

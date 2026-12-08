@@ -1,0 +1,32 @@
+[
+  {
+    "key": "américain",
+    "lemma": "américain",
+    "pos": "形容词 / 名词",
+    "meaning": "美国的、美洲的（阴性 américaine）；首字母大写 un Américain / une Américaine 指美国人、美洲人",
+    "fr": "Nous avons regardé un vieux film américain en version originale hier soir.",
+    "zh": "昨晚我们看了一部原声版的美国老电影。",
+    "form": "américain",
+    "forms": ["américain", "américaine", "américains", "américaines"]
+  },
+  {
+    "key": "boulevard",
+    "lemma": "un boulevard",
+    "pos": "阳性名词",
+    "meaning": "林荫大道、环城大道、宽阔的城市主干道（原指在拆除古城墙原址上修筑的大道）",
+    "fr": "Les grands magasins sont très animés le long de ce large boulevard parisien.",
+    "zh": "沿着这条宽阔的巴黎林荫大道，各大百货商场热闹非凡。",
+    "form": "boulevard",
+    "forms": ["boulevard", "boulevards"]
+  },
+  {
+    "key": "fourchette",
+    "lemma": "une fourchette",
+    "pos": "阴性名词",
+    "meaning": "餐叉、叉子；也常引申为价格、薪资或时间的「区间、上下幅度（une fourchette de prix）」",
+    "fr": "On place toujours la fourchette à gauche de l’assiette et le couteau à droite.",
+    "zh": "西餐摆台时餐叉总是放在盘子左边，餐刀放在右边。",
+    "form": "fourchette",
+    "forms": ["fourchette", "fourchettes"]
+  }
+]

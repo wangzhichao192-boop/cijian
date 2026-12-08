@@ -1,0 +1,242 @@
+[
+  {
+    "key": "affoler",
+    "lemma": "affoler",
+    "pos": "动词",
+    "meaning": "使惊慌失措、令……发狂；反身 s’affoler 表示惊慌失措、乱了阵脚",
+    "fr": "Ne t’affole pas, nous avons encore vingt minutes avant le départ du train.",
+    "zh": "别慌，离火车发车我们还有二十分钟呢。",
+    "form": "affole",
+    "forms": ["affoler", "affole", "affolent", "affolé", "affolée"]
+  },
+  {
+    "key": "alternative",
+    "lemma": "une alternative",
+    "pos": "阴性名词",
+    "meaning": "替代方案、另一种选择；二选一的抉择",
+    "fr": "Le vélo est une excellente alternative à la voiture pour les trajets courts.",
+    "zh": "对于短途出行来说，骑自行车是替代开车的绝佳选择。",
+    "form": "alternative",
+    "forms": ["alternative", "alternatives"]
+  },
+  {
+    "key": "auditeur",
+    "lemma": "un auditeur",
+    "pos": "阳性名词",
+    "meaning": "听众（广播、讲座）；旁听生（阴性 une auditrice）",
+    "fr": "Chaque matin, l’émission répond en direct aux questions des auditeurs.",
+    "zh": "每天早上，这档节目都会在直播中回答听众的问题。",
+    "form": "auditeurs",
+    "forms": ["auditeur", "auditeurs", "auditrice", "auditrices"]
+  },
+  {
+    "key": "automatique",
+    "lemma": "automatique",
+    "pos": "形容词",
+    "meaning": "自动的、自动化的；不假思索的、机械习惯性的",
+    "fr": "Les portes automatiques du supermarché s’ouvrent dès qu’on s’approche.",
+    "zh": "人一靠近，超市的自动门就会打开。",
+    "form": "automatiques",
+    "forms": ["automatique", "automatiques"]
+  },
+  {
+    "key": "beau-père",
+    "lemma": "un beau-père",
+    "pos": "阳性名词",
+    "meaning": "岳父、公公；继父（复数 des beaux-pères）",
+    "fr": "Dimanche, nous déjeunons chez mon beau-père qui adore cuisiner.",
+    "zh": "周日我们去我岳父（或公公）家吃午饭，他特别喜欢下厨。",
+    "form": "beau-père",
+    "forms": ["beau-père", "beaux-pères"]
+  },
+  {
+    "key": "béret",
+    "lemma": "un béret",
+    "pos": "阳性名词",
+    "meaning": "贝雷帽（传统上发源于法国西南巴斯克地区）",
+    "fr": "Il porte souvent un béret en laine bleu marine quand il fait frais.",
+    "zh": "天气转凉时，他常戴一顶藏青色羊毛贝雷帽。",
+    "form": "béret",
+    "forms": ["béret", "bérets"]
+  },
+  {
+    "key": "bête",
+    "lemma": "bête",
+    "pos": "形容词 / 阴性名词",
+    "meaning": "笨的、傻的、低级的（形容词）；动物、野兽（阴性名词 une bête）",
+    "fr": "Quelle erreur bête ! J’ai oublié mes lunettes sur la table de la cuisine.",
+    "zh": "真犯傻！我把眼镜忘在厨房桌子上了。",
+    "form": "bête",
+    "forms": ["bête", "bêtes"]
+  },
+  {
+    "key": "blancheur",
+    "lemma": "la blancheur",
+    "pos": "阴性名词",
+    "meaning": "洁白、雪白、白皙",
+    "fr": "Au réveil, nous avons admiré la blancheur de la neige dans le jardin.",
+    "zh": "醒来时，我们欣赏着院子里洁白的积雪。",
+    "form": "blancheur",
+    "forms": ["blancheur"]
+  },
+  {
+    "key": "blanchisserie",
+    "lemma": "une blanchisserie",
+    "pos": "阴性名词",
+    "meaning": "洗衣店、漂洗房（常处理床单、桌布及正装衣物）",
+    "fr": "L’hôtel confie ses draps et ses serviettes à une blanchisserie du quartier.",
+    "zh": "这家酒店把床单和毛巾交给街区里的一家洗衣房清洗。",
+    "form": "blanchisserie",
+    "forms": ["blanchisserie", "blanchisseries"]
+  },
+  {
+    "key": "bleuir",
+    "lemma": "bleuir",
+    "pos": "动词",
+    "meaning": "变蓝、发青、使呈蓝色（第二组规则动词）",
+    "fr": "Avec ce vent glacial, ses mains commençaient à bleuir de froid.",
+    "zh": "在这刺骨的寒风里，他的双手开始冻得发青。",
+    "form": "bleuir",
+    "forms": ["bleuir", "bleuit", "bleuissent", "bleui", "bleuie"]
+  },
+  {
+    "key": "croustillant",
+    "lemma": "croustillant",
+    "pos": "形容词",
+    "meaning": "酥脆的、香脆可口的（面包、派皮、炸物等）；（口语）劲爆八卦的",
+    "fr": "Rien de meilleur le matin qu’un croissant chaud et bien croustillant.",
+    "zh": "早上没有什么比一只热乎酥脆的可颂更美味的了。",
+    "form": "croustillant",
+    "forms": ["croustillant", "croustillante", "croustillants", "croustillantes"]
+  },
+  {
+    "key": "dingue",
+    "lemma": "dingue",
+    "pos": "形容词",
+    "meaning": "疯狂的、离谱的、太绝了的（口语高频词，常用于 C’est dingue !）",
+    "fr": "Tu as vu le monde devant le cinéma ? C’est dingue !",
+    "zh": "你看到电影院门口那么多人了吗？简直太夸张了！",
+    "form": "dingue",
+    "forms": ["dingue", "dingues"]
+  },
+  {
+    "key": "étonnement",
+    "lemma": "un étonnement",
+    "pos": "阳性名词",
+    "meaning": "惊讶、惊奇、吃惊（à mon grand étonnement 令我大吃一惊的是）",
+    "fr": "À mon grand étonnement, le magasin était déjà ouvert à sept heures.",
+    "zh": "令我大吃一惊的是，商店七点钟就已经开门了。",
+    "form": "étonnement",
+    "forms": ["étonnement", "étonnements"]
+  },
+  {
+    "key": "étonner",
+    "lemma": "étonner",
+    "pos": "动词",
+    "meaning": "使吃惊、令……意外；反身 s’étonner de 表示对……感到惊讶",
+    "fr": "Sa réponse calme et rapide a beaucoup étonné toute l’équipe.",
+    "zh": "他冷静而迅速的回答让整个团队大感意外。",
+    "form": "étonné",
+    "forms": ["étonner", "étonne", "étonnent", "étonné", "étonnée"]
+  },
+  {
+    "key": "follement",
+    "lemma": "follement",
+    "pos": "副词",
+    "meaning": "疯狂地、极其、非常（由 fou 的阴性形式 folle + -ment 构成）",
+    "fr": "Nous avons follement ri pendant toute la pièce de théâtre.",
+    "zh": "整场话剧期间我们笑得前仰后合。",
+    "form": "follement",
+    "forms": ["follement"]
+  },
+  {
+    "key": "froideur",
+    "lemma": "la froideur",
+    "pos": "阴性名词",
+    "meaning": "冷淡、冷漠、疏离；寒意",
+    "fr": "Sa froideur m’a un peu surpris, car il est d’habitude très chaleureux.",
+    "zh": "他的冷淡让我有点意外，因为他平时总是非常热情。",
+    "form": "froideur",
+    "forms": ["froideur"]
+  },
+  {
+    "key": "gêne",
+    "lemma": "une gêne",
+    "pos": "阴性名词",
+    "meaning": "尴尬、拘束、不好意思；身体不适、妨碍；经济窘迫",
+    "fr": "Après sa remarque maladroite, une légère gêne s’est installée autour de la table.",
+    "zh": "他说完那句不得体的话后，餐桌旁弥漫起一丝尴尬。",
+    "form": "gêne",
+    "forms": ["gêne", "gênes"]
+  },
+  {
+    "key": "glacé",
+    "lemma": "glacé",
+    "pos": "形容词",
+    "meaning": "冰冷的、刺骨的；冰镇的（如 un thé glacé 冰茶）；裹糖霜的",
+    "fr": "Par cette chaleur, je prendrais bien un grand verre de thé glacé au citron.",
+    "zh": "这么热的天，我真想来一大杯冰镇柠檬茶。",
+    "form": "glacé",
+    "forms": ["glacé", "glacée", "glacés", "glacées"]
+  },
+  {
+    "key": "gourmand",
+    "lemma": "gourmand",
+    "pos": "形容词 / 名词",
+    "meaning": "爱吃美食的、贪吃甜点的、嘴馋的（法语里多带可爱褒义）；耗费大量的",
+    "fr": "Comme il est très gourmand, il choisit toujours deux pâtisseries à la boulangerie.",
+    "zh": "他特别爱吃美食，在面包店里每次都要挑两块点心。",
+    "form": "gourmand",
+    "forms": ["gourmand", "gourmande", "gourmands", "gourmandes"]
+  },
+  {
+    "key": "inexact",
+    "lemma": "inexact",
+    "pos": "形容词",
+    "meaning": "不准确的、有误的、失实的（exact 的否定形式）",
+    "fr": "L’horaire indiqué sur cette vieille affiche est désormais inexact.",
+    "zh": "这张旧海报上标注的时刻表如今已经不准确了。",
+    "form": "inexact",
+    "forms": ["inexact", "inexacte", "inexacts", "inexactes"]
+  },
+  {
+    "key": "mignon",
+    "lemma": "mignon",
+    "pos": "形容词",
+    "meaning": "可爱的、乖巧的、小巧讨喜的（阴性双写 n：mignonne）",
+    "fr": "Regarde ce petit chat qui dort sur le banc, il est trop mignon !",
+    "zh": "看那只睡在长凳上的小猫，太可爱了！",
+    "form": "mignon",
+    "forms": ["mignon", "mignonne", "mignons", "mignonnes"]
+  },
+  {
+    "key": "moelleux",
+    "lemma": "moelleux",
+    "pos": "形容词",
+    "meaning": "松软绵密的、柔软有弹性的（蛋糕、面包、靠垫）；（白葡萄酒）微甜醇柔的",
+    "fr": "Ce gâteau au yaourt est tout simple, mais il reste toujours très moelleux.",
+    "zh": "这款酸奶蛋糕做法很简单，但烤出来总是特别松软。",
+    "form": "moelleux",
+    "forms": ["moelleux", "moelleuse", "moelleuses"]
+  },
+  {
+    "key": "pâle",
+    "lemma": "pâle",
+    "pos": "形容词",
+    "meaning": "苍白的、无血色的；色调淡雅浅淡的（如 rose pâle 淡粉色）",
+    "fr": "Tu as l’air un peu pâle ce matin, est-ce que tu as bien dormi ?",
+    "zh": "你今天早上看起来脸色有点苍白，昨晚睡得好吗？",
+    "form": "pâle",
+    "forms": ["pâle", "pâles"]
+  },
+  {
+    "key": "tonnerre",
+    "lemma": "le tonnerre",
+    "pos": "阳性名词",
+    "meaning": "雷、雷声；雷鸣般的声响（如 un tonnerre d’applaudissements 雷鸣般的掌声）",
+    "fr": "On a entendu le tonnerre au loin juste avant les premières gouttes de pluie.",
+    "zh": "刚落第一滴雨之前，我们就听到了远处的雷声。",
+    "form": "tonnerre",
+    "forms": ["tonnerre", "tonnerres"]
+  }
+]

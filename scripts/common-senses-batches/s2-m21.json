@@ -1,0 +1,176 @@
+{
+  "poste": {
+    "pos": "阳性名词 / 阴性名词（阴阳性完全分义）",
+    "connection": "同源于「定点安放（positus）」：阳性 un poste 指单位里的「职位/岗位」、值守点或收音机电视机；阴性 la poste 专指寄送信件包裹的「邮局/邮政系统」。",
+    "senses": [
+      { "pos": "名词·阳性", "meaning": "职位、岗位、工作位置", "pattern": "un poste de + 职业 / postuler à un poste / occuper un poste", "fr": "Elle vient d’accepter un nouveau poste de responsable dans une librairie à Nantes.", "zh": "她刚接受了南特一家书店的新主管职位。", "form": "poste" },
+      { "pos": "名词·阳性", "meaning": "收音机、电视机；警察局/值班哨所", "pattern": "un poste de radio / un poste de police / un poste de secours", "fr": "Sur la plage, le poste de secours reste ouvert tous les jours jusqu’à dix-neuf heures.", "zh": "海滩上的救生站每天开放到晚上七点。", "form": "poste" },
+      { "pos": "名词·阴性", "meaning": "邮局、邮政服务", "pattern": "aller à la poste / envoyer par la poste / La Poste", "fr": "Je dois passer à la poste avant midi pour envoyer ce colis au Canada.", "zh": "我得在中午前去一趟邮局，把这个包裹寄到加拿大。", "form": "poste" }
+    ]
+  },
+  "poubelle": {
+    "pos": "阴性名词",
+    "connection": "源自推行城市垃圾箱制度的巴黎省长姓氏，现代指居家或街头的「垃圾桶」，以及其中的「生活垃圾」。",
+    "senses": [
+      { "meaning": "垃圾桶、垃圾箱；一袋垃圾", "pattern": "jeter à la poubelle / sortir la poubelle（倒垃圾）/ un sac-poubelle", "fr": "Tu peux sortir la poubelle jaune ce soir ? Le camion passe demain à sept heures.", "zh": "你今晚能把黄色回收垃圾桶推出去吗？垃圾车明早七点来。", "form": "poubelle" }
+    ]
+  },
+  "poulet": {
+    "pos": "阳性名词",
+    "connection": "由 poule（母鸡）派生，在日常餐桌与买菜时几乎专指「鸡肉」或整只「烤鸡/小鸡」。",
+    "senses": [
+      { "meaning": "鸡肉、小鸡、烤鸡", "pattern": "du poulet / un poulet rôti（烤鸡）/ du blanc de poulet（鸡胸肉）", "fr": "Le dimanche, toute la famille adore partager un bon poulet rôti avec des pommes de terre.", "zh": "周日全家人最爱一起分享一只喷香的烤鸡配土豆。", "form": "poulet" }
+    ]
+  },
+  "poumon": {
+    "pos": "阳性名词",
+    "connection": "指胸腔内的呼吸器官「肺」（常用复数 les poumons），也常借喻城市里净化空气的大片绿地公园「绿肺」。",
+    "senses": [
+      { "meaning": "肺、肺部；（比喻）城市绿肺", "pattern": "les poumons / respirer à pleins poumons / un poumon vert", "fr": "Cette grande forêt au bord de la ville est un véritable poumon vert pour les habitants.", "zh": "城市边缘这片大森林是居民们名副其实的绿色之肺。", "form": "poumon" }
+    ]
+  },
+  "précipitation": {
+    "pos": "阴性名词",
+    "connection": "源自「急匆匆俯冲落下」：气象上用复数 les précipitations 总称「雨雪降水」，单数则指行事「仓促、操之过急」以及化学「沉淀」。",
+    "senses": [
+      { "meaning": "（气象，常用复数）降水、降雨降雪", "pattern": "de fortes précipitations / des précipitations abondantes", "fr": "La météo annonce de fortes précipitations sur toute la région jusqu’à jeudi soir.", "zh": "天气预报称全区直到周四晚上都会有强降水。", "form": "précipitations" },
+      { "meaning": "匆忙、仓促、草率", "pattern": "dans la précipitation / sans précipitation（不慌不忙地）", "fr": "Dans la précipitation du départ, j’ai oublié mon chargeur sur la table de nuit.", "zh": "临出门太匆忙，我把充电器忘在床头柜上了。", "form": "précipitation" }
+    ]
+  },
+  "préfecture": {
+    "pos": "阴性名词",
+    "connection": "法国行政体系中代表中央政府驻扎各省的「省政府机关及办公大楼」（办理居留证等国家行政业务），也指该省的「省会城市」。",
+    "senses": [
+      { "meaning": "（法国）省政府、省级国家行政机关及办公楼；省会", "pattern": "aller à la préfecture / prendre rendez-vous à la préfecture", "fr": "J’ai enfin obtenu mon rendez-vous à la préfecture pour renouveler mon titre de séjour.", "zh": "我终于约上了省政府的号，可以去续我的居留证了。", "form": "préfecture" }
+    ]
+  },
+  "prénom": {
+    "pos": "阳性名词",
+    "connection": "字面「排在姓之前的名字」，在法国姓名和行政表格中专指个人的「名」（对应 Nom 姓氏）。",
+    "senses": [
+      { "meaning": "名、名字（不含姓氏）", "pattern": "un prénom français / appeler qqn par son prénom", "fr": "Camille est un joli prénom qu’on donne aussi bien aux filles qu’aux garçons en France.", "zh": "卡米耶是个好听的名字，在法国男孩女孩都可以取这个名。", "form": "prénom" }
+    ]
+  },
+  "printemps": {
+    "pos": "阳性名词（注意：在春天固定用 au printemps）",
+    "connection": "字面「第一时节」，指万物复苏的「春天、春季」（四季中唯一用介词 au 的季节）。",
+    "senses": [
+      { "meaning": "春天、春季", "pattern": "au printemps（在春天）/ un beau printemps / le début du printemps", "fr": "Au printemps, les terrasses des cafés se remplissent dès les premiers rayons de soleil.", "zh": "到了春天，只要阳光一露头，咖啡馆的露天座位立刻就坐满了。", "form": "printemps" }
+    ]
+  },
+  "prix": {
+    "pos": "阳性名词（单复数同形）",
+    "connection": "源自拉丁语「价值/赏酬（pretium）」，在法语里至今仍合并了「商品价格」与「荣誉奖项/奖金」两大核心义项。",
+    "senses": [
+      { "meaning": "价格、价钱、代价", "pattern": "à petit prix / à moitié prix（半价）/ à tout prix（不惜一切代价）", "fr": "Pendant les soldes d’hiver, j’ai trouvé ce manteau en laine à moitié prix.", "zh": "冬季打折季期间，我半价买到了这件羊毛大衣。", "form": "prix" },
+      { "meaning": "奖、奖项、奖金", "pattern": "gagner un prix / le premier prix / le prix Nobel", "fr": "Ce jeune réalisateur a remporté le prix du public au festival du film.", "zh": "这位年轻导演在电影节上赢得了观众选择奖。", "form": "prix" }
+    ]
+  },
+  "problème": {
+    "pos": "阳性名词（注意：以 -e 结尾但为阳性）",
+    "connection": "指需要克服解决的「困难、故障、麻烦」或练习册里的「难题/应用题」（不同于用来回答的 une question 疑问）。",
+    "senses": [
+      { "meaning": "问题、麻烦、故障、困难", "pattern": "résoudre un problème / poser problème / Pas de problème !（没问题！）", "fr": "Si tu as le moindre problème avec ton billet, appelle-moi tout de suite.", "zh": "如果你的车票有任何一点问题，马上给我打电话。", "form": "problème" },
+      { "meaning": "（数学、学科）难题、应用题、课题", "pattern": "un problème de maths / résoudre un problème", "fr": "Cet élève a mis seulement cinq minutes pour résoudre le dernier problème de mathématiques.", "zh": "这名学生只花了五分钟就解出了最后一道数学难题。", "form": "problème" }
+    ]
+  },
+  "produit": {
+    "pos": "阳性名词",
+    "connection": "由 produire（生产）派生，涵盖工业「产品」、市场「农产品/日用品」以及数学中的「乘积」。",
+    "senses": [
+      { "meaning": "产品、制品、商品、农产品/日用品", "pattern": "des produits frais / des produits locaux / un produit d’entretien", "fr": "Ce chef cuisine uniquement avec des produits frais et de saison achetés au marché.", "zh": "这位主厨只用从集市买来的当季新鲜食材做菜。", "form": "produits" },
+      { "meaning": "（数学）乘积", "pattern": "le produit de deux nombres", "fr": "Le produit de quatre par cinq est égal à vingt.", "zh": "四乘以五的乘积等于二十。", "form": "produit" }
+    ]
+  },
+  "prof": {
+    "pos": "阳性或阴性名词（口语，男女同形）",
+    "connection": "professeur 的日常校园口语简称，靠冠词 un / une 区分男女老师（但当面称呼仍用 Monsieur / Madame）。",
+    "senses": [
+      { "meaning": "老师（口语简称）", "pattern": "un prof / une prof / mon prof de français", "fr": "Notre prof d’histoire raconte tellement bien les anecdotes que toute la classe écoute en silence.", "zh": "我们的历史老师讲起典故来太精彩了，全班都静静地听着。", "form": "prof" }
+    ]
+  },
+  "professeur": {
+    "pos": "阳性名词（阴性亦作 une professeure）",
+    "connection": "范围远大于英语 professor，泛指中学、大学以及各类语言、艺术、体育课程的「老师、教师、教授」。",
+    "senses": [
+      { "meaning": "教师、老师、教授", "pattern": "un professeur de + 学科 / un professeur des écoles（小学教师）", "fr": "Mon professeur de piano m’encourage toujours à jouer un peu chaque soir.", "zh": "我的钢琴老师总是鼓励我每天晚上都弹上一会儿。", "form": "professeur" }
+    ]
+  },
+  "profession": {
+    "pos": "阴性名词",
+    "connection": "指正式或登记表上填报的「职业、专业行业」（比日常口语的 métier 更正式书面）。",
+    "senses": [
+      { "meaning": "职业、行业（较正式，常见于表格）", "pattern": "exercer une profession / une profession libérale（自由执业专业）", "fr": "Elle aime beaucoup sa profession d’architecte parce que chaque chantier est différent.", "zh": "她非常热爱自己的建筑师职业，因为每个工程项目都不一样。", "form": "profession" }
+    ]
+  },
+  "programme": {
+    "pos": "阳性名词（注意：以 -me 结尾但为阳性）",
+    "connection": "源自「提前公开写明的清单」，涵盖旅游或周末「日程安排」、电视「节目」、学校「教学大纲」与计算机「程序」。",
+    "senses": [
+      { "meaning": "日程、安排、活动计划", "pattern": "au programme / Quel est le programme ?", "fr": "Qu’est-ce que vous avez prévu au programme pour votre week-end à Lyon ?", "zh": "你们去里昂度周末安排了些什么活动？", "form": "programme" },
+      { "meaning": "电视节目；教学大纲；计算机程序", "pattern": "le programme télé / le programme scolaire / un programme informatique", "fr": "J’ai choisi un programme de lavage court à trente degrés pour mes pulls.", "zh": "我给毛衣选了一个三十度的快洗程序。", "form": "programme" }
+    ]
+  },
+  "projecteur": {
+    "pos": "阳性名词",
+    "connection": "源自「向前投射光束（pro-ject-）」，既指课堂办公的「投影仪」，也指舞台与球场的「聚光灯/探照灯」。",
+    "senses": [
+      { "meaning": "投影仪（亦常作 vidéoprojecteur）", "pattern": "allumer le projecteur / brancher le projecteur", "fr": "Peux-tu brancher ton ordinateur au projecteur avant le début de la présentation ?", "zh": "报告开始前你能把电脑连到投影仪上吗？", "form": "projecteur" },
+      { "meaning": "聚光灯、探照灯；（比喻）公众瞩目焦点", "pattern": "sous les projecteurs（在聚光灯下/备受关注）", "fr": "Depuis le succès de son premier film, cette jeune actrice vit sous les projecteurs.", "zh": "自从首部电影大获成功以来，这位年轻女演员一直活在聚光灯下。", "form": "projecteurs" }
+    ]
+  },
+  "promenade": {
+    "pos": "阴性名词",
+    "connection": "由 se promener 派生，既指放松身心的「散步、兜风」，也指专供步行的海滨或河畔「林荫漫步道」。",
+    "senses": [
+      { "meaning": "散步、兜风、短途漫游", "pattern": "faire une promenade / une promenade à pied / en bateau", "fr": "Après le déjeuner, nous avons fait une longue promenade au bord du canal.", "zh": "午饭后我们沿着运河边散了好长一会儿步。", "form": "promenade" },
+      { "meaning": "（海滨、河畔、公园的）散步道、林荫大道", "pattern": "la Promenade des Anglais（尼斯英国人漫步大道）", "fr": "À Nice, les habitants aiment courir le matin le long de la grande promenade face à la mer.", "zh": "在尼斯，当地人喜欢早上沿着面朝大海的宽阔漫步道跑步。", "form": "promenade" }
+    ]
+  },
+  "proposition": {
+    "pos": "阴性名词",
+    "connection": "把一个选项「摆到桌面上」，日常指「提议、建议、方案/邀约」，在语法课里则指句子内部的「分句、从句」。",
+    "senses": [
+      { "meaning": "提议、建议、方案、邀约", "pattern": "faire une proposition / accepter une proposition / une proposition d’emploi", "fr": "Merci pour votre proposition très intéressante, je vous donnerai ma réponse lundi.", "zh": "感谢您提出这份很有吸引力的方案，我周一给您答复。", "form": "proposition" },
+      { "meaning": "（语法）分句、从句", "pattern": "une proposition principale / une proposition subordonnée", "fr": "Cette longue phrase comporte une proposition principale et deux propositions subordonnées.", "zh": "这个长句包含一个主句和两个从句。", "form": "proposition" }
+    ]
+  },
+  "protection": {
+    "pos": "阴性名词",
+    "connection": "由 protéger 派生，涵盖人身与物品的「防护」、生态「环保」以及制度层面的「社会保障」。",
+    "senses": [
+      { "meaning": "保护、防护、保障", "pattern": "la protection de l’environnement / la protection sociale / sous la protection de", "fr": "N’oublie pas ta crème de protection solaire avant de partir marcher toute la journée.", "zh": "出门走一整天之前别忘了带防晒霜。", "form": "protection" }
+    ]
+  },
+  "qualité": {
+    "pos": "阴性名词",
+    "connection": "既评价商品、服务与生活的「质量/品质」（与 quantité 数量相对），也指代人性格中的「优点/长处」（与 défaut 缺点相对）。",
+    "senses": [
+      { "meaning": "质量、品质", "pattern": "de bonne / mauvaise qualité / la qualité de vie / le rapport qualité-prix", "fr": "Ces chaussures coûtent un peu plus cher, mais elles sont vraiment d’excellente qualité.", "zh": "这双鞋稍微贵一点，但质量真的特别好。", "form": "qualité" },
+      { "meaning": "（人的）优点、长处、优良品质（反义 un défaut）", "pattern": "avoir de grandes qualités / qualités et défauts", "fr": "La patience et le sens de l’écoute sont ses deux plus grandes qualités.", "zh": "耐心和善于倾听是她最突出的两个优点。", "form": "qualités" }
+    ]
+  },
+  "quartier": {
+    "pos": "阳性名词",
+    "connection": "源于「四分之一（quart）」，最常指城市里一片风貌鲜明的「街区、社区」，在饮食里也保留「切开的一瓣/一牙」义。",
+    "senses": [
+      { "meaning": "街区、社区、城区片区", "pattern": "un quartier calme / le quartier historique / le Quartier latin", "fr": "J’adore mon quartier parce qu’on trouve une boulangerie et un petit parc à deux minutes.", "zh": "我超喜欢我家这个街区，走两分钟就有面包店和小公园。", "form": "quartier" },
+      { "meaning": "（水果、奶酪切开的）一瓣、一牙", "pattern": "un quartier de pomme / d’orange / de citron", "fr": "Il a ajouté un petit quartier de citron frais dans son verre d’eau pétillante.", "zh": "他在自己的气泡水里加了一小瓣新鲜柠檬。", "form": "quartier" }
+    ]
+  },
+  "question": {
+    "pos": "阴性名词",
+    "connection": "源自「探寻查问（quaestiō）」：交流中是「疑问、提问」（固定配 poser），讨论中是「议题、关键所在」（C’est une question de…）。",
+    "senses": [
+      { "meaning": "问题、疑问、提问（固定动词 poser une question）", "pattern": "poser une question / répondre à une question / une question difficile", "fr": "À la fin de l’exposé, le public a posé plusieurs questions très pertinentes.", "zh": "报告结束时，听众提出了好几个非常切中要害的问题。", "form": "questions" },
+      { "meaning": "议题、事情的关键；绝不/免谈（Pas question !）", "pattern": "C’est une question de temps / Pas question ! / Il n’en est pas question !", "fr": "Pas question de renoncer maintenant, nous sommes presque arrivés au bout du projet !", "zh": "现在绝不可能放弃，我们离完成这个项目就差一步了！", "form": "question" }
+    ]
+  },
+  "raviolis": {
+    "pos": "阳性复数名词",
+    "connection": "源自意大利包馅方饺，现代法语既指意式奶酪/肉馅馄饨，也是表达中式「水饺/蒸饺/锅贴」最地道的词。",
+    "senses": [
+      { "meaning": "意式方饺、馄饨；中式饺子（raviolis chinois）", "pattern": "des raviolis frais / des raviolis chinois à la vapeur / grillés", "fr": "Pour fêter le Nouvel An chinois, nous avons préparé ensemble une grande assiette de raviolis maison.", "zh": "为了庆祝春节，我们一起包了一大盘手工饺子。", "form": "raviolis" }
+    ]
+  }
+}

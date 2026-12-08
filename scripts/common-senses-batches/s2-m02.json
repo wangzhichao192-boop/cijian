@@ -1,0 +1,724 @@
+{
+  "gentil": {
+    "pos": "形容词 / 阳性名词",
+    "connection": "源自「出身高贵、彬彬有礼」，现代核心意象落在人的善意与温和脾气：对人热心客气是「友善的」，小孩或宠物听话讨喜是「乖巧的」，口语里有时委婉调侃「人不错但太老实」，作名词复数 les gentils 则指故事里的「好人」。",
+    "senses": [
+      {
+        "pos": "形容词",
+        "meaning": "友善的、好心肠的、热心的",
+        "pattern": "être gentil(le) avec quelqu’un / C’est très gentil de ta part",
+        "fr": "Mon voisin est très gentil, il arrose toujours mes plantes quand je voyage.",
+        "zh": "我的邻居特别热心友善，我出远门时他总是帮我浇花。",
+        "form": "gentil"
+      },
+      {
+        "pos": "形容词",
+        "meaning": "乖巧的、听话的（常用于哄或夸孩子、宠物）",
+        "pattern": "être bien gentil(le) / Sois gentil !",
+        "fr": "Sois gentille avec ta petite sœur pendant que je prépare le dîner.",
+        "zh": "我做晚饭的时候，你要对妹妹乖一点哦。",
+        "form": "gentille"
+      },
+      {
+        "pos": "形容词",
+        "meaning": "（口语委婉）老实过头的、人虽好但没主见的",
+        "pattern": "être bien gentil, mais…",
+        "fr": "Il est bien gentil, mais il promet toujours plus qu’il ne peut faire.",
+        "zh": "他人倒是不错，就是老爱答应超出自己能力的事。",
+        "form": "gentil"
+      },
+      {
+        "pos": "名词·阳性",
+        "meaning": "好人、正面角色（常与 les méchants 相对）",
+        "pattern": "les gentils et les méchants",
+        "fr": "Dans ce vieux film d’aventure, les gentils gagnent toujours à la fin.",
+        "zh": "在这部老冒险片里，好人最后总是会赢。",
+        "form": "gentils"
+      }
+    ]
+  },
+  "grand": {
+    "pos": "形容词 / 阳性名词",
+    "connection": "以「规模或高度超越寻常」为核心，随位置与对象灵活切换：修饰空间表「大、宽敞」，形容人的身高表「高个子」，修饰年岁表「年长、长大了」，而放在 homme / artiste 等名词之前则升华为「伟大杰出」（un grand homme 伟人 ↔ un homme grand 高个子男人）。",
+    "senses": [
+      {
+        "pos": "形容词",
+        "meaning": "大的、宽敞的、大规模的（常置于名词前）",
+        "pattern": "un grand + 名词 / une grande + 名词",
+        "fr": "Ils viennent de louer un grand appartement lumineux près du parc.",
+        "zh": "他们刚在公园附近租了一套宽敞明亮的大公寓。",
+        "form": "grand"
+      },
+      {
+        "pos": "形容词",
+        "meaning": "身材高大的、个子高的（形容人身高时作表语或置 homme 后）",
+        "pattern": "être grand(e) / un homme grand（注意与 un grand homme 区分）",
+        "fr": "À dix-sept ans, son fils est déjà plus grand que son père.",
+        "zh": "十七岁时，他儿子就已经比爸爸个子高了。",
+        "form": "grand"
+      },
+      {
+        "pos": "形容词",
+        "meaning": "伟大的、杰出的、著名的（置于名词前）",
+        "pattern": "un grand homme / un grand écrivain / une grande artiste",
+        "fr": "Victor Hugo reste un grand écrivain admiré dans le monde entier.",
+        "zh": "维克多·雨果至今仍是享誉世界的伟大作家。",
+        "form": "grand"
+      },
+      {
+        "pos": "形容词",
+        "meaning": "长大了的、年长的（指年龄阶段或兄姐）",
+        "pattern": "mon grand frère / ma grande sœur / devenir grand",
+        "fr": "Ma grande sœur habite à Lyon depuis cinq ans.",
+        "zh": "我姐姐已经在里昂住了五年。",
+        "form": "grande"
+      },
+      {
+        "pos": "名词·阳性",
+        "meaning": "大人、成年人；大孩子（常用复数 les grands）",
+        "pattern": "les grands（与 les petits 相对）",
+        "fr": "Pendant le repas de fête, les petits mangent ensemble et les grands discutent.",
+        "zh": "过节聚餐时，小孩坐一桌吃，大人们在一起聊天。",
+        "form": "grands"
+      }
+    ]
+  },
+  "gratiné": {
+    "pos": "形容词",
+    "connection": "源自「焗烤至表面形成金黄焦香脆皮」的烹饪画面；口语里又借「烤得火候够猛、焦透了」的夸张意象，幽默形容账单贵得吓人或事情离谱够呛。",
+    "senses": [
+      {
+        "meaning": "焗烤至表面金黄酥脆的（多配奶酪或面包屑）",
+        "pattern": "soupe à l’oignon gratinée / légumes gratinés au four",
+        "fr": "Par ce temps froid, je prends toujours une soupe à l’oignon gratinée.",
+        "zh": "这种冷天里，我总会点一碗焗烤洋葱汤。",
+        "form": "gratinée"
+      },
+      {
+        "meaning": "（口语夸张）够呛的、厉害的、离谱的",
+        "pattern": "une facture / une histoire / une remarque gratinée",
+        "fr": "La note du garage était vraiment gratinée après la réparation de la voiture.",
+        "zh": "修完车之后，修车厂开出的账单真是贵得够呛。",
+        "form": "gratinée"
+      }
+    ]
+  },
+  "gratuit": {
+    "pos": "形容词",
+    "connection": "拉丁语原义是「无偿、没有任何回报条件地给出」：用在价格与门票上是「免费的」，用在暴力、指责或恶意行为上则指「无缘无故、毫无道理的」。",
+    "senses": [
+      {
+        "meaning": "免费的、不收费的（反义 payant）",
+        "pattern": "entrée gratuite / livraison gratuite / être gratuit(e)",
+        "fr": "Le premier dimanche du mois, l’entrée de ce musée est gratuite pour tous.",
+        "zh": "每个月第一个周日，这家博物馆对所有人免费开放。",
+        "form": "gratuite"
+      },
+      {
+        "meaning": "无缘无故的、无端的、没有正当理由的",
+        "pattern": "violence gratuite / méchanceté gratuite / accusation gratuite",
+        "fr": "Personne ne comprend cette critique gratuite contre son travail.",
+        "zh": "没人能理解这种针对他工作的无端批评。",
+        "form": "gratuite"
+      }
+    ]
+  },
+  "grave": {
+    "pos": "形容词 / 副词",
+    "connection": "所有义项都从拉丁语「沉重（gravity）」展开：分量压在后果上是「严重的」，压在神情上是「严肃沉重的」，压在嗓音频率上是「低沉的」；年轻人日常口语还拿它当程度副词，表「超级、可太……了」。",
+    "senses": [
+      {
+        "pos": "形容词",
+        "meaning": "严重的、重大的、要紧的（日常高频否定 Ce n’est pas grave 没关系）",
+        "pattern": "Ce n’est pas grave / un problème grave / une erreur grave",
+        "fr": "Tu as oublié le pain ? Ce n’est pas grave, je vais descendre à la boulangerie.",
+        "zh": "你忘了买面包？没关系，我下楼去面包店一趟。",
+        "form": "grave"
+      },
+      {
+        "pos": "形容词",
+        "meaning": "严肃的、庄重的、神情凝重的",
+        "pattern": "un air grave / un ton grave / prendre une mine grave",
+        "fr": "Le directeur est entré dans la salle avec un air très grave.",
+        "zh": "主任神情非常凝重地走进了会议室。",
+        "form": "grave"
+      },
+      {
+        "pos": "形容词",
+        "meaning": "低沉的、低音的（声音、音乐，反义 aigu）",
+        "pattern": "une voix grave / des notes graves",
+        "fr": "Cet acteur est immédiatement reconnaissable à sa voix chaude et grave.",
+        "zh": "这位演员那副温暖低沉的嗓音让人一听就能认出来。",
+        "form": "grave"
+      },
+      {
+        "pos": "副词",
+        "meaning": "（口语）非常、超级、特别；太赞同了（单说 Grave !）",
+        "pattern": "grave + 形容词 / Tu viens ? — Grave !",
+        "fr": "Ce nouveau resto de ramen au coin de la rue est grave bon !",
+        "zh": "街角那家新开的拉面馆超级好吃！",
+        "form": "grave"
+      }
+    ]
+  },
+  "gris": {
+    "pos": "形容词 / 阳性名词",
+    "connection": "从黑白之间的「灰色」出发，自然延展到没有阳光的「阴沉天气」、缺乏色彩的「单调生活」，口语里又借视线发蒙微醺的感觉引申为「喝得有点微醺」。",
+    "senses": [
+      {
+        "pos": "形容词",
+        "meaning": "灰色的；花白的（头发）",
+        "pattern": "名词 + gris / grise（置名词后）",
+        "fr": "Il porte un long manteau gris et une écharpe en laine bleue.",
+        "zh": "他穿着一件长款灰色大衣，系着一条蓝色羊毛围巾。",
+        "form": "gris"
+      },
+      {
+        "pos": "形容词",
+        "meaning": "阴沉的、灰蒙蒙的（天气）；暗淡单调的（生活）",
+        "pattern": "Il fait gris / un ciel gris / une journée grise",
+        "fr": "Il fait gris depuis ce matin, mais il ne pleut pas encore.",
+        "zh": "从今天早上起天就一直阴沉沉的，不过还没下雨。",
+        "form": "gris"
+      },
+      {
+        "pos": "形容词",
+        "meaning": "（口语）微醺的、有点喝醉的",
+        "pattern": "être un peu gris(e)",
+        "fr": "Après deux verres de vin blanc, il était déjà légèrement gris.",
+        "zh": "喝了两杯白葡萄酒之后，他就已经有点微醺了。",
+        "form": "gris"
+      },
+      {
+        "pos": "名词·阳性",
+        "meaning": "灰色",
+        "pattern": "le gris / en gris",
+        "fr": "Le gris va très bien avec le jaune clair dans ce salon.",
+        "zh": "这个客厅里，灰色配浅黄色非常好看。",
+        "form": "gris"
+      }
+    ]
+  },
+  "gros": {
+    "pos": "形容词 / 阳性名词",
+    "connection": "核心意象是「粗厚饱满、分量十足」：用于实物是「大块头、厚、胖」，用于饮食、天气、麻烦是「丰盛、倾盆、严重」，用于盐和材料是「粗颗粒」；置 femme 后旧式口语指「怀孕」，作名词则表「大部分、大头」及短语 en gros（大致、批发）。",
+    "senses": [
+      {
+        "pos": "形容词",
+        "meaning": "大块头的、粗厚的、胖的（强调三维体积与分量，常置名词前）",
+        "pattern": "un gros + 阳性名词 / une grosse + 阴性名词",
+        "fr": "Un gros chat roux dort tranquillement sur le rebord de la fenêtre.",
+        "zh": "一只胖乎乎的大橘猫正安稳地睡在窗台上。",
+        "form": "gros"
+      },
+      {
+        "pos": "形容词",
+        "meaning": "丰盛的、大量的、严重的（强调程度与分量）",
+        "pattern": "un gros repas / un gros problème / une grosse pluie / un gros rhume",
+        "fr": "Après cette longue randonnée, nous avons préparé un gros repas chaud.",
+        "zh": "长途徒步回来后，我们做了一顿丰盛的热饭。",
+        "form": "gros"
+      },
+      {
+        "pos": "形容词",
+        "meaning": "粗粒的、粗糙未细加工的",
+        "pattern": "du gros sel / du gros pain",
+        "fr": "Ajoute une pincée de gros sel dans l’eau avant de cuire les pâtes.",
+        "zh": "煮意面之前往水里加一小撮粗盐。",
+        "form": "gros"
+      },
+      {
+        "pos": "名词·阳性",
+        "meaning": "主体、大头、大部分；大致上、批发（en gros）",
+        "pattern": "le gros du travail / en gros",
+        "fr": "Nous avons fini le gros du déménagement, il ne reste plus que trois cartons.",
+        "zh": "搬家的大头活我们已经干完了，只剩下三个纸箱。",
+        "form": "gros"
+      }
+    ]
+  },
+  "hâtif": {
+    "pos": "形容词",
+    "connection": "源自「急忙、赶时间（hâte）」：做事太赶没来得及深思熟虑就是「仓促的、草率的」，瓜果在正常成熟期前早早长成则是「过早的、早熟的」。",
+    "senses": [
+      {
+        "meaning": "仓促的、草率的、轻率的（多带批评语气）",
+        "pattern": "une conclusion hâtive / un jugement hâtif / une décision hâtive",
+        "fr": "Attends de connaître tous les faits avant de tirer une conclusion hâtive.",
+        "zh": "等了解全部事实再说，别急着下草率的结论。",
+        "form": "hâtive"
+      },
+      {
+        "meaning": "过早的、早熟的（多指蔬果、花期或季节变化）",
+        "pattern": "des fruits hâtifs / un printemps hâtif",
+        "fr": "Grâce à ce mois de mars très doux, les cerises sont particulièrement hâtives cette année.",
+        "zh": "托今年三月格外暖和的福，樱桃成熟得特别早。",
+        "form": "hâtives"
+      }
+    ]
+  },
+  "haut": {
+    "pos": "形容词 / 阳性名词 / 副词",
+    "connection": "核心画面是「垂直向上高出基准面」：形容建筑、山川多置名词后侧重客观高度，移到名词前常升华为「高级的、顶级的、响亮的」；作名词既指「上方/顶部」，日常穿搭里也指「上衣」；作副词则不变形表「高高地、大声地」。",
+    "senses": [
+      {
+        "pos": "形容词",
+        "meaning": "高的、高耸的（物理高度或位置高，不形容人的身高）",
+        "pattern": "名词 + haut(e) / haut de + 高度",
+        "fr": "Cet ancien appartement a un plafond très haut et de grandes fenêtres.",
+        "zh": "这套老式公寓有着很高的挑高天花板和大窗户。",
+        "form": "haut"
+      },
+      {
+        "pos": "形容词",
+        "meaning": "高级的、顶级的、高层次的（通常置于名词前）",
+        "pattern": "haute qualité / haute montagne / haute cuisine / haut niveau",
+        "fr": "Cette petite boutique propose des pulls en laine de très haute qualité.",
+        "zh": "这家小店出售品质非常上乘的羊毛衫。",
+        "form": "haute"
+      },
+      {
+        "pos": "形容词",
+        "meaning": "大声的、响亮的（用于声音，反义 bas）",
+        "pattern": "à haute voix / à voix haute",
+        "fr": "Pour améliorer sa prononciation, elle lit dix minutes à haute voix chaque soir.",
+        "zh": "为了练好发音，她每天晚上大声朗读十分钟。",
+        "form": "haute"
+      },
+      {
+        "pos": "名词·阳性",
+        "meaning": "顶部、上方；上衣（服装）",
+        "pattern": "en haut (de) / du haut en bas / un haut en coton",
+        "fr": "Depuis le haut de la colline, on aperçoit toute la baie.",
+        "zh": "从山丘顶部望去，整片海湾尽收眼底。",
+        "form": "haut"
+      },
+      {
+        "pos": "副词",
+        "meaning": "高高地；响亮地、大声地（无性数变化）",
+        "pattern": "monter / voler / parler plus haut",
+        "fr": "Peux-tu parler un peu plus haut ? Il y a beaucoup de bruit dans la salle.",
+        "zh": "你能说稍微大声一点吗？大厅里太吵了。",
+        "form": "haut"
+      }
+    ]
+  },
+  "heureux": {
+    "pos": "形容词",
+    "connection": "源自古法语「好运、好兆头（heur）」：带着好福气自然心生「幸福、高兴」，置于名词之前则保留原初「幸运巧合」的味道，用来评价措辞或决定时则指「恰当、令人欣慰」。",
+    "senses": [
+      {
+        "meaning": "幸福的、快乐的、由衷高兴的（接 de + 不定式或名词）",
+        "pattern": "être heureux / heureuse de + 不定式 / une vie heureuse",
+        "fr": "Je suis vraiment heureux de te retrouver après tous ces mois.",
+        "zh": "隔了这么多月能再见到你，我真是太高兴了。",
+        "form": "heureux"
+      },
+      {
+        "meaning": "幸运的、恰逢其时的、美妙的（常置于名词前）",
+        "pattern": "un heureux hasard / un heureux événement",
+        "fr": "Par un heureux hasard, nous avons pris exactement le même train pour Marseille.",
+        "zh": "真巧合得太走运了，我们坐了同一趟去马赛的火车。",
+        "form": "heureux"
+      },
+      {
+        "meaning": "恰当的、成功的、结果令人满意的（评价决定、措辞或选择）",
+        "pattern": "un choix heureux / une initiative heureuse",
+        "fr": "Choisir une couleur claire pour ce couloir étroit était une idée très heureuse.",
+        "zh": "给这条窄走廊选浅色调真是个极明智的好主意。",
+        "form": "heureuse"
+      }
+    ]
+  },
+  "historique": {
+    "pos": "形容词 / 阳性名词",
+    "connection": "一词同时覆盖英语 historical（属于历史的）与 historic（有历史意义的），在数字生活里还衍生出阳性名词「历史记录、浏览记录」。",
+    "senses": [
+      {
+        "pos": "形容词",
+        "meaning": "历史的、历史上的、与历史有关的",
+        "pattern": "le centre historique / un monument historique / un roman historique",
+        "fr": "Nous avons passé l’après-midi à flâner dans le centre historique de Bordeaux.",
+        "zh": "我们整个下午都在波尔多的历史老城区闲逛。",
+        "form": "historique"
+      },
+      {
+        "pos": "形容词",
+        "meaning": "具有历史意义的、载入史册的",
+        "pattern": "un moment historique / une victoire historique / un accord historique",
+        "fr": "Tous les habitants se souviennent de cette soirée historique sur la grande place.",
+        "zh": "所有居民都记得大广场上那个具有历史意义的夜晚。",
+        "form": "historique"
+      },
+      {
+        "pos": "名词·阳性",
+        "meaning": "历史记录、演变经过；浏览记录（手机/电脑）",
+        "pattern": "l’historique des recherches / consulter l’historique",
+        "fr": "Tu peux retrouver le site en regardant dans l’historique de ton navigateur.",
+        "zh": "你可以在浏览器的历史记录里找回那个网站。",
+        "form": "historique"
+      }
+    ]
+  },
+  "idéal": {
+    "pos": "形容词 / 阳性名词",
+    "connection": "从头脑里的「完美蓝图（idée）」出发：作形容词盛赞现实条件「最合适、堪称理想」，作名词则既可指宏大的「人生理想」，也能在日常商量计划时轻松说出「最理想的方案（l’idéal serait de…）」。",
+    "senses": [
+      {
+        "pos": "形容词",
+        "meaning": "理想的、最合适的、完美的",
+        "pattern": "être idéal(e) pour + 名词/不定式 / un endroit idéal",
+        "fr": "Ce petit café calme au bord du canal est l’endroit idéal pour lire un roman.",
+        "zh": "运河边这家安静的小咖啡馆是读小说的理想去处。",
+        "form": "idéal"
+      },
+      {
+        "pos": "名词·阳性",
+        "meaning": "理想、追求的准则；最理想的办法（l’idéal）",
+        "pattern": "L’idéal serait de + 不定式 / avoir un idéal",
+        "fr": "L’idéal serait de partir tôt demain matin pour éviter les embouteillages.",
+        "zh": "最理想的办法是明天一早出发，好避开堵车。",
+        "form": "idéal"
+      }
+    ]
+  },
+  "important": {
+    "pos": "形容词 / 阳性名词",
+    "connection": "源自「带入分量、举足轻重」：分量落在事情意义上是「重要的、关键的」，落在金钱、人数、工程或延误上则是法语极高频的「数量庞大、规模可观、程度严重」；作名词 l’important 则归纳「最要紧的事」。",
+    "senses": [
+      {
+        "pos": "形容词",
+        "meaning": "重要的、关键的、要紧的",
+        "pattern": "Il est important de + 不定式 / une décision importante",
+        "fr": "Il est très important de bien dormir la veille d’un examen.",
+        "zh": "考试前一天晚上睡好觉非常重要。",
+        "form": "important"
+      },
+      {
+        "pos": "形容词",
+        "meaning": "数量庞大的、规模可观的、严重的（金钱、工程、晚点等）",
+        "pattern": "une somme importante / un retard important / des travaux importants",
+        "fr": "Le train a pris un retard important à cause des fortes pluies.",
+        "zh": "因为暴雨，这趟火车晚点得很严重。",
+        "form": "important"
+      },
+      {
+        "pos": "名词·阳性",
+        "meaning": "最重要的事、关键所在（常用单数 l’important）",
+        "pattern": "L’important, c’est de + 不定式 / que + 虚拟式",
+        "fr": "Peu importe la note, l’important, c’est que tu aies fait de ton mieux.",
+        "zh": "分数无所谓，最重要的是你已经尽力了。",
+        "form": "important"
+      }
+    ]
+  },
+  "inclus": {
+    "pos": "形容词 / 过去分词",
+    "connection": "由「关进边界以内」的画面衍生：用在价格清单上表示某项服务「已包含在内、不另收费」，用在日历区间里表示「含起止当天在内」。",
+    "senses": [
+      {
+        "meaning": "包含在内的、已计入价格中的（账单、酒店、套餐高频）",
+        "pattern": "petit déjeuner inclus / frais inclus / tout inclus / TVA incluse",
+        "fr": "Dans cet hôtel, le petit déjeuner et l’accès à la piscine sont inclus dans le prix.",
+        "zh": "这家酒店的房价里包含早餐和泳池使用费。",
+        "form": "inclus"
+      },
+      {
+        "meaning": "含当天在内的、含端点在内的（日期或编号区间）",
+        "pattern": "du… au… inclus / jusqu’au + 日期 + inclus",
+        "fr": "La bibliothèque sera fermée du 10 au 18 août inclus pour travaux.",
+        "zh": "图书馆因施工将于八月十日至十八日（含十八日当天）闭馆。",
+        "form": "inclus"
+      }
+    ]
+  },
+  "inconnu": {
+    "pos": "形容词 / 阳阴性名词",
+    "connection": "否定前缀 in- 加上 connu（已知、相识）：形容事和人是「未知的、不认识的、还没出名的」，转为名词则根据冠词精准分化为「陌生人（un/une inconnu(e)）」「未知世界（l’inconnu）」与数学「未知数（une inconnue）」。",
+    "senses": [
+      {
+        "pos": "形容词",
+        "meaning": "未知的、陌生的、不认识的",
+        "pattern": "un numéro inconnu / une adresse inconnue / être inconnu de quelqu’un",
+        "fr": "Je ne réponds presque jamais quand un numéro inconnu m’appelle le soir.",
+        "zh": "晚上有陌生号码打来时，我几乎从不接听。",
+        "form": "inconnu"
+      },
+      {
+        "pos": "形容词",
+        "meaning": "默默无闻的、不为人知的（与 célèbre / connu 相对）",
+        "pattern": "un auteur inconnu / un petit village encore inconnu des touristes",
+        "fr": "Avant ce roman, cette écrivaine était presque inconnue du grand public.",
+        "zh": "在这部小说之前，这位女作家在大众眼里几乎籍籍无名。",
+        "form": "inconnue"
+      },
+      {
+        "pos": "名词·阳性/阴性",
+        "meaning": "陌生人（un inconnu / une inconnue）",
+        "pattern": "parler à un inconnu / croiser une inconnue",
+        "fr": "Dans le train, un inconnu m’a gentiment aidé à monter ma valise.",
+        "zh": "在火车上，一位陌生人热心地帮我把行李箱放上了架子。",
+        "form": "inconnu"
+      },
+      {
+        "pos": "名词·阳性",
+        "meaning": "未知事物、未知世界（阳性单数 l’inconnu）；数学未知数则用阴性 une inconnue",
+        "pattern": "avoir peur de l’inconnu / sauter dans l’inconnu",
+        "fr": "Changer de pays fait un peu peur, mais il aime découvrir l’inconnu.",
+        "zh": "换个国家生活有点让人忐忑，但他喜欢探索未知的世界。",
+        "form": "inconnu"
+      }
+    ]
+  },
+  "individuel": {
+    "pos": "形容词",
+    "connection": "词根义是「不能再拆开的独立个体」：与「集体 collectif」形成鲜明对照，既管社会与运动层面的「个人的、个体的」，也高频用于住宿、住宅和餐饮里的「单人的、独份的」。",
+    "senses": [
+      {
+        "meaning": "个人的、个体的（与集体 collectif 相对）",
+        "pattern": "un sport individuel / un travail individuel / une liberté individuelle",
+        "fr": "Le tennis et la natation sont deux sports individuels très populaires.",
+        "zh": "网球和游泳是两项非常受欢迎的个人运动。",
+        "form": "individuels"
+      },
+      {
+        "meaning": "单人的、独栋的、独份的（酒店、房子、餐点高频）",
+        "pattern": "une chambre individuelle / une maison individuelle / une tartelette individuelle",
+        "fr": "Pour son séjour à Strasbourg, elle a réservé une chambre individuelle calme.",
+        "zh": "为了去斯特拉斯堡小住，她预订了一间安静的单人间。",
+        "form": "individuelle"
+      }
+    ]
+  },
+  "industriel": {
+    "pos": "形容词 / 阳阴性名词",
+    "connection": "围绕「现代大机器工业」展开：中性描述产业与区域时是「工业的」，落到食品、家具等领域常暗含「工厂流水线批量生产的（对比手工 artisanal）」，作名词指「实业家」。",
+    "senses": [
+      {
+        "pos": "形容词",
+        "meaning": "工业的、产业的",
+        "pattern": "une zone industrielle / la révolution industrielle / un site industriel",
+        "fr": "Plusieurs grandes usines se trouvent dans la zone industrielle au nord de la ville.",
+        "zh": "几家大型工厂都位于城北的工业区里。",
+        "form": "industrielle"
+      },
+      {
+        "pos": "形容词",
+        "meaning": "工业批量生产的、机制的（常与手工 artisanal 相对）",
+        "pattern": "des plats industriels / du pain industriel / des gâteaux industriels",
+        "fr": "Il préfère cuisiner des légumes frais plutôt que d’acheter des plats industriels.",
+        "zh": "他宁愿自己买新鲜蔬菜做饭，也不想买工厂预制菜。",
+        "form": "industriels"
+      },
+      {
+        "pos": "名词·阳性/阴性",
+        "meaning": "实业家、工业家",
+        "pattern": "un grand industriel / une riche industrielle",
+        "fr": "Ce musée occupe l’ancienne maison d’un riche industriel du dix-neuvième siècle.",
+        "zh": "这座博物馆设在一位十九世纪富商实业家的故居里。",
+        "form": "industriel"
+      }
+    ]
+  },
+  "intelligent": {
+    "pos": "形容词",
+    "connection": "字面意思是「能在事物之间挑出关键、读出名堂」：形容人或动物是「聪明的、悟性高」，形容想法和办法是「明智高明的」，用于现代科技设备则是「智能的」。",
+    "senses": [
+      {
+        "meaning": "聪明的、有头脑的、悟性高的（形容人或动物）",
+        "pattern": "être très intelligent(e) / un enfant intelligent",
+        "fr": "Ce chien est incroyablement intelligent, il comprend presque tout ce qu’on lui dit.",
+        "zh": "这只狗聪明得不可思议，我们跟它说的话它几乎全听得懂。",
+        "form": "intelligent"
+      },
+      {
+        "meaning": "明智的、有见地的、巧妙高明的（形容观点、提问或决策）",
+        "pattern": "une remarque intelligente / une question intelligente / une solution intelligente",
+        "fr": "Pendant la réunion, Claire a posé une question très intelligente qui a tout débloqué.",
+        "zh": "开会时，克莱尔提了一个非常有见地的问题，一下子打开了局面。",
+        "form": "intelligente"
+      },
+      {
+        "meaning": "智能的（科技设备、系统）",
+        "pattern": "une montre intelligente / une maison intelligente / un système intelligent",
+        "fr": "Ils ont installé un chauffage intelligent pour réduire leur facture d’électricité.",
+        "zh": "他们装了一套智能暖气系统来节省电费。",
+        "form": "intelligent"
+      }
+    ]
+  },
+  "interdit": {
+    "pos": "形容词 / 阳性名词",
+    "connection": "来自「在中间开口叫停（interdire）」：最日常指规章告示上的「禁止的、不准的」，作名词指「禁令/禁忌」，在较书面叙述里则形象形容人像被一声喊停那样「当场愣住、目瞪口呆」。",
+    "senses": [
+      {
+        "pos": "形容词",
+        "meaning": "被禁止的、严禁的、不准的（告示与规则超高频）",
+        "pattern": "Il est interdit de + 不定式 / accès interdit / sens interdit",
+        "fr": "Il est strictement interdit de prendre des photos avec flash dans cette salle.",
+        "zh": "本展厅严禁使用闪光灯拍照。",
+        "form": "interdit"
+      },
+      {
+        "pos": "形容词",
+        "meaning": "（较书面）目瞪口呆的、愣住的、不知所措的",
+        "pattern": "rester / demeurer interdit(e)",
+        "fr": "En apprenant la nouvelle, elle est restée un instant interdite devant la porte.",
+        "zh": "听到这个消息，她在门前愣了好一会儿。",
+        "form": "interdite"
+      },
+      {
+        "pos": "名词·阳性",
+        "meaning": "禁令、禁忌",
+        "pattern": "braver / transgresser un interdit / lever un interdit",
+        "fr": "Ce roman parle d’un jeune artiste qui décide de braver tous les interdits.",
+        "zh": "这部小说讲述了一位决心打破一切禁忌的年轻艺术家。",
+        "form": "interdits"
+      }
+    ]
+  },
+  "intéressant": {
+    "pos": "形容词",
+    "connection": "源自拉丁语「与己切身相关」：落在文化、谈话或体验上是吸引人的「有趣的」，落在价格、条件和机会上则是法语极实用、切莫误译的「划算的、有吸引力的」。",
+    "senses": [
+      {
+        "meaning": "有趣的、有意思的、引人入胜的（修饰事物）",
+        "pattern": "un livre / un film / un débat intéressant",
+        "fr": "Nous avons vu un documentaire très intéressant sur la vie dans les Alpes.",
+        "zh": "我们看了一部关于阿尔卑斯山生活的纪录片，非常有意思。",
+        "form": "intéressant"
+      },
+      {
+        "meaning": "划算的、合算的、条件诱人的（价格、工作、优惠等）",
+        "pattern": "un prix intéressant / une offre intéressante / un tarif intéressant",
+        "fr": "Si tu réserves ton billet de train un mois à l’avance, le tarif est beaucoup plus intéressant.",
+        "zh": "如果你提前一个月订火车票，票价会划算得多。",
+        "form": "intéressant"
+      }
+    ]
+  },
+  "jaune": {
+    "pos": "形容词 / 阳性名词",
+    "connection": "核心是明快的「黄色」；作阳性名词在厨房里专指「蛋黄（le jaune d’œuf）」，在球场上指「黄牌」，融入固定习语 rire jaune 则生动形容脸上无光地「苦笑、干笑」。",
+    "senses": [
+      {
+        "pos": "形容词",
+        "meaning": "黄色的",
+        "pattern": "名词 + jaune（阴阳性同形，置名词后）",
+        "fr": "Au printemps, les champs autour du village sont couverts de fleurs jaunes.",
+        "zh": "春天时，村庄周围的田野开满了黄花。",
+        "form": "jaunes"
+      },
+      {
+        "pos": "名词·阳性",
+        "meaning": "黄色；蛋黄（le jaune d’œuf）；（体育）黄牌",
+        "pattern": "le jaune d’œuf / un carton jaune",
+        "fr": "Pour cette recette de mousse au chocolat, il faut séparer le blanc et le jaune d’œuf.",
+        "zh": "做这道巧克力慕斯需要把蛋白和蛋黄分开。",
+        "form": "jaune"
+      },
+      {
+        "pos": "固定表达",
+        "meaning": "勉强干笑、尴尬苦笑（rire jaune）",
+        "pattern": "rire jaune",
+        "fr": "Quand son collègue a raconté cette blague maladroite, Paul a ri jaune.",
+        "zh": "同事讲了那个尴尬的笑话时，保罗只能干笑了两声。",
+        "form": "jaune"
+      }
+    ]
+  },
+  "jeune": {
+    "pos": "形容词 / 阳阴性名词",
+    "connection": "通常置于名词之前，既指自然年纪小的「年轻的」，也灵活修饰刚踏入某角色不久的「新晋、新手的（不一定年纪很小）」；加冠词作名词（un/une jeune, les jeunes）则是新闻和口语超高频的「年轻人」。",
+    "senses": [
+      {
+        "pos": "形容词",
+        "meaning": "年轻的、年幼的（通常置于名词前）",
+        "pattern": "un jeune homme / une jeune femme / être encore jeune",
+        "fr": "Une jeune musicienne jouait du violon devant la sortie du métro.",
+        "zh": "一位年轻的女乐手正在地铁口拉小提琴。",
+        "form": "jeune"
+      },
+      {
+        "pos": "形容词",
+        "meaning": "新晋的、刚成为……的、新手的（强调进入身份不久）",
+        "pattern": "un jeune conducteur / de jeunes parents / un jeune marié",
+        "fr": "En France, un jeune conducteur doit respecter une limite de vitesse plus basse.",
+        "zh": "在法国，新手司机必须遵守更低的限速标准。",
+        "form": "jeune"
+      },
+      {
+        "pos": "名词·阳性/阴性",
+        "meaning": "年轻人、青年（单数 un/une jeune，复数 les jeunes）",
+        "pattern": "les jeunes / un groupe de jeunes",
+        "fr": "Le vendredi soir, beaucoup de jeunes se retrouvent au bord du canal.",
+        "zh": "周五晚上，很多年轻人会聚在运河边聊天。",
+        "form": "jeunes"
+      }
+    ]
+  },
+  "laitier": {
+    "pos": "形容词 / 阳阴性名词",
+    "connection": "由 lait（奶）加后缀 -ier 派生，围绕乳业全链条展开：形容食品产业是「乳制的」，形容牧场牲畜是「产奶的」，作名词则指传统职业「卖奶人、送奶工」。",
+    "senses": [
+      {
+        "pos": "形容词",
+        "meaning": "乳制的、奶制品的、乳业的",
+        "pattern": "les produits laitiers / l’industrie laitière",
+        "fr": "Au supermarché, les yaourts et le beurre se trouvent au rayon des produits laitiers.",
+        "zh": "在超市里，酸奶和黄油都在乳制品货架区。",
+        "form": "laitiers"
+      },
+      {
+        "pos": "形容词",
+        "meaning": "产奶的、乳用的（用于奶牛、奶羊）",
+        "pattern": "une vache laitière / une chèvre laitière",
+        "fr": "Cette petite ferme familiale élève une trentaine de vaches laitières en Normandie.",
+        "zh": "这家小型家庭农场在诺曼底养了三十来头奶牛。",
+        "form": "laitières"
+      },
+      {
+        "pos": "名词·阳性/阴性",
+        "meaning": "卖奶人、送奶工、乳品商",
+        "pattern": "le laitier / la laitière",
+        "fr": "Autrefois, le laitier déposait des bouteilles de lait frais devant chaque porte tôt le matin.",
+        "zh": "过去，送奶工一大早就会把鲜奶瓶放到家家户户门口。",
+        "form": "laitier"
+      }
+    ]
+  },
+  "libre": {
+    "pos": "形容词",
+    "connection": "核心画面是「不受拘束、未被占用」：用于权利和意志是「自由的」，用于座位和空间是「空着的」，用于人的日程是「有空的」，用于入场和方式则是「自选的、不受限的」（切记：免费用 gratuit）。",
+    "senses": [
+      {
+        "meaning": "自由的、不受约束的、独立的",
+        "pattern": "être libre de + 不定式 / un pays libre / avoir le choix libre",
+        "fr": "Chacun est libre d’organiser sa journée comme il le souhaite pendant le séjour.",
+        "zh": "旅居期间，每个人都可以自由安排自己的一天。",
+        "form": "libre"
+      },
+      {
+        "meaning": "空着的、未被占用的（座位、房间、车位、洗手间）",
+        "pattern": "Cette place est libre ? / une table libre / une chambre libre",
+        "fr": "Excusez-moi, est-ce que la place près de la fenêtre est libre ?",
+        "zh": "打扰一下，请问靠窗的那个座位有人坐吗？",
+        "form": "libre"
+      },
+      {
+        "meaning": "有空的、空闲的（指人的时间安排）",
+        "pattern": "être libre + 时间 / du temps libre",
+        "fr": "Tu es libre jeudi soir pour aller voir cette nouvelle exposition ?",
+        "zh": "你周四晚上有空一起去看那个新展览吗？",
+        "form": "libre"
+      },
+      {
+        "meaning": "自选的、无需预约的、自由式的（自助、入场、游泳）",
+        "pattern": "entrée libre / en libre-service / la nage libre",
+        "fr": "Le concert dans le jardin public est en entrée libre dès dix-huit heures.",
+        "zh": "公园里的音乐会从下午六点起自由入场。",
+        "form": "libre"
+      }
+    ]
+  }
+}

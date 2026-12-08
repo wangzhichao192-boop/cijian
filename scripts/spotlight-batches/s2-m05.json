@@ -1,0 +1,978 @@
+{
+  "sec": {
+    "breakdown": {
+      "formula": "拉丁语 siccus（干燥的）→ 法语 sec（阴性 sèche）",
+      "latin": "拉丁语 siccus（无水分的、干的）",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "desiccate / dry",
+        "note": "英语科技词 desiccate（烘干脱水）正源自拉丁语 siccus；法语里 sec 不仅形容天气和毛巾「干」，葡萄酒里更是「干型/不甜（un vin blanc sec）」！"
+      }
+    ],
+    "memoryImage": "把一块海绵拧得滴水不剩（sec / sèche）：地面干爽、水果晒成干（des fruits secs 坚果果干）、葡萄酒不带甜味（vin sec），连人说话冷冰冰不带水分也是「生硬简短（un ton sec）」！",
+    "simpleTip": "记住不规则阴性变化：sec → sèche（secs / sèches）；餐饮常见搭配：un vin sec（干型葡萄酒）、des fruits secs（坚果/果干）、à sec（干涸/囊中羞涩）。",
+    "family": [
+      {
+        "word": "sécher",
+        "zh": "晒干、烘干、变干",
+        "note": "同源动词"
+      },
+      {
+        "word": "la sécheresse",
+        "zh": "干旱、干燥",
+        "note": "同源抽象名词"
+      },
+      {
+        "word": "humide",
+        "zh": "潮湿的",
+        "note": "直接反义形容词"
+      }
+    ]
+  },
+  "second": {
+    "breakdown": {
+      "formula": "拉丁语 secundus（紧跟在第一后面的，源自 sequī 跟随）→ 法语 second（阴性 seconde）",
+      "latin": "拉丁语 secundus（紧随其后者→第二）",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "second",
+        "note": "拼写与英语完全相同，但法语有个绝不能念错的发音特例：字母 c 必须浊化读成 [ɡ]——second 读 [sə.ɡɔ̃]，seconde 读 [sə.ɡɔ̃d]！"
+      }
+    ],
+    "memoryImage": "发音警报拉响：看到 second 里的 c，脑子里立刻把它涂成 g（[sə.ɡɔ̃]）！另外传统习惯里，总共只有两项（没有第三项）更偏爱用 second（如 la Seconde Guerre mondiale 第二次世界大战），超过两项常用 deuxième！",
+    "simpleTip": "发音铁律：second 里的 c 读 [ɡ]（[sə.ɡɔ̃]），不是 [k]！记住名词 une seconde 也指时间单位「一秒钟」。",
+    "family": [
+      {
+        "word": "deuxième",
+        "zh": "第二（三项及以上常用）",
+        "note": "最常与 second 对比的序数词"
+      },
+      {
+        "word": "une seconde",
+        "zh": "一秒钟",
+        "note": "同源名词（源自中世纪「第二次六十等分」）"
+      },
+      {
+        "word": "suivre",
+        "zh": "跟随",
+        "note": "拉丁语词源同族动词（sequī）"
+      }
+    ],
+    "contrast": {
+      "title": "second vs deuxième（都叫「第二」）",
+      "items": [
+        {
+          "fr": "second",
+          "zh": "第二（c 读 [ɡ]）",
+          "diff": "倾向用于总共只有两项、没有第三项的场合（la Seconde Guerre mondiale），且绝不用于复合数字"
+        },
+        {
+          "fr": "deuxième",
+          "zh": "第二",
+          "diff": "通用序数词，三项及以上（如比赛名次、楼层）及复合数（vingt-deuxième）必用它"
+        }
+      ]
+    }
+  },
+  "simple": {
+    "breakdown": {
+      "formula": "拉丁语 simplex（sem- 一 + plic- 折叠 → 只折一层、不复杂）→ 法语 simple",
+      "latin": "拉丁语 simplex（字面「单层的」，反义 complexus「交织多层的」）",
+      "parts": [
+        {
+          "piece": "sim-",
+          "meaning": "单一（sem-）",
+          "en": "single / same"
+        },
+        {
+          "piece": "-ple",
+          "meaning": "层、折（拉丁语 plicare）",
+          "en": "-ple (double / triple)"
+        }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "simple / single",
+        "note": "完全同源！拉丁语「单层（simplex）」对「多层交织（complex）」——法语火车票里 un aller simple 更是直接用原意「单程票（single ticket）」！"
+      }
+    ],
+    "memoryImage": "一张只对折一次的白纸（sim-ple）：放到名词后面形容它「简单、朴素、不花哨」（un plat simple 一道家常简菜）；一旦挪到名词前面，立刻变身强调「仅仅、只不过」（une simple question 只是个小问题）！",
+    "simpleTip": "位置变义法：放名词后 = 简单/朴素（une vie simple）；放名词前 = 仅仅/只是（un simple détail 只是一个小细节）；买票记牢 un aller simple（单程票）vs un aller-retour（往返票）。",
+    "family": [
+      {
+        "word": "simplement",
+        "zh": "简单地、只是",
+        "note": "同源副词"
+      },
+      {
+        "word": "simplifier",
+        "zh": "简化",
+        "note": "使变简单"
+      },
+      {
+        "word": "compliqué",
+        "zh": "复杂的",
+        "note": "同源词根 -plic- 的反义词（合折在一起）"
+      },
+      {
+        "word": "facile",
+        "zh": "容易的",
+        "note": "近义辨析：facile 偏「不费力」，simple 偏「结构不复杂/朴素」"
+      }
+    ],
+    "contrast": {
+      "title": "simple vs facile",
+      "items": [
+        {
+          "fr": "simple",
+          "zh": "简单的、朴素的、单程的",
+          "diff": "强调结构清晰不复杂，或生活/打扮朴素（une explication simple；une robe simple）"
+        },
+        {
+          "fr": "facile",
+          "zh": "容易的、不费力的",
+          "diff": "强调完成难度低（un exercice facile 一道容易的题）"
+        }
+      ]
+    }
+  },
+  "situé": {
+    "breakdown": {
+      "formula": "situer（将……安置于某地）的过去分词 → 位于……的",
+      "latin": "中世纪拉丁语 situare（源自拉丁语 situs「地点、方位」）",
+      "parts": [
+        {
+          "piece": "situ-",
+          "meaning": "位置、场地（拉丁语 situs）",
+          "en": "site / situate"
+        },
+        {
+          "piece": "-é",
+          "meaning": "过去分词形容词后缀",
+          "en": "-ed"
+        }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "situated / site",
+        "note": "完全同源！英语 site（地点/网站）和 situated（坐落于）都来自拉丁语 situs。"
+      }
+    ],
+    "memoryImage": "在地图上插下一枚大头针标明坐落方位：L’hôtel est bien situé（这家旅馆位置真好）；记住作形容词时必须跟前面的建筑或城市做性数配合（La gare est située au centre-ville）。",
+    "simpleTip": "常与 bien / mal / idéalement 搭配（un appartement bien situé 地段极好的公寓）；后接地点介词（à, près de, au bord de）。",
+    "family": [
+      {
+        "word": "situer",
+        "zh": "确定位置、把……设于；se situer 位于",
+        "note": "动词原形"
+      },
+      {
+        "word": "une situation",
+        "zh": "处境、形势、地理位置",
+        "note": "同源高频名词"
+      },
+      {
+        "word": "un site",
+        "zh": "网站；景点、遗址",
+        "note": "同源核心名词"
+      }
+    ]
+  },
+  "social": {
+    "breakdown": {
+      "formula": "拉丁语 socius（伙伴、同盟）+ -ālis（……的）→ sociālis → 法语 social（社会的、社交的）",
+      "latin": "拉丁语 sociālis（源于 socius「同伴、共同体成员」）",
+      "parts": [
+        {
+          "piece": "soci-",
+          "meaning": "伙伴、群体",
+          "en": "society / associate"
+        },
+        {
+          "piece": "-al",
+          "meaning": "形容词后缀",
+          "en": "-al"
+        }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "social",
+        "note": "完全同源！除了「社会的、社交的（les réseaux sociaux 社交媒体）」，在法国新闻里 social 还高频特指「劳资、福利、工会与民生议题」（mouvement social 社会/劳工运动）！"
+      }
+    ],
+    "memoryImage": "人与人结伴（socius）聚在一起便成了社会：手机里刷 les réseaux sociaux（社交媒体），电视新闻里听 un mouvement social（社会民生/劳资抗议），全离不开它！",
+    "simpleTip": "记住不规则阳性复数：social → sociaux（les réseaux sociaux 社交网络；les aides sociales 社会补助），阴性为 sociale / sociales。",
+    "family": [
+      {
+        "word": "la société",
+        "zh": "社会；公司",
+        "note": "同源核心名词"
+      },
+      {
+        "word": "une association",
+        "zh": "协会、社团",
+        "note": "ad- + socius，结伴成会"
+      }
+    ]
+  },
+  "suivant": {
+    "breakdown": {
+      "formula": "suivre（跟随）的现在分词 → 紧随其后的、下一个的",
+      "latin": "法语 suivre（源自通俗拉丁语 *sequere < 拉丁语 sequī 跟随）+ -ant",
+      "parts": [
+        {
+          "piece": "suiv-",
+          "meaning": "跟随",
+          "en": "follow / sequence"
+        },
+        {
+          "piece": "-ant",
+          "meaning": "现在分词形容词后缀",
+          "en": "-ing"
+        }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "following / next",
+        "note": "精准对应英语 following！记住它和 prochain 的黄金时间分界：以「现在这一刻」往后数用 prochain；以「故事里的某一天或顺序里的上一项」往后数用 suivant！"
+      }
+    ],
+    "memoryImage": "排队叫号时医生喊一声 « Au suivant ! »（下一位！），翻书看 la page suivante（下一页），或者讲上周的故事说 « le jour suivant »（第二天，不能说 le jour prochain！）——紧跟在上一格后面的全归 suivant！",
+    "simpleTip": "铁律对比：说「下周（以今天为基准）」用 la semaine prochaine；讲过去故事说「第二周/随后那一周」必须用 la semaine suivante！另外 suivant 放名词前还能作介词表「根据」（同 selon）。",
+    "family": [
+      {
+        "word": "suivre",
+        "zh": "跟随、关注、修读（课程）",
+        "note": "动词原形"
+      },
+      {
+        "word": "la suite",
+        "zh": "后续、接着、套房",
+        "note": "同源高频名词（tout de suite 立刻）"
+      },
+      {
+        "word": "prochain",
+        "zh": "下一个的（以此刻为基准）",
+        "note": "最常辨析的孪生形容词"
+      }
+    ],
+    "contrast": {
+      "title": "suivant vs prochain（谁才是「下一个」？）",
+      "items": [
+        {
+          "fr": "prochain",
+          "zh": "下一个（相对「现在」）",
+          "diff": "以说话人此刻为基准（l’année prochaine 明年；au prochain arrêt 下一站）"
+        },
+        {
+          "fr": "suivant",
+          "zh": "紧随其后的、接下来的",
+          "diff": "以列表顺序或过去某时间点为基准（le lendemain / le jour suivant 第二天；la question suivante 下一题）"
+        }
+      ]
+    }
+  },
+  "sûr": {
+    "breakdown": {
+      "formula": "拉丁语 sēcūrus（sē- 无 + cūra 忧虑 → 无忧无虑、安全稳妥）→ 古法语 seür → 缩合成 sûr（尖帽 û 标记脱落的 e）",
+      "latin": "拉丁语 sēcūrus（无忧的、稳固可靠的）",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "sure / secure",
+        "note": "超级经典的双重借词！拉丁语 sēcūrus 在法语自然磨损成 sûr（借入英语成 sure），后来法语又书面重借了一次拉丁语成 sécurité（英语 security / secure）！"
+      }
+    ],
+    "memoryImage": "因为心里「毫无忧虑（sē-cūra）」：对一个判断心里有底就是「确信的（Je suis sûr de…）」；对一个街区或密码毫无担忧就是「安全可靠的（un quartier sûr）」！头顶尖帽 û 是为了和介词 sur（在……上）划清界线。",
+    "simpleTip": "位置分义：作表语（être sûr de / que）= 确信、肯定；放名词后（un lieu sûr / un ami sûr）= 安全的、可靠的！注意只有阳性单数 sûr 戴尖帽（阴性 sûre、复数 sûrs 也常保留，不过拼写与介词 sur 务必分清）。",
+    "family": [
+      {
+        "word": "sûrement",
+        "zh": "大概、很可能；稳妥地",
+        "note": "同源副词（口语多表推测「大概」）"
+      },
+      {
+        "word": "la sécurité",
+        "zh": "安全、保障",
+        "note": "拉丁语同源书面名词（sēcūrus）"
+      },
+      {
+        "word": "rassurer",
+        "zh": "使安心、安慰",
+        "note": "re- + ad- + sûr，让人重新踏实"
+      },
+      {
+        "word": "sur",
+        "zh": "在……上面（介词）",
+        "note": "仅差尖帽的同音形近词"
+      }
+    ]
+  },
+  "tel": {
+    "breakdown": {
+      "formula": "拉丁语 tālis（这样的、如此的）→ 法语 tel（阴性 telle，复数 tels / telles）",
+      "latin": "拉丁语 tālis（此类的、如此的；与 quālis → quel 构成拉丁语「问—答」配对！）",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "such / such as",
+        "note": "精准对应英语 such！而且和 quel（什么样的）是天生一对：quel 提问，tel 呼应——所以谚语说 Tel père, tel fils（有其父必有其子）！"
+      }
+    ],
+    "memoryImage": "记住法语里的「不定冠词倒装戏法」：英语说 such a big house（such 在冠词前），法语则把冠词放前面说 une telle maison（un tel / une telle + 名词），表示「如此这般的……」！",
+    "simpleTip": "三大必记结构：① un tel / une telle + 单数名词（如此……的）；② tel(le)(s) que（例如、像……一样，如 des fruits tels que les pommes）；③ tel quel（原封不动、照原样）。",
+    "family": [
+      {
+        "word": "tellement",
+        "zh": "如此、那么、太",
+        "note": "telle + -ment，日常极高频程度副词"
+      },
+      {
+        "word": "quel",
+        "zh": "哪个、什么",
+        "note": "拉丁语原生配对词（quālis ↔ tālis）"
+      }
+    ]
+  },
+  "titulaire": {
+    "breakdown": {
+      "formula": "titre（头衔/凭证，拉丁语 titulus）+ -aire → 正式持有（文凭/账户/正式编制）的",
+      "latin": "晚期拉丁语 titulāris（源于 titulus「铭牌、头衔、证书」）",
+      "parts": [
+        {
+          "piece": "titul-",
+          "meaning": "头衔、证书（titre）",
+          "en": "title"
+        },
+        {
+          "piece": "-aire",
+          "meaning": "……的 / ……人",
+          "en": "-ary"
+        }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "titular / holder / tenured",
+        "note": "与英语 titular 同源，但法语实用度高得多：求职写「持有某文凭（être titulaire d’un diplôme）」、银行写「持卡人/开户人（le titulaire du compte）」、足球赛里指「首发主力球员（vs remplaçant 替补）」，职场里还指「有正式编制的员工」！"
+      }
+    ],
+    "memoryImage": "名字正式印在证书或主力名单的「抬头（titre）」上——不管是一张文凭、一张银行卡、一份正式教职编制，还是球场上的首发 11 人，挂了名就是 titulaire！",
+    "simpleTip": "简历与阅读高频搭配：être titulaire d’un diplôme / du permis de conduire（持有文凭/驾照）；也可作名词 le / la titulaire（持有人、主力、正式在编人员）。",
+    "family": [
+      {
+        "word": "un titre",
+        "zh": "标题、头衔、凭证（titre de transport 交通票）",
+        "note": "核心同源名词"
+      },
+      {
+        "word": "un sous-titre",
+        "zh": "字幕、副标题",
+        "note": "sous + titre"
+      }
+    ]
+  },
+  "touristique": {
+    "breakdown": {
+      "formula": "touriste（游客）+ -ique（……的）→ 旅游的、游客云集的",
+      "latin": "法语派生：tour（绕行一圈）→ touriste → touristique",
+      "parts": [
+        {
+          "piece": "tour-",
+          "meaning": "绕行、游览一圈",
+          "en": "tour"
+        },
+        {
+          "piece": "-ist-ique",
+          "meaning": "形容词后缀",
+          "en": "-istic"
+        }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "tourist / touristic",
+        "note": "完全同源！既可以中性地说「旅游业的（un office de tourisme / un guide touristique 旅游指南）」，也可以略带吐槽地说「游客太多太商业化的（un quartier trop touristique）」。"
+      }
+    ],
+    "memoryImage": "手里捧着一本旅游指南（un guide touristique），避开人挤人的热门游客街（une rue très touristique），去拐角找当地人爱去的小面包店！",
+    "simpleTip": "阴阳同形（un site touristique / une ville touristique），通常放在名词后面。",
+    "family": [
+      {
+        "word": "un / une touriste",
+        "zh": "游客",
+        "note": "词基名词"
+      },
+      {
+        "word": "le tourisme",
+        "zh": "旅游业",
+        "note": "同源抽象名词"
+      },
+      {
+        "word": "un tour",
+        "zh": "一圈、逛逛（faire un tour）",
+        "note": "最底层词源名词"
+      }
+    ]
+  },
+  "tranquille": {
+    "breakdown": {
+      "formula": "拉丁语 tranquillus（风平浪静的、安宁的）→ 法语 tranquille",
+      "latin": "拉丁语 tranquillus（平静无波的）",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "tranquil / quiet / relaxed",
+        "note": "与英语 tranquil 同源，但法语里 tranquille 远比英语生活化、口语化得多！法国人天天挂在嘴边：Sois tranquille（放心吧）、Laisse-moi tranquille（别烦我、让我清静会儿）！"
+      }
+    ],
+    "memoryImage": "先避开法语最著名的读音坑：tranquille 里的 -ille 绝不读 [ij]，而读清脆的 [il]（[tʁɑ̃.kil]，和 ville, mille 一样！）想象一面没有涟漪的湖水：安静的街区（un quartier tranquille）、安稳的心情（avoir l’esprit tranquille），都透着惬意松弛。",
+    "simpleTip": "发音避坑铁律：tranquille 读 [tʁɑ̃.kil]（不是 [tʁɑ̃.kij]），同类的还有 ville、mille！口语地道表达：Sois tranquille !（放一百个心吧！）。",
+    "family": [
+      {
+        "word": "tranquillement",
+        "zh": "平静地、悠闲地、不慌不忙地",
+        "note": "法语口语极常用副词"
+      },
+      {
+        "word": "la tranquillité",
+        "zh": "宁静、安稳、清静",
+        "note": "同源抽象名词"
+      },
+      {
+        "word": "calme",
+        "zh": "平静的、安静的",
+        "note": "近义高频形容词"
+      }
+    ]
+  },
+  "ultramarin": {
+    "breakdown": {
+      "formula": "ultra-（越过、在……之外）+ marin（海的）→ 越过大海另一边的 → 海外的（法国海外省/海外领地的）",
+      "latin": "新拉丁构词：ultra（越过）+ marīnus（海的，源自 mare 海）",
+      "parts": [
+        {
+          "piece": "ultra-",
+          "meaning": "超越、在……之外",
+          "en": "ultra-"
+        },
+        {
+          "piece": "marin",
+          "meaning": "海洋的",
+          "en": "marine"
+        }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "ultramarine / overseas",
+        "note": "有趣对比：英语 ultramarine 最常指「群青蓝颜料」（因为当年青金石要漂洋过海从阿富汗运来！），而现代法语新闻里 ultramarin 主要专指「法国海外省与海外领地（les territoires ultramarins / d’outre-mer）的」！"
+      }
+    ],
+    "memoryImage": "画一张世界地图：从法国本土跨过大海（ultra + marin），飞到留尼汪、马提尼克、瓜德罗普等海外大区——凡属法国海外领土和居民的，新闻里都用精炼一词 ultramarin(e)！",
+    "simpleTip": "对应短语是 d’outre-mer（海外的），阴性为 ultramarine，常用于新闻、地理与行政语境（les départements ultramarins）。",
+    "family": [
+      {
+        "word": "la mer",
+        "zh": "海、海洋",
+        "note": "词根来源名词"
+      },
+      {
+        "word": "marin",
+        "zh": "海的、海洋的；水手",
+        "note": "后半部分形容词"
+      },
+      {
+        "word": "outre",
+        "zh": "越过、除……之外还",
+        "note": "与 ultra- 同源的法语本土传承词"
+      }
+    ]
+  },
+  "unique": {
+    "breakdown": {
+      "formula": "拉丁语 ūnicus（唯一的，源自 ūnus「一」）→ 法语 unique",
+      "latin": "拉丁语 ūnicus（仅有一个的）",
+      "parts": [
+        {
+          "piece": "un-",
+          "meaning": "一、单一",
+          "en": "one / uni-"
+        },
+        {
+          "piece": "-ique",
+          "meaning": "形容词后缀",
+          "en": "-ic / -ique"
+        }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "unique / only",
+        "note": "注意细腻差别：英语 unique 主要指「独一无二/特别」，而法语 unique 放名词前面时，更多指实打实数量上的「唯一的（mon unique chance 我唯一的机会，对应英语 only）」；放名词后面才常指「独一无二的（une voix unique）」或「独生的（un enfant unique）」！"
+      }
+    ],
+    "memoryImage": "把「一（un）」刻在心里：un enfant unique（独生子女）、un sens unique（单行道）、un tarif unique（统一票价），放名词后也能赞叹「独一无二（une expérience unique）」！",
+    "simpleTip": "记住法语三个高频实用词组：un enfant unique（独生子/女）、sens unique（单行道）、tarif unique（统一票价）；副词 uniquement = 仅仅、专门。",
+    "family": [
+      {
+        "word": "un",
+        "zh": "一（1）",
+        "note": "核心数词词根"
+      },
+      {
+        "word": "seul",
+        "zh": "独自的、唯一的",
+        "note": "近义形容词，更侧重「孤身一人/仅仅一个」"
+      },
+      {
+        "word": "une unité",
+        "zh": "单位、统一",
+        "note": "同源抽象名词"
+      }
+    ]
+  },
+  "urgent": {
+    "breakdown": {
+      "formula": "拉丁语 urgēns（紧逼着、催促着的，源自 urgēre 推挤）→ 法语 urgent（紧急的）",
+      "latin": "拉丁语 urgēre（逼迫、紧催）的现在分词",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "urgent / urge",
+        "note": "完全同源！记住用法边界：法语 urgent 只形容事情、需求或消息很紧急（C’est urgent），形容人赶时间要换 pressé（Je suis pressé 我赶时间）！"
+      }
+    ],
+    "memoryImage": "火烧眉毛的「事情」在后面推着你跑（urgent）——去医院的急诊科更是直接叫 les urgences（复数）！但千万别说 Je suis urgent，说「我赶时间」要说 Je suis pressé(e)！",
+    "simpleTip": "事急用 urgent（un appel urgent），人急用 pressé（Je suis pressé）；名词 une urgence（紧急情况），复数 les urgences（医院急诊室）。",
+    "family": [
+      {
+        "word": "une urgence",
+        "zh": "紧急情况；les urgences 急诊科",
+        "note": "同源高频名词（en cas d’urgence 紧急情况下）"
+      },
+      {
+        "word": "pressé",
+        "zh": "赶时间的、匆忙的（形容人）",
+        "note": "最常与 urgent 对比"
+      }
+    ],
+    "contrast": {
+      "title": "urgent（事急）vs pressé（人急）",
+      "items": [
+        {
+          "fr": "urgent",
+          "zh": "紧急的、十万火急的",
+          "diff": "只形容事物、任务或问题（un message urgent；Il est urgent d’agir）"
+        },
+        {
+          "fr": "pressé",
+          "zh": "赶时间的、急着走",
+          "diff": "形容人赶时间（Désolé, je suis très pressé ce matin !）"
+        }
+      ]
+    }
+  },
+  "vert": {
+    "breakdown": {
+      "formula": "拉丁语 viridis（青绿的、鲜嫩生机勃勃的）→ 古法语 vert → 法语 vert（阴性 verte）",
+      "latin": "拉丁语 viridis（绿色的、充满生机的）",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "verdant / green",
+        "note": "英语书语 verdant（郁郁葱葱的）与法语 vert / verdure 同源！法语里 vert 除了指「绿」、还指「环保的（énergie verte）」「未成熟的果子（une banane verte）」和「绿灯（le feu vert）」！"
+      }
+    ],
+    "memoryImage": "从一片鲜嫩的绿叶联想到三层用法：颜色绿（des haricots verts 绿豆角）、果实还没熟透还发青（une pomme trop verte）、现代环保生态（les espaces verts 城市绿地）！顺便复习同音词：vert（绿）≠ verre（玻璃杯）≠ vers（朝向/诗行）！",
+    "simpleTip": "读音注意：阳性 vert 词尾 t 静音读 [vɛʁ]，阴性 verte 读 [vɛʁt]；地道表达：avoir la main verte（天生会种花养植物）、donner le feu vert（亮绿灯/批准）。",
+    "family": [
+      {
+        "word": "un verre",
+        "zh": "玻璃杯、玻璃",
+        "note": "高频同音词，注意拼写区分"
+      },
+      {
+        "word": "vers",
+        "zh": "朝向、大约；诗行",
+        "note": "高频同音词，注意拼写区分"
+      },
+      {
+        "word": "écologique",
+        "zh": "环保的、生态的",
+        "note": "表达「绿色环保」时的近义词"
+      }
+    ]
+  },
+  "vieux": {
+    "breakdown": {
+      "formula": "拉丁语 vetulus（年老的，vetus 的指小形）→ 古法语 viel/vieus → 法语 vieux（元音前阳性单数 vieil，阴性 vieille）",
+      "latin": "通俗拉丁语 *veclus < 拉丁语 vetulus（年长的、旧的）",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "veteran / old",
+        "note": "和英语 veteran（老兵/老手）出自同一拉丁语词根 vetus（老的）！法语 vieux 既指「年迈的」又指「旧的、相识多年的（un vieil ami 老朋友）」。"
+      }
+    ],
+    "memoryImage": "vieux 是法语五大「遇元音换马甲」的帅哥形容词之一（beau/bel, nouveau/nouvel, vieux/vieil, fou/fol, mou/mol）：辅音前说 un vieux livre，碰到元音或哑音 h 开头的阳性单数名词，立刻换丝滑版 vieil（un vieil ami, un vieil hôtel），阴性则是 vieille（une vieille maison）！",
+    "simpleTip": "三套变体必须背熟：阳性单数辅音前 vieux，元音/哑音 h 前 vieil（un vieil arbre），阳性复数仍为 vieux；阴性 vieille / vieilles。常放名词前！",
+    "family": [
+      {
+        "word": "vieillir",
+        "zh": "变老、老化、陈酿",
+        "note": "由 vieil- 派生的核心动词"
+      },
+      {
+        "word": "jeune",
+        "zh": "年轻的",
+        "note": "形容年龄时的直接反义词"
+      },
+      {
+        "word": "ancien",
+        "zh": "古老的；以前的",
+        "note": "常辨析：un ancien ami = 昔日好友（可能已断联），un vieil ami = 多年老友"
+      },
+      {
+        "word": "neuf",
+        "zh": "崭新的",
+        "note": "形容物品新旧时的直接反义词"
+      }
+    ]
+  },
+  "violent": {
+    "breakdown": {
+      "formula": "拉丁语 violentus（猛烈的、强力的，源自 vīs 力量）→ 法语 violent",
+      "latin": "拉丁语 violentus（充满蛮力/猛力的）",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "violent",
+        "note": "完全同源，但法语里除了「暴力的（un film violent）」，还极其常用来形容自然现象或病痛的「剧烈、猛烈」（un vent violent 狂风、un orage violent 猛烈雷暴、une violente fièvre 高烧）！"
+      }
+    ],
+    "memoryImage": "记住拉丁词根 vīs 就是「巨大力量」：人使蛮力是「暴力」，老天爷和身体发威则是「狂风骤雨（un vent violent）、剧痛高烧（une douleur violente）」——并不一定和打架有关！",
+    "simpleTip": "形容剧烈的风暴、高烧、疼痛时，violent 常可放到名词前面增强画面冲击感（une violente tempête, une violente fièvre）。",
+    "family": [
+      {
+        "word": "la violence",
+        "zh": "暴力；猛烈程度",
+        "note": "同源核心名词"
+      },
+      {
+        "word": "fort",
+        "zh": "强烈的、强壮的",
+        "note": "日常更中性的程度近义词"
+      }
+    ]
+  },
+  "virtuel": {
+    "breakdown": {
+      "formula": "中世纪拉丁语 virtuālis（潜在有效的，源自 virtūs 力量/潜能）→ 法语 virtuel（阴性 virtuelle）",
+      "latin": "中世纪拉丁语 virtuālis（具备潜在效力的 → 现代进入电脑领域指「虚拟的」）",
+      "parts": [
+        {
+          "piece": "virtu-",
+          "meaning": "潜能、效力（拉丁语 virtūs）",
+          "en": "virtue / virtual"
+        },
+        {
+          "piece": "-el",
+          "meaning": "形容词后缀（阴性 -elle）",
+          "en": "-al"
+        }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "virtual",
+        "note": "完全同源！现代高频用于数字与网络世界（réalité virtuelle 虚拟现实、visite virtuelle 线上虚拟游览、ami virtuel 网友），也保留了「潜在的、理论上的」这一原义。"
+      }
+    ],
+    "memoryImage": "拉丁语原意是「藏着潜能却还没化作实体」——如今戴上 VR 眼镜逛一圈线上博物馆（une visite virtuelle du musée），正好把古词原意和数字时代无缝对接！",
+    "simpleTip": "以 -el 结尾的形容词阴性双写 l 加 e：virtuel → virtuelle（la réalité virtuelle 虚拟现实）。",
+    "family": [
+      {
+        "word": "réel",
+        "zh": "真实的、现实的",
+        "note": "最直接反义形容词（同为 -el → -elle 变化）"
+      },
+      {
+        "word": "la réalité",
+        "zh": "现实、真实情况",
+        "note": "高频搭配 la réalité virtuelle"
+      }
+    ]
+  },
+  "vrai": {
+    "breakdown": {
+      "formula": "通俗拉丁语 *verācus（< 拉丁语 vērus 真实的）→ 古法语 verai → 法语 vrai（阴性 vraie）",
+      "latin": "拉丁语 vērus（真实的、名副其实的）",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "very / verify / true",
+        "note": "大惊喜同源！英语 very 竟然是直接借自古法语 verai（真实的 → 实在太……）！法语 vérifier（核实）和英语 verify 也同出拉丁语 vērus！"
+      }
+    ],
+    "memoryImage": "vrai 的位置暗藏法语的小心思：放名词后面陈述事实「是真的、非编造的」（une histoire vraie 真实故事）；放到名词前面立刻充满感情地夸「真正的、地地道道的、名副其实的」（un vrai ami 真朋友、un vrai plaisir 真正的享受）！",
+    "simpleTip": "位置分义：名词后 = 真实的（反义 faux）；名词前 = 真正的/地道的（un vrai café français）；日常口头禅：C’est vrai !（确实/真的！）、Pas vrai ?（不会吧/真的假的？）。",
+    "family": [
+      {
+        "word": "vraiment",
+        "zh": "真的、确实、非常",
+        "note": "直接由阳性 vrai + -ment 构成的超高频副词（注意不加 e！）"
+      },
+      {
+        "word": "la vérité",
+        "zh": "真相、真理",
+        "note": "拉丁语同源名词（vēritās）"
+      },
+      {
+        "word": "vérifier",
+        "zh": "核实、检查",
+        "note": "拉丁语同源动词（确认是否为真）"
+      },
+      {
+        "word": "vraisemblable",
+        "zh": "合情合理的、像真的",
+        "note": "vrai + semblable"
+      },
+      {
+        "word": "faux",
+        "zh": "假的、错的",
+        "note": "直接反义形容词"
+      }
+    ]
+  },
+  "assez": {
+    "breakdown": {
+      "formula": "拉丁语 ad satis（达到足够的量）→ 古法语 asez → 法语 assez（足够；相当、挺）",
+      "latin": "通俗拉丁语 *ad satis（至满足之量）",
+      "parts": [
+        {
+          "piece": "as-",
+          "meaning": "朝向、达到（ad-）",
+          "en": "to"
+        },
+        {
+          "piece": "-sez",
+          "meaning": "足够、满足（satis）",
+          "en": "satisfy"
+        }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "satisfy / enough / quite",
+        "note": "隐藏同源！后半截 -sez 来自拉丁语 satis（也是英语 satisfy 满足的词根）！用法上有两条线：接名词/动词是「足够（enough）」，放形容词前常是法式谦虚的「挺、相当（quite / fairly）」！"
+      }
+    ],
+    "memoryImage": "法语最容易把语序放反的词之一：英语把 enough 放形容词后面（big enough），法语则永远把 assez 放形容词前面（assez grand 足够大 / 挺大的）！另外口语喊 Ça suffit / J’en ai assez ! 就是「我受够了！」",
+    "simpleTip": "语序铁律：assez 放形容词/副词前面（assez grand 足够大 / 相当大）；接名词加无冠词 de（assez de temps 足够的时间）；en avoir assez de = 对……受够了。",
+    "family": [
+      {
+        "word": "satisfaire",
+        "zh": "使满意、满足",
+        "note": "与 assez 同源自拉丁语 satis！"
+      },
+      {
+        "word": "suffisamment",
+        "zh": "足够地、充分地",
+        "note": "只表「足够」（不表「挺/相当」）的近义副词"
+      },
+      {
+        "word": "trop",
+        "zh": "太、过于",
+        "note": "超过「足够」线的反方向副词"
+      }
+    ]
+  },
+  "aucun": {
+    "breakdown": {
+      "formula": "通俗拉丁语 *alicūnum（某个、任意一个）→ 古法语 alcun → 与 ne 搭配变为「没有任何一个」",
+      "latin": "拉丁语 aliquis（某人/某物）+ ūnus（一）",
+      "parts": [
+        {
+          "piece": "auc-",
+          "meaning": "某个（拉丁语 aliquis 演变）",
+          "en": "any"
+        },
+        {
+          "piece": "-un",
+          "meaning": "一（ūnus）",
+          "en": "one"
+        }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "none / not any / no",
+        "note": "又一位被 ne 染黑的经典词：原本意为「某一个」，和 ne 绑在一起久了，自己就成了铁板钉钉的「一个也没有（none）」！"
+      }
+    ],
+    "memoryImage": "看到尾巴里的 -un（一），一秒记住它最重要的语法铁律：aucun 天生自带「单数基因」，后面接的名词几乎一律用单数（aucun problème 没有任何问题、aucune idée 毫无头绪），绝不加复数！",
+    "simpleTip": "三大铁律：① ne… aucun(e) 里绝不加 pas（说 Je n’ai aucun doute，不说 Je n’ai pas aucun doute！）；② 随名词变阴阳性（aucun / aucune），几乎只用单数；③ 口语常用 Aucun problème !（没问题！）、Aucune idée !（完全不知道！）。",
+    "family": [
+      {
+        "word": "un",
+        "zh": "一（1）",
+        "note": "后半部分同源数词"
+      },
+      {
+        "word": "rien",
+        "zh": "什么也没有",
+        "note": "否定家族核心伙伴"
+      },
+      {
+        "word": "personne",
+        "zh": "没有人",
+        "note": "否定家族指人伙伴"
+      }
+    ]
+  },
+  "aussi": {
+    "breakdown": {
+      "formula": "通俗拉丁语 *aliud sīc（同样如此）→ 古法语 alsi / ausi → 法语 aussi（也 / 一样……）",
+      "latin": "通俗拉丁语 *aliud sīc（如同那样一样）",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "also / too / as ... as",
+        "note": "把英语的 also/too（「也」）和同等比较的 as… as（「一样……」）集于一身！书面句首倒装时还能摇身一变表示「因此（therefore）」！"
+      }
+    ],
+    "memoryImage": "两碗端得一模一样平的水：你喜欢，我也喜欢（Moi aussi !）；你高，我也一样高（aussi grand que toi）。但一到否定句附和「我也不」，aussi 必须退场，换 non plus 上场（Moi non plus !）！",
+    "simpleTip": "两大高频考点：① 肯定附和用 Moi aussi，否定附和绝不用 aussi，必用 Moi non plus（Je ne viens pas. — Moi non plus）！② 比较形容词/副词用 aussi + adj/adv + que；比较动词或名词数量要换 autant (de) … que！",
+    "family": [
+      {
+        "word": "aussitôt",
+        "zh": "立刻、马上",
+        "note": "aussi + tôt 合成"
+      },
+      {
+        "word": "autant",
+        "zh": "同样多",
+        "note": "修饰动词和名词数量的同等比较搭档"
+      },
+      {
+        "word": "non",
+        "zh": "不（Moi non plus 我也不）",
+        "note": "否定句替代 aussi 的搭配"
+      }
+    ]
+  },
+  "aussitôt": {
+    "breakdown": {
+      "formula": "aussi（同样）+ tôt（早）→ 一样早、紧接着就 → 立刻、马上",
+      "latin": "法语合成：aussi + tôt（字面「同样那么早→零延迟」）",
+      "parts": [
+        {
+          "piece": "aussi",
+          "meaning": "同样",
+          "en": "as"
+        },
+        {
+          "piece": "tôt",
+          "meaning": "早",
+          "en": "soon"
+        }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "immediately / as soon as",
+        "note": "构词字面就是英语的 as soon（aussi tôt）！合写成一词表示「立刻、马上」，放句中配谚语 Aussitôt dit, aussitôt fait（说到做到）超有节奏感！"
+      }
+    ],
+    "memoryImage": "前脚刚说完，后脚零秒跟上——法国人夸人行动力强最爱说：Aussitôt dit, aussitôt fait !（说到做到 / 话音刚落就办妥了！）",
+    "simpleTip": "常与 tout de suite / immédiatement 互换，但 aussitôt 特别适合讲故事时表现「前事一发生、后事紧跟着立刻就来」；配连词 aussitôt que（一……就，同 dès que）。",
+    "family": [
+      {
+        "word": "aussi",
+        "zh": "也、同样",
+        "note": "前半部分原词"
+      },
+      {
+        "word": "tôt",
+        "zh": "早",
+        "note": "后半部分原词"
+      },
+      {
+        "word": "bientôt",
+        "zh": "不久、很快",
+        "note": "同含 -tôt 的时间副词"
+      }
+    ]
+  },
+  "autant": {
+    "breakdown": {
+      "formula": "通俗拉丁语 *aliud tantum（同样那么多）→ 古法语 altant → 法语 autant（同样多）",
+      "latin": "通俗拉丁语 *aliud tantum（等量的那么多）",
+      "parts": [
+        {
+          "piece": "au-",
+          "meaning": "同样（同 aussi 前缀）",
+          "en": "as"
+        },
+        {
+          "piece": "-tant",
+          "meaning": "那么多",
+          "en": "much / many"
+        }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "as much / as many",
+        "note": "记住它和 aussi 的铁律分工：形容词/副词用 aussi… que（一样大）；名词数量和动词程度一律用 autant (de)… que（一样多）！"
+      }
+    ],
+    "memoryImage": "天平两边放着等量砝码：书一样多（autant de livres que toi），努力程度一样多（travailler autant que lui）；再加上地道口语 Autant + 不定式（「既然这样，干脆不如……」：Autant partir tout de suite 干脆现在就走吧）！",
+    "simpleTip": "三大神级用法：① 比较名词 autant de + 无冠词名词 + que；② 比较动词 动词 + autant + que；③ 提议「干脆/不如」Autant + 不定式（Il pleut, autant rester au chaud 下雨了，干脆待在暖和屋里吧）！另外 d’autant plus que = 更何况。",
+    "family": [
+      {
+        "word": "tant",
+        "zh": "这么多、如此",
+        "note": "后半部分原词"
+      },
+      {
+        "word": "aussi",
+        "zh": "也；同样（修饰形容词/副词）",
+        "note": "同等比较的严格分工搭档"
+      }
+    ],
+    "contrast": {
+      "title": "同等比较分工：aussi vs autant",
+      "items": [
+        {
+          "fr": "aussi",
+          "zh": "一样……（形容词/副词）",
+          "diff": "修饰形容词和副词（Il est aussi grand que son frère 他和他哥哥一样高）"
+        },
+        {
+          "fr": "autant",
+          "zh": "同样多（名词/动词）",
+          "diff": "修饰名词（autant de temps que 同样多的时间）和动词（Elle lit autant que moi 她读得和我一样多）"
+        }
+      ]
+    }
+  }
+}

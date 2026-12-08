@@ -1,0 +1,1574 @@
+{
+  "votre": {
+    "breakdown": {
+      "formula": "通俗拉丁语 voster（由古典拉丁语 vester 受 noster 类比改形）→ 古法语 vostre → 现代法语 votre（复数 vos）",
+      "latin": "通俗拉丁语 voster（你们的，对应古典拉丁语 vester）",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "your",
+        "note": "语义对应英语 your，同时承载「尊称单数（您的）」与「复数（你们的）」；注意法语要根据后面名词单复数切换 votre（单数）与 vos（复数）！"
+      }
+    ],
+    "memoryImage": "把 votre 想成贴在「您」或「你们」随身物品上的所有权标签：不管后面这件东西是阳还是阴，只要只有一个（votre passeport 您的护照、votre adresse 您的地址），统统贴 votre；一旦东西变成两个以上，立刻切换成轻快的复数 vos（vos clés / vos enfants）！",
+    "simpleTip": "两条铁律：① votre + 单数名词（阴阳同形），vos + 复数名词（元音前联诵 [voz]，如 vos amis）；② 别和领属代词 le vôtre / la vôtre（「您的那一个」）搞混——代词独立使用，而且头顶戴着尖帽 ô 纪念古法语 *vostre* 脱落的 s！",
+    "family": [
+      {
+        "word": "vous",
+        "zh": "您、你们",
+        "relation": "同族词",
+        "note": "对应的人称代词基词"
+      },
+      {
+        "word": "notre",
+        "zh": "我们的（复数 nos）",
+        "relation": "同族词",
+        "note": "完全同构的第一人称复数领属限定词（源自拉丁语 noster）"
+      },
+      {
+        "word": "le vôtre",
+        "zh": "您的/你们的那一个",
+        "relation": "同族词",
+        "note": "带尖帽 ô 的领属代词，不接名词单独使用"
+      },
+      {
+        "word": "vouvoyer",
+        "zh": "用「您」称呼某人",
+        "relation": "派生动词",
+        "note": "反义为 tutoyer（用「你」称呼）"
+      }
+    ],
+    "contrast": {
+      "title": "votre vs vos vs le vôtre",
+      "items": [
+        {
+          "fr": "votre",
+          "zh": "您的、你们的（+ 单数名词）",
+          "diff": "限定词，无尖帽，后面必须紧跟单数名词，不分阴阳（votre livre / votre maison）"
+        },
+        {
+          "fr": "vos",
+          "zh": "您的、你们的（+ 复数名词）",
+          "diff": "votre 的复数形式，后面紧跟复数名词，元音前联诵 [voz]（vos amis）"
+        },
+        {
+          "fr": "le vôtre",
+          "zh": "您的/你们的那一个",
+          "diff": "领属代词，头顶戴尖帽 ô 且带定冠词（le/la vôtre, les vôtres），替代前文名词单独使用"
+        }
+      ]
+    }
+  },
+  "vous": {
+    "breakdown": {
+      "formula": "拉丁语 vōs（你们）→ 法语 vous（兼表复数「你们」与礼貌尊称「您」）",
+      "latin": "拉丁语 vōs（第二人称复数代词）",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "you",
+        "note": "英语 you 与法语 vous 走过几乎相同的历史！英语 you 原本也是复数兼礼貌尊称，后来彻底吞并了单数 thou（与法语 tu 同源）；法语则至今保留着 tu / vous 鲜明的亲疏界线！"
+      }
+    ],
+    "memoryImage": "一声 vous 像一把优雅的双面折扇：对着长辈、老师、店员或初次见面的陌生人轻轻展开，是礼貌得体的「您」；对着教室里的一群同学或全家人挥手一招呼，就成了敞亮的「你们」。从古罗马皇帝自称「朕（nōs）」、臣民回称「陛下（vōs）」一路沿袭至今！",
+    "simpleTip": "最易写错的配合细则：用 vous 礼貌称呼单独一位对方时，动词必须用复数变位（Vous êtes），但后面的形容词或过去分词按实际人数和性别保持单数！（对一位男士：Vous êtes prêt ? 对一位女士：Vous êtes prête ? 对多人：Vous êtes prêts ?）",
+    "family": [
+      {
+        "word": "votre",
+        "zh": "您的、你们的（复数 vos）",
+        "relation": "同族词",
+        "note": "对应的领属限定词"
+      },
+      {
+        "word": "vouvoyer",
+        "zh": "用「您」称呼某人",
+        "relation": "派生动词",
+        "note": "对应名词为 le vouvoiement"
+      },
+      {
+        "word": "tu",
+        "zh": "你（亲近单数）",
+        "relation": "反义词",
+        "note": "用于亲友、孩子、同龄同学之间的称呼"
+      },
+      {
+        "word": "tutoyer",
+        "zh": "用「你」称呼某人",
+        "relation": "同族词",
+        "note": "法国职场拉近距离常问：On peut se tutoyer ?"
+      },
+      {
+        "word": "nous",
+        "zh": "我们",
+        "relation": "同族词",
+        "note": "拉丁语 nōs ↔ vōs 天然对称的第一人称复数"
+      }
+    ],
+    "contrast": {
+      "title": "vous vs tu（法国社交的亲疏分界线）",
+      "items": [
+        {
+          "fr": "vous",
+          "zh": "您（尊称单数）；你们（复数）",
+          "diff": "对陌生人、长辈、服务人员、上下级或任何两人及以上群体使用，拿不准礼貌尺度时先用 vous 最稳妥"
+        },
+        {
+          "fr": "tu",
+          "zh": "你（亲近单数）",
+          "diff": "仅用于单个对象：家人、挚友、儿童、同龄同学或彼此商量好「改称你（se tutoyer）」的同事"
+        }
+      ]
+    }
+  },
+  "zéro": {
+    "breakdown": {
+      "formula": "阿拉伯语 ṣifr（空的、空位）→ 中世纪拉丁语 zephyrum → 意大利语 zefiro 缩略成 zero → 法语 zéro",
+      "latin": "中世纪拉丁语 zephyrum ← 阿拉伯语 ṣifr（空的，仿译自梵语 śūnya）",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "zero",
+        "note": "完全同源同义，经意大利语进入法语与英语，注意法语首音节带闭音符 é，读 [ze.ʁo]！"
+      },
+      {
+        "en": "cipher",
+        "note": "令人惊叹的词源双胞胎！阿拉伯语 ṣifr（空位）走意大利路线变成 zéro / zero，走中世纪拉丁语路线则变成法语 chiffre（数字、密码） 与英语 cipher！"
+      }
+    ],
+    "memoryImage": "古印度与阿拉伯数学家为十进制里「空着的那一格」画下一个圆圆的 0（ṣifr「空的」）：温度降到结冰点是 zéro degré，推翻旧局重新开始叫 repartir de zéro，而法国人口语夸一份试卷「零失误」就是 zéro faute！",
+    "simpleTip": "兼作数词与阳性名词（un zéro）：作名词有复数 des zéros（un million s’écrit avec six zéros）；报法国手机号码常见 06 开头（zéro six）；「从零开始」固定说 partir / repartir de zéro。",
+    "family": [
+      {
+        "word": "un chiffre",
+        "zh": "数字、阿拉伯数字、数额",
+        "relation": "同族词",
+        "note": "与 zéro 同出阿拉伯语 ṣifr，是一对分道扬镳的词源孪生兄弟"
+      },
+      {
+        "word": "un nombre",
+        "zh": "数目、数量",
+        "relation": "同族词",
+        "note": "辨析：chiffre 是 0–9 的单个数字字符，nombre 是整体数值"
+      },
+      {
+        "word": "nul",
+        "zh": "零分的、糟糕透顶的、无效的",
+        "relation": "同族词",
+        "note": "口语常与 zéro 互换表「一窍不通」（Je suis nul en dessin）"
+      },
+      {
+        "word": "aucun",
+        "zh": "没有任何一个",
+        "relation": "同族词",
+        "note": "表达数量为零的高频限定词"
+      }
+    ]
+  },
+  "asiatique": {
+    "breakdown": {
+      "formula": "Asia-（亚洲，源自拉丁/希腊语词干）+ -tique（……的，源自希腊语 -tikos）→ asiatique",
+      "latin": "拉丁语 Asiāticus ← 古希腊语 Ἀσιατικός（亚洲的）",
+      "parts": [
+        {
+          "piece": "Asia-",
+          "meaning": "亚洲（拉丁/希腊语词干）",
+          "en": "Asia"
+        },
+        {
+          "piece": "-tique",
+          "meaning": "形容词后缀（希腊语 -tikos）",
+          "en": "-tic"
+        }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "Asian / Asiatic",
+        "note": "注意语感分流！英语日常多说 Asian，Asiatic 指人时如今带有陈旧生硬色彩；而法语里 asiatique 是完全中性、自然且日常唯一通用的标准词，既说美食文化（la cuisine asiatique），也礼貌自然地称呼人（un / une Asiatique）！"
+      }
+    ],
+    "memoryImage": "记住法语大洲与国籍词的「大小写切换开关」：小写 asiatique 当形容词，稳稳跟在名词后（un marché asiatique 亚洲超市、les langues asiatiques 亚洲语言）；首字母一抬高变成 un Asiatique / une Asiatique，立刻变成指人的名词「亚洲人」！",
+    "simpleTip": "词尾自带 -e，阳阴完全同形；语法铁律：形容词永远小写（un film asiatique），指人名词首字母大写（un / une Asiatique）。",
+    "family": [
+      {
+        "word": "l’Asie",
+        "zh": "亚洲",
+        "relation": "同族词",
+        "note": "词基大洲专名（阴性，在亚洲用 en Asie）"
+      },
+      {
+        "word": "européen",
+        "zh": "欧洲的；欧洲人",
+        "relation": "同族词",
+        "note": "并列大洲形容词（阴性 européenne）"
+      },
+      {
+        "word": "africain",
+        "zh": "非洲的；非洲人",
+        "relation": "同族词",
+        "note": "并列大洲形容词（阴性 africaine）"
+      },
+      {
+        "word": "américain",
+        "zh": "美洲的、美国的；美国人",
+        "relation": "同族词",
+        "note": "并列大洲与国籍形容词"
+      }
+    ]
+  },
+  "asie": {
+    "breakdown": {
+      "formula": "古希腊语 Ἀσία（原指爱琴海东岸小亚细亚，后扩大指整个亚洲）→ 拉丁语 Asia → 法语 l’Asie",
+      "latin": "拉丁语 Asia ← 古希腊语 Ἀσία",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "Asia",
+        "note": "拼写精准对应英语 Asia，遵守法语地名常见的 -ie ↔ -ia 规律（如同 Italie / Italy、Russie / Russia、Australie / Australia）！"
+      }
+    ],
+    "memoryImage": "摊开世界地图记一条零例外的神级规律：法语七大洲全部以 -e 结尾、全都是阴性（l’Asie, l’Europe, l’Afrique, l’Amérique…），所以无论「住在亚洲」还是「飞去亚洲」，介词清一色都是 en（en Asie）！",
+    "simpleTip": "阴性专名（l’Asie），因元音开头必须省音。介词三件套：在/去亚洲 = en Asie；来自亚洲 = d’Asie（无冠词，如 un thé d’Asie）；泛指大洲本身加定冠词（J’aime beaucoup l’Asie）。",
+    "family": [
+      {
+        "word": "asiatique",
+        "zh": "亚洲的；un/une Asiatique 亚洲人",
+        "relation": "派生形容词",
+        "note": "形容词小写，指人名词首字母大写"
+      },
+      {
+        "word": "l’Europe",
+        "zh": "欧洲",
+        "relation": "同族词",
+        "note": "并列大洲名（同样阴性，en Europe）"
+      },
+      {
+        "word": "l’Afrique",
+        "zh": "非洲",
+        "relation": "同族词",
+        "note": "并列大洲名（同样阴性，en Afrique）"
+      },
+      {
+        "word": "un continent",
+        "zh": "大洲、大陆",
+        "relation": "同族词",
+        "note": "上位地理名词"
+      }
+    ]
+  },
+  "assiette": {
+    "breakdown": {
+      "formula": "古法语动词 asseoir（使坐稳、安放，源自拉丁语 ad- + sedēre 坐）→ 古法语 assiete（坐姿、安放位置 → 餐桌上摆好的餐盘）→ 现代 assiette",
+      "latin": "源自拉丁语 assidēre（ad- 向 + sedēre 坐）所演变的法语动词 asseoir",
+      "parts": [
+        {
+          "piece": "assi-",
+          "meaning": "坐稳、安置（同 asseoir / assis）",
+          "en": "sit / seat"
+        },
+        {
+          "piece": "-ette",
+          "meaning": "阴性名词后缀",
+          "en": "-ette"
+        }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "asset",
+        "note": "经典假朋友！拼写酷似英语 asset（资产），其实毫无关系——英语 asset 源自法语 *assez*（足够偿债），而法语 une assiette 日常指餐桌上的「盘子（plate）」！",
+        "falseFriend": true
+      },
+      {
+        "en": "seat / sit",
+        "note": "惊艳词源暗桥：assiette 来自法语动词 asseoir（坐），与英语 sit / seat 共享拉丁语词根 *sed-*！所以法语超常见习语 ne pas être dans son assiette 字面并不是「不在盘子里」，而是保留了中世纪原义「没坐稳、不在平时舒适状态（身体不舒服/没精神）」！"
+      }
+    ],
+    "memoryImage": "一个让人拍案叫绝的词源故事：assiette 原本来自「坐下（asseoir）」！中世纪先指人或物「安放稳妥的姿态」，后来指宴席上在每位宾客面前「安放好的那只餐盘」。记住这两个画面：餐桌前盛着热腾腾面条的 une assiette，以及你感冒头晕时脱口而出的 « Je ne suis pas dans mon assiette aujourd’hui »（今天不在状态/不太舒服）！",
+    "simpleTip": "阴性名词（une assiette）（记住 -ette 结尾名词几乎清一色是阴性！）。餐具细分：*une assiette plate*（平盘）、*une assiette creuse*（汤盘/深盘）；必背高频习语：ne pas être dans son assiette（身体不舒服、不在状态）。",
+    "family": [
+      {
+        "word": "asseoir",
+        "zh": "使坐下；s’asseoir 坐下",
+        "relation": "同族词",
+        "note": "assiette 真正的动词源头，原义「安置稳妥」"
+      },
+      {
+        "word": "assis",
+        "zh": "坐着的",
+        "relation": "同族词",
+        "note": "asseoir 的过去分词，同享「坐」的词干"
+      },
+      {
+        "word": "un plat",
+        "zh": "大菜盘；一道菜",
+        "relation": "同族词",
+        "note": "餐桌易混词：plat 盛公用大菜或指菜肴本身，assiette 是个人餐盘"
+      },
+      {
+        "word": "un bol",
+        "zh": "碗（法国人早餐常用大碗喝咖啡）",
+        "relation": "同族词",
+        "note": "同场景餐具词"
+      },
+      {
+        "word": "un verre",
+        "zh": "玻璃杯；一杯饮品",
+        "relation": "同族词",
+        "note": "同场景餐具词"
+      }
+    ],
+    "contrast": {
+      "title": "une assiette vs un plat vs un bol",
+      "items": [
+        {
+          "fr": "une assiette",
+          "zh": "个人餐盘；一盘简餐",
+          "diff": "摆在每个人面前的独立盘子（assiette plate 平盘 / creuse 深盘），菜单里也指拼盘（assiette de fromages）"
+        },
+        {
+          "fr": "un plat",
+          "zh": "大菜盘；一道菜、主菜",
+          "diff": "放桌子中央盛大家分食的大盘或烤盘，同时是点菜高频词「主菜 / 一道菜」（plat principal / plat du jour）"
+        },
+        {
+          "fr": "un bol",
+          "zh": "碗",
+          "diff": "深口无边碗，法国人早上爱用 un bol de café / de céréales"
+        }
+      ]
+    },
+    "derivedCollocations": [
+      {
+        "word": "une assiette",
+        "pos": "阴性名词",
+        "intro": "从法式餐桌到日常习语与新闻财经的四大高频搭配：",
+        "items": [
+          {
+            "fr": "une assiette plate / creuse",
+            "zh": "平盘 / 深盘（汤盘）"
+          },
+          {
+            "fr": "une assiette de fromages / de crudités",
+            "zh": "奶酪拼盘 / 生菜沙拉拼盘"
+          },
+          {
+            "fr": "ne pas être dans son assiette",
+            "zh": "不太舒服、不在状态（保留古义「坐稳」）"
+          },
+          {
+            "fr": "l’assiette de l’impôt",
+            "zh": "税基、征税基数（延伸自「稳固基础」）"
+          }
+        ]
+      }
+    ]
+  },
+  "atelier": {
+    "breakdown": {
+      "formula": "古法语 astelle（小木板、木片）+ -ier（场所后缀）→ 中古法语 astelier（堆放木材处/木匠铺）→ 现代 atelier",
+      "latin": "晚期拉丁语 *astella（小木片、木板，源自拉丁语 astula）+ -ārius",
+      "parts": [
+        {
+          "piece": "atel-",
+          "meaning": "木片、木板（古法语 astelle，现代存为 attelle 夹板）",
+          "en": "splint / wood-chip"
+        },
+        {
+          "piece": "-ier",
+          "meaning": "场所名词后缀（阳性）",
+          "en": "-ery / place"
+        }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "atelier / workshop",
+        "note": "英语直接借走了 atelier，但主要用来优雅地称呼「画家画室、高定时装工作室」；现代法语的 un atelier 接地气得多，完全覆盖英语 workshop——修车铺、手工间、尤其社区和学校里大家动手体验的「工作坊」都叫它！"
+      }
+    ],
+    "memoryImage": "推开一间飘着松木刨花香的老木匠作坊（古法语 *astelle* 就是木片）：先是木工劈木头的工棚，慢慢变成巴黎画家晒满颜料的画室（un atelier de peinture）、修自行车的修理间（un atelier de réparation），到了今天更成了周末大家围在一起揉面、写作或学剪纸的互动「工作坊」（un atelier de cuisine / d’écriture）！",
+    "simpleTip": "阳性名词（un atelier）（-ier 结尾名词几乎全是阳性！）。高频动词搭配：participer à / suivre un atelier（参加工作坊）、animer un atelier（主持/带领一场工作坊）。",
+    "family": [
+      {
+        "word": "un artisan",
+        "zh": "手工艺人、工匠",
+        "relation": "同族词",
+        "note": "在工坊（atelier）里做手艺的人"
+      },
+      {
+        "word": "un cours",
+        "zh": "课程、讲授课",
+        "relation": "同族词",
+        "note": "对比：cours 偏老师讲授，atelier 偏动手实操与小组互动"
+      },
+      {
+        "word": "un studio",
+        "zh": "录音室、摄影棚；单间公寓",
+        "relation": "同族词",
+        "note": "与画室/工作室常对比的现代空间词"
+      },
+      {
+        "word": "une usine",
+        "zh": "工厂",
+        "relation": "同族词",
+        "note": "大型机械生产厂（工厂内部各分区仍称 atelier「车间」）"
+      }
+    ],
+    "contrast": {
+      "title": "un atelier vs un cours（工作坊 vs 课程）",
+      "items": [
+        {
+          "fr": "un atelier",
+          "zh": "工作坊、实操坊；工坊/车间",
+          "diff": "强调亲自动手练习、小组互动和成品创作（un atelier de cuisine / de théâtre / d’écriture）"
+        },
+        {
+          "fr": "un cours",
+          "zh": "课程、一堂课",
+          "diff": "强调系统教学与讲解（un cours de français / un cours de piano），通常有固定课表与老师授课"
+        }
+      ]
+    }
+  },
+  "attente": {
+    "breakdown": {
+      "formula": "动词 attendre（等待、期待，源自拉丁语 ad- 向 + tendere 伸展）→ 派生阴性名词 attente",
+      "latin": "源自拉丁语 attendere（把心神伸向某处）→ 古法语 atente → 法语 attente",
+      "parts": [
+        {
+          "piece": "at-",
+          "meaning": "朝向（拉丁语 ad- 同化）",
+          "en": "ad- (toward)"
+        },
+        {
+          "piece": "tent-",
+          "meaning": "伸展、拉紧（tendere）",
+          "en": "tend / stretch"
+        },
+        {
+          "piece": "-e",
+          "meaning": "阴性动名词词尾",
+          "en": "(noun)"
+        }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "attendance",
+        "note": "假朋友警告！英语 attendance 是「出席、出勤」，而法语 une attente 紧跟动词 attendre（等待），意思是「等待（wait）」或「期待、期望（expectation）」！",
+        "falseFriend": true
+      }
+    ],
+    "memoryImage": "拉丁语 *ad- + tendere* 的画面是「把心弦往前方拉长」：坐在车站或诊所里眼巴巴看表，是时间被拉长的「等待」（la salle d’attente 候车室/候诊室）；心里盼着一部电影或一份工作合乎标准，是期待值被拉长的「期望」（répondre aux attentes 符合期望）！",
+    "simpleTip": "阴性名词（une attente），用单复数秒辨核心义项：单数高频指「等待、等候」（*en attente* 等待中/待处理、*le temps d’attente* 等待时长）；复数 les attentes 高频专指「期望、预期」（*répondre aux attentes* 满足期望、*être à la hauteur des attentes* 不负众望）。",
+    "family": [
+      {
+        "word": "attendre",
+        "zh": "等待、等候；s’attendre à 预料到",
+        "relation": "同族词",
+        "note": "attente 的直接动词母词"
+      },
+      {
+        "word": "une attention",
+        "zh": "注意、注意力；贴心小举动",
+        "relation": "同族词",
+        "note": "同源拉丁语 attendere（把心思伸向某处）"
+      },
+      {
+        "word": "tendre",
+        "zh": "伸出、递给、拉紧",
+        "relation": "同族词",
+        "note": "最底层共享词根动词（拉丁语 tendere）"
+      },
+      {
+        "word": "un espoir",
+        "zh": "希望、盼望",
+        "relation": "同族词",
+        "note": "近义名词，偏积极美好的盼望，attente 偏中性的预期或干等"
+      }
+    ]
+  },
+  "attention": {
+    "breakdown": {
+      "formula": "拉丁语 ad-（朝向）+ tent-（伸展，tendere 词干）+ -ion（抽象阴性名词）→ 拉丁语 attentiō → 法语 attention",
+      "latin": "拉丁语 attentiō, attentiōnem（心神朝某处集中，源自 attendere）",
+      "parts": [
+        {
+          "piece": "at-",
+          "meaning": "朝向（拉丁语 ad-）",
+          "en": "ad-"
+        },
+        {
+          "piece": "tent-",
+          "meaning": "伸展、聚焦（拉丁语 tendere）",
+          "en": "tend / stretch"
+        },
+        {
+          "piece": "-ion",
+          "meaning": "抽象名词后缀（恒阴性）",
+          "en": "-tion"
+        }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "attention",
+        "note": "拼写与英语完全相同，但法语多了两个超常用「本土绝活」：① 单独大喊 « Attention ! » 相当于英语 Watch out! / Careful!（小心！当心！）；② 作可数名词 une gentille attention 指「贴心的小心意、周到的小举动」！"
+      }
+    ],
+    "memoryImage": "把大脑里的聚光灯笔直「伸向（ad-tendere）」眼前一点：听讲时全神贯注叫 *écouter avec attention*；看见路上有积水提醒朋友喊一声 « Attention ! »（小心！）；朋友记得你爱喝绿茶顺手泡好端过来，法语温暖地夸一句 « Quelle gentille attention ! »（你真贴心！）——都是把心思细致地放在别人身上！",
+    "simpleTip": "阴性名词（une attention）（凡 -tion 结尾名词 100% 阴性！）。三大王牌结构必背：① faire attention à + 名词 / de + 不定式（注意、小心）；② Attention !（感叹词：小心！）；③ attirer / retenir l’attention（吸引注意力）。",
+    "family": [
+      {
+        "word": "attentif",
+        "zh": "专注的、细心的、体贴的",
+        "relation": "派生形容词",
+        "note": "阴性 attentive（être attentif en classe 上课专心）"
+      },
+      {
+        "word": "attentionné",
+        "zh": "体贴周到的、细心关怀人的",
+        "relation": "派生形容词",
+        "note": "专形容待人温柔体贴（un ami très attentionné）"
+      },
+      {
+        "word": "attendre",
+        "zh": "等待、期待",
+        "relation": "同族词",
+        "note": "同源动词（拉丁语 attendere）"
+      },
+      {
+        "word": "une attente",
+        "zh": "等待；期望",
+        "relation": "同族词",
+        "note": "同源名词（salle d’attente 候车室）"
+      },
+      {
+        "word": "tendre",
+        "zh": "伸出、拉紧",
+        "relation": "同族词",
+        "note": "拉丁语词根 tendere 本尊"
+      }
+    ],
+    "derivedCollocations": [
+      {
+        "word": "une attention",
+        "pos": "阴性名词",
+        "intro": "日常听、说、读全面开花的高频搭配：",
+        "items": [
+          {
+            "fr": "faire attention à quelqu’un / quelque chose",
+            "zh": "注意、当心、留意……"
+          },
+          {
+            "fr": "Attention ! / Attention à la marche !",
+            "zh": "小心！/ 当心台阶！（地铁高频广播）"
+          },
+          {
+            "fr": "prêter / porter attention à",
+            "zh": "留意、关注（较书面）"
+          },
+          {
+            "fr": "une petite / gentille attention",
+            "zh": "一份贴心的小心意、体贴之举"
+          }
+        ]
+      }
+    ]
+  },
+  "automne": {
+    "breakdown": {
+      "formula": "拉丁语 autumnus（秋季、收获季）→ 古法语 automne → 现代法语 automne（字母 m 不发音）",
+      "latin": "拉丁语 autumnus（秋天）",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "autumn",
+        "note": "英语 autumn 正是从古法语借去的！有趣的是两门语言刚好「反向静音」：英语 autumn 末尾 n 不发音，法语 automne 则是中间 m 不发音，干脆读成 [o.tɔn]！"
+      }
+    ],
+    "memoryImage": "满街金黄落叶盖住了单词里的那个字母 m：念 automne 时直接跳过 m 读 [o.tɔn]（像 *autonne*）；可一旦长出形容词 automnal（秋日的），藏在叶底的 m 又会冒出头来清晰发音 [o.tɔm.nal]！",
+    "simpleTip": "阳性名词（un automne）——法语四季全都是阳性！（le printemps, l’été, l’automne, l’hiver）。介词口诀：en automne（与 en été / en hiver 统一用 en，唯独春天用 au printemps！）；读音 [o.tɔn]，切记 m 静音！",
+    "family": [
+      {
+        "word": "automnal",
+        "zh": "秋天的、秋日的",
+        "relation": "派生形容词",
+        "note": "阴性 automnale，复数 automnaux（这里字母 m 要发音！）"
+      },
+      {
+        "word": "le printemps",
+        "zh": "春天",
+        "relation": "同族词",
+        "note": "阳性，唯一用 au 的季节（au printemps）"
+      },
+      {
+        "word": "un été",
+        "zh": "夏天",
+        "relation": "同族词",
+        "note": "阳性，在夏天用 en été"
+      },
+      {
+        "word": "un hiver",
+        "zh": "冬天",
+        "relation": "同族词",
+        "note": "阳性，在冬天用 en hiver"
+      }
+    ]
+  },
+  "avenir": {
+    "breakdown": {
+      "formula": "短语 le temps à venir（将要到来的时间）省略 le temps 后凝合 → l’avenir（未来、前途）",
+      "latin": "拉丁语 ad（向、将）+ venīre（到来）",
+      "parts": [
+        {
+          "piece": "a-",
+          "meaning": "将要、朝向（介词 à）",
+          "en": "to"
+        },
+        {
+          "piece": "venir",
+          "meaning": "到来（拉丁语 venīre）",
+          "en": "come (advent / event)"
+        }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "future / prospects",
+        "note": "法语用极富诗意的构词直译「未来」——就是 à venir（将要到来的）！词根 *ven-* 与英语 *advent（到来）*、*event（事件）*、*avenue（大道）* 同源。"
+      }
+    ],
+    "memoryImage": "把 l’avenir 轻轻一拆，原来就是 à venir（即将走来的）！还没走到面前的岁月是「未来」，摆在年轻人面前敞亮的人生道路就是「前途、发展前景」（un métier d’avenir 有前途的职业），提醒自己吸取教训则说 à l’avenir（「今后、以后再也不……」）。",
+    "simpleTip": "阳性名词（un avenir / l’avenir）（由动词不定式转化来的法语名词全为阳性，如 le sourire、le pouvoir）。核心搭配：à l’avenir（今后、以后）、d’avenir（有前景的）、avoir de l’avenir（大有前途）；注意 avenir 只作名词，作形容词「未来的」必须用 futur！",
+    "family": [
+      {
+        "word": "venir",
+        "zh": "来、到来",
+        "relation": "同族词",
+        "note": "直接构成 avenir 的动词基词"
+      },
+      {
+        "word": "devenir",
+        "zh": "变成、成为",
+        "relation": "同族词",
+        "note": "同根高频动词（de- + venir）"
+      },
+      {
+        "word": "un événement",
+        "zh": "事件、重要活动",
+        "relation": "同族词",
+        "note": "ex- + venir（走出来的事 → 事件）"
+      },
+      {
+        "word": "le futur",
+        "zh": "未来；将来时（兼形容词「未来的」）",
+        "relation": "同族词",
+        "note": "常与 avenir 辨析的近义词"
+      },
+      {
+        "word": "le passé",
+        "zh": "过去",
+        "relation": "反义词",
+        "note": "时间轴上的反义名词"
+      }
+    ],
+    "contrast": {
+      "title": "l’avenir vs le futur（都叫「未来」，区别在哪？）",
+      "items": [
+        {
+          "fr": "l’avenir",
+          "zh": "未来、前途、前景（仅作名词）",
+          "diff": "带有人生规划、命运、发展潜力与感情色彩（penser à son avenir 考虑前途；un projet d’avenir；à l’avenir 今后）"
+        },
+        {
+          "fr": "le futur",
+          "zh": "未来、将来时（可作形容词「未来的」）",
+          "diff": "偏客观时间轴与语法时态（le futur simple 简单将来时），且只有 futur 能直接当形容词（mon futur appartement 我未来的公寓）"
+        }
+      ]
+    }
+  },
+  "avenue": {
+    "breakdown": {
+      "formula": "古法语动词 avenir（走近、到达，源自拉丁语 advenīre）的阴性过去分词 → avenue（通往某处的宽敞来路 → 大街、林荫大道）",
+      "latin": "拉丁语 advenīre（抵达、走近：ad- + venīre）",
+      "parts": [
+        {
+          "piece": "a-",
+          "meaning": "朝向（拉丁语 ad-）",
+          "en": "ad- (toward)"
+        },
+        {
+          "piece": "venu-e",
+          "meaning": "抵达的、通往的（venir 阴性过去分词）",
+          "en": "come / arrived"
+        }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "avenue",
+        "note": "英语直接借自法语，拼写一模一样，连比喻义「途径」都共享！注意法语读 [av.ny]，且在法国城市路牌上，une avenue 通常比普通 *une rue* 更宽敞气派，多植行道树（比如巴黎香榭丽舍大街 *l’avenue des Champs-Élysées*）！"
+      }
+    ],
+    "memoryImage": "画一条两旁种满高大梧桐树的宽阔笔直大道，一直「通往（ad-venīre）」城堡大门或凯旋门——它最初正是通向庄园的「来路」，后来成为法国大城市最气派的林荫大街！记住它和楼上的 *l’avenir* 其实是亲兄妹，都从 *ad- + venir* 生长出来！",
+    "simpleTip": "阴性名词（une avenue）（以过去分词阴性 -ue 构成的法语名词全为阴性，如 une vue、une issue）。报地址常省略冠词：J’habite avenue Victor-Hugo，说「在这条大街上」常用 dans / sur cette avenue。",
+    "family": [
+      {
+        "word": "venir",
+        "zh": "来、到来",
+        "relation": "同族词",
+        "note": "最底层词源动词"
+      },
+      {
+        "word": "une rue",
+        "zh": "街道、马路",
+        "relation": "同族词",
+        "note": "最常见的普通城市街道名"
+      },
+      {
+        "word": "un boulevard",
+        "zh": "林荫大道、环城大道",
+        "relation": "同族词",
+        "note": "原指拆除古城墙修筑的宽阔大道"
+      },
+      {
+        "word": "une place",
+        "zh": "广场；位置",
+        "relation": "同族词",
+        "note": "多条 avenue 常交汇于一座 place"
+      }
+    ],
+    "contrast": {
+      "title": "une rue vs une avenue vs un boulevard（法国三大路牌辨析）",
+      "items": [
+        {
+          "fr": "une rue",
+          "zh": "街道、马路",
+          "diff": "最普遍的城市道路，宽窄不限，住宅商业街最常见"
+        },
+        {
+          "fr": "une avenue",
+          "zh": "大街、林荫大道",
+          "diff": "通常较宽阔、常栽行道树，往往笔直通向重要广场或地标（l’avenue des Champs-Élysées）"
+        },
+        {
+          "fr": "un boulevard",
+          "zh": "环城大道、宽阔主干道",
+          "diff": "源自荷兰语城防堡垒（bolwerk），原是在拆毁古城墙的原址上修出的超宽林荫干道（le boulevard Haussmann）"
+        }
+      ]
+    }
+  },
+  "avion": {
+    "breakdown": {
+      "formula": "拉丁语 avis（鸟）+ 法语阳性名词后缀 -on → 法国先驱 Clément Ader 1890 年造词 avion（飞机）",
+      "latin": "拉丁语 avis（鸟）",
+      "parts": [
+        {
+          "piece": "avi-",
+          "meaning": "鸟（拉丁语 avis）",
+          "en": "aviation / aviary"
+        },
+        {
+          "piece": "-on",
+          "meaning": "名词后缀（多阳性）",
+          "en": "-on"
+        }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "aviation / aviator",
+        "note": "英语 aviation（航空）、aviator（飞行员） 全部源自法语与拉丁语词根 *avis（鸟）*！英语管飞机叫 airplane/aeroplane，而法国航空先驱阿代尔在 1890 年直接把它浪漫地命名为「大鸟（avion）」！"
+      }
+    ],
+    "memoryImage": "1890 年，法国发明家克莱芒·阿代尔（Clément Ader）仿照蝙蝠与飞鸟的翅膀造出蒸汽飞行器，干脆借拉丁语里的「鸟（*avis*）」给它取名 avion！以后一想到「钢铁巨鸟」，既牢记词源，又记住它和飞鸟 *un oiseau* 一样是阳性名词！",
+    "simpleTip": "阳性名词（un avion）——千万别被元音开头省音 *l’avion* 迷惑，它是阳性（un grand avion）！乘飞机 = en avion；搭飞机 = prendre l’avion；航空邮寄 = par avion。",
+    "family": [
+      {
+        "word": "un aéroport",
+        "zh": "机场",
+        "relation": "同族词",
+        "note": "aéro-（空气）+ port（港口）"
+      },
+      {
+        "word": "un vol",
+        "zh": "航班、飞行",
+        "relation": "同族词",
+        "note": "动词 voler（飞）派生名词（un vol direct 直飞航班）"
+      },
+      {
+        "word": "un billet",
+        "zh": "机票、车票",
+        "relation": "同族词",
+        "note": "常见搭配 un billet d’avion（机票）"
+      },
+      {
+        "word": "un oiseau",
+        "zh": "鸟",
+        "relation": "同族词",
+        "note": "隐藏同源词！oiseau 竟也出自拉丁语 avis 的小词 *avicellus！"
+      }
+    ]
+  },
+  "avis": {
+    "breakdown": {
+      "formula": "古法语短语 à vis（在我眼前/在我看来，vis ← 拉丁语 vīsus 视野/面容）→ 凝合为名词 avis",
+      "latin": "拉丁语 ad（向）+ vīsus（看见、视像，源自 vidēre「看」）",
+      "parts": [
+        {
+          "piece": "a-",
+          "meaning": "在……看来（介词 à）",
+          "en": "to / at"
+        },
+        {
+          "piece": "vis",
+          "meaning": "所见、视野（拉丁语 vīsus，同 visage 脸庞）",
+          "en": "vision / view"
+        }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "advice",
+        "note": "同源但容易偏义！英语 advice 借自中古法语 *advis*，主要指「建议、忠告」（法语建议更常用 un conseil）；而法语 un avis 首要含义是「意见、看法（opinion）」（À mon avis 在我看来），还高频指「公告/通知（notice）」和网购「评价（reviews）」！"
+      }
+    ],
+    "memoryImage": "古法语里说 *ce m’est à vis*，字面就是「摆在我眼前看起来是这样」——把眼里所见说给别人听，就是你的「看法、观点」（donner son avis）；把重要消息贴在门口让所有人一眼看见，就是楼道里的「通知、通告」（afficher un avis）和快递员塞进信箱的「投递通知单」（un avis de passage）！",
+    "simpleTip": "阳性名词（un avis），词尾 -s 永远静音（读 [a.vi]），单复数同形（un avis / des avis）！讨论必备万能开场白：À mon avis, …（在我看来……）；给实用建议别忘了优先用 un conseil。",
+    "family": [
+      {
+        "word": "un conseil",
+        "zh": "建议、忠告",
+        "relation": "同族词",
+        "note": "最常与 avis 辨析的词（给具体行动建议用 conseil）"
+      },
+      {
+        "word": "une opinion",
+        "zh": "观点、见解",
+        "relation": "同族词",
+        "note": "更偏重立场、态度或民意调查（l’opinion publique）"
+      },
+      {
+        "word": "un visage",
+        "zh": "脸庞、面容",
+        "relation": "同族词",
+        "note": "同出古法语 vis（面容/视野）"
+      },
+      {
+        "word": "voir",
+        "zh": "看见",
+        "relation": "同族词",
+        "note": "最底层拉丁语同根动词（vidēre）"
+      },
+      {
+        "word": "un préavis",
+        "zh": "提前通知、解约预告期",
+        "relation": "派生名词",
+        "note": "pré-（提前）+ avis（通知），租房退租与辞职极高频！"
+      }
+    ],
+    "contrast": {
+      "title": "un avis vs un conseil vs une opinion",
+      "items": [
+        {
+          "fr": "un avis",
+          "zh": "看法、意见；专业诊断；通知/评价",
+          "diff": "日常说「我觉得/你觉得怎么样」最自然（À mon avis / Quel est ton avis ?），也指餐馆网购的用户评价与官方公告"
+        },
+        {
+          "fr": "un conseil",
+          "zh": "建议、忠告、指点",
+          "diff": "强调告诉对方「应该怎么做」的实用指导（donner un bon conseil 给个好建议），对应英语 advice"
+        },
+        {
+          "fr": "une opinion",
+          "zh": "观点、立场、舆论",
+          "diff": "偏重较为固定或带有立场的政治、社会或价值判断（avoir une opinion sur un sujet）"
+        }
+      ]
+    },
+    "derivedCollocations": [
+      {
+        "word": "un avis",
+        "pos": "阳性名词",
+        "intro": "从日常聊天到法国生活文书的四大必会搭配：",
+        "items": [
+          {
+            "fr": "à mon avis / changer d’avis",
+            "zh": "在我看来 / 改变主意"
+          },
+          {
+            "fr": "demander un avis médical",
+            "zh": "征询医生的专业意见"
+          },
+          {
+            "fr": "lire les avis des clients",
+            "zh": "查看顾客评价（餐馆、网购）"
+          },
+          {
+            "fr": "un avis de passage",
+            "zh": "（邮局/快递）投递未果通知单"
+          }
+        ]
+      }
+    ]
+  },
+  "bac": {
+    "breakdown": {
+      "formula": "同形异源双义词：① 容器/渡船 ← 低地拉丁语 baccus / 荷兰语 bak（浅槽、平底器皿）；② 高考 ← baccalauréat 的日常缩略语",
+      "latin": "容器/渡船义源自中世纪拉丁语 baccus（水槽/平底渡船）；考试义为 baccalauréat 简称",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "back",
+        "note": "拼写撞脸假朋友！和英语表示「背部/回来」的 back 毫无关系：容器义对应英语 bin / tray / tub（以及河道平底渡船 ferry），而法国校园里一提 le bac 几乎全都指「法国高考」！",
+        "falseFriend": true
+      }
+    ],
+    "memoryImage": "记住 un bac 掌管着两个完全不同的世界：在家和街头，它是一个敞口方槽——垃圾分类回收桶（un bac de tri / le bac jaune）、冰箱制冰格（un bac à glaçons）、儿童沙坑（un bac à sable），放大漂在河面上还能载汽车过河（le bac 摆渡船）；而一旦跨进法国高中，passer le bac 立刻变成牵动全法高中生的「高考」！",
+    "simpleTip": "阳性名词（un bac），词尾字母 c 必须清晰发音 [bak]！看到 un bac à / de + 物品 先按「盛放……的盒/桶/槽」理解；看到 passer / réviser / avoir le bac 就是「考/复习/考过法国高考」。",
+    "family": [
+      {
+        "word": "un baccalauréat",
+        "zh": "法国高中毕业会考及文凭",
+        "relation": "同族词",
+        "note": "考试义 le bac 的正式全称"
+      },
+      {
+        "word": "une poubelle",
+        "zh": "垃圾桶",
+        "relation": "同族词",
+        "note": "生活垃圾桶常与回收桶 un bac de tri 并提"
+      },
+      {
+        "word": "trier",
+        "zh": "分类、分拣",
+        "relation": "同族词",
+        "note": "垃圾分类高频动词（trier les déchets dans le bon bac）"
+      },
+      {
+        "word": "un bateau",
+        "zh": "船",
+        "relation": "同族词",
+        "note": "渡船义 un bac 的上位交通工具词"
+      }
+    ],
+    "derivedCollocations": [
+      {
+        "word": "un bac",
+        "pos": "阳性名词",
+        "intro": "法国家庭、出行与校园里最高频的实用搭配：",
+        "items": [
+          {
+            "fr": "un bac jaune / un bac de tri",
+            "zh": "黄色回收桶 / 垃圾分类桶"
+          },
+          {
+            "fr": "un bac à glaçons / un bac à sable",
+            "zh": "制冰格 / （公园）儿童沙坑"
+          },
+          {
+            "fr": "passer / réussir le bac",
+            "zh": "参加法国高考 / 考过法国高考"
+          },
+          {
+            "fr": "prendre le bac",
+            "zh": "乘平底渡船过河"
+          }
+        ]
+      }
+    ]
+  },
+  "baccalauréat": {
+    "breakdown": {
+      "formula": "中世纪拉丁语 baccalārius（见习骑士/初级学者）受 bāca laureā（月桂浆果花环）联想改形 → baccalaureātus → 法语 baccalauréat",
+      "latin": "中世纪拉丁语 baccalaureātus（由 baccalārius 受月桂冠 bāca laureā 民间词源影响而成）",
+      "parts": [
+        {
+          "piece": "bacca-lauré-",
+          "meaning": "月桂浆果桂冠（中世纪对 bachelier 的雅化联想）",
+          "en": "laurel berry / bachelor"
+        },
+        {
+          "piece": "-at",
+          "meaning": "学位、头衔或资格后缀（多阳性）",
+          "en": "-ate"
+        }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "bachelor’s degree",
+        "note": "著名学历层级假朋友！在法国，le baccalauréat（简称 le bac） 是高中毕业会考及文凭（升大学的全国门槛，相当于高考），绝不是大学本科！法国大学本科学位叫 une licence（Bac+3）！（注：在加拿大魁北克，baccalauréat 才指大学本科，读文章时看清地区！）",
+        "falseFriend": true
+      }
+    ],
+    "memoryImage": "中世纪学者机灵地把初级学位 *bachelier* 和象征荣耀的「月桂浆果花环（*bacca + laurea*）」联系到了一起——法国把这顶古老的桂冠留给了高中毕业大考：每年六月全法高中生写完哲学考试、闯过各科笔试口试，拿到 le baccalauréat（口语都叫 le bac），简历里的 Bac+3（本科）、Bac+5（硕士） 也全都从它算起！",
+    "simpleTip": "阳性名词（un baccalauréat），词尾 -t 不发音，读 [ba.ka.lɔ.ʁe.a]。法国文凭换算速记：le bac = 高中毕业会考；une licence (Bac+3) = 本科；un master (Bac+5) = 硕士！「参加考试」用 passer，「考过」才用 réussir / avoir！",
+    "family": [
+      {
+        "word": "un bac",
+        "zh": "法国高考（高频简称）",
+        "relation": "同族词",
+        "note": "日常对话 90% 以上直接简称 le bac"
+      },
+      {
+        "word": "un bachelier",
+        "zh": "高中毕业会考合格者（阴性 une bachelière）",
+        "relation": "同族词",
+        "note": "中世纪拉丁语 baccalārius 的法语直系后代"
+      },
+      {
+        "word": "un lycée",
+        "zh": "法国高中",
+        "relation": "同族词",
+        "note": "备考 baccalauréat 的三年制中学"
+      },
+      {
+        "word": "une licence",
+        "zh": "法国大学本科学位（Bac+3）",
+        "relation": "同族词",
+        "note": "最常与 baccalauréat 混淆的学位名"
+      },
+      {
+        "word": "un diplôme",
+        "zh": "文凭、毕业证",
+        "relation": "同族词",
+        "note": "上位通用词"
+      }
+    ],
+    "contrast": {
+      "title": "un baccalauréat vs une licence（法国学历防踩坑）",
+      "items": [
+        {
+          "fr": "un baccalauréat",
+          "zh": "法国高中毕业会考及文凭（简称 le bac）",
+          "diff": "高中毕业时考取，是进入法国大学的第一道门槛（约等同高考）；仅在魁北克指大学本科"
+        },
+        {
+          "fr": "une licence",
+          "zh": "法国大学本科学位（Bac+3）",
+          "diff": "考完 bac 后在大学读满三年获得的学士文凭，才是真正的「大学本科」"
+        }
+      ]
+    }
+  },
+  "baguette": {
+    "breakdown": {
+      "formula": "拉丁语 baculum（棍、杖）→ 意大利语 bacchetta（小棍）→ 16 世纪借入法语 baguette",
+      "latin": "拉丁语 baculum（棍、手杖）→ 意大利语 bacchetta（细长小棍）",
+      "parts": [
+        {
+          "piece": "bagu-",
+          "meaning": "细棍、杆（意大利语 bacchio < 拉丁语 baculum）",
+          "en": "rod / staff"
+        },
+        {
+          "piece": "-ette",
+          "meaning": "表小巧的阴性后缀",
+          "en": "-ette"
+        }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "baguette",
+        "note": "半假朋友/词义窄化提醒！英语借走 baguette 后几乎只留了「法棍面包」一义；但在法语里它字面就是「细长的小棍」，所以中餐的筷子（des baguettes）、魔法师的魔杖（une baguette magique）、指挥棒和鼓槌统统都叫 baguette！",
+        "falseFriend": true
+      },
+      {
+        "en": "bacillus",
+        "note": "趣味拉丁同源桥：拉丁语 *baculum*（棍）的小词 *bacillus*（小细棒）正是英语与医学里「杆菌（bacillus）」的来源！"
+      }
+    ],
+    "memoryImage": "先别急着走进面包店，闭眼画一根「细长轻巧的小木棍」：揉进面团烤得外皮嘎嘣脆，它是法国人的灵魂「法棍（une baguette）」；两根并排拿在指间夹菜，秒变一双「筷子（des baguettes）」；往空中轻轻一挥，又能变身童话里的「魔法棒（une baguette magique）」！",
+    "simpleTip": "阴性名词（une baguette）（-ette 结尾皆阴性！）。在餐厅要筷子切记用复数 des baguettes（一根夹不起菜！）；在法国面包店点口碑最好的传统工艺法棍可以地道地说：« Une baguette tradition, s’il vous plaît ! »",
+    "family": [
+      {
+        "word": "le pain",
+        "zh": "面包",
+        "relation": "同族词",
+        "note": "法棍全称即 une baguette de pain"
+      },
+      {
+        "word": "une boulangerie",
+        "zh": "面包店",
+        "relation": "同族词",
+        "note": "每天清晨飘出法棍香的地方"
+      },
+      {
+        "word": "un croissant",
+        "zh": "牛角面包、可颂",
+        "relation": "同族词",
+        "note": "法式烘焙店的另一位国民明星"
+      },
+      {
+        "word": "une fourchette",
+        "zh": "餐叉",
+        "relation": "同族词",
+        "note": "同样以 -ette 结尾的阴性餐具词"
+      }
+    ],
+    "derivedCollocations": [
+      {
+        "word": "une baguette",
+        "pos": "阴性名词",
+        "intro": "记住一根「细长小棍」在法语里撑起的四大日常场景：",
+        "items": [
+          {
+            "fr": "une baguette tradition / une demi-baguette",
+            "zh": "传统工艺法棍 / 半根法棍"
+          },
+          {
+            "fr": "manger avec des baguettes",
+            "zh": "用筷子吃饭（必用复数！）"
+          },
+          {
+            "fr": "une baguette magique",
+            "zh": "魔法棒、魔杖（比喻「灵丹妙药」）"
+          },
+          {
+            "fr": "une baguette de chef d’orchestre / de batterie",
+            "zh": "乐队指挥棒 / 架子鼓鼓槌"
+          }
+        ]
+      }
+    ]
+  },
+  "banlieue": {
+    "breakdown": {
+      "formula": "古法语 ban（市镇或领主的法令管辖权）+ lieue（古代距离单位「里格」，约 4 公里）→ banlieue（城外一里格管辖圈 → 郊区）",
+      "latin": "法兰克语 *bann（政令、管辖权）+ 晚期拉丁语 leuca（高卢语源长度单位「里格」）",
+      "parts": [
+        {
+          "piece": "ban",
+          "meaning": "法令、管辖权（法兰克语 *bann）",
+          "en": "ban (edict)"
+        },
+        {
+          "piece": "lieue",
+          "meaning": "里格（约 4 公里长度单位，与 lieu「地点」异源！）",
+          "en": "league (distance)"
+        }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "ban / league",
+        "note": "两个古词根都在英语里活蹦乱跳！前半段 ban 与英语 *ban*（禁令/布告）同源，后半段 lieue 与英语 *league*（里格，如《海底两万里》Twenty Thousand Leagues）同源——拼在一起正是「城市法令管辖的一里格范围」！"
+      }
+    ],
+    "memoryImage": "回到中世纪城墙边：城主颁布法令（*ban*），规定城墙外方圆一里格（*lieue*，约四公里）的周边地带都归本城管辖——这圈紧贴城市的「外环」就是 la banlieue（郊区）！注意词尾是阴性距离单位 lieue（带 -e），并不是阳性名词 *un lieu*（地点）哦！",
+    "simpleTip": "阴性名词（une banlieue），拼写别漏末尾的 -e！说「住在郊区」固定用介词 en：habiter en banlieue（如 en banlieue parisienne 巴黎郊区）；注意法国的 banlieue 既包含幽静富裕的近郊小镇，在新闻复数 *les banlieues* 中也常指大城市外围住宅社区。",
+    "family": [
+      {
+        "word": "un banlieusard",
+        "zh": "郊区居民（阴性 une banlieusarde）",
+        "relation": "派生名词",
+        "note": "词尾 -ard 略带口语或微调侃色彩"
+      },
+      {
+        "word": "une ville",
+        "zh": "城市",
+        "relation": "同族词",
+        "note": "banlieue 依附环绕的中心城市"
+      },
+      {
+        "word": "un centre-ville",
+        "zh": "市中心",
+        "relation": "反义词",
+        "note": "地理与通勤上的直接对立词"
+      },
+      {
+        "word": "une campagne",
+        "zh": "乡村、农村",
+        "relation": "同族词",
+        "note": "易混对比：郊区仍是城镇化地带，乡村才有农田牧场"
+      },
+      {
+        "word": "un quartier",
+        "zh": "街区、社区",
+        "relation": "同族词",
+        "note": "城市内部的片区，比 banlieue 更贴近城区划分"
+      }
+    ],
+    "contrast": {
+      "title": "une banlieue vs une campagne vs un quartier",
+      "items": [
+        {
+          "fr": "une banlieue",
+          "zh": "郊区、城郊",
+          "diff": "大城市行政边界外围的卫星城与近郊地带，仍属城市通勤圈（en banlieue）"
+        },
+        {
+          "fr": "une campagne",
+          "zh": "乡村、农村",
+          "diff": "远离城市的田野、村庄和自然风光（à la campagne）"
+        },
+        {
+          "fr": "un quartier",
+          "zh": "街区、社区",
+          "diff": "城市内部的某一片生活区（un quartier calme / le Quartier latin）"
+        }
+      ]
+    }
+  },
+  "bateau": {
+    "breakdown": {
+      "formula": "古英语 bāt（船）→ 借入古法语 batel（小船）→ 词尾 -el 演变为 -eau → 现代法语 bateau",
+      "latin": "日耳曼语源（经古英语 bāt 借入古法语，加小词后缀 -el → -eau）",
+      "parts": [
+        {
+          "piece": "bat-",
+          "meaning": "船（同古英语 bāt）",
+          "en": "boat"
+        },
+        {
+          "piece": "-eau",
+          "meaning": "古法语小词后缀（原 -el，复数 -eaux）",
+          "en": "(diminutive)"
+        }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "boat",
+        "note": "实打实的亲兄弟同源词！古法语从古英语 *bāt* 借来后加了个小词尾巴变成 *batel*，随后按法语经典音变把 -el 滑成了圆润的 -eau（正如 *chastel → château*）！"
+      }
+    ],
+    "memoryImage": "一艘在塞纳河上载着游客看铁塔的游船（un bateau-mouche），既能指轻巧小木舟，也能泛指轮船、渡轮；最逗的是法国人口语还把 bateau 当形容词用——说一句 une question bateau 或 une phrase bateau，意思是「老掉牙的套话、毫无新意的陈词滥调」，就像人人天天坐的普通班船一样平淡无奇！",
+    "simpleTip": "阳性名词（un bateau），-eau 结尾名词（除 l’eau 水、la peau 皮肤等极少数外）全为阳性，且复数加 -x：des bateaux！交通方式说 en bateau（乘船），开船玩水叫 faire du bateau。",
+    "family": [
+      {
+        "word": "un port",
+        "zh": "港口",
+        "relation": "同族词",
+        "note": "船只停靠出发的地方"
+      },
+      {
+        "word": "la mer",
+        "zh": "大海、海洋",
+        "relation": "同族词",
+        "note": "航海高频场景词"
+      },
+      {
+        "word": "naviguer",
+        "zh": "航行、驾船；上网浏览",
+        "relation": "同族词",
+        "note": "拉丁语 nāvis（船）同源动词"
+      },
+      {
+        "word": "un marin",
+        "zh": "水手、船员；海洋的",
+        "relation": "同族词",
+        "note": "船上工作的人"
+      },
+      {
+        "word": "un navire",
+        "zh": "大船、轮船、舰船",
+        "relation": "同族词",
+        "note": "较正式的书面大船用词（un bateau 日常最通用）"
+      }
+    ]
+  },
+  "belge": {
+    "breakdown": {
+      "formula": "拉丁语 Belga / Belgae（古高卢东北部比利时部落联盟）→ 法语 belge（比利时的；比利时人）",
+      "latin": "拉丁语 Belgae（凯撒《高卢战记》中记载的古高卢东北部族群）",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "Belgian",
+        "note": "完全同源！比英语更省事的是，法语 belge 本身以 -e 结尾，阳性阴性完全同形（un film belge / une ville belge），不用费心记变体！"
+      }
+    ],
+    "memoryImage": "脑海里摆出一张香喷喷的比利时美食漫画桌：焦脆华夫饼（une gaufre belge）、丝滑巧克力（du chocolat belge）、金黄薯条和《丁丁历险记》漫画（la bande dessinée belge）——小写是「比利时的」，把首字母抬高写成 un Belge / une Belge 就成了「比利时人」！",
+    "simpleTip": "阳阴同形（belge / belges）。切记国籍词铁律：形容词永远小写（un accent belge 比利时口音），指人名词首字母大写（un / une Belge）；趣味冷知识：比利时法语里 70 读 *septante*、90 读 *nonante*，比法国标准数词好算多了！",
+    "family": [
+      {
+        "word": "la Belgique",
+        "zh": "比利时",
+        "relation": "同族词",
+        "note": "对应阴性国名（在比利时用 en Belgique）"
+      },
+      {
+        "word": "français",
+        "zh": "法国的；法语；法国人",
+        "relation": "同族词",
+        "note": "紧邻且共享法语的邻国国籍词"
+      },
+      {
+        "word": "suisse",
+        "zh": "瑞士的；瑞士人",
+        "relation": "同族词",
+        "note": "同样阳阴同形的法语区欧洲邻国词"
+      },
+      {
+        "word": "européen",
+        "zh": "欧洲的；欧洲人",
+        "relation": "同族词",
+        "note": "比利时首都布鲁塞尔正是欧盟总部所在地"
+      }
+    ]
+  },
+  "belgique": {
+    "breakdown": {
+      "formula": "拉丁语 (Gallia) Belgica（古罗马「比利时高卢」行省，源自族群名 Belgae）→ 法语阴性国名 la Belgique",
+      "latin": "拉丁语 Belgica（源于古代族群名 Belgae）",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "Belgium",
+        "note": "完全同源，只差国名拉丁化后缀：英语用了拉丁中性词尾 -ium，法语则用了阴性词尾 -ique！"
+      }
+    ],
+    "memoryImage": "在法国正北方画出一个精致的双语邻国——北面说荷兰语、南面说醇厚法语，首都布鲁塞尔（Bruxelles）既有欧盟总部也有丁丁壁画。国名以 -e 结尾，稳稳站进阴性国家队伍（la Belgique），去玩、居住一律用 en Belgique！",
+    "simpleTip": "阴性专名（la Belgique）。国家介词三件套：在/去比利时 = en Belgique；来自比利时 = de Belgique（不加冠词，如 du chocolat de Belgique）；作主语或泛指国家加定冠词（La Belgique est connue pour ses bandes dessinées）。",
+    "family": [
+      {
+        "word": "belge",
+        "zh": "比利时的；un/une Belge 比利时人",
+        "relation": "派生形容词",
+        "note": "阳阴同形，形容词小写、人称大写"
+      },
+      {
+        "word": "la France",
+        "zh": "法国",
+        "relation": "同族词",
+        "note": "南面邻国（同样阴性，en France）"
+      },
+      {
+        "word": "la Suisse",
+        "zh": "瑞士",
+        "relation": "同族词",
+        "note": "另一欧洲法语区阴性国名（en Suisse）"
+      },
+      {
+        "word": "l’Europe",
+        "zh": "欧洲",
+        "relation": "同族词",
+        "note": "所在大洲"
+      }
+    ]
+  },
+  "besoin": {
+    "breakdown": {
+      "formula": "古日耳曼加强前缀 be- + soin（照料、操心，源自法兰克语 *sunnja）→ 古法语 besoing → 现代 besoin",
+      "latin": "法兰克语 *bisunnija（源于 *sunnja「关切、操心、紧要之事」，与 soin 同根）",
+      "parts": [
+        {
+          "piece": "be-",
+          "meaning": "古日耳曼语加强前缀",
+          "en": "be-"
+        },
+        {
+          "piece": "soin",
+          "meaning": "照料、操心、关切",
+          "en": "care / concern"
+        }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "need",
+        "note": "语义精准对应英语 need，但语法结构截然不同！英语把 need 直接当动词（I need help），法语则用「拥有一份需要」的名词短语：avoir besoin de + 名词/不定式（J’ai besoin d’aide）！"
+      }
+    ],
+    "memoryImage": "把 besoin 拆开一看，里面竟然端端正正藏着 soin（照料、挂心）！心里一直操心挂念着（*be-soin*）眼下欠缺的东西，就成了「需要、需求」。记住在法语里，「需要」不是动作，而是怀里揣着的一份需求，所以永远牵手 avoir：*J’ai besoin de vacances !*（我需要放假！）",
+    "simpleTip": "阳性名词（un besoin），全法语最高频短语之一：avoir besoin de + 名词/不定式（泛指不可数或抽象名词常省冠词，如 *avoir besoin d’aide / de temps*；具体事物保留冠词，如 *avoir besoin d’un stylo*）；固定表达：au besoin / en cas de besoin（必要时、万一需要）。",
+    "family": [
+      {
+        "word": "un soin",
+        "zh": "照顾、护理、细心",
+        "relation": "同族词",
+        "note": "就藏在 besoin 后半截里的同根词！"
+      },
+      {
+        "word": "soigner",
+        "zh": "照料、治疗、精心打理",
+        "relation": "同族词",
+        "note": "与 soin / besoin 同出法兰克语 *sunnja"
+      },
+      {
+        "word": "une envie",
+        "zh": "想要、渴望、兴致",
+        "relation": "同族词",
+        "note": "高频对比：avoir besoin de（客观需要）vs avoir envie de（主观想）"
+      },
+      {
+        "word": "nécessaire",
+        "zh": "必要的、必需的",
+        "relation": "同族词",
+        "note": "近义高频形容词"
+      },
+      {
+        "word": "manquer",
+        "zh": "缺乏、缺少",
+        "relation": "同族词",
+        "note": "表达「缺某物」时的关联高频动词"
+      }
+    ],
+    "contrast": {
+      "title": "avoir besoin de vs avoir envie de（需要 vs 想要）",
+      "items": [
+        {
+          "fr": "un besoin",
+          "zh": "需要、必需（avoir besoin de）",
+          "diff": "强调客观上的缺乏或必要性（J’ai besoin de dormir / d’un nouveau passeport 我需要睡觉/办新护照）"
+        },
+        {
+          "fr": "une envie",
+          "zh": "想要、渴望（avoir envie de）",
+          "diff": "强调主观兴致、嘴馋或愿望（J’ai envie d’une glace / d’aller au cinéma 我想吃冰淇淋/去看电影）"
+        }
+      ]
+    },
+    "derivedCollocations": [
+      {
+        "word": "un besoin",
+        "pos": "阳性名词",
+        "intro": "A1 到 B2 每天都会用到的四大核心句型：",
+        "items": [
+          {
+            "fr": "avoir besoin de + 名词 / 不定式",
+            "zh": "需要……（J’ai besoin de ton aide）"
+          },
+          {
+            "fr": "pas besoin de + 不定式",
+            "zh": "不必、用不着（Pas besoin de courir !）"
+          },
+          {
+            "fr": "au besoin / en cas de besoin",
+            "zh": "必要时、万一有需要的话"
+          },
+          {
+            "fr": "les besoins quotidiens / être dans le besoin",
+            "zh": "日常基本需求 / 陷入经济困难"
+          }
+        ]
+      }
+    ]
+  },
+  "beurre": {
+    "breakdown": {
+      "formula": "古希腊语 boûs（牛）+ tyrós（奶酪）→ 拉丁语 būtȳrum → 古法语 burre → 现代法语 beurre",
+      "latin": "拉丁语 būtȳrum ← 古希腊语 βούτυρον（字面「牛奶酪」）",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "butter",
+        "note": "货真价实的同源双胞胎！两词同出拉丁语 *būtȳrum*（← 希腊语「牛 + 奶酪」）：英语 butter 留住了中间清脆的 t，法语口语千年演变中把 *t* 磨化掉了，缩成丝滑圆润的 beurre！"
+      }
+    ],
+    "memoryImage": "古希腊人初见北方民族用牛奶搅拌出的金黄油脂，直白地叫它「牛奶酪（*boûs + tyrós*）」！在法国厨房，一块微咸黄油（le beurre demi-sel）抹在热法棍上是绝对主角，也诞生了法语最接地气的可爱习语：mettre du beurre dans les épinards（字面「给菠菜里加点黄油」＝贴补家用、让日子过得更宽裕）！",
+    "simpleTip": "阳性名词（un beurre）——千万别被词尾 -e 骗成阴性！（连带记牢法式餐桌阳性 -e 三兄弟：le beurre 黄油、le fromage 奶酪、le sucre 糖！）。买菜做饭用部分冠词 du beurre；法国超市两大派别：beurre doux（无盐黄油）vs beurre demi-sel（半咸黄油）。",
+    "family": [
+      {
+        "word": "beurrer",
+        "zh": "涂黄油、在模具里抹黄油",
+        "relation": "派生动词",
+        "note": "派生形容词 beurré（涂了黄油的，如 une tartine beurrée）"
+      },
+      {
+        "word": "le lait",
+        "zh": "牛奶",
+        "relation": "同族词",
+        "note": "制作黄油的原料"
+      },
+      {
+        "word": "le fromage",
+        "zh": "奶酪",
+        "relation": "同族词",
+        "note": "同样以 -e 结尾的阳性乳制品名词"
+      },
+      {
+        "word": "la crème",
+        "zh": "奶油、鲜奶油",
+        "relation": "同族词",
+        "note": "注意 crème 为阴性，与阳性 beurre 区分"
+      },
+      {
+        "word": "une tartine",
+        "zh": "涂酱面包片",
+        "relation": "同族词",
+        "note": "法式经典早餐 une tartine de beurre（黄油面包片）"
+      }
+    ]
+  },
+  "bibliothèque": {
+    "breakdown": {
+      "formula": "古希腊语 biblio-（书）+ -thèque（储藏盒、存放处）→ 拉丁语 bibliothēca → 法语 bibliothèque",
+      "latin": "拉丁语 bibliothēca ← 古希腊语 βιβλιοθήκη（藏书之所）",
+      "parts": [
+        {
+          "piece": "biblio-",
+          "meaning": "书（古希腊语 biblíon，同 Bible）",
+          "en": "bibliography / Bible"
+        },
+        {
+          "piece": "-thèque",
+          "meaning": "放置处、馆、柜（古希腊语 thḗkē）",
+          "en": "-theque / apothecary"
+        }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "library",
+        "note": "法语头号经典假朋友陷阱！英语借书看书的 library 在法语里是 une bibliothèque；而法语里长得酷似 library 的 une librairie 其实是掏钱买书的「书店」！",
+        "falseFriend": true
+      },
+      {
+        "en": "bibliography / Bible",
+        "note": "真正的同源词桥！词头 biblio- 来自古希腊语「书（原指腓尼基港比布鲁斯进口的纸莎草卷）」，英语 *Bible*《圣经》和 *bibliography*「书目」都和它一家！"
+      }
+    ],
+    "memoryImage": "这个长词拆开竟然透明得像块玻璃：biblio-（书）+ -thèque（收纳盒/存放处）！放在城市街区里，它是安静明亮、免费借阅的公共「图书馆」（aller à la bibliothèque）；搬进你家客厅，它就是贴墙立着的那组「书柜、书架」（ranger ses livres dans la bibliothèque）；装进手机里，则是音乐与照片的「媒体库/资料库」！",
+    "simpleTip": "阴性名词（une bibliothèque）（凡 -thèque 结尾名词全为阴性，如 *une médiathèque, une discothèque*！）。别忘了它既指「图书馆」也指家里的「书柜/书架」；借书用动词 emprunter，买书才去 la librairie！",
+    "family": [
+      {
+        "word": "un bibliothécaire",
+        "zh": "图书管理员（阴性 une bibliothécaire）",
+        "relation": "派生名词",
+        "note": "阳阴同形，在图书馆工作的人"
+      },
+      {
+        "word": "une médiathèque",
+        "zh": "多媒体图书馆",
+        "relation": "同族词",
+        "note": "média + -thèque，法国各城市极其普及（可借书、DVD、唱片）"
+      },
+      {
+        "word": "une librairie",
+        "zh": "书店（买书的地方）",
+        "relation": "同族词",
+        "note": "经典假朋友对比词，切勿与 bibliothèque 混淆"
+      },
+      {
+        "word": "un livre",
+        "zh": "书",
+        "relation": "同族词",
+        "note": "核心关联词"
+      },
+      {
+        "word": "emprunter",
+        "zh": "借入、借书",
+        "relation": "同族词",
+        "note": "图书馆最高频动作：emprunter un livre à la bibliothèque"
+      }
+    ]
+  }
+}

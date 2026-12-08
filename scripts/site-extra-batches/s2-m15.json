@@ -1,0 +1,42 @@
+[
+  {
+    "key": "drap",
+    "lemma": "un drap",
+    "pos": "阳性名词",
+    "meaning": "床单（词尾 p 不发音，读 [dʁa]；常作复数 les draps）；也指厚呢绒布料（如 un drap de bain 大浴巾）",
+    "fr": "Chaque samedi matin, je change les draps du lit et j’aère bien la chambre.",
+    "zh": "每周六早上我都会换床单，并把卧室好好通风。",
+    "form": "draps",
+    "forms": ["drap", "draps"]
+  },
+  {
+    "key": "lessive",
+    "lemma": "une lessive",
+    "pos": "阴性名词",
+    "meaning": "洗衣服（整套洗衣家务：faire une lessive / la lessive）；洗衣液、洗衣粉（源自拉丁语 lixīva「碱水」）",
+    "fr": "Je dois acheter de la lessive au supermarché avant de lancer la machine ce soir.",
+    "zh": "今晚开洗衣机之前，我得去超市买点洗衣液。",
+    "form": "lessive",
+    "forms": ["lessive", "lessives"]
+  },
+  {
+    "key": "maîtresse",
+    "lemma": "une maîtresse",
+    "pos": "阴性名词",
+    "meaning": "小学女老师（maître 的阴性，法国小学生最常叫的称呼）；女主人（如宠物的主人）；情妇（旧/书面亦指能手）",
+    "fr": "Les enfants adorent leur nouvelle maîtresse parce qu’elle lit des histoires avec beaucoup d’humour.",
+    "zh": "孩子们都很喜欢他们的新女老师，因为她讲故事特别幽默。",
+    "form": "maîtresse",
+    "forms": ["maîtresse", "maîtresses"]
+  },
+  {
+    "key": "mythe",
+    "lemma": "un mythe",
+    "pos": "阳性名词",
+    "meaning": "神话、神话故事（源自古希腊语 mŷthos）；广泛流传却并不属实的「迷思、传说」（如 un mythe urbain 都市传说）",
+    "fr": "Au lycée, nous avons étudié plusieurs grands mythes grecs en cours de français.",
+    "zh": "上高中时，我们在法语课上学了好几则经典的希腊神话。",
+    "form": "mythes",
+    "forms": ["mythe", "mythes"]
+  }
+]

@@ -1,0 +1,180 @@
+{
+  "façon": {
+    "pos": "阴性名词",
+    "connection": "源自「做法（faire）」，指办事或表达的方式样子，并衍生出极高频的过渡短语 de toute façon（反正）与目的结构 de façon à。",
+    "senses": [
+      { "meaning": "方式、方法、样子", "pattern": "une façon de + 不定式 / de cette façon（以这种方式）", "fr": "J’aime beaucoup sa façon simple et claire d’expliquer les choses.", "zh": "我很喜欢他那种简洁明了的解释方式。", "form": "façon" },
+      { "meaning": "反正、无论如何（de toute façon）；以便（de façon à）", "pattern": "de toute façon / de façon à + 不定式", "fr": "Prends ton parapluie ; de toute façon, il ne pèse presque rien.", "zh": "带上伞吧，反正它几乎没什么重量。", "form": "façon" }
+    ]
+  },
+  "faculté": {
+    "pos": "阴性名词",
+    "connection": "原义是人具备的「能力、机能」，大学制度中专指传授某一学科的「学院/大学」（口语简称 la fac）。",
+    "senses": [
+      { "meaning": "（大学的）学院、系；综合大学（口语常简称 la fac）", "pattern": "la faculté de droit / de médecine / aller à la fac", "fr": "Elle étudie l’histoire à la faculté des lettres de Bordeaux.", "zh": "她在波尔多大学文学院学习历史。", "form": "faculté" },
+      { "meaning": "能力、机能、本领", "pattern": "avoir la faculté de + 不定式 / les facultés mentales", "fr": "Les jeunes enfants ont une incroyable faculté d’apprentissage.", "zh": "小孩子有着惊人的学习能力。", "form": "faculté" }
+    ]
+  },
+  "faim": {
+    "pos": "阴性名词",
+    "connection": "既指身体想吃东西的「饥饿」（固定用 avoir faim），也比喻对知识、成功等的「强烈渴望」。",
+    "senses": [
+      { "meaning": "饥饿、饿意（生理感受固定搭配 avoir faim）", "pattern": "avoir faim / avoir une petite faim / mourir de faim", "fr": "On fait une pause déjeuner ? Je commence à avoir vraiment faim.", "zh": "我们停下来吃午饭吧？我开始真觉得饿了。", "form": "faim" },
+      { "meaning": "（比喻）渴求、强烈欲望", "pattern": "avoir faim de + 抽象名词", "fr": "Cet étudiant curieux a une grande faim de découvertes.", "zh": "这个充满好奇心的学生对新发现有着强烈的渴望。", "form": "faim" }
+    ]
+  },
+  "famille": {
+    "pos": "阴性名词",
+    "connection": "从有血缘或婚姻纽带的「家庭、亲人」延伸到有共同渊源的「词族、语系、动植物科属」。",
+    "senses": [
+      { "meaning": "家庭、家人、亲族", "pattern": "en famille（全家一起）/ nom de famille（姓氏）", "fr": "Tous les étés, nous passons une semaine en famille au bord de la mer.", "zh": "每年夏天我们全家人都会一起去海边待一周。", "form": "famille" },
+      { "meaning": "族、类、系（语言、词汇、生物分类）", "pattern": "une famille de mots（词族）/ une famille de langues", "fr": "Regrouper les mots par famille aide beaucoup à les retenir.", "zh": "按词族归类整理单词对记忆大有帮助。", "form": "famille" }
+    ]
+  },
+  "femme": {
+    "pos": "阴性名词",
+    "connection": "读 [fam]；泛指成年女性「女人」，搭配领属限定词（ma / sa femme）则专指「妻子」。",
+    "senses": [
+      { "meaning": "女人、妇女、女性", "pattern": "une femme / une jeune femme", "fr": "Cette femme très souriante tient la petite librairie du coin.", "zh": "这位面带微笑的女士经营着街角那家小书店。", "form": "femme" },
+      { "meaning": "妻子、太太（配领属限定词）", "pattern": "ma / ta / sa femme", "fr": "Mon collègue part en voyage en Italie avec sa femme ce week-end.", "zh": "我同事这个周末要和他妻子一起去意大利旅行。", "form": "femme" }
+    ]
+  },
+  "fenêtre": {
+    "pos": "阴性名词",
+    "connection": "本义是房屋墙壁上透光通气的「窗户」，数字时代自然延伸为电脑屏幕上的「软件窗口」。",
+    "senses": [
+      { "meaning": "窗户、车窗", "pattern": "ouvrir la fenêtre / regarder par la fenêtre", "fr": "Ouvre un peu la fenêtre, il fait très bon dehors ce matin.", "zh": "把窗户开一点吧，今天早上外面天气可舒服了。", "form": "fenêtre" },
+      { "meaning": "（电脑屏幕）窗口；时间窗口", "pattern": "ouvrir / fermer une fenêtre sur l’écran", "fr": "Tu as trop de fenêtres ouvertes sur ton ordinateur, ferme-en quelques-unes.", "zh": "你电脑上开的窗口太多了，关掉几个吧。", "form": "fenêtres" }
+    ]
+  },
+  "fer": {
+    "pos": "阳性名词",
+    "connection": "本义是金属「铁（Fe）」，由此衍生出电熨斗（fer à repasser）、马蹄铁与铁路（chemin de fer）。",
+    "senses": [
+      { "meaning": "铁（金属材料）", "pattern": "en fer / un chemin de fer（铁路）/ une santé de fer", "fr": "Ce vieux balcon parisien a une belle grille en fer noir.", "zh": "这个老巴黎阳台上装了一道漂亮的黑色铁艺护栏。", "form": "fer" },
+      { "meaning": "熨斗（常全称 un fer à repasser）；马蹄铁", "pattern": "un fer à repasser / un fer à cheval", "fr": "Fais attention, le fer à repasser est encore brûlant !", "zh": "小心点，电熨斗现在还烫手呢！", "form": "fer" }
+    ]
+  },
+  "fête": {
+    "pos": "阴性名词",
+    "connection": "涵盖公共日历上的「节日」、亲友欢聚的「派对狂欢」，以及法国传统的圣人「命名日」。",
+    "senses": [
+      { "meaning": "节日、庆典（复数 les fêtes 常指圣诞新年假期）", "pattern": "la fête nationale / les fêtes de fin d’année / Bonne fête !", "fr": "En décembre, toute la ville s’illumine pour les fêtes de fin d’année.", "zh": "十二月整座城市都会为年终佳节点亮彩灯。", "form": "fêtes" },
+      { "meaning": "派对、聚会、狂欢庆祝", "pattern": "organiser une fête / faire la fête", "fr": "Nos voisins organisent une petite fête dans le jardin samedi soir.", "zh": "我们邻居周六晚上在花园里办一场小聚会。", "form": "fête" }
+    ]
+  },
+  "feu": {
+    "pos": "阳性名词",
+    "connection": "源自拉丁语「炉灶」：指燃烧的「火焰/炉火」、烹饪火力、夜空「烟火」，以及路口发光的「交通信号灯」（复数 feux）。",
+    "senses": [
+      { "meaning": "火、火焰、炉火、火力", "pattern": "faire un feu / à feu doux（小火）/ prendre feu（起火）", "fr": "Laisse la soupe mijoter vingt minutes à feu doux.", "zh": "让这锅汤用小火慢炖二十分钟。", "form": "feu" },
+      { "meaning": "交通信号灯、红绿灯；车灯", "pattern": "le feu rouge / le feu vert / allumer les feux", "fr": "Tourne à droite juste après le deuxième feu rouge.", "zh": "过了第二个红绿灯立刻右转。", "form": "feu" },
+      { "meaning": "烟花、焰火（un feu d’artifice）；打火机/火（avoir du feu）", "pattern": "un feu d’artifice", "fr": "Le soir du 14 juillet, nous irons voir le grand feu d’artifice.", "zh": "七月十四日晚上我们要去看大型烟火表演。", "form": "feu" }
+    ]
+  },
+  "feuille": {
+    "pos": "阴性名词",
+    "connection": "共性是「轻薄平展的一片」：植物枝头的「叶子」与书写用的「一张纸」。",
+    "senses": [
+      { "meaning": "树叶、叶片", "pattern": "les feuilles d’un arbre / les feuilles mortes", "fr": "En automne, les feuilles deviennent jaunes et rouges dans le parc.", "zh": "秋天公园里的树叶会变成金黄和火红色。", "form": "feuilles" },
+      { "meaning": "一张纸、纸页、表格单", "pattern": "une feuille de papier / une feuille blanche", "fr": "Peux-tu me passer une feuille blanche pour noter ce schéma ?", "zh": "你能递给我一张白纸把这张示意图记下来吗？", "form": "feuille" }
+    ]
+  },
+  "fièvre": {
+    "pos": "阴性名词",
+    "connection": "医学本义是体温升高的「发烧」，比喻义则像温度飙升一样表示「狂热、躁动热潮」。",
+    "senses": [
+      { "meaning": "发烧、发热", "pattern": "avoir de la fièvre / faire tomber la fièvre", "fr": "L’enfant a un peu de fièvre ce soir, il doit bien se reposer.", "zh": "孩子今晚有点发烧，得好好休息。", "form": "fièvre" },
+      { "meaning": "（比喻）狂热、热潮、极度兴奋", "pattern": "la fièvre de + 名词", "fr": "À la veille de la finale, une vraie fièvre gagne toute la ville.", "zh": "决赛前夕，整座城市都陷入了一阵真正的狂热。", "form": "fièvre" }
+    ]
+  },
+  "fille": {
+    "pos": "阴性名词",
+    "connection": "一词两义，靠限定词一秒区分：泛指年轻女性是「女孩」，加领属词则是亲属关系「女儿」。",
+    "senses": [
+      { "meaning": "女孩、姑娘（泛指）", "pattern": "une fille / une petite fille / une jeune fille", "fr": "Cette petite fille adore dessiner des chats dans son carnet.", "zh": "这个小女孩特别喜欢在本子上画猫。", "form": "fille" },
+      { "meaning": "女儿（带领属限定词或亲属语境）", "pattern": "ma / ta / sa fille", "fr": "Leur fille aînée vient de commencer ses études à Lyon.", "zh": "他们的大女儿刚刚在里昂开始读大学。", "form": "fille" }
+    ]
+  },
+  "film": {
+    "pos": "阳性名词",
+    "connection": "从「薄胶片」引申出最常用的「电影」，同时保留日常生活中「塑料薄膜、保鲜膜」的义项。",
+    "senses": [
+      { "meaning": "电影、影片", "pattern": "voir / regarder / tourner un film", "fr": "Nous avons vu un film français très drôle hier soir au cinéma.", "zh": "昨晚我们在电影院看了一部特别搞笑的法国电影。", "form": "film" },
+      { "meaning": "薄膜、保鲜膜", "pattern": "un film alimentaire / un film plastique", "fr": "Couvre le plat avec un peu de film alimentaire avant de le mettre au frais.", "zh": "把菜放进冰箱冷藏前，用点保鲜膜盖一下。", "form": "film" }
+    ]
+  },
+  "fils": {
+    "pos": "阳性名词",
+    "connection": "读 [fis]（l 不发音、s 必发音），单复数同形，指「儿子」。",
+    "senses": [
+      { "meaning": "儿子（单复数同形，读 [fis]）", "pattern": "mon / son fils / deux fils", "fr": "Mon fils apprend à faire du vélo dans le parc ce week-end.", "zh": "我儿子这个周末正在公园里学骑自行车。", "form": "fils" }
+    ]
+  },
+  "fleur": {
+    "pos": "阴性名词",
+    "connection": "本义是植物盛开的「花朵」，引申为事物的「精华（fleur de sel 盐之花）」与口语里的「人情优惠（faire une fleur）」。",
+    "senses": [
+      { "meaning": "花、花朵、鲜花", "pattern": "un bouquet de fleurs / être en fleurs（盛开）", "fr": "En mai, tous les balcons du quartier sont pleins de fleurs.", "zh": "五月街区里所有阳台上都开满了鲜花。", "form": "fleurs" },
+      { "meaning": "（比喻）精华；人情照顾（faire une fleur）", "pattern": "la fleur de sel / faire une fleur à quelqu’un", "fr": "Le vendeur nous a fait une petite fleur en offrant la livraison.", "zh": "卖家给了我们一点优惠，免了配送费。", "form": "fleur" }
+    ]
+  },
+  "fleuve": {
+    "pos": "阳性名词",
+    "connection": "地理上专指直接入海的「大河/干流」（区别于支流 rivière），文学中亦可比喻绵延不断的长流。",
+    "senses": [
+      { "meaning": "（直接流入大海/大洋的）河流、江河", "pattern": "traverser un fleuve / au bord du fleuve", "fr": "La Seine est un grand fleuve qui traverse Paris avant de rejoindre la mer.", "zh": "塞纳河是一条穿过巴黎后汇入大海的大河。", "form": "fleuve" }
+    ]
+  },
+  "fois": {
+    "pos": "阴性名词",
+    "connection": "单复数同形，专门用于数事情发生的「次数」，也用于数学「乘以」及「同时（à la fois）」。",
+    "senses": [
+      { "meaning": "次、回（单复数均写作 fois）", "pattern": "une fois / plusieurs fois / la première fois / à la fois（同时）", "fr": "C’est la première fois que je visite cette belle région.", "zh": "这是我第一次游览这片美丽的地区。", "form": "fois" },
+      { "meaning": "乘以、倍（数学与倍数比较）", "pattern": "trois fois quatre / deux fois plus grand", "fr": "Cet appartement est deux fois plus lumineux que l’ancien.", "zh": "这套公寓比以前那套明亮两倍。", "form": "fois" }
+    ]
+  },
+  "formation": {
+    "pos": "阴性名词",
+    "connection": "源自「使成形（former）」：自然界或事物的「形成」，以及职场与教育中最高频的「培训、培养项目」。",
+    "senses": [
+      { "meaning": "培训、职业进修、教育培养背景", "pattern": "suivre une formation / une formation professionnelle", "fr": "Elle suit une formation de six mois pour devenir pâtissière.", "zh": "她正在参加一个为期六个月的甜点师培训。", "form": "formation" },
+      { "meaning": "形成、构成、组成", "pattern": "la formation de + 名词", "fr": "Ce documentaire explique la formation des montagnes et des vallées.", "zh": "这部纪录片讲解了山脉与山谷的形成过程。", "form": "formation" }
+    ]
+  },
+  "formule": {
+    "pos": "阴性名词",
+    "connection": "核心都是「既定好的固定套路组合」：数学化学的「公式」、餐厅的「套餐」、写信的「礼貌套语」以及服务「方案」。",
+    "senses": [
+      { "meaning": "（餐馆的）固定套餐；服务方案", "pattern": "la formule du midi / une formule entrée + plat", "fr": "À midi, ce bistrot propose une formule entrée et plat à seize euros.", "zh": "这家小馆子中午推出十六欧元的前菜加主菜套餐。", "form": "formule" },
+      { "meaning": "公式、配方；固定措辞/敬语", "pattern": "une formule mathématique / une formule de politesse", "fr": "N’oublie pas d’ajouter une formule de politesse à la fin de ton mail.", "zh": "别忘了在邮件末尾加上一句礼貌结束语。", "form": "formule" }
+    ]
+  },
+  "foyer": {
+    "pos": "阳性名词",
+    "connection": "源自拉丁语「壁炉」：围绕炉火的一家子成「住户/家庭」，公共建筑的暖厅成「门厅/宿舍」，热量发散点成「中心/病灶/源头」。",
+    "senses": [
+      { "meaning": "住户、家庭（尤指统计、税收或日常居住单位）", "pattern": "un foyer / les foyers français / quitter le foyer familial", "fr": "Cette nouvelle aide concerne près de deux millions de foyers.", "zh": "这项新补助惠及近两百万户家庭。", "form": "foyers" },
+      { "meaning": "（学生、青年等）集体宿舍、活动中心；剧院门厅", "pattern": "un foyer étudiant / le foyer du théâtre", "fr": "Pendant sa première année à Paris, il habitait dans un foyer étudiant.", "zh": "在巴黎的第一年，他住在一栋学生宿舍里。", "form": "foyer" },
+      { "meaning": "壁炉灶膛；中心、发源地、病灶", "pattern": "un foyer culturel / le foyer de l’incendie", "fr": "Au XIXe siècle, Paris était un grand foyer artistique en Europe.", "zh": "十九世纪，巴黎是欧洲一大艺术中心。", "form": "foyer" }
+    ]
+  },
+  "frais": {
+    "pos": "形容词 / 阳性复数名词",
+    "connection": "同形异源的两个高频词：形容词 frais（阴性 fraîche）指「新鲜的、凉爽的」；复数名词 les frais 则指「费用、开销、手续费」。",
+    "senses": [
+      { "pos": "形容词", "meaning": "新鲜的、刚出炉的、刚采摘的（阴性 fraîche）", "pattern": "du pain frais / des légumes frais / de l’eau fraîche", "fr": "Chaque matin, j’achète du pain tout frais à la boulangerie du coin.", "zh": "每天早上我都去街角面包店买刚出炉的新鲜面包。", "form": "frais" },
+      { "pos": "形容词", "meaning": "凉爽的、微凉的（天气、空气、饮品）", "pattern": "il fait frais / une boisson fraîche / au frais（放阴凉处/冷藏）", "fr": "Prends une petite laine, il fait encore frais le matin en avril.", "zh": "带件薄毛衣吧，四月的早晨还是有点微凉。", "form": "frais" },
+      { "pos": "名词·阳性复数", "meaning": "费用、开销、手续费、运费（恒作阳性复数 les frais）", "pattern": "les frais de livraison / sans frais（免手续费）/ à vos frais", "fr": "La livraison en point relais est gratuite, sans frais supplémentaires.", "zh": "寄到快递代收点免费，没有额外费用。", "form": "frais" }
+    ]
+  },
+  "français": {
+    "pos": "形容词 / 阳性名词",
+    "connection": "法语标准大小写规则示范词：作形容词和指「法语语言」时小写；指「法国人」作名词时首字母必须大写（un Français / une Française）。",
+    "senses": [
+      { "pos": "名词·阳性", "meaning": "法语（语言，首字母小写）", "pattern": "le français / parler français / en français", "fr": "Elle lit un petit article en français tous les matins.", "zh": "她每天早上都会读一篇法语短文。", "form": "français" },
+      { "pos": "形容词", "meaning": "法国的、法语的（首字母小写，阴性 française）", "pattern": "un film français / la cuisine française", "fr": "Nous avons découvert un très beau roman français cet hiver.", "zh": "今年冬天我们发现了一本非常精彩的法国小说。", "form": "français" },
+      { "pos": "名词·阳性", "meaning": "法国人（作名词时首字母必须大写：un Français / une Française）", "pattern": "un Français / une Française / les Français", "fr": "Les Français aiment beaucoup discuter autour d’un bon repas.", "zh": "法国人特别喜欢围着一顿美食畅聊。", "form": "Français" }
+    ]
+  }
+}

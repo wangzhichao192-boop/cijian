@@ -1,0 +1,635 @@
+{
+  "artificiel": {
+    "pos": "形容词",
+    "connection": "核心意象是「经由人的技艺做出来、非天生自然」：用于科技和物件指「人造的、人工的」；挪到人的表情、气氛或关系上，太像刻意表演出来的，就引申为「不自然的、矫揉造作的」。",
+    "senses": [
+      {
+        "meaning": "人工的、人造的（与 naturel 相对）",
+        "pattern": "lumière artificielle / intelligence artificielle / fleurs artificielles",
+        "fr": "Ce salon sans fenêtre est éclairé uniquement par une lumière artificielle.",
+        "zh": "这间没有窗户的客厅只靠人工灯光照明。",
+        "form": "artificielle"
+      },
+      {
+        "meaning": "不自然的、做作的、虚伪勉强的",
+        "pattern": "un sourire artificiel / une ambiance artificielle",
+        "fr": "Son sourire semblait un peu artificiel devant les caméras.",
+        "zh": "他在镜头前的微笑显得有点不自然。",
+        "form": "artificiel"
+      }
+    ]
+  },
+  "audiovisuel": {
+    "pos": "形容词 / 阳性名词",
+    "connection": "由「听觉 + 视觉」合成：作形容词形容声像同步的设备或内容；名词化为 l’audiovisuel 时，直接统称整个「广播、电视与影视传媒行业」。",
+    "senses": [
+      {
+        "pos": "形容词",
+        "meaning": "视听的、声像结合的",
+        "pattern": "un support / matériel audiovisuel / une production audiovisuelle",
+        "fr": "Le professeur utilise des supports audiovisuels pour rendre le cours plus vivant.",
+        "zh": "老师运用视听资料让课堂更生动。",
+        "form": "audiovisuels"
+      },
+      {
+        "pos": "名词·阳性",
+        "meaning": "视听传媒业、广电影视行业",
+        "pattern": "travailler dans l’audiovisuel / le secteur de l’audiovisuel",
+        "fr": "Après ses études à Lyon, elle a trouvé un poste dans l’audiovisuel.",
+        "zh": "在里昂完成学业后，她在影视传媒行业找到了一份工作。",
+        "form": "audiovisuel"
+      }
+    ]
+  },
+  "autonome": {
+    "pos": "形容词",
+    "connection": "源自「自己给自己定规矩」：形容人或地区指「独立自主、能自己照料打理」；形容交通工具或电子系统则指「可独立运行、自动驾驶、无需持续外接操控」。",
+    "senses": [
+      {
+        "meaning": "独立自主的、能自理的；自治的（形容人、团体或地区）",
+        "pattern": "être autonome / un enfant autonome / une région autonome",
+        "fr": "Depuis qu’il prépare seul ses repas, mon petit frère est beaucoup plus autonome.",
+        "zh": "自从自己做饭以来，我弟弟独立自主多了。",
+        "form": "autonome"
+      },
+      {
+        "meaning": "独立运行的、自动驾驶的、自给自足的（形容机器、车辆或系统）",
+        "pattern": "une voiture autonome / un système autonome",
+        "fr": "Cette ville teste déjà des navettes autonomes dans le centre historique.",
+        "zh": "这座城市已经在老城区测试自动驾驶摆渡车了。",
+        "form": "autonomes"
+      }
+    ]
+  },
+  "autre": {
+    "pos": "形容词 / 代词",
+    "connection": "核心画面是「先指着眼前这一个，再把视线移到旁边的那一个」：作形容词放名词前表「另一个、其他的」，搭 tout 表「截然不同」；独立作代词则直接指代「别人、另一个人或物」。",
+    "senses": [
+      {
+        "pos": "形容词",
+        "meaning": "另一个、其他的、其余的（复数不定冠词必须用 d’autres）",
+        "pattern": "un(e) autre + 名词 / d’autres + 复数名词",
+        "fr": "Tu veux un autre café ou tu préfères du thé ?",
+        "zh": "你还想要另一杯咖啡，还是更想喝茶？",
+        "form": "autre"
+      },
+      {
+        "pos": "形容词",
+        "meaning": "不同的、截然不同的、另一码事",
+        "pattern": "tout autre + 名词 / c’est autre chose",
+        "fr": "En hiver, la mer prend une tout autre couleur, presque grise.",
+        "zh": "冬天的大海呈现出一种截然不同的颜色，几乎是灰色的。",
+        "form": "autre"
+      },
+      {
+        "pos": "代词",
+        "meaning": "另一个人/物；别人、他人",
+        "pattern": "un(e) autre / les autres / l’un… l’autre",
+        "fr": "Il faut aussi écouter l’avis des autres avant de décider.",
+        "zh": "做决定之前也应该听听别人的意见。",
+        "form": "autres"
+      }
+    ]
+  },
+  "bas": {
+    "pos": "形容词 / 副词 / 阳性名词",
+    "connection": "核心意象都是「处在低位」：高度矮、价格低、声音轻、年龄小（en bas âge）皆由此延伸；作副词修饰动词表「低声地、贴近地面」，作名词则指「底部、楼下」或「长筒袜」。",
+    "senses": [
+      {
+        "pos": "形容词",
+        "meaning": "低的、矮的（物理高度或位置；注意不形容人个子矮）",
+        "pattern": "un plafond bas / une table basse / un mur bas",
+        "fr": "J’ai posé les tasses de thé sur la petite table basse du salon.",
+        "zh": "我把茶杯放在客厅的小矮茶几上了。",
+        "form": "basse"
+      },
+      {
+        "pos": "形容词",
+        "meaning": "低廉的、低的、低沉轻柔的（价格、数值、温度、声音）",
+        "pattern": "des prix bas / une température basse / à voix basse",
+        "fr": "Ils discutent à voix basse dans la bibliothèque pour ne déranger personne.",
+        "zh": "他们在图书馆里压低声音交谈，以免打扰别人。",
+        "form": "basse"
+      },
+      {
+        "pos": "形容词",
+        "meaning": "年幼的（固定表达 en bas âge）；卑劣的、下作的",
+        "pattern": "un enfant en bas âge / un coup bas（阴招）",
+        "fr": "Ce parc propose des jeux adaptés aux enfants en bas âge.",
+        "zh": "这座公园提供适合年幼儿童玩耍的游乐设施。",
+        "form": "bas"
+      },
+      {
+        "pos": "副词",
+        "meaning": "低声地、轻轻地；低处地（形式永远不变）",
+        "pattern": "parler bas / voler bas",
+        "fr": "Elle parle très bas quand le bébé dort dans la chambre voisine.",
+        "zh": "宝宝在隔壁房间睡觉时，她说话声音很轻。",
+        "form": "bas"
+      },
+      {
+        "pos": "名词·阳性",
+        "meaning": "底部、下部、楼下（en bas / au bas de）；长筒袜（多用复数）",
+        "pattern": "en bas / au bas de la page / des bas",
+        "fr": "N’oublie pas de signer en bas du document avant de l’envoyer.",
+        "zh": "寄出前别忘了在文件底部签名。",
+        "form": "bas"
+      }
+    ]
+  },
+  "basque": {
+    "pos": "形容词 / 名词",
+    "connection": "源自横跨法国西南与西班牙北部的巴斯克地区文化：小写既可作形容词「巴斯克的」，也可作阳性名词指「巴斯克语」；首字母大写则指「巴斯克人」。",
+    "senses": [
+      {
+        "pos": "形容词",
+        "meaning": "巴斯克的、巴斯克地区的（小写）",
+        "pattern": "le Pays basque / la côte basque / la cuisine basque",
+        "fr": "Cet été, nous avons visité plusieurs petits villages de la côte basque.",
+        "zh": "今年夏天，我们游览了巴斯克海岸的几个小村庄。",
+        "form": "basque"
+      },
+      {
+        "pos": "名词·阳性",
+        "meaning": "巴斯克语（小写）；巴斯克人（首字母大写 un / une Basque）",
+        "pattern": "parler basque / le basque / un Basque",
+        "fr": "Son grand-père parle couramment le basque avec ses voisins.",
+        "zh": "他爷爷能和邻居们流利地说巴斯克语。",
+        "form": "basque"
+      }
+    ]
+  },
+  "beau": {
+    "pos": "形容词 / 固定表达",
+    "connection": "核心意象是「悦目动人、令人赞叹」：从人、景、天气的好看晴朗，自然延伸到「高尚精彩、相当可观」；而在固定结构 avoir beau + 不定式里则反转为带无奈语气的「尽管拼命……却徒劳」。",
+    "senses": [
+      {
+        "pos": "形容词",
+        "meaning": "美丽的、英俊的、好看的（多前置；阳性元音/哑音 h 前用 bel）",
+        "pattern": "un beau + 辅音阳名 / un bel + 元音阳名 / une belle + 阴名",
+        "fr": "Nous avons loué un bel appartement avec une vue sur la rivière.",
+        "zh": "我们租了一套能看到河景的漂亮公寓。",
+        "form": "bel"
+      },
+      {
+        "pos": "形容词",
+        "meaning": "晴朗的、天气好的",
+        "pattern": "il fait beau / un beau temps / les beaux jours",
+        "fr": "Il fait tellement beau aujourd’hui qu’on pourrait déjeuner dehors.",
+        "zh": "今天天气这么好，咱们可以在室外吃午饭。",
+        "form": "beau"
+      },
+      {
+        "pos": "形容词",
+        "meaning": "精彩的、高尚的、相当可观的",
+        "pattern": "un beau geste / un beau succès / une belle somme",
+        "fr": "Son premier roman a rencontré un très beau succès en librairie.",
+        "zh": "他的第一部小说在书店获得了非常可观的成功。",
+        "form": "beau"
+      },
+      {
+        "pos": "固定表达",
+        "meaning": "尽管……还是白费功夫、无论怎么……都（avoir beau + 不定式）",
+        "pattern": "avoir beau + 动词不定式（beau 永远不变）",
+        "fr": "J’ai beau chercher partout, je ne retrouve plus mes clés de voiture.",
+        "zh": "我找遍了每个角落，还是没找到我的车钥匙。",
+        "form": "beau"
+      }
+    ]
+  },
+  "blanc": {
+    "pos": "形容词 / 阳性名词",
+    "connection": "核心意象是「洁白发亮、未曾涂画」：本义是颜色「白」；延伸出「空白的、未填写的、未记分的（模拟考）」以及「一夜无眠的（nuit blanche）」；作名词时指白色、留白停顿、蛋清或白葡萄酒。",
+    "senses": [
+      {
+        "pos": "形容词",
+        "meaning": "白色的、洁白的（阴性 blanche）",
+        "pattern": "une chemise blanche / du pain blanc / du vin blanc",
+        "fr": "Elle porte une chemise blanche très légère pour l’été.",
+        "zh": "她穿着一件很适合夏天的轻薄白衬衫。",
+        "form": "blanche"
+      },
+      {
+        "pos": "形容词",
+        "meaning": "空白的、未填写的；模拟不计分的；通宵无眠的",
+        "pattern": "une page blanche / un examen blanc / passer une nuit blanche",
+        "fr": "Les étudiants passent un examen blanc deux semaines avant l’épreuve officielle.",
+        "zh": "学生们在正式考试前两周参加一次模拟考。",
+        "form": "blanc"
+      },
+      {
+        "pos": "名词·阳性",
+        "meaning": "白色；留白、谈话突然冷场；蛋清；白葡萄酒",
+        "pattern": "un blanc d’œuf / un verre de blanc / il y a eu un blanc",
+        "fr": "Pour cette recette, il faut battre les blancs d’œufs en neige.",
+        "zh": "做这道食谱需要把蛋清打发成雪花状。",
+        "form": "blancs"
+      }
+    ]
+  },
+  "bleu": {
+    "pos": "形容词 / 阳性名词",
+    "connection": "从「蓝色、青紫色」这一视觉颜色出发，发展出非常生动的法国生活用法：皮肤青紫一块是「淤青」，牛排表面微熟内呈紫红是「近生」，旧时穿蓝军服的新兵则演化为「新手、菜鸟」。",
+    "senses": [
+      {
+        "pos": "形容词",
+        "meaning": "蓝色的（复数加 -s：bleus / bleues）",
+        "pattern": "un ciel bleu / des yeux bleus / bleu clair / bleu marine",
+        "fr": "Ce matin, le ciel est tout bleu après l’orage d’hier soir.",
+        "zh": "昨晚暴风雨过后，今天早晨天空一片湛蓝。",
+        "form": "bleu"
+      },
+      {
+        "pos": "形容词",
+        "meaning": "（牛排）近生的、极嫩的（法餐点单熟度最低档）",
+        "pattern": "un steak bleu / une viande bleue",
+        "fr": "Comment voulez-vous votre steak ? — Bleu, s’il vous plaît.",
+        "zh": "您的牛排要几分熟？——请做成近生的。",
+        "form": "Bleu"
+      },
+      {
+        "pos": "名词·阳性",
+        "meaning": "蓝色；淤青、青紫块；菜鸟/新手；蓝纹奶酪",
+        "pattern": "avoir un bleu / c’est un bleu / un morceau de bleu",
+        "fr": "Je me suis cogné contre la table et j’ai un gros bleu au genou.",
+        "zh": "我撞到桌子上了，膝盖上青了一大块。",
+        "form": "bleu"
+      }
+    ]
+  },
+  "bon": {
+    "pos": "形容词 / 阳性名词 / 感叹词",
+    "connection": "核心语感都是「令人满意、合乎心意」：评价品质、品味或德行（前置 un bon homme 指「好家伙/老实人」，后置 un homme bon 强调「仁慈善良的人」），判断「正确合适」，作名词指可兑换好处的「代金券」，作感叹词则是日常万能的「好吧、行了」。",
+    "senses": [
+      {
+        "pos": "形容词",
+        "meaning": "好的、优秀的、善良的（通常前置；修饰人时放名词后更强调品德善良）",
+        "pattern": "un bon + 名词 / une bonne idée（比较级用 meilleur）",
+        "fr": "C’est un très bon professeur, clair et toujours patient avec sa classe.",
+        "zh": "他是一位非常好的老师，讲得清楚而且对全班总是很耐心。",
+        "form": "bon"
+      },
+      {
+        "pos": "形容词",
+        "meaning": "好吃的、美味的、好闻的、宜人舒服的",
+        "pattern": "c’est bon / sentir bon / il fait bon",
+        "fr": "Hum, cette tarte aux pommes maison sent vraiment très bon !",
+        "zh": "嗯，这个自制苹果派闻起来真香啊！",
+        "form": "bon"
+      },
+      {
+        "pos": "形容词",
+        "meaning": "正确的、恰当的、对的（号码、答案、时机）",
+        "pattern": "le bon numéro / la bonne réponse / le bon moment",
+        "fr": "Vérifie bien si nous sommes descendus à la bonne station de métro.",
+        "zh": "仔细看看咱们有没有在对的地铁站下车。",
+        "form": "bonne"
+      },
+      {
+        "pos": "名词·阳性",
+        "meaning": "代金券、优惠券、礼券、提货单",
+        "pattern": "un bon d’achat / un bon cadeau / un bon de réduction",
+        "fr": "J’ai reçu un bon d’achat de vingt euros pour mon anniversaire.",
+        "zh": "我生日收到了一个二十欧元的购物代金券。",
+        "form": "bon"
+      },
+      {
+        "pos": "感叹词",
+        "meaning": "好吧、行了、那么（口语转折或收尾）；Ah bon ?（真的吗？）",
+        "pattern": "Bon, + 句子 / Ah bon ?",
+        "fr": "Bon, il se fait tard, on rentre à la maison ?",
+        "zh": "好吧，天色不早了，我们回家吧？",
+        "form": "Bon"
+      }
+    ]
+  },
+  "exact": {
+    "pos": "形容词",
+    "connection": "源自拉丁语「彻底核验、分毫不差」：对信息、数字和时间就是「精确无误」，对人赴约不差一分钟就是「守时的」，对话中用来核实事实则是一句利落的「没错、正是如此」。",
+    "senses": [
+      {
+        "meaning": "准确的、精确无误的（数据、时间、地址、陈述）",
+        "pattern": "l’heure exacte / une réponse exacte / le montant exact",
+        "fr": "Pourrais-tu me donner l’adresse exacte du restaurant pour ce soir ?",
+        "zh": "你能把今晚餐厅的准确地址发给我吗？",
+        "form": "exacte"
+      },
+      {
+        "meaning": "准时的、守时的（形容人）",
+        "pattern": "être exact(e) à un rendez-vous",
+        "fr": "Mon collègue est toujours très exact à nos réunions du lundi.",
+        "zh": "我同事每周一开会总是非常准时。",
+        "form": "exact"
+      },
+      {
+        "meaning": "没错的、正是如此（口语核实确认）",
+        "pattern": "C’est exact ! / Tout à fait exact.",
+        "fr": "Vous habitiez déjà dans ce quartier il y a dix ans ? — Oui, c’est exact.",
+        "zh": "您十年前就已经住在这个街区了吗？——是的，没错。",
+        "form": "exact"
+      }
+    ]
+  },
+  "facile": {
+    "pos": "形容词",
+    "connection": "源自拉丁语「做起来不费劲」：本义是任务或规则「容易的」；形容人或生活指相处起来顺心不费力的「随和、安逸」；带贬义时则指不动脑子的「轻率、流于表面」。",
+    "senses": [
+      {
+        "meaning": "容易的、不费力的（具体主语配 à，形式主语 il est 配 de）",
+        "pattern": "être facile à + 不定式 / il est facile de + 不定式",
+        "fr": "Cette recette de soupe est très facile à préparer en semaine.",
+        "zh": "这道汤的食谱在工作日做起来非常容易。",
+        "form": "facile"
+      },
+      {
+        "meaning": "随和的、好相处的；顺遂安逸的",
+        "pattern": "être facile à vivre / un caractère facile / une vie facile",
+        "fr": "C’est un colocataire très calme et vraiment facile à vivre.",
+        "zh": "他是个很安静而且特别好相处的室友。",
+        "form": "facile"
+      },
+      {
+        "meaning": "轻率的、敷衍的、哗众取宠的（多带贬义）",
+        "pattern": "une critique facile / des promesses faciles",
+        "fr": "Il vaut mieux proposer des idées utiles plutôt que des critiques faciles.",
+        "zh": "提出有用的建议，比随便挑毛病更有意义。",
+        "form": "faciles"
+      }
+    ]
+  },
+  "fatigué": {
+    "pos": "形容词",
+    "connection": "核心画面是「精力或寿命被耗损了」：用在人身上是身体或精神的「疲倦劳累」，接介词 de 是心理上的「厌倦受够了」，拟人用在鞋包、机器上则是「用旧、磨损老化」。",
+    "senses": [
+      {
+        "meaning": "疲倦的、劳累的、没精神的",
+        "pattern": "être fatigué(e) / avoir l’air fatigué",
+        "fr": "Après cette longue randonnée en montagne, nous sommes tous bien fatigués.",
+        "zh": "经过这次漫长的山间徒步，我们大家都累坏了。",
+        "form": "fatigués"
+      },
+      {
+        "meaning": "厌倦的、受够了的",
+        "pattern": "être fatigué(e) de + 名词 / 不定式",
+        "fr": "Elle est fatiguée d’entendre toujours les mêmes excuses chaque semaine.",
+        "zh": "她每周都听同样那套借口，已经听腻了。",
+        "form": "fatiguée"
+      },
+      {
+        "meaning": "用旧的、磨损老化的（形容衣物、机器、器官）",
+        "pattern": "des chaussures fatiguées / un moteur fatigué / des yeux fatigués",
+        "fr": "Il faudra bientôt changer ces vieux pneus, ils sont un peu fatigués.",
+        "zh": "这些旧轮胎过不久就得换了，已经有点磨损老化。",
+        "form": "fatigués"
+      }
+    ]
+  },
+  "fermé": {
+    "pos": "形容词",
+    "connection": "源自「把门栓扣牢」：最直接指门窗、商铺和道路「关着、不营业」；引申到空间、群体与题型指「封闭的、有限定的」；投射到人的表情与思维上则是「冷漠防备、固执闭塞」。",
+    "senses": [
+      {
+        "meaning": "关着的、关闭的、停业闭馆的",
+        "pattern": "être fermé(e) / fermé le lundi（周一歇业）",
+        "fr": "Dommage, la boulangerie du coin est fermée le mardi après-midi.",
+        "zh": "真可惜，街角那家面包店周二下午不营业。",
+        "form": "fermée"
+      },
+      {
+        "meaning": "封闭的、不对外公开的；（问题）封闭式/是非型的",
+        "pattern": "un lieu fermé / un groupe fermé / une question fermée",
+        "fr": "Pour lancer la discussion, évite les questions fermées où l’on répond juste oui ou non.",
+        "zh": "为了打开话匣子，别问只能答「是」或「否」的封闭式问题。",
+        "form": "fermées"
+      },
+      {
+        "meaning": "神情冷漠的、防备的、思想固执封闭的",
+        "pattern": "un visage fermé / un esprit fermé / être fermé à toute idée",
+        "fr": "Il avait le visage fermé pendant toute la réunion et n’a rien dit.",
+        "zh": "他整个会议期间都板着脸一言不发。",
+        "form": "fermé"
+      }
+    ]
+  },
+  "fondant": {
+    "pos": "形容词 / 阳性名词",
+    "connection": "源自 fondre（融化）的现在分词：作形容词形容甜点、水果或炖肉「软滑、入口即化」；作阳性名词则是法国甜品界大名鼎鼎的「熔岩/软心蛋糕」或糖霜。",
+    "senses": [
+      {
+        "pos": "形容词",
+        "meaning": "入口即化的、软糯香滑的",
+        "pattern": "un gâteau fondant / une poire fondante / une viande fondante",
+        "fr": "Ces poires bien mûres sont sucrées et incroyablement fondantes.",
+        "zh": "这些熟透的梨清甜极了，而且入口即化。",
+        "form": "fondantes"
+      },
+      {
+        "pos": "名词·阳性",
+        "meaning": "软心/熔岩蛋糕（尤指 un fondant au chocolat）；翻糖/糖霜",
+        "pattern": "un fondant au chocolat",
+        "fr": "En dessert, je vais prendre un fondant au chocolat avec une boule de vanille.",
+        "zh": "甜点我要一份熔岩巧克力蛋糕配一球香草冰激凌。",
+        "form": "fondant"
+      }
+    ]
+  },
+  "fort": {
+    "pos": "形容词 / 副词 / 阳性名词",
+    "connection": "核心都是「力量足、强度高」：作形容词随语境变出「强壮、猛烈、味浓、擅长」；作副词永远不变，指「大声地、猛烈地」或书面的「非常」；作名词则指「拿手强项」或军事「堡垒要塞」。",
+    "senses": [
+      {
+        "pos": "形容词",
+        "meaning": "强壮的、结实的、有力的（体格或结构）",
+        "pattern": "un homme fort / avoir des bras forts",
+        "fr": "Il est assez fort pour porter cette grosse valise jusqu’au troisième étage.",
+        "zh": "他力气够大，能把这只大行李箱扛到四楼。",
+        "form": "fort"
+      },
+      {
+        "pos": "形容词",
+        "meaning": "强烈的、猛烈的、浓的、严重的（风、雨、气味、咖啡、发烧、音量）",
+        "pattern": "un vent fort / un café fort / une forte pluie / une voix forte",
+        "fr": "Je préfère un café pas trop fort le soir pour bien dormir.",
+        "zh": "晚上我更喜欢不太浓的咖啡，好睡个安稳觉。",
+        "form": "fort"
+      },
+      {
+        "pos": "形容词",
+        "meaning": "擅长的、厉害的、有本事的（常配 en + 学科/领域）",
+        "pattern": "être fort(e) en + 学科/活动",
+        "fr": "Ma sœur a toujours été très forte en maths et en informatique.",
+        "zh": "我姐姐一直很擅长数学和计算机。",
+        "form": "forte"
+      },
+      {
+        "pos": "副词",
+        "meaning": "大声地；猛烈地；非常（书面语）（词形永远不变）",
+        "pattern": "parler fort / pleuvoir fort / fort intéressant",
+        "fr": "Tu peux parler un peu plus fort ? On n’entend rien avec le bruit du train.",
+        "zh": "你能说稍微大声一点吗？火车噪音太大，什么都听不清。",
+        "form": "fort"
+      },
+      {
+        "pos": "名词·阳性",
+        "meaning": "强项、特长（son fort）；要塞、堡垒",
+        "pattern": "ce n’est pas mon fort / un vieux fort",
+        "fr": "La cuisine, ce n’est vraiment pas mon fort, mais j’adore faire des gâteaux.",
+        "zh": "做菜真不是我的强项，不过我特别喜欢烤蛋糕。",
+        "form": "fort"
+      }
+    ]
+  },
+  "fou": {
+    "pos": "形容词 / 阳性名词",
+    "connection": "核心画面是「失控到超出常规」：理智失控是「发疯、荒唐」，热情失控是「痴迷深爱」，数量和程度爆表则是口语高频的「多得吓人、惊人极棒」；作名词既指「疯子/狂热者」，也指国际象棋里的「象」。",
+    "senses": [
+      {
+        "pos": "形容词",
+        "meaning": "疯狂的、发疯的、荒唐糊涂的（阳单辅音前 fou，元音/哑音 h 前 fol，阴单 folle）",
+        "pattern": "être fou / devenir fou / une idée folle",
+        "fr": "C’est une idée un peu folle, mais j’ai envie de traverser la France à vélo.",
+        "zh": "这主意有点疯狂，但我真想骑自行车横穿法国。",
+        "form": "folle"
+      },
+      {
+        "pos": "形容词",
+        "meaning": "痴迷的、狂热的、爱得不得了的",
+        "pattern": "être fou / folle de + 名词",
+        "fr": "Depuis son enfance, Paul est fou de cinéma japonais.",
+        "zh": "保罗从小就痴迷日本电影。",
+        "form": "fou"
+      },
+      {
+        "pos": "形容词",
+        "meaning": "极多的、惊人的、极棒的（口语夸张义）",
+        "pattern": "un monde fou（人山人海）/ un succès fou / un rire fou",
+        "fr": "Il y avait un monde fou sur le marché dimanche matin.",
+        "zh": "周日早上集市上人山人海。",
+        "form": "fou"
+      },
+      {
+        "pos": "名词·阳性",
+        "meaning": "疯子、狂热分子；国际象棋中的「象」",
+        "pattern": "un fou du volant（飙车狂）/ jouer le fou",
+        "fr": "Aux échecs, le fou se déplace toujours en diagonale sur le plateau.",
+        "zh": "在国际象棋里，「象」在棋盘上总是沿着斜线走。",
+        "form": "fou"
+      }
+    ]
+  },
+  "froid": {
+    "pos": "形容词 / 阳性名词",
+    "connection": "核心意象都是「没有温度」：物理上指气温低、食物凉或冷空气；转到心理和人际上，既可贬义指「冷漠疏远、关系僵冷」，也可褒义指头脑不被情绪冲昏的「冷静沉着」。",
+    "senses": [
+      {
+        "pos": "形容词",
+        "meaning": "冷的、寒冷的、凉的（温度、风、食物饮品）",
+        "pattern": "de l’eau froide / un plat froid / un vent froid",
+        "fr": "En été, nous mangeons souvent une salade froide avec du pain frais.",
+        "zh": "夏天我们经常吃凉沙拉配新鲜面包。",
+        "form": "froide"
+      },
+      {
+        "pos": "形容词",
+        "meaning": "冷淡的、冷漠的；冷静沉着的（tête froide）",
+        "pattern": "un accueil froid / garder la tête froide",
+        "fr": "Même dans une situation difficile, elle arrive toujours à garder la tête froide.",
+        "zh": "就算身处困境，她总能保持冷静的头脑。",
+        "form": "froide"
+      },
+      {
+        "pos": "名词·阳性",
+        "meaning": "寒冷、严寒、冷意（天气用 il fait froid，人冷用 avoir froid）",
+        "pattern": "avoir froid / il fait froid / le froid d’hiver",
+        "fr": "Mets ton écharpe avant de sortir, il fait vraiment très froid ce matin.",
+        "zh": "出门前戴上围巾吧，今天早上真的很冷。",
+        "form": "froid"
+      },
+      {
+        "pos": "名词·阳性",
+        "meaning": "隔阂、不和、突然冷场",
+        "pattern": "être en froid avec quelqu’un / jeter un froid",
+        "fr": "Depuis cette dispute, les deux voisins sont un peu en froid.",
+        "zh": "自从那次吵架后，这两位邻居关系一直有点冷淡。",
+        "form": "froid"
+      }
+    ]
+  },
+  "gastronomique": {
+    "pos": "形容词",
+    "connection": "源自「把吃喝提升为一门艺术学问」：既可泛指地方引以为傲的「饮食美食文化与特产」，也常特指讲求主厨手艺与精致摆盘的「高级法式餐饮」。",
+    "senses": [
+      {
+        "meaning": "美食文化的、地方风味特产的",
+        "pattern": "une spécialité gastronomique / le patrimoine gastronomique",
+        "fr": "Lyon est célèbre dans toute l’Europe pour sa richesse gastronomique.",
+        "zh": "里昂凭借丰富的美食文化享誉全欧。",
+        "form": "gastronomique"
+      },
+      {
+        "meaning": "高级餐饮的、精致大厨料理的",
+        "pattern": "un restaurant gastronomique / un menu gastronomique",
+        "fr": "Pour fêter leurs dix ans de mariage, ils ont réservé dans un restaurant gastronomique.",
+        "zh": "为了庆祝结婚十周年，他们在一家高级法餐厅订了位。",
+        "form": "gastronomique"
+      }
+    ]
+  },
+  "gêné": {
+    "pos": "形容词",
+    "connection": "核心画面是「被勒紧、放不开手脚」：物理上是被光线、噪音或空间「妨碍到」；心理上是放不开的「局促、尴尬、不好意思」；聊钱时则委婉形容「手头拮据紧巴」。",
+    "senses": [
+      {
+        "meaning": "尴尬的、不好意思的、局促不自在的",
+        "pattern": "être gêné(e) de + 不定式 / avoir l’air gêné",
+        "fr": "Je suis un peu gêné de te demander encore un service aujourd’hui.",
+        "zh": "今天又请你帮忙，我真有点不好意思。",
+        "form": "gêné"
+      },
+      {
+        "meaning": "受妨碍的、感到不便或难受的（物理阻碍）",
+        "pattern": "être gêné(e) par + 干扰源",
+        "fr": "En conduisant vers l’ouest, j’étais gêné par le soleil très bas.",
+        "zh": "往西边开车时，我被低垂的太阳晃得很不舒服。",
+        "form": "gêné"
+      },
+      {
+        "meaning": "手头紧的、经济拮据的（委婉说法）",
+        "pattern": "être (un peu) gêné financièrement / en fin de mois",
+        "fr": "Il est un peu gêné en cette fin de mois et préfère cuisiner chez lui.",
+        "zh": "他月底手头有点紧，所以宁愿自己在家做饭。",
+        "form": "gêné"
+      }
+    ]
+  },
+  "général": {
+    "pos": "形容词 / 阳性名词",
+    "connection": "核心意象是「囊括一整个类别与全局」：作形容词既指普遍适用的「总体的、大致的」，也指统管全盘机构的「首席、总管」；作阳性名词则指统领全军的最高军衔「将军」。",
+    "senses": [
+      {
+        "pos": "形容词",
+        "meaning": "总体的、普遍的、全面的、大致的（阳复 généraux）",
+        "pattern": "en général（一般来说）/ une idée générale / la culture générale",
+        "fr": "En général, je prends le métro pour aller au travail, sauf quand il fait beau.",
+        "zh": "一般来说我坐地铁上班，除非天气特别好。",
+        "form": "général"
+      },
+      {
+        "pos": "形容词",
+        "meaning": "总管的、首席的、全员的（头衔或大型活动）",
+        "pattern": "directeur général / assemblée générale / grève générale",
+        "fr": "La directrice générale présentera le nouveau plan demain matin.",
+        "zh": "总经理将于明天上午介绍这项新计划。",
+        "form": "générale"
+      },
+      {
+        "pos": "名词·阳性",
+        "meaning": "将军（军衔，复数 des généraux）",
+        "pattern": "un général / le général de Gaulle",
+        "fr": "Cette grande place porte le nom d’un célèbre général français.",
+        "zh": "这座大广场是以一位著名的法国将军命名的。",
+        "form": "général"
+      }
+    ]
+  }
+}

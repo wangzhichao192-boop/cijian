@@ -1,0 +1,233 @@
+{
+  "par": {
+    "pos": "介词",
+    "connection": "核心意象都是「沿着通道穿过或经由」：空间上「穿过/经过」→ 方式上「通过某渠道」→ 逻辑上「由谁施动/因为」→ 频率上「按每一单位」。",
+    "senses": [
+      { "meaning": "穿过、经过、沿着（空间路线或出入口）", "pattern": "passer / regarder / entrer par + 地点", "fr": "En rentrant chez moi, je passe souvent par le parc.", "zh": "回家路上我经常穿过公园。", "form": "par" },
+      { "meaning": "通过、凭借、用（方式、渠道或工具）", "pattern": "par + 方式名词（无冠词：par mail / par hasard）", "fr": "J’ai reçu mon billet de train par mail ce matin.", "zh": "我今天早上通过邮件收到了火车票。", "form": "par" },
+      { "meaning": "由、被（引出被动语态动作发出者）", "pattern": "être + 过去分词 + par + 施事者", "fr": "Ce vieux pont en pierre a été construit par les Romains.", "zh": "这座古老的石桥是由罗马人修建的。", "form": "par" },
+      { "meaning": "每、按（表示分配或频率单位）", "pattern": "par + 时间/计量单位（par jour / par personne）", "fr": "Il prend des cours de piano deux fois par semaine.", "zh": "他每周上两次钢琴课。", "form": "par" },
+      { "meaning": "出于、因为（情绪、习惯或天气）", "pattern": "par + 抽象名词（par amour / par erreur / par beau temps）", "fr": "J’ai pris son parapluie par erreur en sortant du café.", "zh": "我走出咖啡馆时不小心错拿了他的伞。", "form": "par" }
+    ]
+  },
+  "pardon": {
+    "pos": "感叹词 / 阳性名词",
+    "connection": "源自「请求宽恕」：在人前轻声说表客气致歉或借过；语调上扬则表示「打扰一下，没听清请重复」；也可作名词指「宽恕」。",
+    "senses": [
+      { "pos": "感叹词", "meaning": "不好意思、对不起、借过一下（轻微打扰或碰擦）", "pattern": "Pardon ! / Pardon de + 不定式", "fr": "Pardon, je peux passer pour descendre au prochain arrêt ?", "zh": "不好意思借过一下，我下一站要下车。", "form": "Pardon" },
+      { "pos": "感叹词", "meaning": "什么？麻烦再说一遍？（没听清时升调）", "pattern": "Pardon ?（句尾语调上扬）", "fr": "Pardon ? Je n’ai pas bien entendu le numéro de la rue.", "zh": "您说什么？我没听清街道门牌号。", "form": "Pardon" },
+      { "pos": "名词·阳性", "meaning": "原谅、宽恕、赔礼道歉", "pattern": "demander pardon à quelqu’un", "fr": "Il est venu lui demander pardon après leur petite dispute.", "zh": "他们拌嘴之后，他过来向她请求原谅。", "form": "pardon" }
+    ]
+  },
+  "parfois": {
+    "pos": "副词",
+    "connection": "由 par + fois 合成，表「在有些时候、偶尔」，无严格次数限制，语气中性自然。",
+    "senses": [
+      { "meaning": "有时、偶尔、间或", "pattern": "parfois + 句子 / 动词 + parfois", "fr": "Parfois, j’aime marcher sous la pluie sans regarder l’heure.", "zh": "有时候，我喜欢在雨中慢慢走，不去管时间。", "form": "Parfois" }
+    ]
+  },
+  "partout": {
+    "pos": "副词",
+    "connection": "由 par + tout（遍及全部）合成，指所谈范围内的所有地方；可与 un peu / de / un peu partout 灵活组合。",
+    "senses": [
+      { "meaning": "到处、处处、哪里都", "pattern": "动词 + partout / un peu partout", "fr": "J’ai cherché mes lunettes partout dans l’appartement.", "zh": "我在公寓里到处找我的眼镜。", "form": "partout" },
+      { "meaning": "无论去哪儿、处处都（引导让步从句）", "pattern": "partout où + 从句", "fr": "Partout où elle voyage, elle achète une carte postale.", "zh": "无论她去哪儿旅行，都会买一张明信片。", "form": "Partout" }
+    ]
+  },
+  "pendant": {
+    "pos": "介词 / 阳性名词",
+    "connection": "源自 pendre（悬挂）的现在分词：时间上指一段「悬在进行中的完整时长」；引申作名词指「垂挂的耳坠」或「相配成对的另一件」。",
+    "senses": [
+      { "pos": "介词", "meaning": "在……期间、持续……之久（完整时间段）", "pattern": "pendant + 名词 / 时长", "fr": "Nous avons beaucoup lu pendant les vacances d’été.", "zh": "暑假期间我们读了很多书。", "form": "pendant" },
+      { "pos": "连词短语", "meaning": "当……的同时；而（表同时发生或对比）", "pattern": "pendant que + 句子", "fr": "Je prépare le café pendant que tu mets la table.", "zh": "你摆桌子的时候，我来煮咖啡。", "form": "pendant" }
+    ]
+  },
+  "peu": {
+    "pos": "副词",
+    "connection": "核心概念是「量小」：单用 peu 强调「很少、不够（偏否定）」；加上 un 成 un peu 则转为「有一点儿（偏肯定）」；亦可修饰形容词表委婉。",
+    "senses": [
+      { "meaning": "很少、不多（偏否定，强调不足）", "pattern": "peu de + 无冠词名词 / 动词 + peu", "fr": "En hiver, il y a peu de touristes dans ce petit village.", "zh": "冬天这个小村庄里游客很少。", "form": "peu" },
+      { "meaning": "一点儿、稍微（加 un 变肯定或委婉缓和语气）", "pattern": "un peu (de + 名词) / un peu + 形容词", "fr": "Il fait un peu frais ce matin, prends une veste légère.", "zh": "今天早上有点凉，带件薄外套吧。", "form": "peu" },
+      { "meaning": "不太、几乎不（置于形容词或副词前表委婉否定）", "pattern": "peu + 形容词 / 副词（如 peu cher / peu probable）", "fr": "Cette petite rue est très calme et peu connue des voyageurs.", "zh": "这条小街很安静，游客不太知道。", "form": "peu" }
+    ]
+  },
+  "plus": {
+    "pos": "副词 / 阳性名词",
+    "connection": "源自拉丁语「更多」：用于程度「更」、数量「更多」、数学「加号」，与否定词 ne 搭配时则表示「不再有更多→不再」。",
+    "senses": [
+      { "meaning": "更、最（构成形容词/副词比较级与最高级）", "pattern": "plus + 形容词/副词 (+ que) / le plus + 形容词", "fr": "Ce chemin le long de la rivière est plus calme que la grande rue.", "zh": "沿河这条路比大街更安静。", "form": "plus" },
+      { "meaning": "更多、再多一些（表数量增加）", "pattern": "plus de + 无冠词名词 / en vouloir plus", "fr": "Il faudrait mettre un peu plus de sel dans cette soupe.", "zh": "这碗汤里应该再多放一点盐。", "form": "plus" },
+      { "meaning": "不再、已经不（与 ne 构成否定）", "pattern": "ne + 动词 + plus（此时词尾 s 不发音）", "fr": "Il ne pleut plus, nous pouvons enfin sortir marcher.", "zh": "不再下雨了，我们终于可以出去散步了。", "form": "plus" },
+      { "pos": "名词·阳性", "meaning": "加号（+）；额外优势、加分项", "pattern": "un vrai plus / deux plus trois", "fr": "Parler deux langues est un vrai plus pour ce poste.", "zh": "会说两门语言对这个岗位来说是实打实的加分项。", "form": "plus" }
+    ]
+  },
+  "plusieurs": {
+    "pos": "限定词 / 代词",
+    "connection": "恒定表复数、无阴阳性变化，指「不止一个、好几个」，既可修饰名词也可独立作代词。",
+    "senses": [
+      { "meaning": "几个、好几个（作限定词修饰复数名词）", "pattern": "plusieurs + 复数名词（不加冠词）", "fr": "J’ai visité cette petite librairie plusieurs fois cette année.", "zh": "我今年去了好几次这家小书店。", "form": "plusieurs" },
+      { "meaning": "好几个人、好几个（独立作代词，常与 en 搭配）", "pattern": "plusieurs + 动词 / en + 动词 + plusieurs", "fr": "Parmi ces romans, plusieurs m’ont vraiment marqué.", "zh": "在这些小说里，有好几本让我印象极深。", "form": "plusieurs" }
+    ]
+  },
+  "plutôt": {
+    "pos": "副词",
+    "connection": "由「更早（plus tôt）」演化出「更优先选择」：表示偏好「宁可/更倾向」、自我修正「更确切地说」，以及程度上的「挺、相当」。",
+    "senses": [
+      { "meaning": "宁可、更倾向于、而不是", "pattern": "plutôt + 名词 / plutôt que (de) + 对比项", "fr": "Je préfère prendre le train plutôt que la voiture pour aller à Lyon.", "zh": "去里昂我更愿意坐火车而不是开车。", "form": "plutôt" },
+      { "meaning": "更确切地说、不如说是（修正或补充前文）", "pattern": "ou plutôt + 更准确的说法", "fr": "C’est un ami, ou plutôt un ancien collègue très proche.", "zh": "他是我朋友，或者更准确地说是一位关系很近的前同事。", "form": "plutôt" },
+      { "meaning": "挺、相当、还算（修饰形容词或副词表温和肯定）", "pattern": "plutôt + 形容词 / 副词", "fr": "Le nouveau film de ce réalisateur est plutôt réussi.", "zh": "这位导演的新片拍得挺成功的。", "form": "plutôt" }
+    ]
+  },
+  "pour": {
+    "pos": "介词",
+    "connection": "核心意象是「朝向目标或对象」：指向目的（为了）、收受者（给）、目的地（前往）、观点主体（对……而言）、预定时间（计划待多久）或立场（支持）。",
+    "senses": [
+      { "meaning": "为了（表示目的或意图）", "pattern": "pour + 动词不定式 / 名词", "fr": "Elle lit un article chaque matin pour enrichir son vocabulaire.", "zh": "她每天早上读一篇文章以丰富词汇量。", "form": "pour" },
+      { "meaning": "给、为（表示对象或受益人）", "pattern": "pour + 人 / 机构", "fr": "J’ai acheté un petit gâteau au citron pour toute la famille.", "zh": "我给全家人买了一个小柠檬蛋糕。", "form": "pour" },
+      { "meaning": "对于……来说、在……看来", "pattern": "pour + 重读代词 / 名词", "fr": "Pour moi, ce café est le plus agréable du quartier.", "zh": "对我来说，这家咖啡馆是街区里最惬意的。", "form": "pour" },
+      { "meaning": "开往、前往；计划停留（某段时间）", "pattern": "partir pour + 地点 / pour + 预定时间", "fr": "Le train pour Bordeaux part dans quinze minutes.", "zh": "开往波尔多的火车十五分钟后发车。", "form": "pour" },
+      { "meaning": "赞成、支持（反义 contre）", "pattern": "être pour / voter pour", "fr": "Presque tous les voisins sont pour la création d’un jardin partagé.", "zh": "几乎所有邻居都支持建一个共享花园。", "form": "pour" }
+    ]
+  },
+  "pourquoi": {
+    "pos": "副词 / 阳性名词",
+    "connection": "由 pour + quoi 合成，主要用于直接或间接询问原因，也可反问提出轻松建议（Pourquoi pas ?），偶作名词指「缘由」。",
+    "senses": [
+      { "meaning": "为什么（直接或间接询问原因）", "pattern": "Pourquoi (+ est-ce que) + 句子 / demander pourquoi", "fr": "Pourquoi est-ce que la boulangerie est fermée aujourd’hui ?", "zh": "面包店今天为什么关门了？", "form": "Pourquoi" },
+      { "meaning": "何乐而不为、为什么不呢（表示赞同或提议）", "pattern": "Pourquoi pas ? / Pourquoi ne pas + 不定式", "fr": "On va marcher au bord du lac ? — Oui, pourquoi pas !", "zh": "我们去湖边走走吗？——好啊，为什么不呢！", "form": "pourquoi" }
+    ]
+  },
+  "pourtant": {
+    "pos": "副词",
+    "connection": "源自「尽管如此之多」，强调真实结果与常理或预期相反，带鲜明的「明明……却偏偏……」语气。",
+    "senses": [
+      { "meaning": "然而、可是、明明……却", "pattern": "pourtant + 句子 / 主语 + 动词 + pourtant", "fr": "Il fait froid aujourd’hui, pourtant le ciel est d’un bleu magnifique.", "zh": "今天很冷，然而天空却蓝得极美。", "form": "pourtant" }
+    ]
+  },
+  "près": {
+    "pos": "副词",
+    "connection": "源自「紧贴、靠近」，既指空间或时间上的「近处」，也构成大量高频短语表「接近某数值（à peu près）」或「仔细近看（de près）」。",
+    "senses": [
+      { "meaning": "近、在附近（空间或时间接近）", "pattern": "près de + 名词 / tout près", "fr": "La nouvelle librairie se trouve juste près de la station de métro.", "zh": "那家新书店就在地铁站附近。", "form": "près" },
+      { "meaning": "近距离地、仔细密切地", "pattern": "de près（regarder / suivre de près）", "fr": "Si on regarde cette photo de près, on reconnaît notre ancienne école.", "zh": "近看这张照片，就能认出我们以前的学校。", "form": "près" },
+      { "meaning": "差不多、大约；将近、几乎达到", "pattern": "à peu près（大约）/ près de + 数量（将近）", "fr": "Il faut près d’une heure de train pour rejoindre la mer.", "zh": "坐火车到海边将近要一个小时。", "form": "près" }
+    ]
+  },
+  "presque": {
+    "pos": "副词",
+    "connection": "指无限接近目标或终点但还差最后一点，永远不省音。",
+    "senses": [
+      { "meaning": "几乎、差不多、快要", "pattern": "presque + 形容词 / 副词 / 数量 / 动词过去分词", "fr": "Attends deux minutes, j’ai presque fini de ranger mes affaires.", "zh": "等两分钟，我差不多收拾完东西了。", "form": "presque" }
+    ]
+  },
+  "puis": {
+    "pos": "副词",
+    "connection": "源自「更靠后」，负责把先后步骤串成链条，口语里常与 et 连用补充说明理由或过渡。",
+    "senses": [
+      { "meaning": "然后、接着（衔接前后动作）", "pattern": "……，puis + 下一动作", "fr": "Nous avons d’abord visité le musée, puis nous avons dîné près du port.", "zh": "我们先参观了博物馆，然后在港口附近吃了晚饭。", "form": "puis" },
+      { "meaning": "而且、再说、反正（口语补充理由）", "pattern": "et puis + 补充句", "fr": "Reste encore un peu, il est tôt et puis il pleut dehors !", "zh": "再待一会儿吧，时间还早，再说外面在下雨呢！", "form": "puis" }
+    ]
+  },
+  "quand": {
+    "pos": "副词 / 连词",
+    "connection": "统一围绕「时间点」展开：单独发问是「什么时候」，连接两个分句是「当……的时候」，搭配 même 变成口语高频转折「还是、居然」。",
+    "senses": [
+      { "pos": "副词", "meaning": "什么时候（直接或间接疑问）", "pattern": "Quand (+ est-ce que) + 句子 / 句子 + quand ?", "fr": "Quand est-ce que tu reviens de ton voyage à Bordeaux ?", "zh": "你什么时候从波尔多旅行回来？", "form": "Quand" },
+      { "pos": "连词", "meaning": "当……的时候、每当", "pattern": "quand + 从句（注意：表将来时态时从句也要用将来时）", "fr": "Quand tu arriveras à la gare, appelle-moi tout de suite.", "zh": "你到火车站的时候马上给我打电话。", "form": "Quand" },
+      { "pos": "固定表达", "meaning": "还是、尽管如此、真是够……（quand même）", "pattern": "quand même（常放动词后或句尾）", "fr": "Il pleuvait fort, mais nous sommes quand même sortis marcher.", "zh": "雨下得很大，但我们还是出去散步了。", "form": "quand" }
+    ]
+  },
+  "que": {
+    "pos": "连词 / 代词 / 副词",
+    "connection": "法语最全能的小词，靠位置分工：连主从句是「引导词 that」，接比较级是「比/像」，作关系代词是「从句宾语」，放句首问「什么」，配 ne 表「仅仅」。",
+    "senses": [
+      { "pos": "连词", "meaning": "（引导名词性从句，中文常不译，相当于英语 that）", "pattern": "penser / savoir / espérer + que + 从句", "fr": "Je pense que ce petit restaurant va beaucoup te plaire.", "zh": "我觉得这家小餐馆一定会很合你心意。", "form": "que" },
+      { "pos": "代词", "meaning": "（关系代词，在从句中作直接宾语，人/物通用）", "pattern": "先行词 + que + 主语 + 动词", "fr": "Le pain que nous avons acheté ce matin est encore tout chaud.", "zh": "我们今天早上买的面包现在还是热乎的。", "form": "que" },
+      { "pos": "代词", "meaning": "什么（句首直接疑问，较正式；口语常用 Qu’est-ce que）", "pattern": "Que + 动词-主语 ? / Qu’est-ce que + 主语 + 动词 ?", "fr": "Que fais-tu ce soir après ton cours de français ?", "zh": "你今晚法语课后做什么？", "form": "Que" },
+      { "pos": "连词", "meaning": "比、如同（用于比较级）", "pattern": "plus / moins / aussi + 形容词 + que", "fr": "Cette valise est beaucoup plus légère que la mienne.", "zh": "这个行李箱比我的轻多了。", "form": "que" },
+      { "pos": "副词", "meaning": "仅仅、只（与 ne 构成限制句型 ne… que）", "pattern": "ne + 动词 + que + 成分（等于 seulement）", "fr": "Il n’a dormi que cinq heures cette nuit.", "zh": "他昨晚只睡了五个小时。", "form": "que" }
+    ]
+  },
+  "quel": {
+    "pos": "限定词",
+    "connection": "核心都是「指着一个名词追问或感叹它的身份与性质」，必须与所修饰名词性数配合（quel / quelle / quels / quelles）。",
+    "senses": [
+      { "meaning": "哪个、什么、哪一种（疑问限定词）", "pattern": "quel(le)(s) + 名词 / Quel est + 名词 ?", "fr": "Quel livre lis-tu en ce moment avant de dormir ?", "zh": "你最近睡前在看哪本书？", "form": "Quel" },
+      { "meaning": "多么……啊！真是……！（感叹限定词）", "pattern": "Quel(le)(s) + (形容词) + 名词 !", "fr": "Quelle belle surprise de te croiser ici par hasard !", "zh": "在这儿偶遇你真是个大惊喜！", "form": "Quelle" }
+    ]
+  },
+  "qui": {
+    "pos": "代词",
+    "connection": "疑问用法专指「人（谁）」；关系代词用法则人、物通吃，专门在从句中充当主语（紧接动词，永不省音）。",
+    "senses": [
+      { "meaning": "谁（疑问代词，可作主语、宾语或放介词后）", "pattern": "Qui + 动词 ? / 介词 + qui ?", "fr": "Avec qui pars-tu en vacances cet été ?", "zh": "你今年夏天和谁一起去度假？", "form": "qui" },
+      { "meaning": "（关系代词，作从句主语，人/物皆可）", "pattern": "先行词 + qui + 动词", "fr": "J’aime beaucoup le café qui ouvre tôt près du marché.", "zh": "我很喜欢集市旁边那家开得很早的咖啡馆。", "form": "qui" },
+      { "meaning": "（介词后的关系代词，仅指人）", "pattern": "人 + 介词 + qui + 从句", "fr": "C’est l’amie chez qui j’ai passé le week-end à Lyon.", "zh": "这就是我周末去里昂借住的那位朋友。", "form": "qui" }
+    ]
+  },
+  "quinze": {
+    "pos": "数词",
+    "connection": "除字面数字 15 外，法语习惯把「两周」算作 quinze jours（15 天）。",
+    "senses": [
+      { "meaning": "十五（15）", "pattern": "quinze + 复数名词 / 钟点", "fr": "La bibliothèque ferme exactement dans quinze minutes.", "zh": "图书馆刚好还有十五分钟关门。", "form": "quinze" },
+      { "meaning": "两周、半个月（法语时间习惯说法）", "pattern": "quinze jours / dans quinze jours", "fr": "Nous partons en Bretagne dans quinze jours.", "zh": "我们两周后出发去布列塔尼。", "form": "quinze" }
+    ]
+  },
+  "rapidement": {
+    "pos": "副词",
+    "connection": "由 rapide + -ment 构成，既可形容动作速度快，也可形容某事在短时间内发生或完成。",
+    "senses": [
+      { "meaning": "迅速地、很快地、没过多久", "pattern": "动词 + rapidement / 助动词 + rapidement + 过去分词", "fr": "Elle s’est très rapidement habituée à son nouveau quartier.", "zh": "她很快就适应了自己的新街区。", "form": "rapidement" }
+    ]
+  },
+  "rien": {
+    "pos": "代词 / 阳性名词",
+    "connection": "源自「事物」，现代核心表「什么也没有」，在「不客气（de rien）」和「一点点（un rien）」中保留精妙的轻描淡写感。",
+    "senses": [
+      { "meaning": "什么也没有、毫无（配 ne 构成否定，可作主语或宾语）", "pattern": "ne + 动词 + rien / Rien ne + 动词", "fr": "Ne t’inquiète pas, je n’ai rien oublié dans la chambre.", "zh": "别担心，我房间里什么也没落下。", "form": "rien" },
+      { "meaning": "不客气、没什么（回应感谢）", "pattern": "De rien ! / Ce n’est rien.", "fr": "Merci beaucoup pour ton aide ! — De rien, avec plaisir.", "zh": "非常感谢你的帮忙！——不客气，乐意效劳。", "form": "rien" },
+      { "pos": "名词·阳性", "meaning": "微不足道的一点点、小事", "pattern": "un rien / pour un rien", "fr": "Il suffit d’un rien pour rendre cette sauce encore meilleure.", "zh": "只需要加一点点调料就能让这道酱汁更美味。", "form": "rien" }
+    ]
+  },
+  "salut": {
+    "pos": "感叹词 / 阳性名词",
+    "connection": "源自拉丁语「平安健康」：熟人见面或道别时简短一喊，作名词则指「致意、敬礼」或书面的「拯救、出路」。",
+    "senses": [
+      { "pos": "感叹词", "meaning": "嗨、你好；拜拜、再见（熟人/同龄人之间）", "pattern": "Salut (+ 名字) !", "fr": "Salut Julien, ça fait plaisir de te voir !", "zh": "嗨朱利安，见到你真开心！", "form": "Salut" },
+      { "pos": "名词·阳性", "meaning": "致意、行礼、挥手问候；拯救、解脱", "pattern": "faire un petit salut / le salut", "fr": "Le voisin nous a fait un grand salut de la main depuis sa fenêtre.", "zh": "邻居在窗边向我们大力挥手打招呼。", "form": "salut" }
+    ]
+  },
+  "sans": {
+    "pos": "介词",
+    "connection": "核心都是「缺乏、排除在外」，后接光杆名词表「没有某物」，接不定式表「未做某动作」。",
+    "senses": [
+      { "meaning": "没有、不带、免去", "pattern": "sans + 无冠词名词 / 重读代词", "fr": "Je prends toujours mon café noir, sans lait et sans sucre.", "zh": "我喝咖啡一向喝黑咖，不加奶也不加糖。", "form": "sans" },
+      { "meaning": "没有做……、不经……就", "pattern": "sans + 动词不定式", "fr": "Elle a réussi à trouver la gare sans regarder son téléphone.", "zh": "她没看手机就顺利找到了火车站。", "form": "sans" }
+    ]
+  },
+  "sauf": {
+    "pos": "介词 / 形容词",
+    "connection": "源自拉丁语「保全完好」：从整体中单独保全拎出来便是「除了（介词）」；保留原义则作形容词「安然无恙」。",
+    "senses": [
+      { "pos": "介词", "meaning": "除……以外、除非", "pattern": "sauf + 名词 / 重读代词 / sauf si + 从句", "fr": "Le musée est ouvert tous les jours sauf le lundi.", "zh": "博物馆除了周一外每天都开放。", "form": "sauf" },
+      { "pos": "形容词", "meaning": "安然无恙的、平安脱险的（固定搭配 sain et sauf）", "pattern": "sain(e) et sauf(ve)", "fr": "Malgré le gros orage, les marcheurs sont rentrés sains et saufs.", "zh": "尽管下了大雷雨，徒步者们还是安然无恙地回来了。", "form": "saufs" }
+    ]
+  },
+  "se": {
+    "pos": "代词",
+    "connection": "第三人称代词式动词的核心标记，既可表「对自己（反身）」「互相（相互）」，也可构成法语极地道的「自然被动/常态规律」。",
+    "senses": [
+      { "meaning": "自己（反身用法：动作回到主语自身）", "pattern": "il / elle / on / ils / elles + se (s’) + 动词", "fr": "Chaque matin, elle se réveille tôt et se prépare un thé.", "zh": "每天早上她都早早醒来给自己泡杯茶。", "form": "se" },
+      { "meaning": "互相、彼此（相互用法，主语为复数）", "pattern": "ils / elles + se + 动词", "fr": "Les deux amis se connaissent depuis l’école primaire.", "zh": "这两个朋友从小学起就互相认识。", "form": "se" },
+      { "meaning": "被……、能……、通常……（代词式被动/规律用法）", "pattern": "事物主语 + se + 动词", "fr": "Ce plat traditionnel se mange très chaud en hiver.", "zh": "这道传统菜冬天要趁很热吃。", "form": "se" }
+    ]
+  },
+  "selon": {
+    "pos": "介词",
+    "connection": "源自「沿着……走向」，引申为「按照某标准/据某来源」及「视……情况而定」。",
+    "senses": [
+      { "meaning": "根据、按照、据……说", "pattern": "selon + 名词 / 重读代词（selon moi）", "fr": "Selon la météo, le soleil devrait revenir dès demain matin.", "zh": "根据天气预报，明天一早太阳就会重新出来。", "form": "Selon" },
+      { "meaning": "视……而定、取决于", "pattern": "varier selon + 名词 / C’est selon", "fr": "Le prix du billet change beaucoup selon la saison.", "zh": "票价因季节不同变化很大。", "form": "selon" }
+    ]
+  }
+}

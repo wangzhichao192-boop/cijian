@@ -138,6 +138,13 @@ export function buildTopicHelp(topicData,{data,bundle,wordKnowledge=null,extraTe
   const cleaned=cleanComponentLemma(stripped);
   const stem=(cleaned||bare(stripped)).replace(/\s+(?:à|de)$/,'');
   const out=[bare(raw||''),bare(stripped),cleaned,stem].filter(Boolean);
+  const unrefl=stem.replace(/^(?:se |s['’])/,'');
+  if(unrefl&&unrefl!==stem)out.push(unrefl);
+  if(/^des\s+/i.test(stem)){
+   const noDes=stem.replace(/^des\s+/i,'');
+   out.push(noDes,noDes.replace(/s$/,''));
+  }
+  if(/^les\s+/i.test(stripped))out.push(stem.replace(/s$/,''));
   if(stripped.includes('/'))for(const p of stripped.split(/\s*\/\s*/))if(bare(p))out.push(bare(p));
   if(/^[a-zà-ÿœ'-]+,\s*[a-zà-ÿœ'-]+$/i.test(stripped))out.push(bare(stripped.split(/,\s*/)[0]));
   return out;

@@ -1,0 +1,1018 @@
+{
+  "mode": {
+    "breakdown": {
+      "formula": "拉丁语 modus（尺度、度量、方法）→ 阳性 un mode（方式、模式、语气） / 阴性 la mode（当时流行的样式 → 时尚、潮流）",
+      "latin": "拉丁语 modus（度量、方式、节奏；也是 moderne、modèle、modeste 的共同词源！）",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "mode / mood / fashion",
+        "note": "英语 mode（模式）对应阳性 un mode；英语 fashion 对应阴性 la mode（a la mode 英语直接借自法语 à la mode「时髦的/流行的」）！"
+      }
+    ],
+    "memoryImage": "法语最经典的「变性变义」名词之一：戴上阳性冠词 un mode 是冷静理性的「方式/模式」（un mode de transport 交通方式、un mode d’emploi 说明书、en mode avion 飞行模式）；换上阴性冠词 la mode 立刻走上巴黎秀场变成「时尚/流行」（être à la mode 很时髦、démodé 过时的）！",
+    "simpleTip": "务必先看冠词辨义：un mode（阳性）= 方式、模式、设备模式；la mode（阴性）= 时尚、潮流。记住两个超高频短语：un mode d’emploi（使用说明书）和 à la mode（流行的、时髦的）。",
+    "family": [
+      {
+        "word": "un modèle",
+        "zh": "模型、款式、榜样、模特",
+        "note": "同源于拉丁语 modus 的指小词"
+      },
+      {
+        "word": "moderne",
+        "zh": "现代的",
+        "note": "同源于拉丁语 modo（刚刚、当下）"
+      },
+      {
+        "word": "une méthode",
+        "zh": "方法、体系",
+        "note": "近义辨析词（偏系统步骤）"
+      }
+    ],
+    "contrast": {
+      "title": "un mode vs la mode（阴阳性完全分义！）",
+      "items": [
+        {
+          "fr": "un mode",
+          "zh": "方式、模式、状态",
+          "diff": "阳性；如 un mode de vie（生活方式）、un mode de paiement（支付方式）、en mode silencieux（静音模式）"
+        },
+        {
+          "fr": "la mode",
+          "zh": "时尚、时装、流行风潮",
+          "diff": "阴性；如 suivre la mode（追赶潮流）、c’est à la mode（这很流行）、un défilé de mode（时装秀）"
+        },
+        {
+          "fr": "un moyen",
+          "zh": "手段、工具、办法",
+          "diff": "强调达成目标所借助的工具或途径（un moyen de transport 与 un mode de transport 常可互换，前者更口语日常）"
+        }
+      ]
+    }
+  },
+  "mois": {
+    "breakdown": {
+      "formula": "拉丁语 mēnsis（月、月亮周期）→ 古法语 meis → 现代法语 un mois（词尾 s 静音且单复数同形！）",
+      "latin": "拉丁语 mēnsis（月，源自印欧语系「月亮/测量」词根；正式衍生词保留了拉丁词干 mens-，如 mensuel！）",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "month",
+        "note": "与英语 month 和 moon 共享极古老的印欧语「月亮周期」同源根！英语 monthly 对应的正是法语保留拉丁词干的 mensuel（每月的）。"
+      }
+    ],
+    "memoryImage": "抬头看月亮圆缺一次就是一个 mois！虽然日常写法缩成短短四个字母 mois，它的「拉丁原形 mens-」却藏在 mensuel（每月的）里。还要记住：un mois / trois mois 单复数完全同形，末尾的 s 平时不发音！",
+    "simpleTip": "阳性名词，单复数同形（un mois / six mois）。表达「在几月」用 au mois de + 月份 或直接 en + 月份（au mois de mai = en mai）；「每个月」是 tous les mois 或 chaque mois。",
+    "family": [
+      {
+        "word": "mensuel",
+        "zh": "每月的；月刊",
+        "note": "保留拉丁语词干 mens- 的正式衍生词"
+      },
+      {
+        "word": "une année",
+        "zh": "一年、整年时光",
+        "note": "时间单位搭档"
+      },
+      {
+        "word": "une semaine",
+        "zh": "星期、周",
+        "note": "时间单位搭档"
+      }
+    ]
+  },
+  "moment": {
+    "breakdown": {
+      "formula": "拉丁语 mōmentum（源自 movēre「使移动」→ 让天平微微倾动的一小撮重量 → 瞬间、片刻）→ un moment",
+      "latin": "拉丁语 mōmentum（*movimentum 的缩略，竟和 mouvoir、mouvement 是同一家族！）",
+      "parts": [
+        {
+          "piece": "mo-",
+          "meaning": "动、微动（movēre）",
+          "en": "move / motion"
+        },
+        {
+          "piece": "-ment",
+          "meaning": "结果、状态名词后缀",
+          "en": "-ment"
+        }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "moment / momentum",
+        "note": "英语直接借了法语 moment（片刻）和拉丁原形 momentum（动量）——想想物理学里的动量，就立刻秒懂为什么「时刻」跟「移动（mouvoir）」是亲戚！"
+      }
+    ],
+    "memoryImage": "古罗马人称重时，轻轻一碰让天平动弹的那一下就是 mōmentum：时间轴上轻轻一跳的一小段就是 un moment——既可以短到「等一下」（Un moment, s’il vous plaît !），也可以拉长成「美好时光」（passer un bon moment）！",
+    "simpleTip": "阳性名词；四个必背高频短语：en ce moment（目前、眼下）、pour le moment（暂时、眼下）、au moment où（在……的那一刻）、à tout moment（随时）。",
+    "family": [
+      {
+        "word": "un mouvement",
+        "zh": "运动、动作",
+        "note": "隐藏同源兄弟（拉丁语 movēre）"
+      },
+      {
+        "word": "un instant",
+        "zh": "一瞬间、片刻",
+        "note": "近义词（比 moment 更短促）"
+      },
+      {
+        "word": "le temps",
+        "zh": "时间、天气",
+        "note": "时间类核心辨析词"
+      }
+    ]
+  },
+  "monde": {
+    "breakdown": {
+      "formula": "拉丁语 mundus（原意「整洁有序的装饰」→ 仿译希腊语 kósmos「秩序/宇宙」→ 宇宙、世界）→ un monde",
+      "latin": "拉丁语 mundus（宇宙、世间、人类社会）",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "world / mundane / people",
+        "note": "英语 mundane（世俗的、日常的）源自同根拉丁语 mundus！但法语里 monde 远不止「世界」，口语里最高频的意思其实是「人、人们」：tout le monde = 大家/所有人，il y a du monde = 人很多！"
+      }
+    ],
+    "memoryImage": "同一个词装下三层画面：宏观上是整个地球 le monde entier（全世界）；落到街头咖啡馆里是乌泱泱的「人潮」il y a beaucoup de monde（人真多，注意用单数！）；收进具体行业则是某个「圈子」le monde du cinéma（电影界）！",
+    "simpleTip": "阳性名词。注意 tout le monde 永远按第三人称单数变位（Tout le monde est prêt ! 大家准备好了！）；说「人很多」用不可数表达 il y a du monde / beaucoup de monde，不用复数 mondes。",
+    "family": [
+      {
+        "word": "mondial",
+        "zh": "世界性的、全球的",
+        "note": "高频同源形容词（la Coupe du monde 世界杯）"
+      },
+      {
+        "word": "des gens",
+        "zh": "人们、大家",
+        "note": "指「人」时的近义复数名词"
+      },
+      {
+        "word": "la terre",
+        "zh": "地球、土地",
+        "note": "语义关联词"
+      }
+    ],
+    "contrast": {
+      "title": "le monde vs les gens vs une personne（都指「人」）",
+      "items": [
+        {
+          "fr": "du monde / tout le monde",
+          "zh": "人群、大家（总称、单数）",
+          "diff": "不可数集合概念：Il y a du monde dans le métro（地铁里人很多）；Tout le monde vient（大家都来，动词单数！）"
+        },
+        {
+          "fr": "les gens",
+          "zh": "人们（泛指、复数）",
+          "diff": "固定复数名词，接复数动词：Les gens sont pressés（人们都很匆忙）；前面不能直接加数字（不说 *trois gens）"
+        },
+        {
+          "fr": "une personne",
+          "zh": "一个人（可数）",
+          "diff": "带具体人数时用它：trois personnes（三个人），注意恒为阴性"
+        }
+      ]
+    }
+  },
+  "monnaie": {
+    "breakdown": {
+      "formula": "拉丁语 Monēta（罗马神后朱诺的别号，其神庙旁建有古罗马铸币厂 → 铸币、货币）→ 古法语 moneie → une monnaie",
+      "latin": "拉丁语 monēta（铸币厂 → 钱币；英语 money 和 mint「造币厂」竟然都从这里演变而来！）",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "currency / change (⚠️ faux ami ≠ money!)",
+        "note": "头号假朋友警报！ 英语 money 虽然借自古法语 moneie，但现代法语里泛指「钱、金钱」必须说 l’argent！la monnaie 只指两样东西：① 货币/币种（l’euro est notre monnaie）或 ② 硬币零钱/找零（rendre la monnaie 找零钱）！"
+      }
+    ],
+    "memoryImage": "记住罗马朱诺神庙旁的铸币叮当声：一手是宏观的国家法定「币种」（une monnaie étrangère 外币），另一手是结账时叮当作响的「硬币零钱」（avoir de la monnaie 带零钱、garder la monnaie 不用找了）——唯独泛指「有钱/花钱」要换成 l’argent！",
+    "simpleTip": "阴性名词。千万别说 *J’ai besoin de monnaie* 来表达「我缺钱」（那听起来像「我需要换点硬币零钱」），泛指金钱永远用 l’argent！常用表达：faire de la monnaie（把大钞破成零钱）、rendre la monnaie（找零）、un porte-monnaie（零钱包）。",
+    "family": [
+      {
+        "word": "l’argent",
+        "zh": "钱、金钱；银",
+        "note": "泛指「金钱」时真正对应的词（防 faux ami！）"
+      },
+      {
+        "word": "une pièce",
+        "zh": "硬币（une pièce de monnaie）；房间；戏剧",
+        "note": "搭配高频词"
+      },
+      {
+        "word": "un billet",
+        "zh": "纸币；票",
+        "note": "与硬币零钱相对的纸钞"
+      }
+    ],
+    "contrast": {
+      "title": "la monnaie vs l’argent（经典假朋友区分）",
+      "items": [
+        {
+          "fr": "l’argent",
+          "zh": "钱、金钱（泛指）",
+          "diff": "gagner de l’argent（挣钱）、dépenser de l’argent（花钱）、Je n’ai pas d’argent（我没钱）"
+        },
+        {
+          "fr": "la monnaie",
+          "zh": "零钱/找零；货币/币种",
+          "diff": "Vous avez de la monnaie ?（您有零钱吗？）、changer de la monnaie（换零钱）、la monnaie locale（当地货币）"
+        }
+      ]
+    }
+  },
+  "mont": {
+    "breakdown": {
+      "formula": "拉丁语 mōns（宾格 montem，山、高地）→ 法语 un mont（山峰，现代多用于地理专名与成语）",
+      "latin": "拉丁语 mōns / montem（也是 montagne「山」、monter「登上」的共同词根！）",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "mount",
+        "note": "完全对应英语地名里的 Mount（如 Mount Everest）：法语就是 le mont Blanc（勃朗峰）、le Mont-Saint-Michel（圣米歇尔山）、le mont Fuji（富士山）！"
+      }
+    ],
+    "memoryImage": "摊开法国地图，标着三角形最高点符号的那些大名鼎鼎山峰都顶着 Mont——勃朗峰（le mont Blanc）、圣米歇尔山（le Mont-Saint-Michel）；平时泛指「去爬山/山区」则换用它的加长版 la montagne！",
+    "simpleTip": "阳性名词（词尾 t 静音读 [mɔ̃]）。现代口语很少单说 *un mont* 指普通小山（用 une montagne 或 une colline），但它高频出现在专名和经典成语 promettre monts et merveilles（许下天花乱坠的空头承诺）中。",
+    "family": [
+      {
+        "word": "une montagne",
+        "zh": "山、山区",
+        "note": "日常泛指「山/山区」的主力同源词"
+      },
+      {
+        "word": "monter",
+        "zh": "上去、攀登、上车",
+        "note": "同源核心动词（爬上高处）"
+      },
+      {
+        "word": "surmonter",
+        "zh": "克服、战胜",
+        "note": "sur-（越过）+ monter → 翻过那座山！"
+      }
+    ]
+  },
+  "montagne": {
+    "breakdown": {
+      "formula": "通俗拉丁语 *montānea（源自 mōns「山」+ 阴性集合/区域后缀 -ānea → 山地、群山）→ 古法语 montaigne → une montagne",
+      "latin": "拉丁语词根 mont-（山）+ 后缀 -agne（拼写 gn 发柔和鼻音 [ɲ]）",
+      "parts": [
+        {
+          "piece": "mont-",
+          "meaning": "山、高地",
+          "en": "mount"
+        },
+        {
+          "piece": "-agne",
+          "meaning": "阴性区域/名词后缀",
+          "en": "-ain (mountain)"
+        }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "mountain",
+        "note": "英语 mountain 就是诺曼征服后直接从古法语 montaigne 借去的！注意法语 à la montagne 常泛指「在/去山区度假（滑雪或徒步）」，就像 à la mer（去海边）一样。"
+      }
+    ],
+    "memoryImage": "连绵起伏的雪峰与山谷是 la montagne（aller à la montagne 去山区度假）；办公桌上堆得像阿尔卑斯山一样高的文件，法语也形象地叫 une montagne de travail（堆积如山的工作）！",
+    "simpleTip": "阴性名词。度假去向成对记：à la mer（去海边）、à la montagne（去山区）、à la campagne（去乡下），三者全用阴性 à la！游乐场的过山车叫 les montagnes russes（字面「俄罗斯山」）。",
+    "family": [
+      {
+        "word": "un mont",
+        "zh": "山峰（多用于专名）",
+        "note": "词根原型（le mont Blanc）"
+      },
+      {
+        "word": "monter",
+        "zh": "爬上、上去、上涨",
+        "note": "同源高频动词"
+      },
+      {
+        "word": "une campagne",
+        "zh": "乡下、田野；活动",
+        "note": "同构后缀 -agne 的度假去向搭档"
+      }
+    ]
+  },
+  "monument": {
+    "breakdown": {
+      "formula": "拉丁语 monumentum（源自 monēre「提醒、使想起」+ -mentum 工具 → 供后人铭记的建筑物）→ un monument",
+      "latin": "拉丁语 monumentum（纪念物、历史遗迹，与英语 monitor「提醒器/监视器」同源！）",
+      "parts": [
+        {
+          "piece": "monu-",
+          "meaning": "提醒、铭记（拉丁语 monēre）",
+          "en": "monitor / admonish"
+        },
+        {
+          "piece": "-ment",
+          "meaning": "物体/结果名词后缀",
+          "en": "-ment"
+        }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "monument / historic landmark",
+        "note": "完全同源！法国旅游和文化报道里，un monument 不仅指「纪念碑」，更常泛指埃菲尔铁塔、凯旋门、卢浮宫这类历史古迹与地标建筑（visiter les monuments de Paris 游览巴黎名胜古迹）！"
+      }
+    ],
+    "memoryImage": "一座矗立百年的石砌古建，像静音的提醒器（monēre）对路人诉说历史——那就是 un monument！法国全国挂牌保护的古迹叫 les monuments historiques（历史古迹），每年九月还有免费开放的遗产日！",
+    "simpleTip": "阳性名词；旅游必备搭配：visiter un monument（参观古迹/名胜）、un monument historique（历史古迹）、un monument aux morts（阵亡将士纪念碑，法国几乎每个小城广场都有）。",
+    "family": [
+      {
+        "word": "historique",
+        "zh": "历史的、历史性的",
+        "note": "最常见搭配形容词（monument historique）"
+      },
+      {
+        "word": "un musée",
+        "zh": "博物馆",
+        "note": "文化观光搭档词"
+      },
+      {
+        "word": "la mémoire",
+        "zh": "记忆、纪念",
+        "note": "语义关联词"
+      }
+    ]
+  },
+  "morceau": {
+    "breakdown": {
+      "formula": "通俗拉丁语 *morsellum（源自 mordēre「咬」的过去分词 morsus + 指小后缀 -ellum → 一口咬下来的一小块）→ 古法语 morsel → un morceau",
+      "latin": "拉丁语 mordēre（咬）派生指小词（-el 在古法语中音变为 -eau，复数加 x 成 morceaux！）",
+      "parts": [
+        {
+          "piece": "morc-",
+          "meaning": "咬下的一口（mordre）",
+          "en": "morsel"
+        },
+        {
+          "piece": "-eau",
+          "meaning": "阳性指小名词后缀（复数 -eaux）",
+          "en": "-el"
+        }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "piece / morsel / track (music)",
+        "note": "英语 morsel（一小口食物）直接保留了古法语原形 morsel！现代法语 un morceau 超实用：既指「一块/一片」（un morceau de pain / de gâteau / de sucre），又指「一首曲子/一段乐曲」（un morceau de musique）！"
+      }
+    ],
+    "memoryImage": "起初是从面包上「咬（mordre）下的一小块」un morceau de pain；后来切开的蛋糕块、打碎的玻璃碴（en mille morceaux 碎成千片），甚至一首歌的一段旋律，全都能用 un morceau！",
+    "simpleTip": "阳性名词，复数为 des morceaux（加 x）。量词搭配后接无冠词名词：un morceau de fromage / de chocolat / de bois；在音乐场景里 un morceau = 一首曲子/单曲。",
+    "family": [
+      {
+        "word": "mordre",
+        "zh": "咬、啃",
+        "note": "隐藏源头动词（一口咬下 → 一小块）"
+      },
+      {
+        "word": "une part",
+        "zh": "一份（蛋糕/份额）",
+        "note": "切分食物时的近义辨析词"
+      },
+      {
+        "word": "un bout",
+        "zh": "一端、一小截",
+        "note": "口语高频近义词（un petit bout de pain）"
+      }
+    ],
+    "contrast": {
+      "title": "un morceau vs une part vs une tranche（都是「一块/一片」）",
+      "items": [
+        {
+          "fr": "un morceau",
+          "zh": "一块（不规则或小块）；一首曲子",
+          "diff": "最通用：un morceau de sucre（一块方糖）、un morceau de fromage（一块奶酪）、un morceau de musique（一首曲子）"
+        },
+        {
+          "fr": "une part",
+          "zh": "一份（按人头切分出的份额）",
+          "diff": "常指从整张派/披萨/蛋糕里切给一人的那份：une part de tarte / de pizza"
+        },
+        {
+          "fr": "une tranche",
+          "zh": "薄片（用刀平切出的片状）",
+          "diff": "强调薄而平：une tranche de pain（一片切片面包）、une tranche de jambon（一片火腿）"
+        }
+      ]
+    }
+  },
+  "mot": {
+    "breakdown": {
+      "formula": "晚期拉丁语 muttum（一声轻哼、咕哝出的极短音节）→ 古法语 mot（一个字、一句话）→ un mot",
+      "latin": "通俗拉丁语 muttum（本指极轻微的一声，后来演变成「词、短语、话」）",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "word / note / motto",
+        "note": "英语成语 bon mot（妙语）直接借自法语，motto（座右铭）也是意大利语同源兄弟！除了「单词」，法语里的 un petit mot 经常指「一张小纸条/几句留言」！"
+      }
+    ],
+    "memoryImage": "把一长段话剪开，最小的意义砖块就是 un mot（单词）；而随手写在便利贴上的三言两语留言，法国人也亲切地叫 un petit mot（laisser un mot 留张纸条/留句话）！",
+    "simpleTip": "阳性名词（词尾 t 静音读 [mo]）。实用搭配：un mot de passe（密码）、en un mot（总而言之）、sans dire un mot（一言不发）、un jeu de mots（双关语）、prendre quelqu’un au mot（把某人的话当真）。",
+    "family": [
+      {
+        "word": "une phrase",
+        "zh": "句子",
+        "note": "由多个 mot 组成的句法单位"
+      },
+      {
+        "word": "une parole",
+        "zh": "话语、言辞；歌词",
+        "note": "偏口头说出的话或诺言"
+      },
+      {
+        "word": "un vocabulaire",
+        "zh": "词汇、词汇量",
+        "note": "词的集合"
+      }
+    ],
+    "contrast": {
+      "title": "un mot vs une parole vs une phrase",
+      "items": [
+        {
+          "fr": "un mot",
+          "zh": "词、单词；简短留言/便条",
+          "diff": "语言里的单个词（un mot français）或短短几句话（Je t’écris un petit mot 我给你写张小条）"
+        },
+        {
+          "fr": "une parole",
+          "zh": "说出的话、发言、诺言；歌词（复数）",
+          "diff": "强调开口说出的声音与承诺：prendre la parole（发言）、tenir sa parole（信守诺言）、les paroles d’une chanson（歌词）"
+        },
+        {
+          "fr": "une phrase",
+          "zh": "完整的句子",
+          "diff": "有主谓结构的整句话（faire une phrase 造句）"
+        }
+      ]
+    }
+  },
+  "moule": {
+    "breakdown": {
+      "formula": "① 阴性 une moule（贻贝/青口贝）← 拉丁语 mūsculus（小鼠 → 贝类，竟与 muscle「肌肉」同源！）｜ ② 阳性 un moule（模具/烤模）← 拉丁语 modulus（尺度、模型）",
+      "latin": "一对「纯属拼写撞车」的双源词：une moule 来自 mūsculus（肌肉/贻贝），un moule 来自 modulus（模型）！",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "mussel (f.) / mold (m.)",
+        "note": "一次打通两层英语同源词：阴性 une moule = mussel（青口贝，比利时和法国北部国民美食 moules-frites 煮青口配薯条！）；阳性 un moule = mold / mould（模具、蛋糕模 un moule à gâteau）！"
+      }
+    ],
+    "memoryImage": "千万别搞混阴阳性，否则把「青口贝」端进烘焙坊闹笑话：锅里热腾腾配薯条的海鲜是阴性 une moule / des moules；烤箱里倒进面糊定型的烤模是阳性 un moule à gâteau！",
+    "simpleTip": "两词词源完全不同、靠冠词一秒区分：une moule（阴性，常复数 des moules）= 青口贝/贻贝；un moule（阳性）= 模具/烤盘。法国经典餐馆招牌菜：des moules marinières（白葡萄酒蒜香青口贝）。",
+    "family": [
+      {
+        "word": "un muscle",
+        "zh": "肌肉",
+        "note": "与阴性 une moule 同源于拉丁语 mūsculus（原意「小老鼠」）"
+      },
+      {
+        "word": "un modèle",
+        "zh": "模型、样式",
+        "note": "与阳性 un moule 同源于拉丁语 modulus"
+      }
+    ],
+    "contrast": {
+      "title": "une moule vs un moule（不同词源的同形异义词）",
+      "items": [
+        {
+          "fr": "une moule",
+          "zh": "贻贝、青口贝（海鲜）",
+          "diff": "阴性，源于拉丁语 mūsculus；常用复数：manger des moules-frites（吃青口贝配薯条）"
+        },
+        {
+          "fr": "un moule",
+          "zh": "模具、蛋糕烤模",
+          "diff": "阳性，源于拉丁语 modulus；如 un moule à tarte（派烤模）、verser la pâte dans un moule（把面糊倒进模具）"
+        }
+      ]
+    }
+  },
+  "mouvement": {
+    "breakdown": {
+      "formula": "mouv-（移动、使动起来，动词 mouvoir）+ -ement（动作/状态名词后缀）→ un mouvement（运动、动作、思潮）",
+      "latin": "由法语动词 mouvoir（← 拉丁语 movēre）派生",
+      "parts": [
+        {
+          "piece": "mouv-",
+          "meaning": "移动、动弹（mouvoir）",
+          "en": "move"
+        },
+        {
+          "piece": "-ement",
+          "meaning": "阳性动作/过程名词后缀",
+          "en": "-ment"
+        }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "movement / motion",
+        "note": "与英语 movement 完全同源！法国新闻里高频词组 un mouvement social 往往委婉或正式地指代「社会抗议行动/罢工游行」，阅读新闻时一看就懂！"
+      }
+    ],
+    "memoryImage": "从物理上一个小「动作」（faire un mouvement 动弹一下）、火车启动的「行进中」（en mouvement），放大到街头万人响应的「社会运动」（un mouvement social）、艺术史上的「流派」（le mouvement impressionniste）和交响曲的「乐章」——统统是「动起来的力量」！",
+    "simpleTip": "阳性名词；高频搭配：en mouvement（在运动/运转中）、un faux mouvement（扭伤/不当动作，如 se faire mal en faisant un faux mouvement）、un mouvement social（社会运动/罢工行动）。",
+    "family": [
+      {
+        "word": "un moment",
+        "zh": "时刻、片刻",
+        "note": "同源于拉丁语 movēre"
+      },
+      {
+        "word": "bouger",
+        "zh": "动弹、挪动",
+        "note": "日常表达「身体动一动」时比 mouvoir 常用百倍的动词"
+      },
+      {
+        "word": "un geste",
+        "zh": "手势、举动",
+        "note": "更偏手部动作或善意举动"
+      }
+    ]
+  },
+  "moyen": {
+    "breakdown": {
+      "formula": "拉丁语 mediānus（位于正中间的，源自 medius「中间」）→ 古法语 meien → 现代法语 moyen（中间的/平均的 → 介于目标与结果之间的「手段、方法」）",
+      "latin": "拉丁语 mediānus（居中者；也是英语 median、medium、mean 的同源兄弟！）",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "means / average / middle",
+        "note": "跟英语 means（手段）和 mean（平均值）完全同一脉络！形容词是「中等的/平均的」（un niveau moyen，阴性 moyenne）；名词则是「方法/手段」（un moyen de transport），用复数 les moyens 还特指「财力/经济条件」！"
+      }
+    ],
+    "memoryImage": "站在起点和终点「正中间（mediānus）」搭桥的东西，就是帮你抵达目标的「手段/方法」un moyen！复数 les moyens 则是现实的「经济实力」（Je n’ai pas les moyens d’acheter cette maison 我买不起这房子）；而历史课上的 le Moyen Âge 字面就是「中间时代 → 中世纪」！",
+    "simpleTip": "一词双性：① 阳性名词 un moyen（方法/手段，avoir les moyens de + 不定式 = 负担得起/有条件做；au moyen de = 借助于；Il n’y a pas moyen ! = 没门儿/没办法！）；② 形容词 moyen / moyenne（平均的、中等的、一般的；口语说 C’est moyen = 「不怎么样/挺一般的」）。",
+    "family": [
+      {
+        "word": "une moyenne",
+        "zh": "平均值、平均分",
+        "note": "由阴性形容词直接转成的超常用名词（en moyenne 平均）"
+      },
+      {
+        "word": "un milieu",
+        "zh": "中间、环境、圈子",
+        "note": "同含拉丁词根 medius（中间）"
+      },
+      {
+        "word": "un mode",
+        "zh": "方式、模式",
+        "note": "近义辨析词（un mode / moyen de transport）"
+      }
+    ]
+  },
+  "multiplication": {
+    "breakdown": {
+      "formula": "multi-（多、许多）+ plic-（折叠，拉丁语 plicāre）+ -ation → 反复多倍折叠放大 → une multiplication（乘法；激增）",
+      "latin": "拉丁语 multiplicātiō（源自 multus「多」+ plicāre「折叠」——和法语 plier「折叠」、expliquer「展开讲清」同根！）",
+      "parts": [
+        {
+          "piece": "multi-",
+          "meaning": "多、许多",
+          "en": "multi-"
+        },
+        {
+          "piece": "-plic-",
+          "meaning": "折叠（plier）",
+          "en": "ply / complicate"
+        },
+        {
+          "piece": "-ation",
+          "meaning": "阴性行为/过程名词后缀",
+          "en": "-ation"
+        }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "multiplication",
+        "note": "拼写与英语 100% 一致！除了小学算术的「乘法」（une table de multiplication 乘法表），在法语新闻里它还超常用来指某种现象的「大量增加/激增」（la multiplication des écrans 屏幕数量的激增）！"
+      }
+    ],
+    "memoryImage": "把一张纸反复对折（plic-）很多倍（multi-），层数立刻翻倍暴涨：算术本上是 une multiplication（乘法：3 × 4 = 12），新闻报道里则是某件事物如雨后春笋般的「倍增、增多」！",
+    "simpleTip": "阴性名词；算术四则运算顺手凑齐：une addition（加法）、une soustraction（减法）、une multiplication（乘法）、une division（除法），四姐妹全是阴性 -tion / -sion！",
+    "family": [
+      {
+        "word": "multiplier",
+        "zh": "乘、使成倍增加",
+        "note": "同源核心动词（multiplier par 乘以）"
+      },
+      {
+        "word": "plier",
+        "zh": "折叠",
+        "note": "隐藏同源动词（拉丁语 plicāre）"
+      },
+      {
+        "word": "une addition",
+        "zh": "加法；餐馆账单",
+        "note": "四则运算搭档词"
+      }
+    ]
+  },
+  "musée": {
+    "breakdown": {
+      "formula": "希腊语 Mouseîon（献给九位艺术女神「缪斯」的圣殿与学术馆）→ 拉丁语 mūsēum → 法语 un musée（博物馆）",
+      "latin": "借自拉丁语 mūsēum ← 古希腊语 Μουσεῖον（亚历山大港著名的缪斯学园与藏书馆）",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "museum",
+        "note": "同源于希腊「缪斯神庙」！但务必盯紧性别陷阱：虽然结尾写着 -ée，un musée 却是阳性名词（因为保留了拉丁语中性词尾 -eum → 法语阳性 -ée）！"
+      }
+    ],
+    "memoryImage": "把法语里两个最爱考阴阳性陷阱的 -ée 阳性名词拴在一起记：un musée（博物馆）和 un lycée（高中）——它们都源自古希腊的 -eîon 公共殿堂，天生阳性！",
+    "simpleTip": "高频性别陷阱：以 -ée 结尾但为阳性（un beau musée / le musée du Louvre / au musée）。不要因为看见 -ée 就误写成 *une musée*！",
+    "family": [
+      {
+        "word": "une musique",
+        "zh": "音乐",
+        "note": "同样源自希腊语「缪斯女神（Mousa）」"
+      },
+      {
+        "word": "un lycée",
+        "zh": "高中",
+        "note": "同款古希腊 -eîon → 法语阳性 -ée 例外拍档"
+      },
+      {
+        "word": "un monument",
+        "zh": "古迹、纪念建筑",
+        "note": "文化游览搭档词"
+      }
+    ]
+  },
+  "musique": {
+    "breakdown": {
+      "formula": "希腊语 mousikḗ (tékhnē)（缪斯女神掌管的综合艺术）→ 拉丁语 mūsica → 古法语 musique → une musique（音乐）",
+      "latin": "经拉丁语 mūsica 源自希腊语 Μοῦσα（缪斯女神）",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "music",
+        "note": "与英语 music 完全同源！法语的 la Fête de la musique（每年 6 月 21 日夏至日的全国免费街头音乐节）是法国极具代表性的文化盛事！"
+      }
+    ],
+    "memoryImage": "古希腊人把缪斯女神管辖的优雅韵律叫做 mousikḗ，传到今天浓缩成旋律与节奏 la musique——记住法语里「学/演奏音乐」固定用 faire de la musique，而「听音乐」用 écouter de la musique（带部分冠词 de la）！",
+    "simpleTip": "阴性名词；搭配注意冠词：aimer la musique（喜欢音乐，泛指用定冠词 la）、écouter de la musique / faire de la musique（听/演奏音乐，用部分冠词 de la）；「音乐家/乐手」是 un musicien / une musicienne。",
+    "family": [
+      {
+        "word": "un musicien",
+        "zh": "音乐家、乐手（阴性 une musicienne）",
+        "note": "高频同源人物名词"
+      },
+      {
+        "word": "un musée",
+        "zh": "博物馆",
+        "note": "同源自希腊语「缪斯（Mousa）」"
+      },
+      {
+        "word": "une chanson",
+        "zh": "歌曲",
+        "note": "带人声歌词的具体单曲"
+      }
+    ]
+  },
+  "nation": {
+    "breakdown": {
+      "formula": "拉丁语 nātiō（源自 nāscī「出生」的过去分词 nātus → 同源出生的人群、族群）→ 古法语 nacion → une nation（民族、国民共同体）",
+      "latin": "拉丁语 nātiō（原意「诞生/出身同一族群」——和法语 naître「出生」、nature「天性」同出一根！）",
+      "parts": [
+        {
+          "piece": "nat-",
+          "meaning": "出生、生来（nāscī / naître）",
+          "en": "native / natal"
+        },
+        {
+          "piece": "-ion",
+          "meaning": "阴性抽象名词后缀",
+          "en": "-ion"
+        }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "nation",
+        "note": "拼写与英语 100% 一致！在法国历史和政治文化里，la nation 尤其强调共享历史、文化与公民认同的「国民共同体」，常与地理的 le pays 和政权机器的 l’État 区分！"
+      }
+    ],
+    "memoryImage": "从同一片土地「出生（nat-）」并凝聚成共同体的人群，就是 une nation！比如 les Nations unies（联合国，法语简称 l’ONU）和 une équipe nationale（国家队）。",
+    "simpleTip": "阴性名词；注意区分三个常译成「国家」的词：un pays（地理国土/日常说去哪个国家）、un État（政府/主权国家机构，大写）、une nation（民族/国民共同体）。",
+    "family": [
+      {
+        "word": "national",
+        "zh": "国家的、全国的、民族的",
+        "note": "高频同源形容词（la fête nationale 国庆节）"
+      },
+      {
+        "word": "une nationalité",
+        "zh": "国籍",
+        "note": "填表必见同源词"
+      },
+      {
+        "word": "naître",
+        "zh": "出生、诞生",
+        "note": "底层同源动词（拉丁语 nāscī）"
+      }
+    ],
+    "contrast": {
+      "title": "une nation vs un pays vs un État（中文常都翻成「国家」）",
+      "items": [
+        {
+          "fr": "un pays",
+          "zh": "国家（地理/旅行/日常最常用）",
+          "diff": "日常聊天首选：Je voyage dans plusieurs pays（我去好几个国家旅行）"
+        },
+        {
+          "fr": "un État",
+          "zh": "国家（政治主权、政府机关）",
+          "diff": "强调法律、税收与公共权力，指主权国家时首字母大写：le chef de l’État（国家元首）、un service de l’État"
+        },
+        {
+          "fr": "une nation",
+          "zh": "民族、国民共同体",
+          "diff": "强调共享历史文化与公民归属的人民整体：l’unité de la nation、les Nations unies（联合国）"
+        }
+      ]
+    }
+  },
+  "nettoyage": {
+    "breakdown": {
+      "formula": "nettoy-（动词 nettoyer「清洁」，源自 net「干净利落的」）+ -age（行为/工序名词后缀）→ un nettoyage（清洁、清理）",
+      "latin": "由 nettoyer（← 古法语 net「洁净的」← 拉丁语 nitidus「光洁明亮的」）+ 后缀 -age 构成",
+      "parts": [
+        {
+          "piece": "nettoy-",
+          "meaning": "擦洗干净（nettoyer）",
+          "en": "neat / net"
+        },
+        {
+          "piece": "-age",
+          "meaning": "阳性动作/工序名词后缀",
+          "en": "-age"
+        }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "cleaning / dry cleaning",
+        "note": "底层形容词 net 与英语 neat（整洁利落的）同源！衣服水洗标签上常见的 nettoyage à sec 就是「干洗」！"
+      }
+    ],
+    "memoryImage": "把房间从灰扑扑擦到光洁明亮（net），整套刷洗工序就叫 un nettoyage！无论是春季大扫除（un grand nettoyage de printemps），还是洗衣店的 nettoyage à sec（干洗），或是给电脑清垃圾文件（le nettoyage du disque），都能用它。",
+    "simpleTip": "阳性名词（以 -age 结尾的动词派生名词几乎全为阳性）。日常顺手区隔：faire le ménage（做日常家务打扫）更家常，le nettoyage 更偏专业清洁、彻底清理或清洗服务。",
+    "family": [
+      {
+        "word": "nettoyer",
+        "zh": "清洁、擦干净、清理",
+        "note": "直接源头动词"
+      },
+      {
+        "word": "net",
+        "zh": "清晰的、干净利落的、净额的",
+        "note": "底层同源形容词（salaire net 税后净工资）"
+      },
+      {
+        "word": "le ménage",
+        "zh": "家务、打扫卫生",
+        "note": "日常家庭打扫近义词（faire le ménage）"
+      }
+    ]
+  },
+  "nièce": {
+    "breakdown": {
+      "formula": "晚期拉丁语 neptia（拉丁语 neptis「孙女/侄女」的通俗阴性形）→ 古法语 niece → une nièce（侄女、外甥女）",
+      "latin": "拉丁语 neptia（与 neveu「侄子/外甥」来自同一对印欧亲属词根 nepōs / neptis！）",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "niece",
+        "note": "英语 niece 直接借自古法语 niece，拼写几乎一模一样，只是法语在 e 上多了一撇开音符 è（读 [njɛs]）！"
+      }
+    ],
+    "memoryImage": "法语亲属称谓不像中文细分成父系「侄女」和母系「外甥女」——只要是兄弟姐妹的女儿，统统叫 une nièce；兄弟姐妹的儿子，统统叫 un neveu，成对秒记！",
+    "simpleTip": "阴性名词（读 [njɛs]）；对应男性是 un neveu（复数 des neveux）。长辈对应词是 un oncle（叔/伯/舅）和 une tante（姑/姨/婶）。",
+    "family": [
+      {
+        "word": "un neveu",
+        "zh": "侄子、外甥",
+        "note": "直接对应的阳性亲属词"
+      },
+      {
+        "word": "un oncle",
+        "zh": "叔叔、伯伯、舅舅",
+        "note": "对应的长辈称谓"
+      },
+      {
+        "word": "une tante",
+        "zh": "阿姨、姑姑、婶婶",
+        "note": "对应的长辈称谓"
+      }
+    ]
+  },
+  "noël": {
+    "breakdown": {
+      "formula": "拉丁语 (diēs) nātālis（诞生日，源自 nāscī「出生」）→ 古法语 nael / noel → Noël（圣诞节）",
+      "latin": "拉丁语 nātālis（诞生的日子，基督教传统特指耶稣诞辰——竟然和 naître、natal、nation 都是同一个「出生」词根！）",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "Christmas / Noel",
+        "note": "英语圣诞颂歌里唱的 Noel 正是法语 Noël！注意 ë 上面的两点叫分音符（tréma），提醒你把 o 和 e 分开读成两个音节 [nɔ.ɛl]，绝不能粘成单元音！"
+      }
+    ],
+    "memoryImage": "拆开 No-ël 的秘密：它其实就是「诞生日（natal）」经过千年法语口语磨圆后的样子！冬夜亮灯的圣诞树叫 un sapin de Noël，圣诞老人是 le Père Noël，见面互道 Joyeux Noël !（圣诞快乐！）。",
+    "simpleTip": "专有名词，首字母大写，通常不加冠词（à Noël 在圣诞节、pour Noël 过圣诞/作为圣诞礼物）。前面加形容词时多按阳性配合（Joyeux Noël ! / un Noël en famille）。",
+    "family": [
+      {
+        "word": "naître",
+        "zh": "出生、诞生",
+        "note": "意想不到的底层同源动词（拉丁语 nāscī）"
+      },
+      {
+        "word": "une fête",
+        "zh": "节日、派对",
+        "note": "节日场景高频搭配（les fêtes de fin d’année 年底佳节）"
+      },
+      {
+        "word": "un cadeau",
+        "zh": "礼物",
+        "note": "高频搭配（un cadeau de Noël）"
+      }
+    ]
+  },
+  "nom": {
+    "breakdown": {
+      "formula": "拉丁语 nōmen（名字、名声、名词）→ 古法语 nom → un nom（名字、姓氏、语法名词）",
+      "latin": "拉丁语 nōmen（与英语 name、nominal、noun 全属同一印欧古老词根！）",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "name / surname / noun",
+        "note": "一次串起英语 name（名字）和 noun（语法里的名词）！赴法填表必避坑：法国表格里的 Nom 默认单指「姓（nom de famille）」，而「名字」要填在 Prénom 那一栏！"
+      }
+    ],
+    "memoryImage": "贴在每个人、每件事物和每类语法词上的「名牌」就是 un nom！填法国行政表格时一眼盯住两行：Nom（姓，常全大写如 DUPONT）和 Prénom（名，排在姓前头的「前名」，如 Camille）！",
+    "simpleTip": "阳性名词（末尾 m 与 o 合发鼻化元音 [nɔ̃]，不发 m 尾音）。常用短语：un nom de famille（姓氏）、au nom de（以……的名义/代表……）、un nom commun / propre（普通名词/专有名词）。",
+    "family": [
+      {
+        "word": "un prénom",
+        "zh": "名（排在姓之前）",
+        "note": "pré-（前）+ nom → 填表搭档！"
+      },
+      {
+        "word": "nommer",
+        "zh": "命名、任命、说出名字",
+        "note": "同源动词"
+      },
+      {
+        "word": "un surnom",
+        "zh": "绰号、昵称",
+        "note": "sur-（额外加上的）+ nom"
+      }
+    ],
+    "contrast": {
+      "title": "un nom vs un prénom（法国填表最容易填反的一对！）",
+      "items": [
+        {
+          "fr": "un nom",
+          "zh": "姓氏（填表时）；名称、名字（泛指）；名词（语法）",
+          "diff": "填表时 Nom = nom de famille（姓氏）；泛指事物名字也用它（le nom d’une rue 街名）"
+        },
+        {
+          "fr": "un prénom",
+          "zh": "名（个人名，不含姓）",
+          "diff": "pré-（前面）+ nom：因为法语姓名习惯「名在前、姓在后」，如 Marie Curie 里 Marie 是 prénom，Curie 是 nom！"
+        }
+      ]
+    }
+  },
+  "nord": {
+    "breakdown": {
+      "formula": "古英语/古日耳曼语 norþ（北）→ 古法语 nort → 现代法语 le nord（北方、北部）",
+      "latin": "法语东南西北四个方位词（nord / sud / est / ouest）全都不是拉丁词，而是中世纪从古英语/日耳曼航海方向词借入的！",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "north",
+        "note": "直接借自古英语 norþ（现代英语 north），所以看一眼就秒认！发音上词尾 d 完全静音，读 [nɔʁ]。"
+      }
+    ],
+    "memoryImage": "中世纪盎格鲁-撒克逊水手喊着方位词渡过英吉利海峡，把 north / south / east / west 一股脑送进了法语变成 le nord / le sud / l’est / l’ouest！如果晕头转向找不着北，法语也有跟中文神同步的成语：perdre le nord（字面「丢了北方」→ 找不着北、慌了神）！",
+    "simpleTip": "阳性名词（末尾 d 不发音 [nɔʁ]）。表示方向小写（au nord de Paris 在巴黎以北），特指法国北部地区或地球北方区域时可大写（habiter dans le Nord 住在法国北部省/北方地区）。",
+    "family": [
+      {
+        "word": "le sud",
+        "zh": "南方、南部",
+        "note": "反义方位搭档（注意 sud 的 d 要发音！）"
+      },
+      {
+        "word": "l’est",
+        "zh": "东方、东部",
+        "note": "方位四件套（s 和 t 都发音）"
+      },
+      {
+        "word": "l’ouest",
+        "zh": "西方、西部",
+        "note": "方位四件套（s 和 t 都发音）"
+      }
+    ]
+  },
+  "note": {
+    "breakdown": {
+      "formula": "拉丁语 nota（记号、标志，与 nōscere「认识」同根）→ 法语 une note（记下的字条/笔记 → 分数 → 账单 → 音符）",
+      "latin": "拉丁语 nota（留作识别的记号，派生出法语 noter、notaire、notable 和英语 note）",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "note / grade / bill",
+        "note": "比英语 note 覆盖得还要广！除了「笔记（prendre des notes）」和「音符（une note de musique）」，在法国校园里 une note 就是「考试分数/成绩」（满分常为 20 分），在酒店或修理铺则是「账单」（payer la note）！"
+      }
+    ],
+    "memoryImage": "老师用红笔在卷子上写下「记号（nota）」→ 分数（avoir une bonne note）；学生在笔记本上写下要点 → 笔记（prendre des notes）；作曲家在五线谱上画下小圆点 → 音符；店员在单子上写下金额 → 账单（payer la note）——四义全靠一个「记号」串通！",
+    "simpleTip": "阴性名词。四大高频搭配：prendre des notes（记笔记）、avoir une bonne / mauvaise note（考得好/差）、payer la note（付账/承担代价）、une fausse note（走音/美中不足的小瑕疵）。",
+    "family": [
+      {
+        "word": "noter",
+        "zh": "记下、写下来；给……打分",
+        "note": "同源核心动词（C’est noté ! 记下了/收到！）"
+      },
+      {
+        "word": "une addition",
+        "zh": "餐馆账单；加法",
+        "note": "在餐厅要结账更常用 l’addition，酒店/通用账单可用 la note"
+      },
+      {
+        "word": "un cahier",
+        "zh": "笔记本",
+        "note": "课堂记笔记搭档词"
+      }
+    ]
+  },
+  "nuit": {
+    "breakdown": {
+      "formula": "拉丁语 nox（宾格 noctem，夜）→ 古法语 nuit（拉丁辅音群 -ct- 按法语语音规律演化为 -it-，与 lait ← lactem、fait ← factum 完全相同！）→ une nuit",
+      "latin": "拉丁语 noctem（保留拉丁原干的学术词是 nocturne「夜间的/夜曲」！）",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "night / nocturnal",
+        "note": "与英语 night 是古老的印欧同源表亲！记住法语黄金音变律 拉丁 -ct- → 法语 -it-：noctem → nuit，octō → huit，lactem → lait，一下记住一串词！"
+      }
+    ],
+    "memoryImage": "太阳落山后黑幕降临就是 la nuit（反义 le jour 白昼）：如果熬通宵一宿没睡着，法语不叫「黑夜」反而幽默地叫 une nuit blanche（「白夜」→ 彻夜未眠，就像熬到天发白一样！）。",
+    "simpleTip": "阴性名词（词尾 t 静音读 [nɥi]）。高频搭配：Bonne nuit !（晚安，临睡前说）、la nuit（在夜间，泛指习惯）、de nuit（夜间工作/出行：un train de nuit 夜班火车）、passer une nuit blanche（熬通宵/整夜失眠）、toute la nuit（一整夜）。",
+    "family": [
+      {
+        "word": "le jour",
+        "zh": "白天、天",
+        "note": "直接反义词（le jour et la nuit）"
+      },
+      {
+        "word": "le soir",
+        "zh": "傍晚、晚上",
+        "note": "日落到入睡前的傍晚时段"
+      },
+      {
+        "word": "minuit",
+        "zh": "午夜、半夜十二点",
+        "note": "mi-（半）+ nuit → 半夜！"
+      }
+    ],
+    "contrast": {
+      "title": "le soir vs la nuit（晚上 vs 深夜/整夜）",
+      "items": [
+        {
+          "fr": "le soir / la soirée",
+          "zh": "傍晚、晚间（约 18 点到睡前）",
+          "diff": "下班后、晚饭、约会、看电影都属 soir：ce soir（今晚）、Bonsoir !（晚上好，见面打招呼）"
+        },
+        {
+          "fr": "la nuit",
+          "zh": "夜晚、黑夜、睡着后的深夜",
+          "diff": "天黑入睡之后或通宵时段：Bonne nuit !（晚安，只用于睡前告别）、travailler de nuit（上夜班）"
+        }
+      ]
+    }
+  }
+}

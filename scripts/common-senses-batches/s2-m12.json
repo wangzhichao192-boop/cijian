@@ -1,0 +1,162 @@
+{
+  "france": {
+    "pos": "阴性专名",
+    "connection": "阴性国名 la France，表达「去/在法国」固定用 en France，「来自法国」用 de France（均不加冠词）。",
+    "senses": [
+      { "meaning": "法国（阴性国名：la France / en France / de France）", "pattern": "en France（在/去法国）/ de France（来自法国）", "fr": "C’est la deuxième fois que nous passons l’été en France.", "zh": "这是我们第二次在法国过夏天。", "form": "France" }
+    ]
+  },
+  "frein": {
+    "pos": "阳性名词",
+    "connection": "源自「马衔铁/缰绳」：交通工具上减速停车的「刹车」，以及抽象层面拖慢进程或克制行为的「阻力、束缚」。",
+    "senses": [
+      { "meaning": "刹车、制动器", "pattern": "appuyer sur le frein / un frein à main（手刹）/ un coup de frein", "fr": "Il faut vérifier les freins de ton vélo avant de descendre cette côte.", "zh": "下这道坡之前必须检查一下你自行车的刹车。", "form": "freins" },
+      { "meaning": "（比喻）阻力、障碍、限制", "pattern": "être un frein à / mettre un frein à", "fr": "La peur de faire des fautes est souvent le premier frein à l’oral.", "zh": "害怕犯错往往是开口说外语最大的阻力。", "form": "frein" }
+    ]
+  },
+  "frère": {
+    "pos": "阳性名词",
+    "connection": "不区分兄长与弟弟（需加 grand/petit 或 aîné/cadet 说明），也可引申指情同手足的「兄弟/同道」。",
+    "senses": [
+      { "meaning": "兄弟、哥哥、弟弟", "pattern": "mon grand frère（哥哥）/ mon petit frère（弟弟）/ un frère jumeau", "fr": "Mon petit frère habite à Lyon mais il vient souvent nous voir.", "zh": "我弟弟住在里昂，但他经常来看我们。", "form": "frère" }
+    ]
+  },
+  "frites": {
+    "pos": "阴性复数名词",
+    "connection": "由 pommes de terre frites 省略而成（阴性），除「炸薯条」外，口语 avoir la frite 指「精力十足、状态超棒」。",
+    "senses": [
+      { "meaning": "炸薯条（通常用复数 des / les frites）", "pattern": "un steak-frites / des frites maison", "fr": "Au bistrot, les enfants choisissent presque toujours du poulet avec des frites.", "zh": "在小酒馆里，孩子们几乎总是点烤鸡配薯条。", "form": "frites" },
+      { "meaning": "（口语）精力充沛、干劲满满（avoir la frite）", "pattern": "avoir la frite（单数）", "fr": "Après dix heures de sommeil, j’ai vraiment la frite ce matin !", "zh": "睡足十个小时后，我今天早上精力可充沛了！", "form": "frite" }
+    ]
+  },
+  "fromage": {
+    "pos": "阳性名词",
+    "connection": "源于拉丁语「模具（forma）」，指法餐不可或缺的「奶酪、干酪」。",
+    "senses": [
+      { "meaning": "奶酪、芝士、干酪", "pattern": "du fromage / un plateau de fromages（奶酪拼盘）", "fr": "Dans cette région, presque chaque village a son propre fromage.", "zh": "在这个地区，几乎每个村庄都有自己独特的奶酪。", "form": "fromage" }
+    ]
+  },
+  "frontière": {
+    "pos": "阴性名词",
+    "connection": "源自 front（正面），既指国家之间的「边境、国界线」，也比喻两个概念或领域之间的「分界线」。",
+    "senses": [
+      { "meaning": "国界、边境线", "pattern": "passer / traverser la frontière / à la frontière", "fr": "Ce petit train traverse la frontière entre la France et la Suisse.", "zh": "这趟小火车穿过法国和瑞士之间的边境。", "form": "frontière" },
+      { "meaning": "（比喻）界线、边界", "pattern": "la frontière entre… et… / sans frontières", "fr": "Dans ce roman, la frontière entre rêve et réalité reste très fine.", "zh": "在这本小说里，梦境与现实之间的界线十分微妙。", "form": "frontière" }
+    ]
+  },
+  "fruit": {
+    "pos": "阳性名词",
+    "connection": "源自拉丁语「收成与果实」：树上结出的「水果/果实」、努力换来的「成果」，以及固定短语 les fruits de mer（海鲜）。",
+    "senses": [
+      { "meaning": "水果、果实", "pattern": "un fruit frais / un jus de fruits / des fruits secs", "fr": "Le samedi matin, j’achète toujours des fruits de saison au marché.", "zh": "周六早上我总会在集市上买应季水果。", "form": "fruits" },
+      { "meaning": "（比喻）成果、结晶", "pattern": "le fruit de son travail / de longs efforts", "fr": "Ce beau dictionnaire est le fruit de plusieurs mois de travail attentif.", "zh": "这本漂亮的词典是好几个月用心打磨的成果。", "form": "fruit" },
+      { "meaning": "海鲜、贝类（固定搭配 les fruits de mer）", "pattern": "un plateau de fruits de mer", "fr": "En Bretagne, nous avons partagé un grand plateau de fruits de mer.", "zh": "在布列塔尼，我们一起分享了一大盘海鲜拼盘。", "form": "fruits" }
+    ]
+  },
+  "futur": {
+    "pos": "阳性名词 / 形容词",
+    "connection": "源自拉丁语「将要存在」：作名词指「未来」与法语语法「将来时」，作形容词放名词前指「未来的、即将成为的」。",
+    "senses": [
+      { "pos": "名词·阳性", "meaning": "未来、将来；法语语法「将来时」", "pattern": "dans le futur / le futur simple / le futur proche", "fr": "En cours de grammaire, nous apprenons à former le futur simple.", "zh": "语法课上我们在学习怎么构成简单将来时。", "form": "futur" },
+      { "pos": "形容词", "meaning": "未来的、准……（常放名词前，阴性 future）", "pattern": "son futur métier / nos futurs voisins", "fr": "Elle visite aujourd’hui son futur appartement près du parc.", "zh": "她今天去看自己未来要住的那套公园旁公寓。", "form": "futur" }
+    ]
+  },
+  "garçon": {
+    "pos": "阳性名词",
+    "connection": "最常指「男孩、男童」或年轻男子；固定短语 un garçon de café 指「咖啡馆男侍者」（但现代当面招呼请称 Monsieur）。",
+    "senses": [
+      { "meaning": "男孩、男童、小伙子", "pattern": "un petit garçon / un jeune garçon / un bon garçon", "fr": "Le petit garçon apprend à nager avec son père à la piscine.", "zh": "小男孩正跟着爸爸在泳池学游泳。", "form": "garçon" },
+      { "meaning": "咖啡馆/餐馆男侍者（职业名 un garçon de café）", "pattern": "un garçon de café", "fr": "Sur la terrasse, le garçon de café porte un plateau plein de tasses.", "zh": "在露台上，咖啡馆侍者端着满托盘的杯子走过来。", "form": "garçon" }
+    ]
+  },
+  "gare": {
+    "pos": "阴性名词 / 感叹词",
+    "connection": "源于「停靠避让」：名词专指「火车站 / 长途汽车站」（区别于地铁站 station）；感叹词 Gare à ! 则表「当心！」。",
+    "senses": [
+      { "pos": "名词·阴性", "meaning": "火车站；长途客运站（gare routière）", "pattern": "aller à la gare / la gare routière", "fr": "Mon train arrive à la gare de Lyon à dix-neuf heures trente.", "zh": "我的火车晚上七点半抵达巴黎里昂火车站。", "form": "gare" },
+      { "pos": "感叹词", "meaning": "当心！小心……！（口语/书面警示语）", "pattern": "Gare à + 名词 !", "fr": "Gare aux marches glissantes quand il pleut !", "zh": "下雨天小心湿滑的台阶！", "form": "Gare" }
+    ]
+  },
+  "gastronomie": {
+    "pos": "阴性名词",
+    "connection": "希腊语「胃之艺术」，指一个地区深厚的「饮食文化、美食传统」与高雅「烹饪艺术」。",
+    "senses": [
+      { "meaning": "美食文化、烹饪艺术、饮食学", "pattern": "la gastronomie française / locale", "fr": "Lyon est souvent considérée comme la capitale de la gastronomie française.", "zh": "里昂常被誉为法国美食之都。", "form": "gastronomie" }
+    ]
+  },
+  "gâteau": {
+    "pos": "阳性名词",
+    "connection": "既指一整只烘焙「蛋糕」，复数也泛指小点心、小饼干（des petits gâteaux），复数加 x。",
+    "senses": [
+      { "meaning": "蛋糕；糕点、小饼干（复数 gâteaux）", "pattern": "un gâteau au chocolat / d’anniversaire / des petits gâteaux", "fr": "Pour le goûter, ma grand-mère a préparé un gâteau aux pommes tout chaud.", "zh": "奶奶为下午茶烤了一个热乎乎的苹果蛋糕。", "form": "gâteau" }
+    ]
+  },
+  "gauche": {
+    "pos": "阴性名词 / 形容词",
+    "connection": "方位上指「左边」，政治上沿法国大革命传统指「左翼、左派」，形容人举止时还保留古义「笨拙的、不自然的」。",
+    "senses": [
+      { "pos": "名词·阴性", "meaning": "左边、左侧", "pattern": "à gauche (de) / tourner à gauche / sur la gauche", "fr": "Prenez la deuxième rue à gauche juste après la pharmacie.", "zh": "过了药店在第二个路口左转。", "form": "gauche" },
+      { "pos": "形容词", "meaning": "左边的；笨拙的、拘谨不自然的", "pattern": "la main gauche / avoir un air un peu gauche", "fr": "Il écrit de la main gauche mais joue au tennis de la main droite.", "zh": "他用左手写字，但用右手打网球。", "form": "gauche" },
+      { "pos": "名词·阴性", "meaning": "（政治）左翼、左派", "pattern": "la gauche / voter à gauche", "fr": "Ce journal analyse les débats entre la gauche et la droite.", "zh": "这份报纸分析了左翼与右翼之间的辩论。", "form": "gauche" }
+    ]
+  },
+  "gorge": {
+    "pos": "阴性名词",
+    "connection": "核心意象是「收窄的通道」：人体的「喉咙、嗓子」，以及群山夹峙形成的「峡谷」。",
+    "senses": [
+      { "meaning": "喉咙、嗓子", "pattern": "avoir mal à la gorge / se racler la gorge", "fr": "Bois un peu de thé chaud au miel si tu as mal à la gorge.", "zh": "如果你嗓子疼，就喝点热蜂蜜茶吧。", "form": "gorge" },
+      { "meaning": "峡谷、深谷（常作复数 les gorges）", "pattern": "les gorges de + 地名", "fr": "Cet été, nous avons fait une belle randonnée dans les gorges.", "zh": "今年夏天我们在峡谷里进行了一次很棒的徒步。", "form": "gorges" }
+    ]
+  },
+  "goutte": {
+    "pos": "阴性名词",
+    "connection": "指微小的一滴液体（雨滴、水珠、药水滴剂），也用于「一模一样（comme deux gouttes d’eau）」与「忍耐极限（la goutte d’eau）」等高频成语。",
+    "senses": [
+      { "meaning": "滴、一滴（雨滴、水珠、滴剂）", "pattern": "une goutte de pluie / d’eau / des gouttes pour les yeux", "fr": "On sent déjà les premières gouttes de pluie, rentrons vite !", "zh": "已经感觉到第一批雨点落下来了，咱们快进屋吧！", "form": "gouttes" },
+      { "meaning": "一点儿也不（古义残留成语 ne voir goutte）；两滴水般一模一样", "pattern": "se ressembler comme deux gouttes d’eau / la goutte d’eau qui fait déborder le vase", "fr": "Ces deux sœurs jumelles se ressemblent comme deux gouttes d’eau.", "zh": "这对双胞胎姐妹长得简直一模一样。", "form": "gouttes" }
+    ]
+  },
+  "grève": {
+    "pos": "阴性名词",
+    "connection": "源自巴黎塞纳河畔的沙砾河滩广场 Place de Grève，现代几乎专指「罢工」（faire grève / être en grève），偶见文学原义「沙砾河滩」。",
+    "senses": [
+      { "meaning": "罢工、集体停工", "pattern": "faire grève / être en grève / une grève des transports", "fr": "À cause de la grève des trains, je travaille de chez moi aujourd’hui.", "zh": "因为铁路罢工，我今天在家办公。", "form": "grève" }
+    ]
+  },
+  "grippe": {
+    "pos": "阴性名词",
+    "connection": "源自「猛地抓住（gripper）」，医学上指高烧乏力的「流行性感冒」，另见口语短语 prendre en grippe（讨厌某人）。",
+    "senses": [
+      { "meaning": "流行性感冒、流感（重于普通伤风 un rhume）", "pattern": "avoir la grippe / attraper la grippe", "fr": "Cet hiver, presque la moitié du bureau a attrapé la grippe.", "zh": "今年冬天，办公室里差不多一半人都得了流感。", "form": "grippe" }
+    ]
+  },
+  "groupe": {
+    "pos": "阳性名词",
+    "connection": "源自意大利语「聚成一团」，涵盖「人群、小组」「音乐乐队」「商业集团」及「语法动词变位组」。",
+    "senses": [
+      { "meaning": "一群人、小组、团体", "pattern": "un groupe d’amis / travailler en groupe", "fr": "Un petit groupe de touristes écoute le guide devant le château.", "zh": "一小群游客正在城堡前听导游讲解。", "form": "groupe" },
+      { "meaning": "乐队（un groupe de musique）；企业集团；动词变位组", "pattern": "un groupe de rock / les verbes du premier groupe", "fr": "Nous allons voir notre groupe de musique préféré en concert samedi.", "zh": "周六我们要去看最喜欢的乐队的演唱会。", "form": "groupe" }
+    ]
+  },
+  "guerre": {
+    "pos": "阴性名词",
+    "connection": "既指国家间的武装「战争」，也可比喻激烈的「争斗、竞争」（反义 la paix 和平）。",
+    "senses": [
+      { "meaning": "战争、战事；激烈争斗", "pattern": "faire la guerre / la Seconde Guerre mondiale / en temps de guerre", "fr": "Ce musée conserve des lettres écrites pendant la Première Guerre mondiale.", "zh": "这家博物馆珍藏着第一次世界大战期间写下的书信。", "form": "Guerre" }
+    ]
+  },
+  "habitant": {
+    "pos": "阳性名词",
+    "connection": "由 habiter 派生，指在某座城市、乡村或地区长住的「居民」（阴性 une habitante，复数 les habitants 必联诵）。",
+    "senses": [
+      { "meaning": "居民、住户（阴性 une habitante）", "pattern": "les habitants d’une ville / compter … habitants", "fr": "Ce petit village de montagne compte à peine trois cents habitants.", "zh": "这座山区小村庄总共只有不到三百名居民。", "form": "habitants" }
+    ]
+  },
+  "habitation": {
+    "pos": "阴性名词",
+    "connection": "偏正式或行政语境下的「住宅、房屋建筑」，高频出现在租房与保险用语中（assurance habitation 住房保险）。",
+    "senses": [
+      { "meaning": "住宅、住处、民居建筑", "pattern": "une assurance habitation / une zone d’habitation", "fr": "Avant d’emménager, il faut signer une assurance habitation.", "zh": "搬进去之前必须先签一份住房保险。", "form": "habitation" }
+    ]
+  }
+}

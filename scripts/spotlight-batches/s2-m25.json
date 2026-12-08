@@ -1,0 +1,629 @@
+{
+  "technologie": {
+    "breakdown": {
+      "formula": "古希腊语 tékhnē（技艺、手艺）+ -logía（系统的学问与论述）→ 工艺学 → une technologie（现代科技、高新技术体系）",
+      "latin": "源自古希腊语 τεχνολογία（tekhnología），17 世纪进入法语，现代法语受科学工业与数字时代影响，广泛指依托科学发展出的技术与科技",
+      "parts": [
+        { "piece": "techno-", "meaning": "技艺、工艺（希腊语 tékhnē）", "en": "tech / techno-" },
+        { "piece": "-logie", "meaning": "学科、系统研究（希腊语 -logía）", "en": "-logy" }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "technology",
+        "note": "与英语 technology 完全同源（法语阴性词尾 -ie 对应英语 -y）。注意法语里常用 une technologie 指依托科学、电子或数字创新的「现代科技体系」，而日常具体手法与窍门更常用 une technique。"
+      }
+    ],
+    "memoryImage": "古希腊工匠手里的精湛技艺（tékhnē）遇上学者条理分明的系统研究（-logie），从作坊里的工艺学一路演化成今天口袋里的智能手机、人工智能和清洁能源——les nouvelles technologies（新兴科技）！",
+    "simpleTip": "阴性名词（以 -logie 结尾的法语词几乎全是阴性，如 la biologie、la psychologie）。高频搭配：les nouvelles technologies（新科技）、la haute technologie / la technologie de pointe（高精尖科技）。",
+    "family": [
+      { "word": "une technique", "zh": "技巧、技术、方法", "relation": "同族词", "note": "更偏具体操作手法或窍门" },
+      { "word": "un technicien", "zh": "技术员、维修技师", "relation": "同族词", "note": "同源词根 techn-" },
+      { "word": "technologique", "zh": "科技的、技术上的", "relation": "派生形容词", "note": "如 un progrès technologique（科技进步）" },
+      { "word": "une science", "zh": "科学、学科", "relation": "关联词", "note": "科技与科学常并提（les sciences et technologies）" }
+    ],
+    "contrast": {
+      "title": "une technologie vs une technique（科技体系 vs 具体技巧）",
+      "items": [
+        { "fr": "une technologie", "zh": "科技、现代技术体系", "diff": "偏重与现代科学、工业、数字设备结合的系统性技术：les nouvelles technologies（新兴科技）、la technologie médicale（医疗科技）" },
+        { "fr": "une technique", "zh": "技巧、具体方法、工艺", "diff": "偏重具体怎么做的熟练手法或操作流程：une technique de respiration（呼吸技巧）、une technique de peinture（绘画技法）" }
+      ]
+    }
+  },
+  "télé": {
+    "breakdown": {
+      "formula": "une télévision（电视）的口语截短词（apocope）→ la télé（电视、电视机）",
+      "latin": "由法语 télévision 截短而来，词头 télé- 源自古希腊语 τῆλε（têle，远方、远距离），保留原词的阴性词性",
+      "parts": [
+        { "piece": "télé-", "meaning": "远距离、远程（希腊语 têle）", "en": "tele-" }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "TV / telly",
+        "note": "相当于英语口语的 TV 或英式口语 telly！法语日常说话极爱把长词砍成两音节（cinéma → ciné、photographie → photo、télévision → télé），注意说「看电视」必带冠词：regarder la télé，说「在电视上」用 à la télé。"
+      }
+    ],
+    "memoryImage": "下班回到家瘫在沙发上，法国人绝不会一本正经地说“去观看远距离影像系统”，而是随手把 télévision 截成轻快的 la télé：allumer la télé（开电视）、regarder un film à la télé（在电视上看电影）！",
+    "simpleTip": "阴性名词（继承 télévision 的阴性）。口语频率远高于全称：regarder la télé（看电视）、à la télé（在电视上）、passer à la télé（上电视）、éteindre la télé（关电视）。",
+    "family": [
+      { "word": "une télévision", "zh": "电视、电视机、电视媒体", "relation": "原形全称", "note": "正式表达与新闻书面语常用全称" },
+      { "word": "une chaîne", "zh": "电视频道；链条", "relation": "场景搭配词", "note": "如 changer de chaîne（换台）" },
+      { "word": "un écran", "zh": "屏幕", "relation": "场景搭配词", "note": "如 un écran de télé（电视屏幕）" }
+    ]
+  },
+  "téléphone": {
+    "breakdown": {
+      "formula": "télé-（远方、远距离，古希腊语 têle）+ -phone（声音，古希腊语 phōnḗ）→ 把声音传到远处的装置 → un téléphone（电话、手机）",
+      "latin": "19 世纪由古希腊语 τῆλε（远）与 φωνή（声音）合成的新古典词，1876 年电话发明后传遍全球",
+      "parts": [
+        { "piece": "télé-", "meaning": "远方、远距离（希腊语 têle）", "en": "tele-" },
+        { "piece": "-phone", "meaning": "声音、语音（希腊语 phōnḗ）", "en": "-phone (microphone)" }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "telephone",
+        "note": "与英语 telephone 完全同源！记住同词根 -phone（声音）还能顺手认识 francophone（说法语的）、microphone（麦克风）。注意法语说「正在通电话」用 être au téléphone，「通过电话」用 par téléphone。"
+      }
+    ],
+    "memoryImage": "把说话的声音（-phone）顺着看不见的电波送到千里之外（télé-）——如今这台传声装置缩进了每个人的口袋，成了 un téléphone portable（手机，口语常简称 un portable），接起时脱口而出的第一声依然是 « Allô ? »！",
+    "simpleTip": "阳性名词。四大核心搭配：un téléphone portable（手机）、un numéro de téléphone（电话号码）、un coup de téléphone（一通电话）、être au téléphone（正在讲电话）/ réserver par téléphone（电话预订）。",
+    "family": [
+      { "word": "téléphoner", "zh": "打电话（téléphoner à qqn）", "relation": "派生动词", "note": "注意间接宾语用 à：je téléphone à Paul" },
+      { "word": "un portable", "zh": "手机；笔记本电脑", "relation": "日常简称词", "note": "un téléphone portable 的口语高频简称" },
+      { "word": "un appel", "zh": "来电、呼叫", "relation": "场景搭配词", "note": "如 un appel manqué（未接来电）" },
+      { "word": "une voix", "zh": "声音、嗓音", "relation": "语义关联词", "note": "电话听筒里传来的声音" }
+    ]
+  },
+  "télévision": {
+    "breakdown": {
+      "formula": "télé-（远方、远距离，古希腊语 têle）+ vision（视觉、影像，源自拉丁语 vīsiō）→ 远距离看见的影像系统 → une télévision（电视、电视机、电视业）",
+      "latin": "1900 年巴黎世界博览会上由俄裔学者 Constantin Perskyi 以法语首度提出，随后被英语 television 及各国语言吸收",
+      "parts": [
+        { "piece": "télé-", "meaning": "远方、远距离（希腊语 têle）", "en": "tele-" },
+        { "piece": "vision", "meaning": "看见、影像（拉丁语 vīsiō）", "en": "vision" }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "television",
+        "note": "英语 television 正借自 1900 年巴黎世博会诞生的法语词 télévision！它既可指客厅里的电视机，也可指电视广播媒体与行业（travailler à la télévision 在电视台工作）。"
+      }
+    ],
+    "memoryImage": "1900 年巴黎世博会的展厅里，人们畅想着把远方（télé-）的画面实时送进眼前（vision），于是法语造出了 télévision——一头连着家里的电视机屏幕，一头连着庞大的新闻和影视传媒世界！",
+    "simpleTip": "阴性名词（以 -sion 结尾几乎都是阴性）。正式书写和谈论行业常说 la télévision（如 le journal télévisé 电视新闻联播）；日常居家口语几乎都简称 la télé。",
+    "family": [
+      { "word": "la télé", "zh": "电视（口语简称）", "relation": "口语截短词", "note": "日常最常用：regarder la télé" },
+      { "word": "voir", "zh": "看见", "relation": "底层同源动词", "note": "与 vision 共享拉丁词根 vidēre" },
+      { "word": "une émission", "zh": "电视/广播节目", "relation": "场景搭配词", "note": "如 une émission de télévision" },
+      { "word": "une chaîne", "zh": "电视频道", "relation": "场景搭配词", "note": "如 une chaîne publique（公共频道）" }
+    ]
+  },
+  "température": {
+    "breakdown": {
+      "formula": "拉丁语 temperātūra（适当的冷热调和比例，源自 temperāre「调节、使适中」）→ une température（温度、气温、体温）",
+      "latin": "借自拉丁语 temperātūra（与 tempéré「温和的、温带的」同源，最初指冷热燥湿的调和状态，后随温度计普及专指可测量的温度）",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "temperature",
+        "note": "与英语 temperature 完全同源。注意法国医疗日常委婉表达：avoir de la température 并不是字面「有温度」，而是指「发烧了」（= avoir de la fièvre）！法国气温与体温统一使用摄氏度（degrés Celsius）。"
+      }
+    ],
+    "memoryImage": "古罗马人调水调酒讲究冷热「调和（temperāre）」得刚刚好，放到现代刻度尺上就成了三个常用温度：天气预报里的气温（les températures baissent）、厨房烘焙的室温（à température ambiante），以及生病时额头滚烫的体温（prendre sa température 量体温）！",
+    "simpleTip": "阴性名词。三大核心搭配：天气用 les températures montent / baissent（气温升降）；看病用 prendre sa température（量体温）与 avoir de la température（发烧）；居家饮食常用 à température ambiante（在室温下）。",
+    "family": [
+      { "word": "un thermomètre", "zh": "温度计、体温计", "relation": "工具搭档", "note": "测量温度的仪器" },
+      { "word": "un degré", "zh": "度数、摄氏度", "relation": "计量单位", "note": "如 une température de vingt degrés" },
+      { "word": "la fièvre", "zh": "发烧、高热", "relation": "医疗关联词", "note": "avoir de la température ≈ avoir de la fièvre" },
+      { "word": "chaud", "zh": "热的、温暖的", "relation": "关联形容词", "note": "描述高低温度的常见词" }
+    ]
+  },
+  "tempête": {
+    "breakdown": {
+      "formula": "拉丁语 tempestās（一段时节、天气状况 → 恶劣狂风暴雨，源自 tempus）→ 古法语 tempeste → 脱落 s 戴尖帽 ê → une tempête（风暴、暴风雨、暴风雪）",
+      "latin": "继承自拉丁语 tempestās（与 temps「时间/天气」远源同根；古法语拼写 tempeste 脱落 s 后化作尖帽 ê）",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "tempest / storm",
+        "note": "把尖帽 ê 还原成 es，秒变英语 tempest（暴风雨，莎士比亚名剧 The Tempest 法语正叫 La Tempête）！日常法语里注意区分：une tempête 强调猛烈狂风（风暴、暴风雪），而打雷闪电的雷阵雨叫 un orage。"
+      }
+    ],
+    "memoryImage": "把 tempête 头顶的尖帽 ê 看作在狂风中吹翻的伞尖，还原脱落的 s 就是英语 tempest！大海上卷起巨浪的大风暴叫 une tempête，漫天大雪配狂风是 une tempête de neige（暴风雪），而小题大做则幽默叫作 une tempête dans un verre d’eau（茶杯里的风波）！",
+    "simpleTip": "阴性名词。天气词汇辨析关键：une tempête 突出强风与大范围恶劣风暴（tempête de neige 暴风雪、tempête de sable 沙尘暴）；夏季打雷闪电下大雨的雷阵雨用 un orage。",
+    "family": [
+      { "word": "un temps", "zh": "天气、时间", "relation": "同源词根", "note": "共同追溯至拉丁语 tempus" },
+      { "word": "un orage", "zh": "雷阵雨、雷暴", "relation": "易混辨析词", "note": "侧重打雷闪电的暴雨天气" },
+      { "word": "un vent", "zh": "风、大风", "relation": "天气关联词", "note": "风暴最核心的特征是强风" },
+      { "word": "la pluie", "zh": "雨、雨水", "relation": "天气关联词", "note": "常伴随暴风雨出现" }
+    ],
+    "contrast": {
+      "title": "une tempête vs un orage（狂风风暴 vs 雷阵雨）",
+      "items": [
+        { "fr": "une tempête", "zh": "风暴、暴风（雨/雪）", "diff": "核心特征是持续猛烈的大风，常波及大片海面或陆地：une tempête hivernale（冬季风暴）、une tempête de neige（暴风雪）" },
+        { "fr": "un orage", "zh": "雷阵雨、雷暴", "diff": "核心特征是电闪雷鸣伴随骤雨，夏季午后或傍晚尤为常见：Un gros orage éclate ce soir（今晚下起一场大雷雨）" }
+      ]
+    }
+  },
+  "temps": {
+    "breakdown": {
+      "formula": "拉丁语 tempus（时间、时令、天时）→ 古法语 tens → 文艺复兴时期按拉丁原形补回不发音的词源字母 p → un temps（时间；天气；动词时态）",
+      "latin": "继承自拉丁语 tempus（单复数同形，词尾 p 与 s 均不发音，读作 [tɑ̃]）",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "time / tempo / tense",
+        "note": "同源大家族！英语 temporary（暂时的）、contemporary（当代的）、tempo（节拍）均来自拉丁语 tempus，英语语法词 tense（时态）更是直接借自古法语 tens！"
+      },
+      {
+        "en": "weather",
+        "note": "一词双面提醒！英语把 time（时间）和 weather（天气）截然分开，法语却全都用 le temps：avoir le temps（有时间）vs Quel temps fait-il ?（天气怎么样？），全靠搭配一秒识别。"
+      }
+    ],
+    "memoryImage": "在古罗马农耕社会眼里，「时节（tempus）」本来就是一体两面：抬头望天，是阴晴冷暖的「天气」（il fait beau temps）；低头看表，是一去不返的「时间」（prendre son temps）；翻开语法书，是切分过去现在未来的「动词时态」（les temps du passé）！",
+    "simpleTip": "阳性名词，单复数同形且尾音 ps 静音（读 [tɑ̃]）。必背五连击：avoir le temps de（有时间做）、de temps en temps（不时、偶尔）、en même temps（同时）、à temps（及时）、Quel temps fait-il ?（天气如何？）。",
+    "family": [
+      { "word": "longtemps", "zh": "长久地、很久", "relation": "合成副词", "note": "long + temps 合并而成的高频副词" },
+      { "word": "un printemps", "zh": "春天", "relation": "合成名词", "note": "字面「一年第一个时节（primus + tempus）」" },
+      { "word": "une tempête", "zh": "风暴、暴风雨", "relation": "同源词", "note": "同样源自拉丁语 tempus 的天气分支" },
+      { "word": "un moment", "zh": "片刻、时刻", "relation": "近义词", "note": "偏指较短的一段时间或某个节点" }
+    ]
+  },
+  "terme": {
+    "breakdown": {
+      "formula": "拉丁语 terminus（田地界碑、边界、终点）→ 古法语 terme → un terme（词语、术语；期限、终点；关系/条款）",
+      "latin": "继承自拉丁语 terminus（罗马神话中甚至有守护边界石的界神 Terminus；与动词 terminer「结束」完全同源）",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "term / terminal",
+        "note": "与英语 term（术语/期限/条款）和 terminal（终点站）完全同源！高频介词规律：说「短期/长期」用 à court / long terme，说「和某人关系好」用复数 être en bons termes avec qqn。"
+      }
+    ],
+    "memoryImage": "想象古罗马田埂边立着一块刻字的界石（terminus）：划在时间轴上的边界是「期限与终点」（à long terme 长远来看、mettre un terme à 给某事画上句号）；划在概念之间的清晰边界就是「专业术语」（un terme technique）；划在人际分寸里的则是「交情关系」（être en bons termes）！",
+    "simpleTip": "阳性名词。五大高分表达：à court / moyen / long terme（短期/中期/长期）、mettre un terme à（结束、终止）、en d’autres termes（换句话说）、un terme technique（专业术语）、être en bons termes avec qqn（与某人关系融洽）。",
+    "family": [
+      { "word": "terminer", "zh": "结束、完成", "relation": "同族动词", "note": "直指「到达终点（terminus）」" },
+      { "word": "un mot", "zh": "单词、话语", "relation": "近义辨析词", "note": "日常最泛用的「词」" },
+      { "word": "une fin", "zh": "结尾、结束", "relation": "近义词", "note": "mettre un terme à ≈ mettre fin à" },
+      { "word": "un délai", "zh": "期限、宽限期", "relation": "近义词", "note": "更偏办理某事的截止时间长度" }
+    ],
+    "contrast": {
+      "title": "un terme vs un mot（专业术语/措辞 vs 日常单词）",
+      "items": [
+        { "fr": "un terme", "zh": "术语、精准措辞；期限", "diff": "语体更书面或专业，强调把概念说得精准，也指时间期限：un terme médical（医学术语）、en d’autres termes（换句话说）" },
+        { "fr": "un mot", "zh": "单词、字词、话语", "diff": "日常最通用，泛指任何词或简短的一句话：apprendre de nouveaux mots（学新词）、dire un mot（说一句话）" }
+      ]
+    }
+  },
+  "terrasse": {
+    "breakdown": {
+      "formula": "terre（土地、泥土）+ 后缀 -asse（亦受古奥克语 terrassa 影响）→ 填土整平的一块平台 → une terrasse（露台；咖啡馆/餐馆露天座位区）",
+      "latin": "由法语 terre（← 拉丁语 terra）派生，原指人工修整平坦的高台或梯田，现代演变为住宅露台与法式街头露天茶座",
+      "parts": [
+        { "piece": "terr-", "meaning": "土地、地面（terre）", "en": "terrace / terrain" },
+        { "piece": "-asse", "meaning": "阴性名词后缀", "en": "-ace" }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "terrace / café outdoor seating",
+        "note": "英语 terrace 正借自法语！在法国只要天气放晴，咖啡馆人行道上摆满小圆桌的「露天座」就是 une terrasse，邀朋友坐外面最地道的一句是：On s’installe en terrasse ?（咱们坐外面露天座吧？）"
+      }
+    ],
+    "memoryImage": "原本是用泥土（terre）夯平的一块平展高台，如今成了法国街角最具松弛感的风景：一排藤椅面向阳光灿烂的大街，端起一杯浓缩咖啡看着人来人往——这就是让人上瘾的 boire un café en terrasse！",
+    "simpleTip": "阴性名词。核心介词区别：去咖啡馆、餐馆坐露天座位固定用 en terrasse（prendre un verre en terrasse）或 à la terrasse d’un café；在自家大露台上活动则用 sur la terrasse。",
+    "family": [
+      { "word": "une terre", "zh": "土地、泥土、地球", "relation": "构词基础词", "note": "terrasse 的直接词源根基" },
+      { "word": "un balcon", "zh": "阳台", "relation": "易混辨析词", "note": "建筑外墙挑出的带护栏小阳台" },
+      { "word": "un café", "zh": "咖啡馆；咖啡", "relation": "高频场景词", "note": "法式露天座最经典场景（la terrasse d’un café）" }
+    ],
+    "contrast": {
+      "title": "une terrasse vs un balcon（露台/露天座 vs 阳台）",
+      "items": [
+        { "fr": "une terrasse", "zh": "露台；餐厅咖啡馆露天座位区", "diff": "面积通常更大、平坦开阔（位于一楼庭院、屋顶或街边人行道），可摆桌椅用餐：dîner en terrasse（在餐厅露天座吃晚饭）" },
+        { "fr": "un balcon", "zh": "阳台", "diff": "从建筑外墙凌空挑出、带围栏的较小室外空间：arroser les fleurs sur le balcon（在阳台上浇花）" }
+      ]
+    }
+  },
+  "terre": {
+    "breakdown": {
+      "formula": "拉丁语 terra（干燥的陆地、土地、大地）→ une terre（泥土、土壤、土地、陆地；大写 la Terre 指地球）",
+      "latin": "继承自拉丁语 terra（与英语 terrain「地形」、territory「领土」、Mediterranean「地中海＝陆地中央的海」完全同源）",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "earth / land / soil / terrain",
+        "note": "虽然英语日常说 earth，但它的书面同源词全来自拉丁语 terra：terrain（地形）、terrestrial（地球的/陆地的）、subterranean（地下的）。另外别忘了法语把土豆叫作 une pomme de terre（字面「地里的苹果」）！"
+      }
+    ],
+    "memoryImage": "把镜头从手心一路拉到外太空看 terre：花盆里捧起一把松软的「泥土」（de la terre）→ 农夫耕耘的「土地」（la terre agricole）→ 跌倒在硬邦邦的「地上」（tomber par terre）→ 从宇宙回望的蓝色行星「地球」（la Terre）！",
+    "simpleTip": "阴性名词。四大必背表达：par terre（在地上、掉到地上）、la Terre（大写特指地球）、une pomme de terre（土豆）、garder les pieds sur terre（脚踏实地，不浮躁）。",
+    "family": [
+      { "word": "une terrasse", "zh": "露台、露天座位区", "relation": "派生名词", "note": "由 terre + -asse 构成" },
+      { "word": "un terrain", "zh": "场地、球场、地块", "relation": "派生名词", "note": "如 un terrain de sport（运动场）" },
+      { "word": "atterrir", "zh": "（飞机）降落、着陆", "relation": "派生动词", "note": "à + terre，字面「回到陆地/地面」" },
+      { "word": "un sol", "zh": "地面、地板、表土", "relation": "近义辨析词", "note": "室内地板和硬质脚下地面多用 le sol" }
+    ],
+    "contrast": {
+      "title": "une terre vs un sol（泥土/大地/地球 vs 地面/地板）",
+      "items": [
+        { "fr": "une terre", "zh": "泥土、土地、陆地；la Terre 地球", "diff": "强调松散的土壤、农田、陆地或地球整体，也用于短语 par terre：planter des tomates dans la terre（把番茄种进土里）" },
+        { "fr": "un sol", "zh": "地面、室内地板、地表", "diff": "强调脚下踩着的平整表面（尤其是室内地板、瓷砖或地面高度）：laver le sol de la cuisine（拖厨房地板）" }
+      ]
+    }
+  },
+  "test": {
+    "breakdown": {
+      "formula": "古法语 test（拉丁语 testum「陶制试金坩埚」，用以熔炼检验金银纯度）→ 借入英语演变为 test（检验、测试）→ 19–20 世纪重返现代法语 → un test（测试、检测、测评）",
+      "latin": "经典英法双向回流词：最初源自拉丁语 testum（陶皿/坩埚）经古法语入英，发展出「测试」义后又回流法语",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "test",
+        "note": "拼写与英语完全相同，但要留心两点：① 读音上词尾 -st 清晰发音，单数 test 与复数 tests 均读 [tɛst]；② 校园正式大考法语常用 un examen，而 un test 多指医学检测、语言定级测评、心理测验或产品试用！"
+      }
+    ],
+    "memoryImage": "古时候工匠把金矿丢进陶制坩埚（古法语 test）里用火验明真假，现代人则用医学化验（un test médical）、语言分班测评（un test de niveau）或新品试用来验明正身——记住结尾的 -st 千万别偷懒不读，单复数都是清脆的 [tɛst]！",
+    "simpleTip": "阳性名词，单复数（test / tests）均读 [tɛst]（词尾 st 发音）。高频搭配：faire / passer un test（做/参加测试）、un test de niveau（水平定级测验）、un test positif / négatif（阳性/阴性检测结果）。",
+    "family": [
+      { "word": "tester", "zh": "测试、检验、试用", "relation": "派生动词", "note": "如 tester une nouvelle recette（试做一道新菜谱）" },
+      { "word": "un examen", "zh": "正式考试；全面体检", "relation": "易混辨析词", "note": "学校期中期末考或毕业大考用 un examen" },
+      { "word": "un essai", "zh": "尝试、试穿、试车", "relation": "近义词", "note": "如 faire un essai（试一次）" }
+    ],
+    "contrast": {
+      "title": "un test vs un examen（检测/测评 vs 正式大考/体检）",
+      "items": [
+        { "fr": "un test", "zh": "测试、检测、能力测评", "diff": "偏重快速核验、水平定级、医学试纸化验或产品试用：un test de niveau（分班测试）、un test sanguin（验血检测）" },
+        { "fr": "un examen", "zh": "正式考试；医疗全面检查", "diff": "偏重决定成绩/文凭的正式考试或医生进行的详细检查：passer un examen final（参加期末考）、un examen médical（体检）" }
+      ]
+    }
+  },
+  "tête": {
+    "breakdown": {
+      "formula": "拉丁语 testa（陶罐、瓦片、硬壳 → 通俗拉丁语戏称圆滚滚的脑袋瓜）→ 古法语 teste → 脱落 s 戴尖帽 ê → une tête（头、脑袋；脸部神情；排头领先）",
+      "latin": "继承自拉丁语 testa（原指「瓦罐」，古罗马口语把脑袋戏称成「大陶罐」，居然彻底取代了古典拉丁语表示头的 caput，而 caput 则化身为 chef「首领/主厨」与 capitale「首都」！）",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "head / tête-à-tête",
+        "note": "英语直接借了法语 tête-à-tête（两人面对面私聊，字面「头碰头」）。记住尖帽 ê 还原成 s 是 teste（← 拉丁语 testa「陶罐」），就能一眼记住这只装满思绪的法语「脑袋瓜」！"
+      }
+    ],
+    "memoryImage": "古罗马大兵把脑袋调侃成圆滚滚的「瓦罐（testa）」，一路演变成现代法语最鲜活的 une tête：头疼是 avoir mal à la tête，不开心拉长脸是 faire la tête，跑在队伍最前面是 être en tête（领先），头脑冷静清醒叫 garder la tête froide！",
+    "simpleTip": "阴性名词。五大高频惯用语：avoir mal à la tête（头疼）、faire la tête（生闷气、拉长脸）、être en tête（领先、排在首位）、de la tête aux pieds（从头到脚）、avoir la tête ailleurs（走神、心不在焉）。",
+    "family": [
+      { "word": "un chef", "zh": "首领、上司、主厨", "relation": "词源对照词", "note": "保留了古典拉丁语「头（caput）」的衣钵" },
+      { "word": "un visage", "zh": "面庞、脸", "relation": "身体部位近义词", "note": "正式写「面容」用 visage，口语聊「神情脸色」常用 tête" },
+      { "word": "têtu", "zh": "固执的、倔强的", "relation": "派生形容词", "note": "字面「头很硬的」，阴性 têtue" },
+      { "word": "un esprit", "zh": "头脑、精神、思维", "relation": "语义关联词", "note": "抽象层面的心智与头脑" }
+    ]
+  },
+  "thé": {
+    "breakdown": {
+      "formula": "中国闽南语「茶」（tê）→ 17 世纪经荷兰东印度公司海运传入荷兰语 thee → 法语 un thé（茶、茶叶、茶饮）",
+      "latin": "直接溯源汉语闽南音 tê（与经北方陆路丝绸之路传出的 chá / chai 分属海陆两条商路，却指同一种中国树叶！）",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "tea",
+        "note": "与英语 tea 同出一源（中国闽南语 tê），法语保留了源自荷兰语的拼写 th（但绝不咬舌，直接读清脆的 [te]）。注意中法叫法差异：中文的「红茶」在法语里按干叶色泽叫 le thé noir（黑茶）！"
+      }
+    ],
+    "memoryImage": "17 世纪满载福建茶叶的荷兰商船从厦门启航，水手口中的闽南语「tê」飘进巴黎沙龙，化作精致惬意的 un salon de thé（下午茶甜品馆）和手边冒热气的 une tasse de thé vert（绿茶）！顺手学句口语：Ce n’est pas ma tasse de thé（这不对我胃口）！",
+    "simpleTip": "阳性名词，读 [te]（th 读纯 t 音）。避坑指南：绿茶 le thé vert、红茶叫 le thé noir（不是 *thé rouge！），不含茶叶的花草茶/洋甘菊等叫 une tisane 或 une infusion。",
+    "family": [
+      { "word": "une théière", "zh": "茶壶", "relation": "派生名词", "note": "thé + 容器后缀 -ière 构成" },
+      { "word": "une tasse", "zh": "茶杯、咖啡杯", "relation": "高频量词搭档", "note": "如 une tasse de thé（一杯茶）" },
+      { "word": "un café", "zh": "咖啡；咖啡馆", "relation": "饮品搭档", "note": "法语餐桌最常见二选一：thé ou café ?" },
+      { "word": "une boisson", "zh": "饮料、饮品", "relation": "上位词", "note": "une boisson chaude（热饮）" }
+    ]
+  },
+  "théâtre": {
+    "breakdown": {
+      "formula": "古希腊语 théatron（供观众观看演出的剧场看台，源自 theâsthai「观看」）→ 拉丁语 theātrum → 古法语 theatre → un théâtre（剧院；戏剧艺术；事件舞台）",
+      "latin": "经拉丁语借自古希腊语 θέατρον（观看之处），既指上演剧目的建筑场所，也指话剧艺术本身",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "theatre / theater",
+        "note": "拼写高度相近，但千万避开美式英语假朋友！美国人爱说 movie theater（电影院），在法语里看电影一律说 aller au cinéma，而 aller au théâtre 专指去剧院看真人登台演出的话剧与舞台剧！",
+        "falseFriend": true
+      }
+    ],
+    "memoryImage": "古希腊山坡上层层叠叠供观众「凝望（theâsthai）」舞台的半圆形露天看台，成了今天的红丝绒「剧院」（un théâtre），孕育了迷人的「戏剧艺术」（une pièce de théâtre 一部话剧、faire du théâtre 演戏剧），也在新闻里比喻大事上演的「发生地」（le théâtre d’un événement）！",
+    "simpleTip": "阳性名词。高频固定搭配：aller au théâtre（去剧院看话剧，≠ 去电影院 aller au cinéma）、une pièce de théâtre（一部话剧/剧本）、faire du théâtre（上戏剧课/演话剧）。",
+    "family": [
+      { "word": "un spectacle", "zh": "演出、舞台秀", "relation": "文化关联词", "note": "涵盖话剧、歌舞、马戏等所有现场演出" },
+      { "word": "un acteur", "zh": "演员、男演员", "relation": "职业关联词", "note": "舞台与银幕表演者（阴性 une actrice）" },
+      { "word": "une pièce", "zh": "话剧剧本；房间；硬币", "relation": "高频搭配词", "note": "une pièce de théâtre（一部话剧）" },
+      { "word": "un cinéma", "zh": "电影院、电影艺术", "relation": "易混对照词", "note": "防美式英语 movie theater 误译" }
+    ],
+    "contrast": {
+      "title": "un théâtre vs un cinéma（防美式英语 theater 假朋友）",
+      "items": [
+        { "fr": "un théâtre", "zh": "剧院、话剧艺术", "diff": "专指看现场话剧或戏剧表演的剧场及艺术门类：Ce soir, nous allons au théâtre voir une pièce de Molière（今晚我们去剧院看莫里哀的话剧）" },
+        { "fr": "un cinéma", "zh": "电影院、电影艺术", "diff": "看银幕电影必用此词，不要按美式英语直译成 théâtre：On va au cinéma samedi après-midi ?（周六下午去看电影吗？）" }
+      ]
+    }
+  },
+  "thermomètre": {
+    "breakdown": {
+      "formula": "thermo-（热、温度，古希腊语 thermós）+ -mètre（测量工具，古希腊语 métron）→ 测量热度的仪器 → un thermomètre（温度计、体温计）",
+      "latin": "1624 年首次出现于法语科学文献（Jean Leurechon 造词），由古希腊语 θερμός（热）+ μέτρον（尺度）合成后传遍各国",
+      "parts": [
+        { "piece": "thermo-", "meaning": "热、温度（希腊语 thermós）", "en": "thermo- / thermos" },
+        { "piece": "-mètre", "meaning": "测量仪器（希腊语 métron）", "en": "-meter" }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "thermometer",
+        "note": "与英语 thermometer 完全同源！记住法语中所有以测量工具/长度单位 -mètre 结尾的名词一律是阳性（un mètre、un kilomètre、un thermomètre），而且它在法语里同时涵盖气温计和医用体温计！"
+      }
+    ],
+    "memoryImage": "把一把精密的刻度尺（-mètre）伸进冷热空气（thermo-）里，无论是阳台上报出零下三度的室外气温计，还是感冒时测出 38.5°C 的医用电子体温计，法语全都统称为 un thermomètre！",
+    "simpleTip": "阳性名词（词尾 -mètre 结尾一律阳性）。常见表达：le thermomètre affiche / indique 38 degrés（温度计显示 38 度）、un thermomètre médical（医用体温计）。",
+    "family": [
+      { "word": "une température", "zh": "温度、气温、体温", "relation": "直接关联词", "note": "温度计所测量的对象" },
+      { "word": "un mètre", "zh": "米、尺子", "relation": "同根词", "note": "共享希腊词根 métron（度量）" },
+      { "word": "un degré", "zh": "度数、摄氏度", "relation": "计量单位", "note": "温度计刻度上的单位" },
+      { "word": "la fièvre", "zh": "发烧、发热", "relation": "医疗关联词", "note": "用体温计核查是否发烧" }
+    ]
+  },
+  "tiroir": {
+    "breakdown": {
+      "formula": "tirer（拉、拽、抽出）+ 阳性器物名词后缀 -oir → 用手拉出来的储物匣 → un tiroir（抽屉）",
+      "latin": "由法语动词 tirer（拉）+ 后缀 -oir 直接构词而成，直观记录了「拉把手」这一动作",
+      "parts": [
+        { "piece": "tir-", "meaning": "拉、拽、抽出（tirer）", "en": "draw / pull" },
+        { "piece": "-oir", "meaning": "阳性器物/工具名词后缀", "en": "-er (instrument)" }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "drawer",
+        "note": "构词思路与英语 drawer（draw 拉 + -er = 拉出来的盒子）简直如出一辙！记住法语 -oir 后缀常用来命名工具或场所，如 un miroir（镜子）、un trottoir（人行道）、un tiroir（抽屉），统统是阳性！"
+      }
+    ],
+    "memoryImage": "伸手抓住书桌的小把手轻轻往外一「拉（tirer）」，滑出来装着剪刀、充电线和笔记本的木匣子就是 un tiroir！如果某个绝妙创意一直被搁置没实施，法语还形象地说它 « reste dans un tiroir »（被锁在抽屉里束之高阁）！",
+    "simpleTip": "阳性名词（-oir 结尾的器物词多为阳性）。居家高频搭配：ouvrir / fermer un tiroir（拉开/关上抽屉）、ranger ses papiers dans un tiroir（把文件收进抽屉）。",
+    "family": [
+      { "word": "tirer", "zh": "拉、拽、拉出", "relation": "构词基础动词", "note": "tiroir 直接由 tirer 派生" },
+      { "word": "un bureau", "zh": "书桌、办公桌", "relation": "家居搭档词", "note": "如 le tiroir du bureau（书桌抽屉）" },
+      { "word": "une armoire", "zh": "衣柜、大橱柜", "relation": "家具关联词", "note": "常见带抽屉的储物家具" },
+      { "word": "ranger", "zh": "整理、把……收好", "relation": "高频搭配动词", "note": "如 ranger dans le tiroir" }
+    ]
+  },
+  "toilette": {
+    "breakdown": {
+      "formula": "une toile（亚麻布、织物，拉丁语 tēla）+ 阴性指小后缀 -ette → 铺在桌上放梳妆品的一小块布 → une toilette（梳洗、洗漱；仪容打扮）",
+      "latin": "由法语 toile（← 拉丁语 tēla「织物」）+ 指小后缀 -ette 派生；从「梳妆桌布」转喻为「洗漱打扮过程」，复数 les toilettes 再转指「卫生间」",
+      "parts": [
+        { "piece": "toil-", "meaning": "亚麻布、布料（toile）", "en": "cloth / canvas" },
+        { "piece": "-ette", "meaning": "阴性指小名词后缀", "en": "-ette" }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "toilet / grooming",
+        "note": "经典单复数假朋友陷阱！英语借去 toilet 后如今专指马桶/厕所，但在现代法语里，单数 la toilette 核心意思仍是「洗漱、梳洗、宠物舔毛清洁」（faire sa toilette、une trousse de toilette 洗漱包、de l’eau de toilette 淡香水）；找「厕所」必须说复数 les toilettes！",
+        "falseFriend": true
+      }
+    ],
+    "memoryImage": "17 世纪法国贵族梳洗前，总会在桌面上铺一块精致的亚麻小布（toile + -ette）摆开镜子、香皂和香水——如今那块小布早已化作日常洗漱：早上洗脸刷牙是 faire sa toilette，出差装牙刷洗面奶的小包叫 une trousse de toilette，只有用复数 les toilettes 才是指向门牌上的洗手间！",
+    "simpleTip": "阴性名词，牢记单复数分工：单数 une / la toilette = 洗漱、梳洗、仪容（faire sa toilette、une trousse de toilette 洗漱包、du papier toilette 卫生纸）；复数 les toilettes = 卫生间、厕所！",
+    "family": [
+      { "word": "les toilettes", "zh": "卫生间、厕所（复数）", "relation": "复数转义词", "note": "找厕所一定要用阴性复数" },
+      { "word": "une toile", "zh": "布、画布；蜘蛛网", "relation": "构词基础词", "note": "toilette 最初指「一小块 toile」" },
+      { "word": "se laver", "zh": "洗漱、清洗", "relation": "语义关联动词", "note": "faire sa toilette 的核心动作" },
+      { "word": "une salle de bain", "zh": "浴室、洗浴间", "relation": "场所关联词", "note": "居家洗漱与洗澡的房间" }
+    ],
+    "contrast": {
+      "title": "une toilette（单数）vs les toilettes（复数）",
+      "items": [
+        { "fr": "une toilette", "zh": "洗漱、梳洗、清洁仪容", "diff": "单数指洗脸刷牙、打扮或小动物舔毛清洁，也用于复合词：faire sa toilette（洗漱）、une trousse de toilette（洗漱包）" },
+        { "fr": "les toilettes", "zh": "厕所、卫生间", "diff": "阴性复数专指如厕场所，搭配复数动词：Excusez-moi, où sont les toilettes ?（请问卫生间在哪里？）" }
+      ]
+    }
+  },
+  "toilettes": {
+    "breakdown": {
+      "formula": "une toilette（原指铺放梳妆品的小块布 → 洗漱打扮）的阴性复数形式 → les toilettes（卫生间、厕所、洗手间）",
+      "latin": "由法语 toilette（toile「布」+ -ette）发展而来，经由「整理仪容的私密空间」委婉转指现代「厕所/卫生间」，固定使用阴性复数",
+      "parts": [
+        { "piece": "toil-", "meaning": "亚麻布（toile）", "en": "cloth" },
+        { "piece": "-ette", "meaning": "阴性指小后缀", "en": "-ette" },
+        { "piece": "-s", "meaning": "阴性复数标记（表示场所必用复数）", "en": "-s" }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "toilets / restroom / WC",
+        "note": "对应英语 restroom 或 toilets。在法语国家出门问路牢记两铁律：① 必须用阴性复数 les toilettes，动词也跟着变复数（Où sont les toilettes ?）；② 法国许多公寓把马桶间（les toilettes / les WC）和浴室（la salle de bain）分开设置，想如厕直接问 les toilettes 最自然准确！"
+      }
+    ],
+    "memoryImage": "在巴黎小酒馆喝完咖啡起身问侍者 « Excusez-moi, où sont les toilettes, s’il vous plaît ? »，对方笑着回答 « Elles sont tout au fond à gauche ! »——记住它永远成双成对以「阴性复数」亮相，绝不单飞！",
+    "simpleTip": "阴性复数名词，所有动词、形容词和代词都要阴性复数配合：Où sont les toilettes ? — Elles sont au rez-de-chaussée.（卫生间在哪儿？在一楼。）去卫生间说 aller aux toilettes。",
+    "family": [
+      { "word": "une toilette", "zh": "洗漱、梳洗（单数）", "relation": "单数原义词", "note": "单数指梳洗而非厕所：faire sa toilette" },
+      { "word": "une salle de bain", "zh": "浴室、洗澡间", "relation": "易混辨析词", "note": "含淋浴/浴缸，法国住宅里常与马桶间分离" },
+      { "word": "propre", "zh": "干净的、整洁的", "relation": "高频描述词", "note": "如 des toilettes propres（干净的卫生间）" }
+    ],
+    "contrast": {
+      "title": "les toilettes vs une salle de bain（卫生间/厕所 vs 浴室）",
+      "items": [
+        { "fr": "les toilettes", "zh": "厕所、洗手间", "diff": "固定阴性复数，专指如厕空间，公共场所或去别人家问洗手间必用：Où sont les toilettes ?" },
+        { "fr": "une salle de bain", "zh": "浴室、洗澡间", "diff": "配备浴缸或淋浴与洗手台的洗浴房间，在法式公寓中常常并不包含马桶" }
+      ]
+    }
+  },
+  "tomate": {
+    "breakdown": {
+      "formula": "美洲纳瓦特尔语 tomatl（饱满鼓胀的果实）→ 西班牙语 tomate → 16 世纪末借入法语 → une tomate（西红柿、番茄）",
+      "latin": "随大航海时代由美洲阿兹特克语经西班牙语传入欧洲（最初曾被当作观赏植物，后来成了地中海料理的灵魂食材）",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "tomato",
+        "note": "同源美洲借词！英语词尾变成了 -o（tomato），法语则忠实保留了西班牙语的词形与阴性词性 une tomate。顺手记两个法式菜名高频词：une sauce tomate（番茄酱汁）和 des tomates cerises（圣女果/樱桃番茄）！"
+      }
+    ],
+    "memoryImage": "阿兹特克语里圆滚滚的「饱满果实（tomatl）」搭着大航海帆船落户阳光充足的普罗旺斯菜园，变成了法式炖菜（ratatouille）和夏日沙拉里红彤彤的 une tomate！有人害羞脸红时，法语还可爱地形容为 rougir comme une tomate（脸红得像个西红柿）！",
+    "simpleTip": "阴性名词。买菜做饭高频搭配：des tomates cerises（小番茄/圣女果）、de la sauce tomate（番茄酱汁）、une salade de tomates（凉拌番茄沙拉）。",
+    "family": [
+      { "word": "un légume", "zh": "蔬菜", "relation": "上位词", "note": "日常烹饪归入蔬菜类（les fruits et légumes）" },
+      { "word": "une salade", "zh": "沙拉、生菜", "relation": "餐桌搭档词", "note": "une salade de tomates（番茄沙拉）" },
+      { "word": "rouge", "zh": "红色的", "relation": "颜色关联词", "note": "rougir comme une tomate（脸红成西红柿）" }
+    ]
+  },
+  "tour": {
+    "breakdown": {
+      "formula": "两支不同来源的词碰巧同形同音 [tuʁ]：① 阴性 une tour ← 拉丁语 turris（高塔）；② 阳性 un tour ← 拉丁语 tornus（旋转车床，与动词 tourner「转」同族）",
+      "latin": "法语最经典的双性同形异义词：阴性源自拉丁语 turris（塔楼），阳性源自拉丁语 tornus（旋转一圈、轮次、把戏）",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "tower (阴性 une tour)",
+        "note": "对应阴性 une tour（← 拉丁语 turris）！法国头号地标埃菲尔铁塔是优雅的「她」——la tour Eiffel，也指城市里的摩天高楼（une tour de bureaux）和国际象棋的「车」。"
+      },
+      {
+        "en": "tour / turn / trick (阳性 un tour)",
+        "note": "对应阳性 un tour（← tourner「转动」）！串联起逛一圈（faire un tour）、环法自行车赛（le Tour de France）、轮到谁（à mon tour）以及魔术戏法（un tour de magie）！"
+      }
+    ],
+    "memoryImage": "靠「阴阳性＋动静画面」一次记住绝不混淆：巴黎塞纳河畔静静矗立的埃菲尔铁塔是挺拔优雅的「她」——阴性 la tour Eiffel（tower）；而绕着街区转圈溜达、骑车环游世界、或是大家转圈轮流上场，全是旋转动感的「他」——阳性 un tour（faire un tour 逛一逛、C’est ton tour ! 轮到你了）！",
+    "simpleTip": "看冠词秒判词义！阴性 une tour = 塔、高楼大厦（la tour Eiffel）；阳性 un tour = 一圈、短途散步（faire un tour）、轮次（à mon tour 轮到我、à tour de rôle 轮流）、环游（le tour du monde）、魔术把戏（un tour de magie）。",
+    "family": [
+      { "word": "tourner", "zh": "转动、转弯、拍摄", "relation": "同族动词（阳性支）", "note": "阳性 un tour 的核心动作来源" },
+      { "word": "autour", "zh": "在周围、围绕", "relation": "合成词（阳性支）", "note": "à + tour，字面「绕着一圈」" },
+      { "word": "un retour", "zh": "返回、回归", "relation": "同族名词（阳性支）", "note": "re- + tour，字面「转回来」" },
+      { "word": "un monument", "zh": "纪念碑、历史名胜", "relation": "语义关联词（阴性支）", "note": "la tour Eiffel 是巴黎著名地标" }
+    ],
+    "contrast": {
+      "title": "une tour（阴性：塔楼）vs un tour（阳性：一圈/轮次/把戏）",
+      "items": [
+        { "fr": "une tour", "zh": "塔、塔楼、高层大厦", "diff": "阴性，源自拉丁语 turris（英语 tower）：la tour Eiffel（埃菲尔铁塔）、monter en haut de la tour（登上塔顶）" },
+        { "fr": "un tour", "zh": "一圈、闲逛、轮次、环游、戏法", "diff": "阳性，与 tourner（转）同族：faire un tour dans le parc（去公园逛一圈）、C’est à votre tour（轮到您了）、un tour de magie（魔术）" }
+      ]
+    }
+  },
+  "trafic": {
+    "breakdown": {
+      "formula": "14–16 世纪借自意大利语 traffico（商业交易、贩运）→ 法语早期指买卖及「非法走私」，19 世纪后期受英语 traffic 影响发展出「交通运行与客货流量」义 → un trafic",
+      "latin": "源自意大利语 traffico，经商贸进入法语后分化出「非法贩卖」与现代「公共交通/道路运行流量」两大常用义",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "traffic / trafficking",
+        "note": "半假朋友提醒！在巴黎地铁或火车广播里，le trafic 是中性的「列车运行与流量」（le trafic est normal 运行正常 / perturbé 运行受阻），本身并不直接等于「堵车」（堵车常说 un embouteillage 或 les bouchons）；同时在新闻里它也常指英语的 trafficking（走私、非法贩卖）！",
+        "falseFriend": true
+      }
+    ],
+    "memoryImage": "地铁站台屏幕打出 « Trafic fluide sur la ligne 1 »（一号线运行顺畅），你安心刷卡进站——这是 un trafic 现代中性的「运行与流量」义；一旦换进社会新闻里变成 « un trafic illégal »，它又露出了中世纪地下「黑市走私」的老底色！",
+    "simpleTip": "阳性名词，词尾 c 清晰发音读 [tʁa.fik]。坐法国地铁和火车必听高频句：le trafic est normal / perturbé / interrompu（运行正常/受阻/中断）；说公路堵车则多用 les embouteillages / les bouchons。",
+    "family": [
+      { "word": "la circulation", "zh": "道路交通、车辆通行", "relation": "易混辨析词", "note": "公路自驾路况更常用 la circulation" },
+      { "word": "un transport", "zh": "运输、公共交通", "relation": "交通关联词", "note": "les transports en commun（公共交通）" },
+      { "word": "un train", "zh": "火车、列车", "relation": "场景关联词", "note": "le trafic ferroviaire（铁路列车运行）" },
+      { "word": "une route", "zh": "公路、道路", "relation": "场景关联词", "note": "le trafic routier（公路车流量）" }
+    ],
+    "contrast": {
+      "title": "un trafic vs la circulation（线路运行与流量 vs 道路车流通行）",
+      "items": [
+        { "fr": "un trafic", "zh": "交通运行、客货流量；非法走私", "diff": "地铁、铁路、航空官方广播首选词，强调线路运行状态或总流量，也指非法贩卖：le trafic est perturbé sur la ligne A（A 线运行受阻）" },
+        { "fr": "la circulation", "zh": "道路车辆通行、街头交通状况", "diff": "侧重汽车、行人等在街道公路上的流动顺畅程度：Il y a beaucoup de circulation ce matin（今天早上车流量很大）" }
+      ]
+    }
+  },
+  "train": {
+    "breakdown": {
+      "formula": "动词 traîner（拖、拉、牵引，源自通俗拉丁语 *tragināre ← 拉丁语 trahere「拉」）派生名词 → 牵拉连成一串的车队/行进势头 → un train（火车、列车；进行中的节奏）",
+      "latin": "源自法语 traîner（拉、拖），英语 train 正借自古法语；从连成一串的「车队」顺势命名 19 世纪的铁路「列车」",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "train",
+        "note": "英语 train 就是直接从古法语借走的！学法语千万记住这个超高频语法结构：être en train de + 动词原形 =「正在做某事」（字面「正处在推进的轨道和节奏中」），可别望文生义翻成「在火车上」！"
+      }
+    ],
+    "memoryImage": "车头「牵拉（traîner）」着一节节车厢连成一条长龙飞驰在铁轨上，这就是 un train（prendre le train 坐火车、rater son train 误车）；而当你顺着节奏全神贯注做一件事时，你就处在 être en train de（正在……）的轨道上！",
+    "simpleTip": "阳性名词。两大核心必背：① 交通出行：prendre le train（坐火车）、un train direct（直达列车）、monter dans / descendre du train（上/下火车）；② 语法高频进行体：être en train de + 不定式（正在做某事）。",
+    "family": [
+      { "word": "traîner", "zh": "拖、拉；磨蹭、闲逛", "relation": "构词源头动词", "note": "train 正由 traîner 演化而来" },
+      { "word": "une gare", "zh": "火车站", "relation": "高频场所搭档", "note": "乘火车必去 la gare" },
+      { "word": "un billet", "zh": "车票、门票", "relation": "出行搭配词", "note": "un billet de train（火车票）" },
+      { "word": "un voyage", "zh": "旅行、旅程", "relation": "出行关联词", "note": "un voyage en train（火车旅行）" }
+    ]
+  },
+  "trajet": {
+    "breakdown": {
+      "formula": "拉丁语 trājectus（trāns- 横跨到另一边 + jacere 投送 → 横穿、渡过）→ 意大利语 tragetto → 16 世纪借入法语 → un trajet（从起点到终点的路程、车程、通勤行程）",
+      "latin": "经意大利语 tragetto 溯源至拉丁语 trājectus（与 jeter「扔」、projet「项目」、trajectoire「轨迹」共享词根 jacere「投掷」！）",
+      "parts": [
+        { "piece": "tra-", "meaning": "横跨、越过（拉丁语 trāns-）", "en": "trans- / tra-" },
+        { "piece": "-jet", "meaning": "投送、跨越（拉丁语 jacere）", "en": "ject (trajectory / project)" }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "trajectory / journey / commute",
+        "note": "与英语 trajectory（轨道/轨迹，法语 une trajectoire）同源！在日常法语里，un trajet 专指有明确起点和终点的「一程路、单程车程、日常通勤路程」，特别常和花费的时间连用（un trajet de vingt minutes 二十分钟车程）！"
+      }
+    ],
+    "memoryImage": "打开手机导航输入起点和终点，屏幕上画出的那条从 A 点「跨越投送（tra-jet）」到 B 点的蓝线，无论是每天上班半小时的地铁通勤（le trajet quotidien），还是坐高铁从巴黎到里昂的两小时车程（pendant le trajet 在路上），全都叫 un trajet！",
+    "simpleTip": "阳性名词，注意词尾 t 静音读 [tʁa.ʒɛ]。实用高频搭配：la durée du trajet（行程时长）、un trajet de trente minutes（半小时车程）、faire le trajet en bus / à vélo（乘公交/骑车走完这段路）。",
+    "family": [
+      { "word": "jeter", "zh": "扔、投掷", "relation": "底层同源动词", "note": "共享拉丁词根 jacere" },
+      { "word": "un projet", "zh": "计划、项目", "relation": "同词根词", "note": "pro-（向前）+ -jet（投出）" },
+      { "word": "un voyage", "zh": "旅行、远行", "relation": "近义词", "note": "voyage 偏整体游玩或长途出行，trajet 偏具体一段路程" },
+      { "word": "un chemin", "zh": "道路、小路", "relation": "近义词", "note": "更偏脚下实体的路或方向" }
+    ]
+  },
+  "transport": {
+    "breakdown": {
+      "formula": "动词 transporter（拉丁语 trāns- 跨到另一边 + portāre 扛着搬运 → 运送、运输）去掉动词词尾构成阳性名词 → un transport（运输、交通；复数常指公共交通）",
+      "latin": "由法语 transporter（← 拉丁语 trānsportāre）派生，与 porter（携带、背负）共享拉丁词根 portāre",
+      "parts": [
+        { "piece": "trans-", "meaning": "越过、到另一边", "en": "trans-" },
+        { "piece": "port", "meaning": "携带、搬运（porter）", "en": "port (transport / portable)" }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "transport / transportation",
+        "note": "与英语完全同源！记住法语词尾 t 静音读 [tʁɑ̃s.pɔʁ]，而且谈论地铁、公交、电车等城市出行时几乎总用复数：les transports en commun（公共交通）或口语直接说 prendre les transports（坐公交地铁）！"
+      }
+    ],
+    "memoryImage": "把人或货物稳稳「扛起（port）」、一路「送到另一端（trans-）」：卡车轮船运送货箱是 le transport de marchandises（货运），而每天早上把通勤族送往学校和办公室的地铁公交网就是 les transports en commun（公共交通）！",
+    "simpleTip": "阳性名词，词尾 t 静音读 [tʁɑ̃s.pɔʁ]。生活必背表达：les transports en commun（公共交通）、un moyen de transport（一种交通方式/工具）、prendre les transports（坐公共交通出行）。",
+    "family": [
+      { "word": "transporter", "zh": "运输、运送、搬运", "relation": "构词源头动词", "note": "如 transporter des meubles（搬运家具）" },
+      { "word": "porter", "zh": "携带、扛起、穿戴", "relation": "底层核心动词", "note": "共享拉丁词根 portāre" },
+      { "word": "un trafic", "zh": "交通运行与流量", "relation": "易混辨析词", "note": "偏线路运行状态，而非交通工具系统" },
+      { "word": "un métro", "zh": "地铁", "relation": "具体交通方式", "note": "巴黎最核心的公共交通之一" }
+    ],
+    "contrast": {
+      "title": "un transport vs un trafic（交通工具与运输 vs 实时运行流量）",
+      "items": [
+        { "fr": "un transport", "zh": "运输、交通方式；复数指公共交通", "diff": "强调运送人货的方式或公交地铁系统本身：un moyen de transport（交通工具）、les transports en commun（公共交通）" },
+        { "fr": "un trafic", "zh": "线路实时运行状况、车流/客流量", "diff": "强调线路上车辆运行是否顺畅或流量大小，另可指走私：le trafic est ralenti ce matin（今早运行放缓）" }
+      ]
+    }
+  }
+}

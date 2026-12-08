@@ -1,0 +1,5 @@
+[
+  {"key":"cependant","lemma":"cependant","pos":"副词","meaning":"然而、不过、但是（多用于书面或较正式表达，源自 ce pendant 在此期间）","fr":"Le trajet est un peu long ; le paysage reste cependant magnifique.","zh":"路程有点长，不过沿途风景依然美极了。","form":"cependant","forms":["cependant"]},
+  {"key":"durant","lemma":"durant","pos":"介词","meaning":"在……整个期间（与 pendant 同义，略偏书面，强调贯穿始终）","fr":"Le village reste très animé durant tout le mois d’août.","zh":"整个八月这个村庄都非常热闹。","form":"durant","forms":["durant"]},
+  {"key":"soixante-dix","lemma":"soixante-dix","pos":"数词","meaning":"七十（70 = 60 + 10；比利时和瑞士用 septante）","fr":"Mon grand-père fête ses soixante-dix ans dimanche prochain.","zh":"我爷爷下周日庆祝七十大寿。","form":"soixante-dix","forms":["soixante-dix"]}
+]

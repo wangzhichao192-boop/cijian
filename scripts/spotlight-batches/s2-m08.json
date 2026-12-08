@@ -1,0 +1,940 @@
+{
+  "six": {
+    "breakdown": {
+      "formula": "拉丁语 sex（六）→ 法语 six",
+      "latin": "拉丁语 sex（六）",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "six",
+        "note": "拼写和英语完全一致，但法语读音随位置三变：单读 [sis]，辅音前 [si]，元音联诵 [siz]！"
+      }
+    ],
+    "memoryImage": "记住法语 6 和 10（six / dix）完全共享同一套「变色龙尾音法则」：单独说或放句尾响亮读 [sis]（j’en ai six），后面跟辅音名词静音读 [si]（six livres），跟元音或哑音 h 联诵读 [siz]（six heures）。",
+    "simpleTip": "发音三档口诀：单读「西斯 [sis]」、辅音前「西 [si]」、元音前「西兹 [siz]」（six ans / six heures）。",
+    "family": [
+      {
+        "word": "seize",
+        "zh": "十六（16）",
+        "note": "6 + 10"
+      },
+      {
+        "word": "soixante",
+        "zh": "六十（60）",
+        "note": "6 × 10（注意 x 在这里也读 [s]）"
+      },
+      {
+        "word": "dix",
+        "zh": "十（10）",
+        "note": "与 six 发音三变法则完全相同"
+      }
+    ]
+  },
+  "son": {
+    "breakdown": {
+      "formula": "① 限定词：拉丁语 suus（他/她自己的）→ son；② 名词：拉丁语 sonus（声音）→ un son",
+      "latin": "同形异源：限定词源自 suus；名词 un son 源自 sonus（声音）",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "his / her / sound",
+        "note": "中文和英语按「主人性别」分 his/her，法语却按「后面名词的阴阳性」分 son/sa！名词同形词 un son 则与英语 sound 同源。"
+      }
+    ],
+    "memoryImage": "法语领属词的最大脑筋急转弯：son 不看主人是男是女，只看后面那件东西是阳还是阴！所以「她爸爸」是 son père，「他妈妈」是 sa mère；另外遇到元音开头的阴性单数名词（如 amie, école），为了不别扭连读两个元音，也借用 son（son amie 他的/她的女性朋友）。",
+    "simpleTip": "口诀：son/sa/ses 只看后面名词性别，不看主人男女！阴性单数元音开头也用 son（son histoire, son école）。",
+    "family": [
+      {
+        "word": "mon",
+        "zh": "我的",
+        "note": "第一人称领属限定词（mon/ma/mes）"
+      },
+      {
+        "word": "ton",
+        "zh": "你的",
+        "note": "第二人称领属限定词（ton/ta/tes）"
+      },
+      {
+        "word": "leur",
+        "zh": "他们的/她们的",
+        "note": "第三人称复数领属限定词"
+      },
+      {
+        "word": "sonore",
+        "zh": "声音的、音频的",
+        "note": "与名词 un son（声音）同源"
+      }
+    ]
+  },
+  "sous": {
+    "breakdown": {
+      "formula": "拉丁语 subtus（在下面）→ 中古法语 soubs → 法语 sous",
+      "latin": "拉丁语 subtus（在……下方，由 sub 衍生）",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "sub- / under",
+        "note": "与英语前缀 sub-（subway 地铁、subtitle 字幕）完全同源！法语「字幕」就是 un sous-titre，直接字面拆成 sous（下）+ titre（标题）。"
+      }
+    ],
+    "memoryImage": "把 sous 想成「屋檐或水面之下」：物理上在桌下/雨下（sous la table / sous la pluie），引申到「在某条件、状态或时限之下」（sous pression 压力下、sous trois jours 三天内）。",
+    "simpleTip": "介词 sous 后面必须接名词（sous le lit）；后面不接名词单独表「在下面」要换成副词 dessous 或 en dessous。",
+    "family": [
+      {
+        "word": "sur",
+        "zh": "在……上面",
+        "note": "最直接的反义介词"
+      },
+      {
+        "word": "un sous-titre",
+        "zh": "字幕、副标题",
+        "note": "sous + titre，画面底部的文字"
+      },
+      {
+        "word": "un sous-sol",
+        "zh": "地下室、地层",
+        "note": "sous + sol（地面之下）"
+      },
+      {
+        "word": "dessous",
+        "zh": "在下面（副词）",
+        "note": "不接名词时的搭档"
+      }
+    ]
+  },
+  "souvent": {
+    "breakdown": {
+      "formula": "拉丁语 subinde（紧接着、接连不断地）→ 古法语 suvent → 法语 souvent",
+      "latin": "拉丁语 subinde（sub 紧随 + inde 从那时起 → 接连发生）",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "often",
+        "note": "语义精准对应英语 often，可加 très / assez / plus / moins 调节频率。"
+      }
+    ],
+    "memoryImage": "拉丁语本义是「刚结束一次，紧接着（sub-inde）又来一次」，于是连成高频的「经常、常常（souvent）」。",
+    "simpleTip": "一般现在时放动词后（Je vais souvent au marché）；复合过去时多夹在助动词和过去分词之间（J’ai souvent vu ce film）。",
+    "family": [
+      {
+        "word": "toujours",
+        "zh": "总是",
+        "note": "频率最高"
+      },
+      {
+        "word": "parfois",
+        "zh": "有时",
+        "note": "频率低于 souvent"
+      },
+      {
+        "word": "rarement",
+        "zh": "很少",
+        "note": "直接反义频率副词"
+      }
+    ]
+  },
+  "sur": {
+    "breakdown": {
+      "formula": "拉丁语 super（在……之上）→ 法语介词 sur（注意区别戴尖帽的形容词 sûr「确定的」）",
+      "latin": "拉丁语 super（在上面、高于、关于）",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "super- / on",
+        "note": "与英语前缀 super- 完全同源！法语构词里 sur- 也表示「过度/上方」（如 surcoût 额外费用、se surmener 过度劳累）。"
+      }
+    ],
+    "memoryImage": "画一张桌面：书放在表面（sur la table），话题铺在台面上讨论（un livre sur Paris 关于巴黎的书），屏幕网页摊在眼前（sur Internet 在网上），连比例「十个里面占九个（neuf sur dix）」也是往总数上叠放！",
+    "simpleTip": "拼写区分：无帽 sur = 介词「在……上/关于」；戴帽 sûr = 形容词「确定的、安全的」（bien sûr 当然）。",
+    "family": [
+      {
+        "word": "sous",
+        "zh": "在……下面",
+        "note": "反义介词"
+      },
+      {
+        "word": "sûr",
+        "zh": "确定的、安全的",
+        "note": "仅差一顶尖帽的高频形近词"
+      },
+      {
+        "word": "un surcoût",
+        "zh": "额外费用",
+        "note": "sur-（超出）+ coût（费用）"
+      },
+      {
+        "word": "surtout",
+        "zh": "尤其是、特别",
+        "note": "sur + tout，凌驾于一切之上"
+      }
+    ]
+  },
+  "tard": {
+    "breakdown": {
+      "formula": "拉丁语 tarde（迟缓地、晚地）→ 法语 tard",
+      "latin": "拉丁语 tarde（源自形容词 tardus 迟缓的、晚的）",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "tardy / late",
+        "note": "与英语 tardy（迟到的、拖沓的）同源，日常语义对应英语 late（作副词，指钟点晚）。"
+      }
+    ],
+    "memoryImage": "把时钟拨过十点半，路灯早已亮透——这就是 tard（钟点很晚）。注意：说「某人迟到了」绝不用 être tard，而要用 être en retard！",
+    "simpleTip": "高频纠错：Il est tard = 天色/时间晚了（钟点晚）；Je suis en retard = 我迟到了（比约定晚）！不要混用。",
+    "family": [
+      {
+        "word": "un retard",
+        "zh": "迟到、延误",
+        "note": "re- + tard，être en retard 迟到"
+      },
+      {
+        "word": "tarder",
+        "zh": "耽搁、拖延、迟迟不……",
+        "note": "同源动词（ne pas tarder à 很快就会）"
+      },
+      {
+        "word": "tôt",
+        "zh": "早",
+        "note": "直接反义词（tôt ou tard 迟早）"
+      }
+    ],
+    "contrast": {
+      "title": "tard vs en retard（时间晚 vs 迟到）",
+      "items": [
+        {
+          "fr": "tard",
+          "zh": "晚（钟点/时间点偏后）",
+          "diff": "副词，说时间本身晚（Il est tard ; rentrer tard 很晚回家）"
+        },
+        {
+          "fr": "un retard",
+          "zh": "迟到、晚点（比预定晚）",
+          "diff": "搭配 en retard（Le train est en retard 火车晚点；Je suis en retard 我迟到了）"
+        }
+      ]
+    }
+  },
+  "te": {
+    "breakdown": {
+      "formula": "拉丁语 tē（你，宾格）→ 法语非重读宾语代词 te",
+      "latin": "拉丁语第二人称单数宾格 tē",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "you / yourself",
+        "note": "相当于英语作宾语的 you（I see you = Je te vois）或反身 yourself（You wash yourself = Tu te laves），但位置固定在动词前。"
+      }
+    ],
+    "memoryImage": "记住「你」的三兄弟分工：站主语位发号施令用 tu，紧贴动词前挨动作打用 te（元音前省为 t’），掉到介词后或单独重读站台用 toi！",
+    "simpleTip": "直接宾语和间接宾语都用 te（Je te vois 我看见你；Je te parle 我跟你说话），元音/哑音 h 前省为 t’（Je t’aime）。",
+    "family": [
+      {
+        "word": "tu",
+        "zh": "你（主语）",
+        "note": "主语形"
+      },
+      {
+        "word": "toi",
+        "zh": "你（重读形）",
+        "note": "介词后/独立重读/肯定命令式"
+      },
+      {
+        "word": "ton",
+        "zh": "你的",
+        "note": "领属限定词"
+      }
+    ]
+  },
+  "toi": {
+    "breakdown": {
+      "formula": "拉丁语重读宾格 tē → 古法语 tei → 法语重读代词 toi",
+      "latin": "拉丁语 tē 的重读演变（与非重读 te 同源分流）",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "you (stressed) / yourself",
+        "note": "专门负责需要「重音站立」的位置：介词后（avec toi）、单独回答（Et toi ?）、强调（Toi, tu sais）和肯定命令式（Lève-toi !）。"
+      }
+    ],
+    "memoryImage": "如果说 te 是紧紧抱住动词的小挂件，toi 就是能自己独当一面站舞台中央的「聚光灯版你」：Pour toi !（给你的！）Avec toi !（和你一起！）Et toi ?（那你呢？）",
+    "simpleTip": "四大必用 toi 场景：① 介词后（chez toi, sans toi）；② 单独问答（Moi aussi / Et toi ?）；③ 强调主语（Toi, tu viens）；④ 肯定命令式（Dépêche-toi !，否定命令式变回 Ne te dépêche pas）。",
+    "family": [
+      {
+        "word": "tu",
+        "zh": "你（主语）",
+        "note": "同人称主语"
+      },
+      {
+        "word": "te",
+        "zh": "你（非重读宾语）",
+        "note": "动词前的非重读搭档"
+      },
+      {
+        "word": "moi",
+        "zh": "我（重读形）",
+        "note": "第一人称对称形式"
+      }
+    ]
+  },
+  "ton": {
+    "breakdown": {
+      "formula": "① 限定词：拉丁语 tuus（你的）→ ton；② 名词：拉丁语 tonus / 希腊语 tónos（拉紧的弦、音调）→ un ton",
+      "latin": "同形异源：限定词源自拉丁语 tuus；名词 un ton 源自希腊语 tónos（张力、音调）",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "your / tone",
+        "note": "限定词意为 your（按后面名词性数变 ton/ta/tes）；名词同形词 un ton 与英语 tone（语气、色调、音调）完全同源！"
+      }
+    ],
+    "memoryImage": "和 mon/son 一样，ton 绝不挑听话人是男是女，只挑后面的东西：阳性单数或元音开头阴性单数一律 ton（ton frère, ton idée），辅音开头阴性单数用 ta（ta sœur），复数一律 tes。",
+    "simpleTip": "遇到元音或哑音 h 开头的阴性单数名词必须用 ton（ton amie, ton adresse，不要说 ta amie！）；另留心同形名词 un ton（语气、色调）。",
+    "family": [
+      {
+        "word": "tu",
+        "zh": "你（主语）",
+        "note": "对应主语代词"
+      },
+      {
+        "word": "mon",
+        "zh": "我的",
+        "note": "第一人称对称领属词"
+      },
+      {
+        "word": "son",
+        "zh": "他的/她的",
+        "note": "第三人称对称领属词"
+      }
+    ]
+  },
+  "tôt": {
+    "breakdown": {
+      "formula": "通俗拉丁语 *tostum（炙热的→火急火燎的）→ 古法语 tost → 法语 tôt（早）",
+      "latin": "古法语 tost（源于拉丁语 tostus「烤热的」，由「火速」演变为「早」；尖帽 ô 标记脱落的 s）",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "toast / early",
+        "note": "超冷门彩蛋同源！古法语 tost 里的 s 变成今天的尖帽 ô（tôt），它和英语 toast（烤吐司，拉丁语 tostus）竟是远房亲戚——原意「滚烫火速」→「赶紧、早早」！"
+      }
+    ],
+    "memoryImage": "看 tôt 头顶那顶小尖帽 ô，它就是历史上省掉的 s（tost）留下的纪念章！日常就用来锚定时间轴的「靠前端」：se lever tôt（早起）、trop tôt（太早）、plus tôt（更早）。",
+    "simpleTip": "注意拼写陷阱：plus tôt（分开写）= 时间更早（反义 plus tard）；plutôt（合写）= 宁可/相当；和 bientôt（不久）区分开。",
+    "family": [
+      {
+        "word": "bientôt",
+        "zh": "很快、不久",
+        "note": "bien + tôt，马上就到"
+      },
+      {
+        "word": "plutôt",
+        "zh": "宁可、更确切地说",
+        "note": "plus + tôt 融合而来"
+      },
+      {
+        "word": "tard",
+        "zh": "晚",
+        "note": "直接反义副词（tôt ou tard 迟早）"
+      }
+    ]
+  },
+  "toujours": {
+    "breakdown": {
+      "formula": "tous（所有的）+ jours（日子）→ 天天如此 → 总是、仍然",
+      "latin": "法语合成：tous les jours 缩合为中古法语 tousjours → 现代 toujours",
+      "parts": [
+        {
+          "piece": "tou-",
+          "meaning": "所有（tous）",
+          "en": "all"
+        },
+        {
+          "piece": "-jours",
+          "meaning": "日子（jours）",
+          "en": "days"
+        }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "always / still",
+        "note": "一个词身兼英语 always（总是）和 still（仍然）两职！靠语境判断是「天天习惯」还是「到现在还没变」。"
+      }
+    ],
+    "memoryImage": "字面就是「每一天（tous jours）」：一件事天天都在发生，就是「总是」（Il boit toujours du thé）；一件事过了好久今天还在继续，就是「仍然」（Il pleut toujours 还在下雨呢）。",
+    "simpleTip": "双义都要练熟：Il habite toujours à Paris = 他「仍然」住在巴黎（不一定译成「总是」）；词尾 -s 永远保留。",
+    "family": [
+      {
+        "word": "un jour",
+        "zh": "一天、白天",
+        "note": "后半部分原词"
+      },
+      {
+        "word": "tout",
+        "zh": "所有、全部",
+        "note": "前半部分原词"
+      },
+      {
+        "word": "encore",
+        "zh": "还、再、又",
+        "note": "表「仍然」时常与 toujours 互换，但 encore 还能表「再来一次」"
+      },
+      {
+        "word": "jamais",
+        "zh": "从不",
+        "note": "直接反义词"
+      }
+    ],
+    "contrast": {
+      "title": "表「仍然/还」：toujours vs encore",
+      "items": [
+        {
+          "fr": "toujours",
+          "zh": "总是；仍然",
+          "diff": "强调状态一如既往持续（Tu travailles toujours là-bas ? 你还在那儿工作吗？）"
+        },
+        {
+          "fr": "encore",
+          "zh": "还、仍然；再来一次",
+          "diff": "既能表「还没停」（Il dort encore），也能表「重复/追加」（Encore un café 再来一杯）"
+        }
+      ]
+    }
+  },
+  "tout": {
+    "breakdown": {
+      "formula": "拉丁语 tōtus（整个、全部）→ 法语 tout",
+      "latin": "拉丁语 tōtus（完整的、全部的）",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "total / all",
+        "note": "与英语 total（总计的）完全同源！一个 tout 横跨限定词（所有/整个）、代词（一切/大家）和副词（完全/非常）三大词性。"
+      }
+    ],
+    "memoryImage": "把 tout 想成一个大圆圈，把里面的东西全部框进来：框住「单数名词」是「一整块」（toute la journée 整整一天），框住「复数名词」是「所有/每隔」（tous les jours 每天），自己当主角是「一切/大家」（Tout va bien / Ils sont tous là）。",
+    "simpleTip": "三大考试必考细节：① 作限定词 tous les amis 里的 s 不发音 [tu]；作代词 Ils sont tous là 里的 s 必发音 [tus]！② 作副词「非常」通常不变（tout petit, tout content），唯独碰到辅音/嘘音 h 开头的阴性形容词时为了顺口才变性数（Elle est toute contente, toutes petites）！",
+    "family": [
+      {
+        "word": "partout",
+        "zh": "到处",
+        "note": "par + tout"
+      },
+      {
+        "word": "surtout",
+        "zh": "尤其是、特别",
+        "note": "sur + tout"
+      },
+      {
+        "word": "total",
+        "zh": "全部的、总计的",
+        "note": "拉丁语同源书面形容词"
+      },
+      {
+        "word": "rien",
+        "zh": "什么也没有",
+        "note": "最直接反义代词"
+      }
+    ]
+  },
+  "treize": {
+    "breakdown": {
+      "formula": "拉丁语 trēdecim（3 + 10）→ 法语 treize（13）",
+      "latin": "拉丁语 trēdecim（trēs 三 + decem 十）",
+      "parts": [
+        {
+          "piece": "trei-",
+          "meaning": "三",
+          "en": "three / tri-"
+        },
+        {
+          "piece": "-ze",
+          "meaning": "十（-decim 缩合）",
+          "en": "-teen"
+        }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "thirteen",
+        "note": "属于法语 11–16 统一 -ze 后缀组（onze, douze, treize, quatorze, quinze, seize）。"
+      }
+    ],
+    "memoryImage": "开头 trei- 保留了拉丁语「三（trēs）」的骨架，尾巴 -ze 是「十（decem）」，合起来一眼认出 13（不要和 30 trente 搞混：13 有 -ze，30 有 -te！）。",
+    "simpleTip": "秒分 13 与 30：treize（-ze 尾）= 13；trente（-te 尾）= 30。",
+    "family": [
+      {
+        "word": "trois",
+        "zh": "三（3）",
+        "note": "基础数词"
+      },
+      {
+        "word": "trente",
+        "zh": "三十（30）",
+        "note": "对应整十数词"
+      },
+      {
+        "word": "douze",
+        "zh": "十二（12）",
+        "note": "前一个 -ze 数词"
+      },
+      {
+        "word": "quatorze",
+        "zh": "十四（14）",
+        "note": "后一个 -ze 数词"
+      }
+    ]
+  },
+  "trente": {
+    "breakdown": {
+      "formula": "拉丁语 trīgintā（3 × 10）→ 法语 trente（30）",
+      "latin": "拉丁语 trīgintā（三乘以十）",
+      "parts": [
+        {
+          "piece": "tr-",
+          "meaning": "三",
+          "en": "three / tri-"
+        },
+        {
+          "piece": "-ente",
+          "meaning": "整十后缀（-gintā 演变）",
+          "en": "-ty"
+        }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "thirty",
+        "note": "法语 30–60 整十全部以 -ente/-ante 收尾（trente, quarante, cinquante, soixante）。"
+      }
+    ],
+    "memoryImage": "tr-（三）配 -ente（十）= 30！法国历史课常提到战后经济腾飞的三十年「les Trente Glorieuses（辉煌三十年）」，日常说「三十来岁」用 avoir la trentaine。",
+    "simpleTip": "31 用 et：trente et un；32–39 用连字符：trente-deux；词尾 -ente 读鼻化元音 [tʁɑ̃t]。",
+    "family": [
+      {
+        "word": "trois",
+        "zh": "三（3）",
+        "note": "基础数词"
+      },
+      {
+        "word": "treize",
+        "zh": "十三（13）",
+        "note": "十几数词"
+      },
+      {
+        "word": "quarante",
+        "zh": "四十（40）",
+        "note": "下一个整十数词"
+      }
+    ]
+  },
+  "très": {
+    "breakdown": {
+      "formula": "拉丁语 trāns（越过、穿透、超越常规）→ 古法语 tres → 法语 très（很、非常）",
+      "latin": "拉丁语 trāns（超越……界限）",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "trans- / very",
+        "note": "超惊喜词源！法语 très 原来就是拉丁语前缀 trans-（跨过、超出）！超过普通标准 → 「非常、很」！"
+      }
+    ],
+    "memoryImage": "把刻度尺标出正常线，一下「跨过（trans）」标准线，就是 très（很、非常）！它专心给形容词和副词加Buff（très bon, très vite），千万别拿它直接修饰普通动词或名词！",
+    "simpleTip": "黄金禁区：très 只修饰形容词/副词（très grand, très bien）以及少数 avoir 短语（avoir très faim/froid/peur）；修饰动词「很喜欢」必须用 beaucoup（J’aime beaucoup，绝不能说 Je très aime！）。发音 [tʁɛ] 别和 trois [tʁwa] 混。",
+    "family": [
+      {
+        "word": "beaucoup",
+        "zh": "很多、非常（修饰动词/名词）",
+        "note": "与 très 严格分工的搭档"
+      },
+      {
+        "word": "trop",
+        "zh": "太、过于",
+        "note": "超过适度界限的程度副词"
+      },
+      {
+        "word": "assez",
+        "zh": "相当、足够",
+        "note": "比 très 温和一档"
+      }
+    ],
+    "contrast": {
+      "title": "程度副词分工：très vs beaucoup vs trop",
+      "items": [
+        {
+          "fr": "très",
+          "zh": "很、非常",
+          "diff": "修饰形容词和副词（très bon, très vite），不直接修饰一般动词"
+        },
+        {
+          "fr": "beaucoup",
+          "zh": "很多、非常",
+          "diff": "修饰动词（J’aime beaucoup）和名词（beaucoup de livres），绝不放形容词前（不和 très 连用）"
+        },
+        {
+          "fr": "trop",
+          "zh": "太、过分（口语：超级）",
+          "diff": "形容词/副词/动词/名词通吃，原义带「过头了」（trop cher 太贵）"
+        }
+      ]
+    }
+  },
+  "trois": {
+    "breakdown": {
+      "formula": "拉丁语 trēs（三）→ 古法语 treis → 法语 trois",
+      "latin": "拉丁语 trēs（三）",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "three / trio / tri-",
+        "note": "同属印欧语「三」词根，英语 trio（三重奏）和前缀 tri-（triangle 三角形）出自同一拉丁支。"
+      }
+    ],
+    "memoryImage": "看到字母组合 oi 就张嘴读 [wa]，所以 trois 读清脆的 [tʁwa]（词尾 s 平时静音，元音前联诵读 [z]，如 trois ans [tʁwa.z‿ɑ̃]），一下就能和 très [tʁɛ] 划清界线！",
+    "simpleTip": "记住联诵：trois heures / trois amis 里的 s 联诵读 [z]；序数词直接加 -ième → troisième。",
+    "family": [
+      {
+        "word": "troisième",
+        "zh": "第三",
+        "note": "序数词"
+      },
+      {
+        "word": "treize",
+        "zh": "十三（13）",
+        "note": "3 + 10"
+      },
+      {
+        "word": "trente",
+        "zh": "三十（30）",
+        "note": "3 × 10"
+      }
+    ]
+  },
+  "trop": {
+    "breakdown": {
+      "formula": "古法兰克语 *þorp（拥挤的人群/成堆）→ 古法语 trop（成群、过量）→ 法语 trop（太、过于）",
+      "latin": "源自日耳曼语词根（与法语 troupeau「畜群」、英语 troop「大群」同源），由「挤成一堆」引申为「过多」",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "troop / too (much)",
+        "note": "意想不到的同源彩蛋！法语 trop 和英语 troop（一大群）竟是亲戚：挤得满满一大群 → 多到装不下 → 「太多、过于（too much）」！"
+      }
+    ],
+    "memoryImage": "想象一只装满水还在往外溢的杯子——超过「刚好」的那条红线，就是 trop（太、过分）！不过法国年轻人口语里还爱拿它反着夸人：C’est trop bien !（这也太棒了吧！）",
+    "simpleTip": "规范用法里 trop 表「过头/负面」（trop cher 太贵、trop de bruit 太吵），但在口语肯定夸赞里（trop sympa, trop bon）就等于「超级、超」；接名词必须加 de 且不带冠词（trop de sucre）。",
+    "family": [
+      {
+        "word": "très",
+        "zh": "很、非常",
+        "note": "高程度但不过头"
+      },
+      {
+        "word": "beaucoup",
+        "zh": "很多",
+        "note": "大量但不过头"
+      },
+      {
+        "word": "assez",
+        "zh": "足够",
+        "note": "刚好够用"
+      }
+    ]
+  },
+  "tu": {
+    "breakdown": {
+      "formula": "拉丁语 tū（你，主格）→ 法语主语代词 tu",
+      "latin": "拉丁语第二人称单数主格 tū",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "thou / you",
+        "note": "古英语亲密第二人称 thou 与拉丁语/法语 tu 同属印欧语词根；现代法语依然严格保留 tu（亲近单数）与 vous（礼貌单数/复数）的社交分界！"
+      }
+    ],
+    "memoryImage": "法语社交的第一道雷达：面对朋友、同学、家人、小孩和宠物用温暖亲近的 tu（甚至为此造了专门动词 tutoyer「用 tu 称呼」）；面对陌生人、店员、老师、长辈一律先用礼貌的 vous（vouvoyer）！",
+    "simpleTip": "书写铁律：tu 在元音前绝不省音（永远写 Tu aimes / Tu arrives，口语有时滑音念成 t’aimes，但正式书写必须写全 tu！）。",
+    "family": [
+      {
+        "word": "vous",
+        "zh": "您；你们",
+        "note": "礼貌单数与复数对应代词"
+      },
+      {
+        "word": "te",
+        "zh": "你（宾语）",
+        "note": "动词前非重读宾格"
+      },
+      {
+        "word": "toi",
+        "zh": "你（重读形）",
+        "note": "介词后/独立重读形"
+      },
+      {
+        "word": "ton",
+        "zh": "你的",
+        "note": "对应领属限定词"
+      }
+    ]
+  },
+  "un": {
+    "breakdown": {
+      "formula": "拉丁语 ūnus（一）→ 法语 un（数词「一」/ 不定冠词「一个」）",
+      "latin": "拉丁语 ūnus, ūnum（一、单一）",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "one / a / uni-",
+        "note": "英语前缀 uni-（unique, uniform, université）与法语 un 完全同源；法语把数词「一」和不定冠词「一个」合二为一。"
+      }
+    ],
+    "memoryImage": "法语名词几乎从不「光着身子」出门：第一次向对方提起某件阳性单数事物，先给它戴上 un（un livre 一本书、阴性 une table 一张桌、复数一律 des livres）。",
+    "simpleTip": "① un 在元音/哑音 h 前必联诵 [n]（un ami [œ̃.n‿a.mi]）；② 否定句里直接宾语前的 un / une / des 通常变成 de（J’ai un chat → Je n’ai pas de chat），但动词 être 后不变（Ce n’est pas un problème）。",
+    "family": [
+      {
+        "word": "unique",
+        "zh": "唯一的、独特的",
+        "note": "拉丁语同源词根 un-"
+      },
+      {
+        "word": "unir",
+        "zh": "联合、团结",
+        "note": "合成一体（un）"
+      },
+      {
+        "word": "une unité",
+        "zh": "单位、统一",
+        "note": "同源抽象名词"
+      },
+      {
+        "word": "premier",
+        "zh": "第一",
+        "note": "对应的序数词"
+      }
+    ]
+  },
+  "vers": {
+    "breakdown": {
+      "formula": "拉丁语 versus（朝向、转向，源自 vertere 转）→ 法语介词 vers（朝向 / 大约某时刻）",
+      "latin": "拉丁语 versus（动词 vertere「转向」的过去分词）",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "versus / towards / verse",
+        "note": "与英语 versus（对着/对抗）、towards（朝向）同源！法语同形名词 un vers（诗行）也源自拉丁语「犁地走到头转弯（vertere）折返成行」！"
+      }
+    ],
+    "memoryImage": "一个顺口溜记住法语史上最有名的五胞胎同音词（全读 [vɛʁ]）：一个绿色的（vert）虫子（ver）朝（vers）玻璃杯（verre）爬去，顺便写了一行诗（vers）！作为介词，vers 空间上表「朝向大方向」，时间上表「大约在某点左右（vers midi 中午左右）」。",
+    "simpleTip": "空间区分：aller à la gare = 明确到达车站；aller vers la gare = 朝车站方向走去（未必进站）。时间用法：vers huit heures = 八点左右。",
+    "family": [
+      {
+        "word": "envers",
+        "zh": "朝向、对待（某人态度）；反面",
+        "note": "en + vers，多用于抽象情感态度（gentil envers）"
+      },
+      {
+        "word": "un verre",
+        "zh": "玻璃杯、玻璃",
+        "note": "经典同音词对比"
+      },
+      {
+        "word": "vert",
+        "zh": "绿色的",
+        "note": "经典同音词对比"
+      },
+      {
+        "word": "tourner",
+        "zh": "转弯、转动",
+        "note": "对应语义核心动作"
+      }
+    ]
+  },
+  "vingt": {
+    "breakdown": {
+      "formula": "拉丁语 vīgintī（二十）→ 古法语 vint → 按拉丁词源插回静音 g 成 vingt",
+      "latin": "拉丁语 vīgintī（二十）",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "twenty",
+        "note": "同属印欧语二十词根；法语还保留了高卢凯尔特人的二十进制遗产：80 = quatre-vingts（4 个 20）！"
+      }
+    ],
+    "memoryImage": "和 sept 塞回静音 p 一样，vingt 塞回了一个永远静音的 g！重点盯住词尾 t 的脾气：单独说 vingt 读 [vɛ̃]（t 不发音），一进 21–29 区间（vingt et un, vingt-deux… vingt-neuf）t 立刻蹦出来响亮发音 [vɛ̃t]！到 80（quatre-vingts）又闭嘴！",
+    "simpleTip": "尾音 t 记住一个区间就行：单说 20 [vɛ̃] 不读 t；21–29（vingt-deux 等）全读 [vɛ̃t]；80–99（quatre-vingts / quatre-vingt-dix）全不读 t！",
+    "family": [
+      {
+        "word": "vingt-cinq",
+        "zh": "二十五（25）",
+        "note": "21–29 区间 t 发音实例"
+      },
+      {
+        "word": "quatre-vingt-seize",
+        "zh": "九十六（96）",
+        "note": "4 × 20 + 16，展示法语二十进制"
+      },
+      {
+        "word": "trente",
+        "zh": "三十（30）",
+        "note": "下一个整十数词"
+      }
+    ]
+  },
+  "vite": {
+    "breakdown": {
+      "formula": "古法语 viste（敏捷的、快的）→ 现代法语副词 vite（快、迅速地）",
+      "latin": "古法语 viste（早期词源尚无唯一公认定论，现代稳定为最常用速度副词）",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "fast / quickly",
+        "note": "英语 fast 既能当形容词又能当副词，但法语严格分工：vite 只能当副词，修饰名词必须换形容词 rapide！"
+      }
+    ],
+    "memoryImage": "听一声短促利落的 Vite !（快点！）——全法语最常挂在嘴边的催促口令！记住它身上只有一张「副词工作证」，绝不能说 un train vite，必须说 un train rapide。",
+    "simpleTip": "铁律：vite 永远是副词，不能修饰名词（说 un train rapide，不说 un train vite；说 ce train va vite，这趟车开得快）！",
+    "family": [
+      {
+        "word": "la vitesse",
+        "zh": "速度",
+        "note": "由 vite 派生的核心名词（à toute vitesse 全速）"
+      },
+      {
+        "word": "rapide",
+        "zh": "快的（形容词）",
+        "note": "修饰名词时的对应搭档"
+      },
+      {
+        "word": "rapidement",
+        "zh": "迅速地",
+        "note": "偏中性清晰的近义副词"
+      },
+      {
+        "word": "lentement",
+        "zh": "慢慢地",
+        "note": "直接反义副词"
+      }
+    ]
+  },
+  "voici": {
+    "breakdown": {
+      "formula": "vois（看！voir 命令式）+ ci（这里，ici 缩形）→ 看这里！这就是",
+      "latin": "法语融合：voir 命令式 voi(s) + 副词 ci（源自 ici「这里」）",
+      "parts": [
+        {
+          "piece": "voi-",
+          "meaning": "看！（voir 命令式）",
+          "en": "see / look"
+        },
+        {
+          "piece": "-ci",
+          "meaning": "这里（近指）",
+          "en": "here"
+        }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "here is / here are",
+        "note": "字面就是「看这儿（see here）」，所以后面接单数复数名词都用同一个 voici，不用像英语那样纠结 is 还是 are！"
+      }
+    ],
+    "memoryImage": "手里把东西往前一递：「看这儿（voi + ci）——Voici mon passeport !」书面文章里，voici 还专门负责「引出下文马上要讲的要点」，和负责「总结上文」的 voilà 一前一后打配合。",
+    "simpleTip": "递东西、介绍眼前人或引出下文清单用 voici；注意它前面可带代词（Me voici 我在这儿呢；Les voici 它们在这儿）。",
+    "family": [
+      {
+        "word": "voilà",
+        "zh": "看那儿、这就是、好了",
+        "note": "voi + là，口语中比 voici 更常用"
+      },
+      {
+        "word": "voir",
+        "zh": "看见",
+        "note": "词源动词原形"
+      },
+      {
+        "word": "ici",
+        "zh": "这里",
+        "note": "后半部分 -ci 的原词"
+      }
+    ],
+    "contrast": {
+      "title": "voici vs voilà",
+      "items": [
+        {
+          "fr": "voici",
+          "zh": "这是、这里是（偏近/引出下文）",
+          "diff": "强调就在手边眼前，或在文章中引出「接下来要说的内容」（Voici trois conseils）"
+        },
+        {
+          "fr": "voilà",
+          "zh": "那是、就是这样、好了（口语万能）",
+          "diff": "既指远处也能总结刚才说的话，口语几乎包揽递物、收尾（Et voilà ! 搞定！）和「……之前」"
+        }
+      ]
+    }
+  },
+  "voilà": {
+    "breakdown": {
+      "formula": "vois（看！voir 命令式）+ là（那里）→ 看那儿！那就是、搞定了",
+      "latin": "法语融合：voir 命令式 voi(s) + 副词 là（那里）",
+      "parts": [
+        {
+          "piece": "voi-",
+          "meaning": "看！（voir 命令式）",
+          "en": "see / look"
+        },
+        {
+          "piece": "-là",
+          "meaning": "那里",
+          "en": "there"
+        }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "voilà / there you go",
+        "note": "英语直接借走了原词 voilà，连把事情漂漂亮亮办妥后那句带点小得意的「Et voilà !（大功告成！）」也一并借过去了！"
+      }
+    ],
+    "memoryImage": "把咖啡端上桌说 Voilà !，修好桌子拍拍手说 Et voilà !，听人讲完一番话点头附和说 Voilà, exactement !——法语日常出场率最高的「收尾万能词」就是它！",
+    "simpleTip": "voilà + 时间段 还能表「……之前/已经……了」（Voilà trois ans qu’il habite ici = Il y a trois ans qu’il habite ici），单复数通用不变形。",
+    "family": [
+      {
+        "word": "voici",
+        "zh": "这是、这里是",
+        "note": "近指与引出下文的孪生词"
+      },
+      {
+        "word": "voir",
+        "zh": "看见",
+        "note": "词源动词原形"
+      },
+      {
+        "word": "là",
+        "zh": "那里",
+        "note": "后半部分原词"
+      }
+    ]
+  }
+}

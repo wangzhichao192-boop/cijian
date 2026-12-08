@@ -1,0 +1,112 @@
+[
+  {
+    "key": "brasserie",
+    "lemma": "une brasserie",
+    "pos": "阴性名词",
+    "meaning": "法式小酒馆、简餐厅（供应啤酒与传统热菜）；啤酒酿造厂",
+    "fr": "Nous avons déjeuné dans une brasserie animée près de la gare.",
+    "zh": "我们在火车站附近一家热闹的法式小酒馆吃了午饭。",
+    "form": "brasserie",
+    "forms": ["brasserie", "brasseries"]
+  },
+  {
+    "key": "charcuterie",
+    "lemma": "une charcuterie",
+    "pos": "阴性名词",
+    "meaning": "熟肉店、猪肉制品铺；火腿、香肠、肉酱等熟肉制品",
+    "fr": "Au marché, il achète toujours un peu de jambon à la charcuterie.",
+    "zh": "在集市上，他总是在熟肉摊买一点火腿。",
+    "form": "charcuterie",
+    "forms": ["charcuterie", "charcuteries"]
+  },
+  {
+    "key": "chimie",
+    "lemma": "la chimie",
+    "pos": "阴性名词",
+    "meaning": "化学、化学学科",
+    "fr": "Au lycée, j’aimais beaucoup les expériences en cours de chimie.",
+    "zh": "上高中时，我很喜欢化学课上的实验。",
+    "form": "chimie",
+    "forms": ["chimie"]
+  },
+  {
+    "key": "exploser",
+    "lemma": "exploser",
+    "pos": "动词",
+    "meaning": "爆炸、爆裂；（价格、数量等）激增、猛涨；爆发",
+    "fr": "En été, les prix des billets d’avion explosent souvent à la dernière minute.",
+    "zh": "夏天临近出发时，机票价格往往会猛涨。",
+    "form": "explosent",
+    "forms": ["exploser", "explose", "explosent", "explosé", "explosait"]
+  },
+  {
+    "key": "explosion",
+    "lemma": "une explosion",
+    "pos": "阴性名词",
+    "meaning": "爆炸、爆裂；激增、爆发、井喷",
+    "fr": "La ville connaît une explosion du nombre de cyclistes depuis trois ans.",
+    "zh": "近三年来，这座城市的骑车人数出现了井喷式增长。",
+    "form": "explosion",
+    "forms": ["explosion", "explosions"]
+  },
+  {
+    "key": "lèvre",
+    "lemma": "une lèvre",
+    "pos": "阴性名词",
+    "meaning": "嘴唇（常作复数 les lèvres）",
+    "fr": "En hiver, le vent froid dessèche vite les lèvres.",
+    "zh": "冬天寒风一吹，嘴唇很快就会发干。",
+    "form": "lèvres",
+    "forms": ["lèvre", "lèvres"]
+  },
+  {
+    "key": "porc",
+    "lemma": "un porc",
+    "pos": "阳性名词",
+    "meaning": "猪、猪肉（词尾 c 不发音，读 [pɔʁ]）",
+    "fr": "Ce plat traditionnel est préparé avec du porc mijoté aux légumes.",
+    "zh": "这道传统菜是用猪肉和蔬菜慢炖做成的。",
+    "form": "porc",
+    "forms": ["porc", "porcs"]
+  },
+  {
+    "key": "position",
+    "lemma": "une position",
+    "pos": "阴性名词",
+    "meaning": "位置、方位；姿势、体位；立场、观点；职位",
+    "fr": "Elle a expliqué clairement sa position pendant la réunion de ce matin.",
+    "zh": "她在今天早上的会议上清楚地阐明了自己的立场。",
+    "form": "position",
+    "forms": ["position", "positions"]
+  },
+  {
+    "key": "union",
+    "lemma": "une union",
+    "pos": "阴性名词",
+    "meaning": "联盟、联合、团结（如 l’Union européenne 欧盟）；结合、婚姻",
+    "fr": "Vingt-sept pays membres forment aujourd’hui l’Union européenne.",
+    "zh": "如今由二十七个成员国组成了欧洲联盟。",
+    "form": "Union",
+    "forms": ["union", "unions"]
+  },
+  {
+    "key": "vache",
+    "lemma": "une vache",
+    "pos": "阴性名词",
+    "meaning": "母牛、奶牛",
+    "fr": "Depuis le train, on voit des vaches paisibles dans les prés verts.",
+    "zh": "从火车上看出去，绿草地上能见到悠闲吃草的奶牛。",
+    "form": "vaches",
+    "forms": ["vache", "vaches"]
+  },
+  {
+    "key": "veau",
+    "lemma": "un veau",
+    "pos": "阳性名词",
+    "meaning": "小牛、牛犊；小牛肉（复数 des veaux）",
+    "fr": "Dimanche, ma mère a cuisiné une délicieuse blanquette de veau.",
+    "zh": "周日，我妈妈做了一道美味的奶油炖小牛肉。",
+    "form": "veau",
+    "forms": ["veau", "veaux"]
+  }
+]

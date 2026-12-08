@@ -335,8 +335,11 @@ export function createWordPages({data,bundle,engine,text,audio,hasRelatedEntry=(
   const forms=[...new Set([topic?.forms,...(k?.forms||[]),...(w?.forms||[]),...(w?.usage||[]),...(refEntry?.forms||[]),...(!topic?.forms?(entry?.forms||[]):[])].filter(Boolean))];
   const familyLink=scope==='word'?'data-help-lemma':'data-lexicon';
   const usage=usagePage({item,meaning,sample,topic,k,entry:usages,examples:usable,forms,common,dictionary,key,wk,contrastGroup,familyLink});
-  const hasRichKnowledge=Boolean(wk?.breakdown||wk?.englishLinks?.length||wk?.memoryImage||rootFamily||wk?.derivedCollocations?.length||wk?.family?.length||refEntry?.related?.length);
-  if(!showsWordOrigin(w?.word||lemma,w?.pos||k?.pos||topic?.pos||entry?.pos||pos)&&!hasRichKnowledge){
+  const rawPos=w?.pos||k?.pos||topic?.pos||entry?.pos||pos||'';
+  const rawHead=bare(w?.word||lemma).replace(/^(?:se |s')/u,'');
+  const isMultiWordPhrase=/句子|整句|短语|表达|搭配|结构|谚语|\b(?:sentence|phrase|idiom|proverb)\b/iu.test(rawPos)||/\s/.test(rawHead);
+  const hasRichKnowledge=!isMultiWordPhrase&&Boolean(wk?.breakdown||wk?.englishLinks?.length||wk?.memoryImage||rootFamily||wk?.derivedCollocations?.length||wk?.family?.length||refEntry?.related?.length);
+  if(!showsWordOrigin(w?.word||lemma,rawPos)&&!hasRichKnowledge){
    item.panel='meaning';
    const html=`<div class="word-detail-layout word-detail-layout--single" data-word-pages><div class="word-detail-panels">${usage}</div></div>`;
    return {w,k,topic,entry,refEntry,lemma:refEntry?.lemma||lemma,meaning,pos,ipa,cards,html};

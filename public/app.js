@@ -4,12 +4,12 @@ import {STORAGE_KEY,normalize,dayKey,escapeHtml as esc,shuffle,emptyState,firstT
 import {installInlineLookup} from './inline-lookup.js?v=20261127-p1';
 import {initRelax} from './relax.js?v=20261203-holmes';
 import {showSyncStatus} from './ui.js?v=20261127-p1';
-import {createReading} from './reading.js?v=20261203-s2';
+import {createReading} from './reading.js?v=20261208-s2';
 import {connectSync} from './sync.js?v=20261202-s1';
-import {libraryQuery, searchLibrary} from './library-search.js?v=20261203-s2';
+import {libraryQuery, searchLibrary} from './library-search.js?v=20261208-s2';
 import {createReviewOutlook} from './review-outlook.js?v=20261127-p1';
 import {senseReviewHistory} from './sense-history.js?v=20261127-p1';
-import {studyShardId} from './word-help-data.js?v=20261202-s1';
+import {studyShardId} from './word-help-data.js?v=20261208-s2';
 let sync,reading,relax,cardHistory=[],historyKeys=new Set(),assetVersion='';
 let studyMeta={sharded:false,totalCatalogWords:0};
 const loadedStudyShards=new Set(),studyShardRequests=new Map();

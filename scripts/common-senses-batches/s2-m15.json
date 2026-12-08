@@ -1,0 +1,594 @@
+{
+  "lecture": {
+    "pos": "阴性名词",
+    "connection": "源自拉丁语「阅读（legere）」：核心指捧书阅读的行为与所读之物，引申为对文本或局势的「解读」，现代电子设备里也指「播放／读取」音视频。",
+    "senses": [
+      {
+        "meaning": "阅读、朗读（行为或习惯）",
+        "pattern": "aimer la lecture / faire la lecture à qqn（给某人朗读）/ une salle de lecture",
+        "fr": "Tous les soirs, mon frère fait la lecture à sa petite fille avant qu’elle s’endorme.",
+        "zh": "每天晚上，我哥哥都会在女儿入睡前给她念书。",
+        "form": "lecture"
+      },
+      {
+        "meaning": "读物、所读的书籍文章",
+        "pattern": "une lecture passionnante / des lectures d’été / Bonne lecture !",
+        "fr": "Ce roman policier est une lecture passionnante pour les vacances d’été.",
+        "zh": "这本侦探小说是暑假期间让人欲罢不能的好读物。",
+        "form": "lecture"
+      },
+      {
+        "meaning": "解读、理解角度",
+        "pattern": "avoir une autre lecture de / deux lectures possibles d’un texte",
+        "fr": "On peut avoir deux lectures très différentes de cette scène de cinéma.",
+        "zh": "对这场电影镜头，人们可以有两种截然不同的解读。",
+        "form": "lectures"
+      },
+      {
+        "meaning": "（音视频/数字媒体）播放、读取",
+        "pattern": "le bouton de lecture（播放键）/ lancer la lecture",
+        "fr": "Clique sur le bouton de lecture pour écouter le dialogue en entier.",
+        "zh": "点击播放键就可以听完一整段对话。",
+        "form": "lecture"
+      }
+    ]
+  },
+  "légume": {
+    "pos": "阳性名词",
+    "connection": "虽源自拉丁语「豆荚类植物」，现代法语已泛指餐桌上的全部「蔬菜」，并保留「干豆类（légumes secs）」和口语幽默比喻用法。",
+    "senses": [
+      {
+        "meaning": "蔬菜（日常统称，极常用复数 les légumes）",
+        "pattern": "des légumes frais / des légumes de saison / les fruits et légumes",
+        "fr": "Au marché du samedi, j’achète toujours des légumes de saison pour la semaine.",
+        "zh": "周六去集市时，我总会买上一周吃的时令蔬菜。",
+        "form": "légumes"
+      },
+      {
+        "meaning": "干豆类（固定搭配 les légumes secs：扁豆、鹰嘴豆、干芸豆等）",
+        "pattern": "des légumes secs",
+        "fr": "En hiver, une soupe chaude aux légumes secs tient bien au corps.",
+        "zh": "冬天喝一碗热腾腾的干豆蔬菜汤非常顶饿又暖身。",
+        "form": "légumes"
+      },
+      {
+        "meaning": "（口语幽默比喻）懒得动弹的人、瘫在沙发上的人",
+        "pattern": "faire le légume / rester comme un légume sur le canapé",
+        "fr": "Après cette semaine épuisante, j’ai juste envie de faire le légume devant un film.",
+        "zh": "累了整整一周后，我只想瘫在沙发上看场电影一动不动。",
+        "form": "légume"
+      }
+    ]
+  },
+  "lettre": {
+    "pos": "阴性名词",
+    "connection": "源自拉丁语 littera：单个字符是「字母」，拼连成篇寄出是「信件」，紧扣字面不偏离是「à la lettre」，复数 les lettres 则指「文学／文科」。",
+    "senses": [
+      {
+        "meaning": "字母、文字字符",
+        "pattern": "une lettre majuscule / minuscule / écrire un chiffre en toutes lettres",
+        "fr": "En français, certaines lettres finales ne se prononcent pas à l’oral.",
+        "zh": "在法语里，有些词尾字母在口语中是不发音的。",
+        "form": "lettres"
+      },
+      {
+        "meaning": "信、书信、正式函件",
+        "pattern": "envoyer une lettre / une lettre de motivation（动机信）/ une boîte aux lettres",
+        "fr": "Il a relu trois fois sa lettre de motivation avant de l’envoyer à l’entreprise.",
+        "zh": "在寄给公司之前，他把自己的求职动机信反复核对了三遍。",
+        "form": "lettre"
+      },
+      {
+        "meaning": "字面意思（固定表达 à la lettre 严格照做／一丝不苟地）",
+        "pattern": "suivre / appliquer à la lettre / prendre qqch au pied de la lettre",
+        "fr": "Si tu suis cette recette à la lettre, le gâteau sera réussi à coup sûr.",
+        "zh": "只要你严格照着这份菜谱一步不差地做，蛋糕肯定能成功。",
+        "form": "lettre"
+      },
+      {
+        "meaning": "（复数 les lettres）文学、文科、人文学科",
+        "pattern": "la faculté des lettres / faire des études de lettres",
+        "fr": "Ma cousine adore lire ; elle a choisi de faire des études de lettres à Lyon.",
+        "zh": "我表姐酷爱读书，她选择去里昂攻读文学专业。",
+        "form": "lettres"
+      }
+    ]
+  },
+  "licence": {
+    "pos": "阴性名词",
+    "connection": "源自「官方许可与资格认证（licentia）」：在法国高等教育中指三年制「本科学士学位」，在商业、体育和科技领域指「许可证／授权证」（注意驾照用 permis）。",
+    "senses": [
+      {
+        "meaning": "（法国大学）三年制本科学士学位、本科阶段（L1–L3）",
+        "pattern": "préparer / obtenir une licence de + 学科 / être en troisième année de licence",
+        "fr": "Elle termine cette année sa licence d’histoire avant de postuler en master.",
+        "zh": "她今年将完成历史学本科学位，然后再去申请硕士。",
+        "form": "licence"
+      },
+      {
+        "meaning": "许可证、特许经营权、软件授权、体育注册参赛证",
+        "pattern": "une licence sportive / une licence de logiciel / sous licence",
+        "fr": "Pour participer aux matchs officiels du club, chaque joueur doit avoir une licence.",
+        "zh": "要参加俱乐部的正式比赛，每位球员都必须办理注册参赛证。",
+        "form": "licence"
+      }
+    ]
+  },
+  "lieu": {
+    "pos": "阳性名词",
+    "connection": "源自拉丁语 locum「位置、坐标」：实指具体「地点、场所」，并衍生出两个超高频固定结构——「发生／举行（avoir lieu）」和「代替（au lieu de）」。",
+    "senses": [
+      {
+        "meaning": "地点、地方、场所（复数 des lieux）",
+        "pattern": "un lieu public / un lieu calme / visiter les lieux / sur les lieux（在现场）",
+        "fr": "Ce petit café près du fleuve est un lieu très agréable pour lire l’après-midi.",
+        "zh": "河边这家小咖啡馆是下午看书非常惬意的好去处。",
+        "form": "lieu"
+      },
+      {
+        "meaning": "发生、举行（固定无冠词搭配 avoir lieu）",
+        "pattern": "avoir lieu + 时间/地点",
+        "fr": "La fête de la musique a lieu chaque année le vingt et un juin.",
+        "zh": "法国音乐节每年都在六月二十一日举行。",
+        "form": "lieu"
+      },
+      {
+        "meaning": "代替、而不是（固定搭配 au lieu de）",
+        "pattern": "au lieu de + 名词 / 动词不定式",
+        "fr": "Au lieu de prendre le bus, nous avons préféré rentrer à pied sous le soleil.",
+        "zh": "我们没有坐公交车，而是选择沐浴着阳光步行回家。",
+        "form": "lieu"
+      },
+      {
+        "meaning": "（复数）现场、室内现状；租房交接检查（un état des lieux）",
+        "pattern": "faire un état des lieux / connaître les lieux（熟悉环境）",
+        "fr": "Le propriétaire vient vendredi matin pour faire l’état des lieux de l’appartement.",
+        "zh": "房东周五早上过来给公寓做房屋现状交接检查。",
+        "form": "lieux"
+      }
+    ]
+  },
+  "ligne": {
+    "pos": "阴性名词",
+    "connection": "源自拉丁语「亚麻细线（līnea）」：顺着「一根连贯延伸的线」这一核心意象，自然铺展到线条、文字行、公交地铁线路、网络在线状态以及苗条身材曲线。",
+    "senses": [
+      {
+        "meaning": "线、线条",
+        "pattern": "tracer une ligne droite（画直线）/ en ligne droite",
+        "fr": "L’enfant utilise une règle en bois pour tracer une ligne bien droite.",
+        "zh": "孩子用一把木尺画出一条笔直的线。",
+        "form": "ligne"
+      },
+      {
+        "meaning": "交通线路（地铁、公交、火车、航空线）",
+        "pattern": "la ligne 4 du métro / une ligne de train / de bus",
+        "fr": "Pour aller à la gare, prends la ligne deux et descends au troisième arrêt.",
+        "zh": "去火车站的话，坐二号线在第三站下车就行。",
+        "form": "ligne"
+      },
+      {
+        "meaning": "（文字、表格的）一行",
+        "pattern": "écrire quelques lignes / sauter une ligne（空一行）/ à la ligne（另起一行）",
+        "fr": "Pense à sauter une ligne entre deux paragraphes pour rendre ton texte plus lisible.",
+        "zh": "两段之间记得空一行，这样文章看起来更清爽好读。",
+        "form": "ligne"
+      },
+      {
+        "meaning": "在线、网上（en ligne）；电话线路",
+        "pattern": "acheter / réserver en ligne / un cours en ligne / la ligne est occupée",
+        "fr": "J’ai réservé mes places de théâtre en ligne pour éviter de faire la queue.",
+        "zh": "我在网上订好了剧院的票，免得现场排队。",
+        "form": "ligne"
+      },
+      {
+        "meaning": "（人体）身材曲线、苗条体形",
+        "pattern": "garder la ligne（保持身材）/ faire attention à sa ligne",
+        "fr": "Il court trois fois par semaine au parc pour garder la ligne.",
+        "zh": "他每周去公园跑三次步以保持身材。",
+        "form": "ligne"
+      }
+    ]
+  },
+  "linge": {
+    "pos": "阳性名词",
+    "connection": "源自「亚麻织品（līneus）」：既统称待洗或洗净的居家衣物（单数集合义），也涵盖床单毛巾等家用布艺，单用时还可指一块干净布巾。",
+    "senses": [
+      {
+        "meaning": "待洗或洗好的衣物（集合不可数，常用单数 le linge / du linge）",
+        "pattern": "laver du linge / étendre le linge（晾衣服）/ plier le linge / du linge sale",
+        "fr": "Il fait beau aujourd’hui, je vais étendre le linge propre sur le balcon.",
+        "zh": "今天天气真好，我要把洗干净的衣服晾到阳台上。",
+        "form": "linge"
+      },
+      {
+        "meaning": "家用织物（床单、被套、毛巾、桌布等）",
+        "pattern": "le linge de maison / le linge de lit / le linge de toilette",
+        "fr": "Dans cette petite location de vacances, le linge de lit et les serviettes sont fournis.",
+        "zh": "这家小小的度假短租房提供床上用品和毛巾。",
+        "form": "linge"
+      },
+      {
+        "meaning": "一块布、擦拭布、干净手巾",
+        "pattern": "un linge propre / essuyer avec un linge humide",
+        "fr": "Passe un linge humide sur la table avant d’installer les assiettes.",
+        "zh": "摆盘子前先用一块湿布把桌子擦一下。",
+        "form": "linge"
+      }
+    ]
+  },
+  "lit": {
+    "pos": "阳性名词",
+    "connection": "核心为供人卧睡的「床」，借其狭长承托的形态比喻自然界的「河床」以及厨艺中铺在盘底的「垫底一层」。",
+    "senses": [
+      {
+        "meaning": "床、床铺",
+        "pattern": "aller au lit / faire son lit（整理床铺）/ un lit double / un lit simple",
+        "fr": "Nous avons réservé une chambre calme avec un grand lit double pour le week-end.",
+        "zh": "我们周末订了一间带大双人床的安静房间。",
+        "form": "lit"
+      },
+      {
+        "meaning": "河床（河流流经的凹槽）",
+        "pattern": "le lit d’une rivière / d’un fleuve",
+        "fr": "Après un été très sec, on voyait presque tous les cailloux dans le lit de la rivière.",
+        "zh": "经过一个非常干旱的夏天，河床里的鹅卵石几乎全都露了出来。",
+        "form": "lit"
+      },
+      {
+        "meaning": "（烹饪）铺在底层的一层食材",
+        "pattern": "sur un lit de salade / de légumes",
+        "fr": "Le chef sert le poisson grillé sur un lit de légumes verts bien chauds.",
+        "zh": "主厨把烤鱼摆在热腾腾的绿色蔬菜铺底上端了出来。",
+        "form": "lit"
+      }
+    ]
+  },
+  "livraison": {
+    "pos": "阴性名词",
+    "connection": "由动词 livrer（交付、送达）派生，涵盖商家把商品送到门前的「配送服务」以及实际交付的那一批货物。",
+    "senses": [
+      {
+        "meaning": "配送、送货、快递派送服务",
+        "pattern": "la livraison à domicile（送货上门）/ frais de livraison / livraison gratuite（包邮）",
+        "fr": "La librairie propose la livraison gratuite à partir de trente euros d’achat.",
+        "zh": "这家书店购物满三十欧元即可享受免运费配送。",
+        "form": "livraison"
+      },
+      {
+        "meaning": "交付的一批货物、一次到货",
+        "pattern": "recevoir / attendre une livraison de",
+        "fr": "Le boulanger reçoit une grande livraison de farine chaque mardi matin.",
+        "zh": "面包师每周二早上都会收到一大批运来的面粉。",
+        "form": "livraison"
+      }
+    ]
+  },
+  "livre": {
+    "pos": "阳性名词 / 阴性名词",
+    "connection": "两个来源迥异的拉丁词拼写重合，靠冠词性别严格区分：阳性 un livre（← liber）指「书」，阴性 une livre（← lībra）指「半公斤／磅」和「英镑」。",
+    "senses": [
+      {
+        "pos": "名词·阳性",
+        "meaning": "书、书籍、著作（阳性 un livre）",
+        "pattern": "lire un livre / un livre de poche（口袋书）/ un livre numérique",
+        "fr": "J’emporte toujours un petit livre de poche dans mon sac quand je prends le métro.",
+        "zh": "坐地铁时我包里总会随身带一本小口袋书。",
+        "form": "livre"
+      },
+      {
+        "pos": "名词·阴性",
+        "meaning": "（重量）半公斤（法国集市口语 500 克）、磅（阴性 une livre）",
+        "pattern": "une livre de beurre / de cerises / de fraises",
+        "fr": "Au marché, ma grand-mère demande souvent une livre de cerises bien mûres.",
+        "zh": "在集市上，我奶奶经常买一磅（半公斤）熟透的樱桃。",
+        "form": "livre"
+      },
+      {
+        "pos": "名词·阴性",
+        "meaning": "（货币）英镑（阴性 la livre sterling）",
+        "pattern": "la livre sterling / payer en livres",
+        "fr": "Avant de partir à Londres, vérifie le taux de change entre l’euro et la livre.",
+        "zh": "去伦敦之前，先查一下欧元和英镑之间的汇率。",
+        "form": "livre"
+      }
+    ]
+  },
+  "logiciel": {
+    "pos": "阳性名词",
+    "connection": "由 logique + -iel 对仗 matériel（硬件）造出，专指电脑中运行的「软件程序」，当代法语新闻也常借用来比喻「思维模式／运作逻辑」。",
+    "senses": [
+      {
+        "meaning": "软件、计算机程序",
+        "pattern": "installer / télécharger / mettre à jour un logiciel / un logiciel libre（开源软件）",
+        "fr": "Nous utilisons un logiciel libre très pratique pour monter nos petites vidéos.",
+        "zh": "我们用一款非常顺手的开源软件来剪辑小视频。",
+        "form": "logiciel"
+      },
+      {
+        "meaning": "（比喻）思维框架、行事逻辑（changer de logiciel）",
+        "pattern": "changer de logiciel（转变观念/换一套思路）",
+        "fr": "Face au climat qui change, toute l’industrie doit peu à peu changer de logiciel.",
+        "zh": "面对气候变化，整个行业都必须逐步转变原有的思维模式。",
+        "form": "logiciel"
+      }
+    ]
+  },
+  "lundi": {
+    "pos": "阳性名词",
+    "connection": "源自拉丁语「月亮之日（lūnae diēs）」，首字母小写：不带冠词指单次「这／下周一」，带定冠词 le lundi 表习惯性「每周一」。",
+    "senses": [
+      {
+        "meaning": "星期一（无冠词 lundi 指单次这/下周一）",
+        "pattern": "lundi matin / lundi prochain / à lundi !（周一见！）",
+        "fr": "Bon week-end à tous, on se retrouve lundi matin à neuf heures !",
+        "zh": "祝大家周末愉快，咱们周一早上九点见！",
+        "form": "lundi"
+      },
+      {
+        "meaning": "每周一（带定冠词 le lundi 表规律重复）",
+        "pattern": "le lundi / tous les lundis",
+        "fr": "Attention, dans ce quartier, la plupart des musées sont fermés le lundi.",
+        "zh": "注意，这一带的大多数博物馆每周一都是闭馆的。",
+        "form": "lundi"
+      }
+    ]
+  },
+  "luxembourg": {
+    "pos": "阳性专有名词",
+    "connection": "源自古高地德语「小城堡」，在法语里既指欧洲邻国「卢森堡大公国」（阳性国名用 au Luxembourg）及其首都，也高频指巴黎左岸的「卢森堡公园」。",
+    "senses": [
+      {
+        "meaning": "卢森堡（国家，阳性国名用介词 au / du Luxembourg）",
+        "pattern": "aller / habiter au Luxembourg / venir du Luxembourg",
+        "fr": "Beaucoup d’habitants de l’est de la France vont travailler chaque matin au Luxembourg.",
+        "zh": "法国东部的许多居民每天早上都去卢森堡上班。",
+        "form": "Luxembourg"
+      },
+      {
+        "meaning": "卢森堡市（首都，城市无冠词 à Luxembourg）；巴黎卢森堡公园（le Jardin du Luxembourg）",
+        "pattern": "à Luxembourg / le Jardin du Luxembourg",
+        "fr": "Quand le soleil revient à Paris, j’adore lire un roman au Jardin du Luxembourg.",
+        "zh": "巴黎放晴的时候，我最喜欢去卢森堡公园看小说。",
+        "form": "Luxembourg"
+      }
+    ]
+  },
+  "luxembourgeois": {
+    "pos": "形容词 / 名词",
+    "connection": "由国名 Luxembourg + -ois 构成，遵循法语国籍与语言大小写规范：形容词和语言小写（阴性 luxembourgeoise），指「卢森堡人」作名词时首字母大写。",
+    "senses": [
+      {
+        "pos": "形容词",
+        "meaning": "卢森堡的（首字母小写，阴性 luxembourgeoise）",
+        "pattern": "la capitale luxembourgeoise / un train luxembourgeois",
+        "fr": "Les transports publics sur tout le réseau luxembourgeois sont gratuits pour tous.",
+        "zh": "整个卢森堡交通网络的公共交通对所有人都是免费的。",
+        "form": "luxembourgeois"
+      },
+      {
+        "pos": "名词·人称",
+        "meaning": "卢森堡人（首字母大写：un Luxembourgeois / une Luxembourgeoise）",
+        "pattern": "un Luxembourgeois / une Luxembourgeoise / les Luxembourgeois",
+        "fr": "La plupart des Luxembourgeois parlent couramment trois ou quatre langues.",
+        "zh": "大多数卢森堡人都能流利地讲三四种语言。",
+        "form": "Luxembourgeois"
+      },
+      {
+        "pos": "名词·阳性",
+        "meaning": "卢森堡语（首字母小写）",
+        "pattern": "le luxembourgeois / parler luxembourgeois",
+        "fr": "Au quotidien, le luxembourgeois se mêle souvent au français et à l’allemand.",
+        "zh": "在日常生活中，卢森堡语常常与法语和德语交织使用。",
+        "form": "luxembourgeois"
+      }
+    ]
+  },
+  "lycée": {
+    "pos": "阳性名词",
+    "connection": "源于亚里士多德讲学的古希腊「吕克昂学园（Lýkeion）」，在法国学制中专指初中（collège）之后的三年制「高中」（虽以 -ée 结尾但为阳性）。",
+    "senses": [
+      {
+        "meaning": "高中（法国三年制高级中学阶段：seconde、première、terminale）",
+        "pattern": "entrer au lycée / être au lycée / un lycée général / professionnel",
+        "fr": "En septembre, ma petite sœur entre au lycée et commence la classe de seconde.",
+        "zh": "九月份我妹妹就要升入高中，开始读高一了。",
+        "form": "lycée"
+      },
+      {
+        "meaning": "高中校园、某所高中学校",
+        "pattern": "devant le lycée / un lycée public / privé",
+        "fr": "Le vieux lycée en pierre au centre de la ville possède une grande bibliothèque.",
+        "zh": "市中心那所古老的石砌高中有一座很大的图书馆。",
+        "form": "lycée"
+      }
+    ]
+  },
+  "lycéen": {
+    "pos": "阳性名词 / 形容词",
+    "connection": "由 lycée（高中）+ -en 派生，专门称呼高中阶段的在校生（阴性双写 n 为 lycéenne），也可直接作形容词表示「高中生的、高中的」。",
+    "senses": [
+      {
+        "pos": "名词·阳性",
+        "meaning": "高中生（阴性 une lycéenne）",
+        "pattern": "un lycéen / une lycéenne / les lycéens",
+        "fr": "Au mois de juin, les lycéens de terminale préparent sérieusement le baccalauréat.",
+        "zh": "六月份，高三学生们都在认真备战毕业会考。",
+        "form": "lycéens"
+      },
+      {
+        "pos": "形容词",
+        "meaning": "高中的、高中生的（阴性 lycéenne）",
+        "pattern": "la vie lycéenne / un journal lycéen / le public lycéen",
+        "fr": "Les élèves de première ont lancé un petit journal lycéen consacré au cinéma.",
+        "zh": "高二的学生们创办了一份以电影为主题的高中校报。",
+        "form": "lycéen"
+      }
+    ]
+  },
+  "magasin": {
+    "pos": "阳性名词",
+    "connection": "源自阿拉伯语「货仓、库房（makhāzin）」：日常核心指各类零售「商店、百货商场」，同时也保留「仓库、现货库存（en magasin）」的源头义（注意不是杂志 magazine）。",
+    "senses": [
+      {
+        "meaning": "商店、店铺、商场",
+        "pattern": "un magasin de vêtements / un grand magasin（百货商场）/ faire les magasins（逛街购物）",
+        "fr": "Samedi après-midi, nous sommes allés faire les magasins dans le centre-ville.",
+        "zh": "周六下午我们去市中心逛街买东西了。",
+        "form": "magasins"
+      },
+      {
+        "meaning": "（现货）库存、店面存货；货仓",
+        "pattern": "en magasin（有现货/在店里）/ disponible en magasin",
+        "fr": "Ce modèle de chaussures n’est plus disponible en magasin, mais on peut le commander.",
+        "zh": "这款鞋子店里已经没现货了，但可以预订。",
+        "form": "magasin"
+      }
+    ]
+  },
+  "main": {
+    "pos": "阴性名词",
+    "connection": "承袭拉丁语 manus（阴性）：由身体上的「手」出发，自然延展出「手工制作」「帮一把（coup de main）」「掌控主动权」以及「二手（seconde main）」等超高频表达。",
+    "senses": [
+      {
+        "meaning": "手、手掌",
+        "pattern": "se laver les mains / serrer la main à qqn（握手）/ lever la main",
+        "fr": "Lave-toi bien les mains avant de passer à table !",
+        "zh": "上桌吃饭前把两只手好好洗干净！",
+        "form": "mains"
+      },
+      {
+        "meaning": "手工、亲手制作（à la main / fait main）",
+        "pattern": "faire qqch à la main / fait main / laver à la main（手洗）",
+        "fr": "Ce pull en laine est fragile, il vaut mieux le laver à la main à l’eau froide.",
+        "zh": "这件羊毛衫比较娇气，最好用冷水手洗。",
+        "form": "main"
+      },
+      {
+        "meaning": "帮忙、搭把手（固定表达 donner un coup de main）",
+        "pattern": "donner un coup de main à qqn（帮某人一把）",
+        "fr": "Si tu as besoin d’aide pour monter les cartons, je peux te donner un coup de main.",
+        "zh": "如果你搬箱子上楼需要帮忙，我可以搭把手。",
+        "form": "main"
+      },
+      {
+        "meaning": "掌控权、接手（prendre en main）；二手（de seconde main）",
+        "pattern": "prendre en main（接手掌控）/ de seconde main（二手的）",
+        "fr": "Elle aime beaucoup trouver des vêtements de seconde main dans les petites boutiques.",
+        "zh": "她很喜欢在小店里淘二手衣服。",
+        "form": "main"
+      }
+    ]
+  },
+  "mairie": {
+    "pos": "阴性名词",
+    "connection": "由 maire（市长/镇长）+ -ie 构成：既指市镇行政机构本身，也转指市长和公务员办公、市民登记民事结婚的「市政厅大楼」。",
+    "senses": [
+      {
+        "meaning": "市政厅、镇公所大楼（市民办行政证明与登记结婚的场所）",
+        "pattern": "aller à la mairie / se marier à la mairie / la place de la mairie",
+        "fr": "En France, le mariage civil se célèbre obligatoirement à la mairie.",
+        "zh": "在法国，具有法律效力的民事婚礼必须在市政厅举行。",
+        "form": "mairie"
+      },
+      {
+        "meaning": "市镇政府、市政部门（行政机构）",
+        "pattern": "travailler à la mairie / la mairie organise / finance",
+        "fr": "La mairie va planter une centaine d’arbres le long de l’avenue cet automne.",
+        "zh": "今年秋天市政府将在大道沿线种上一百来棵树。",
+        "form": "mairie"
+      }
+    ]
+  },
+  "maison": {
+    "pos": "阴性名词 / 不变形容词",
+    "connection": "源自拉丁语「停驻栖身之处（mānsiōnem）」：指独栋「房屋」与温暖的「家（à la maison）」，延伸为百年品牌/出版社等「机构商号」，置名词后还作不变形容词表「自制的」。",
+    "senses": [
+      {
+        "pos": "名词·阴性",
+        "meaning": "房子、独栋住宅（区别于楼房公寓 appartement）",
+        "pattern": "une maison avec jardin / une maison de campagne（乡间小屋）",
+        "fr": "Mes parents rêvent d’acheter une petite maison en pierre près de la mer.",
+        "zh": "我父母一直梦想着在海边买一栋小小的石砌房子。",
+        "form": "maison"
+      },
+      {
+        "pos": "名词·阴性",
+        "meaning": "家、家里（固定搭配 à la maison）",
+        "pattern": "être / rester à la maison / rentrer à la maison（回家）",
+        "fr": "Comme il pleut très fort ce soir, nous restons tranquillement à la maison.",
+        "zh": "今晚雨下得很大，我们就安安静静待在家里。",
+        "form": "maison"
+      },
+      {
+        "pos": "名词·阴性",
+        "meaning": "机构、商号、品牌名店（出版社、时装屋、养老院等）",
+        "pattern": "une maison d’édition（出版社）/ une maison de couture / une maison de retraite",
+        "fr": "Cette jeune maison d’édition publie surtout des romans traduits du monde entier.",
+        "zh": "这家年轻的出版社主要出版来自世界各地的翻译小说。",
+        "form": "maison"
+      },
+      {
+        "pos": "形容词",
+        "meaning": "自制的、本店手工秘制的（置于名词后，性数不变！）",
+        "pattern": "un plat maison / une tarte maison / des frites maison / fait maison",
+        "fr": "Dans ce bistrot de quartier, même le pain et la confiture sont faits maison.",
+        "zh": "在这家社区小酒馆里，连面包和果酱都是自家手工做的。",
+        "form": "maison"
+      }
+    ]
+  },
+  "maître": {
+    "pos": "阳性名词",
+    "connection": "源自拉丁语 magister「掌舵者、导师」，核心意象为「居上主事或技艺超群之人」：涵盖小学男老师、行业大师、宠物主人、局势掌控者及律师尊称。",
+    "senses": [
+      {
+        "meaning": "小学男老师（亲切口语，对应阴性 une maîtresse）",
+        "pattern": "le maître d’école / demander au maître",
+        "fr": "En classe de primaire, notre maître nous racontait souvent l’histoire de France.",
+        "zh": "上小学时，我们的男老师经常给我们讲法国历史。",
+        "form": "maître"
+      },
+      {
+        "meaning": "大师、名师、行家",
+        "pattern": "un grand maître / un maître de la peinture / un coup de maître（神来之笔）",
+        "fr": "Ce musée expose plusieurs tableaux célèbres des grands maîtres italiens.",
+        "zh": "这家博物馆展出了多幅意大利绘画大师的名作。",
+        "form": "maîtres"
+      },
+      {
+        "meaning": "主人（尤指宠物主人）；能掌控局面/克制自己的人",
+        "pattern": "le maître du chien / être maître de soi（克制自己）/ maître de la situation",
+        "fr": "Le chien attend patiemment son maître devant la porte de la boulangerie.",
+        "zh": "小狗在面包店门口耐心地等着它的主人。",
+        "form": "maître"
+      },
+      {
+        "meaning": "律师或公证人的尊称（男女通用，首字母大写 Maître，缩写 Me）",
+        "pattern": "Maître + 姓氏",
+        "fr": "Bonjour Maître, merci d’avoir pris le temps de relire notre contrat.",
+        "zh": "律师先生／女士您好，感谢您抽空审阅我们的合同。",
+        "form": "Maître"
+      }
+    ]
+  },
+  "maman": {
+    "pos": "阴性名词",
+    "connection": "幼儿双唇叠音形成的温暖亲切称呼，日常既用于当面呼唤和家人间称呼「妈妈」，也常用于形容为人母的女性（如新手妈妈 une jeune maman）。",
+    "senses": [
+      {
+        "meaning": "妈妈、妈咪（当面称呼无冠词 Maman !；指称时带冠词或主有形容词）",
+        "pattern": "Maman ! / ma maman / la maman de + 人名",
+        "fr": "Maman, tu sais où j’ai posé les clés de mon vélo ce matin ?",
+        "zh": "妈妈，你知道我今天早上把自行车钥匙放哪儿了吗？",
+        "form": "Maman"
+      },
+      {
+        "meaning": "母亲、宝妈（带温情口语色彩）",
+        "pattern": "une jeune maman（新手妈妈）/ être maman de deux enfants",
+        "fr": "Ma collègue est toute heureuse : elle est devenue maman pour la première fois cet été.",
+        "zh": "我同事开心坏了：今年夏天她第一次当了妈妈。",
+        "form": "maman"
+      }
+    ]
+  }
+}

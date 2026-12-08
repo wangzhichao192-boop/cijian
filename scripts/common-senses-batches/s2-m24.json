@@ -1,0 +1,177 @@
+{
+  "sortie": {
+    "pos": "阴性名词",
+    "connection": "源自 sortir（出去），依次指走出建筑的「出口」、走出家门的「外出郊游」，以及电影、书籍或专辑面向大众的「发行上映」。",
+    "senses": [
+      { "meaning": "出口、通道（反义 une entrée）", "pattern": "la sortie du métro / une sortie de secours（紧急出口）", "fr": "Rendez-vous juste devant la sortie numéro deux de la station de métro.", "zh": "我们就在地铁站二号出口正前方集合吧。", "form": "sortie" },
+      { "meaning": "外出游玩、聚会、郊游活动", "pattern": "une sortie entre amis / une sortie scolaire / une sortie culturelle", "fr": "Les enfants sont ravis de partir en sortie scolaire au musée des sciences demain.", "zh": "孩子们明天要去科技博物馆参加学校郊游，高兴极了。", "form": "sortie" },
+      { "meaning": "（电影、新书、专辑、产品）上映、出版、发布", "pattern": "la date de sortie / la sortie d’un film / d’un album", "fr": "J’attends avec impatience la sortie du prochain roman de cet auteur.", "zh": "我正满怀期待地等着这位作家的下一本小说出版。", "form": "sortie" }
+    ]
+  },
+  "soupe": {
+    "pos": "阴性名词",
+    "connection": "日常泛指各类热「汤」（蔬菜汤、洋葱汤、鱼汤等），源于中世纪浇满热汤的面包片。",
+    "senses": [
+      { "meaning": "汤、热汤", "pattern": "une soupe de légumes / une soupe à l’oignon / une cuillère à soupe（一大汤勺）", "fr": "En hiver, rien ne réchauffe mieux qu’un grand bol de soupe de légumes maison.", "zh": "冬天没有什么比一大碗自制蔬菜热汤更暖身子的了。", "form": "soupe" }
+    ]
+  },
+  "soustraction": {
+    "pos": "阴性名词",
+    "connection": "源自「从下面抽离拿走（sous-tract）」，数学里专指「减法运算」，书面语也可指「扣除、拿走」。",
+    "senses": [
+      { "meaning": "（数学）减法；扣除", "pattern": "faire une soustraction / une addition et une soustraction", "fr": "Vérifie bien ta soustraction : cinquante moins dix-huit font trente-deux, pas trente-quatre.", "zh": "好好检查一下你的减法：五十减十八等于三十二，不是三十四。", "form": "soustraction" }
+    ]
+  },
+  "soutien": {
+    "pos": "阳性名词",
+    "connection": "由 soutenir（从下面托住）派生，涵盖精神与行动上的「支持、声援」、物理支撑以及校园常见「课后学业辅导（soutien scolaire）」。",
+    "senses": [
+      { "meaning": "支持、声援、扶持", "pattern": "apporter son soutien / un grand soutien / remercier pour son soutien", "fr": "Merci infiniment pour ton soutien précieux pendant toute la préparation de l’examen.", "zh": "万分感谢你在整个备考期间给我的宝贵支持。", "form": "soutien" },
+      { "meaning": "课后辅导、补习（soutien scolaire）", "pattern": "le soutien scolaire / un cours de soutien", "fr": "L’association organise chaque mercredi après-midi des séances de soutien scolaire gratuites.", "zh": "这家协会每周三下午都会组织免费的课后学业辅导。", "form": "soutien" }
+    ]
+  },
+  "souvenir": {
+    "pos": "阳性名词",
+    "connection": "由 se souvenir（回忆起）名词化而来，既指脑海中浮现的一段段「回忆、往事」，也指旅行后带回留念的「纪念品」。",
+    "senses": [
+      { "meaning": "回忆、往事、记忆片段", "pattern": "un bon souvenir / un souvenir d’enfance / garder un souvenir de", "fr": "Je garde un souvenir merveilleux de notre été passé au bord de l’océan.", "zh": "我对我们在海边度过的那个夏天留有无比美好的回忆。", "form": "souvenir" },
+      { "meaning": "（旅行）纪念品、留念物件", "pattern": "acheter un souvenir / en souvenir de（作为……的纪念）", "fr": "Elle rapporte toujours un petit souvenir artisanal de chaque région qu’elle visite.", "zh": "她每次去一个地区旅行，总会带回一件当地手工小纪念品。", "form": "souvenir" }
+    ]
+  },
+  "spectacle": {
+    "pos": "阳性名词",
+    "connection": "源自「供人凝视观赏（spectāre）」，既统称各类现场「舞台演出、表演」，也指令人叹为观止的自然或街头「景象、奇观」。",
+    "senses": [
+      { "meaning": "演出、舞台表演、节目秀", "pattern": "voir un spectacle / une salle de spectacle / un spectacle de danse", "fr": "Samedi soir, nous allons voir un spectacle de cirque contemporain au théâtre municipal.", "zh": "周六晚上我们去市立剧院看一场当代马戏演出。", "form": "spectacle" },
+      { "meaning": "景象、奇观、眼前一幕", "pattern": "un beau spectacle / offrir un spectacle magnifique", "fr": "Le lever du soleil sur les sommets enneigés offrait un spectacle inoubliable.", "zh": "雪山之巅的日出呈现出一幅令人难忘的壮丽景象。", "form": "spectacle" }
+    ]
+  },
+  "sport": {
+    "pos": "阳性名词",
+    "connection": "指强身健体或竞技比赛的「体育运动」（泛指锻炼固定说 faire du sport）。",
+    "senses": [
+      { "meaning": "体育运动、锻炼", "pattern": "faire du sport / une salle de sport（健身房）/ un sport d’équipe", "fr": "Pour rester en forme, j’essaie de faire du sport au moins deux fois par semaine.", "zh": "为了保持好状态，我尽量每周至少运动两次。", "form": "sport" }
+    ]
+  },
+  "stage": {
+    "pos": "阳性名词",
+    "connection": "与英语 stage（舞台/阶段）不同，法语 un stage 专指在单位驻留锻炼的「实习」或短期密集「培训班/集训班」。",
+    "senses": [
+      { "meaning": "实习（大学、职业实践）", "pattern": "faire un stage / un stage de six mois / un stage en entreprise", "fr": "Pour valider son master, il doit effectuer un stage de six mois dans une entreprise.", "zh": "为了拿到硕士学位，他必须在企业里完成六个月的实习。", "form": "stage" },
+      { "meaning": "短期集中培训班、特训营", "pattern": "un stage intensif de français / un stage de photo / de voile", "fr": "Cet été, elle s’est inscrite à un stage de céramique d’une semaine en Provence.", "zh": "今年夏天她报名参加了普罗旺斯一个为期一周的陶艺特训班。", "form": "stage" }
+    ]
+  },
+  "station": {
+    "pos": "阴性名词",
+    "connection": "源自「停靠站立（stāre）」，涵盖市内「地铁/电车站」、公路「加油站」、海滨或滑雪「度假胜地」及「广播电台」。",
+    "senses": [
+      { "meaning": "地铁站、有轨电车站；加油站（station-service）", "pattern": "une station de métro / descendre à la station … / une station-service", "fr": "L’appartement est très bien situé, à trois minutes à pied de la station de métro.", "zh": "这套公寓位置极好，步行三分钟就到地铁站。", "form": "station" },
+      { "meaning": "（滑雪、海滨、温泉）度假胜地；广播电台", "pattern": "une station de ski / une station balnéaire / une station de radio", "fr": "En février, cette petite station de ski familiale affiche presque toujours complet.", "zh": "到了二月，这座适合家庭的小型滑雪度假地几乎总是满房。", "form": "station" }
+    ]
+  },
+  "stylo": {
+    "pos": "阳性名词",
+    "connection": "stylographe 的简称，日常泛指带墨水书写的「钢笔、圆珠笔、签字笔」（铅笔则用 un crayon）。",
+    "senses": [
+      { "meaning": "钢笔、圆珠笔、水笔", "pattern": "un stylo bleu / un stylo-bille（圆珠笔）/ un stylo-plume（钢笔）", "fr": "Est-ce que tu aurais un stylo noir à me prêter juste le temps de signer ce papier ?", "zh": "你能借我一支黑笔签一下这张文件吗？", "form": "stylo" }
+    ]
+  },
+  "sud": {
+    "pos": "阳性名词（现代标准读音词尾 d 发音：[syd]）",
+    "connection": "罗盘四方位之一的「南方、南部」，在法国日常语境中也常直接代指阳光明媚的「法国南部（le Sud）」。",
+    "senses": [
+      { "meaning": "南方、南部（反义 le nord）", "pattern": "au sud (de) / dans le Sud / vers le sud", "fr": "Toulouse est une ville très vivante située dans le sud-ouest de la France, tout près du sud ensoleillé.", "zh": "图卢兹是一座极具活力的城市，位于法国西南部，紧挨着阳光明媚的南方。", "form": "sud" }
+    ]
+  },
+  "suisse": {
+    "pos": "阴性专名 / 形容词 / 人称名词",
+    "connection": "源自古州名 Schwyz：大写作国名 la Suisse（在/去瑞士用 en Suisse）及国民（un Suisse / une Suissesse），小写作形容词 suisse。",
+    "senses": [
+      { "pos": "专名·阴性", "meaning": "瑞士（国家名，在/去瑞士用 en Suisse）", "pattern": "la Suisse / en Suisse / venir de Suisse", "fr": "En train direct depuis Paris, on arrive en Suisse en seulement trois heures.", "zh": "从巴黎坐直达火车，只需三个小时就能抵达瑞士。", "form": "Suisse" },
+      { "pos": "形容词", "meaning": "瑞士的（男女同形，小写）", "pattern": "du chocolat suisse / un couteau suisse（瑞士军刀）/ une ville suisse", "fr": "Mon oncle m’a offert un petit couteau suisse très utile pour les pique-niques.", "zh": "我叔叔送了我一把小巧的瑞士军刀，野餐时特别好用。", "form": "suisse" },
+      { "pos": "名词·人称", "meaning": "瑞士人（阳性 un Suisse，阴性 une Suissesse）", "pattern": "un Suisse / une Suissesse / les Suisses", "fr": "Dans notre cours de cinéma, il y a deux Suisses venus de Genève.", "zh": "在我们电影课上有两位来自日内瓦的瑞士同学。", "form": "Suisses" }
+    ]
+  },
+  "suite": {
+    "pos": "阴性名词",
+    "connection": "由 suivre（跟随）而来，核心都是「紧接在后」：故事或事件的「后续/续集」、时间的「立刻（tout de suite）/连续（de suite）」、相连房间组成的酒店「套房」以及数学「数列」。",
+    "senses": [
+      { "meaning": "后续、接续、续集、一连串", "pattern": "la suite de l’histoire / par la suite（后来）/ donner suite à（跟进）", "fr": "Ce film m’a tellement plu que j’espère vraiment qu’il aura une suite.", "zh": "这部电影我太喜欢了，真心希望它能拍续集。", "form": "suite" },
+      { "meaning": "立刻（tout de suite）；连续（de suite）", "pattern": "tout de suite（马上）/ trois jours de suite（连续三天）", "fr": "Je finis d’écrire cette phrase et j’arrive tout de suite !", "zh": "我写完这句话马上就过来！", "form": "suite" },
+      { "meaning": "（酒店）套房；（数学）数列", "pattern": "une suite d’hôtel / une suite numérique", "fr": "Pour fêter leur anniversaire de mariage, ils ont réservé une suite avec vue sur la mer.", "zh": "为了庆祝结婚纪念日，他们订了一间海景套房。", "form": "suite" }
+    ]
+  },
+  "superficie": {
+    "pos": "阴性名词",
+    "connection": "源自「顶层平面（super-ficiēs）」，专指房屋、土地、公园或国家的「面积、占地面积」。",
+    "senses": [
+      { "meaning": "面积、占地面积", "pattern": "une superficie de … mètres carrés / la superficie d’un pays", "fr": "Cet appartement lumineux a une superficie de cinquante-cinq mètres carrés.", "zh": "这套采光很好的公寓面积为五十五平方米。", "form": "superficie" }
+    ]
+  },
+  "supermarché": {
+    "pos": "阳性名词",
+    "connection": "日常采买食品和日用品的自助式「超市」（介于社区小店 une supérette 与郊区大卖场 un hypermarché 之间）。",
+    "senses": [
+      { "meaning": "超市、超级市场", "pattern": "aller au supermarché / faire ses courses au supermarché", "fr": "Je vais passer au supermarché en rentrant du travail pour acheter du lait et des œufs.", "zh": "下班回家路上我去趟超市买点牛奶和鸡蛋。", "form": "supermarché" }
+    ]
+  },
+  "surprise": {
+    "pos": "阴性名词",
+    "connection": "由 surprendre（使吃惊）派生，既指令人开心的「惊喜」，也泛指意料之外的「意外、惊奇」。",
+    "senses": [
+      { "meaning": "惊喜、意外、惊讶", "pattern": "faire une surprise à qqn / Quelle bonne surprise ! / par surprise（出其不意）", "fr": "Ses amis lui ont organisé un dîner d’anniversaire pour lui faire une belle surprise.", "zh": "她的朋友们悄悄为她筹备了一场生日晚宴，给了她一个大大的惊喜。", "form": "surprise" }
+    ]
+  },
+  "tabac": {
+    "pos": "阳性名词（词尾 c 静音读 [ta.ba]）",
+    "connection": "既指植物或卷烟原料「烟草」，也是法国街头带红色菱形标志的「烟草杂货店（bureau de tabac）」的日常简称。",
+    "senses": [
+      { "meaning": "烟草、烟草制品", "pattern": "arrêter le tabac（戒烟）/ l’odeur du tabac", "fr": "Depuis qu’il a arrêté le tabac, il retrouve beaucoup plus de souffle en courant.", "zh": "自从戒烟以来，他跑步时气息顺畅多了。", "form": "tabac" },
+      { "meaning": "（法国街头）烟草杂货店（兼售邮票、彩票、车票等）", "pattern": "aller au tabac / un bureau de tabac", "fr": "Tu peux acheter des timbres au petit tabac juste au bout de la rue.", "zh": "你可以去街尽头那家小烟草杂货店买邮票。", "form": "tabac" }
+    ]
+  },
+  "table": {
+    "pos": "阴性名词",
+    "connection": "源自拉丁语「木板（tabula）」，核心指居家或餐厅里的「桌子、餐桌」，也用于有序排列信息的「表格、目录」。",
+    "senses": [
+      { "meaning": "桌子、餐桌（书桌常专用 un bureau）", "pattern": "mettre la table（摆餐具）/ À table !（开饭啦！）/ réserver une table", "fr": "Peux-tu m’aider à mettre la table pendant que je sors le plat du four ?", "zh": "我把菜从烤箱里端出来的时候，你能帮我摆一下餐具吗？", "form": "table" },
+      { "meaning": "表格、目录、清单", "pattern": "la table des matières（书的目录）/ une table de multiplication（乘法表）", "fr": "Regarde la table des matières au début du livre pour trouver le chapitre sur l’histoire.", "zh": "翻翻书开头的目录，就能找到关于历史的那一章。", "form": "table" }
+    ]
+  },
+  "tâche": {
+    "pos": "阴性名词（务必写尖帽 â；无尖帽 une tache 是「污渍」！）",
+    "connection": "源自「核定分配的工作量（task）」，指需要动手完成的一项具体「任务、工作、家务活」。",
+    "senses": [
+      { "meaning": "任务、活儿、工作职责", "pattern": "accomplir une tâche / les tâches ménagères（家务活）/ une tâche quotidienne", "fr": "Chez nous, nous partageons équitablement toutes les tâches ménagères chaque semaine.", "zh": "在我们家，每周所有的家务活都是大家公平分担的。", "form": "tâches" }
+    ]
+  },
+  "tante": {
+    "pos": "阴性名词",
+    "connection": "统称父母辈的女性亲属——中文的「姑姑、阿姨、婶婶、舅妈」在法语里全部用 une tante（口语亲昵喊 tata / tatie）。",
+    "senses": [
+      { "meaning": "姑姑、阿姨、婶婶、舅妈", "pattern": "ma tante / chez mon oncle et ma tante", "fr": "Pendant les vacances de Pâques, nous allons rendre visite à ma tante en Bretagne.", "zh": "复活节假期期间，我们打算去布列塔尼看望我阿姨。", "form": "tante" }
+    ]
+  },
+  "tasse": {
+    "pos": "阴性名词",
+    "connection": "专指喝热茶、咖啡等带耳朵把手的「瓷杯、茶杯、咖啡杯」，也作量词指「一杯的量」。",
+    "senses": [
+      { "meaning": "（带把手的）茶杯、咖啡杯；一杯", "pattern": "une tasse de café / une tasse de thé / une tasse à café（一只咖啡杯）", "fr": "Le matin, je ne me réveille vraiment qu’après ma première tasse de café chaud.", "zh": "早上我得喝完第一杯热咖啡才算真正清醒过来。", "form": "tasse" }
+    ]
+  },
+  "technicien": {
+    "pos": "阳性名词（阴性 une technicienne）",
+    "connection": "由 technique + -ien 派生，指在维修、通信、实验、影视舞台等领域掌握实操技能的「技术员、技师」。",
+    "senses": [
+      { "meaning": "技术员、维修技师（阴性 une technicienne）", "pattern": "un technicien informatique / appeler un technicien", "fr": "Le technicien passe entre neuf heures et midi pour réparer la connexion fibre.", "zh": "维修技术员将在九点到十二点之间上门修光纤网络。", "form": "technicien" }
+    ]
+  },
+  "technique": {
+    "pos": "阴性名词 / 形容词",
+    "connection": "源自古希腊「手艺技艺（tékhnē）」：作名词指做一件事的「技巧、方法、工艺技术」，作形容词指「技术性的、专业操作层面的」。",
+    "senses": [
+      { "pos": "名词·阴性", "meaning": "技术、技巧、方法、工艺", "pattern": "une technique efficace / maîtriser une technique / les techniques de peinture", "fr": "Ce professeur de natation m’a montré une technique simple pour mieux respirer sous l’eau.", "zh": "这位游泳教练教了我一个水下更好换气的简单技巧。", "form": "technique" },
+      { "pos": "形容词", "meaning": "技术的、专业操作的", "pattern": "un problème technique / un incident technique / un mot technique", "fr": "Le spectacle commencera avec dix minutes de retard en raison d’un petit souci technique.", "zh": "由于一点小技术故障，演出将推迟十分钟开始。", "form": "technique" }
+    ]
+  }
+}

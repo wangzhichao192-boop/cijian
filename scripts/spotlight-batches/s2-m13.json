@@ -1,0 +1,904 @@
+{
+  "habitude": {
+    "breakdown": {
+      "formula": "拉丁语 habitūdō（状态、习性，源自 habēre 拥有/保持）→ 法语 une habitude（习惯）",
+      "latin": "晚期拉丁语 habitūdō（反复保持的行为方式）",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "habit",
+        "note": "同源！但注意法语假朋友陷阱：法语 un habit（复数 les habits）意思是「衣服」，想说「习惯」必须用长一点的 une habitude！"
+      }
+    ],
+    "memoryImage": "每天早上雷打不动冲一杯黑咖啡（J’ai l’habitude de boire un café le matin），碰到老常客说「照常（comme d’habitude）」——注意别把 habitude（习惯）和 habiter（居住）混在一起！",
+    "simpleTip": "阴性名词，哑音 h 需省音（l’habitude）；必会三大高频表达：d’habitude（平时、通常）、comme d’habitude（照常、一如既往）、avoir l’habitude de + 不定式（习惯于做某事）。",
+    "family": [
+      {
+        "word": "s’habituer à",
+        "zh": "习惯、适应……",
+        "note": "从「陌生」到「适应」的动态过程动词"
+      },
+      {
+        "word": "habituel",
+        "zh": "习惯的、惯常的",
+        "note": "同源形容词（阴性 habituelle）"
+      },
+      {
+        "word": "habiter",
+        "zh": "居住",
+        "note": "虽同源于拉丁语 habēre，但现代词义完全分开，切勿混淆"
+      }
+    ]
+  },
+  "hamburger": {
+    "breakdown": {
+      "formula": "德国城市名 Hamburg（汉堡市）+ -er → 英语 hamburger → 借入法语 un hamburger",
+      "latin": "源自德国港口城市汉堡（Hamburg）名菜汉堡肉饼，经英语传入全球；词头 ham- 是地名而非英语「火腿」",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "hamburger / burger",
+        "note": "直接借词，注意法语中开头的 h 当嘘音 h 处理：说 le hamburger（绝不说 l’hamburger！），口语中也极常简称 un burger！"
+      }
+    ],
+    "memoryImage": "在法国小酒馆菜单上，常能看到升级版的「法式手工汉堡（un burger maison）」配炸薯条（frites）和奶酪！记住 h 是嘘音不省音：le hamburger / des hamburgers（不联诵）。",
+    "simpleTip": "阳性名词，嘘音 h 不省音（le hamburger / un bon hamburger），口语常简称为 un burger。",
+    "family": [
+      {
+        "word": "les frites",
+        "zh": "炸薯条",
+        "note": "经典快餐搭档"
+      },
+      {
+        "word": "un sandwich",
+        "zh": "三明治",
+        "note": "同属简餐类常见借词"
+      }
+    ]
+  },
+  "hâte": {
+    "breakdown": {
+      "formula": "古法兰克语 *haist（急迫、猛冲）→ 古法语 haste → 脱落 s 戴尖帽 â 成 la hâte",
+      "latin": "古法语 haste（尖帽 â 还原成 as 即英语 haste「匆忙」！）",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "haste",
+        "note": "尖帽规则秒配对：hâte = haste！除了「匆忙（en toute hâte 匆匆忙忙）」，法语日常最爱用 avoir hâte de 表示兴奋的「迫不及待、好期待……（can’t wait to）」！"
+      }
+    ],
+    "memoryImage": "拆成一急一喜两幅画：快赶不上火车时匆匆塞行李叫 à la hâte（仓促地）；放假前一天眼巴巴数着小时盼出发，就喊 J’ai hâte de partir !（我迫不及待想出发啦！）",
+    "simpleTip": "阴性名词，嘘音 h（la hâte，不省音）；超级高频地道句型：avoir hâte de + 不定式（迫不及待想做某事，如 J’ai vraiment hâte de te revoir！）。",
+    "family": [
+      {
+        "word": "se hâter",
+        "zh": "赶紧、抓紧时间",
+        "note": "同源动词"
+      },
+      {
+        "word": "hâtivement",
+        "zh": "仓促地、匆忙草率地",
+        "note": "同源副词"
+      },
+      {
+        "word": "impatience",
+        "zh": "迫不及待、不耐烦",
+        "note": "近义情绪词"
+      }
+    ]
+  },
+  "hauteur": {
+    "breakdown": {
+      "formula": "haut（高的）+ -eur（抽象性质名词后缀）→ une hauteur（高度；水平；高傲）",
+      "latin": "法语派生：haut（拉丁语 altus 受日耳曼语 *hauh 影响加 h）+ -eur",
+      "parts": [
+        {
+          "piece": "haut-",
+          "meaning": "高",
+          "en": "high / altitude"
+        },
+        {
+          "piece": "-eur",
+          "meaning": "阴性性质名词后缀",
+          "en": "-th (height)"
+        }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "hauteur / height",
+        "note": "英语借走了法语的引申义 hauteur（高傲、目中无人，来自「居高临下 regarder de haut」），而法语本身最核心的意思仍是实打实的「高度、海拔、水平」！注意嘘音 h（la hauteur，不省音）！"
+      }
+    ],
+    "memoryImage": "量一栋楼的「高度（trois mètres de hauteur）」→ 爬到山坡「高处（prendre de la hauteur 站高看全局）」→ 夸人能力够格、担得起重任：être à la hauteur (de)（配得上、胜任、达到应有水平）！",
+    "simpleTip": "阴性名词，嘘音 h（la hauteur，不省音）；极高频进阶表达：être à la hauteur（胜任、不负众望）、prendre de la hauteur（站高一层、跳出来看全局）。",
+    "family": [
+      {
+        "word": "haut",
+        "zh": "高的",
+        "note": "形容词原词"
+      },
+      {
+        "word": "une largeur",
+        "zh": "宽度",
+        "note": "同模式 -eur 维度词"
+      },
+      {
+        "word": "une longueur",
+        "zh": "长度",
+        "note": "同模式 -eur 维度词"
+      }
+    ]
+  },
+  "heure": {
+    "breakdown": {
+      "formula": "拉丁语 hōra（< 希腊语 hōrā 时令、钟点）→ 古法语 houre → 法语 une heure",
+      "latin": "拉丁语 hōra（一小时、时刻）",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "hour",
+        "note": "完全同源，而且连开头的静音 h 都一模一样（哑音 h 必省音和联诵：l’heure / deux heures [dø.z‿œʁ]）！但法语比英语多一重用法：问「几点了」也用 heure（Quelle heure est-il ?）！"
+      }
+    ],
+    "memoryImage": "表盘上既指「一个小时的时长（une heure de marche 走一小时）」，又指「几点钟（à huit heures 八点）」，顺带打包一整串生活金句：à l’heure（准时）、tout à l’heure（一会儿/刚才）、de bonne heure（早早地）！",
+    "simpleTip": "阴性名词，哑音 h 必省音联诵；区分 Quelle heure est-il ?（现在几点？）、à l’heure（准点，反义 en retard）、tout à l’heure（不久前刚才 / 过一会儿，看动词时态判断前后！）。",
+    "family": [
+      {
+        "word": "un horaire",
+        "zh": "时刻表、作息时间",
+        "note": "保留拉丁词干 hōr-"
+      },
+      {
+        "word": "une minute",
+        "zh": "分钟",
+        "note": "下一级时间单位"
+      },
+      {
+        "word": "une seconde",
+        "zh": "秒",
+        "note": "最小常用时间单位"
+      }
+    ]
+  },
+  "histoire": {
+    "breakdown": {
+      "formula": "希腊语 historía（调查、见闻讲述）→ 拉丁语 historia → 法语 une histoire（历史；故事；麻烦事）",
+      "latin": "借自拉丁语 historia（探究与叙述）",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "history / story",
+        "note": "英语把拉丁语 historia 拆成了 history（历史）和 story（故事）两词，法语却用一个 une histoire 全部兼管！靠语境区分：l’histoire de France（法国史）vs raconter une histoire（讲故事）！"
+      }
+    ],
+    "memoryImage": "从严谨的「人类历史（l’Histoire）」到睡前给孩子念的「童话故事（une belle histoire）」，再到口语里的「借口、破事、麻烦（C’est toute une histoire ! 说来话长！/ Pas d’histoires ! 别惹麻烦！）」——全是一个 histoire！",
+    "simpleTip": "阴性名词，哑音 h（l’histoire）；口语神器：histoire de + 不定式 = 「就为了、图个……」（Je sors marcher histoire de prendre l’air 我出去走走，图个透透气！）。",
+    "family": [
+      {
+        "word": "historique",
+        "zh": "历史的、具有历史意义的",
+        "note": "同源形容词"
+      },
+      {
+        "word": "raconter",
+        "zh": "讲述（故事）",
+        "note": "黄金搭配动词（raconter une histoire）"
+      }
+    ]
+  },
+  "hiver": {
+    "breakdown": {
+      "formula": "拉丁语 hībernum (tempus)（冬季的时节）→ 古法语 ivern / hyver → 法语 un hiver",
+      "latin": "拉丁语 hībernus（冬天的，源自 hiems 冬）",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "hibernate / winter",
+        "note": "英语 hibernate（动物冬眠，法语 hiberner）直接保留了拉丁词干 hībern-！读音千万留心：词尾 r 清晰发音，读 [i.vɛʁ]（和 vert「绿色」押韵）！"
+      }
+    ],
+    "memoryImage": "把动物冬眠（hibernate）和冬天（hiver）挂钩，立刻记住 h 不发音、r 必须读出来（[i.vɛʁ]）！顺便牢记四季介词规律：春夏秋冬三个用 en（en été, en automne, en hiver），唯独春天用 au printemps！",
+    "simpleTip": "阳性名词，哑音 h 必省音联诵（l’hiver / en hiver [ɑ̃.n‿i.vɛʁ]）；词尾 r 发音 [i.vɛʁ]！",
+    "family": [
+      {
+        "word": "une saison",
+        "zh": "季节",
+        "note": "上位名词"
+      },
+      {
+        "word": "le printemps",
+        "zh": "春天",
+        "note": "四季之一（唯一用 au printemps）"
+      },
+      {
+        "word": "un été",
+        "zh": "夏天",
+        "note": "四季之一（en été）"
+      },
+      {
+        "word": "un automne",
+        "zh": "秋天",
+        "note": "四季之一（en automne）"
+      }
+    ]
+  },
+  "homme": {
+    "breakdown": {
+      "formula": "拉丁语 homō, hominem（人、人类、男子）→ 古法语 home → 法语 un homme",
+      "latin": "拉丁语 hominem（人类一员→成年男性；主格 homō 则演变成代词 on！）",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "human / Homo sapiens / man",
+        "note": "生物分类 Homo sapiens（智人）和英语 human 都与 homme 同源！它和法语泛指主语 on 更是亲兄弟（主格 homō → on，宾格 hominem → homme）！"
+      }
+    ],
+    "memoryImage": "双层身份一清二楚：小写日常指「成年男子（un jeune homme 年轻男子）」；哲学与人权文献里（如 1789 年《人权宣言》la Déclaration des droits de l’homme et du citoyen）则指广义的「人类」！",
+    "simpleTip": "阳性名词，哑音 h 必省音联诵（l’homme / les hommes [le.z‿ɔm]）；un jeune homme（小伙子）复数是 des jeunes gens。",
+    "family": [
+      {
+        "word": "humain",
+        "zh": "人类的；人",
+        "note": "拉丁语同源书面词（hūmānus）"
+      },
+      {
+        "word": "on",
+        "zh": "人们；我们（口语）",
+        "note": "与 homme 同源于拉丁语 homō！"
+      },
+      {
+        "word": "une femme",
+        "zh": "女人；妻子",
+        "note": "对称核心名词"
+      }
+    ]
+  },
+  "hôpital": {
+    "breakdown": {
+      "formula": "拉丁语 hospitāle（接待客人的旅舍/收容院，源自 hospes 客人）→ 古法语 hospital → 脱落 s 戴尖帽 ô 成 un hôpital",
+      "latin": "中世纪拉丁语 hospitāle（最初与 hôtel 是同一个词，后来分化成「治病救人的医院」与「旅客下榻的旅馆」！）",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "hospital / hotel / hospitality",
+        "note": "尖帽规则 + 词源大彩蛋！把 ô 还原成 os → hospital！其实 hôpital（医院）、hôtel（旅馆）和 hôte（主人/客人）全源自同一个词「款待来客（hospes）」，因为中世纪修道院既招待过路旅人也照料穷苦病人！"
+      }
+    ],
+    "memoryImage": "医院（hôpital）和酒店（hôtel）在历史里竟是一母同胞的双胞胎！记住阳性单数 hôpital 以 -al 结尾，复数不规则变 -aux（des hôpitaux）！",
+    "simpleTip": "阳性名词，哑音 h 必省音（l’hôpital / à l’hôpital），复数 des hôpitaux；看病急诊科是 les urgences。",
+    "family": [
+      {
+        "word": "un hôtel",
+        "zh": "旅馆、酒店",
+        "note": "同源自拉丁语 hospitāle 的孪生词！"
+      },
+      {
+        "word": "un / une médecin",
+        "zh": "医生",
+        "note": "医院核心人物词"
+      },
+      {
+        "word": "un infirmier",
+        "zh": "护士",
+        "note": "医疗护理核心词"
+      }
+    ]
+  },
+  "huître": {
+    "breakdown": {
+      "formula": "希腊语 óstreon → 拉丁语 ostrea → 古法语 oistre/uistre → 加防伪 h、s 变尖帽 î 成 une huître",
+      "latin": "拉丁语 ostrea（牡蛎；中世纪抄写员在 uistre 前加 h 避免与 v 混淆，就像 huit「8」一样！）",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "oyster",
+        "note": "尖帽规则惊艳还原！把 huître 去掉防伪 h、î 还原成 is → uistre / oistre，英语 oyster（正是借自古法语 oistre！）瞬间现形！"
+      }
+    ],
+    "memoryImage": "法国圣诞平安夜餐桌的灵魂头盘：冰盘上摆满新鲜生蚝（une douzaine d’huîtres 一打生蚝），挤几滴柠檬汁一口滑下！记住开头 h 是哑音 h（不像数字 huit），所以要省音联诵：l’huître / des huîtres [de.z‿ɥitʁ]！",
+    "simpleTip": "阴性名词，哑音 h 必省音联诵（l’huître / une douzaine d’huîtres）；注意别和数字 huit（嘘音 h 不省音）混淆！",
+    "family": [
+      {
+        "word": "un fruit",
+        "zh": "水果（les fruits de mer 海鲜）",
+        "note": "生蚝是法国海鲜拼盘主角"
+      },
+      {
+        "word": "un citron",
+        "zh": "柠檬",
+        "note": "吃生蚝的黄金搭档"
+      }
+    ]
+  },
+  "humain": {
+    "breakdown": {
+      "formula": "拉丁语 hūmānus（属于人类的、有人情味的，源自 homō 人）→ 法语 humain（阴性 humaine）",
+      "latin": "拉丁语 hūmānus（人的、人道的）",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "human / humane",
+        "note": "一个词兼顾英语 human（人类的，如 le corps humain 人体）和 humane（人道的、有人情味的，如 un geste humain）！作名词 un humain / un être humain 则指「人类成员」。"
+      }
+    ],
+    "memoryImage": "从生物学的「人类身体（le corps humain）」到温情的「有人情味（c’est humain 人之常情）」，再到职场部门 les ressources humaines（人力资源 HR，简称 RH）——全靠 humain！",
+    "simpleTip": "哑音 h 必联诵（les êtres humains / un humain），阴性 humaine；职场常见 les sciences humaines（人文科学）、les ressources humaines（人力资源）。",
+    "family": [
+      {
+        "word": "un homme",
+        "zh": "男人、人类",
+        "note": "拉丁语同源基础名词"
+      },
+      {
+        "word": "le corps",
+        "zh": "身体（le corps humain）",
+        "note": "高频固定搭配"
+      }
+    ]
+  },
+  "idée": {
+    "breakdown": {
+      "formula": "希腊语 idéa（所见之形、理念，源自 ideîn 看见）→ 拉丁语 idea → 法语 une idée",
+      "latin": "借自拉丁语 idea（脑海中「看见」的念头、主意、概念）",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "idea",
+        "note": "完全同源！法语结尾是 -ée，记住以 -ée 结尾的名词绝大多数都是阴性（une idée, une journée, une soirée；仅 le musée / le lycée 等极少数例外）！"
+      }
+    ],
+    "memoryImage": "脑门上啪地亮起一颗小灯泡：Bonne idée !（好主意！）脑袋里一片空白时摊摊手：Je n’en ai aucune idée !（我一点头绪都没有！）想改主意则是 changer d’idée！",
+    "simpleTip": "阴性名词（une idée / mon idée 遇元音借用 mon！）；高频四连：Bonne idée ! / Aucune idée ! / avoir une idée de / se faire une idée（形成概念印象）。",
+    "family": [
+      {
+        "word": "idéal",
+        "zh": "理想的；理想",
+        "note": "同源形容词"
+      },
+      {
+        "word": "penser",
+        "zh": "思考、认为",
+        "note": "核心关联动词"
+      }
+    ]
+  },
+  "immeuble": {
+    "breakdown": {
+      "formula": "im-（不，in- 在 m 前变体）+ meuble（可移动的，源自拉丁语 mōbilis）→ 搬不走的建筑 → un immeuble（大楼、公寓楼）",
+      "latin": "拉丁语 immōbilis（不可移动的；古法律区分「动产 biens meubles → 家具 meuble」与「不动产 biens immeubles → 整栋楼房 immeuble」！）",
+      "parts": [
+        {
+          "piece": "im-",
+          "meaning": "不、非（否定前缀）",
+          "en": "im-"
+        },
+        {
+          "piece": "meuble",
+          "meaning": "可移动的（家具）",
+          "en": "mobile"
+        }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "immobile / building",
+        "note": "超级有逻辑的构词一对儿！搬家能抬走的是 un meuble（家具 = 动产），钉在地里搬不走的是 un immeuble（整栋公寓楼 = 不动产），买卖房子的中介自然叫 une agence immobilière（房产中介）！"
+      }
+    ],
+    "memoryImage": "搬家卡车拉走沙发布置新家（les meubles 动产家具），原地巍然不动的那整栋六层巴黎奥斯曼石头公寓楼就是 un immeuble（不动产大楼）！",
+    "simpleTip": "阳性名词（un immeuble）；清晰区分居住三层级：un immeuble（整栋公寓楼）> un appartement（楼里的一套公寓）> une pièce / une chambre（屋里的一个房间/卧室）。",
+    "family": [
+      {
+        "word": "un meuble",
+        "zh": "家具（可搬动的）",
+        "note": "最精彩的反义同根搭档！"
+      },
+      {
+        "word": "un appartement",
+        "zh": "公寓（套间）",
+        "note": "住在 immeuble 里的一套房"
+      },
+      {
+        "word": "une maison",
+        "zh": "独栋房屋",
+        "note": "对比：maison 多指独栋房子，immeuble 指多层大楼"
+      }
+    ]
+  },
+  "imprévu": {
+    "breakdown": {
+      "formula": "im-（未、没有）+ prévu（预料到的，prévoir 过去分词）→ 未曾预料的 / 突发状况",
+      "latin": "法语派生：in-（在 p 前变 im-）+ prévu（pré- 预先 + voir 看见）",
+      "parts": [
+        {
+          "piece": "im-",
+          "meaning": "未、没有",
+          "en": "un-"
+        },
+        {
+          "piece": "pré-",
+          "meaning": "预先、提前",
+          "en": "pre-"
+        },
+        {
+          "piece": "-vu",
+          "meaning": "看见（voir 过去分词）",
+          "en": "seen / view"
+        }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "unforeseen / unexpected",
+        "note": "字面就是「没有提前看见的（un-pre-seen）」！既作形容词（une dépense imprévue 计划外开销），更常直接作阳性名词 un imprévu 表示「突发状况/临时变故」（Désolé, j’ai eu un imprévu !）！"
+      }
+    ],
+    "memoryImage": "出门前一切安排妥妥当当，突然天降一件「没提前看见（im-pré-vu）」的小插曲打乱节奏——发短信道歉最地道的一句就是：Désolé, j’ai un imprévu !（抱歉，临时有点突发状况！）",
+    "simpleTip": "作名词为阳性（un imprévu / sauf imprévu 除非有突发情况），作形容词阴性加 e（imprévue）。",
+    "family": [
+      {
+        "word": "prévoir",
+        "zh": "预计、预先安排",
+        "note": "核心词源动词"
+      },
+      {
+        "word": "voir",
+        "zh": "看见",
+        "note": "底层词根动词"
+      }
+    ]
+  },
+  "indication": {
+    "breakdown": {
+      "formula": "indiquer（指明、指出）+ -ation → une indication（指示、提示、说明）",
+      "latin": "拉丁语 indicātiō（指出、标示，源自 in- + dicāre 宣告/指向）",
+      "parts": [
+        {
+          "piece": "indic-",
+          "meaning": "指出、标示",
+          "en": "indicate"
+        },
+        {
+          "piece": "-ation",
+          "meaning": "阴性名词后缀",
+          "en": "-ation"
+        }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "indication / direction",
+        "note": "完全同源！比英语更常用来指具体的「指路说明、使用提示、医嘱说明」（suivre les indications 按照指示做、à titre d’indication 仅供参考）！"
+      }
+    ],
+    "memoryImage": "路边热心人伸手给你画的指路提示（Merci pour vos indications），药盒说明书上的用法提示（contre-indication 禁忌症），都藏着「伸手指出来（indiquer）」的动作画面！",
+    "simpleTip": "阴性名词（une indication）；常用搭配：suivre les indications（按提示操作）、donner des indications（给出说明/指路）、à titre indicatif（仅供参考）。",
+    "family": [
+      {
+        "word": "indiquer",
+        "zh": "指明、指示、标示",
+        "note": "核心同源动词"
+      },
+      {
+        "word": "une information",
+        "zh": "信息、消息",
+        "note": "近义交流词"
+      }
+    ]
+  },
+  "infinitif": {
+    "breakdown": {
+      "formula": "in-（不、无）+ finit-（限定，拉丁语 fīnītus）+ -if → 不受人称/时态限定的动词原形 → un infinitif（不定式）",
+      "latin": "拉丁语语法术语 (modus) īnfīnītīvus（无限定语式——不限定谁做、何时做）",
+      "parts": [
+        {
+          "piece": "in-",
+          "meaning": "不、无",
+          "en": "in-"
+        },
+        {
+          "piece": "finit-",
+          "meaning": "边界、限定（fin）",
+          "en": "finite"
+        },
+        {
+          "piece": "-if",
+          "meaning": "形容词/名词后缀",
+          "en": "-ive"
+        }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "infinitive",
+        "note": "完全同源！法语词典里所有动词都以不定式（-er / -ir / -re / -oir）作为词头；而且公共标牌和菜谱指令也极爱直接用不定式（Ne pas fumer 请勿吸烟；Ajouter le sel 加盐）！"
+      }
+    ],
+    "memoryImage": "普通变位动词像被主语锁住的棋子（je mange, nous mangeons），而 l’infinitif（manger, finir, prendre）摘掉了所有「限定边界（in-finit-）」，既能查词典，也能紧跟在情态动词或介词（pour, sans, avant de）后面自由出场！",
+    "simpleTip": "阳性名词（un infinitif / à l’infinitif 用不定式）；记住标志牌和菜谱里直接用动词不定式表温和指令（Pousser 推 / Tirer 拉 / Couper en dés 切丁）。",
+    "family": [
+      {
+        "word": "la fin",
+        "zh": "终点、界限",
+        "note": "同源词根 fīn-"
+      },
+      {
+        "word": "finir",
+        "zh": "结束、完成",
+        "note": "同源动词"
+      },
+      {
+        "word": "indéfini",
+        "zh": "不定的（如不定冠词）",
+        "note": "同含 fin- 词根的语法词"
+      }
+    ]
+  },
+  "infirmier": {
+    "breakdown": {
+      "formula": "in-（不）+ firm-（强壮结实，拉丁语 firmus）+ -ier（从业者）→ 照护虚弱病患的人 → un infirmier（护士）",
+      "latin": "源自拉丁语 īnfīrmus（虚弱无力的、生病的）→ 中世纪修道院照看病弱者的护理人员",
+      "parts": [
+        {
+          "piece": "in-",
+          "meaning": "不",
+          "en": "in-"
+        },
+        {
+          "piece": "firm-",
+          "meaning": "强健、牢固（ferme）",
+          "en": "firm / infirmary"
+        },
+        {
+          "piece": "-ier",
+          "meaning": "职业人称后缀",
+          "en": "-er"
+        }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "infirmary / nurse",
+        "note": "英语 infirmary（医务室，对应法语 une infirmerie）与法语 infirmier 同出一源！阴性形式按 -ier → -ière 规律变成 une infirmière！"
+      }
+    ],
+    "memoryImage": "拆开一眼秒记：in-（不）+ firm（强壮） = 身体虚弱的病人；在医院和诊所里细心照顾他们（-ier）的白衣天使，就是 un infirmier / une infirmière（护士）！",
+    "simpleTip": "阳性 un infirmier，阴性 une infirmière；学校或单位里的医务室叫 l’infirmerie。",
+    "family": [
+      {
+        "word": "un hôpital",
+        "zh": "医院",
+        "note": "工作场所关联词"
+      },
+      {
+        "word": "un / une médecin",
+        "zh": "医生",
+        "note": "医院搭档职业"
+      },
+      {
+        "word": "ferme",
+        "zh": "牢固的、坚定的",
+        "note": "隐藏同源词根（拉丁语 firmus）！"
+      }
+    ]
+  },
+  "information": {
+    "breakdown": {
+      "formula": "in-（向内）+ form-（成形）+ -ation → 在脑海里形成认知 → une information（信息、消息、新闻）",
+      "latin": "拉丁语 īnfōrmātiō（勾勒形象→告知情况）",
+      "parts": [
+        {
+          "piece": "in-",
+          "meaning": "向内、使进入",
+          "en": "in-"
+        },
+        {
+          "piece": "form-",
+          "meaning": "形状、成形",
+          "en": "form"
+        },
+        {
+          "piece": "-ation",
+          "meaning": "阴性名词后缀",
+          "en": "-ation"
+        }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "information / news",
+        "note": "⚠️ 英语母语者最常踩的语法区别！英语 information 永远不可数，但法语 une information 是完全可数的（une bonne information 一条好消息、des informations 若干信息）；而且复数 les informations（口语简称 les infos）直接指「电视/广播新闻节目（the news）」！"
+      }
+    ],
+    "memoryImage": "晚上八点法国人准时打开电视看 les infos（les informations 晚间新闻）！跟英语不一样，法语可以放心说 une information（一条信息）和 des informations（多条信息）！",
+    "simpleTip": "阴性可数名词（une information / des informations）；口语 les infos = 新闻；问路或柜台咨询也常说 un renseignement（实用查询信息）。",
+    "family": [
+      {
+        "word": "informer",
+        "zh": "通知、告知；s’informer 了解打听",
+        "note": "核心同源动词"
+      },
+      {
+        "word": "une informatique",
+        "zh": "计算机科学、信息技术",
+        "note": "information + automatique 拼合词！"
+      },
+      {
+        "word": "un renseignement",
+        "zh": "具体咨询信息、情报",
+        "note": "偏向窗口问路/查班次的实用信息"
+      }
+    ]
+  },
+  "informatique": {
+    "breakdown": {
+      "formula": "infor(mation)（信息）+ (auto)matique（自动的）→ 1962 年法国自造的混成词 l’informatique（计算机科学、IT）",
+      "latin": "1962 年由法国工程师 Philippe Dreyfus 创造的经典法语新词（information + automatique），随后被德语 Informatik、西语 informática、英语 informatics 借遍全球！",
+      "parts": [
+        {
+          "piece": "inform-",
+          "meaning": "信息（information）",
+          "en": "information"
+        },
+        {
+          "piece": "-atique",
+          "meaning": "自动处理（automatique）",
+          "en": "automatic"
+        }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "computer science / IT / informatics",
+        "note": "法语自己发明并反向输出世界的超级词！既作阴性名词 l’informatique（计算机专业/IT 行业），也作形容词（un programme informatique 电脑程序、une panne informatique 系统故障）！"
+      }
+    ],
+    "memoryImage": "1962 年法国工程师把 information（信息） 的头和 automatique（自动） 的尾咔嚓一拼——诞生了 informatique（自动处理信息的科学 = 计算机与 IT）！",
+    "simpleTip": "作学科/行业名词为阴性（l’informatique：travailler dans l’informatique 干 IT 这行）；作形容词阴阳同形（un outil informatique 电脑工具）。",
+    "family": [
+      {
+        "word": "une information",
+        "zh": "信息、消息",
+        "note": "前半截词源"
+      },
+      {
+        "word": "automatiquement",
+        "zh": "自动地",
+        "note": "后半截词源同族"
+      },
+      {
+        "word": "un ordinateur",
+        "zh": "电脑、计算机",
+        "note": "法语同样自造的「电脑」一词"
+      }
+    ]
+  },
+  "ingénieur": {
+    "breakdown": {
+      "formula": "拉丁语 ingenium（天赋才智、巧思妙器）→ 古法语 engigneor（造器械的能手）→ 法语 un ingénieur（工程师）",
+      "latin": "源自拉丁语 ingenium（与英语 genius「天才」、ingenious「巧妙的」和 engine「引擎」同源！）",
+      "parts": [
+        {
+          "piece": "ingéni-",
+          "meaning": "才智、巧思（拉丁语 ingenium）",
+          "en": "ingenious / engine"
+        },
+        {
+          "piece": "-eur",
+          "meaning": "指人职业后缀",
+          "en": "-eer"
+        }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "engineer / ingenious",
+        "note": "完全同源！记住法语职场文化：在法国，ingénieur 不只是岗位头衔，更常代表从法国顶尖「工程师大学校（école d’ingénieurs）」毕业的高含金量学历头衔！"
+      }
+    ],
+    "memoryImage": "画一颗闪着「巧思（ingenious）」火花的齿轮大脑：从修桥造楼到写代码设计系统（un ingénieur informatique 软件工程师），在法国社会里拥有极高声望！",
+    "simpleTip": "阳性 un ingénieur，女性可用 une ingénieure（或 une femme ingénieur）；注意第一个 e 带右斜音符 é（ingénieur）。",
+    "family": [
+      {
+        "word": "une technique",
+        "zh": "技术、技巧",
+        "note": "工程核心关联词"
+      },
+      {
+        "word": "une technologie",
+        "zh": "科技、工艺",
+        "note": "相关专业名词"
+      }
+    ]
+  },
+  "innovation": {
+    "breakdown": {
+      "formula": "in-（引入内部）+ nov-（新，拉丁语 novus）+ -ation → 把新事物引入旧体系 → une innovation（创新、革新）",
+      "latin": "拉丁语 innovātiō（翻新、革新）",
+      "parts": [
+        {
+          "piece": "in-",
+          "meaning": "进入、引入",
+          "en": "in-"
+        },
+        {
+          "piece": "nov-",
+          "meaning": "新（nouveau / neuf）",
+          "en": "novel / new"
+        },
+        {
+          "piece": "-ation",
+          "meaning": "阴性名词后缀",
+          "en": "-ation"
+        }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "innovation",
+        "note": "拼写、含义和英语完全一致！中间的词根 nov- 正是法语 nouveau（新） 和 neuf（全新） 的拉丁语原貌！"
+      }
+    ],
+    "memoryImage": "往一潭静水里投入一颗「崭新（nov-）」的石子激起新波纹——科技突破（une innovation technologique）或服务模式革新都叫 une innovation！",
+    "simpleTip": "阴性名词（une innovation / l’innovation）；同族形容词 innovant（富有创新性的）。",
+    "family": [
+      {
+        "word": "nouveau",
+        "zh": "新的",
+        "note": "同源拉丁词根 nov-"
+      },
+      {
+        "word": "neuf",
+        "zh": "崭新的",
+        "note": "同源拉丁词根 nov-"
+      }
+    ]
+  },
+  "inondation": {
+    "breakdown": {
+      "formula": "in-（进入、覆盖）+ ond-（水波、浪，拉丁语 unda）+ -ation → 大水漫灌进来 → une inondation（洪水、淹水）",
+      "latin": "拉丁语 inundātiō（源自 in- + unda「波浪、流水」）",
+      "parts": [
+        {
+          "piece": "in-",
+          "meaning": "进入、涌入",
+          "en": "in-"
+        },
+        {
+          "piece": "ond-",
+          "meaning": "波浪、水流（une onde）",
+          "en": "undulate / inundate"
+        },
+        {
+          "piece": "-ation",
+          "meaning": "阴性名词后缀",
+          "en": "-ation"
+        }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "inundation / flood",
+        "note": "与英语正式词 inundation（泛滥、淹没）完全同源！英语日常说 flood，法语无论新闻里的江河洪灾还是家里水管爆了淹地板，一律用 une inondation！"
+      }
+    ],
+    "memoryImage": "拆出词心里的 ond-（水波 onde），连同微波炉 le micro-ondes 一起秒记：水波漫出河岸（in-ond-）冲进街道或房间，就是 une inondation！",
+    "simpleTip": "阴性名词（une inondation），新闻里常见复数 les inondations（洪涝灾害）。",
+    "family": [
+      {
+        "word": "inonder",
+        "zh": "淹没、泛滥；充斥",
+        "note": "核心同源动词"
+      },
+      {
+        "word": "l’eau",
+        "zh": "水",
+        "note": "关联核心词"
+      }
+    ]
+  },
+  "inscription": {
+    "breakdown": {
+      "formula": "in-（写入……里）+ script-（写，拉丁语 scrībere）+ -ion → 把名字写进名册 → une inscription（报名、注册；铭文）",
+      "latin": "拉丁语 īnscrīptiō（刻写其上、登记入册）",
+      "parts": [
+        {
+          "piece": "in-",
+          "meaning": "在……上面/里面",
+          "en": "in-"
+        },
+        {
+          "piece": "script-",
+          "meaning": "写（écrire）",
+          "en": "script / write"
+        },
+        {
+          "piece": "-ion",
+          "meaning": "阴性名词后缀",
+          "en": "-ion"
+        }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "inscription / registration",
+        "falseFriend": true,
+        "note": "⚠️ 半假朋友提醒！英语 inscription 主要指刻在石碑或书扉页上的「题字、铭文」；而法语日常生活里 une inscription 90% 的场合是指「报名、注册、登记（frais d’inscription 注册费、les inscriptions sont ouvertes 报名已开启）」！"
+      }
+    ],
+    "memoryImage": "拿起笔把自己的名字「写进（in + script）」大学、图书馆或马拉松的报名表里——这就是法语留学和生活里最常碰见的 une inscription（注册报名）！",
+    "simpleTip": "阴性名词（une inscription）；高频实用词组：les frais d’inscription（报名费/注册费）、s’inscrire à（报名参加……）。",
+    "family": [
+      {
+        "word": "s’inscrire",
+        "zh": "报名、注册、登记",
+        "note": "核心同源动词"
+      },
+      {
+        "word": "se désinscrire",
+        "zh": "取消订阅、退课、注销报名",
+        "note": "dés- 反向前缀动词"
+      },
+      {
+        "word": "écrire",
+        "zh": "写",
+        "note": "同源词根 scrīb- 家族老祖宗"
+      }
+    ]
+  },
+  "instituteur": {
+    "breakdown": {
+      "formula": "拉丁语 īnstitūtor（教导者、奠基者，源自 īnstituere 设立/启蒙）→ 法语 un instituteur（小学老师；阴性 une institutrice）",
+      "latin": "拉丁语 īnstitūtor（启蒙施教之人）",
+      "parts": [
+        {
+          "piece": "institu-",
+          "meaning": "建立、启蒙教导",
+          "en": "institute"
+        },
+        {
+          "piece": "-teur",
+          "meaning": "阳性施事者后缀（阴性 -trice）",
+          "en": "-tor"
+        }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "primary school teacher / institute",
+        "note": "与英语 institute（学院/设立）同源！法国传统上称小学老师为 instituteur / institutrice（口语亲切简称 instit）；如今官方新称则是 professeur des écoles，但老词在日常与文学里依然极常用！"
+      }
+    ],
+    "memoryImage": "给孩子们「打下人生知识根基（instituer）」的小学启蒙老师——记清法语学校老师的分工：小学传统称 instituteur / institutrice（今官方亦称 professeur des écoles），初高中和大学老师统一称 professeur（简称 prof）！",
+    "simpleTip": "阳性 un instituteur，阴性 une institutrice（注意 -teur → -trice 规律！）；法国小学孩子当面一般叫他们 Maître / Maîtresse。",
+    "family": [
+      {
+        "word": "un professeur",
+        "zh": "教师、教授（中学/大学为主）",
+        "note": "与 instituteur 按学段分工"
+      },
+      {
+        "word": "une école",
+        "zh": "学校（尤指小学）",
+        "note": "工作场所关联词"
+      },
+      {
+        "word": "un / une élève",
+        "zh": "中小学生",
+        "note": "教学对象对应词"
+      }
+    ]
+  }
+}

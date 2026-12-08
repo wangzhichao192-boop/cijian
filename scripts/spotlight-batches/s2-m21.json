@@ -1,0 +1,991 @@
+{
+  "poste": {
+    "breakdown": {
+      "formula": "① 阳性 un poste（岗位、职位；收音机/电视机；值班点）← 意大利语 posto（放置之位）｜ ② 阴性 la poste（邮政、邮局）← 意大利语 posta（古代驿站换马点）—— 底层同源于拉丁语 ponere「放置」的过去分词 positus！",
+      "latin": "拉丁语 positus（安放定点 → 衍生出两套阴阳性完全分义的现代高频词！）",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "job / post (m.); post office / mail (f.)",
+        "note": "英语 post 也能指职位和邮政，但法语直接靠阴阳性一刀切开：阳性 un poste = 职场岗位/职位（postuler à un poste 申请职位）、警察局/值守点或收音机；阴性 la poste = 邮局/邮政系统（aller à la poste 去邮局，法国国有邮政叫 La Poste）！"
+      }
+    ],
+    "memoryImage": "同一词形靠冠词一秒切频道：戴上阳性帽子 un poste 坐在写字楼里代表「工作岗位」（un poste d’ingénieur 工程师岗位），戴上阴性帽子 la poste 走进法国街头明黄色招牌的「邮局」寄明信片！",
+    "simpleTip": "必分阴阳性：un poste（阳性）= 职位/岗位/工作台/设备机；la poste（阴性）= 邮政/邮局（par la poste 通过邮寄）。",
+    "family": [
+      {
+        "word": "un emploi",
+        "zh": "工作、就业岗位",
+        "note": "职场近义词（偏重受雇工作机会）"
+      },
+      {
+        "word": "un métier",
+        "zh": "职业、行当、手艺",
+        "note": "职场近义词（偏重专业工种）"
+      },
+      {
+        "word": "un courrier",
+        "zh": "信件、邮件",
+        "note": "邮政场景搭档词"
+      }
+    ]
+  },
+  "poubelle": {
+    "breakdown": {
+      "formula": "1884 年巴黎塞纳省长 Eugène Poubelle 颁令居民楼必须配备带盖垃圾桶 → 巴黎市民戏称容器为「普贝尔桶」→ 姓氏彻底变成日常普通名词 une poubelle（垃圾桶）",
+      "latin": "法语最有趣的「人名变日用品」词源之一：由官员姓氏 Poubelle 直接转化而来！",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "trash can / rubbish bin",
+        "note": "背后故事绝了！这位叫 Poubelle 的老哥当年力推巴黎城市卫生改革，却让自己的姓氏永远留在法语里当了「垃圾桶」——今天法国人每天都说 sortir la poubelle（倒垃圾）和 mettre à la poubelle（扔进垃圾桶）！"
+      }
+    ],
+    "memoryImage": "想象 1884 年巴黎房东们一边皱眉抬出政府规定的带盖铁桶，一边吐槽：「这就是那个 Poubelle 省长硬塞给我们的桶！」——从此全法国人的厨房角落里都立着一只 une poubelle！",
+    "simpleTip": "阴性名词。居家必背表达：jeter à la poubelle（扔进垃圾桶）、sortir la poubelle / les poubelles（把垃圾拿出去倒）、un sac-poubelle（垃圾袋）、la poubelle jaune（法国黄色可回收垃圾桶）。",
+    "family": [
+      {
+        "word": "un déchet",
+        "zh": "垃圾、废弃物",
+        "note": "环保分类高频搭配词"
+      },
+      {
+        "word": "jeter",
+        "zh": "扔、丢弃",
+        "note": "核心搭配动词（jeter à la poubelle）"
+      },
+      {
+        "word": "trier",
+        "zh": "分类、分拣",
+        "note": "垃圾分类搭配动词（trier ses déchets）"
+      }
+    ]
+  },
+  "poulet": {
+    "breakdown": {
+      "formula": "poule（母鸡，← 拉丁语 pullus「幼禽」）+ -et（阳性指小后缀）→ 小鸡 → un poulet（鸡肉、童子鸡；口语俚语戏称「警察」）",
+      "latin": "由法语 poule + 指小后缀 -et 派生（英语 poultry「家禽」和 pullet「小母鸡」正源自古法语同族！）",
+      "parts": [
+        {
+          "piece": "poul-",
+          "meaning": "鸡、家禽（une poule 母鸡）",
+          "en": "poultry"
+        },
+        {
+          "piece": "-et",
+          "meaning": "阳性指小后缀",
+          "en": "-et"
+        }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "chicken",
+        "note": "在餐馆菜单和超市肉柜里，du poulet 就是最常见的「鸡肉」（un poulet rôti 烤鸡是法国周日家庭聚餐的灵魂主菜！）——另记个法剧彩蛋：口语俚语里把警察戏称为 les poulets（因为当年巴黎警局建在旧家禽市场上！）"
+      }
+    ],
+    "memoryImage": "周日中午法国街头的烤鸡摊香气四溢，转架上金黄流油的整鸡就是 un poulet rôti（法式烤鸡）！单记构词：une poule（活母鸡）加小称 -et → un poulet（肉鸡/鸡肉）。",
+    "simpleTip": "阳性名词（末尾 t 静音读 [pu.lɛ]）。点餐说「我要鸡肉」用部分冠词 du poulet；买整只烤鸡说 un poulet rôti；鸡胸肉常叫 du blanc de poulet。",
+    "family": [
+      {
+        "word": "un œuf",
+        "zh": "鸡蛋",
+        "note": "餐桌关联食材"
+      },
+      {
+        "word": "une viande",
+        "zh": "肉、肉类",
+        "note": "上位大类词"
+      },
+      {
+        "word": "un plat",
+        "zh": "一道菜、主菜",
+        "note": "餐饮搭配词"
+      }
+    ]
+  },
+  "poumon": {
+    "breakdown": {
+      "formula": "拉丁语 pulmō（宾格 pulmōnem，肺）→ 古法语 pulmun → 辅音 l 元音化为 u → 现代法语 un poumon（肺）",
+      "latin": "拉丁语 pulmōnem（与拉丁原干形容词 pulmonaire「肺部的」及英语 pulmonary 完全同源！）",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "lung / pulmonary",
+        "note": "牢记法语经典音变律 拉丁语 -ul- → 法语 -ou-（就像 *pulsāre → pousser*「推」，*pulmōnem → poumon*「肺」！）——一下把日常词 poumon 和医学词 pulmonaire 连成一家！"
+      }
+    ],
+    "memoryImage": "胸腔里一呼一吸的两叶空气风箱就是 les poumons！不仅人体有肺，环保报道也常把大片热带雨林或城市中心的大公园比作 le poumon vert（「绿色之肺」）！",
+    "simpleTip": "阳性名词，日常多用复数 les poumons。医学与环保高频搭配：respirer à pleins poumons（敞开肺腑深呼吸）、un poumon vert（城市绿肺）。",
+    "family": [
+      {
+        "word": "une poitrine",
+        "zh": "胸部、胸膛",
+        "note": "所在身体部位"
+      },
+      {
+        "word": "une pneumonie",
+        "zh": "肺炎",
+        "note": "同指肺部的希腊词根病症词"
+      },
+      {
+        "word": "respirer",
+        "zh": "呼吸",
+        "note": "生理功能核心动词"
+      }
+    ]
+  },
+  "précipitation": {
+    "breakdown": {
+      "formula": "prae-（向前）+ cipit-（头，拉丁语 caput）+ -ation → 一头栽下去、急匆匆冲下 → une précipitation（匆忙草率；气象复数「降水」）",
+      "latin": "拉丁语 praecipitātiō（源自 prae- + caput「头朝前冲下去」——竟与 chef「头领」、capitale「首都」同根！）",
+      "parts": [
+        {
+          "piece": "pré-",
+          "meaning": "向前、抢先（prae-）",
+          "en": "pre-"
+        },
+        {
+          "piece": "-cipit-",
+          "meaning": "头（caput，一头栽下）",
+          "en": "precipitate / capital"
+        },
+        {
+          "piece": "-ation",
+          "meaning": "阴性动作/现象名词后缀",
+          "en": "-ation"
+        }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "precipitation / haste",
+        "note": "拼写与英语 precipitation 完全一致！看清两条语义线：① 气象预报几乎固定用复数 les précipitations（降雨、降雪、冰雹等一切从天而降的「降水」）；② 单数 la précipitation 指「操之过急、匆忙草率」（agir dans la précipitation 仓促行事）！"
+      }
+    ],
+    "memoryImage": "同一个「急着往下冲（prae-caput）」画面分出两幕：天空的雨雪云团急着往下掉是 de fortes précipitations（强降水）；人办事一头扎进去不加思索是 dans la précipitation（慌乱仓促之中）！",
+    "simpleTip": "阴性名词。气象义常用复数（des précipitations）；「匆忙/仓促」义用单数（sans précipitation 不慌不忙地、dans la précipitation 仓促间）。",
+    "family": [
+      {
+        "word": "la pluie",
+        "zh": "雨",
+        "note": "最常见的降水形式"
+      },
+      {
+        "word": "la neige",
+        "zh": "雪",
+        "note": "冬季降水形式"
+      },
+      {
+        "word": "la météo",
+        "zh": "天气预报、气象",
+        "note": "常见出现场景"
+      }
+    ]
+  },
+  "préfecture": {
+    "breakdown": {
+      "formula": "拉丁语 praefectūra（长官的管辖职权，源自 prae- 在前 + facere 做 → 被委派坐镇一方的官署）→ une préfecture（法国省政府、省级国家行政机关及省会城市）",
+      "latin": "借自拉丁语 praefectūra（与 préfet「省长」、英语 prefecture 同源！）",
+      "parts": [
+        {
+          "piece": "pré-",
+          "meaning": "在前统领",
+          "en": "pre-"
+        },
+        {
+          "piece": "-fect-",
+          "meaning": "做、执行（facere）",
+          "en": "effect / perfect"
+        },
+        {
+          "piece": "-ure",
+          "meaning": "阴性机构/管辖后缀",
+          "en": "-ure"
+        }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "prefecture (French departmental state office)",
+        "note": "在法国留学或工作绝对绕不开这个词！法国全国划成约百个省（département），中央政府派驻各省办理居留证（titre de séjour）、驾照和公共安全的行政大楼就是 la préfecture（在巴黎办居留则是大名鼎鼎的 Préfecture de police）！"
+      }
+    ],
+    "memoryImage": "每个在法国办过续居留的人都对那栋庄严大楼印象深刻——在网上抢预约号（prendre rendez-vous à la préfecture），抱着一叠材料去 la préfecture 递签，也顺便记住了它还指一个省的「省会城市」！",
+    "simpleTip": "阴性名词。辨清法国地方两座大楼：la mairie（市政府/区政府，管结婚登记、本地小学与市政服务）vs la préfecture（中央派驻省政府，管外国人居留、治安与国家行政）。",
+    "family": [
+      {
+        "word": "une mairie",
+        "zh": "市政府、区政府",
+        "note": "法国行政机构核心对照词"
+      },
+      {
+        "word": "un département",
+        "zh": "（法国）省；部门",
+        "note": "préfecture 对应的行政区划"
+      },
+      {
+        "word": "un État",
+        "zh": "国家、中央政府",
+        "note": "préfecture 代表国家行使行政权"
+      }
+    ]
+  },
+  "prénom": {
+    "breakdown": {
+      "formula": "pré-（在……之前，拉丁语 prae-）+ nom（名字、姓氏，拉丁语 nōmen）→ 写在姓前面的个人名字 → un prénom（名）",
+      "latin": "借自拉丁语 praenōmen（古罗马三段式姓名中排在最前面的个人名！）",
+      "parts": [
+        {
+          "piece": "pré-",
+          "meaning": "在前面（prae-）",
+          "en": "pre-"
+        },
+        {
+          "piece": "nom",
+          "meaning": "名字、姓氏（nōmen）",
+          "en": "name / nominal"
+        }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "first name / given name",
+        "note": "字面直译就是「前名（pre + name）」——因为在法国姓名顺序里名在姓前（比如 Victor Hugo 中 Victor 是 prénom，Hugo 是 nom），填表一看 Prénom 立刻知道填自己的「名」！"
+      }
+    ],
+    "memoryImage": "把 pré-（前面）+ nom（姓）拼一起，永不填反法国表格：Prénom = 排在前头的名（如 Léa / Léo），Nom = 家族的姓（如 Martin / Bernard）！",
+    "simpleTip": "阳性名词。社交常见礼貌问法：« Quel est votre prénom ? » 或口语 « Comment tu t’appelles ? »；亲近之后常说 appeler quelqu’un par son prénom（直呼其名）。",
+    "family": [
+      {
+        "word": "un nom",
+        "zh": "姓氏（填表）；名字、名称",
+        "note": "填表必配搭档"
+      },
+      {
+        "word": "un surnom",
+        "zh": "绰号、昵称",
+        "note": "sur-（额外加上的）+ nom"
+      },
+      {
+        "word": "appeler",
+        "zh": "称呼、叫（s’appeler 叫作）",
+        "note": "介绍姓名核心动词"
+      }
+    ]
+  },
+  "printemps": {
+    "breakdown": {
+      "formula": "古法语 prins（第一、最初，← 拉丁语 prīmus）+ temps（时节、季节）→ 「一年当中的第一个季节」→ le printemps（春天）",
+      "latin": "由拉丁语 prīmus「第一」+ tempus「时节」合成（英语 prime + tense 同根！）",
+      "parts": [
+        {
+          "piece": "prin-",
+          "meaning": "第一、最初（prīmus）",
+          "en": "prime / primary"
+        },
+        {
+          "piece": "-temps",
+          "meaning": "时节、季节（le temps）",
+          "en": "tempo / tense"
+        }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "spring",
+        "note": "看懂词源瞬间记牢拼写里不发音的 ps：它就是「第一（prin）+ 时节（temps）」！语法必考特例：法语四季里只有春天用 au printemps（因为辅音 p 开头），另外三个全用 en（en été / en automne / en hiver）！"
+      }
+    ],
+    "memoryImage": "寒冬过去，大地复苏迎来一年里的「第一季（prin-temps）」！牢记四季介词顺口溜：au printemps 独树一帜，en été, en automne, en hiver 三个元音/哑音 h 全用 en！",
+    "simpleTip": "阳性名词（词尾 ps 静音读 [pʁɛ̃.tɑ̃]）。必背搭配：au printemps（在春天）、un nettoyage de printemps（春季大扫除）、en plein printemps（正值仲春）。",
+    "family": [
+      {
+        "word": "le temps",
+        "zh": "时间、天气、时节",
+        "note": "直接构词成分"
+      },
+      {
+        "word": "une saison",
+        "zh": "季节",
+        "note": "上位大类词"
+      },
+      {
+        "word": "un été",
+        "zh": "夏天",
+        "note": "四季搭档（en été）"
+      }
+    ]
+  },
+  "prix": {
+    "breakdown": {
+      "formula": "拉丁语 pretium（价值、价钱、奖赏）→ 古法语 pris → 现代法语 un prix（价格；奖项、奖金）",
+      "latin": "拉丁语 pretium（英语从古法语 pris 借走后拆成 price「价格」和 prize「奖」，法语则一直合并在同一个 prix 里！）",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "price / prize",
+        "note": "一次打通英语 price（价格）和 prize（奖项）！逛法国超市看标签是 le prix（价钱），看新闻听 le prix Nobel（诺贝尔奖）、le prix Goncourt（法国最高文学奖龚古尔奖）也是它！"
+      }
+    ],
+    "memoryImage": "同一张卡片印着两枚徽章：正面是商品价签 à petit prix（平价实惠）、à moitié prix（半价）；背面是金光闪闪的奖杯 gagner le premier prix（赢得一等奖）——记住它们都来自「衡量价值（pretium）」！",
+    "simpleTip": "阳性名词，单复数同形（un prix / des prix），末尾 x 不发音读 [pʁi]。必背实用表达：à tout prix（不惜一切代价）、à moitié prix（半价）、rapport qualité-prix（性价比）。",
+    "family": [
+      {
+        "word": "coûter",
+        "zh": "花费、价值（多少钱）",
+        "note": "询价核心动词"
+      },
+      {
+        "word": "un tarif",
+        "zh": "价目表、收费标准、票价",
+        "note": "近义辨析词（偏服务/交通统一标价）"
+      },
+      {
+        "word": "une qualité",
+        "zh": "质量、品质",
+        "note": "性价比固定搭档（qualité-prix）"
+      }
+    ]
+  },
+  "problème": {
+    "breakdown": {
+      "formula": "希腊语 próblēma = pró-（向前）+ bállein（抛出）→ 被抛到你面前的障碍或课题 → 拉丁语 problēma → un problème（问题、麻烦、难题）",
+      "latin": "经拉丁语源自古希腊语 πρόβλημα（希腊语 -ma 结尾的中性词借入法语后几乎全为阳性，所以是 un problème！）",
+      "parts": [
+        {
+          "piece": "pro-",
+          "meaning": "向前、在面前",
+          "en": "pro-"
+        },
+        {
+          "piece": "-blème",
+          "meaning": "抛出、摆出（希腊语 bállein）",
+          "en": "problem / emblem"
+        }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "problem / trouble",
+        "note": "与英语 problem 完全同源！两大高频提醒：① 别被词尾 -e 骗了，它是阳性 un problème（就像 un programme、un système、un thème）；② 表达「没问题/小事一桩」最常用 Pas de problème ! 或 Aucun problème !"
+      }
+    ],
+    "memoryImage": "记住希腊语 -me 阳性军团：un problème（问题）、un programme（日程）、un thème（主题）、un système（系统）——这几位天生阳刚，一律配 un / le！",
+    "simpleTip": "阳性名词。区分中文都翻成「问题」的一对词：une question = 需要回答的「疑问/提问」（poser une question），un problème = 需要解决的「麻烦/难题」（résoudre un problème）。",
+    "family": [
+      {
+        "word": "une solution",
+        "zh": "解决办法、方案",
+        "note": "直接对应搭档（trouver une solution）"
+      },
+      {
+        "word": "résoudre",
+        "zh": "解决、解答",
+        "note": "高频搭配动词（résoudre un problème）"
+      },
+      {
+        "word": "un souci",
+        "zh": "烦恼、小麻烦、担忧",
+        "note": "口语高频近义词（Pas de souci ! 没问题！）"
+      }
+    ]
+  },
+  "produit": {
+    "breakdown": {
+      "formula": "动词 produire（生产、产出，源自拉丁语 prō- 向前 + dūcere 引出）的过去分词 produit 名词化 → un produit（产品、制品、农产品；数学乘积）",
+      "latin": "由法语 produire（← 拉丁语 prōdūcere）转化而来",
+      "parts": [
+        {
+          "piece": "pro-",
+          "meaning": "向前、向外推出",
+          "en": "pro-"
+        },
+        {
+          "piece": "-duit",
+          "meaning": "引出、制造（dūcere）",
+          "en": "product / conduct"
+        }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "product / produce / groceries",
+        "note": "比英语 product 用得更生活化！逛法国农贸市场和超市，新鲜瓜果奶酪叫 des produits frais / locaux（生鲜/当地特产），洗洁精沐浴露叫 des produits ménagers / d’entretien（日化清洁用品），全都能用 produits 统称！"
+      }
+    ],
+    "memoryImage": "不管是工厂流水线「引出来（pro-duc-）」的科技新机，农场里刚摘下的 produits bio（有机农产品），还是算术里 3 × 4 = 12 乘出来的「乘积」，都是 un produit！",
+    "simpleTip": "阳性名词（末尾 t 静音读 [pʁɔ.dɥi]）。高频生活搭配：des produits frais（生鲜食材）、des produits locaux（本地特产）、des produits laitiers（乳制品）、un produit de beauté（美妆护肤品）。",
+    "family": [
+      {
+        "word": "produire",
+        "zh": "生产、产生、产出",
+        "note": "直接源头动词"
+      },
+      {
+        "word": "une production",
+        "zh": "生产、产量、作品",
+        "note": "同源抽象名词"
+      },
+      {
+        "word": "un marché",
+        "zh": "市场、集市",
+        "note": "购物场景搭档"
+      }
+    ]
+  },
+  "prof": {
+    "breakdown": {
+      "formula": "professeur（教师）的现代高频口语截短词 → un / une prof（老师）",
+      "latin": "法语口语极爱把长词前截成单音节短词（类似 un ado、une fac、une photo），词尾 f 清晰发音 [pʁɔf]！",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "teacher / prof (colloquial)",
+        "note": "法语校园里从中学生到大学生几乎天天挂嘴边（mon prof de maths / ma prof d’anglais 我的数学/英语老师），词形不变，直接靠冠词 un / une 区分男女老师！但注意绝不要当面直接喊老师 « Prof ! »（礼貌直接称呼要用 Monsieur / Madame）！"
+      }
+    ],
+    "memoryImage": "课间走廊里大家聊 « Notre prof de français est super sympa ! »（我们的法语老师人超好！）——轻巧一音节 [pʁɔf] 省去长长的 *professeur*，男女通用只换冠词！",
+    "simpleTip": "口语常用词，阳性 un prof / 阴性 une prof（写书面正式材料时恢复全称 professeur）。记住法国礼仪：第三人称聊老师可以说 mon prof，当面叫老师必须说 Monsieur / Madame！",
+    "family": [
+      {
+        "word": "un professeur",
+        "zh": "教师、教授（正式全称）",
+        "note": "完整原词"
+      },
+      {
+        "word": "un cours",
+        "zh": "课程、一节课",
+        "note": "校园高频搭档"
+      },
+      {
+        "word": "une classe",
+        "zh": "班级、教室",
+        "note": "校园高频搭档"
+      }
+    ]
+  },
+  "professeur": {
+    "breakdown": {
+      "formula": "拉丁语 professor（源自 prō- 公开 + fatērī 宣称/传授 → 公开传道授业的人）→ un professeur（教师、老师、大学教授）",
+      "latin": "拉丁语 professor（公开执教者；现在阴性形式 une professeure 也已广泛认可使用！）",
+      "parts": [
+        {
+          "piece": "pro-",
+          "meaning": "公开地、当众",
+          "en": "pro-"
+        },
+        {
+          "piece": "-fesseur",
+          "meaning": "宣讲、传授者（fatērī）",
+          "en": "professor / confess"
+        }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "teacher / professor (⚠️ 词义比英语广得多！)",
+        "note": "范围扩大提醒！ 英语 professor 只指大学教授，而法语 un professeur 涵盖初中、高中、大学乃至音乐、瑜伽、体育课的「各科老师」（un professeur de piano 钢琴老师、un professeur des écoles 小学教师）！"
+      }
+    ],
+    "memoryImage": "站在讲台上公开传授（pro-fess-）知识的人就是 un professeur！记住法国学校里的实用称谓层级：小学老师常称 un professeur des écoles（或传统叫法 instituteur），初高中和大学以及各类才艺课老师统称 professeur（口语简称 prof）！",
+    "simpleTip": "阳性 un professeur，阴性可用 une professeure（或传统用法 une professeur）。注意说「我的法语老师」用 mon professeur de français（学科前不加冠词！）。",
+    "family": [
+      {
+        "word": "un prof",
+        "zh": "老师（口语简称）",
+        "note": "日常高频缩略词"
+      },
+      {
+        "word": "une profession",
+        "zh": "职业",
+        "note": "同源于拉丁语 prōfitērī（公开宣称从事）"
+      },
+      {
+        "word": "enseigner",
+        "zh": "教授、任教",
+        "note": "教学核心动词"
+      }
+    ]
+  },
+  "profession": {
+    "breakdown": {
+      "formula": "拉丁语 prōfessiō（公开声明、宣誓，源自 prōfitērī「公开表明」→ 公开对外从事谋生的行业）→ une profession（职业、行业）",
+      "latin": "拉丁语 prōfessiō（与 professeur「教师」、professionnel「专业的/职业的」同出一源！）",
+      "parts": [
+        {
+          "piece": "pro-",
+          "meaning": "公开、对外",
+          "en": "pro-"
+        },
+        {
+          "piece": "-fess-",
+          "meaning": "声明、表白（fatērī）",
+          "en": "profess"
+        },
+        {
+          "piece": "-ion",
+          "meaning": "阴性抽象名词后缀",
+          "en": "-ion"
+        }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "profession / occupation",
+        "note": "拼写与英语 profession 100% 相同！在法国各种行政表格、问卷和面试中，询问职业的那一栏通常正式印着 Profession :（而日常聊天问别人做什么工作，更常用 métier 或 travail）！"
+      }
+    ],
+    "memoryImage": "在正式登记表的 Profession 一栏填下自己的「职业身份」——比如律师、医生、建筑师这类独立执业的专门职业，在法国常称为 une profession libérale（自由专业职业）！",
+    "simpleTip": "阴性名词。高频辨析：une profession 偏正式/表格填报的职业身份（Quelle est votre profession ?），日常聊天更自然地问 « Qu’est-ce que tu fais comme métier / dans la vie ? »。",
+    "family": [
+      {
+        "word": "professionnel",
+        "zh": "职业的、专业的；专业人士",
+        "note": "超高频同源形容词"
+      },
+      {
+        "word": "un métier",
+        "zh": "职业、手艺、行当",
+        "note": "日常对话更常用的近义词"
+      },
+      {
+        "word": "un professeur",
+        "zh": "教师、教授",
+        "note": "同源词（拉丁语 prōfitērī）"
+      }
+    ]
+  },
+  "programme": {
+    "breakdown": {
+      "formula": "希腊语 prógramma = pró-（预先、公开）+ grámma（写下的字，源自 gráphein「书写」）→ 事先公开列出的安排表 → un programme（日程、节目、大纲、程序）",
+      "latin": "经拉丁语 programma 源自古希腊语 πρόγραμμα（希腊语 -ma 中性借词 → 法语阳性 un programme！）",
+      "parts": [
+        {
+          "piece": "pro-",
+          "meaning": "事先、公开",
+          "en": "pro-"
+        },
+        {
+          "piece": "-gramme",
+          "meaning": "书写下的条目（希腊语 grámma）",
+          "en": "grammar / telegram"
+        }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "program / schedule / syllabus / TV show",
+        "note": "比英语 program 还要贴近日常闲聊！周末约朋友吃饭游玩，法国人超爱问一句 « Quel est le programme aujourd’hui ? »（「今天有什么安排？」）；此外也指课程大纲（le programme scolaire）、电视节目和电脑程序！"
+      }
+    ],
+    "memoryImage": "把接下来要上演的一切「提前写（pro-gramme）」在一张清清楚楚的单子上：旅游行程单、剧院演出单、学期教学大纲、电视节目表、电脑代码程序，全都归 un programme 管！",
+    "simpleTip": "性别注意：虽以 -e 结尾，但为阳性 un programme！地道表达：au programme（在日程/安排里：Qu’est-ce qu’il y a au programme ce week-end ? 这周末排了什么节目？）。",
+    "family": [
+      {
+        "word": "un projet",
+        "zh": "计划、项目",
+        "note": "计划类关联词"
+      },
+      {
+        "word": "un problème",
+        "zh": "问题、麻烦",
+        "note": "同款希腊 -ma → 阳性 -me 拍档"
+      },
+      {
+        "word": "une émission",
+        "zh": "电视/广播节目",
+        "note": "媒体节目近义词"
+      }
+    ]
+  },
+  "projecteur": {
+    "breakdown": {
+      "formula": "pro-（向前）+ ject-（投掷、射出，拉丁语 jacere）+ -eur（器具后缀）→ 向前投射光束与画面的机器 → un projecteur（投影仪；舞台聚光灯）",
+      "latin": "与 projeter（投射/计划）、projet（项目）共享拉丁词根 prōjicere「向前抛出」！",
+      "parts": [
+        {
+          "piece": "pro-",
+          "meaning": "向前",
+          "en": "pro-"
+        },
+        {
+          "piece": "-ject-",
+          "meaning": "投掷、射出（jacere）",
+          "en": "project / eject"
+        },
+        {
+          "piece": "-eur",
+          "meaning": "阳性器具/装置后缀",
+          "en": "-or"
+        }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "projector / spotlight",
+        "note": "既是教室和会议室的「投影仪」（也常说 un vidéoprojecteur），又是剧场和球场里的「聚光灯/探照灯」——由此衍生出新闻金句 être sous les projecteurs = 「处于聚光灯下、万众瞩目」！"
+      }
+    ],
+    "memoryImage": "一道强光笔直「向前射出（pro-ject-）」：在教室里把幻灯片打到白幕上的是 un (vidéo)projecteur（投影仪）；在舞台上打在明星头顶的强光束是 les projecteurs（聚光灯）！",
+    "simpleTip": "阳性名词。办公室和校园常细说 un vidéoprojecteur（视频投影仪）；新闻与演艺常用 sous le feu des projecteurs / sous les projecteurs（备受瞩目）。",
+    "family": [
+      {
+        "word": "un projet",
+        "zh": "项目、计划",
+        "note": "同源词根（把构想「向前抛」向未来！）"
+      },
+      {
+        "word": "un écran",
+        "zh": "屏幕、银幕",
+        "note": "投影高频搭档"
+      },
+      {
+        "word": "la lumière",
+        "zh": "光线、灯光",
+        "note": "光学关联词"
+      }
+    ]
+  },
+  "promenade": {
+    "breakdown": {
+      "formula": "promen-（动词 promener「遛弯、带出去走走」）+ -ade（阴性动作/场所后缀）→ une promenade（散步、漫游、林荫漫步道）",
+      "latin": "由法语 promener（pro- 向前 + mener 带领）+ 南部法语来源后缀 -ade 构成（后被英语直接借走成 promenade！）",
+      "parts": [
+        {
+          "piece": "promen-",
+          "meaning": "散步、遛弯（se promener）",
+          "en": "promenade"
+        },
+        {
+          "piece": "-ade",
+          "meaning": "阴性活动/道路后缀",
+          "en": "-ade"
+        }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "walk / stroll / promenade",
+        "note": "英语直接整词借走了 promenade！法语里既指悠闲的「一趟散步/兜风」（faire une promenade 去散散步），也指专供散步观景的「海滨或河畔漫步道」（最有名莫过于尼斯的 la Promenade des Anglais 英国人漫步大道！）"
+      }
+    ],
+    "memoryImage": "晚饭后迎着晚风不紧不慢地出去走一圈，就是 faire une petite promenade（散散小步，比 une randonnée 登山徒步轻松悠闲得多，口语也常说 une balade）！",
+    "simpleTip": "阴性名词。核心搭配：faire une promenade（散步、兜风：une promenade en bateau 乘船游览、une promenade à vélo 骑车兜风）；对应反身动词是 se promener（散步）。",
+    "family": [
+      {
+        "word": "se promener",
+        "zh": "散步、溜达",
+        "note": "直接源头动词"
+      },
+      {
+        "word": "mener",
+        "zh": "带领、通向",
+        "note": "底层同源动词（pro- + mener）"
+      },
+      {
+        "word": "une randonnée",
+        "zh": "郊游徒步、远足",
+        "note": "比 promenade 更长途体力的徒步"
+      }
+    ]
+  },
+  "proposition": {
+    "breakdown": {
+      "formula": "pro-（摆到前面）+ posit-（放，拉丁语 pōnere）+ -ion → 放到桌面上供大家商量考虑的方案 → une proposition（提议、建议、方案；语法分句）",
+      "latin": "拉丁语 prōpositiō（源自 prōpōnere「摆出来供考量」——与 proposer、poser、position 全同根！）",
+      "parts": [
+        {
+          "piece": "pro-",
+          "meaning": "摆到面前",
+          "en": "pro-"
+        },
+        {
+          "piece": "-posit-",
+          "meaning": "放置（pōnere / poser）",
+          "en": "position / propose"
+        },
+        {
+          "piece": "-ion",
+          "meaning": "阴性名词后缀",
+          "en": "-ion"
+        }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "proposal / suggestion / clause",
+        "note": "与英语 proposition 同源，但在日常法语里温和常用得多：朋友提议周末去哪儿玩、公司给你的工作邀约（une proposition d’emploi）、商业报价单全都可以叫 une proposition；法语语法书里它还指「从句/分句」（une proposition subordonnée）！"
+      }
+    ],
+    "memoryImage": "开会或聊天时把一个好主意稳稳「摆到桌前（pro-posit-）」请对方点头或拒绝：faire une proposition（提出建议）、accepter / refuser une proposition（接受/婉拒提议）！",
+    "simpleTip": "阴性名词。高频搭配：faire une proposition（提出提议）、une proposition intéressante（有吸引力的建议/方案）、une proposition de loi（议员提出的法律草案）。",
+    "family": [
+      {
+        "word": "proposer",
+        "zh": "提议、建议、提供",
+        "note": "直接同源动词"
+      },
+      {
+        "word": "poser",
+        "zh": "放置、提出（问题）",
+        "note": "底层同源动词"
+      },
+      {
+        "word": "une idée",
+        "zh": "想法、主意",
+        "note": "日常近义词"
+      }
+    ]
+  },
+  "protection": {
+    "breakdown": {
+      "formula": "pro-（在前方挡着）+ tect-（遮盖、覆盖，拉丁语 tegere）+ -ion → 在前面撑起遮挡屏障护住弱小 → la protection（保护、防护、保障）",
+      "latin": "晚期拉丁语 prōtēctiō（源自 prō- + tegere「盖在前面挡住风雨」——竟然和 toit「屋顶」同源！）",
+      "parts": [
+        {
+          "piece": "pro-",
+          "meaning": "在前方",
+          "en": "pro-"
+        },
+        {
+          "piece": "-tect-",
+          "meaning": "覆盖、遮护（拉丁语 tegere）",
+          "en": "protect / detect"
+        },
+        {
+          "piece": "-ion",
+          "meaning": "阴性抽象名词后缀",
+          "en": "-ion"
+        }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "protection",
+        "note": "拼写与英语 100% 相同！法国新闻和日常生活中出镜率极高：la protection de l’environnement（环境保护）、la protection sociale（社会保障体系）、une protection solaire（防晒护肤品）！"
+      }
+    ],
+    "memoryImage": "词根 tect- 就像一块坚固的「屋顶（toit）」挡在前方（pro-），把风雨和伤害全都拦在外头——既护住森林野生动物（la protection de la nature），也护住我们的手机屏幕（un verre de protection 钢化保护膜）！",
+    "simpleTip": "阴性名词；核心搭配：la protection de + 名词（对……的保护）、sous la protection de（在……保护下）、un équipement de protection（防护装备）。",
+    "family": [
+      {
+        "word": "protéger",
+        "zh": "保护、防护",
+        "note": "直接同源动词"
+      },
+      {
+        "word": "la sécurité",
+        "zh": "安全、保障",
+        "note": "语义高频搭档"
+      },
+      {
+        "word": "un danger",
+        "zh": "危险",
+        "note": "防护所针对的对象"
+      }
+    ]
+  },
+  "qualité": {
+    "breakdown": {
+      "formula": "拉丁语 quālitās（由古罗马哲学家西塞罗从 quālis「什么样的」造出的抽象词 → 事物的品性、质地）→ une qualité（质量、品质；人的优点）",
+      "latin": "拉丁语 quālitās（与 quantité「数量」出自同一对拉丁疑问词 quālis「何种」vs quantus「多少」！）",
+      "parts": [
+        {
+          "piece": "qual-",
+          "meaning": "何种属性、什么样（quālis）",
+          "en": "quality / qualify"
+        },
+        {
+          "piece": "-ité",
+          "meaning": "阴性性质抽象后缀",
+          "en": "-ity"
+        }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "quality / strength (character trait)",
+        "note": "拼写跟英语 quality 同源，但千万别漏了它的第二高频义：谈论人物性格时，une qualité 就是「优点/长处」（反义 un défaut 缺点）——法国求职面试必考经典题就是 « Citez trois qualités et trois défauts »（说出你的三个优点和三个缺点）！"
+      }
+    ],
+    "memoryImage": "先问东西「怎么样（quālis）」→ 得出 la qualité（品质好坏：de bonne / mauvaise qualité，绝不漏掉 de！）；再问一个人性格有哪些闪光点 → 得出 ses qualités（优点，和 ses défauts 缺点天生一对！）",
+    "simpleTip": "阴性名词。必背搭配：de bonne qualité（质量好的，注意带介词 de！）、la qualité de vie（生活质量）、le rapport qualité-prix（性价比）、qualités et défauts（优点与缺点）。",
+    "family": [
+      {
+        "word": "une quantité",
+        "zh": "数量、分量",
+        "note": "经典对比搭档（质与量：qualité vs quantité）"
+      },
+      {
+        "word": "un prix",
+        "zh": "价格",
+        "note": "性价比搭配（rapport qualité-prix）"
+      },
+      {
+        "word": "un défaut",
+        "zh": "缺点、缺陷",
+        "note": "「优点」义的直接反义词"
+      }
+    ]
+  },
+  "quartier": {
+    "breakdown": {
+      "formula": "quart（四分之一，拉丁语 quārtus）+ -ier → 早期把一座古城划成四个片区之一 → un quartier（街区、社区；水果切开的「一瓣」）",
+      "latin": "由法语 quart（← 拉丁语 quārtus「第四」）派生，后英语也借为 quarter（街区/四分之一）！",
+      "parts": [
+        {
+          "piece": "quart-",
+          "meaning": "四分之一（un quart）",
+          "en": "quarter"
+        },
+        {
+          "piece": "-ier",
+          "meaning": "阳性区域/份块后缀",
+          "en": "-er"
+        }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "neighborhood / district / wedge (fruit)",
+        "note": "对应英语 neighborhood（社区/街区）以及 quarter（如巴黎著名的 le Quartier latin 拉丁区、le quartier du Marais 玛黑区）！另外切开橘子、苹果或柠檬得到的「一瓣/一牙」也保留了四分之一的古意，叫 un quartier d’orange / de citron！"
+      }
+    ],
+    "memoryImage": "中世纪老城像一块大圆派，沿着两条主干道切成四块（quart），每块就是 un quartier（街区）！今天搬家找房第一句必问 « Comment est le quartier ? »（那片街区环境怎么样？）——吃橙子顺手掰下的一牙同样叫 un quartier d’orange！",
+    "simpleTip": "阳性名词。城市生活高频搭配：un quartier calme / animé（安静/热闹的街区）、un quartier résidentiel（住宅区）、les commerces de quartier（社区小店）、un quartier de citron（一瓣柠檬）。",
+    "family": [
+      {
+        "word": "un quart",
+        "zh": "四分之一、一刻钟",
+        "note": "直接构词源头"
+      },
+      {
+        "word": "une ville",
+        "zh": "城市",
+        "note": "街区所属上位词"
+      },
+      {
+        "word": "une rue",
+        "zh": "街道",
+        "note": "街区组成部分"
+      }
+    ]
+  },
+  "question": {
+    "breakdown": {
+      "formula": "拉丁语 quaestiō（探寻、查问，源自 quaerere「寻找、探求」）→ 古法语 question → une question（疑问、提问；议题、问题）",
+      "latin": "拉丁语 quaestiō（与法语 enquête「调查」、acquérir「获得」、英语 query 和 question 全同根！）",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "question / issue / matter",
+        "note": "与英语 question 拼写完全一致！动词搭配必防中式/英式直译错误：英语说 *ask a question*，但法语「提一个问题」永远用 poser：poser une question（把问题「摆」出来），绝不说 *demander une question*！"
+      }
+    ],
+    "memoryImage": "举起手把一个疑惑「摆（poser）」到老师面前：« Excusez-moi, j’ai une petite question ! »（不好意思，我有个小问题！）要是有人提了个离谱要求，法国人会斩钉截铁甩出一句：« Il n’en est pas question ! »（门儿都没有/绝不可能！）",
+    "simpleTip": "阴性名词（-ti- 在 s 后读清晰 [t]，整词读 [kɛs.tjɔ̃]）。必背四连：poser une question（提问题）、répondre à une question（回答问题）、C’est une question de temps（这是时间问题）、Pas question !（想都别想/绝不！）。",
+    "family": [
+      {
+        "word": "une réponse",
+        "zh": "回答、答案",
+        "note": "直接对应搭档"
+      },
+      {
+        "word": "poser",
+        "zh": "提出（问题）、放置",
+        "note": "唯一正宗搭配动词（poser une question！）"
+      },
+      {
+        "word": "un problème",
+        "zh": "麻烦、难题",
+        "note": "易混词辨析（question 问句/议题 vs problème 麻烦/难题）"
+      }
+    ],
+    "contrast": {
+      "title": "une question vs un problème（中文常都叫「问题」）",
+      "items": [
+        {
+          "fr": "une question",
+          "zh": "疑问、问句；讨论的议题",
+          "diff": "用来「提（poser）」和「答（répondre à）」：Je peux vous poser une question ?（我能问您一个问题吗？）"
+        },
+        {
+          "fr": "un problème",
+          "zh": "困难、故障、麻烦；数学应用题",
+          "diff": "用来「解决（résoudre）」：Nous avons un problème de connexion（我们的网络连接出了问题）"
+        }
+      ]
+    }
+  },
+  "raviolis": {
+    "breakdown": {
+      "formula": "北意大利语 ravioli（意大利语 raviolo 的复数，本指包馅小面团）→ 借入法语后习惯再加复数 -s → les raviolis（意式方饺、饺子）",
+      "latin": "经意大利语传入法语（单数 un ravioli 较少单用，日常上桌都是一盘复数 des raviolis！）",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "ravioli / dumplings",
+        "note": "在法语里不仅指意大利奶酪肉馅方饺（des raviolis italiens），也是中餐馆菜单上「中国饺子/蒸饺/锅贴」最通用的法语叫法：des raviolis chinois / des raviolis vapeur / des raviolis grillés！"
+      }
+    ],
+    "memoryImage": "去法国的中餐馆请法国朋友吃饺子，不用费劲解释——直接指着菜单说 des raviolis chinois（中式饺子），不管是 à la vapeur（蒸饺）还是 grillés（锅贴煎饺），他们一听秒懂！",
+    "simpleTip": "阳性名词，几乎总用复数 des raviolis / les raviolis（注意法语拼写末尾加了 s，且 s 不发音读 [ʁa.vjɔ.li]）。",
+    "family": [
+      {
+        "word": "des pâtes",
+        "zh": "意大利面、面食",
+        "note": "同类意式主食搭档"
+      },
+      {
+        "word": "un plat",
+        "zh": "一道菜、主菜",
+        "note": "餐饮搭配词"
+      },
+      {
+        "word": "un restaurant",
+        "zh": "餐厅、饭馆",
+        "note": "点餐场景词"
+      }
+    ]
+  },
+  "rayon": {
+    "breakdown": {
+      "formula": "① 光线/半径/辐条义 ← 古法语 rai（← 拉丁语 radius「射线/车辐」）+ -on → 从中心放射出去的直线｜ ② 货架/商品区义 ← 古法兰克语 *hrāta（蜂巢格子）→ 排成格子的置物层板 → 超市「货架区/部门」",
+      "latin": "超神奇的双源同形词：一边源自拉丁语 radius（光束、半径、辐条），另一边源自日耳曼语「蜂巢格架」演变成货架与商场专柜！",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "ray / radius / spoke; supermarket aisle / department",
+        "note": "一眼看穿为什么同一个词既能指「一缕阳光（un rayon de soleil）」「圆的半径（le rayon d’un cercle）」，又能指「超市货架区（le rayon boulangerie / fruits et légumes）」——原来它们来自两支完全不同的古老词源，后来在法语里恰好长成一模一样！"
+      }
+    ],
+    "memoryImage": "拆成两幅画面瞬间通透：① 太阳放射出的金色光束（un rayon de soleil）、圆心射出的「半径」、自行车轮的「辐条」全是射线（radius）；② 走进法国家乐福超市找面包区（au rayon boulangerie）、图书架（un rayon de bibliothèque），想象一排排像蜂巢般整齐的货架格子！",
+    "simpleTip": "阳性名词（读 [ʁɛ.jɔ̃]）。逛超市必会问句：« Excusez-moi, c’est dans quel rayon ? »（请问这个在哪个货架区？）；幽默口语 C’est mon rayon ! = 「这可是我的拿手强项/专业领域！」。",
+    "family": [
+      {
+        "word": "le soleil",
+        "zh": "太阳、阳光",
+        "note": "高频搭配（un rayon de soleil 一缕阳光）"
+      },
+      {
+        "word": "un supermarché",
+        "zh": "超市",
+        "note": "「货架区」义最高频场景"
+      },
+      {
+        "word": "un magasin",
+        "zh": "商店、百货店",
+        "note": "大百货公司叫 un grand magasin（含各商品部 rayons）"
+      }
+    ]
+  }
+}

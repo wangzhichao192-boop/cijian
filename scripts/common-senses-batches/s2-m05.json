@@ -1,0 +1,193 @@
+{
+  "sec": {
+    "pos": "形容词",
+    "connection": "核心意象是「不含水分或甜味」：气候与衣物干燥、果干坚果、干型不甜的葡萄酒，进而引申为态度/语气冷硬简短。",
+    "senses": [
+      { "meaning": "干的、干燥的、晒干的（阴性 sèche）", "pattern": "temps sec / linge sec / fruits secs（坚果果干）", "fr": "En été, l’air est très sec dans le sud de la France.", "zh": "夏天法国南部的空气非常干燥。", "form": "sec" },
+      { "meaning": "（葡萄酒、饮品）干型的、不甜的", "pattern": "un vin blanc sec / un cidre sec", "fr": "Pour accompagner le poisson, le serveur conseille un vin blanc sec.", "zh": "配这道鱼，服务员推荐了一款干白葡萄酒。", "form": "sec" },
+      { "meaning": "生硬的、冷淡简短的（语气或回应）", "pattern": "un ton sec / une réponse sèche", "fr": "J’ai été un peu surpris par sa réponse très sèche au téléphone.", "zh": "他在电话里生硬简短的回答让我有点意外。", "form": "sèche" }
+    ]
+  },
+  "second": {
+    "pos": "形容词 / 阳性名词",
+    "connection": "源自「紧随其后」，作序数词指「第二（尤其在仅有两项时，字母 c 读 [ɡ]）」，作名词指「副手、大副」（阴性名词 une seconde 则为时间「一秒」）。",
+    "senses": [
+      { "pos": "形容词", "meaning": "第二的、第二个的（c 读 [ɡ]，仅两项时尤为常用）", "pattern": "le second / la seconde + 单数名词（la Seconde Guerre mondiale）", "fr": "En cours d’histoire, nous étudions la Seconde Guerre mondiale.", "zh": "历史课上我们在学习第二次世界大战。", "form": "Seconde" },
+      { "pos": "形容词", "meaning": "第二手的、次要的、另一份的", "pattern": "de seconde main（二手的）/ en second lieu（其次）", "fr": "Elle aime chiner de jolis vêtements de seconde main le dimanche.", "zh": "周日她喜欢淘一些好看的二手衣服。", "form": "seconde" }
+    ]
+  },
+  "simple": {
+    "pos": "形容词",
+    "connection": "源自「单层不复杂」：名词后指「简单/朴素/单程」，名词前则转为「仅仅/只不过是」。",
+    "senses": [
+      { "meaning": "简单的、不复杂的；朴素的、家常的（多放名词后）", "pattern": "une idée simple / un repas simple / tout simple", "fr": "C’est une recette très simple que l’on peut préparer en quinze minutes.", "zh": "这是一道很简单的菜谱，十五分钟就能做好。", "form": "simple" },
+      { "meaning": "仅仅是、只不过是、普通的（放名词前）", "pattern": "un simple / une simple + 名词", "fr": "Ne t’inquiète pas, c’était une simple question de curiosité.", "zh": "别紧张，那只是出于好奇随口一问。", "form": "simple" },
+      { "meaning": "单程的、单人的（车票、房间）", "pattern": "un aller simple（单程票）/ une chambre simple（单人间）", "fr": "Bonjour, je voudrais un aller simple pour Bordeaux, s’il vous plaît.", "zh": "您好，请问我要一张去波尔多的单程票。", "form": "simple" }
+    ]
+  },
+  "situé": {
+    "pos": "形容词",
+    "connection": "动词 situer 的过去分词形容词化，专门标明建筑物、地点或城市的坐落方位，需随主语性数配合。",
+    "senses": [
+      { "meaning": "位于……的、坐落于……的；地段好/坏的", "pattern": "être (bien / mal) situé(e) à / près de / dans", "fr": "Ce petit hôtel est idéalement situé à deux minutes de la gare.", "zh": "这家小旅馆位置绝佳，离火车站只有两分钟路程。", "form": "situé" }
+    ]
+  },
+  "social": {
+    "pos": "形容词",
+    "connection": "源自「伙伴与群体」，覆盖社会生活、线上社交以及法国特有的劳资福利民生议题（阳性复数 sociaux）。",
+    "senses": [
+      { "meaning": "社会的、社会保障与劳工民生的", "pattern": "la vie sociale / un mouvement social / les aides sociales", "fr": "Ce roman décrit très bien la vie sociale à Paris au XIXe siècle.", "zh": "这本小说非常生动地描绘了十九世纪巴黎的社会生活。", "form": "sociale" },
+      { "meaning": "社交的、社群网络的", "pattern": "les réseaux sociaux（社交媒体）", "fr": "Elle passe moins de temps sur les réseaux sociaux depuis cette année.", "zh": "从今年起她在社交媒体上花的时间少多了。", "form": "sociaux" }
+    ]
+  },
+  "suivant": {
+    "pos": "形容词 / 介词 / 名词",
+    "connection": "源自 suivre（跟随）：作形容词指顺序或故事时间中的「下一个/紧接着的」，作介词则表「按照、根据」。",
+    "senses": [
+      { "pos": "形容词", "meaning": "接下来的、下一个的、次日的（以当前顺序或过去某时刻为基准）", "pattern": "la page suivante / le jour suivant / au suivant !（下一位！）", "fr": "Lisez le texte et répondez aux questions sur la page suivante.", "zh": "请阅读短文并回答下一页的问题。", "form": "suivante" },
+      { "pos": "介词", "meaning": "按照、根据、视……而定（同 selon，较正式）", "pattern": "suivant + 名词", "fr": "Les horaires du musée changent légèrement suivant la saison.", "zh": "博物馆的开放时间会根据季节略有调整。", "form": "suivant" }
+    ]
+  },
+  "sûr": {
+    "pos": "形容词",
+    "connection": "源自拉丁语「无忧无虑」：内心踏实无怀疑就是「确信的/肯定的」，外部环境稳妥无风险就是「安全的/可靠的」。",
+    "senses": [
+      { "meaning": "确定的、有把握的、肯定的（作表语或 bien sûr 当然）", "pattern": "être sûr(e) de + 名词/不定式 / être sûr que / bien sûr", "fr": "Es-tu sûr que le train part bien de la voie trois ?", "zh": "你确定火车真是从三号站台发车吗？", "form": "sûr" },
+      { "meaning": "安全的、可靠的、稳妥的（放名词后）", "pattern": "un quartier sûr / un mot de passe sûr / un ami sûr", "fr": "Ce petit quartier calme est très sûr, même tard le soir.", "zh": "这个安静的小街区非常安全，哪怕深夜也是如此。", "form": "sûr" }
+    ]
+  },
+  "tel": {
+    "pos": "形容词",
+    "connection": "核心功能是「指向某类样子或程度」：配不定冠词放名词前表「如此这般的」，配 que 引出举例「例如、像……一样」，固定词组 tel quel 表「照原样」。",
+    "senses": [
+      { "meaning": "如此的、这样的、这般的（需性数配合：tel / telle / tels / telles）", "pattern": "un tel / une telle + 单数名词 / de tels + 复数名词", "fr": "Je n’ai jamais vu un tel enthousiasme dans une petite salle !", "zh": "我从没在一个小厅里见过这么高涨的热情！", "form": "tel" },
+      { "meaning": "例如、诸如、像……一样（tel que 随前面名词性数配合）", "pattern": "名词 + tel(le)(s) que + 例子", "fr": "J’aime les fruits d’été tels que les cerises et les abricots.", "zh": "我喜欢像樱桃和杏子这样的夏季水果。", "form": "tels" },
+      { "meaning": "原样、照旧、有其……必有其……", "pattern": "tel quel（原封不动）/ tel père, tel fils（有其父必有其子）", "fr": "Ce texte est déjà très clair, on peut le garder tel quel.", "zh": "这段文字已经很清楚了，可以原样保留。", "form": "tel" }
+    ]
+  },
+  "titulaire": {
+    "pos": "形容词 / 名词",
+    "connection": "源自 titre（头衔/凭证）：既指正式持有某项证书或账户权利的人，也指职场正式在编人员与体育首发主力。",
+    "senses": [
+      { "pos": "形容词", "meaning": "持有（文凭、驾照、资格等）的", "pattern": "être titulaire de + 文凭/证书", "fr": "Elle est titulaire d’un master d’histoire et parle trois langues.", "zh": "她持有历史学硕士文凭，还会说三门语言。", "form": "titulaire" },
+      { "pos": "名词", "meaning": "持有人、开户人；正式在编员工；（球队）首发主力", "pattern": "le / la titulaire d’un compte / un poste de titulaire", "fr": "Seul le titulaire de la carte peut retirer ce colis à la poste.", "zh": "只有持卡人本人才能在邮局领取这个包裹。", "form": "titulaire" }
+    ]
+  },
+  "touristique": {
+    "pos": "形容词",
+    "connection": "既中性描述「与旅游业相关的」，也常形容景点「游客云集、商业化浓厚的」。",
+    "senses": [
+      { "meaning": "旅游的、游览的；游客密集的", "pattern": "un guide / un site / un quartier touristique", "fr": "Nous préférons marcher dans les petites rues moins touristiques.", "zh": "我们更喜欢在游客没那么多的小街上散步。", "form": "touristiques" }
+    ]
+  },
+  "tranquille": {
+    "pos": "形容词",
+    "connection": "源自「风平浪静」：环境安静不受打扰、心境安稳放心，口语高频用于「别打扰我」与「放心吧」（词尾读 [il]）。",
+    "senses": [
+      { "meaning": "安静的、宁静的、不受打扰的（环境或日子）", "pattern": "un coin / un dimanche tranquille / laisser quelqu’un tranquille", "fr": "Nous avons passé un dimanche très tranquille à lire dans le jardin.", "zh": "我们在花园里看书，度过了一个十分清静的周日。", "form": "tranquille" },
+      { "meaning": "放心的、安稳的、从容不迫的（心态）", "pattern": "être tranquille / Sois tranquille !（放心吧！）", "fr": "Sois tranquille, j’ai bien fermé toutes les fenêtres avant de partir.", "zh": "放心吧，出门前我把所有窗户都关严实了。", "form": "tranquille" }
+    ]
+  },
+  "ultramarin": {
+    "pos": "形容词 / 名词",
+    "connection": "由 ultra-（越过）+ marin（海）合成，专指法国跨越海洋的海外省、海外领地及其居民。",
+    "senses": [
+      { "meaning": "海外的、法国海外省与海外领地的（阴性 ultramarine）", "pattern": "les territoires ultramarins / la culture ultramarine", "fr": "Cette exposition met en valeur la musique des territoires ultramarins.", "zh": "这场展览重点展示了法国海外领地的音乐文化。", "form": "ultramarins" }
+    ]
+  },
+  "unique": {
+    "pos": "形容词",
+    "connection": "源自「一（un）」：放名词前重数量上的「唯一的」，放名词后常表「独一无二的、独生的、统一的」。",
+    "senses": [
+      { "meaning": "唯一的、仅有的（多放名词前，或固定搭配 enfant unique / sens unique）", "pattern": "son unique + 名词 / un enfant unique / un tarif unique", "fr": "Le dimanche, le musée propose un tarif unique pour tous les visiteurs.", "zh": "周日博物馆对所有参观者实行统一票价。", "form": "unique" },
+      { "meaning": "独一无二的、绝无仅有的（多放名词后）", "pattern": "une occasion / une expérience / une voix unique", "fr": "Voir le soleil se lever sur la montagne est une expérience unique.", "zh": "在山上看日出是一次独一无二的体验。", "form": "unique" }
+    ]
+  },
+  "urgent": {
+    "pos": "形容词",
+    "connection": "专用于事情、需求或情况「紧急迫切、刻不容缓」（人赶时间用 pressé）。",
+    "senses": [
+      { "meaning": "紧急的、急迫的、刻不容缓的", "pattern": "C’est urgent / un dossier urgent / Il est urgent de + 不定式", "fr": "Ce n’est pas urgent, tu peux me répondre tranquillement lundi.", "zh": "这事不急，你可以周一从容回复我。", "form": "urgent" }
+    ]
+  },
+  "vert": {
+    "pos": "形容词 / 阳性名词",
+    "connection": "从植物青翠的「绿色」延伸出「尚未成熟的青果」「环保生态的」与「绿灯放行」。",
+    "senses": [
+      { "pos": "形容词", "meaning": "绿色的、青翠的（阴性 verte）", "pattern": "vert / verte / du thé vert / des haricots verts", "fr": "Au printemps, les arbres du parc redeviennent tout verts.", "zh": "春天公园里的树木全都重新变绿了。", "form": "verts" },
+      { "pos": "形容词", "meaning": "环保的、生态绿色的；未成熟的（水果）", "pattern": "les espaces verts（绿地）/ un fruit encore vert（还没熟的果子）", "fr": "Cette ville crée de nouveaux espaces verts dans chaque quartier.", "zh": "这座城市正在每个街区新建绿地。", "form": "verts" },
+      { "pos": "名词·阳性", "meaning": "绿色；交通绿灯（feu vert 批准/放行）", "pattern": "le vert / passer au vert / donner le feu vert", "fr": "Le feu vient de passer au vert, les voitures redémarrent.", "zh": "红绿灯刚变成绿灯，汽车重新启动了。", "form": "vert" }
+    ]
+  },
+  "vieux": {
+    "pos": "形容词 / 阳性名词",
+    "connection": "核心指经历漫长岁月：形容人是「年老的」，形容物是「陈旧古老的」，形容朋友则是「相识多年的老友」（元音前阳性单数变 vieil，阴性 vieille）。",
+    "senses": [
+      { "pos": "形容词", "meaning": "年老的、年迈的；旧的、古老的（元音/哑音 h 前阳单变 vieil）", "pattern": "un vieux / un vieil / une vieille + 名词", "fr": "Nous aimons nous promener dans les rues du vieux quartier.", "zh": "我们喜欢在老城区的街道上散步。", "form": "vieux" },
+      { "pos": "形容词", "meaning": "相识多年的、老资格的（放名词前）", "pattern": "un vieil ami / une vieille habitude（老习惯）", "fr": "J’ai croisé par hasard un vieil ami d’université dans le métro.", "zh": "我在地铁里偶遇了一位多年的大学老友。", "form": "vieil" }
+    ]
+  },
+  "violent": {
+    "pos": "形容词",
+    "connection": "源自「强大蛮力」，既形容人的暴力行为，也高频形容风雨、雷暴、高烧和疼痛的「剧烈、猛烈」。",
+    "senses": [
+      { "meaning": "猛烈的、剧烈的（风雨、雷暴、疼痛、高烧等）", "pattern": "un vent violent / un violent orage / une violente fièvre", "fr": "Un vent violent a fait tomber plusieurs branches dans le parc.", "zh": "一阵狂风吹断了公园里的好几根树枝。", "form": "violent" },
+      { "meaning": "暴力的、粗暴的", "pattern": "un film violent / une dispute violente", "fr": "Je préfère les comédies légères aux films trop violents.", "zh": "比起太暴力的电影，我更喜欢轻松的喜剧。", "form": "violents" }
+    ]
+  },
+  "virtuel": {
+    "pos": "形容词",
+    "connection": "现代最常指数字技术模拟出的「虚拟的」，书面中也保留「潜在的、理论上的」原义（阴性 virtuelle）。",
+    "senses": [
+      { "meaning": "虚拟的、线上的（数字模拟）；潜在的", "pattern": "la réalité virtuelle / une visite virtuelle", "fr": "Le musée propose une visite virtuelle gratuite sur son site.", "zh": "这家博物馆在官网上提供免费的线上虚拟游览。", "form": "virtuelle" }
+    ]
+  },
+  "vrai": {
+    "pos": "形容词 / 阳性名词",
+    "connection": "名词后重客观「真实不虚」，名词前重情感强调「真正的、名副其实的」；名词 le vrai 指「真相」。",
+    "senses": [
+      { "pos": "形容词", "meaning": "真实的、属实的（多放名词后或作表语 C’est vrai）", "pattern": "une histoire vraie / C’est vrai !（是真的！）", "fr": "Ce film très émouvant s’inspire d’une histoire vraie.", "zh": "这部非常感人的电影改编自一个真实故事。", "form": "vraie" },
+      { "pos": "形容词", "meaning": "真正的、地道的、名副其实的（放名词前）", "pattern": "un vrai / une vraie + 名词", "fr": "Marcher au bord de la mer tôt le matin est un vrai plaisir.", "zh": "清晨在海边散步真是一种莫大的享受。", "form": "vrai" }
+    ]
+  },
+  "assez": {
+    "pos": "副词",
+    "connection": "核心语义两条主线：衡量数量或程度是否「足够（assez de / assez + 形容词）」，以及法式温和评价「挺、相当」。",
+    "senses": [
+      { "meaning": "足够、够（永远位于形容词/副词之前，或 assez de + 无冠词名词）", "pattern": "assez de + 名词 / assez + 形容词 + pour + 不定式", "fr": "Nous avons assez de temps pour boire un café avant le train.", "zh": "火车开前我们有足够的时间喝杯咖啡。", "form": "assez" },
+      { "meaning": "相当、挺、比较（放形容词或副词前表适中偏高程度）", "pattern": "assez + 形容词 / 副词", "fr": "Cette petite rue est assez calme malgré la proximité de la gare.", "zh": "尽管离火车站很近，这条小街还是挺安静的。", "form": "assez" },
+      { "meaning": "受够了、够了（固定短语 en avoir assez）", "pattern": "en avoir assez (de + 名词/不定式)", "fr": "J’en ai assez de cette pluie qui dure depuis une semaine !", "zh": "这雨下了一整个星期，我真是受够了！", "form": "assez" }
+    ]
+  },
+  "aucun": {
+    "pos": "限定词 / 代词",
+    "connection": "与 ne 配合表示绝对为零「没有任何一个」，恒接单数名词（aucun / aucune），亦可独立作代词。",
+    "senses": [
+      { "pos": "限定词", "meaning": "没有任何、毫无（永远接单数名词，不与 pas 叠用）", "pattern": "ne + 动词 + aucun(e) + 单数名词 / Aucun problème !", "fr": "Je n’ai aucun doute : tu vas réussir ton entretien demain.", "zh": "我毫不怀疑，你明天的面试一定会成功。", "form": "aucun" },
+      { "pos": "代词", "meaning": "没有一个人、没有一个（独立指代前文提到的群体）", "pattern": "aucun(e) de + 复数名词 + ne + 单数动词", "fr": "J’ai essayé trois clés, mais aucune n’ouvre cette vieille porte.", "zh": "我试了三把钥匙，可一把也打不开这扇老门。", "form": "aucune" }
+    ]
+  },
+  "aussi": {
+    "pos": "副词 / 连词",
+    "connection": "日常两大核心功能：表示并列「也」（否定句改 non plus）与同等比较「和……一样」；书面句首接主谓倒装则表「因此」。",
+    "senses": [
+      { "pos": "副词", "meaning": "也、同样（仅用于肯定句；否定句需用 non plus）", "pattern": "动词 + aussi / Moi aussi !（我也是！）", "fr": "Mon frère apprend l’italien et il aime aussi beaucoup la cuisine.", "zh": "我哥哥在学意大利语，他也很喜欢烹饪。", "form": "aussi" },
+      { "pos": "副词", "meaning": "一样、同样（构成形容词和副词的同等比较）", "pattern": "aussi + 形容词 / 副词 + que", "fr": "En mai, les journées sont presque aussi longues qu’en été.", "zh": "五月的白天几乎和夏天一样长。", "form": "aussi" }
+    ]
+  },
+  "aussitôt": {
+    "pos": "副词",
+    "connection": "字面「同样早」，表示紧跟在前一事件之后零延迟发生「立刻、马上」。",
+    "senses": [
+      { "meaning": "立刻、马上、随即", "pattern": "动词 + aussitôt / aussitôt que + 从句（一……就）", "fr": "Dès qu’il a reçu mon message, il m’a aussitôt rappelé.", "zh": "他一收到我的消息就立刻给我回电话了。", "form": "aussitôt" }
+    ]
+  },
+  "autant": {
+    "pos": "副词",
+    "connection": "专门负责动词与名词数量的同等比较「一样多」，口语接动词不定式还极常表「干脆、不如」。",
+    "senses": [
+      { "meaning": "同样多、一样（修饰名词数量或动词程度）", "pattern": "autant de + 无冠词名词 + que / 动词 + autant + que", "fr": "Dans cette petite ville, il y a autant de vélos que de voitures.", "zh": "在这座小城里，自行车和汽车一样多。", "form": "autant" },
+      { "meaning": "干脆、不如、倒不如（用于给出顺理成章的建议）", "pattern": "Autant + 动词不定式", "fr": "Puisqu’il fait si beau aujourd’hui, autant déjeuner dans le parc !", "zh": "既然今天天气这么好，干脆去公园吃午饭吧！", "form": "autant" }
+    ]
+  }
+}

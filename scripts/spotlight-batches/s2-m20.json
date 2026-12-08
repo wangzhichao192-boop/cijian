@@ -1,0 +1,872 @@
+{
+  "pied": {
+    "breakdown": {
+      "formula": "拉丁语 pēs（宾格 pedem，脚）→ 古法语 piet → 现代法语 un pied（脚；家具的腿；山脚）",
+      "latin": "拉丁语 pēs / pedem（与英语 foot、pedal、pedestrian 同属印欧语「脚」核心词根！）",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "foot / leg (of furniture) / pedal",
+        "note": "英语说「桌腿/椅腿」叫 *table leg*，但法语一律叫「桌脚」un pied de table / de chaise（绝不说 *jambe de table*）！而「步行」永远是单数无冠词 à pied（aller à pied 走着去）！"
+      }
+    ],
+    "memoryImage": "双脚踏地的那一端就是 le pied：人体最底端是脚（avoir mal aux pieds 脚疼），家具着地支撑的是桌脚椅脚（un pied de table），大山最底端是山脚（au pied de la montagne），连楼房底层也叫 au pied de l’immeuble（楼底下）！",
+    "simpleTip": "阳性名词（末尾 d 静音读 [pje]）。高频习惯用法：à pied（步行，注意单数无 s！）、au pied de（在……脚下）、de plain-pied（在同一平层、无台阶）、mettre les pieds dans le plat（说漏嘴/触痛处）。",
+    "family": [
+      {
+        "word": "une jambe",
+        "zh": "（人的）腿；裤腿",
+        "note": "人体下肢搭档（家具腿用 pied！）"
+      },
+      {
+        "word": "marcher",
+        "zh": "走路、步行",
+        "note": "步行核心动词"
+      },
+      {
+        "word": "une chaussure",
+        "zh": "鞋子",
+        "note": "穿戴关联词"
+      }
+    ]
+  },
+  "place": {
+    "breakdown": {
+      "formula": "希腊语 plateîa (hodós)（宽阔大道）→ 拉丁语 platea（宽阔广场）→ 古法语 place → une place（广场；空位、座位；位置、名额）",
+      "latin": "拉丁语 platea（平坦宽敞的空地 → 与 plat「平的」、英语 plaza、place 全同源！）",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "square / seat / space / spot",
+        "note": "极易跟英语 place 用偏！ 英语泛指「一个地方（a nice place）」在法语通常用 un endroit 或 un lieu；而法语 une place 专指三类「被圈出来的空间」：① 城市广场（la place de la Concorde）、② 座位/门票/车位（une place de cinéma / de parking）、③ 容身空位/立场位置（il n’y a plus de place / à ta place）！"
+      }
+    ],
+    "memoryImage": "想象画在地上的一块专属格子：城市里四面环楼的大空地是 une place（广场），剧院和火车上对号入座的位子是 une place（座位/票），换位思考替朋友出主意就是 À ta place, je…（我要是你的话……）！",
+    "simpleTip": "阴性名词。四大超高频表达：sur place（在当地/堂食，点餐时 « Sur place ou à emporter ? » 堂食还是打包？）、à la place de（代替……）、faire de la place（腾出地方）、prendre place（就座）。",
+    "family": [
+      {
+        "word": "placer",
+        "zh": "放置、摆放、安排座位",
+        "note": "同源核心动词"
+      },
+      {
+        "word": "un endroit",
+        "zh": "地方、地点",
+        "note": "对应英语泛指 a place 的日常首选词"
+      },
+      {
+        "word": "un lieu",
+        "zh": "地点、场所",
+        "note": "较正式的「地点」辨析词"
+      }
+    ]
+  },
+  "plage": {
+    "breakdown": {
+      "formula": "意大利语 piaggia / 中世纪拉丁语 plagia（缓坡海岸）→ 法语 une plage（海滩、沙滩；引申为时间表上的「一段区间」）",
+      "latin": "海滩义源于中世纪拉丁语 plagia（海岸），后与拉丁语 plaga（地带/区域）汇合，生出「时段/区间」义",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "beach / time slot / range",
+        "note": "夏天度假必用 aller à la plage（去海滩）；而在工作预约、送货或排班表上看到 une plage horaire 千万别疑惑——就是「可选时间段（time slot）」，像海滩一样平铺开来的一段区间！"
+      }
+    ],
+    "memoryImage": "金色细沙沿海岸平铺开来是 une plage（海滩）；把这片平铺的画面搬到日程表上，上午 9 点到 12 点那一段可供快递送货的区间就叫 une plage horaire（时间段）！",
+    "simpleTip": "阴性名词。旅游必备：aller à la plage（去海滩）、une plage de sable fin（细沙滩）、une plage de galets（鹅卵石海滩，尼斯招牌！）；生活办公：une plage horaire（时间区间/时段）。",
+    "family": [
+      {
+        "word": "la mer",
+        "zh": "大海、海边",
+        "note": "海滨度假核心搭档"
+      },
+      {
+        "word": "le soleil",
+        "zh": "太阳、阳光",
+        "note": "海滩场景搭档"
+      },
+      {
+        "word": "des vacances",
+        "zh": "假期、度假",
+        "note": "度假高频搭配"
+      }
+    ]
+  },
+  "plaisir": {
+    "breakdown": {
+      "formula": "拉丁语 placēre（使满意、讨人喜欢）→ 古法语动词不定式 plaisir → 现代转化为阳性名词 un plaisir（愉悦、快乐、荣幸）",
+      "latin": "拉丁语 placēre（与法语动词 plaire「讨人喜欢」、英语 pleasure、please 同根！）",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "pleasure",
+        "note": "英语 pleasure 直接源自古法语 plaisir！日常法语里礼貌回应感谢最温暖的一句就是 Avec plaisir !（很乐意/不客气！），比冷冰冰的 *De rien* 更有温度！"
+      }
+    ],
+    "memoryImage": "法语最会「哄人开心」的词就在这里：faire plaisir à quelqu’un（让某人开心：Ça me fait vraiment plaisir ! 这真让我高兴！）、se faire plaisir（犒劳一下自己）、Au plaisir !（期待再会！）",
+    "simpleTip": "阳性名词。必背口语三连：Avec plaisir !（很乐意/不用谢）、Ça fait plaisir !（真让人高兴！）、prendre plaisir à + 不定式（乐于做某事）。",
+    "family": [
+      {
+        "word": "plaire",
+        "zh": "讨……喜欢、合心意",
+        "note": "同源核心动词（Ça me plaît 我喜欢）"
+      },
+      {
+        "word": "le bonheur",
+        "zh": "幸福、好运",
+        "note": "更深层持久的「幸福感」"
+      },
+      {
+        "word": "la joie",
+        "zh": "喜悦、欢欣",
+        "note": "更外露热烈的「喜悦」"
+      }
+    ]
+  },
+  "plan": {
+    "breakdown": {
+      "formula": "拉丁语 plānus（平的、平坦的）→ 平铺展开的纸面图示 → un plan（城市/地铁平面图；计划方案；电影镜头；层面）",
+      "latin": "拉丁语 plānus（平面、平坦的——同源于英语 plan、plane、plain！）",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "map (city/metro) / plan / shot (film)",
+        "note": "旅游必知区别！ 国家地图和世界地图叫 une carte，但城市街道图、地铁线路图和建筑平面图在法语里一律叫 un plan（un plan de Paris / un plan du métro）！另外口语 un bon plan 还是「超值好去处/好主意」！"
+      }
+    ],
+    "memoryImage": "把一座城市、一栋大楼或一场项目「平铺（plānus）」在一张纸上统筹一览，就是 un plan！旅游找路拿 un plan de la ville，写文章列提纲做 un plan，拍电影推近镜头拍特写是 un gros plan，朋友分享便宜机票会喊 « C’est un super bon plan ! »！",
+    "simpleTip": "阳性名词。四大实用场景：① un plan de métro / de la ville（地铁图/市区图）；② un plan d’action / de travail（行动计划/文章提纲）；③ un bon plan（口语：划算的好点子/攻略）；④ au premier plan / en arrière-plan（在前景/背景里）。",
+    "family": [
+      {
+        "word": "une carte",
+        "zh": "地图（国家/世界）；卡片；菜单",
+        "note": "与 un plan（市区/建筑平面图）的核心对照词"
+      },
+      {
+        "word": "un projet",
+        "zh": "项目、打算、规划",
+        "note": "谈「未来计划」时比 plan 更常用（avoir un projet）"
+      },
+      {
+        "word": "un plat",
+        "zh": "盘子、一道菜；平的",
+        "note": "「平坦」语义近邻词"
+      }
+    ],
+    "contrast": {
+      "title": "un plan vs une carte（都是「地图」）",
+      "items": [
+        {
+          "fr": "un plan",
+          "zh": "平面图、市区街道图、地铁线路图",
+          "diff": "用于小范围精细结构：un plan de Paris（巴黎市区图）、un plan du métro（地铁图）、le plan d’un appartement（户型图）"
+        },
+        {
+          "fr": "une carte",
+          "zh": "地理地图（国家、地区、世界）",
+          "diff": "用于宏观地理版图：une carte de France（法国地图）、une carte routière（公路地图）、une carte du monde（世界地图）"
+        }
+      ]
+    }
+  },
+  "plastique": {
+    "breakdown": {
+      "formula": "希腊语 plastikós（可揉捏塑形的，源自 plássein「塑造」）→ 拉丁语 plasticus → le plastique（塑料；作形容词「塑料的、可塑的」）",
+      "latin": "经拉丁语 plasticus 源自古希腊语 πλαστικός（原意「易于塑形的」；注意阴性 la plastique 可指「雕塑感体态/造型艺术」！）",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "plastic",
+        "note": "与英语 plastic 完全同源！环保和垃圾分类里每天都见 en plastique（塑料制的：un sac en plastique 塑料袋），法国中小学的美术手工课则叫 les arts plastiques（字面「造型艺术」！）"
+      }
+    ],
+    "memoryImage": "古希腊人把陶泥「捏出形状（plássein）」叫做 plastikós；现代化工造出加热就能任意塑形的合成材料，直接冠名 le plastique（塑料）！如今法国超市结账最常听见 « Vous voulez un sac ? »——一次性塑料袋早已全面限塑！",
+    "simpleTip": "表「塑料」时为阳性名词（un sac en plastique 塑料袋、les déchets plastiques 塑料垃圾）；作形容词男女同形（une bouteille plastique / en plastique）；阴性名词 la plastique 较少见，指「身材体态」。",
+    "family": [
+      {
+        "word": "un sac",
+        "zh": "袋子、包",
+        "note": "高频搭配（un sac en plastique）"
+      },
+      {
+        "word": "une bouteille",
+        "zh": "瓶子",
+        "note": "高频搭配（une bouteille en plastique）"
+      },
+      {
+        "word": "un déchet",
+        "zh": "垃圾、废弃物",
+        "note": "环保分类高频搭配"
+      }
+    ]
+  },
+  "plat": {
+    "breakdown": {
+      "formula": "通俗拉丁语 *plattus（扁平的，源自希腊语 platýs「宽平的」）→ 形容词 plat（平的、无气的）→ 阳性名词 un plat（大平盘 → 盘子里盛的「一道菜、主菜」）",
+      "latin": "通俗拉丁语 *plattus（与英语 flat、plate、plateau 全属同一「宽平」脉络！）",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "dish / main course / flat",
+        "note": "走进法国餐厅必懂三部曲：entrée（前菜）→ plat (principal)（主菜）→ dessert（甜点）！另外点矿泉水时服务员问 « Eau plate ou gazeuse ? »，这里的阴性形容词 plate 就是「不带气的（静态水）」！"
+      }
+    ],
+    "memoryImage": "从「扁平的」大盘子，直接借代成盘里端上桌的「一道好菜」un plat！法国小酒馆黑板上天天更新的招牌就是 le plat du jour（今日主菜/例菜）；要是轮胎漏气瘪平了，法语也叫 être à plat（没气了，还能比喻人累趴「电量耗尽」！）",
+    "simpleTip": "① 阳性名词 un plat（一道菜/主菜/大盛菜盘；注意每人面前吃饭的「小餐盘」叫 une assiette！）；② 形容词 plat / plate（平坦的、无气泡的、平淡无味的；être à plat = 没电了/精疲力竭）。",
+    "family": [
+      {
+        "word": "une assiette",
+        "zh": "个人餐盘、碟子",
+        "note": "餐桌辨析词（un plat 是盛菜大盘，une assiette 是每人吃饭的盘子）"
+      },
+      {
+        "word": "un repas",
+        "zh": "一顿饭",
+        "note": "餐饮场景搭档"
+      },
+      {
+        "word": "un dessert",
+        "zh": "甜点",
+        "note": "法餐三道式搭档"
+      }
+    ]
+  },
+  "pluie": {
+    "breakdown": {
+      "formula": "拉丁语 pluvia（雨，源自 pluere「下雨」）→ 古法语 pluie → la pluie（雨）",
+      "latin": "拉丁语 pluvia（与法语动词 pleuvoir「下雨」、形容词 pluvieux「多雨的」同源！）",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "rain / pluvial",
+        "note": "对应英语学术词 pluvial（雨水的）！日常口语里两个暖心又好记的法语成语：parler de la pluie et du beau temps（聊天气 → 闲扯家常）、après la pluie, le beau temps（雨过天晴/否极泰来）！"
+      }
+    ],
+    "memoryImage": "天空落下淅淅沥沥的水滴（la pluie），快撑开「挡雨板」un parapluie！注意在雨中走用介词 sous（sous la pluie 在雨中），就像头顶罩着一片雨幕！",
+    "simpleTip": "阴性名词。核心搭配：sous la pluie（在雨中）、une pluie fine / battante（绵绵细雨/倾盆大雨）、Il pleut（下雨了，对应的无人称动词 pleuvoir）。",
+    "family": [
+      {
+        "word": "pleuvoir",
+        "zh": "下雨（无人称 il pleut）",
+        "note": "直接同源动词"
+      },
+      {
+        "word": "un parapluie",
+        "zh": "雨伞",
+        "note": "para-（挡）+ pluie（雨）"
+      },
+      {
+        "word": "un nuage",
+        "zh": "云",
+        "note": "天气场景搭档"
+      }
+    ]
+  },
+  "pneu": {
+    "breakdown": {
+      "formula": "pneumatique（充气的，源自希腊语 pneûma「空气、气息」）的日常截短词 → un pneu（充气轮胎）",
+      "latin": "19 世纪末随着米其林等充气橡胶轮胎问世，从 bandage pneumatique 缩略成 un pneu！",
+      "parts": [
+        {
+          "piece": "pneu-",
+          "meaning": "空气、呼吸（希腊语 pneûma）",
+          "en": "pneumatic / pneumonia"
+        }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "tire / tyre / pneumatic",
+        "note": "与英语 pneumatic（气动的）同源！两大必踩坑提示：① 词首 pn- 在法语里 p 要清晰发音，读 [pnø]（不像英语把 p 吞掉）；② 复数不加 x，而是罕见地直接加 s 成 des pneus！"
+      }
+    ],
+    "memoryImage": "自行车或汽车轮子上鼓鼓囊囊「充着空气（pneu-）」的橡胶圈就是 un pneu！打气叫 gonfler un pneu，路上倒霉扎钉子爆胎叫 crever un pneu！",
+    "simpleTip": "阳性名词，读 [pnø]（发出 p！）；必记复数例外：以 -eu 结尾的名词大多加 x，唯独 un pneu → des pneus（以及 un bleu → des bleus）直接加 s！",
+    "family": [
+      {
+        "word": "une pneumonie",
+        "zh": "肺炎",
+        "note": "同源希腊词根 pneu-（呼吸/空气/肺）！"
+      },
+      {
+        "word": "une roue",
+        "zh": "车轮、轮子",
+        "note": "车辆部位搭档"
+      },
+      {
+        "word": "un vélo",
+        "zh": "自行车",
+        "note": "高频搭配场景"
+      }
+    ]
+  },
+  "pneumonie": {
+    "breakdown": {
+      "formula": "希腊语 pneúmōn（肺，源自 pneîn「呼吸」）+ -ie（病症名词后缀）→ une pneumonie（肺炎）",
+      "latin": "借自希腊语医学词 pneumonía（肺部感染；与 pneu「轮胎」共享「呼吸/空气」的希腊根！）",
+      "parts": [
+        {
+          "piece": "pneumon-",
+          "meaning": "肺（希腊语 pneúmōn）",
+          "en": "pneumonia"
+        },
+        {
+          "piece": "-ie",
+          "meaning": "阴性病症/学科后缀",
+          "en": "-ia / -y"
+        }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "pneumonia",
+        "note": "与英语 pneumonia 几乎同形！但发音大不同：英语词首的 p 不发音，而法语必须把 p 和 n 连着读出来：[pnø.mɔ.ni]！"
+      }
+    ],
+    "memoryImage": "把法语里两个 pneu- 词拴一起记：汽车靠充气（pneu）滚动，人体靠肺部呼吸（pneumon-）运转——肺发炎感染就是 une pneumonie（肺炎）！",
+    "simpleTip": "阴性名词，读 [pnø.mɔ.ni]（发词首的 p）。相关医学高频词：les poumons（肺，本土拉丁派生词）、une toux（咳嗽）、la fièvre（发烧）。",
+    "family": [
+      {
+        "word": "un pneu",
+        "zh": "轮胎",
+        "note": "同源于希腊语 pneîn（吹气/呼吸）"
+      },
+      {
+        "word": "la fièvre",
+        "zh": "发烧、高热",
+        "note": "常见伴随症状"
+      },
+      {
+        "word": "un hôpital",
+        "zh": "医院",
+        "note": "医疗关联词"
+      }
+    ]
+  },
+  "poison": {
+    "breakdown": {
+      "formula": "拉丁语 pōtiō（宾格 pōtiōnem，喝下去的药水/饮品，源自 pōtāre「饮」）→ 古法语 poison（饮剂 → 专指有害的「毒药」）",
+      "latin": "拉丁语 pōtiōnem（奇妙的双生分化：民间口语演变成 poison「毒药」，后来书面再借回原形就成了 potion「药水/魔药」！）",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "poison (🚨 单 s 读 [z]，绝别混双 ss 的 poisson 鱼！)",
+        "note": "拼写与英语 poison 完全一致，但法语里有一对世界级点餐社死陷阱：单个 s 夹在元音间读浊音 [z] 的 un poison [pwa.zɔ̃] = 毒药；双写 ss 读清音 [s] 的 un poisson [pwa.sɔ̃] = 鱼！去法国餐厅千万别把「我要吃鱼」说成 « Je veux du poison »！"
+      }
+    ],
+    "memoryImage": "记住这对「一字母之差，生与死之别」的视觉口诀：poiSSon 里有两条并排游动的 ss 小鱼（读嘶嘶的清音 [s]）；只剩一条孤零零的 s 就发嗡嗡的 [z] 变成了 poison（毒药）！",
+    "simpleTip": "阳性名词，读 [pwa.zɔ̃]（浊音 [z]）。比喻用法也常见：称讨厌麻烦的人或坏风气是 « un vrai poison »（真是个祸害/讨厌鬼）。",
+    "family": [
+      {
+        "word": "un poisson",
+        "zh": "鱼",
+        "note": "🚨 头号形近音近辨析词（双 ss 清音 [s]！）"
+      },
+      {
+        "word": "boire",
+        "zh": "喝",
+        "note": "词源原义「饮品（pōtiō）」语义关联"
+      },
+      {
+        "word": "un danger",
+        "zh": "危险",
+        "note": "安全警示关联词"
+      }
+    ],
+    "contrast": {
+      "title": "un poison vs un poisson（法语最著名的单/双 s 生死辨析！）",
+      "items": [
+        {
+          "fr": "un poison",
+          "zh": "毒药、毒物",
+          "diff": "单个 s 在元音间发浊音 [z]：[pwa.zɔ̃]（源自拉丁语 pōtiō「药液」）：Ce champignon contient un poison mortel"
+        },
+        {
+          "fr": "un poisson",
+          "zh": "鱼",
+          "diff": "双写 ss 发清音 [s]：[pwa.sɔ̃]（源自拉丁语 piscis「鱼」）：J’adore manger du poisson grillé"
+        }
+      ]
+    }
+  },
+  "poisson": {
+    "breakdown": {
+      "formula": "拉丁语 piscis（宾格 piscem，鱼）→ 古法语 peis + 后缀 -on → 现代法语 un poisson（鱼）",
+      "latin": "拉丁语 piscis（保留拉丁词干 pisc- 的词是 piscine「游泳池」——原来泳池字面竟然是「养鱼池」！）",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "fish / Pisces",
+        "note": "与英语星座 Pisces（双鱼座）和法语 piscine（游泳池）同源于拉丁语 piscis！发声务必咬清双写 ss 的清音 [s]：[pwa.sɔ̃]，千万别发成浊音 [z] 变成 poison（毒药）！"
+      }
+    ],
+    "memoryImage": "双写 ss 像两条并排摆尾的小鱼！在法国，4 月 1 日愚人节的国民游戏叫 un poisson d’avril（「四月鱼」）——小朋友会偷偷剪一只纸鱼贴在别人背上再喊 « Poisson d’avril ! »！另外顺手解锁彩蛋：une piscine（游泳池）词源上竟然也是从 piscis（鱼）来的「鱼塘」！",
+    "simpleTip": "阳性名词，读 [pwa.sɔ̃]（清音 [s]）。常用搭配：du poisson frais（鲜鱼）、un poisson rouge（金鱼，字面「红鱼」）、un poisson d’avril（愚人节玩笑）、être comme un poisson dans l’eau（如鱼得水）。",
+    "family": [
+      {
+        "word": "un poison",
+        "zh": "毒药",
+        "note": "🚨 单 s 浊音 [z] 必防混淆词！"
+      },
+      {
+        "word": "une piscine",
+        "zh": "游泳池",
+        "note": "趣味同源词（拉丁语 piscīna「养鱼池」→ 泳池！）"
+      },
+      {
+        "word": "la mer",
+        "zh": "大海",
+        "note": "食材与自然搭档"
+      }
+    ]
+  },
+  "poitrine": {
+    "breakdown": {
+      "formula": "拉丁语 pectus（胸膛，词干 pector-）→ 通俗拉丁语 *pectorīna → 古法语 peitrine → une poitrine（胸部、胸膛）",
+      "latin": "拉丁语 pectus（胸；保留拉丁原干的正式词就是 pectoral「胸部的/胸肌」！）",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "chest / breast / pectoral",
+        "note": "与英语健身词 pectorals（胸肌）同源于拉丁语 pectus！看病时说「胸口闷/胸口痛」用 avoir mal à la poitrine；在肉铺里买 de la poitrine fumée 则是「烟熏五花培根肉」！"
+      }
+    ],
+    "memoryImage": "看病、健身、逛菜场三处都会遇见它：医生听诊器贴上的位置是 la poitrine（胸膛/胸腔），深深吸一口气叫 respirer à pleine poitrine（畅快深呼吸），而法式炖菜里常放的烟熏五花肉叫 la poitrine fumée！",
+    "simpleTip": "阴性名词。就医常用表达：avoir mal à la poitrine（胸口痛）、une douleur à la poitrine（胸痛）。",
+    "family": [
+      {
+        "word": "un cœur",
+        "zh": "心脏、心",
+        "note": "胸腔内核心器官"
+      },
+      {
+        "word": "un dos",
+        "zh": "背部、后背",
+        "note": "身体前后对应部位"
+      },
+      {
+        "word": "un corps",
+        "zh": "身体",
+        "note": "身体大类词"
+      }
+    ]
+  },
+  "poivre": {
+    "breakdown": {
+      "formula": "拉丁语 piper（胡椒，经希腊语溯源至古印度梵语香料词 pippalī）→ 古法语 peivre → le poivre（胡椒）",
+      "latin": "拉丁语 piper（沿着古代丝绸与香料商路传入欧洲，演变成法语 poivre 和英语 pepper！）",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "pepper (spice)",
+        "note": "与英语 pepper 同源！但法语把「胡椒」和「甜椒」分得很清：调料瓶里撒的黑/白胡椒粉是 le poivre，菜市场里红黄绿的大甜椒/彩椒则是加了后缀的 un poivron（辣椒是 un piment）！"
+      }
+    ],
+    "memoryImage": "法餐桌上永远成双成对摆在中间的两只小瓶子就是 le sel et le poivre（盐和胡椒）！记住别跟蔬菜区的 un poivron（彩椒）混淆——名字短的 poivre 是磨成粉的胡椒，名字长的 poivron 是圆滚滚的大彩椒！",
+    "simpleTip": "阳性名词，作调味料多用部分冠词：du poivre noir / blanc（黑/白胡椒）、du sel et du poivre（盐和胡椒）；动词 poivrer = 加胡椒调味。",
+    "family": [
+      {
+        "word": "le sel",
+        "zh": "盐",
+        "note": "餐桌永恒搭档（le sel et le poivre）"
+      },
+      {
+        "word": "un poivron",
+        "zh": "甜椒、彩椒",
+        "note": "同源蔬菜（防和胡椒混淆！）"
+      },
+      {
+        "word": "une cuisine",
+        "zh": "厨房、烹饪",
+        "note": "烹饪场景词"
+      }
+    ]
+  },
+  "politique": {
+    "breakdown": {
+      "formula": "希腊语 pólis（城邦、城市）→ politikós（城邦公共事务的）→ 拉丁语 polīticus → la politique（政治、政策） / politique（政治的）",
+      "latin": "经拉丁语 polīticus 源自古希腊语 πόλις（城邦——和 métropole「大都市」、police「治安警察」同源！）",
+      "parts": [
+        {
+          "piece": "polit-",
+          "meaning": "城邦、公民公共治理（pólis）",
+          "en": "policy / politics"
+        },
+        {
+          "piece": "-ique",
+          "meaning": "学科或形容词后缀",
+          "en": "-ic / -ics"
+        }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "politics / policy / political",
+        "note": "一个法语词包圆英语三个词：politics（政治：faire de la politique 从政）、policy（政策/方针：la politique de l’entreprise 公司政策）和 political（政治的：un parti politique 政党）！"
+      }
+    ],
+    "memoryImage": "从古希腊城邦广场（pólis）的公民辩论，延伸到今天的国家大选与公共政策——记住法国人的餐桌名言或常识：la politique 既可以是宏大的「政治」，也可以是具体到一家公司、一家商店的「退换货政策（la politique de retour）」！",
+    "simpleTip": "① 阴性名词 la politique（政治；政策）；② 形容词 politique（政治的，男女同形：un homme / une femme politique 政治家）；③ 阳性名词 un politique（从政者）。",
+    "family": [
+      {
+        "word": "un État",
+        "zh": "国家、政府机构",
+        "note": "公共治理核心搭档"
+      },
+      {
+        "word": "une loi",
+        "zh": "法律、法规",
+        "note": "政治决策关联词"
+      },
+      {
+        "word": "un citoyen",
+        "zh": "公民、市民",
+        "note": "公共生活主体"
+      }
+    ]
+  },
+  "pomme": {
+    "breakdown": {
+      "formula": "拉丁语 pōmum（各种树上结的果实）→ 复数 pōma 被通俗拉丁语误解为阴性单数 → 古法语 pome → une pomme（苹果）",
+      "latin": "拉丁语 pōmum（原本泛指「水果」，所以法语把土豆叫做 pomme de terre「地下的果子」！）",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "apple / pomegranate (同源词)",
+        "note": "解开法国人为什么把土豆叫 une pomme de terre（「地苹果」）的千年谜案：因为在拉丁语和古法语里，pomme 原本泛指「圆滚滚的果实」，于是土里刨的圆果子就成了 pomme de terre，松树上掉的成了 pomme de pin（松果），连浴室喷水圆头也叫 pomme de douche（莲蓬头）！"
+      }
+    ],
+    "memoryImage": "一只红彤彤圆滚滚的 pomme 派生出整套法语生活日常：切瓣烤成经典甜点 une tarte aux pommes（苹果派），钻进泥土里变成 une pomme de terre（土豆），挂在浴室墙上变成 une pomme de douche（花洒莲蓬头）！",
+    "simpleTip": "阴性名词。必背复合词：une pomme de terre（土豆，复数 des pommes de terre）、une tarte aux pommes（苹果派）、un jus de pomme（苹果汁）、tomber dans les pommes（口语幽默表达：晕倒！）。",
+    "family": [
+      {
+        "word": "un fruit",
+        "zh": "水果",
+        "note": "上位大类词"
+      },
+      {
+        "word": "une tarte",
+        "zh": "派、水果挞",
+        "note": "法式经典搭配（tarte aux pommes）"
+      },
+      {
+        "word": "la terre",
+        "zh": "土地、泥土",
+        "note": "土豆（pomme de terre）构词搭档"
+      }
+    ]
+  },
+  "pompage": {
+    "breakdown": {
+      "formula": "pomp-（动词 pomper「用泵抽吸、泵送」）+ -age（行为/工序名词后缀）→ un pompage（抽水、泵送）",
+      "latin": "由法语 pomper（← une pompe「泵」）+ 阳性过程后缀 -age 派生",
+      "parts": [
+        {
+          "piece": "pomp-",
+          "meaning": "泵抽、抽吸（pomper）",
+          "en": "pump"
+        },
+        {
+          "piece": "-age",
+          "meaning": "阳性动作/工序名词后缀",
+          "en": "-age"
+        }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "pumping",
+        "note": "与英语 pumping 一一对应！工程和水利新闻里常见 une station de pompage（泵站/抽水站）；学生口语里动词 pomper 还有「照抄作业」的意思，所以 pompage 偶尔也调侃「生搬硬抄」！"
+      }
+    ],
+    "memoryImage": "水泵嗡嗡运转，把井水或积水一路抽送出去的整道作业工序，就是 un pompage（例如大雨积水后消防队出动抽水，或自来水厂的抽水泵站）！",
+    "simpleTip": "阳性名词（-age 派生动作名词恒阳性）；常见专业搭配：une station de pompage（抽水泵站）、le pompage de l’eau（抽水）。",
+    "family": [
+      {
+        "word": "une pompe",
+        "zh": "泵、打气筒、加油枪",
+        "note": "核心词根名词"
+      },
+      {
+        "word": "un pompier",
+        "zh": "消防员",
+        "note": "同源词（操作水泵灭火的人）"
+      },
+      {
+        "word": "l’eau",
+        "zh": "水",
+        "note": "最常泵送的对象"
+      }
+    ]
+  },
+  "pompe": {
+    "breakdown": {
+      "formula": "① 机械义 une pompe（泵、打气筒）← 中世纪荷兰语/日耳曼语 pompe（与英语 pump 同源）｜ ② 隆重仪式义 la pompe（盛大排场）← 拉丁语 pompa ← 希腊语 pompḗ（仪仗游行）",
+      "latin": "日常最常见的是「泵/打气筒/加油泵」（复数 des pompes 还是「俯卧撑」！）",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "pump / push-up / pomp",
+        "note": "一词解锁三个地道生活场景：① 水泵/打气筒/加油机（une pompe à vélo 自行车打气筒、une pompe à essence 加油站油泵）；② 复数 faire des pompes = 做俯卧撑！③ 固定成语 en grande pompe = 隆重盛大地（英语 pomp）！"
+      }
+    ],
+    "memoryImage": "先记住加油站握在手里的 pompe à essence 和给轮胎打气的 pompe à vélo；再脑补健身房里上下起伏像水泵一样推举身体——难怪法国人把「做俯卧撑」叫 faire des pompes！",
+    "simpleTip": "阴性名词。四大实用搭配：une pompe à vélo（打气筒）、une pompe à essence（加油机）、faire des pompes（做俯卧撑）、en grande pompe（盛大隆重地）。",
+    "family": [
+      {
+        "word": "un pompier",
+        "zh": "消防员",
+        "note": "pompe + -ier（字面「打水泵救火的人」）"
+      },
+      {
+        "word": "un pompage",
+        "zh": "抽水、泵送",
+        "note": "同源工序名词"
+      },
+      {
+        "word": "un pneu",
+        "zh": "轮胎",
+        "note": "打气筒高频搭配词"
+      }
+    ]
+  },
+  "pompier": {
+    "breakdown": {
+      "formula": "pompe（水泵）+ -ier（职业操作者后缀）→ 过去操作手动水泵抽水救火的人 → un pompier（消防员、救援队员）",
+      "latin": "由法语 pompe + 职业后缀 -ier 构成（全称常作 un sapeur-pompier，阴性 une pompière）",
+      "parts": [
+        {
+          "piece": "pomp-",
+          "meaning": "水泵（une pompe）",
+          "en": "pump"
+        },
+        {
+          "piece": "-ier",
+          "meaning": "职业/操作者后缀（阴性 -ière）",
+          "en": "-er"
+        }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "firefighter / fireman",
+        "note": "在法国生活一定要知道一个超实用国情：les pompiers（紧急电话 18） 不只是救火的，路上摔伤、突发晕倒、猫爬上树下不来，几乎所有紧急医疗与民生救援都是穿蓝制服的法国消防员第一时间赶到！"
+      }
+    ],
+    "memoryImage": "早年还没消防栓时，救火队员要拼命压「水泵（pompe）」往火场喷水，于是得名 un pompier！每年 7 月 14 日法国国庆前夜，巴黎和各地消防站还会举办热闹的 bal des pompiers（消防员舞会）！",
+    "simpleTip": "阳性 un pompier，阴性 une pompière；常复数泛指机构 appeler les pompiers（叫消防/急救队，法国火警与救援专线 18，欧洲通用紧急电话 112）。",
+    "family": [
+      {
+        "word": "une pompe",
+        "zh": "水泵、打气筒",
+        "note": "直接构词源头"
+      },
+      {
+        "word": "un feu",
+        "zh": "火、火灾；红绿灯",
+        "note": "灭火场景核心词"
+      },
+      {
+        "word": "un incendie",
+        "zh": "火灾、大火",
+        "note": "大型火情专业词"
+      }
+    ]
+  },
+  "pont": {
+    "breakdown": {
+      "formula": "拉丁语 pōns（宾格 pontem，桥梁、通道）→ 古法语 pont → un pont（桥；甲板；搭桥连休长假）",
+      "latin": "拉丁语 pōns / pontem（与英语 pontoon「浮桥」、法语 Pont Neuf「巴黎新桥」同源！）",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "bridge / deck / long weekend",
+        "note": "除了跨过塞纳河的「桥」（比如巴黎最古老的桥反而叫 le Pont Neuf「新桥」！）和轮船的「甲板」，法国职场每年五月挂在嘴边最开心的一句话就是 faire le pont（「搭桥连休」——周四放假就把周五请掉，一口气连休四天）！"
+      }
+    ],
+    "memoryImage": "一座拱桥跨在两岸之间，把隔开的两块地方连在一起——把塞纳河左岸右岸连起来的是 un pont，把周四公休日和周六周日连成四天爽假的法国职场绝技就叫 faire le pont！",
+    "simpleTip": "阳性名词（末尾 t 静音读 [pɔ̃]）。必记两大特色表达：faire le pont（拼假连休）和 traverser un pont（过桥）；注意别跟 un point（点/分数）读混（pont [pɔ̃] vs point [pwɛ̃]）。",
+    "family": [
+      {
+        "word": "une rivière",
+        "zh": "河流",
+        "note": "桥梁跨越的常见对象"
+      },
+      {
+        "word": "traverser",
+        "zh": "穿过、跨过",
+        "note": "过桥高频动词"
+      },
+      {
+        "word": "un jour",
+        "zh": "天、日子",
+        "note": "与 faire le pont 节假日关联"
+      }
+    ]
+  },
+  "population": {
+    "breakdown": {
+      "formula": "拉丁语 populus（人民、民众）→ 晚期拉丁语 populātiō → une population（人口、全体居民、种群）",
+      "latin": "拉丁语 populus（与法语 peuple「人民」、populaire「大众的/受欢迎的」、英语 population 全同根！）",
+      "parts": [
+        {
+          "piece": "popul-",
+          "meaning": "人民、民众（populus）",
+          "en": "people / popular"
+        },
+        {
+          "piece": "-ation",
+          "meaning": "阴性集合/抽象名词后缀",
+          "en": "-ation"
+        }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "population",
+        "note": "拼写与英语 100% 相同！在法国新闻里既常指冷冰冰的「人口数字」（une population de 68 millions d’habitants），也常带温度地指「当地百姓/居民大众」（la population locale 当地居民）！"
+      }
+    ],
+    "memoryImage": "词干 popul- 就是「人民（peuple）」的拉丁原形：统计一座城或一个国住了多少人叫 la population，而走上街头或受台风影响的普通居民统称 la population locale！",
+    "simpleTip": "阴性名词。新闻高频搭配：la population mondiale / locale（世界人口/当地居民）、l’augmentation de la population（人口增长）、la densité de population（人口密度）。",
+    "family": [
+      {
+        "word": "un habitant",
+        "zh": "居民、居住者",
+        "note": "计算具体人口数量时的可数搭档（deux millions d’habitants）"
+      },
+      {
+        "word": "populaire",
+        "zh": "大众的、受喜爱的、通俗的",
+        "note": "同源于拉丁语 populus"
+      },
+      {
+        "word": "une ville",
+        "zh": "城市",
+        "note": "地理统计常见搭档"
+      }
+    ]
+  },
+  "port": {
+    "breakdown": {
+      "formula": "① 港口义 un port ← 拉丁语 portus（避风停泊处、海港）｜ ② 佩戴/邮资义 le port ← 法语动词 porter（携带、穿戴）",
+      "latin": "一对拼写读音完全相同的双源高频词：portus（港口，派生 aéroport 机场、passeport 护照）vs porter（佩戴/运送）！",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "port / harbor; wearing; postage",
+        "note": "一次打通两套高频表达：① 海港/河港（le Vieux-Port de Marseille 马赛老港，以及电脑接口 un port USB！）；② 佩戴/穿戴（le port du casque est obligatoire 必须佩戴头盔）和网购必看的 les frais de port（运费/邮费）！"
+      }
+    ],
+    "memoryImage": "同一块招牌两个世界：一边是帆船泊岸、海鸥盘旋的马赛老港 le port（连护照 passe-port 字面都是「过关进港证」！）；另一边源自「穿戴携带（porter）」的提示牌写着 Port du masque obligatoire（须佩戴口罩）和网购结账页上的 frais de port offerts（免邮费）！",
+    "simpleTip": "阳性名词（末尾 t 静音读 [pɔʁ]）。三个日常必认识搭配：un port de pêche（渔港）、les frais de port（运费/邮费）、le port du casque / de la ceinture（佩戴头盔/系安全带）。",
+    "family": [
+      {
+        "word": "un aéroport",
+        "zh": "机场",
+        "note": "aéro-（空中）+ port（港口）→ 航空港！"
+      },
+      {
+        "word": "un passeport",
+        "zh": "护照",
+        "note": "passe-（通行）+ port（口岸港口）！"
+      },
+      {
+        "word": "porter",
+        "zh": "穿戴、携带、搬运",
+        "note": "「佩戴/邮资」义的直接源头动词"
+      }
+    ]
+  },
+  "portable": {
+    "breakdown": {
+      "formula": "port-（动词 porter「携带、拿着」）+ -able（能够被……的）→ 方便随身带着走的 → portable（便携的）→ 省略中心词成阳性名词 un portable（手机 / 笔记本电脑）",
+      "latin": "由法语 porter + -able 构成，原为 téléphone portable / ordinateur portable 的省称！",
+      "parts": [
+        {
+          "piece": "port-",
+          "meaning": "携带、拎着（porter）",
+          "en": "port / transport"
+        },
+        {
+          "piece": "-able",
+          "meaning": "能够……的",
+          "en": "-able"
+        }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "mobile phone / laptop; portable",
+        "note": "地道法语第一高频词！ 英语只把 portable 当形容词「便携的」，而法国人日常把「手机」直接简称 un portable（省掉 téléphone：J’ai oublié mon portable 我忘带手机了！），在电脑语境下也能指 un (ordinateur) portable（笔记本电脑）！"
+      }
+    ],
+    "memoryImage": "法国人嫌 *téléphone portable* 和 *ordinateur portable* 太长，索性一刀砍掉前面的名词，留下「便携的」本身当名字——兜里揣的 mon portable 通常是手机，书包里背的 mon ordinateur portable 是笔记本电脑！",
+    "simpleTip": "① 作名词恒为阳性 un portable（日常单说 90% 指手机；要明确说笔记本电脑常补全为 un ordinateur portable 或口语 un PC portable）；② 作形容词男女同形（une batterie portable 移动电源）。",
+    "family": [
+      {
+        "word": "un téléphone",
+        "zh": "电话、手机",
+        "note": "完整搭配 téléphone portable"
+      },
+      {
+        "word": "un ordinateur",
+        "zh": "电脑、计算机",
+        "note": "完整搭配 ordinateur portable"
+      },
+      {
+        "word": "porter",
+        "zh": "携带、拿、穿戴",
+        "note": "直接构词源头动词"
+      }
+    ]
+  },
+  "porte": {
+    "breakdown": {
+      "formula": "拉丁语 porta（城门、出入口，与港口 portus 同属古印欧语「通行之道」词根！）→ 古法语 porte → une porte（门、登机口、城门）",
+      "latin": "拉丁语 porta（与英语 portal「大门/入口」、法语 portail「大院门」同源！）",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "door / gate",
+        "note": "比英语 door 管得宽：家门、房门（la porte d’entrée）、机场登机口（la porte d’embarquement）、巴黎地铁外圈那一圈老地名（Porte de Versailles、Porte Maillot）全是 porte！注意「汽车车门」常专门叫 une portière！"
+      }
+    ],
+    "memoryImage": "从家门口「敲门」frapper à la porte，到机场广播找「登机口」porte 14，再到巴黎环城线昔日的城墙大门（Porte d’Orléans）——都是进出必经的 une porte！如果老板发火把人「放到门外」mettre quelqu’un à la porte，那就是「赶出门/炒鱿鱼」了！",
+    "simpleTip": "阴性名词。高频地道表达：ouvrir / fermer la porte（开/关门）、frapper à la porte（敲门）、à la porte（在门口；被开除 mettre à la porte）、une porte d’embarquement（登机口）、juste à la porte d’à côté（就在隔壁）。",
+    "family": [
+      {
+        "word": "une fenêtre",
+        "zh": "窗户",
+        "note": "建筑门窗搭档（une porte-fenêtre 落地玻璃门）"
+      },
+      {
+        "word": "une clé",
+        "zh": "钥匙",
+        "note": "开门必备搭档"
+      },
+      {
+        "word": "un port",
+        "zh": "港口",
+        "note": "远古同源兄弟（均源自「出入口/通道」根）"
+      }
+    ]
+  }
+}

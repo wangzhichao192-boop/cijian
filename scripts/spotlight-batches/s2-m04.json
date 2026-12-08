@@ -1,0 +1,1505 @@
+{
+  "ouvert": {
+    "breakdown": {
+      "formula": "ouvrir（打开）的过去分词 → ouvert（古法语 overt ← 通俗拉丁语 *opertus，由古典拉丁语 apertus「敞开的」受反义词 cooperīre「盖上」类推演变）",
+      "latin": "通俗拉丁语 *opertus（改自古典拉丁语 apertus「打开的」，受反义词 *cooperīre → couvrir 影响而词首变 o-）",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "overt",
+        "note": "直接借自古法语 overt（「公开的、不加掩饰的」），和它的反义词 covert（借自古法语 couvert「遮盖的」）在英语里保留了这对法语兄妹！"
+      },
+      {
+        "en": "overture / aperture",
+        "note": "overture 借自法语 ouverture（序曲、开端）；aperture（光圈、孔径）则直承古典拉丁语原形 apertus。"
+      }
+    ],
+    "memoryImage": "清晨推开临街咖啡馆的两扇木百叶窗：门窗敞开叫 ouvert，店铺开门营业叫 ouvert，水龙头或电视机开着也叫 ouvert，连一个人胸怀宽广、乐于接受新想法也是 un esprit ouvert！顺便记一笔奇妙语言史：它本来以 a- 开头（拉丁语 apertus），却被老对手 couvrir（盖住）悄悄同化成了 o- 开头！",
+    "simpleTip": "不规则过去分词作形容词需性数配合：ouvert / ouverte / ouverts / ouvertes。标明营业时间常用 ouvert de ... à ...，反义词是 fermé。",
+    "family": [
+      {
+        "word": "ouvrir",
+        "zh": "打开、开启、开业",
+        "relation": "词源动词",
+        "note": "ouvert 正是它的不规则过去分词"
+      },
+      {
+        "word": "une ouverture",
+        "zh": "开口、开幕、开业；开放心态",
+        "relation": "派生名词",
+        "note": "les horaires d’ouverture 营业时间"
+      },
+      {
+        "word": "rouvrir",
+        "zh": "重新打开、重新开放",
+        "relation": "派生动词",
+        "note": "re- + ouvrir，过去分词 rouvert"
+      },
+      {
+        "word": "fermé",
+        "zh": "关闭的、歇业的；封闭的",
+        "relation": "反义词",
+        "note": "门窗、店铺与心态的直接反义词"
+      },
+      {
+        "word": "couvert",
+        "zh": "被覆盖的、阴天的",
+        "relation": "历史类推词",
+        "note": "源自 couvrir，历史上反向把 apertus 染成了 *opertus"
+      }
+    ]
+  },
+  "pareil": {
+    "breakdown": {
+      "formula": "古法语 pareil ← 通俗拉丁语 *pariculus（拉丁语 pār「相等的、成对的」的指小词）",
+      "latin": "通俗拉丁语 *pariculus（源自拉丁语 pār「相等的、相配的」）",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "pair / par / peer",
+        "note": "全源于同一个拉丁语词根 pār（相等）：成双相配成 pair，高尔夫标准杆成 par，平辈同行成 peer！"
+      },
+      {
+        "en": "unparalleled",
+        "note": "同源语境记忆：法语里 sans pareil 正是「无与伦比的、举世无双的」。"
+      }
+    ],
+    "memoryImage": "把抽屉里翻出的两只袜子凑成严丝合缝的一双（pār 相等）：放在动词后或名词后，意思是「一样的、类似的」（C’est pareil！一样啦！）；一旦推到名词前面，立刻语气上扬变成惊叹「这样的、如此的」（une pareille chance 这么好的运气）！",
+    "simpleTip": "阴性双写 l 加 e：pareil → pareille（pareils / pareilles）。日常高频口语：C’est pareil !（都一样！）、Pareil pour moi !（我也是！）、pareil à（与……相似）。",
+    "family": [
+      {
+        "word": "pair",
+        "zh": "偶数的、成双的；同侪",
+        "relation": "同族词",
+        "note": "直承拉丁语 pār（un nombre pair 偶数）"
+      },
+      {
+        "word": "une paire",
+        "zh": "一双、一对、一副",
+        "relation": "同族词",
+        "note": "une paire de chaussures 一双鞋"
+      },
+      {
+        "word": "comparer",
+        "zh": "比较、对照",
+        "relation": "同族词",
+        "note": "拉丁语 com- + pār，把两样放一起比高下"
+      },
+      {
+        "word": "même",
+        "zh": "同一个、同样的",
+        "relation": "近义辨析",
+        "note": "强调同一对象或同一类别（le même livre）"
+      }
+    ],
+    "contrast": {
+      "title": "「pareil / même / semblable」辨析",
+      "items": [
+        {
+          "fr": "pareil",
+          "zh": "一样的、类似的；这样的（前置）",
+          "diff": "口语极高频，强调外观或效果几乎没差别（C’est pareil ! / pareil à），放名词前表感叹「如此的」"
+        },
+        {
+          "fr": "même",
+          "zh": "同一个、相同的",
+          "diff": "放名词前强调是「同一个对象」或「完全同款」（Nous prenons le même bus）"
+        },
+        {
+          "fr": "semblable",
+          "zh": "相似的、相像的",
+          "diff": "偏书面，指有很多共同点但不一定完全相同（semblable à）"
+        }
+      ]
+    }
+  },
+  "parisien": {
+    "breakdown": {
+      "formula": "Paris（巴黎）+ -ien（表籍贯、所属的形容词/居民后缀）→ parisien",
+      "latin": "专名 Paris + 拉丁源后缀 -ien（← 拉丁语 -iānus）",
+      "parts": [
+        {
+          "piece": "Paris",
+          "meaning": "巴黎",
+          "en": "Paris"
+        },
+        {
+          "piece": "-ien (-ienne)",
+          "meaning": "……地方的 / ……人",
+          "en": "-ian"
+        }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "Parisian",
+        "note": "一一对应（-ien ↔ -ian）！唯一要牢记的拼写差别是：法语作形容词时首字母必须小写（la vie parisienne），只有作名词指「巴黎人」时才大写（un Parisien）！"
+      }
+    ],
+    "memoryImage": "给城市名 Paris 戴上一顶表归属的 -ien 帽子：小写 parisien / parisienne 用来修饰地铁、咖啡馆、时尚和大巴黎地区（le métro parisien、la région parisienne）；把首字母 P 放大写，帽子底下就走出了一位活生生的「巴黎人」（un Parisien / une Parisienne）！",
+    "simpleTip": "大小写铁律：小写 parisien(ne) 作形容词，大写 un Parisien / une Parisienne 作居民名词；阴性双写 n 变 parisienne。",
+    "family": [
+      {
+        "word": "Paris",
+        "zh": "巴黎",
+        "relation": "词基专名",
+        "note": "法国首都"
+      },
+      {
+        "word": "francilien",
+        "zh": "法兰西岛（大巴黎）大区的；大巴黎居民",
+        "relation": "构词对照词",
+        "note": "同样加 -ien，新闻和交通广播极常用（le réseau francilien）"
+      },
+      {
+        "word": "provincial",
+        "zh": "外省的、巴黎以外地区的",
+        "relation": "反义词",
+        "note": "法国文化语境里常与 parisien 相对"
+      }
+    ]
+  },
+  "particulier": {
+    "breakdown": {
+      "formula": "拉丁语 particulāris = particula（小部分，源自 pars「部分」）+ -āris（……的）→ 法语 particulier",
+      "latin": "拉丁语 particulāris（局部的、个别的），源自 particula（小片、细部）",
+      "parts": [
+        {
+          "piece": "particul-",
+          "meaning": "一小部分（part 的指小形）",
+          "en": "particle / part"
+        },
+        {
+          "piece": "-ier",
+          "meaning": "形容词后缀",
+          "en": "-ar"
+        }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "particular",
+        "note": "同源词（-ier ↔ -ar），共享「特定的、特别的」；但法语还高频延伸出「私人的、一对一的」——un cours particulier 是「私教课/家教课」，名词 un particulier 是「个人（相对公司/中介）」，千万别硬译成「奇怪的课」！"
+      }
+    ],
+    "memoryImage": "从一大块整体（part）里切出一小份（particula）单独打上聚光灯：从众线路里单挑出某一条是「特定的（une ligne particulière）」；自带独有气质是「特别的（un charme particulier）」；只服务个人不对外公开就是「私人的、一对一的（un cours particulier 私教课、un particulier 个人房东）」！",
+    "simpleTip": "阴性加钝音符变 particulière。必记三大用法：① en particulier（尤其、特别是）；② un cours particulier（一对一私教课）；③ 租房/二手交易名词 un particulier（个人，对应中介/商家 un professionnel）。",
+    "family": [
+      {
+        "word": "une part",
+        "zh": "一份、部分",
+        "relation": "同族词",
+        "note": "源自同一拉丁词根 pars"
+      },
+      {
+        "word": "une partie",
+        "zh": "部分、一部分",
+        "relation": "同族词",
+        "note": "la plupart 大多数、en partie 部分地"
+      },
+      {
+        "word": "particulièrement",
+        "zh": "特别地、格外、尤其",
+        "relation": "派生副词",
+        "note": "高频程度副词（un film particulièrement émouvant）"
+      },
+      {
+        "word": "une particularité",
+        "zh": "特点、独特性、特质",
+        "relation": "派生名词",
+        "note": "指某人或某地与众不同之处"
+      }
+    ],
+    "contrast": {
+      "title": "「particulier / spécial / privé」辨析",
+      "items": [
+        {
+          "fr": "particulier",
+          "zh": "特定的、独特的；私人的/个人的",
+          "diff": "既指单挑出来的「某一个/特别的」，又指面向个人的「一对一、私人」（un cours particulier；en particulier）"
+        },
+        {
+          "fr": "spécial",
+          "zh": "专门的、特殊的、特设的",
+          "diff": "强调为特定目的专设，或超出寻常规格（un menu spécial 特别菜单；une occasion spéciale）"
+        },
+        {
+          "fr": "privé",
+          "zh": "私有的、私立的、不公开的",
+          "diff": "强调产权或权限归私人而非公众/政府（une école privée 私立学校；la vie privée 私生活）"
+        }
+      ]
+    }
+  },
+  "perturbateur": {
+    "breakdown": {
+      "formula": "perturber（扰乱 ← 拉丁语 per-「彻底」+ turbāre「搅乱」）+ -ateur（施动者/引发者后缀）→ perturbateur",
+      "latin": "拉丁语 perturbāre（彻底搅乱，源自 turba「骚动、人群」）+ 法语后缀 -ateur",
+      "parts": [
+        {
+          "piece": "per-",
+          "meaning": "彻底、完全",
+          "en": "per-"
+        },
+        {
+          "piece": "turb-",
+          "meaning": "搅动、骚乱（turba）",
+          "en": "perturb / turbulent / disturb"
+        },
+        {
+          "piece": "-ateur",
+          "meaning": "造成……的（人或事物）",
+          "en": "-ator"
+        }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "perturb / perturbation / disturb",
+        "note": "全部共享拉丁词根 turba（骚动、漩涡）！法语里 perturbateur 比英语更常在校园、新闻和交通播报里用来形容「捣乱的、扰乱秩序的」。"
+      }
+    ],
+    "memoryImage": "本来安安静静的教室或井井有条的行程，突然闯进一股搅局的漩涡（turba）把秩序彻底（per-）掀翻：造成混乱的突发状况是 un événement perturbateur，爱在课上起哄的刺头学生是 un élève perturbateur，直接加冠词 un perturbateur 就是「捣乱者」！",
+    "simpleTip": "阴性变化遵循 -teur → -trice：perturbateur → perturbatrice（une influence perturbatrice 干扰性影响）。既作形容词，也常直接作名词指「捣乱者」。",
+    "family": [
+      {
+        "word": "perturber",
+        "zh": "扰乱、干扰、使不安",
+        "relation": "词基动词",
+        "note": "地铁延误广播极常见：le trafic est perturbé"
+      },
+      {
+        "word": "une perturbation",
+        "zh": "干扰、交通受阻；气象扰动",
+        "relation": "派生名词",
+        "note": "天气预报和铁路公告的高频词"
+      },
+      {
+        "word": "troubler",
+        "zh": "打扰、使浑浊、使心绪不宁",
+        "relation": "同族词",
+        "note": "同源词根 turba 经通俗拉丁语 *turbulāre 演变的本土动词"
+      },
+      {
+        "word": "un trouble",
+        "zh": "紊乱、障碍、骚动",
+        "relation": "同族词",
+        "note": "如 des troubles du sommeil 睡眠障碍"
+      }
+    ]
+  },
+  "petit": {
+    "breakdown": {
+      "formula": "古法语 petit ← 高卢罗曼语表「小」的拟态词根 *pitt- / *pit-（中世纪拉丁语作 pititus）",
+      "latin": "中世纪拉丁语 pititus（源自高卢罗曼语表「微小」的词根 *pitt-）",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "petite",
+        "note": "直接借自法语阴性 petite，在英语里专指小码或娇小身形。"
+      },
+      {
+        "en": "petty",
+        "note": "假朋友提醒！英语 petty 借自古法语 petit，但词义窄化为贬义「琐碎的、心胸狭窄的」；法语 petit 则是日常最中性的「小的、年幼的」，只在修饰人且常置名词后/作表语时才带「小气」贬义！",
+        "falseFriend": true
+      }
+    ],
+    "memoryImage": "把 petit 想成法语里最温柔的迷你滤镜，几乎总紧挨在名词前面：能缩小体量（un petit village）、缩小年纪（mon petit frère 弟弟），还能软化语气、拉近亲密感（un petit café 来杯小咖啡、un petit moment 稍等一小会儿）！不过放在人名后面或吐槽别人行为时（C’est petit !），它也会露出和英语 petty 一样的「小气、狭隘」一面！",
+    "simpleTip": "BAGS 核心前置形容词，阴性 petite。注意复数不定冠词 des 遇到前置形容词通常缩为 de：de petits magasins（一些小店）。固定词组：petit à petit（渐渐地）。",
+    "family": [
+      {
+        "word": "la petitesse",
+        "zh": "狭小、渺小、小气",
+        "relation": "派生名词",
+        "note": "petit + -esse 构成的抽象名词"
+      },
+      {
+        "word": "rapetisser",
+        "zh": "缩小、变小、缩水",
+        "relation": "派生动词",
+        "note": "re- + a- + petit + -isser"
+      },
+      {
+        "word": "un petit-déjeuner",
+        "zh": "早餐",
+        "relation": "复合名词",
+        "note": "字面「小开斋饭」，复数 des petits-déjeuners"
+      },
+      {
+        "word": "grand",
+        "zh": "大的、高大的、年长的",
+        "relation": "反义词",
+        "note": "尺寸与年龄的直接反义词"
+      }
+    ]
+  },
+  "peuplé": {
+    "breakdown": {
+      "formula": "peupler（使有人居住 ← peuple「人民」← 拉丁语 populus）+ -é（过去分词后缀）→ peuplé",
+      "latin": "法语 peupler 的过去分词，词源为拉丁语 populus（人民、人群）",
+      "parts": [
+        {
+          "piece": "peupl-",
+          "meaning": "人民、居民（peuple）",
+          "en": "people / populate"
+        },
+        {
+          "piece": "-é",
+          "meaning": "过去分词形容词后缀",
+          "en": "-ed"
+        }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "populated / people",
+        "note": "同源词！都来自拉丁语 populus（人群、民众），英语 populate 正对应法语 peupler。"
+      }
+    ],
+    "memoryImage": "俯瞰一张大地图，往城镇与山谷里撒上居民（peuple）：人烟稠密的都市叫 une ville très peuplée，地广人稀的山区叫 une région peu peuplée，若是童话森林里到处是奇异生灵，也能诗意地说 une forêt peuplée d’oiseaux（栖息着无数飞鸟的森林）！",
+    "simpleTip": "几乎总搭配程度副词说明人口密度：très peuplé（人口稠密的）、peu peuplé（人烟稀少的）、le plus peuplé（人口最多的）；接 de 表「栖息着/充满……」。",
+    "family": [
+      {
+        "word": "un peuple",
+        "zh": "民族、人民",
+        "relation": "词源名词",
+        "note": "直承拉丁语 populus"
+      },
+      {
+        "word": "peupler",
+        "zh": "使有人居住、栖息于、充斥",
+        "relation": "词基动词",
+        "note": "peuplé 正是它的过去分词"
+      },
+      {
+        "word": "une population",
+        "zh": "人口、居民群体",
+        "relation": "同族词",
+        "note": "书面借自拉丁语 populātiō"
+      },
+      {
+        "word": "surpeuplé",
+        "zh": "人口过剩的、过度拥挤的",
+        "relation": "派生形容词",
+        "note": "sur-（过度）+ peuplé"
+      },
+      {
+        "word": "dépeupler",
+        "zh": "使人口锐减、使荒芜",
+        "relation": "反义词",
+        "note": "dé-（去除）+ peupler"
+      }
+    ]
+  },
+  "plein": {
+    "breakdown": {
+      "formula": "拉丁语 plēnus（满的、充实的）→ 古法语 plein → 现代法语 plein（阴性 pleine）",
+      "latin": "拉丁语 plēnus（装满的、充盈的）",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "plenty / replenish",
+        "note": "均经古法语传自拉丁语 plēnus！replenish 对应法语 remplir（重新装满）。"
+      },
+      {
+        "en": "complete / plenary",
+        "note": "共享拉丁词根 plē-（填满）：完整到不缺一点便是 complete（法语 complet）。"
+      }
+    ],
+    "memoryImage": "端起一只注满到杯沿的玻璃杯（un verre plein）：不仅能装满水和人群（plein de monde），还能装满干劲与回忆（plein d’énergie）。把它塞到名词前配介词 en，瞬间聚焦到「正中心/最顶点」（en plein centre 正市中心、en plein été 盛夏、en plein air 露天）；口语里不变格的 plein de 更是法国人最爱的「超多、好多」（plein d’amis）！",
+    "simpleTip": "四大高频结构：① plein(e) de（充满……）；② en plein(e) + 无冠词名词（在……正中/正值，如 en pleine nuit 深夜）；③ 口语不变格 plein de（很多）；④ faire le plein（给车加满油）。",
+    "family": [
+      {
+        "word": "remplir",
+        "zh": "装满、填满、填写（表格）",
+        "relation": "同族词",
+        "note": "re- + em- + plir（← plēnus），第二组高频动词"
+      },
+      {
+        "word": "pleinement",
+        "zh": "充分地、完全地、尽情地",
+        "relation": "派生副词",
+        "note": "profiter pleinement de ses vacances 尽情享受假期"
+      },
+      {
+        "word": "complet",
+        "zh": "完整的、客满的",
+        "relation": "同族词",
+        "note": "源自同一拉丁词根 plē-（填满）"
+      },
+      {
+        "word": "vide",
+        "zh": "空的、空荡荡的",
+        "relation": "反义词",
+        "note": "容器与空间的直接反义词"
+      }
+    ],
+    "contrast": {
+      "title": "「plein / complet / rempli」辨析",
+      "items": [
+        {
+          "fr": "plein",
+          "zh": "满的、充满……的；正值……的",
+          "diff": "日常最通用，接 de 表「充满」（une salle pleine de monde），配 en 表「正中/正值」（en plein centre）"
+        },
+        {
+          "fr": "complet",
+          "zh": "完整的、满员的",
+          "diff": "侧重旅馆/列车/演出「客满售罄」（L’hôtel est complet）或套餐/信息「齐全无缺」"
+        },
+        {
+          "fr": "rempli",
+          "zh": "被装满的、填好的",
+          "diff": "remplir 的过去分词，强调「经人填装后的结果」（un formulaire rempli 填妥的表格）"
+        }
+      ]
+    }
+  },
+  "possible": {
+    "breakdown": {
+      "formula": "拉丁语 possibilis = poss-（源自 posse「能够」）+ -ibilis（可……的）→ 法语 possible",
+      "latin": "拉丁语 possibilis（可办到的、可能的），源自 posse（能够）",
+      "parts": [
+        {
+          "piece": "poss-",
+          "meaning": "能够（同 pouvoir 词源）",
+          "en": "power / potent"
+        },
+        {
+          "piece": "-ible",
+          "meaning": "能够被……的",
+          "en": "-ible"
+        }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "possible",
+        "note": "英语直接借自古法语 possible，拼写与核心意思完全一致！"
+      }
+    ],
+    "memoryImage": "拉丁语 posse（能够）生出一对高产兄弟：动词是 pouvoir，形容词就是 possible！商量事情时轻轻加上一句 « si possible »（如果方便的话），承诺全力以赴时说 « Je ferai mon possible »（我会尽我所能）；但一定要拉响语法警铃：Il est possible que 后面只认虚拟式！",
+    "simpleTip": "虚拟式铁律：Il est possible de + 动词原形，而 Il est possible que + 虚拟式（如 Il est possible qu’il pleuve）。配最高级表「尽可能……」：le plus vite possible（尽快）。",
+    "family": [
+      {
+        "word": "pouvoir",
+        "zh": "能够、可以；权力",
+        "relation": "同族词",
+        "note": "同源拉丁语 posse（经通俗拉丁语 *potēre）"
+      },
+      {
+        "word": "impossible",
+        "zh": "不可能的、办不到的",
+        "relation": "反义词",
+        "note": "im- + possible"
+      },
+      {
+        "word": "une possibilité",
+        "zh": "可能性、机会、选择",
+        "relation": "派生名词",
+        "note": "avoir la possibilité de 有机会做……"
+      },
+      {
+        "word": "probable",
+        "zh": "很可能的、十有八九的",
+        "relation": "近义辨析",
+        "note": "比 possible 概率更高"
+      }
+    ],
+    "contrast": {
+      "title": "「possible / probable」辨析",
+      "items": [
+        {
+          "fr": "possible",
+          "zh": "可能的、可行的",
+          "diff": "只说明「存在发生的机会」，概率高低不限；Il est possible que 接虚拟式"
+        },
+        {
+          "fr": "probable",
+          "zh": "很可能的、大概率的",
+          "diff": "强调「多半会发生」，可能性超过一半；肯定句 Il est probable que 通常接直陈式"
+        }
+      ]
+    }
+  },
+  "potable": {
+    "breakdown": {
+      "formula": "拉丁语 pōtābilis = pōtāre（喝、饮）+ -bilis（可……的）→ 法语 potable",
+      "latin": "拉丁语 pōtābilis（适于饮用的），源自 pōtāre（饮用）",
+      "parts": [
+        {
+          "piece": "pot-",
+          "meaning": "喝、饮（拉丁语 pōtāre）",
+          "en": "potion / potable"
+        },
+        {
+          "piece": "-able",
+          "meaning": "可……的",
+          "en": "-able"
+        }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "potable / potion",
+        "note": "完全同源！英语 potable 偏专业书面，但在法国每个公园饮水泉、火车洗手池旁天天都能看到醒目提示：Eau potable（可直饮水） / Eau non potable（非饮用水）！"
+      }
+    ],
+    "memoryImage": "拉丁语原本有两个「喝」：bibere 演变成了日常动词 boire，另一个 pōtāre 则躲进了 potable（可饮用的）和 potion（魔药水）里！走在法国街头看到喷泉写着 Eau potable 就能安心接水喝；口语里法国人还会拿它调侃「勉强能入口、还凑合」（un film potable 一部还过得去的片子）！",
+    "simpleTip": "法国出行必认标识：eau potable（直饮水）vs eau non potable（不可饮用）；口语中还可表「还过得去、勉强凑合」。",
+    "family": [
+      {
+        "word": "une potion",
+        "zh": "药水、魔药",
+        "relation": "同族词",
+        "note": "同源拉丁语 pōtāre（喝下去的药剂）"
+      },
+      {
+        "word": "boire",
+        "zh": "喝、饮",
+        "relation": "语义核心词",
+        "note": "现代法语日常动词（来自拉丁语 bibere）"
+      },
+      {
+        "word": "une boisson",
+        "zh": "饮料、饮品",
+        "relation": "语义关联词",
+        "note": "boire 的同族名词"
+      },
+      {
+        "word": "comestible",
+        "zh": "可食用的",
+        "relation": "对称搭配词",
+        "note": "液体用 potable，食物用 comestible"
+      }
+    ],
+    "contrast": {
+      "title": "「potable / comestible」辨析",
+      "items": [
+        {
+          "fr": "potable",
+          "zh": "可饮用的；（口语）还过得去的",
+          "diff": "专用于水等液体（de l’eau potable），口语可引申形容事物「勉强合格」"
+        },
+        {
+          "fr": "comestible",
+          "zh": "可食用的",
+          "diff": "专用于固体食物、菌菇或植物（un champignon comestible 食用菌）"
+        }
+      ]
+    }
+  },
+  "pratique": {
+    "breakdown": {
+      "formula": "晚期拉丁语 prācticus ← 古希腊语 πρακτικός (praktikós)（重行动的、实用的，源自 πράσσω「做、行」）→ 法语 pratique",
+      "latin": "晚期拉丁语 prācticus ← 古希腊语 πρακτικός（行动的、实操的）",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "practical / practice",
+        "note": "同源且形近，但法语日常频率最高的意思往往对应英语 convenient / handy！法国人夸一个包、地铁口或软件超顺手，最常脱口而出：« C’est super pratique ! »"
+      }
+    ],
+    "memoryImage": "源头是古希腊语「动手去做」：凡是贴近实操（un exercice pratique）或者用起来省心顺手的东西，法国人都一概叫它 pratique！它还是个双面手：加个阴性冠词 la pratique 就从形容词变成名词「实践、习惯、练习」（en pratique 实际上、mettre en pratique 付诸实践）！",
+    "simpleTip": "形容词（阴阳同形）口语最常表「方便的、顺手的」（C’est pratique !）；阴性名词 une / la pratique 表「实践、练习、惯例」（en pratique 实际上 vs en théorie 理论上）。",
+    "family": [
+      {
+        "word": "pratiquer",
+        "zh": "从事（运动/爱好）、练习、实行",
+        "relation": "派生动词",
+        "note": "如 pratiquer la natation 练游泳、pratiquer une langue 练习外语"
+      },
+      {
+        "word": "pratiquement",
+        "zh": "几乎、差不多；实际上",
+        "relation": "派生副词",
+        "note": "口语常相当于 presque（Il est pratiquement midi）"
+      },
+      {
+        "word": "théorique",
+        "zh": "理论的、理论上的",
+        "relation": "反义词",
+        "note": "与 pratique（实践的）成经典对子"
+      },
+      {
+        "word": "utile",
+        "zh": "有用的、有益的",
+        "relation": "近义辨析",
+        "note": "侧重「有价值/派上用场」，pratique 侧重「方便顺手」"
+      }
+    ],
+    "contrast": {
+      "title": "「pratique / utile / confortable」辨析",
+      "items": [
+        {
+          "fr": "pratique",
+          "zh": "方便的、顺手的、实用的",
+          "diff": "强调使用省事、操作便利，或偏重实操（un sac pratique；des infos pratiques）"
+        },
+        {
+          "fr": "utile",
+          "zh": "有用的、有帮助的",
+          "diff": "强调能解决问题或带来益处（un conseil très utile 一条很有用的建议）"
+        },
+        {
+          "fr": "confortable",
+          "zh": "舒适的、舒服的",
+          "diff": "强调身体感官或居住体验上的惬意（des chaussures confortables 舒服的鞋）"
+        }
+      ]
+    }
+  },
+  "précis": {
+    "breakdown": {
+      "formula": "拉丁语 praecīsus = prae-（在前面）+ -cīsus（← caedere「切、割」）→ 沿边切齐、不留模糊 → 法语 précis",
+      "latin": "拉丁语 praecīsus（截断的、简明精确的），源自 praecīdere（从前面切齐）",
+      "parts": [
+        {
+          "piece": "pré- (prae-)",
+          "meaning": "在前面、预先",
+          "en": "pre-"
+        },
+        {
+          "piece": "-cis (-cīsus)",
+          "meaning": "切割、划界（caedere）",
+          "en": "precise / incision / scissors"
+        }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "precise",
+        "note": "完全同源！同词根 -cīd- 还造出了 decide（斩断犹豫→决定）和 incision（切口），所以 précis 的画面就是「把多余废话和模糊边界一刀切齐」！"
+      }
+    ],
+    "memoryImage": "拿一把锋利的剪刀把话语里含糊拖沓的毛边咔嚓剪齐（prae-cīdere）：边界划得清清楚楚、细节毫不含糊，就是 précis！不管是具体到分钟的「八点整」（à huit heures précises），还是切中要害的回答（une réponse précise），都透着干净利落的精准感！",
+    "simpleTip": "发音牢记：阳性 précis 词尾 s 不读 [pʁe.si]，阴性 précise 读 [pʁe.siz]。报整点必记阴性复数：à neuf heures précises（九点整）。",
+    "family": [
+      {
+        "word": "préciser",
+        "zh": "明确指出、详细说明、补充清楚",
+        "relation": "派生动词",
+        "note": "Je tiens à préciser que... 我要明确说明……"
+      },
+      {
+        "word": "une précision",
+        "zh": "精确度；具体说明、补充细节",
+        "relation": "派生名词",
+        "note": "avec précision 精准地"
+      },
+      {
+        "word": "précisément",
+        "zh": "确切地、恰恰、正是",
+        "relation": "派生副词",
+        "note": "用于精准呼应前文（C’est précisément ce que je pense）"
+      },
+      {
+        "word": "décider",
+        "zh": "决定、下决心",
+        "relation": "同族词",
+        "note": "同拉丁词根 -cīdere（切）：切掉犹豫就是决定"
+      },
+      {
+        "word": "vague",
+        "zh": "模糊的、含糊不清的",
+        "relation": "反义词",
+        "note": "une idée vague 模糊的想法"
+      }
+    ],
+    "contrast": {
+      "title": "「précis / exact」辨析",
+      "items": [
+        {
+          "fr": "précis",
+          "zh": "明确的、具体的、精准的",
+          "diff": "强调细化到位、界限清晰不含糊（une question précise；à midi précis 中午十二点整）"
+        },
+        {
+          "fr": "exact",
+          "zh": "准确的、正确的、无误的",
+          "diff": "强调与事实或标准完全吻合、没有差错（la réponse exacte；C’est exact ! 没错！）"
+        }
+      ]
+    }
+  },
+  "premier": {
+    "breakdown": {
+      "formula": "古法语 premier ← 拉丁语 prīmārius（第一位的，源自 prīmus「第一」）",
+      "latin": "拉丁语 prīmārius（首位的、首要的），源自 prīmus（第一）",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "premier / premiere",
+        "note": "英语直接借自法语！包括总理（Premier ministre）和电影首映式（une première）。"
+      },
+      {
+        "en": "primary / prime",
+        "note": "与法语 primaire 同源——神奇的是，premier（口语传承）和 primaire（书面重借）其实源自同一个拉丁词 prīmārius！"
+      }
+    ],
+    "memoryImage": "拉丁语 prīmārius 走了两条路进入法语：民间口语磨圆成了天天用的 premier（第一的），书房里后来又照字面借成了 primaire（初级的、小学的）！在法国生活有两个关于 premier 的必记冷知识：每月一号一定要用序数词 le premier（le 1er mai 五月一日，二号起改基数词），而楼房里的 le premier étage 其实是中国的「二楼」（地面一楼叫 rez-de-chaussée）！",
+    "simpleTip": "阴性加钝音符变 première（复数 premiers / premières）。三大必记：① 每月 1 号用 le premier；② 法国 le premier étage = 中国二楼；③ 高频词组 au premier abord（乍一看）、la première fois（第一次）。",
+    "family": [
+      {
+        "word": "primaire",
+        "zh": "初级的、小学的、原始的",
+        "relation": "同源异形词",
+        "note": "与 premier 来自同一个拉丁词 prīmārius（l’école primaire 小学）"
+      },
+      {
+        "word": "premièrement",
+        "zh": "第一、首先",
+        "relation": "派生副词",
+        "note": "列举要点时使用（premièrement..., deuxièmement...）"
+      },
+      {
+        "word": "dernier",
+        "zh": "最后的、上一个的",
+        "relation": "反义词",
+        "note": "顺序与时间上的直接反义词"
+      }
+    ]
+  },
+  "pressé": {
+    "breakdown": {
+      "formula": "presser（按压、榨取、催促 ← 拉丁语 pressāre「反复按压」）+ -é（过去分词后缀）→ pressé",
+      "latin": "法语 presser 的过去分词（源自拉丁语 pressāre < premere「压、挤」）",
+      "parts": [
+        {
+          "piece": "press-",
+          "meaning": "压、挤、催迫",
+          "en": "press"
+        },
+        {
+          "piece": "-é",
+          "meaning": "过去分词形容词后缀",
+          "en": "-ed"
+        }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "pressed (for time) / freshly squeezed",
+        "note": "与英语 pressed for time 的比喻完全一致！同时还保留「榨汁」原义：咖啡馆里点鲜榨橙汁就是 un jus d’orange pressé！"
+      }
+    ],
+    "memoryImage": "动词 presser 是用力「压、挤」：放进一只橙子一压，榨出清爽的 un jus d’orange pressé（鲜榨橙汁）；而当时钟指针在身后步步紧「逼」、把你往前推着走，你就成了 être pressé（赶时间、急不可耐）！千万记牢：说自己赶时间不能说 *Je suis urgent*，要说 « Je suis pressé(e) ! »",
+    "simpleTip": "黄金区分：人赶时间用 pressé（Je suis pressé 我赶时间、être pressé de + 不定式 迫不及待想……），事情紧急用 urgent（C’est urgent 这事很急）。咖啡馆高频点单：un citron pressé（鲜榨柠檬汁）。",
+    "family": [
+      {
+        "word": "presser",
+        "zh": "按压、榨汁、催促",
+        "relation": "词基动词",
+        "note": "Rien ne presse ! 别急，不赶时间！"
+      },
+      {
+        "word": "se presser",
+        "zh": "赶紧、匆忙、挤在一起",
+        "relation": "代动词",
+        "note": "Presse-toi ! 快点儿！"
+      },
+      {
+        "word": "une pression",
+        "zh": "压力、压强；生啤",
+        "relation": "同族词",
+        "note": "mettre la pression 施压；une bière pression 生啤"
+      },
+      {
+        "word": "urgent",
+        "zh": "紧急的、急迫的",
+        "relation": "核心辨析词",
+        "note": "专用于修饰事情，不形容人赶时间"
+      }
+    ],
+    "contrast": {
+      "title": "「pressé / urgent」辨析",
+      "items": [
+        {
+          "fr": "pressé",
+          "zh": "赶时间的、急切的；鲜榨的",
+          "diff": "修饰人表「赶时间/迫不及待」（Je suis pressé），或修饰果汁表「鲜榨的」（une orange pressée）"
+        },
+        {
+          "fr": "urgent",
+          "zh": "紧急的、刻不容缓的",
+          "diff": "只修饰事情、消息或需求（C’est urgent / un appel urgent），不能说 *Je suis urgent*"
+        }
+      ]
+    }
+  },
+  "prêt": {
+    "breakdown": {
+      "formula": "形容词 prêt ← 古法语 prest ← 晚期拉丁语 praestus（随时待命、准备就绪的，尖帽 ê 纪念脱落的 s）；名词 un prêt（贷款）← 动词 prêter（借出）",
+      "latin": "晚期拉丁语 praestus（就绪的、近在手边的）；同源名词 un prêt 源自 prêter（← 拉丁语 praestāre「提供、担保」）",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "presto",
+        "note": "音乐术语 presto（急板、迅速）经意大利语源自同一个拉丁词 praestus（随时就绪、快捷）！"
+      },
+      {
+        "en": "prêt-à-porter",
+        "note": "全球时尚界直接沿用的法语词，字面「准备好就能穿的」→ 成衣！"
+      }
+    ],
+    "memoryImage": "头顶的尖帽 ê 藏着古法语里消失的字母 s（prest ← 站在面前随时待命）：背好书包站在门边整装待发，就是 être prêt à partir（准备好出发）！同时睁大眼睛认清身旁两个双胞胎：同名阳性名词 un prêt 是「贷款、借出」，而去掉 t、换向左撇重音的 près 是「在……附近」！",
+    "simpleTip": "介词铁律：être prêt(e) à + 动词原形（准备好做某事），être prêt(e) pour + 名词（为某事准备妥当）！切勿和 près（附近）拼混，记住 prêt 阴性变 prête [pʁɛt]。",
+    "family": [
+      {
+        "word": "prêter",
+        "zh": "借出、贷给、赋予",
+        "relation": "同族词",
+        "note": "名词 un prêt（贷款）直接来自这个动词"
+      },
+      {
+        "word": "emprunter",
+        "zh": "借入、借用、走（某条路）",
+        "relation": "反义词",
+        "note": "与 prêter（借出）相对"
+      },
+      {
+        "word": "préparer",
+        "zh": "准备、筹备、做饭",
+        "relation": "语义核心词",
+        "note": "se préparer 准备的过程 → être prêt 准备好的状态"
+      },
+      {
+        "word": "près",
+        "zh": "靠近、在……附近",
+        "relation": "形近易混词",
+        "note": "près de la gare 车站附近，词源无关但极易拼混"
+      }
+    ],
+    "contrast": {
+      "title": "「prêt / près」形近辨析",
+      "items": [
+        {
+          "fr": "prêt",
+          "zh": "准备好的（形容词）；贷款（阳性名词）",
+          "diff": "带尖帽 ê 和字母 t，有阴阳性变化（prêt / prête），后接 à + 不定式或 pour + 名词"
+        },
+        {
+          "fr": "près",
+          "zh": "在附近、接近（副词/介词词组）",
+          "diff": "带钝音符 è 和字母 s，不变格，常构成 près de（在……附近）或 à peu près（大约）"
+        }
+      ]
+    }
+  },
+  "prochain": {
+    "breakdown": {
+      "formula": "古法语 prochain ← 通俗拉丁语 *propeānus（源自拉丁语 prope「在附近、接近」）",
+      "latin": "通俗拉丁语 *propeānus（近旁的、紧接着的），源自古典拉丁语 prope（靠近）",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "proximity / approach",
+        "note": "全部来自同一个拉丁词根 prope（近）：空间上离得近是 proche / proximité，时间轴上离「现在」最近的下一步就是 prochain！"
+      }
+    ],
+    "memoryImage": "站在「今天此时此刻」朝未来望去，离你最近（prope）、迎面走来的那一个就是 prochain！记住一个超好用的法语位置规律：接日历周期常放后面（la semaine prochaine 下周、l’année prochaine 明年），接车次、站点或机会常放前面（le prochain train 下一班火车、la prochaine fois 下次）！",
+    "simpleTip": "时间基准铁律：以现在往后数用 prochain（la semaine prochaine 下周）；讲过去的故事说「第二周/第二天」绝不能用 prochain，必须换 suivant（la semaine suivante）！",
+    "family": [
+      {
+        "word": "proche",
+        "zh": "近的、亲近的；亲友",
+        "relation": "同族词",
+        "note": "同源拉丁语 prope，侧重空间或关系近"
+      },
+      {
+        "word": "prochainement",
+        "zh": "不久之后、即将",
+        "relation": "派生副词",
+        "note": "电影预告片常见：Prochainement au cinéma（即将上映）"
+      },
+      {
+        "word": "la proximité",
+        "zh": "临近、附近、贴近",
+        "relation": "同族词",
+        "note": "à proximité de 在……附近；commerce de proximité 社区便民店"
+      },
+      {
+        "word": "approcher",
+        "zh": "靠近、接近",
+        "relation": "同族词",
+        "note": "ad- + proche，一步步走近"
+      },
+      {
+        "word": "suivant",
+        "zh": "接下来的、紧随其后的",
+        "relation": "核心辨析词",
+        "note": "以序列上一项或过去时间点为基准"
+      }
+    ],
+    "contrast": {
+      "title": "「prochain / suivant / proche」辨析",
+      "items": [
+        {
+          "fr": "prochain",
+          "zh": "下一个的、即将到来的（以现在为基准）",
+          "diff": "永远相对「说话此刻」而言（l’été prochain 明年夏天；le prochain bus 下一班公交）"
+        },
+        {
+          "fr": "suivant",
+          "zh": "紧随其后的、接下来的",
+          "diff": "相对列表前一项或故事里的过去某一天而言（le jour suivant 次日；la page suivante 下一页）"
+        },
+        {
+          "fr": "proche",
+          "zh": "近的、临近的、亲近的",
+          "diff": "强调空间、时间或情感距离很近（une pharmacie proche；un ami proche 挚友）"
+        }
+      ]
+    }
+  },
+  "propre": {
+    "breakdown": {
+      "formula": "半书语借自拉丁语 proprius（专属某人的、特有的）→ 法语 propre（在法语中进一步发展出「妥帖→干净整洁」义）",
+      "latin": "拉丁语 proprius（自己的、独有的）；「干净」义为法语内部由「妥帖合宜」引申发展",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "proper",
+        "note": "超级经典假朋友！英语 proper 表「恰当的、规矩的」（法语用 correct / convenable）；法语 propre 放名词后是「干净的」，放名词前是「自己的」，现代口语绝不表「恰当有礼貌」！",
+        "falseFriend": true
+      },
+      {
+        "en": "property / appropriate",
+        "note": "共享拉丁词根 proprius（归属某人自己的），对应法语 propriété（房产/财产）与 propriétaire（房东/所有者）。"
+      }
+    ],
+    "memoryImage": "propre 是法语「前后换位、意思翻篇」的教科书级代表！把它放在名词前面紧跟「我的/他的」，它立刻回归拉丁老本行——「我自己的、亲身的」（mon propre bureau 我自己的书桌、de mes propres yeux 亲眼所见）；一旦挪到名词后面或作表语，它立马拿起扫把变成「干净整洁的」（un bureau propre 一张干净的书桌）！",
+    "simpleTip": "位置分义口诀：前自己，后干净（sa propre chambre 他自己的房间 vs une chambre propre 一间干净的房间）！还有固定搭配 au sens propre（按字面意思，反义 au sens figuré）和 propre à（……特有的）。",
+    "family": [
+      {
+        "word": "la propreté",
+        "zh": "干净、整洁、卫生状况",
+        "relation": "派生名词",
+        "note": "对应「干净」这一支义项"
+      },
+      {
+        "word": "un propriétaire",
+        "zh": "房东、业主、所有者",
+        "relation": "同族词",
+        "note": "保留拉丁语 proprius「归属自己」的本义"
+      },
+      {
+        "word": "une propriété",
+        "zh": "财产、房产、庄园；属性",
+        "relation": "同族词",
+        "note": "une propriété privée 私人领地"
+      },
+      {
+        "word": "sale",
+        "zh": "脏的、不干净的",
+        "relation": "反义词",
+        "note": "与后置「干净」义直接相对"
+      },
+      {
+        "word": "impropre",
+        "zh": "不恰当的、不适合的",
+        "relation": "反义词",
+        "note": "如 de l’eau impropre à la consommation 不可饮用的水"
+      }
+    ],
+    "contrast": {
+      "title": "「propre / correct / net」辨析",
+      "items": [
+        {
+          "fr": "propre",
+          "zh": "干净的（后置）；自己的（前置）",
+          "diff": "日常说房间/衣物干净或「自己的」，不表达英语 proper「礼貌得体」的意思"
+        },
+        {
+          "fr": "correct",
+          "zh": "正确的、得体的、合乎规范的",
+          "diff": "这才是英语 proper 的真正对应词（une tenue correcte 得体的穿着；un comportement correct）"
+        },
+        {
+          "fr": "net",
+          "zh": "清晰的、利落的、净值的",
+          "diff": "强调画面清晰、回答干脆无杂质，或财务「税后净额」（une photo nette；un salaire net）"
+        }
+      ]
+    }
+  },
+  "puissant": {
+    "breakdown": {
+      "formula": "源自 pouvoir（能够）的古现在分词词干 puis-（← 通俗拉丁语 *potēre / *possēre）+ -ant → puissant",
+      "latin": "通俗拉丁语 *possentem（源自拉丁语 posse「能够、有力量」），受 pouvoir 词干 puis- 影响定型",
+      "parts": [
+        {
+          "piece": "puiss-",
+          "meaning": "能够、具备强大力量（同 je puisse）",
+          "en": "power / potent"
+        },
+        {
+          "piece": "-ant",
+          "meaning": "形容词后缀",
+          "en": "-ant"
+        }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "puissant / potent / power",
+        "note": "英语书面词 puissant 直接借自法语；power 和 potent 同出于拉丁语 posse/potis（有能力、强有力），在法语里 puissant 是极常用的日常词！"
+      }
+    ],
+    "memoryImage": "一眼认出词头的 puis-——它和 pouvoir 的虚拟式 que je puisse 同源！把「做得到」的能量推到满格就是 puissant：能形容底气雄厚的大国（un pays puissant）、马力轰鸣的引擎（un moteur puissant），也能形容席卷而来的强风或浓郁扑鼻的香气（un vent puissant、un parfum puissant）！",
+    "simpleTip": "既形容人/国家的「强大有权势」，又高频形容机器的「大功率/高性能」（un ordinateur puissant），阴性 puissante。",
+    "family": [
+      {
+        "word": "la puissance",
+        "zh": "力量、威力、功率；强国",
+        "relation": "派生名词",
+        "note": "une grande puissance 大国；la puissance d’un moteur 发动机功率"
+      },
+      {
+        "word": "pouvoir",
+        "zh": "能够、可以；权力",
+        "relation": "同族词",
+        "note": "与 puissant 共享 puis- 词干"
+      },
+      {
+        "word": "impuissant",
+        "zh": "无能为力的、无力的",
+        "relation": "反义词",
+        "note": "se sentir impuissant 感到束手无策"
+      },
+      {
+        "word": "fort",
+        "zh": "强壮的、厉害的、浓烈的",
+        "relation": "近义辨析",
+        "note": "日常更基础，puissant 更突出威势与功率"
+      }
+    ],
+    "contrast": {
+      "title": "「puissant / fort」辨析",
+      "items": [
+        {
+          "fr": "puissant",
+          "zh": "强大的、大功率的、威势惊人的",
+          "diff": "强调能量级、机械功率、药效或政治经济影响力（un moteur puissant；un État puissant）"
+        },
+        {
+          "fr": "fort",
+          "zh": "强壮的、强烈的、擅长的",
+          "diff": "日常万能词，形容体力、风声、咖啡浓度或学科强项（du café fort；être fort en maths）"
+        }
+      ]
+    }
+  },
+  "quotidien": {
+    "breakdown": {
+      "formula": "拉丁语 quotīdiānus = quot（每一个）+ diēs（天、日）+ -ānus → 法语 quotidien",
+      "latin": "拉丁语 quotīdiānus（每日的），源自 quotīdiē（每天 = quot + diēs）",
+      "parts": [
+        {
+          "piece": "quoti-",
+          "meaning": "每一个（quot）",
+          "en": "quota / quotient"
+        },
+        {
+          "piece": "di-",
+          "meaning": "日、天（diēs）",
+          "en": "diary / journal"
+        },
+        {
+          "piece": "-en",
+          "meaning": "形容词后缀",
+          "en": "-an"
+        }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "quotidian",
+        "note": "同源！英语 quotidian 是非常文绉绉的书卷词，而法语 quotidien 却是天天挂在嘴边的生活高频词——既表「每天的、日常的」，作名词还指「日常生活」和「日报」！"
+      }
+    ],
+    "memoryImage": "拆开拉丁零件：quot（每一个）+ diēs（天）= 一天接一天反复运转的日常！早上通勤叫 un trajet quotidien，过柴米油盐的小日子叫 le quotidien（在日常生活中说 au quotidien），报亭里每天清晨新印出来的《世界报》这类报纸也干脆叫 un quotidien（日报）！",
+    "simpleTip": "阴性双写 n 变 quotidienne。口语和作文的黄金高级短语：au quotidien（在日常生活中）、dans la vie quotidienne（在日常生活中）。",
+    "family": [
+      {
+        "word": "quotidiennement",
+        "zh": "每天地、日常地",
+        "relation": "派生副词",
+        "note": "quotidienne + -ment，同 tous les jours 但更书面"
+      },
+      {
+        "word": "hebdomadaire",
+        "zh": "每周的；周刊、周报",
+        "relation": "频率系列词",
+        "note": "按「周」的周期对应词"
+      },
+      {
+        "word": "mensuel",
+        "zh": "每月的；月刊",
+        "relation": "频率系列词",
+        "note": "按「月」的周期对应词（un abonnement mensuel 包月订阅）"
+      },
+      {
+        "word": "annuel",
+        "zh": "每年的、年度的",
+        "relation": "频率系列词",
+        "note": "按「年」的周期对应词"
+      },
+      {
+        "word": "un journal",
+        "zh": "报纸、新闻节目、日记",
+        "relation": "同族词",
+        "note": "同源自拉丁语 diēs（经 diurnus → jour）"
+      }
+    ],
+    "contrast": {
+      "title": "「quotidien / hebdomadaire / mensuel」周期辨析",
+      "items": [
+        {
+          "fr": "quotidien",
+          "zh": "每天的、日常的；日报 / 日常生活",
+          "diff": "周期为「天」，且作名词 le quotidien 极常指「日常生活」（au quotidien）"
+        },
+        {
+          "fr": "hebdomadaire",
+          "zh": "每周的；周刊、周报",
+          "diff": "周期为「周」（un marché hebdomadaire 每周集市）"
+        },
+        {
+          "fr": "mensuel",
+          "zh": "每月的；月刊",
+          "diff": "周期为「月」（un salaire mensuel 月薪）"
+        }
+      ]
+    }
+  },
+  "reconnu": {
+    "breakdown": {
+      "formula": "reconnaître（re-「再次」+ connaître「认识」← 拉丁语 cognōscere）的过去分词 → reconnu",
+      "latin": "法语 reconnaître 的过去分词（源自拉丁语 recognōscere = re- + cognōscere「认识、辨认」）",
+      "parts": [
+        {
+          "piece": "re-",
+          "meaning": "再次、回溯确认",
+          "en": "re-"
+        },
+        {
+          "piece": "connu",
+          "meaning": "已知的（connaître 的过去分词）",
+          "en": "known / recognize"
+        }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "recognized",
+        "note": "完美同源！同样由「再次认出（一张脸）」自然引申为「专业或官方点头认可（一份文凭、一位大师）」！"
+      }
+    ],
+    "memoryImage": "connu 只是「大家听过名字、挺出名」，但加上前缀 re- 变成 reconnu，就像是业内权威或国家机构走过来正式盖了一枚认可印章：实力经得起检验的专家叫 un chercheur reconnu（公认的学者），全国通用的证书叫 un diplôme reconnu par l’État（国家承认的文凭）！",
+    "simpleTip": "常接介词 pour（因……获认可）、par（被……承认）或 comme（被公认为……）。注意与 connu 分层：connu 偏知名度，reconnu 偏专业口碑或官方认证。",
+    "family": [
+      {
+        "word": "reconnaître",
+        "zh": "认出、承认、认可",
+        "relation": "词基动词",
+        "note": "reconnu 正是它的不规则过去分词"
+      },
+      {
+        "word": "la reconnaissance",
+        "zh": "认可、承认、辨认；感激之情",
+        "relation": "派生名词",
+        "note": "la reconnaissance faciale 人脸识别；avec reconnaissance 心怀感激"
+      },
+      {
+        "word": "connu",
+        "zh": "知名的、众所周知的",
+        "relation": "同族词",
+        "note": "connaître 的过去分词，侧重名气大小"
+      },
+      {
+        "word": "connaître",
+        "zh": "认识、熟悉、了解",
+        "relation": "词根动词",
+        "note": "不规则动词，过去分词 connu"
+      },
+      {
+        "word": "méconnu",
+        "zh": "鲜为人知的、被低估的",
+        "relation": "反义词",
+        "note": "mé-（不良/否定）+ connu"
+      }
+    ],
+    "contrast": {
+      "title": "「reconnu / connu / célèbre」辨析",
+      "items": [
+        {
+          "fr": "reconnu",
+          "zh": "公认的、获权威/官方认可的",
+          "diff": "强调实力、价值或法律效力得到专业界或官方盖章承认（un artiste reconnu；un diplôme reconnu）"
+        },
+        {
+          "fr": "connu",
+          "zh": "知名的、大家熟悉的",
+          "diff": "中性陈述「被很多人知道」，未必代表权威评价（un restaurant très connu）"
+        },
+        {
+          "fr": "célèbre",
+          "zh": "著名的、声名远扬的",
+          "diff": "知名度更高、偏经典或历史光环（un monument célèbre；un écrivain célèbre）"
+        }
+      ]
+    }
+  },
+  "recyclable": {
+    "breakdown": {
+      "formula": "recycler（re-「再次」+ cycle「循环」← 希腊语 κύκλος「圆环」）+ -able（可被……的）→ recyclable",
+      "latin": "现代法语构词：re- + cycle（← 晚期拉丁语 cyclus ← 古希腊语 κύκλος）+ -able",
+      "parts": [
+        {
+          "piece": "re-",
+          "meaning": "再次、重新",
+          "en": "re-"
+        },
+        {
+          "piece": "cycl-",
+          "meaning": "圆环、循环",
+          "en": "cycle"
+        },
+        {
+          "piece": "-able",
+          "meaning": "能够被……的",
+          "en": "-able"
+        }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "recyclable",
+        "note": "拼写与意思和英语一模一样！在法国丢垃圾时看准黄色回收桶（la poubelle jaune），专门收的就是 les déchets recyclables！"
+      }
+    ],
+    "memoryImage": "盯着垃圾分类标签上的三枚箭头圆环：re-（重新）+ cycle（绕回循环）+ -able（能够被处理）——一只塑料瓶只要还能送回生产线重生，就是 recyclable；而用旧纸重新造出来的新本子，则是过去分词 recyclé（再生纸 du papier recyclé）！",
+    "simpleTip": "分清两个只差尾缀的环保高频词：recyclable = 可以拿去回收的（看去向）；recyclé = 已经用再生材料制成的（看来源，如 du papier recyclé）。阴阳同形。",
+    "family": [
+      {
+        "word": "recycler",
+        "zh": "回收利用、循环再造",
+        "relation": "词基动词",
+        "note": "recycler le verre et le papier 回收玻璃和纸张"
+      },
+      {
+        "word": "le recyclage",
+        "zh": "回收利用、循环再生",
+        "relation": "派生名词",
+        "note": "le tri et le recyclage 垃圾分类与回收"
+      },
+      {
+        "word": "un cycle",
+        "zh": "循环、周期；自行车",
+        "relation": "词根名词",
+        "note": "le cycle de l’eau 水循环"
+      },
+      {
+        "word": "recyclé",
+        "zh": "再生的、回收制成的",
+        "relation": "派生形容词",
+        "note": "du plastique recyclé 再生塑料"
+      }
+    ],
+    "contrast": {
+      "title": "「recyclable / recyclé」辨析",
+      "items": [
+        {
+          "fr": "recyclable",
+          "zh": "可回收利用的",
+          "diff": "后缀 -able 表潜力，说明用完后可以放进回收系统（un emballage recyclable 可回收包装）"
+        },
+        {
+          "fr": "recyclé",
+          "zh": "再生的、由回收物制成的",
+          "diff": "过去分词表已完成结果，说明它本身由旧料再造而成（un cahier en papier recyclé 再生纸笔记本）"
+        }
+      ]
+    }
+  },
+  "responsable": {
+    "breakdown": {
+      "formula": "中古法语 responsable ← 古法语 respons（回应，现代 réponse ← 拉丁语 respondēre「作答、担保」）+ -able（能/须……的）",
+      "latin": "源自拉丁语 respōnsus（respondēre「回应、答复」的过去分词）+ 法语后缀 -able",
+      "parts": [
+        {
+          "piece": "respons-",
+          "meaning": "回应、答复（同 réponse）",
+          "en": "response / respond"
+        },
+        {
+          "piece": "-able",
+          "meaning": "能够或应当……的",
+          "en": "-able"
+        }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "responsible",
+        "note": "完全同源！但要注意法语里 responsable 极其高频地直接作名词，相当于英语的 manager / person in charge（如 le responsable du magasin 店长、la responsable des ventes 销售主管）！"
+      }
+    ],
+    "memoryImage": "拆开词源一看立刻透彻：respons- 就是 réponse（回应）！所谓「负责（responsable）」，字面就是「遇事站出来能作回应、兜得住结果」——夸人靠谱是有责任心的（un comportement responsable），查事故原因则是「造成……的」（être responsable d’une panne）；加个冠词 un / une responsable，就成了店里和公司里拍板管事的「负责人」！",
+    "simpleTip": "固定介词：être responsable de + 名词（掌管某事 / 对某后果负责）。阴阳同形，既可作形容词，也高频作职场名词 un / une responsable（主管、负责人）。",
+    "family": [
+      {
+        "word": "la responsabilité",
+        "zh": "责任、职责、担当",
+        "relation": "派生名词",
+        "note": "prendre ses responsabilités 承担自己的责任"
+      },
+      {
+        "word": "répondre",
+        "zh": "回答、回复、负责",
+        "relation": "同族词",
+        "note": "同拉丁词根 respondēre（répondre de 担保/对……负责）"
+      },
+      {
+        "word": "une réponse",
+        "zh": "回答、答复",
+        "relation": "同族词",
+        "note": "responsable 中的 s 保留了古法语 respons 的原貌"
+      },
+      {
+        "word": "irresponsable",
+        "zh": "不负责任的、轻率的",
+        "relation": "反义词",
+        "note": "ir- + responsable"
+      }
+    ]
+  },
+  "rouge": {
+    "breakdown": {
+      "formula": "拉丁语 rubeus（红色的、赤红的）→ 古法语 roge → 现代法语 rouge",
+      "latin": "拉丁语 rubeus（红色的）",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "rouge",
+        "note": "注意词义收窄的假朋友！英语借去 rouge 后几乎专指「腮红/胭脂」；在法语里 rouge 则是日常最基础的「红色」，涵盖红灯（feu rouge）、红酒（vin rouge）、口红（rouge à lèvres）和赤字（être dans le rouge）！",
+        "falseFriend": true
+      },
+      {
+        "en": "ruby",
+        "note": "同源拉丁词根 rub-（红），对应法语 un rubis（红宝石）。"
+      }
+    ],
+    "memoryImage": "一抹穿越两千年的拉丁鲜红（rubeus）：路口亮起让人停步的 le feu rouge（红灯），餐桌上摇晃着 un verre de vin rouge（红酒），害羞时脸颊涨红（devenir tout rouge / 动词 rougir），就连银行账户透支也和中文不谋而合地叫 être dans le rouge（陷入赤字）！",
+    "simpleTip": "颜色形容词阴阳同形、放名词后（une veste rouge）。日常高频搭配：le feu rouge（红灯）、des fruits rouges（莓果类红果）、un rouge à lèvres（口红）、être dans le rouge（赤字/透支）。",
+    "family": [
+      {
+        "word": "rougir",
+        "zh": "脸红、变红",
+        "relation": "派生动词",
+        "note": "第二组动词（elle rougit facilement 她容易脸红）"
+      },
+      {
+        "word": "la rougeur",
+        "zh": "发红、红晕、红斑",
+        "relation": "派生名词",
+        "note": "常用于形容皮肤泛红或害羞的红晕"
+      },
+      {
+        "word": "un rubis",
+        "zh": "红宝石",
+        "relation": "同族词",
+        "note": "同源拉丁词根 rub-（红）"
+      },
+      {
+        "word": "vert",
+        "zh": "绿色的；绿灯",
+        "relation": "生活配对词",
+        "note": "红绿灯搭档：feu rouge ↔ feu vert"
+      }
+    ]
+  },
+  "sale": {
+    "breakdown": {
+      "formula": "古法语 sale ← 法兰克语 *salo（浑浊的、暗淡不洁的，日耳曼语来源；与拉丁语 sāl「盐」毫无关系！）",
+      "latin": "非拉丁语词源，借自法兰克语 *salo（暗浊、不洁）；动词变位 je sale（我撒盐）才是源自 sel（盐）的巧合同形词",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "sale (discount)",
+        "note": "头号大假朋友！英语打折售卖的 sale 对应法语 les soldes / la vente，和法语 sale 半点关系都没有——法语 sale 意思是「脏的」或口语「糟糕透顶的」！",
+        "falseFriend": true
+      },
+      {
+        "en": "sallow",
+        "note": "这才是真正的日耳曼远亲！英语 sallow（面色蜡黄暗淡的）与法语 sale 同出于古代日耳曼词根 *salwa-（浑浊暗淡）。"
+      }
+    ],
+    "memoryImage": "千万别把法语 sale 当成商场大促！它源于古代法兰克语「浑浊暗淡」：放名词后面是货真价实的「脏的」（les mains sales 脏手、du linge sale 脏衣服）；一旦挪到名词前面，马上变成接地气的口语吐槽「该死的、糟糕的、讨厌的」（un sale temps 鬼天气、une sale journée 倒霉的一天）！另外擦亮眼睛别和带闭音符的 salé（咸的）搞混！",
+    "simpleTip": "位置变义 + 重音救命：① 名词后 = 脏的（un pull sale）；名词前 = 糟糕的/讨厌的（un sale caractère 坏脾气）。② sale（无音符）= 脏的，salé（带 é，源自 sel 盐）= 咸的！",
+    "family": [
+      {
+        "word": "salir",
+        "zh": "弄脏、玷污",
+        "relation": "派生动词",
+        "note": "第二组动词（Attention à ne pas salir ta chemise !）"
+      },
+      {
+        "word": "la saleté",
+        "zh": "污垢、脏东西、肮脏",
+        "relation": "派生名词",
+        "note": "sale + -té"
+      },
+      {
+        "word": "propre",
+        "zh": "干净的、整洁的",
+        "relation": "反义词",
+        "note": "名词后置「脏 ↔ 干净」的直接反义词"
+      },
+      {
+        "word": "salé",
+        "zh": "咸的；（账单）高昂的",
+        "relation": "形近易混词",
+        "note": "源自 sel（盐），与 sale 词源无关但极易拼混"
+      },
+      {
+        "word": "un solde",
+        "zh": "余额；复数 les soldes 打折季",
+        "relation": "英语假朋友对照",
+        "note": "英语 shopping sale 的真正法语对应词是 les soldes"
+      }
+    ],
+    "contrast": {
+      "title": "「sale / salé / propre」辨析",
+      "items": [
+        {
+          "fr": "sale",
+          "zh": "脏的（后置）；糟糕的（前置）",
+          "diff": "末尾无音符，阴阳同形（des chaussures sales 脏鞋；un sale temps 鬼天气）"
+        },
+        {
+          "fr": "salé",
+          "zh": "咸的；价格贵得离谱的",
+          "diff": "源自 sel（盐），末尾带闭音符 é，阴性 salée（une tarte salée 咸派；une note salée 昂贵账单）"
+        },
+        {
+          "fr": "propre",
+          "zh": "干净的（后置）；自己的（前置）",
+          "diff": "sale「脏的」的直接反义词（une assiette propre 干净盘子）"
+        }
+      ]
+    }
+  }
+}

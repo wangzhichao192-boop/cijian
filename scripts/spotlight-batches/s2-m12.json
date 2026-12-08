@@ -1,0 +1,831 @@
+{
+  "france": {
+    "breakdown": {
+      "formula": "晚期拉丁语 Francia（法兰克人的土地，源自日耳曼部族 Franci）→ 法语 la France",
+      "latin": "晚期拉丁语 Francia（法兰克人所建王国之地）",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "France / frank",
+        "note": "同源！法兰克人（Franci）的名称在古法语演变成 franc（自由的、坦率的，即英语 frank），其土地便是 la France（法国）！"
+      }
+    ],
+    "memoryImage": "法语里绝大多数以 -e 结尾的国家都是阴性（la France, l’Italie, la Chine, l’Espagne）——于是记牢固定介词规律：在/去法国用 en France，从法国来用 de France！",
+    "simpleTip": "阴性国名（la France），去/在法国一律用 en France（绝不说 à France！），来自法国用 de France（不加冠词）；但提到全法国范围或带形容词时要加冠词（la France du Sud）。",
+    "family": [
+      {
+        "word": "français",
+        "zh": "法国的、法语；法国人",
+        "note": "对应国籍与语言词"
+      },
+      {
+        "word": "francophone",
+        "zh": "讲法语的；法语区人士",
+        "note": "全球法语文化圈"
+      },
+      {
+        "word": "l’Europe",
+        "zh": "欧洲",
+        "note": "同为阴性地理专名（en Europe）"
+      }
+    ]
+  },
+  "frein": {
+    "breakdown": {
+      "formula": "拉丁语 frēnum（马衔铁、缰绳）→ 法语 un frein（刹车；阻力/束缚）",
+      "latin": "拉丁语 frēnum（勒住马嘴的嚼子）",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "refrain / brake",
+        "note": "隐藏同源！英语动词 refrain（克制、忍住不做）正来自法语/拉丁语 re- + frēnum——字面就是「拉回缰绳勒住自己」！法语 frein 则把「勒马」顺理成章升级成了汽车和自行车的「刹车」！"
+      }
+    ],
+    "memoryImage": "骑马时猛拉缰绳勒住马，骑车时一把捏紧车闸（un coup de frein 猛踩刹车）；抽象层面上，拖慢项目进展的障碍同样叫 un frein（阻力、掣肘）！",
+    "simpleTip": "阳性名词（un frein）；常用搭配：un frein à main（手刹）、mettre un frein à（给……踩刹车/加以遏制）、sans frein（毫无节制地）。",
+    "family": [
+      {
+        "word": "freiner",
+        "zh": "刹车、减速；阻碍、抑制",
+        "note": "同源核心动词"
+      },
+      {
+        "word": "la vitesse",
+        "zh": "速度",
+        "note": "行车语义关联词"
+      }
+    ]
+  },
+  "frère": {
+    "breakdown": {
+      "formula": "拉丁语 frāter（兄弟）→ 古法语 frere → 法语 un frère",
+      "latin": "拉丁语 frāter（同胞兄弟）",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "brother / fraternity",
+        "note": "英语 brother（日耳曼支）与法语 frère（拉丁支）共享原始印欧语词根 *bʰréh₂tēr；英语 fraternity（兄弟会）和法语 fraternel（兄弟般的）则直接保留了拉丁词干 frāt-！"
+      }
+    ],
+    "memoryImage": "注意法语和英语一样，un frère 不区分哥哥和弟弟！想说清楚大小，得加上形容词：mon grand frère（或 mon frère aîné 我哥哥）vs mon petit frère（我弟弟）！",
+    "simpleTip": "阳性名词（un frère）；记住法国国徽箴言 Liberté, Égalité, Fraternité 里的 Fraternité（博爱/兄弟情谊）正是 frère 的拉丁同源词！",
+    "family": [
+      {
+        "word": "une sœur",
+        "zh": "姐妹",
+        "note": "对称手足名词"
+      },
+      {
+        "word": "un jumeau",
+        "zh": "双胞胎兄弟",
+        "note": "frère jumeau（双胞胎兄弟）"
+      },
+      {
+        "word": "une famille",
+        "zh": "家庭",
+        "note": "上位亲属词"
+      }
+    ]
+  },
+  "frites": {
+    "breakdown": {
+      "formula": "pommes de terre frites（油炸的土豆）的日常省略 → les frites（炸薯条）",
+      "latin": "动词 frire（油炸，< 拉丁语 frīgere）的阴性复数过去分词名词化",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "fries / fry / fritter",
+        "note": "英语 fry / French fries 与法语 frire / frites 完全同源！因为省略的是阴性名词 pommes de terre，所以 une frite / des frites 是阴性！"
+      }
+    ],
+    "memoryImage": "小酒馆最经典的点单菜 steak-frites（牛排配薯条）和比利时名菜 moules-frites（青口配薯条）！法国口语还有句超提神的夸奖：avoir la frite（精力充沛、干劲满满，和 avoir la patate 同义！）",
+    "simpleTip": "阴性名词，通常用复数（des frites / les frites）；口语地道表达：J’ai la frite aujourd’hui !（我今天状态满格！）",
+    "family": [
+      {
+        "word": "pomme de terre",
+        "zh": "土豆、马铃薯",
+        "note": "les frites 省略掉的原主体词"
+      },
+      {
+        "word": "un steak",
+        "zh": "牛排",
+        "note": "黄金搭档 steak-frites"
+      }
+    ]
+  },
+  "fromage": {
+    "breakdown": {
+      "formula": "拉丁语 (cāseus) fōrmāticus（放进模具压制成型的奶酪）→ 古法语 formage → 字母 r/o 换位成 un fromage",
+      "latin": "晚期拉丁语 fōrmāticus（源自 fōrma「模具、形状」；意大利语至今还叫 formaggio！）",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "form / cheese",
+        "note": "超好玩冷知识！法语 fromage 竟然和 forme（形状/模具）同源！古法语原本叫 formage（装在模具里的奶酪），后来口语里 r 和 o 互换了位置变成 fromage！"
+      }
+    ],
+    "memoryImage": "看意大利语 formaggio 和法语 fromage，瞬间浮现出「把新鲜奶凝乳装进圆模具（forma）里压实」的画面！在法餐里，奶酪单独占一道菜，通常在主菜之后、甜点之前上桌（entre la poire et le fromage 饭后闲聊时分）！",
+    "simpleTip": "阳性名词（un fromage；几乎所有 -age 结尾名词都是阳性！）；说「吃点奶酪」用部分冠词 du fromage，说「多种奶酪」用 des fromages。",
+    "family": [
+      {
+        "word": "une forme",
+        "zh": "形状、模具",
+        "note": "隐藏的同源老祖宗（formage → fromage）！"
+      },
+      {
+        "word": "le lait",
+        "zh": "牛奶",
+        "note": "制作原料关联词"
+      },
+      {
+        "word": "un produit laitier",
+        "zh": "乳制品",
+        "note": "上位饮食类别"
+      }
+    ]
+  },
+  "frontière": {
+    "breakdown": {
+      "formula": "front（前额、前线）+ -ière → 面向邻国的前沿线 → une frontière（国界、边界）",
+      "latin": "古法语 frontiere（源自 front < 拉丁语 frōns「额头、正面」）",
+      "parts": [
+        {
+          "piece": "front-",
+          "meaning": "正面、前沿（额头）",
+          "en": "front"
+        },
+        {
+          "piece": "-ière",
+          "meaning": "阴性名词后缀",
+          "en": "-ier"
+        }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "frontier / border",
+        "note": "英语直接借自法语，但在现代美式英语里 frontier 偏「边疆/前沿领域」，而法语 une frontière 就是最日常的「国境线、边界（passer la frontière 过境）」！"
+      }
+    ],
+    "memoryImage": "两国「面对面（front）」碰头的那条线，就是国界 une frontière！它既能是地理国境（la frontière franco-allemande），也能比喻抽象界线（sans frontières 无国界，如 Médecins sans frontières 无国界医生）！",
+    "simpleTip": "阴性名词（une frontière）；高频搭配：passer / traverser la frontière（过境）、à la frontière（在边境地区）、sans frontières（无国界）。",
+    "family": [
+      {
+        "word": "un front",
+        "zh": "额头；前线",
+        "note": "核心同源名词"
+      },
+      {
+        "word": "un pays",
+        "zh": "国家",
+        "note": "地理核心关联词"
+      }
+    ]
+  },
+  "fruit": {
+    "breakdown": {
+      "formula": "拉丁语 frūctus（果实、收成、收益）→ 法语 un fruit",
+      "latin": "拉丁语 frūctus（源自 fruī「享用」）",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "fruit",
+        "note": "英语直接借自古法语 fruit，拼写一模一样，连「努力的成果（le fruit de son travail）」这种比喻用法都完全共享！注意法语 les fruits de mer 则是「海鲜」（字面「大海的果实」）！"
+      }
+    ],
+    "memoryImage": "篮子里水灵灵的时令水果（des fruits frais），书桌前辛苦熬出的「劳动成果（le fruit de nos efforts）」，再加上法国海边餐馆的大拼盘 un plateau de fruits de mer（海鲜拼盘）——全靠 un fruit 一词串通！",
+    "simpleTip": "阳性名词（un fruit），词尾 t 不发音读 [fʁɥi]；常记固定搭配：des fruits secs（坚果/果干）、des fruits de mer（海鲜）、un jus de fruits（果汁）。",
+    "family": [
+      {
+        "word": "un légume",
+        "zh": "蔬菜",
+        "note": "买菜必配搭档（fruits et légumes）"
+      },
+      {
+        "word": "une pomme",
+        "zh": "苹果",
+        "note": "日常高频水果"
+      },
+      {
+        "word": "une fraise",
+        "zh": "草莓",
+        "note": "常见水果"
+      }
+    ]
+  },
+  "futur": {
+    "breakdown": {
+      "formula": "拉丁语 futūrus（将要到来的、未来的）→ 法语 le futur（未来 / 将来时）",
+      "latin": "拉丁语 esse（「是、存在」）的将来分词 futūrus",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "future",
+        "note": "完全同源！记住它和 l’avenir 的微妙区别：法语语法「将来时」必用 le futur（futur simple / futur proche）；谈个人前途或感性憧憬「未来」常用 l’avenir，谈科幻时代或客观未来常说 le futur！"
+      }
+    ],
+    "memoryImage": "语法书上的 le futur proche（最近将来时 aller + 不定式）与 le futur simple（简单将来时），和电影里的科幻世界（dans le futur），以及形容词「未来的（son futur métier 他未来的职业）」——一个词全包！",
+    "simpleTip": "作名词为阳性（le futur），作形容词阴性加 e（future，常放名词前：ma future maison 我未来的家）。",
+    "family": [
+      {
+        "word": "l’avenir",
+        "zh": "未来、前途（à + venir 即将到来）",
+        "note": "与 le futur 最常对比的近义词"
+      },
+      {
+        "word": "le présent",
+        "zh": "现在；现在时",
+        "note": "时间轴与时态搭档"
+      },
+      {
+        "word": "le passé",
+        "zh": "过去；过去时",
+        "note": "时间轴与时态搭档"
+      }
+    ],
+    "contrast": {
+      "title": "le futur vs l’avenir（都叫「未来」）",
+      "items": [
+        {
+          "fr": "le futur",
+          "zh": "未来；将来时（语法）",
+          "diff": "偏客观时间概念、科幻未来及语法时态（le futur simple；dans un futur proche）"
+        },
+        {
+          "fr": "l’avenir",
+          "zh": "未来、前程、前景",
+          "diff": "偏情感与人生前途发展（penser à son avenir 思考自己的前途；à l’avenir 今后）"
+        }
+      ]
+    }
+  },
+  "garçon": {
+    "breakdown": {
+      "formula": "古法语 garçon（原指年轻随从、男童，源自日耳曼语词根）→ 现代法语 un garçon（男孩；小伙子）",
+      "latin": "古法语主格 gars / 宾格 garçon（日耳曼语源；古主格 gars 至今活在法语口语里，意为「哥们、小伙子 un gars」！）",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "boy / waiter",
+        "note": "⚠️ 实用礼仪提醒！老电影里常听人冲巴黎咖啡馆侍者喊 « Garçon ! »，但现代法国对服务员喊 Garçon 非常不礼貌，今天一律客气叫 Monsieur / Madame 或 S’il vous plaît！"
+      }
+    ],
+    "memoryImage": "操场上踢球的小男孩（un petit garçon），年轻的小伙子（un jeune garçon），以及「男侍者（un garçon de café）」这个职业名称本身依然通用——但当面招呼人家请千万喊 Monsieur！",
+    "simpleTip": "阳性名词（un garçon），注意软音符 ç 保证读 [s]（[ɡaʁ.sɔ̃]）；不要在法国餐馆冲服务员喊 Garçon !。",
+    "family": [
+      {
+        "word": "une fille",
+        "zh": "女孩；女儿",
+        "note": "最直接对称词"
+      },
+      {
+        "word": "un enfant",
+        "zh": "孩子",
+        "note": "上位词"
+      },
+      {
+        "word": "un fils",
+        "zh": "儿子",
+        "note": "亲属关系对应词"
+      }
+    ]
+  },
+  "gare": {
+    "breakdown": {
+      "formula": "动词 garer（停靠、靠泊避让）派生 → 列车停靠站 → une gare（火车站）",
+      "latin": "源自古法兰克语 *warôn（照看、守护 → 船只靠泊避风处 → 火车站），与 garder 同族！",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "train station / garage",
+        "note": "与 garage（车库，同样来自 garer 停车！）是亲兄妹！记住法语出行必分：火车站叫 une gare（大巴总站 une gare routière），地铁站和公交站叫 une station（或 un arrêt）！"
+      }
+    ],
+    "memoryImage": "火车的「大泊位」叫 une gare（Gare de Lyon 巴黎里昂火车站、Gare du Nord 巴黎北站）；顺带一记同形感叹词 Gare à… !（当心……！），源自同一个「小心看护（garer）」词根！",
+    "simpleTip": "阴性名词（une gare）；出行铁律：坐火车去 la gare，坐地铁去 la station de métro，坐公交去 l’arrêt de bus！",
+    "family": [
+      {
+        "word": "garer",
+        "zh": "停放（车辆）；se garer 停车",
+        "note": "同源动词"
+      },
+      {
+        "word": "un train",
+        "zh": "火车",
+        "note": "核心交通搭配词"
+      },
+      {
+        "word": "une station",
+        "zh": "地铁站、站点；度假胜地",
+        "note": "与 gare 明确分工的交通站点词"
+      }
+    ]
+  },
+  "gastronome": {
+    "breakdown": {
+      "formula": "gastro-（胃、饮食，希腊语 gastḗr）+ -nome（规律/行家，希腊语 nómos）→ un gastronome（美食家）",
+      "latin": "由法语 gastronomie（源自希腊语 gastronómia）反构出的指人名词",
+      "parts": [
+        {
+          "piece": "gastro-",
+          "meaning": "胃、饮食",
+          "en": "gastro-"
+        },
+        {
+          "piece": "-nome",
+          "meaning": "精通规律的行家",
+          "en": "-nome (astronome)"
+        }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "gastronome",
+        "note": "英语直接借自法语！区分法语三大「爱吃者」：gastronome（懂厨艺懂理论的美食行家）、gourmet（讲究品质细腻的品鉴家）、gourmand（贪吃嘴馋、见好吃的就停不下来的吃货）！"
+      }
+    ],
+    "memoryImage": "把法语美食三剑客排成一排：最学术讲究历史和烹饪门道的是 gastronome，最会细品红酒与佳肴风味的是 gourmet，看到甜点就两眼放光想多吃两块的是可爱吃货 gourmand！",
+    "simpleTip": "阴阳同形（un / une gastronome），多指精通美食文化与烹饪之道的专业行家。",
+    "family": [
+      {
+        "word": "une gastronomie",
+        "zh": "美食学、烹饪艺术、饮食文化",
+        "note": "核心学科/文化名词"
+      },
+      {
+        "word": "un gourmet",
+        "zh": "美食家、品鉴行家",
+        "note": "最常对比的近义词"
+      },
+      {
+        "word": "la cuisine",
+        "zh": "厨房；烹饪、菜系",
+        "note": "日常高频关联词"
+      }
+    ]
+  },
+  "gastronomie": {
+    "breakdown": {
+      "formula": "希腊语 gastḗr（胃）+ nómos（法则、艺术）→ une gastronomie（美食文化、烹饪艺术）",
+      "latin": "借自古希腊语 gastronómia（字面「治理胃的艺术」），19 世纪在法国经布里亚-萨瓦兰等名家发扬光大并传遍世界！",
+      "parts": [
+        {
+          "piece": "gastro-",
+          "meaning": "胃、饮食",
+          "en": "gastric"
+        },
+        {
+          "piece": "-nomie",
+          "meaning": "法则、学问、艺术",
+          "en": "-nomy (astronomy)"
+        }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "gastronomy",
+        "note": "完全同源！英语直接从法语借走，2010 年联合国教科文组织还将「法国美食大餐（le repas gastronomique des Français）」列入世界非物质文化遗产！"
+      }
+    ],
+    "memoryImage": "把「填饱肚子」升华成一门讲究食材、火候、餐酒搭配与餐桌礼仪的艺术（la gastronomie française 法国美食文化）——这就是 -nomie（法则/艺术）赋予饮食的浪漫高度！",
+    "simpleTip": "阴性名词（une gastronomie）；形容词 gastronomique（美食的、高档精致餐饮的，如 un restaurant gastronomique 米其林级精致餐厅）。",
+    "family": [
+      {
+        "word": "un gastronome",
+        "zh": "美食家",
+        "note": "指人派生词"
+      },
+      {
+        "word": "un gourmet",
+        "zh": "美食鉴赏家",
+        "note": "近义文化词"
+      },
+      {
+        "word": "la cuisine",
+        "zh": "烹饪、菜肴；厨房",
+        "note": "日常对应用词"
+      }
+    ]
+  },
+  "gâteau": {
+    "breakdown": {
+      "formula": "古法语 gastel / gasteau（面团糕点，多认为源自日耳曼语）→ 脱落 s 戴尖帽 â 成 un gâteau",
+      "latin": "古法语 gastel（烘烤的甜点蛋糕，尖帽 â 标记古拼写里的 s）",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "gateau / cake",
+        "note": "英语糕点界直接借用了法语原词 gateau！注意法语里 un gâteau 既指整只大蛋糕（un gâteau d’anniversaire），也常指小饼干/点心（des petits gâteaux）！"
+      }
+    ],
+    "memoryImage": "生日餐桌上插满蜡烛的巧克力蛋糕（un gâteau au chocolat），记得以 -eau 结尾的名词复数一律加 x（des gâteaux）！顺便记句地道赞叹：C’est la cerise sur le gâteau !（这真是锦上添花 / 蛋糕上的那颗樱桃！）",
+    "simpleTip": "阳性名词，复数加 x：des gâteaux；搭配口味用 au / à la / aux（un gâteau au chocolat / au citron / aux pommes）。",
+    "family": [
+      {
+        "word": "un dessert",
+        "zh": "甜点",
+        "note": "餐单上位类别"
+      },
+      {
+        "word": "une pâtisserie",
+        "zh": "糕点店；法式甜点",
+        "note": "买蛋糕的地方"
+      },
+      {
+        "word": "le chocolat",
+        "zh": "巧克力",
+        "note": "最经典搭档 gâteau au chocolat"
+      }
+    ]
+  },
+  "gauche": {
+    "breakdown": {
+      "formula": "中古法语动词 gauchir（偏斜、扭曲）派生 → 形容词/名词 gauche（左边的；笨拙的；左翼）",
+      "latin": "15 世纪起法语用 gauche 取代了源自拉丁语 sinister 的古词 senestre（因为古人把「左」与「不顺手/笨拙」联想在一起）",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "gauche / left",
+        "note": "英语直接借走了法语的比喻义 gauche（笨拙的、不善交际的），而法语本身同时用它指方向「左边（à gauche）」和政治上的「左派（la gauche）」！"
+      }
+    ],
+    "memoryImage": "记住指路三口令：tout droit（直走）、à gauche（向左）、à droite（向右）！另有个冷知识：政治里的「左派（la gauche）」和「右派（la droite）」一词，正是 1789 年法国大革命国民议会上议员们按立场分坐议长左手边和右手边而诞生、进而传遍全世界的！",
+    "simpleTip": "表方位作阴性名词（la gauche / à gauche de 在……左边），作形容词阴阳同形（la main gauche 左手；un geste gauche 笨拙的动作）；左撇子 = un gaucher / une gauchère。",
+    "family": [
+      {
+        "word": "droit",
+        "zh": "右边的；直的（à droite 向右）",
+        "note": "最直接反义方向词"
+      },
+      {
+        "word": "maladroit",
+        "zh": "笨拙的、不灵巧的",
+        "note": "对应形容词 gauche「笨拙」义的常用同义词"
+      }
+    ]
+  },
+  "gorge": {
+    "breakdown": {
+      "formula": "晚期拉丁语 gurga（咽喉、漩涡窄道）→ 法语 une gorge（喉咙、嗓子；峡谷）",
+      "latin": "晚期拉丁语 gurga（源自 gurges 吞咽口、深渊）",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "gorge / gorgeous",
+        "note": "同源！英语 gorge（峡谷；狼吞虎咽）直接借自法语 gorge——连「峡谷」都是因为两岸峭壁像「咽喉」一样收窄！法语看病说嗓子疼必用 avoir mal à la gorge！"
+      }
+    ],
+    "memoryImage": "两条超好记的画面：冬天感冒喉咙发痒（J’ai mal à la gorge 我嗓子疼），喝一大口热茶（une gorgée de thé 一口茶）；地理上两座山挤出的一线深谷也叫 des gorges（峡谷，如 les gorges du Verdon 韦尔东大峡谷）！",
+    "simpleTip": "阴性名词（une gorge）；高频看病表达：avoir mal à la gorge（嗓子疼）；地道成语：rire à gorge déployée（放声大笑）。",
+    "family": [
+      {
+        "word": "un cou",
+        "zh": "脖子、颈部（外部）",
+        "note": "区分：le cou 是外面的脖子，la gorge 是里面的喉咙/嗓子"
+      },
+      {
+        "word": "une voix",
+        "zh": "声音、嗓音",
+        "note": "语义高频关联词"
+      }
+    ]
+  },
+  "gourmet": {
+    "breakdown": {
+      "formula": "古法语 groumet（酒窖伙计、品酒行家）→ 现代法语 un gourmet（美食鉴赏家）",
+      "latin": "古法语 groumet（原指照看酒桶与品鉴葡萄酒的行家，后扩展为懂得细品佳肴的美食家）",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "gourmet",
+        "note": "英语直接整词借入法语 gourmet（包括法式不发音词尾 t！读 [ɡuʁ.mɛ]）！法语里 gourmet 强调「嘴刁会品、重质不重量」，不同于「贪吃嘴馋」的 gourmand！"
+      }
+    ],
+    "memoryImage": "端起高脚杯轻晃红酒、细细分辨菜肴里藏着哪味香料的懂行食客（un gourmet），对比扑向蛋糕塔的快乐大吃货（un gourmand）——记住 t 不发音，读 [ɡuʁ.mɛ]！",
+    "simpleTip": "阳性名词（也可用作形容词，词尾 t 静音 [ɡuʁ.mɛ]）；常与 gourmand（贪吃/爱吃甜食的人）区分。",
+    "family": [
+      {
+        "word": "un gastronome",
+        "zh": "美食学专家、美食家",
+        "note": "更偏专业与美食文化体系"
+      },
+      {
+        "word": "une gastronomie",
+        "zh": "美食文化、烹饪艺术",
+        "note": "核心饮食文化词"
+      },
+      {
+        "word": "goûter",
+        "zh": "品尝",
+        "note": "核心动作关联词"
+      }
+    ]
+  },
+  "goutte": {
+    "breakdown": {
+      "formula": "拉丁语 gutta（水滴、液滴）→ 古法语 gote → 法语 une goutte",
+      "latin": "拉丁语 gutta（一滴液体）",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "drop / gout",
+        "note": "英语痛风 gout 竟然借自法语 goutte（中世纪医学误以为痛风是体液一滴滴渗入关节造成的！）；法语日常则是水珠、雨滴、眼药水，以及经典成语「压死骆驼的最后一根稻草」——法语说成 la goutte d’eau qui fait déborder le vase（让花瓶溢出的那一滴水）！"
+      }
+    ],
+    "memoryImage": "窗玻璃上滑落的一颗雨滴（une goutte de pluie），医生开的滴眼液（des gouttes pour les yeux），还有两个超形象的成语：长得一模一样叫 se ressembler comme deux gouttes d’eau（像两滴水一样完全一样）！",
+    "simpleTip": "阴性名词（une goutte）；注意和动词 goûter（品尝，有尖帽 û 且单写 t）拼写区分！地道谚语：C’est la goutte d’eau qui fait déborder le vase（忍无可忍的最后一击）。",
+    "family": [
+      {
+        "word": "la pluie",
+        "zh": "雨",
+        "note": "高频搭配 une goutte de pluie（一滴雨）"
+      },
+      {
+        "word": "une larme",
+        "zh": "眼泪",
+        "note": "常见液滴关联词"
+      }
+    ]
+  },
+  "gratitude": {
+    "breakdown": {
+      "formula": "拉丁语 grātus（感恩的、顺心的）+ -tūdō（抽象名词后缀）→ 中世纪拉丁语 grātitūdō → 法语 une gratitude",
+      "latin": "拉丁语 grātus（感激、恩惠，与 gratuit「免费的」和 agréable「愉快的」同源！）",
+      "parts": [
+        {
+          "piece": "grati-",
+          "meaning": "恩惠、感激（拉丁语 grātus）",
+          "en": "grateful"
+        },
+        {
+          "piece": "-tude",
+          "meaning": "阴性抽象名词后缀",
+          "en": "-tude"
+        }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "gratitude / grateful",
+        "note": "拼写与含义和英语 gratitude 百分百一致！法语里它语气诚挚偏书面，日常口语也常说 la reconnaissance（感激、感恩）。"
+      }
+    ],
+    "memoryImage": "收到别人真心相助后，把这份暖意郑重记在心底（exprimer sa gratitude 表达感激之情 / avec gratitude 怀着感恩之心）。",
+    "simpleTip": "阴性名词（所有 -tude 结尾名词均为阴性，如 habitude, attitude, étude）；常用搭配：éprouver / exprimer de la gratitude envers quelqu’un。",
+    "family": [
+      {
+        "word": "gratuit",
+        "zh": "免费的（源于恩赐无偿）",
+        "note": "与 gratitude 同源于拉丁语 grātus！"
+      },
+      {
+        "word": "agréable",
+        "zh": "令人愉快的",
+        "note": "同源词根 grāt-"
+      },
+      {
+        "word": "remercier",
+        "zh": "感谢",
+        "note": "高频语义关联动词"
+      }
+    ]
+  },
+  "grève": {
+    "breakdown": {
+      "formula": "古高卢语 *grava（沙砾河滩）→ 巴黎塞纳河畔的「沙滩广场 Place de Grève」→ 失业工人聚集地 → 现代法语 une grève（罢工）",
+      "latin": "巴黎市政厅前原名 Place de Grève（河滩广场），旧时待雇工人聚在此处等活儿，停工抗议也从「去沙滩广场（faire grève）」演变成「罢工」——全法语最传奇的地理词源之一！",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "strike / gravel",
+        "note": "英语 gravel（碎石沙砾）正是同源词！而法语把巴黎塞纳河那片沙砾河滩的名字永远刻进了现代社会词汇 faire grève（罢工）！"
+      }
+    ],
+    "memoryImage": "想象 19 世纪巴黎塞纳河边铺满沙砾的 Place de Grève：工人们放下工具聚在广场上讨公道 → 如今去法国旅行最怕听见的新闻播报就是 une grève des transports（交通大罢工）！",
+    "simpleTip": "阴性名词（une grève）；三大必会搭配：faire grève（罢工，不加冠词）、être en grève（正在罢工中）、un jour de grève（罢工日）。",
+    "family": [
+      {
+        "word": "un manifestant",
+        "zh": "示威游行者",
+        "note": "社会新闻高频搭档词"
+      },
+      {
+        "word": "manifester",
+        "zh": "示威游行；表露",
+        "note": "常与 faire grève 一起出现"
+      },
+      {
+        "word": "un transport",
+        "zh": "交通、运输",
+        "note": "高频组合 une grève des transports"
+      }
+    ]
+  },
+  "grippe": {
+    "breakdown": {
+      "formula": "动词 gripper（猛地抓住、卡死，日耳曼语源）→ 像一下子攫住人一样突然袭来的重病 → une grippe（流行性感冒）",
+      "latin": "源自古法兰克语 *grîpan（抓住，与英语 grip「紧握」同源！）",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "grip / flu",
+        "note": "超形象同源！英语 grip（紧紧抓住）正是同源词！流感发作快、全身酸痛高烧，仿佛被一只大手猛地一把攥住动弹不得，因此得名 la grippe！"
+      }
+    ],
+    "memoryImage": "普通小感冒打几个喷嚏叫 un rhume（伤风感冒），但要是浑身发冷高烧瘫在床上、被病毒一把攥牢（grip），那就升级成 la grippe（流感）！口语还常说 prendre quelqu’un en grippe（莫名看某人不顺眼/讨厌某人）。",
+    "simpleTip": "阴性名词（une grippe）；就医必分：attraper la grippe（得流感）vs attraper un rhume（普通着凉感冒）；se faire vacciner contre la grippe（打流感疫苗）。",
+    "family": [
+      {
+        "word": "une fièvre",
+        "zh": "发烧",
+        "note": "流感典型症状"
+      },
+      {
+        "word": "malade",
+        "zh": "生病的",
+        "note": "核心关联词"
+      }
+    ]
+  },
+  "groupe": {
+    "breakdown": {
+      "formula": "意大利语 gruppo（一团、结成一群，源自日耳曼语「团块」）→ 17 世纪借入法语 un groupe",
+      "latin": "文艺复兴时期先从意大利美术界借入（指画中聚在一起的一群人物），后来泛指一切成组的人或物",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "group / band",
+        "note": "完全同源！法语里除了「小组、人群（un groupe d’amis）」「企业集团」，说到流行音乐时 un groupe（全称 un groupe de musique）也直接指「乐队（band）」！"
+      }
+    ],
+    "memoryImage": "一群聚在一起的游客（un groupe de touristes）、舞台上吉他鼓手配合默契的摇滚乐队（un groupe de rock），以及学校里三四人围坐的小组讨论（travailler en groupe）！",
+    "simpleTip": "阳性名词（un groupe）；区分 un groupe（一群人、分组，不一定有协作目标）与 une équipe（为共同目标并肩作战的团队/球队）。",
+    "family": [
+      {
+        "word": "une équipe",
+        "zh": "团队、球队",
+        "note": "常与 groupe 对比的协作集体词"
+      },
+      {
+        "word": "une communauté",
+        "zh": "社区、群体",
+        "note": "更大范围的共同体"
+      }
+    ],
+    "contrast": {
+      "title": "un groupe vs une équipe",
+      "items": [
+        {
+          "fr": "un groupe",
+          "zh": "一群人、小组、乐队、集团",
+          "diff": "泛指聚在一起的人或分类组合，不一定分工配合（un groupe de touristes）"
+        },
+        {
+          "fr": "une équipe",
+          "zh": "团队、球队、工作班子",
+          "diff": "强调成员分工协作、共同完成目标或比赛（une équipe de football；travailler en équipe）"
+        }
+      ]
+    }
+  },
+  "guerre": {
+    "breakdown": {
+      "formula": "古法兰克语 *werra（争斗、混乱）→ 古法语 guerre（w- 规律变为 gu-）→ 法语 une guerre",
+      "latin": "日耳曼语借词（拉丁语原本的「战争」是 bellum，但在中世纪被法兰克语 *werra 取代！）",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "war / guerrilla",
+        "note": "法英超级音变密码 gu- ↔ w-！把法语开头的 gu- 换成英语 w-：guerre ↔ war、garder ↔ ward、garantie ↔ warranty！西班牙语指小词 guerrilla（游击战）也出自同一词根！"
+      }
+    ],
+    "memoryImage": "掌握 gu- ↔ w- 换头术，一瞬间把 guerre 和 war 对接上！记住历史课高频搭配：la Première / Seconde Guerre mondiale（第一/二次世界大战）、faire la guerre（打仗），反义则是 la paix（和平）！",
+    "simpleTip": "阴性名词（une guerre）；注意字母 u 不发音，读 [ɡɛʁ]；反义词是 la paix（和平），短语 en temps de guerre（战时）。",
+    "family": [
+      {
+        "word": "la paix",
+        "zh": "和平、安宁",
+        "note": "最直接反义词"
+      },
+      {
+        "word": "militaire",
+        "zh": "军事的、军队的",
+        "note": "相关核心形容词"
+      },
+      {
+        "word": "un ennemi",
+        "zh": "敌人",
+        "note": "语义关联词"
+      }
+    ]
+  },
+  "habitant": {
+    "breakdown": {
+      "formula": "habiter（居住）+ -ant（……的人）→ un habitant（居民；阴性 une habitante）",
+      "latin": "动词 habiter（拉丁语 habitāre「经常待在某处→居住」）的现在分词名词化",
+      "parts": [
+        {
+          "piece": "habit-",
+          "meaning": "居住",
+          "en": "inhabit"
+        },
+        {
+          "piece": "-ant",
+          "meaning": "指人名词后缀",
+          "en": "-ant (inhabitant)"
+        }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "inhabitant",
+        "note": "完全同源！英语多了前缀 in-（inhabitant），法语直接用 habiter + -ant，且开头 h 是哑音 h，复数必联诵：les habitants [le.z‿a.bi.tɑ̃]！"
+      }
+    ],
+    "memoryImage": "一座城市或村庄里日复一日居住（habiter）在此的街坊乡亲（les habitants du quartier 街区居民）；介绍一座城有多少人口，法语最标准句型就是 Cette ville compte 50 000 habitants！",
+    "simpleTip": "哑音 h，必省音与联诵（l’habitant / les habitants [le.z‿a.bi.tɑ̃]），阴性 une habitante。",
+    "family": [
+      {
+        "word": "habiter",
+        "zh": "居住",
+        "note": "核心动词原形"
+      },
+      {
+        "word": "une habitation",
+        "zh": "住宅、居所",
+        "note": "同源建筑名词"
+      },
+      {
+        "word": "un citoyen",
+        "zh": "公民、市民",
+        "note": "侧重法律与公共权利身份"
+      }
+    ]
+  },
+  "habitation": {
+    "breakdown": {
+      "formula": "habiter（居住）+ -ation → une habitation（住宅、住所、居住建筑）",
+      "latin": "拉丁语 habitātiō, habitātiōnem（居住处、居所）",
+      "parts": [
+        {
+          "piece": "habit-",
+          "meaning": "居住",
+          "en": "habitat / inhabit"
+        },
+        {
+          "piece": "-ation",
+          "meaning": "阴性名词后缀",
+          "en": "-ation"
+        }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "habitation / dwelling",
+        "note": "完全同源！日常聊天说「我家/房子」用 maison 或 appartement，而租房合同、保险单（assurance habitation 住房保险！）和新闻报道里一律用正式词 une habitation！"
+      }
+    ],
+    "memoryImage": "在法国租下第一套公寓办入住时，房东必催你买的那份 assurance habitation（住房保险）就是这个词最接地气的出场方式！",
+    "simpleTip": "阴性名词，哑音 h 需省音（l’habitation）；实用词组：une assurance habitation（房屋保险）、une zone d’habitation（居民住宅区）。",
+    "family": [
+      {
+        "word": "habiter",
+        "zh": "居住",
+        "note": "词源动词"
+      },
+      {
+        "word": "un habitant",
+        "zh": "居民",
+        "note": "同源指人名词"
+      },
+      {
+        "word": "un logement",
+        "zh": "住房、住所",
+        "note": "最常用的近义实用词"
+      },
+      {
+        "word": "une maison",
+        "zh": "房屋、家",
+        "note": "最日常口语词"
+      }
+    ]
+  }
+}

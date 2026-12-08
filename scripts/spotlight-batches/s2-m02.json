@@ -1,0 +1,1694 @@
+{
+  "gentil": {
+    "breakdown": {
+      "formula": "gentil ← 拉丁语 gentīlis（同氏族的、出身高贵的）",
+      "latin": "拉丁语 gentīlis（源自 gēns, gentis 氏族、家族）→ 古法语 gentil（高贵的、彬彬有礼的）→ 现代法语「友善的、亲切的、乖巧的」",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "gentle",
+        "note": "同源却是高频假朋友！英语 gentle 侧重「轻柔的、温和不粗暴的」（如 gentle breeze 微风，法语用 doux），而法语 gentil 指人「友善、热心、乖巧」（对应 kind / nice），不能拿来形容风或动作轻柔。",
+        "falseFriend": true
+      },
+      {
+        "en": "gentleman",
+        "note": "保留了古法语 gentilhomme（出身高贵的绅士）的古老义项——原意正是「有教养的名门之人」。"
+      },
+      {
+        "en": "genteel",
+        "note": "借自中世纪法语 gentil，意为「文雅有礼的、体面的」。"
+      }
+    ],
+    "memoryImage": "古罗马「同宗族（gēns）自家人」相见格外照应，中世纪成了贵族的彬彬有礼，今天褪去贵族光环，变成街头巷尾最暖心的「热心肠、真好人」。记住它的发音变脸术：阳性单数 gentil 吞掉尾音 l 读 [ʒɑ̃ti]，变阴性 gentille 立刻双写 l 发滑音 [ʒɑ̃tij]！",
+    "simpleTip": "夸人贴心常说 C’est très gentil à vous / de ta part（您/你真好）；千万别把英语 gentle（轻柔的）套过来，轻风细语要用 doux。",
+    "family": [
+      {
+        "word": "la gentillesse",
+        "zh": "友善、亲切、好意",
+        "relation": "派生名词",
+        "note": "Merci pour votre gentillesse（谢谢您的好意）。"
+      },
+      {
+        "word": "gentiment",
+        "zh": "友善地、客气地、乖乖地",
+        "relation": "派生副词",
+        "note": "répondre gentiment（温和友善地回答）。"
+      },
+      {
+        "word": "méchant",
+        "zh": "坏的、凶恶的、淘气的",
+        "relation": "反义词",
+        "note": "故事里经典对立：les gentils et les méchants（好人与坏人）。"
+      },
+      {
+        "word": "aimable",
+        "zh": "和蔼可亲的、客气的",
+        "relation": "近义词",
+        "note": "比 gentil 稍正式，常用于礼貌客套 Vous êtes bien aimable。"
+      },
+      {
+        "word": "doux",
+        "zh": "轻柔的、温和的、甜的",
+        "relation": "易混词",
+        "note": "对应英语 gentle（轻柔）的真正法语词。"
+      }
+    ],
+    "contrast": {
+      "title": "「gentil / doux / sympathique」友善与温和辨析",
+      "items": [
+        {
+          "fr": "gentil",
+          "zh": "友善的、好心肠的、乖巧的",
+          "diff": "强调人主动施善、乐于助人或小孩乖巧（Il est très gentil avec ses voisins）。"
+        },
+        {
+          "fr": "doux",
+          "zh": "柔和的、轻柔的、温和的",
+          "diff": "强调触感、声音、天气或脾气不尖锐（un vent doux 微风；une voix douce 柔和的声音），这才是英语 gentle。"
+        },
+        {
+          "fr": "sympathique",
+          "zh": "讨人喜欢的、合得来的、惬意的",
+          "diff": "口语常缩成 sympa，形容人好相处或地方氛围舒服（un collègue très sympa）。"
+        }
+      ]
+    }
+  },
+  "grand": {
+    "breakdown": {
+      "formula": "grand ← 拉丁语 grandis（高大的、年长的、宏伟的）",
+      "latin": "直接继承自拉丁语 grandis（古拉丁语中阴阳性同形，故现代法语的 grand-mère、grand-rue 等词仍保留不加 -e 的历史痕迹）",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "grand",
+        "note": "经古法语借入英语，但英语 grand 偏向「宏伟盛大」，而法语 grand 覆盖日常一切「大、高、长大了、伟大」。"
+      },
+      {
+        "en": "grandmother / grandfather",
+        "note": "英语直接套用了法语 grand-mère / grand-père 的构词方式来表示「年长一辈」。"
+      },
+      {
+        "en": "aggrandize",
+        "note": "同源词，对应法语动词 agrandir（扩大、放大）。"
+      }
+    ],
+    "memoryImage": "把 grand 想象成一把能同时往三个方向拉长的卷尺：横向撑开是空间「大」（un grand salon），纵向拉高是人「身材高」（Il est grand），放到历史和声望的尺子上则是「伟大」（un grand écrivain）。记牢词序魔法：un grand homme 是「伟人」，un homme grand 才是「高个子男人」！",
+    "simpleTip": "常放名词前；放 homme 前表「伟大」、放 homme 后表「个子高」；阳性单数遇元音或哑音 h 联诵时尾音 d 读清音 [t]（un grand ami 读 [œ̃ ɡʁɑ̃t ami]）。",
+    "family": [
+      {
+        "word": "grandir",
+        "zh": "长高、长大、壮大",
+        "relation": "派生动词",
+        "note": "第二组动词，形容孩子成长或企业发展。"
+      },
+      {
+        "word": "agrandir",
+        "zh": "扩大、放大、扩建",
+        "relation": "派生动词",
+        "note": "a- + grandir，常用于放大照片或扩建房间。"
+      },
+      {
+        "word": "la grandeur",
+        "zh": "大小、尺寸、伟大、宏伟",
+        "relation": "派生名词",
+        "note": "grandeur nature（实物原大）。"
+      },
+      {
+        "word": "petit",
+        "zh": "小的、矮的、年幼的",
+        "relation": "反义词",
+        "note": "全维度反义：les grands et les petits（大人与小孩）。"
+      },
+      {
+        "word": "grand-mère",
+        "zh": "祖母、外祖母",
+        "relation": "复合词",
+        "note": "保留古法语 grand 阴阳性同形的活化石。"
+      }
+    ],
+    "contrast": {
+      "title": "「grand / gros / haut」大与高核心辨析",
+      "items": [
+        {
+          "fr": "grand",
+          "zh": "大的、高个子的、伟大的",
+          "diff": "管平面面积大、规模大、人的身高高以及声望伟大（une grande ville；Il est grand）。"
+        },
+        {
+          "fr": "gros",
+          "zh": "粗大的、厚重的、胖的、分量重的",
+          "diff": "强调体积圆鼓鼓、分量沉或程度重（un gros livre 厚书；un gros problème 大麻烦）。"
+        },
+        {
+          "fr": "haut",
+          "zh": "（垂直高度）高的、处于高处的",
+          "diff": "管山、楼、墙、天花板的高度，绝不用来形容人的身高（une haute montagne）。"
+        }
+      ]
+    },
+    "derivedCollocations": [
+      {
+        "word": "grandir",
+        "pos": "动词",
+        "intro": "表示「长大、长高、成长变强」的日常高频搭配：",
+        "items": [
+          {
+            "fr": "grandir à la campagne",
+            "zh": "在乡下长大"
+          },
+          {
+            "fr": "Tu as beaucoup grandi !",
+            "zh": "你长高了好多！"
+          },
+          {
+            "fr": "faire grandir un projet",
+            "zh": "让一个项目发展壮大"
+          }
+        ]
+      }
+    ]
+  },
+  "gratiné": {
+    "breakdown": {
+      "formula": "gratin（焗烤焦壳/锅巴）+ -é → 焗烤至表面金黄的",
+      "latin": "动词 gratiner 的过去分词，源自名词 gratin（最初指粘在锅底要刮下来的焦香锅巴），更早来自 gratter（刮，借自法兰克语 *krattōn 抓、刮）",
+      "parts": [
+        {
+          "piece": "gratin",
+          "meaning": "焗烤菜、烤出的金黄酥皮（源自 gratter 刮）",
+          "en": "gratin"
+        },
+        {
+          "piece": "-é",
+          "meaning": "过去分词/形容词后缀（处于……状态的）",
+          "en": "-ed"
+        }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "au gratin",
+        "note": "英语美食菜单直接借用法语，指撒上奶酪或面包屑焗烤出金黄酥皮的做法（如 potatoes au gratin）。"
+      },
+      {
+        "en": "grate / scratch",
+        "note": "远亲同源，皆源于日耳曼语「刮、擦」词根，对应法语词源动词 gratter。"
+      }
+    ],
+    "memoryImage": "几百年前法国家常炖菜烧到锅底焦香，得拿勺子「刮（gratter）」下来才最香，这层焦脆锅巴就叫 gratin！后来厨师把它搬到菜表面，撒满奶酪送进烤箱焗出滋滋冒泡的金黄焦壳，就是 gratiné；口语里借「烤得太焦、火候够狠」，还衍生出「够呛、离谱到家」的幽默说法。",
+    "simpleTip": "去法国小酒馆点名菜必认：soupe à l’oignon gratinée（焗烤洋葱汤，注意与阴性 soupe 配合加 -e）；口语说 une facture gratinée 意思是「贵得离谱的账单」。",
+    "family": [
+      {
+        "word": "un gratin",
+        "zh": "焗烤菜、奶酪烤菜；精英阶层（le gratin）",
+        "relation": "同根名词",
+        "note": "经典法式家常菜 gratin dauphinois（奶油焗土豆片）。"
+      },
+      {
+        "word": "gratiner",
+        "zh": "焗烤、使表面烤出金黄焦皮",
+        "relation": "原动词",
+        "note": "faire gratiner au four（放进烤箱焗烤上色）。"
+      },
+      {
+        "word": "gratter",
+        "zh": "刮、挠、擦去",
+        "relation": "同族词",
+        "note": "gratin 的古老源头动词，如 se gratter la tête（挠头）。"
+      },
+      {
+        "word": "croustillant",
+        "zh": "酥脆的、脆香的",
+        "relation": "关联词",
+        "note": "描述焗烤焦壳或刚出炉法棍口感的高频美食词。"
+      }
+    ]
+  },
+  "gratuit": {
+    "breakdown": {
+      "formula": "gratuit ← 拉丁语 grātuītus（无偿赠予的、自愿的、无故的）",
+      "latin": "借自拉丁语 grātuītus，派生自 grātus（令人愉快的、受感恩的，同法语 grâce 恩惠）",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "gratuitous",
+        "note": "同源假朋友！英语 gratuitous 现代多带贬义，专指「无端、毫无必要的」（gratuitous violence），几乎不说「免费」；法语 gratuit 第一高频义就是「免费的（free of charge）」。",
+        "falseFriend": true
+      },
+      {
+        "en": "gratuity",
+        "note": "同源词，英语指「自愿给的小费、赏金」，底层也是拉丁语「恩惠/无偿给予」。"
+      },
+      {
+        "en": "grace / grateful",
+        "note": "同一拉丁词根 grāt-，蕴含「善意馈赠与感谢」的画面。"
+      }
+    ],
+    "memoryImage": "本来是出于一片好意（grātus）「白送不要钱」，所以进博物馆不收门票叫 entrée gratuite；但如果把「没有任何对价与缘由」挪到打人或骂人上——无缘无故动手、平白无故指责——就变成了「无端的（violence gratuite）」。",
+    "simpleTip": "千万别受英语 free 影响把「免费」说成 libre！「免费」只认 gratuit（反义 payant 收费的）；「有空/空着/自由」才用 libre。",
+    "family": [
+      {
+        "word": "gratuitement",
+        "zh": "免费地；无缘无故地",
+        "relation": "派生副词",
+        "note": "télécharger gratuitement（免费下载）。"
+      },
+      {
+        "word": "la gratuité",
+        "zh": "免费、免费制度",
+        "relation": "派生名词",
+        "note": "la gratuité des musées（博物馆免费开放政策）。"
+      },
+      {
+        "word": "payant",
+        "zh": "收费的、付费的",
+        "relation": "反义词",
+        "note": "parking payant（收费停车场）↔ parking gratuit（免费停车场）。"
+      },
+      {
+        "word": "la grâce",
+        "zh": "恩典、优雅、宽恕",
+        "relation": "同族词",
+        "note": "同源拉丁词根 grāt-，构成高频介词 grâce à（多亏了）。"
+      }
+    ],
+    "contrast": {
+      "title": "「gratuit vs libre」打破英语 free 的一词两译陷阱",
+      "items": [
+        {
+          "fr": "gratuit",
+          "zh": "免费的、不花钱的",
+          "diff": "只管钱的问题：不需要付钱（Un café gratuit；La livraison est gratuite）。"
+        },
+        {
+          "fr": "libre",
+          "zh": "自由的、有空的、空着的",
+          "diff": "管约束与占用：人有空、座位没人、身心自由（Cette place est libre ? Tu es libre ce soir ?）。"
+        }
+      ]
+    }
+  },
+  "grave": {
+    "breakdown": {
+      "formula": "grave ← 拉丁语 gravis（沉重的、严肃的、低沉的）",
+      "latin": "借自拉丁语 gravis（重的、沉重的）；与英语名词 grave（坟墓，源自古英语日耳曼语 græf「挖掘」）纯属偶然撞形，毫无词源关系",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "grave",
+        "note": "双重注意！英语名词 grave（坟墓）与法语毫无关系；英语形容词 grave 虽同源但偏书面庄重，而法语 grave 口语超高频，天天都在说 Ce n’est pas grave（没事/不要紧）。",
+        "falseFriend": true
+      },
+      {
+        "en": "gravity",
+        "note": "完全同源！拉丁语 gravitās 本指「重量→地心引力」，正点出 grave「沉甸甸」的原始意象。"
+      },
+      {
+        "en": "aggravate",
+        "note": "同源动词，对应法语 aggraver（使加重、使恶化）。"
+      }
+    ],
+    "memoryImage": "抓住拉丁语「沉甸甸的重力（gravity）」这根主轴：压在事情后果上是「严重」（un accident grave），压在表情语气上是「严肃沉重」（un ton grave），压在声带频率上是「低沉浑厚」（une voix grave），甚至连法国年轻人说「超级、太赞了」（Grave !）都像重重拍桌表示分量十足！",
+    "simpleTip": "日常救场第一神句：Ce n’est pas grave !（口语常缩成 Pas grave ! 没关系、不要紧）；说声音低沉用 une voix grave，反义高尖音是 aigu。",
+    "family": [
+      {
+        "word": "la gravité",
+        "zh": "严重性；庄重；重力、引力",
+        "relation": "派生名词",
+        "note": "把物理「重力」与事情「严重性」合于一词。"
+      },
+      {
+        "word": "gravement",
+        "zh": "严重地；庄重地",
+        "relation": "派生副词",
+        "note": "être gravement malade（身患重病）。"
+      },
+      {
+        "word": "aggraver",
+        "zh": "使加重、使恶化",
+        "relation": "派生动词",
+        "note": "la situation s’aggrave（局势在恶化）。"
+      },
+      {
+        "word": "aigu",
+        "zh": "尖锐的、高音的；急性的",
+        "relation": "反义词",
+        "note": "音调上 une voix aiguë ↔ une voix grave；重音符上 accent aigu (é) ↔ accent grave (è)。"
+      }
+    ],
+    "contrast": {
+      "title": "「grave vs sérieux」严重与严肃辨析",
+      "items": [
+        {
+          "fr": "grave",
+          "zh": "严重的、后果沉重的、低沉的",
+          "diff": "重在后果分量大或危险程度高（une erreur grave 严重错误；Ce n’est pas grave 没事），不能夸人工作认真。"
+        },
+        {
+          "fr": "sérieux",
+          "zh": "严肃的、认真的、靠谱的、不是开玩笑的",
+          "diff": "既可形容人踏实认真（un étudiant sérieux），也可问对方是不是认真的（Tu es sérieux ?）。"
+        }
+      ]
+    }
+  },
+  "gris": {
+    "breakdown": {
+      "formula": "gris ← 法兰克语 *grīs（灰色的、头发花白的）",
+      "latin": "中世纪早期借自日耳曼语（法兰克语 *grīs），用来形容黑与白之间发灰的色泽；阴性变 grise，阳性单复数同形",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "grizzly",
+        "note": "货真价实的法语借词！英语 grizzly bear（灰熊）里的 grizzly 源自古法语 gris，形容灰熊毛尖泛灰银色。"
+      },
+      {
+        "en": "grey / gray",
+        "note": "英语日常词 grey 来自另一支古日耳曼语词根，拼写和直接词源与法语 gris 不同，仅语义对应。"
+      }
+    ],
+    "memoryImage": "抬头看巴黎冬天厚厚一层铅灰云：没有明艳阳光，万物都蒙着一层淡淡烟灰——衣服是 un manteau gris，天气是 Il fait gris，连平淡无奇的日子也能叫 une vie grise；而喝了几杯小酒视线微微发蒙飘飘然，口语里也俏皮地说 être un peu gris（微醺）！",
+    "simpleTip": "表示「天气阴沉发灰」地道说法是 Il fait gris（不必说 le temps est gris）；名词「灰色」作阳性 le gris，阴性形式读出 [z] 音 grise。",
+    "family": [
+      {
+        "word": "grisâtre",
+        "zh": "发灰的、灰蒙蒙的",
+        "relation": "派生形容词",
+        "note": "后缀 -âtre 表示「带点……色调的（常略显暗淡）」。"
+      },
+      {
+        "word": "la grisaille",
+        "zh": "阴沉灰暗的天气；单调乏味",
+        "relation": "派生名词",
+        "note": "la grisaille de novembre（十一月阴沉的天气）。"
+      },
+      {
+        "word": "griser",
+        "zh": "使微醺、使陶醉、使飘飘然",
+        "relation": "派生动词",
+        "note": "le succès le grise（成功令他陶醉）。"
+      },
+      {
+        "word": "noir",
+        "zh": "黑色的",
+        "relation": "关联词",
+        "note": "颜色词家族高频搭档，与 blanc 调和即得 gris。"
+      },
+      {
+        "word": "blanc",
+        "zh": "白色的",
+        "relation": "关联词",
+        "note": "cheveux gris（花白头发）再往后就是 cheveux blancs（满头白发）。"
+      }
+    ]
+  },
+  "gros": {
+    "breakdown": {
+      "formula": "gros ← 晚期拉丁语 grossus（粗大的、肥厚的、未精加工的）",
+      "latin": "继承自晚期拉丁语 grossus；阳性单复数同形 gros（词尾 s 不发音），阴性双写 s 变 grosse [ɡʁos]",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "gross",
+        "note": "同源假朋友警告！美式英语口语 gross 常指「恶心、作呕」，而法语 gros 绝不表恶心，始终是「粗大、胖、分量重、大量」，只与英语金融词 gross（毛/总额/批发）同轨。",
+        "falseFriend": true
+      },
+      {
+        "en": "grocer / grocery",
+        "note": "意想不到的同源亲戚！源自古法语 grossier（按大宗/批发 en gros 卖货的商人），后来才演变成杂货商 grocer。"
+      }
+    ],
+    "memoryImage": "如果说 grand 是「又高又宽的大画框」，gros 就是手里掂着「沉甸甸、鼓囊囊的一大坨」：厚得像砖头的书（un gros livre）、吃到扶墙的大餐（un gros repas）、浇透街面的倾盆大雨（une grosse pluie）、压得头疼的重感冒（un gros rhume），全都在强调「分量和体积够扎实」！",
+    "simpleTip": "常放名词前（un gros problème, un gros bisou 大大的亲吻）；当面形容人胖用 gros 很冒犯；词序彩蛋：une grosse femme = 胖女人，une femme grosse（旧/口语）= 孕妇（日常请用 enceinte）。",
+    "family": [
+      {
+        "word": "grossir",
+        "zh": "发胖、变粗、放大",
+        "relation": "派生动词",
+        "note": "prendre du poids 的高频同义词：J’ai un peu grossi。"
+      },
+      {
+        "word": "la grosseur",
+        "zh": "大小、粗细；肿块",
+        "relation": "派生名词",
+        "note": "测量圆厚物体的体积尺寸。"
+      },
+      {
+        "word": "grossier",
+        "zh": "粗糙的、粗鲁无礼的",
+        "relation": "派生形容词",
+        "note": "由「未打磨的粗料」引申出「言行粗俗」。"
+      },
+      {
+        "word": "mince",
+        "zh": "苗条的、薄的、细的",
+        "relation": "反义词",
+        "note": "礼貌形容身材纤瘦或物体薄。"
+      },
+      {
+        "word": "maigre",
+        "zh": "瘦削的、清淡的、微薄的",
+        "relation": "反义词",
+        "note": "形容人偏瘦、肉瘦或餐食清淡（反义 gros / gras）。"
+      }
+    ],
+    "contrast": {
+      "title": "「gros / grand / épais」厚重体积与大小辨析",
+      "items": [
+        {
+          "fr": "gros",
+          "zh": "粗大的、胖的、分量重的、大量的",
+          "diff": "强调三维体积鼓胀或程度分量重（un gros chat；un gros travail；du gros sel 粗盐）。"
+        },
+        {
+          "fr": "grand",
+          "zh": "大的、高的、伟大的",
+          "diff": "强调面积宽敞、长度/身高高或声望大（une grande maison；un grand arbre）。"
+        },
+        {
+          "fr": "épais",
+          "zh": "厚的、浓密的",
+          "diff": "专指扁平或层状物的厚度及雾气浓密（un mur épais 厚墙；un brouillard épais 浓雾）。"
+        }
+      ]
+    }
+  },
+  "hâtif": {
+    "breakdown": {
+      "formula": "hâte（匆忙）+ -if（倾向于……的）→ 仓促的、过早的",
+      "latin": "继承自古法语 hastif，由名词 hâte（古法语 haste，借自法兰克语 *haist 急迫）+ 形容词后缀 -if 构成；字母 â 上的长音符正是古法语脱落字母 s 的印记",
+      "parts": [
+        {
+          "piece": "hât- (hâte)",
+          "meaning": "匆忙、急切（古拼 hast-）",
+          "en": "haste"
+        },
+        {
+          "piece": "-if",
+          "meaning": "形容词后缀（阴性 -ive）",
+          "en": "-ive / -y"
+        }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "hasty / haste",
+        "note": "完全同源！英语经古法语借入，还完整保留了法语后来化作长音符 â 的那个字母 s：haste ↔ hâte，hasty ↔ hâtif！"
+      }
+    ],
+    "memoryImage": "把 â 头顶的小尖帽当成「以前有个 s 站在这里」的暗号：还原出 hastif，一眼就认出英语 hasty（仓促的）！赶着交差没细想就下结论，叫 une conclusion hâtive；水果急着在季节头里抢先成熟，就叫 des fruits hâtifs。",
+    "simpleTip": "词首 h 是嘘音（h aspiré），不能省音也不能联诵（如 des décisions hâtives 中间不联诵 [z]）；阴性变 hâtive，与常见褒义词 rapide 不同，hâtif 多带「草率欠妥」的贬义。",
+    "family": [
+      {
+        "word": "la hâte",
+        "zh": "匆忙、急切",
+        "relation": "同根名词",
+        "note": "高频表达 avoir hâte de + 不定式（迫不及待想做某事）、en hâte（匆忙地）。"
+      },
+      {
+        "word": "hâtivement",
+        "zh": "仓促地、草率地",
+        "relation": "派生副词",
+        "note": "由阴性 hâtive + -ment 构成，如 manger hâtivement。"
+      },
+      {
+        "word": "se hâter",
+        "zh": "赶紧、赶快（较书面）",
+        "relation": "同族词",
+        "note": "口语更常用 se dépêcher。"
+      },
+      {
+        "word": "rapide",
+        "zh": "快速的、敏捷的",
+        "relation": "易混词",
+        "note": "中性或褒义的「快」，不暗含「草率」。"
+      }
+    ],
+    "contrast": {
+      "title": "「hâtif vs rapide」仓促与迅速辨析",
+      "items": [
+        {
+          "fr": "hâtif",
+          "zh": "仓促的、草率的、过早的",
+          "diff": "暗含「太急了、欠缺深思熟虑」的批评语气（un jugement hâtif 草率的判断）。"
+        },
+        {
+          "fr": "rapide",
+          "zh": "快速的、高效的",
+          "diff": "客观甚至赞美速度快、效率高（une réponse rapide 迅速的回复；un train rapide）。"
+        }
+      ]
+    },
+    "derivedCollocations": [
+      {
+        "word": "la hâte",
+        "pos": "阴性名词",
+        "intro": "比形容词 hâtif 更常出现在日常对话里，尤其表「迫不及待」：",
+        "items": [
+          {
+            "fr": "avoir hâte de partir en vacances",
+            "zh": "迫不及待想去度假"
+          },
+          {
+            "fr": "préparer sa valise à la hâte",
+            "zh": "匆匆忙忙收拾行李"
+          },
+          {
+            "fr": "en toute hâte",
+            "zh": "火急火燎地、急忙地"
+          }
+        ]
+      }
+    ]
+  },
+  "haut": {
+    "breakdown": {
+      "formula": "haut ← 拉丁语 altus（高的）+ 法兰克语 *hauh（词首 h 影响）",
+      "latin": "主体继承自拉丁语 altus（高的，经古法语 hault/haut，al 元音化为 au），词首嘘音 h 受法兰克语同义词 *hauh 交叉影响而加入",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "haute couture / haute cuisine",
+        "note": "英语直接照搬法语阴性形式 haute，指「高级定制时装」「顶级料理」。"
+      },
+      {
+        "en": "altitude / exalt",
+        "note": "同源词！保留了拉丁语原貌 alt-（高），与法语 haut 其实是同一条血脉。"
+      },
+      {
+        "en": "high",
+        "note": "日耳曼语交叉影响源：正是法兰克语中与英语 high 同源的词，给拉丁语 altus 戴上了词首不联诵的嘘音 h！"
+      }
+    ],
+    "memoryImage": "haut 是个「混血高个子」：骨子里流着拉丁语 altus（海拔 altitude）的血，头顶又戴了日耳曼语 high 送来的一顶嘘音高帽 h——所以谁都不能跟它省音联诵（le haut，les hauts murs 中间干脆断开）！它既指向高楼高山，往前挪到名词前还能升格成「高端顶级（haute qualité）」，甚至作名词就能买一件「上衣（un haut）」！",
+    "simpleTip": "词首是严格嘘音 h aspiré：写 le haut（不是 l’haut），en haut（在楼上/上面）；形容「人个子高」必须用 grand，绝不说 *un homme haut*！",
+    "family": [
+      {
+        "word": "la hauteur",
+        "zh": "高度、高处；水准",
+        "relation": "派生名词",
+        "note": "être à la hauteur（胜任、不负众望）。"
+      },
+      {
+        "word": "hausser",
+        "zh": "抬高、提高、耸起",
+        "relation": "派生动词",
+        "note": "hausser les épaules（耸肩）、hausser la voix（提高嗓门）。"
+      },
+      {
+        "word": "la hausse",
+        "zh": "上涨、上升",
+        "relation": "派生名词",
+        "note": "新闻高频：la hausse des prix（物价上涨）。"
+      },
+      {
+        "word": "bas",
+        "zh": "低的、矮的；低声的",
+        "relation": "反义词",
+        "note": "全套配对：en haut / en bas（楼上/楼下），à voix haute / à voix basse（大声/小声）。"
+      },
+      {
+        "word": "en haut",
+        "zh": "在上面、在楼上、在顶部",
+        "relation": "固定搭配",
+        "note": "en haut de l’escalier（楼梯顶端）。"
+      }
+    ],
+    "contrast": {
+      "title": "「haut vs grand」说高千万别选错",
+      "items": [
+        {
+          "fr": "haut",
+          "zh": "（垂直位置/物体）高的、高级的、响亮的",
+          "diff": "修饰山、楼、墙、天花板、声音或品级（un plafond haut；parler à haute voix）。"
+        },
+        {
+          "fr": "grand",
+          "zh": "（人）身材高的、大的、伟大的",
+          "diff": "形容「人的身高」永远用 grand，如 Mon frère est très grand（我哥哥个子很高）。"
+        }
+      ]
+    },
+    "derivedCollocations": [
+      {
+        "word": "hausser",
+        "pos": "动词",
+        "intro": "由 haut 派生的「抬高、扬起」在日常动作与表情里极为地道：",
+        "items": [
+          {
+            "fr": "hausser les épaules",
+            "zh": "耸耸肩（表示无奈或不知道）"
+          },
+          {
+            "fr": "hausser le ton",
+            "zh": "提高嗓门、语气变冲"
+          },
+          {
+            "fr": "hausser les sourcils",
+            "zh": "挑起眉毛（表示惊讶或怀疑）"
+          }
+        ]
+      }
+    ]
+  },
+  "heureux": {
+    "breakdown": {
+      "formula": "heur（运气、际遇）+ -eux（充满……的）→ 有好福气的、幸福的",
+      "latin": "古法语 heur（继承自拉丁语 augurium 占卜、吉兆，与表示小时的 heure < 拉丁语 hōra 毫无词源关系）+ 后缀 -eux（拉丁语 -ōsus）",
+      "parts": [
+        {
+          "piece": "heur",
+          "meaning": "运气、吉兆（同 bonheur 的后半）",
+          "en": "augury / fortune"
+        },
+        {
+          "piece": "-eux",
+          "meaning": "充满……的（阴性 -euse）",
+          "en": "-ous"
+        }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "augur / augury",
+        "note": "意想不到的远亲同源！法语 heur 正是从拉丁语 augurium（占卜吉兆）历经千年语音磨损缩成短短一个音节。"
+      },
+      {
+        "en": "happy / fortunate",
+        "note": "语义包揽英语这两个词：既表内心深沉的「幸福快乐」，也表结果令人称心的「幸运巧合」。"
+      }
+    ],
+    "memoryImage": "切记别被拼写骗了：heureux 和 heure（钟点）不是亲戚，它的亲兄弟是 bonheur（好兆头→幸福）和 malheur（坏兆头→不幸）！满身带着好吉兆（heur + -eux），心里当然洋溢着长久的「幸福」；放到名词前面，还保留着「好巧、好运」的原味（un heureux hasard 美妙的巧合）！",
+    "simpleTip": "表示「很高兴做某事」接 de：être heureux de + 不定式（Je suis heureux de vous revoir）；和 content 相比，heureux 情感更深厚、用于初次见面寒暄也更礼貌体面。",
+    "family": [
+      {
+        "word": "le bonheur",
+        "zh": "幸福、快乐",
+        "relation": "同族词",
+        "note": "bon（好）+ heur（运气）→ 幸福。"
+      },
+      {
+        "word": "malheureux",
+        "zh": "不幸的、难过的、倒霉的",
+        "relation": "反义词",
+        "note": "mal + heureux，阴性 malheureuse。"
+      },
+      {
+        "word": "heureusement",
+        "zh": "幸好、幸运的是",
+        "relation": "派生副词",
+        "note": "句首超高频转折救星：Heureusement, j’avais pris mon parapluie !"
+      },
+      {
+        "word": "le malheur",
+        "zh": "不幸、灾祸",
+        "relation": "同族词",
+        "note": "par malheur（不幸的是）。"
+      },
+      {
+        "word": "content",
+        "zh": "满意的、高兴的",
+        "relation": "近义词",
+        "note": "常与 heureux 对比，偏眼前具体事情带来的开心。"
+      }
+    ],
+    "contrast": {
+      "title": "「heureux vs content」两种高兴的深浅之分",
+      "items": [
+        {
+          "fr": "heureux",
+          "zh": "幸福的、由衷喜悦的、幸运的",
+          "diff": "情感更饱满长久（une vie heureuse），也用于优雅寒暄（Heureux de faire votre connaissance）或修饰巧合（un heureux hasard）。"
+        },
+        {
+          "fr": "content",
+          "zh": "高兴的、满意的",
+          "diff": "更偏对眼前某件具体事感到满意、舒心（Je suis content de mon nouveau vélo），不说 *une vie contente*。"
+        }
+      ]
+    },
+    "derivedCollocations": [
+      {
+        "word": "le bonheur",
+        "pos": "阳性名词",
+        "intro": "由同源词根 heur 组成的法国人嘴边最温暖的名词之一：",
+        "items": [
+          {
+            "fr": "porter bonheur",
+            "zh": "带来好运（如四叶草、小护身符）"
+          },
+          {
+            "fr": "par bonheur",
+            "zh": "幸亏、万幸的是"
+          },
+          {
+            "fr": "Quel bonheur !",
+            "zh": "太幸福了！真舒坦！"
+          }
+        ]
+      }
+    ]
+  },
+  "historique": {
+    "breakdown": {
+      "formula": "histoire（历史）+ -ique（属于……的）→ 历史的、具有历史意义的",
+      "latin": "借自拉丁语 historicus，更早源自古希腊语 historikós（关于探究与史实记录的，来自 historía 调查、历史）",
+      "parts": [
+        {
+          "piece": "histor-",
+          "meaning": "历史、史实记录",
+          "en": "history"
+        },
+        {
+          "piece": "-ique",
+          "meaning": "形容词后缀（……的）",
+          "en": "-ic / -ical"
+        }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "historic / historical",
+        "note": "完全同源！英语拆成两个词区分「有历史意义的（historic）」与「与历史相关的（historical）」，法语则用一个 historique 全部拿下。"
+      },
+      {
+        "en": "history",
+        "note": "同源名词，对应法语 histoire（注意法语 histoire 既指「历史」也指日常「故事、破事」）。"
+      }
+    ],
+    "memoryImage": "法语用一枚 historique 搞定英语的两个词：逛欧洲古城老街区是 le centre historique（历史遗留下来的），见证球队夺冠的传奇夜晚是 un moment historique（足以写进史书的）；滑手机清空浏览器「历史记录」，也直接叫 l’historique！",
+    "simpleTip": "阴阳性同形（un monument historique / une ville historique）；日常用手机电脑时，阳性名词 l’historique 就是「历史记录/浏览记录」。",
+    "family": [
+      {
+        "word": "une histoire",
+        "zh": "历史；故事；事情",
+        "relation": "派生名词",
+        "note": "raconter une histoire（讲故事）、l’histoire de France（法国史）。"
+      },
+      {
+        "word": "un historien",
+        "zh": "历史学家",
+        "relation": "派生名词",
+        "note": "阴性 une historienne。"
+      },
+      {
+        "word": "historiquement",
+        "zh": "从历史上看、历史上",
+        "relation": "派生副词",
+        "note": "historiquement, ce quartier était habité par des artisans。"
+      }
+    ]
+  },
+  "idéal": {
+    "breakdown": {
+      "formula": "idée（观念、理想原型）+ -al（属于……的）→ 理想的、最理想的",
+      "latin": "借自晚期拉丁语 ideālis，源自拉丁语 idea（理念、原型 < 古希腊语 idéa 形态、观念，源自 ideîn 看见）",
+      "parts": [
+        {
+          "piece": "idé- (idée)",
+          "meaning": "观念、头脑中的完美蓝图",
+          "en": "idea"
+        },
+        {
+          "piece": "-al",
+          "meaning": "形容词后缀（阴性 -ale）",
+          "en": "-al"
+        }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "ideal",
+        "note": "拼写只多一撇闭音符 é，词性（形容词「理想的」+ 名词「理想」）与日常用法高度重合。"
+      },
+      {
+        "en": "idea",
+        "note": "核心同源词，对应法语 une idée（想法、主意）。"
+      }
+    ],
+    "memoryImage": "古希腊人把头脑里清晰「看见（ideîn）」的完美蓝图叫做 idéa——现实里恰好严丝合缝对上心头那张完美蓝图的地点、天气或方案，就是 idéal！日常计划行程时，用一句 L’idéal serait de…（最理想的办法是……）立马地道又礼貌。",
+    "simpleTip": "阴性加 -e 变 idéale；阳性复数形容词用 idéals 或 idéaux 均可，作名词「理想」的复数通常用 des idéaux；条件式句型 L’idéal serait de + 不定式（最理想的是……）极好用！",
+    "family": [
+      {
+        "word": "une idée",
+        "zh": "想法、主意、概念",
+        "relation": "同族词",
+        "note": "Bonne idée !（好主意！）、avoir une idée（有个想法）。"
+      },
+      {
+        "word": "idéalement",
+        "zh": "理想情况下、最理想地",
+        "relation": "派生副词",
+        "note": "Idéalement, il faudrait arriver avant midi（最理想是中午前到）。"
+      },
+      {
+        "word": "parfait",
+        "zh": "完美的、极好的",
+        "relation": "近义词",
+        "note": "近义夸赞词，C’est parfait 更偏「已经很完美」，C’est idéal 偏「条件最契合」。"
+      }
+    ]
+  },
+  "important": {
+    "breakdown": {
+      "formula": "in-（引入）+ port-（搬运、分量）+ -ant → 有分量的、重要的、数量可观的",
+      "latin": "15世纪末借自意大利语 importante，源自拉丁语 importāre（带入、带来影响与后果：in- 进入 + portāre 搬运）",
+      "parts": [
+        {
+          "piece": "im- (in-)",
+          "meaning": "向内、引入",
+          "en": "in-"
+        },
+        {
+          "piece": "port-",
+          "meaning": "承载、分量",
+          "en": "port / portable"
+        },
+        {
+          "piece": "-ant",
+          "meaning": "现在分词/形容词后缀",
+          "en": "-ant"
+        }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "important",
+        "note": "拼写完全相同！但法语有个英语少用的高频义：修饰金额、人数、晚点、工程时表「数额巨大、规模可观」（une somme importante 一大笔钱）。"
+      },
+      {
+        "en": "port / portable",
+        "note": "共享拉丁语核心词根 port-（搬运、承载），正对应「有分量、带后果」。"
+      }
+    ],
+    "memoryImage": "天平托盘上「放进去（in-）有分量（port-）」的一颗重砝码：放进日程表里就是「重要的决定」（une décision importante），放进账单或晚点通知里则是「数额/规模相当大」（une somme importante 一大笔钱，un retard important 严重晚点）——千万别把它只当成英文 important 来背！",
+    "simpleTip": "看到 une somme importante / des travaux importants / un retard important 别翻成「重要的钱/重要的晚点」，这里它意思是「数量庞大、规模可观、程度严重」！常用结构：Il est important de + 不定式。",
+    "family": [
+      {
+        "word": "l’importance",
+        "zh": "重要性、分量；规模大小",
+        "relation": "派生名词",
+        "note": "Cela n’a aucune importance（这无关紧要）。"
+      },
+      {
+        "word": "importer",
+        "zh": "要紧、有关系；进口",
+        "relation": "派生动词",
+        "note": "同源动词！构成高频短语 Peu importe（无所谓）、N’importe quoi（胡说/随便什么）。"
+      },
+      {
+        "word": "essentiel",
+        "zh": "至关重要的、本质的",
+        "relation": "近义词",
+        "note": "比 important 语气更重，表「不可或缺的核心」。"
+      },
+      {
+        "word": "considérable",
+        "zh": "相当大的、可观的",
+        "relation": "近义词",
+        "note": "对应 important 的「规模庞大」义项。"
+      }
+    ]
+  },
+  "inclus": {
+    "breakdown": {
+      "formula": "in-（在里面）+ clus（关闭、围住）→ 关在范围内的、包含在内的",
+      "latin": "动词 inclure 的过去分词，借自拉丁语 inclūsus（来自 inclūdere：in- 向内 + claudere 关闭）",
+      "parts": [
+        {
+          "piece": "in-",
+          "meaning": "在……里面",
+          "en": "in-"
+        },
+        {
+          "piece": "clus",
+          "meaning": "关闭、框住（拉丁语 claudere）",
+          "en": "close / include"
+        }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "included / inclusive",
+        "note": "完全同源！订酒店看 petit déjeuner inclus 就是 breakfast included，tout inclus 就是 all-inclusive。"
+      },
+      {
+        "en": "close / enclose",
+        "note": "同源词根 claud-/clus-（关上、围起），与法语 exclure（排除）、conclure（总结）同宗。"
+      }
+    ],
+    "memoryImage": "画一个清晰的大圆圈把所有项目「关（claudere）进里面（in-）」：框在房费里的早餐是 petit déjeuner inclus，框在假期日历里的起止日期是 du 1er au 15 août inclus（含8月15日当天），一目了然绝不扯皮。",
+    "simpleTip": "阳性单复数同形（frais inclus 费用已含，词尾 s 不发音），遇阴性名词要加 -e 读出 [z] 音（TVA incluse 含增值税，boisson incluse 含饮料）。",
+    "family": [
+      {
+        "word": "inclure",
+        "zh": "包含、把……计算在内",
+        "relation": "派生动词",
+        "note": "原动词，如 Le prix inclut le transport（价格包含交通费）。"
+      },
+      {
+        "word": "l’inclusion",
+        "zh": "包含、纳入、包容性",
+        "relation": "派生名词",
+        "note": "社会议题高频词 l’inclusion sociale（社会包容）。"
+      },
+      {
+        "word": "exclure",
+        "zh": "排除、开除、不包括",
+        "relation": "反义词",
+        "note": "ex-（向外）+ clure（关）→ 关在门外，过去分词 exclu。"
+      },
+      {
+        "word": "compris",
+        "zh": "包含在内的（comprendre 的过去分词）",
+        "relation": "近义词",
+        "note": "账单常与 inclus 互换：tout compris / service compris。"
+      }
+    ],
+    "contrast": {
+      "title": "「inclus vs compris」账单与费用里的「包含」",
+      "items": [
+        {
+          "fr": "inclus",
+          "zh": "已计入在内的、含当天在内的",
+          "diff": "广泛用于酒店、机票、合同和日期端点（petit déjeuner inclus；jusqu’au 10 mai inclus）。"
+        },
+        {
+          "fr": "compris",
+          "zh": "包含在内的、算在内的（来自 comprendre）",
+          "diff": "极常用于餐厅账单和口语补充说明（service compris 含服务费；y compris les enfants 包括儿童在内）。"
+        }
+      ]
+    }
+  },
+  "inconnu": {
+    "breakdown": {
+      "formula": "in-（未、不）+ connu（认识的、已知的）→ 未知的、陌生的",
+      "latin": "法语否定前缀 in- + 过去分词 connu（源自拉丁语 cognōscere 认识、了解）",
+      "parts": [
+        {
+          "piece": "in-",
+          "meaning": "否定前缀：不、未",
+          "en": "un- / in-"
+        },
+        {
+          "piece": "connu",
+          "meaning": "认识的、知名的（connaître 的过去分词）",
+          "en": "known"
+        }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "incognito",
+        "note": "货真价实同源！源自同一拉丁语词源 incognitus（不被认出的），经意大利语进入英语表「隐姓埋名、微服出行」。"
+      },
+      {
+        "en": "unknown",
+        "note": "构词逻辑完全一一对应：in- = un-，connu = known。"
+      }
+    ],
+    "memoryImage": "手机屏幕突然亮起，弹出一串没存进通讯录的号码——numéro inconnu（陌生来电）！从「没见过的人（un inconnu 陌生人）」，到「还没出名的画家（un artiste inconnu）」，再到面对人生「未知世界（l’inconnu）」和数学方程里的「未知数（une inconnue）」，全是「还没被 connaître 照亮的那一块」。",
+    "simpleTip": "作名词时性数分工很妙：un inconnu / une inconnue = 陌生人；阳性单数 l’inconnu = 未知事物/未知领域；阴性 une inconnue = 数学方程的未知数！",
+    "family": [
+      {
+        "word": "connu",
+        "zh": "已知的、著名的、熟悉的",
+        "relation": "反义词",
+        "note": "un endroit très connu（很有名的地方）。"
+      },
+      {
+        "word": "connaître",
+        "zh": "认识、了解、熟悉",
+        "relation": "同族词",
+        "note": "核心原动词，过去分词正是 connu。"
+      },
+      {
+        "word": "la connaissance",
+        "zh": "知识、了解；认识的人",
+        "relation": "派生名词",
+        "note": "faire la connaissance de quelqu’un（结识某人）。"
+      },
+      {
+        "word": "étranger",
+        "zh": "外国的、外地的、陌生的",
+        "relation": "易混词",
+        "note": "容易与 inconnu 混淆，其实侧重国籍或外来身份。"
+      }
+    ],
+    "contrast": {
+      "title": "「inconnu vs étranger」两种「陌生人」别混用",
+      "items": [
+        {
+          "fr": "inconnu",
+          "zh": "不认识的、陌生人（un inconnu）",
+          "diff": "纯粹指「我个人不认识的人」，哪怕对方就是同城老乡（parler à un inconnu dans le métro）。"
+        },
+        {
+          "fr": "étranger",
+          "zh": "外国的、外国人（un étranger）、局外的",
+          "diff": "首先指「来自外国的人」或「外来者」，不单指素昧平生的路人（étudier à l’étranger 出国留学）。"
+        }
+      ]
+    }
+  },
+  "individuel": {
+    "breakdown": {
+      "formula": "in-（不）+ divid-（分割）+ -uel → 不可再分的一个独立个体、单人的",
+      "latin": "源自中世纪拉丁语 indīviduālis，底层来自古典拉丁语 indīviduus（不可分割的：in- 不 + dīvidere 分开）",
+      "parts": [
+        {
+          "piece": "in-",
+          "meaning": "否定前缀：不可、不",
+          "en": "in-"
+        },
+        {
+          "piece": "divid-",
+          "meaning": "分割、划分（同 diviser）",
+          "en": "divide"
+        },
+        {
+          "piece": "-uel",
+          "meaning": "形容词后缀（阴性双写 -uelle）",
+          "en": "-ual"
+        }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "individual",
+        "note": "完全同源！牢记高频对应：英语后缀 -al / -ual ↔ 法语 -el / -uel（阴性双写 l 变 -uelle）。"
+      },
+      {
+        "en": "divide",
+        "note": "同根动词，对应法语 diviser（分割、除）。"
+      }
+    ],
+    "memoryImage": "把人群不断往下切分（diviser），直到切到「再也分不动（in-divid-）」的最小独立单位——这就是「个体（individu）」！所以订酒店要「单人间」是 une chambre individuelle，租「独栋屋」是 une maison individuelle，点「单人份蛋糕」是 un gâteau individuel，个个独立成份！",
+    "simpleTip": "阴性双写 l 加 e 变 individuelle；和 personnel 的分界：individuel 反义是 collectif（集体的，强调单人/独份），personnel 反义是 public/professionnel（私人的/本人的）。",
+    "family": [
+      {
+        "word": "un individu",
+        "zh": "个体、个人；家伙（偏冷淡）",
+        "relation": "派生名词",
+        "note": "法律或新闻中常指「某名涉事人员/可疑男子」。"
+      },
+      {
+        "word": "individuellement",
+        "zh": "单独地、个别地、逐个地",
+        "relation": "派生副词",
+        "note": "由阴性 individuelle + -ment 构成。"
+      },
+      {
+        "word": "collectif",
+        "zh": "集体的、共同的",
+        "relation": "反义词",
+        "note": "sports individuels（个人项目）↔ sports collectifs（团体运动）。"
+      },
+      {
+        "word": "diviser",
+        "zh": "分割、划分、除以",
+        "relation": "同族词",
+        "note": "核心同源动词，揭示「不可再分」的词源密码。"
+      },
+      {
+        "word": "personnel",
+        "zh": "私人的、个人的",
+        "relation": "易混词",
+        "note": "高频近义对比词，侧重隐私或归属本人。"
+      }
+    ],
+    "contrast": {
+      "title": "「individuel vs personnel」两种「个人」辨析",
+      "items": [
+        {
+          "fr": "individuel",
+          "zh": "单人的、独份的、个体的",
+          "diff": "与「集体/共享 collectif」相对：une chambre individuelle（单人间）、un cours individuel（一对一私教课）。"
+        },
+        {
+          "fr": "personnel",
+          "zh": "私人的、本人的、亲身的",
+          "diff": "与「公共/工作」相对：un avis personnel（个人观点）、des affaires personnelles（私人物品）。"
+        }
+      ]
+    }
+  },
+  "industriel": {
+    "breakdown": {
+      "formula": "industrie（工业）+ -el（……的）→ 工业的、工厂批量生产的",
+      "latin": "由法语名词 industrie（借自拉丁语 industria 勤勉、巧思、手艺）+ 形容词后缀 -el 构成；阴性双写变 industrielle",
+      "parts": [
+        {
+          "piece": "industri-",
+          "meaning": "工业、产业（原义：勤劳巧思）",
+          "en": "industry"
+        },
+        {
+          "piece": "-el",
+          "meaning": "形容词后缀（阴性 -elle）",
+          "en": "-al"
+        }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "industrial",
+        "note": "完全同源！英语 -ial 对应法语 -iel，连 la révolution industrielle（工业革命）都严丝合缝。"
+      },
+      {
+        "en": "industrious",
+        "note": "同源词，保留了拉丁语 industria「勤奋努力、精巧劳作」的古老本义。"
+      }
+    ],
+    "memoryImage": "古罗马的 industria 本是手艺人「勤劳巧思」的赞美，工业革命后成了轰鸣的大机器与流水线！今天在法国聊新闻它中性指「工业的（une zone industrielle 工业区）」，但一聊到吃喝面包甜点，法国人说 un gâteau industriel 往往微皱眉头——意思是「工厂流水线批量货」，远不如面包房手工 fait maison（自制）或 artisanal（手工）香！",
+    "simpleTip": "阴性双写 l 变 industrielle（une zone industrielle 工业区）；形容食品时常与 artisanal（手工制作的）形成鲜明对比，略带「缺乏手工风味」之意。",
+    "family": [
+      {
+        "word": "une industrie",
+        "zh": "工业、产业、行业",
+        "relation": "派生名词",
+        "note": "l’industrie automobile（汽车工业）、l’industrie du cinéma（电影业）。"
+      },
+      {
+        "word": "industrialiser",
+        "zh": "使工业化",
+        "relation": "派生动词",
+        "note": "les pays industrialisés（工业化国家）。"
+      },
+      {
+        "word": "artisanal",
+        "zh": "手工制作的、手工业的",
+        "relation": "反义词",
+        "note": "du pain artisanal（手工面包）↔ du pain industriel（工厂量产面包）。"
+      }
+    ]
+  },
+  "intelligent": {
+    "breakdown": {
+      "formula": "inter-（在……之间）+ leg-（挑选、阅读）+ -ent → 善于辨别洞悉的、聪明的",
+      "latin": "借自拉丁语 intelligēns，是动词 intellegere（理解、明辨：inter- 在其间 + legere 采摘、挑选、阅读）的现在分词",
+      "parts": [
+        {
+          "piece": "intel- (inter-)",
+          "meaning": "在……之间",
+          "en": "inter-"
+        },
+        {
+          "piece": "lig- (legere)",
+          "meaning": "挑选、辨认、阅读（同 lire）",
+          "en": "lecture / select"
+        },
+        {
+          "piece": "-ent",
+          "meaning": "现在分词/形容词后缀",
+          "en": "-ent"
+        }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "intelligent",
+        "note": "拼写完全一致！既形容人聪慧、决策明智，也用于科技「智能设备」与 intelligence artificielle（人工智能，简称 IA）。"
+      },
+      {
+        "en": "intellect / select / lecture",
+        "note": "共享拉丁语核心词根 leg-/lect-（挑选、阅读），和法语常用动词 lire（读）也是同宗亲戚！"
+      }
+    ],
+    "memoryImage": "拆开词源简直拍案叫绝：什么叫「聪明（intelligent）」？就是在纷繁复杂的信息「之间（inter-）」一眼「挑出关键、读懂门道（legere = lire）」！所以能读出言外之意的人是 intelligent，一针见血的问题叫 une question intelligente，能感知环境自主应对的家居设备则是 une maison intelligente。",
+    "simpleTip": "既修饰人也修饰观点和办法（une idée très intelligente）；别和 malin（机灵、小聪明）混用——intelligent 夸的是全面思考力，malin 更偏点子活络。",
+    "family": [
+      {
+        "word": "l’intelligence",
+        "zh": "智力、智慧、才智；人工智能",
+        "relation": "派生名词",
+        "note": "阴性名词，法语人工智能缩写为 IA（intelligence artificielle）。"
+      },
+      {
+        "word": "intelligemment",
+        "zh": "聪明地、明智地",
+        "relation": "派生副词",
+        "note": "注意后缀 -ent 变副词双写 m 读 [amɑ̃]：intelligemment。"
+      },
+      {
+        "word": "lire",
+        "zh": "阅读、读",
+        "relation": "同族词",
+        "note": "共享古老拉丁语词根 legere（挑选→阅读）。"
+      },
+      {
+        "word": "bête",
+        "zh": "傻的、笨的",
+        "relation": "反义词",
+        "note": "日常最常见反义词（不至于像 stupide 那么刺耳）：Quelle question bête !"
+      },
+      {
+        "word": "malin",
+        "zh": "机灵的、精明的、狡黠的",
+        "relation": "近义词",
+        "note": "阴性 maligne，偏临场机敏或小聪明。"
+      }
+    ],
+    "contrast": {
+      "title": "「intelligent vs malin」大智慧与小机灵",
+      "items": [
+        {
+          "fr": "intelligent",
+          "zh": "聪明的、有智慧的、明智的",
+          "diff": "纯粹褒义，强调理解力、分析力与洞察力（une élève très intelligente；une décision intelligente）。"
+        },
+        {
+          "fr": "malin",
+          "zh": "机灵的、鬼精的、巧妙的",
+          "diff": "强调点子巧、反应快，有时略带狡黠，口语反讽 C’est malin ! 意为「你可真行（干的好事）」！"
+        }
+      ]
+    }
+  },
+  "interdit": {
+    "breakdown": {
+      "formula": "inter-（在中间截断）+ dit（说、宣判）→ 当中喊停的、明令禁止的",
+      "latin": "动词 interdire 的过去分词，源自拉丁语 interdictus（inter- 在中间 + dīcere 说，同法语 dire）",
+      "parts": [
+        {
+          "piece": "inter-",
+          "meaning": "在中间阻隔、插在当中",
+          "en": "inter-"
+        },
+        {
+          "piece": "dit",
+          "meaning": "说、宣示（dire 的过去分词）",
+          "en": "dictate"
+        }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "interdict",
+        "note": "完全同源！英语里它较正式，多用于法律禁令或军事拦截；法语里则是街头告示牌上最日常的「禁止（forbidden）」。"
+      },
+      {
+        "en": "dictate / dictionary / predict",
+        "note": "同一拉丁词根 dict-（说），和法语高频动词 dire（说）本是一家。"
+      }
+    ],
+    "memoryImage": "正要迈步往前走，有人横在「中间（inter-）」干脆利落地「说（dit）」出一个「停」字——路牌上立马亮起红底白杠的 Sens interdit（禁止驶入）！而要是某人被突发消息吓得「当场愣住、像被人喊停定在原地」，法语书面里也很形象地说 rester interdit（目瞪口呆）！",
+    "simpleTip": "无人称高频告示句型：Il est interdit de + 不定式（严禁做……，如 Il est interdit de fumer）；阴性 interdit → interdite，如 une zone interdite（禁区）。",
+    "family": [
+      {
+        "word": "interdire",
+        "zh": "禁止、不准",
+        "relation": "派生动词",
+        "note": "固定句型 interdire à quelqu’un de faire quelque chose（禁止某人做某事）。"
+      },
+      {
+        "word": "l’interdiction",
+        "zh": "禁止、禁令",
+        "relation": "派生名词",
+        "note": "阴性名词，如 une interdiction de stationner（禁止停车令）。"
+      },
+      {
+        "word": "dire",
+        "zh": "说、告诉",
+        "relation": "同族词",
+        "note": "构成 interdire 的核心基础动词（注意 vous interdisez，不同于 vous dites！）。"
+      },
+      {
+        "word": "autorisé",
+        "zh": "被允许的、获准的",
+        "relation": "反义词",
+        "note": "stationnement autorisé（允许停车）↔ stationnement interdit（禁止停车）。"
+      }
+    ]
+  },
+  "intéressant": {
+    "breakdown": {
+      "formula": "inter-（在其中）+ ess-（存在）+ -ant → 与人切身相关的、引人兴趣的、划算的",
+      "latin": "动词 intéresser 的现在分词转形容词，词源源自拉丁语 interesse（inter- 在……之间 + esse 存在 → 处于其中、有利害关系）",
+      "parts": [
+        {
+          "piece": "intéress-",
+          "meaning": "使感兴趣、与……有利害关系",
+          "en": "interest"
+        },
+        {
+          "piece": "-ant",
+          "meaning": "现在分词/形容词后缀（令人……的）",
+          "en": "-ing"
+        }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "interesting",
+        "note": "完全同源，但法语多了一个买东西和找工作时超级实用的意思：「划算的、条件诱人的」（un prix intéressant = 很划算的价格，绝不是「有趣的价格」）。"
+      },
+      {
+        "en": "interest",
+        "note": "同源名词，对应法语 intérêt（兴趣、利益、银行利息）。"
+      }
+    ],
+    "memoryImage": "拉丁语原意是「身处其中、与你切身有关（inter + esse）」——和自己有关系的事，放到书本电影里自然「有意思、抓眼球（un film intéressant）」，放到价签和合同里就成了「有利可图、真划算（un prix intéressant）」！牢记分词分工：-ant 修饰「让人感兴趣的事物」，-é 才修饰「动心的人」。",
+    "simpleTip": "千万别说 *Je suis intéressant par ce livre*（那成了「我很有趣」！）——表达「我对……感兴趣」必须用过去分词或代动词：Je suis intéressé(e) par… 或 Je m’intéresse à…。",
+    "family": [
+      {
+        "word": "intéresser",
+        "zh": "使感兴趣；涉及、关系到",
+        "relation": "派生动词",
+        "note": "高频代动词 s’intéresser à（对……感兴趣）。"
+      },
+      {
+        "word": "intéressé",
+        "zh": "感兴趣的；图利的、有私心的",
+        "relation": "易混词",
+        "note": "注意：单说某人 Il est intéressé（不接 par）常带贬义，指「唯利是图」！"
+      },
+      {
+        "word": "un intérêt",
+        "zh": "兴趣；利益、好处；利息",
+        "relation": "派生名词",
+        "note": "sans intérêt（毫无意思/没价值）、avoir intérêt à（最好……）。"
+      },
+      {
+        "word": "ennuyeux",
+        "zh": "无聊的、枯燥的、烦人的",
+        "relation": "反义词",
+        "note": "un film ennuyeux（沉闷无聊的电影）。"
+      }
+    ],
+    "contrast": {
+      "title": "「intéressant vs intéressé」-ant 与 -é 经典陷阱",
+      "items": [
+        {
+          "fr": "intéressant",
+          "zh": "有趣的、引人入胜的、划算的",
+          "diff": "修饰「发出吸引力的事物或价格」（un article intéressant；une offre très intéressante）。"
+        },
+        {
+          "fr": "intéressé",
+          "zh": "感兴趣的（+ par）；图私利的（单用）",
+          "diff": "修饰「感到兴趣的人」（Je suis intéressé par cet appartement）；若无上下文单夸人 intéressé 会被听成「功利」！"
+        }
+      ]
+    },
+    "derivedCollocations": [
+      {
+        "word": "intéresser",
+        "pos": "动词",
+        "intro": "掌握这个高频动词的三种地道用法，口语表达立马上台阶：",
+        "items": [
+          {
+            "fr": "s’intéresser à la photographie",
+            "zh": "对摄影感兴趣"
+          },
+          {
+            "fr": "Ça t’intéresse d’aller au cinéma ?",
+            "zh": "你有兴趣去看电影吗？"
+          },
+          {
+            "fr": "Ça ne m’intéresse pas du tout.",
+            "zh": "我对此毫无兴趣。"
+          }
+        ]
+      }
+    ]
+  },
+  "jaune": {
+    "breakdown": {
+      "formula": "jaune ← 古法语 jalne ← 拉丁语 galbinus（浅黄绿色的）",
+      "latin": "继承自拉丁语 galbinus（源自 galbus 黄色），经法语经典音变（g- 在 a 前颚化为 j-，al 元音化为 au）演变为 jalne → jaune",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "jaundice",
+        "note": "惊艳的真同源借词！英语医学词「黄疸」正是借自古法语 jaunisse（jaune 黄 + -isse），指皮肤眼白发黄。"
+      },
+      {
+        "en": "yellow",
+        "note": "远古印欧语同源远亲（均源于 *ǵʰelh₃-「黄、绿、微光」），与 gold（黄金）也是远亲。"
+      }
+    ],
+    "memoryImage": "看着 jaune 的拼写仿佛看了一场千年音变魔术：拉丁语 galbinus 把开头的 g 软化成 j、把 al 融成圆润的 au，变出温暖的「黄」！记牢它在法语生活里的三个彩蛋：煎蛋分离出的「蛋黄」叫 le jaune d’œuf，球场「黄牌」是 un carton jaune，被人戳中痛处尴尬干笑叫 rire jaune（笑得脸发黄→苦笑）！",
+    "simpleTip": "阴阳性同形（un pull jaune / une fleur jaune）；下厨必会搭配：le jaune d’œuf（蛋黄）与 le blanc d’œuf（蛋白）；习语 rire jaune = 勉强干笑、苦笑。",
+    "family": [
+      {
+        "word": "jaunir",
+        "zh": "变黄、发黄、枯黄",
+        "relation": "派生动词",
+        "note": "第二组颜色变化动词：Les feuilles jaunissent en automne（秋天树叶变黄）。"
+      },
+      {
+        "word": "jaunâtre",
+        "zh": "发黄的、微黄的",
+        "relation": "派生形容词",
+        "note": "常形容泛旧纸张或偏暗淡的黄色。"
+      },
+      {
+        "word": "un œuf",
+        "zh": "蛋、鸡蛋",
+        "relation": "固定搭配",
+        "note": "le jaune d’œuf（蛋黄）、le blanc d’œuf（蛋白）。"
+      },
+      {
+        "word": "vert",
+        "zh": "绿色的",
+        "relation": "关联词",
+        "note": "颜色词家族成员，与 jaune 同属最基础色系。"
+      }
+    ]
+  },
+  "jeune": {
+    "breakdown": {
+      "formula": "jeune ← 通俗拉丁语 *jovenis ← 古典拉丁语 juvenis（年轻的、青年）",
+      "latin": "继承自拉丁语 juvenis（年轻的）；切勿与带长音符的 jeûne（禁食、斋戒 < 拉丁语 jējūnium）混淆",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "juvenile",
+        "note": "完全同源！英语与法语书卷词 juvénile 都保留了拉丁语 juvenis 的原初面貌。"
+      },
+      {
+        "en": "junior",
+        "note": "同源词！源自拉丁语 juvenis 的比较级 jūnior（更年轻的）。"
+      },
+      {
+        "en": "rejuvenate",
+        "note": "同源词，对应法语动词 rajeunir（使返老还童、显得年轻）。"
+      }
+    ],
+    "memoryImage": "一眼就能借英语 juvenile / junior 认出拉丁老祖宗 juvenis！放名词前的 jeune 不光指「年纪小（un jeune homme）」，放在身份前面还特别生动地表示「刚上任的新手、新晋」（un jeune conducteur 新手司机、de jeunes mariés 新婚夫妇），哪怕已经四十岁刚拿到驾照也能叫 jeune conducteur！",
+    "simpleTip": "阴阳性同形且常放名词前（un jeune homme / une jeune femme）；拼写红灯：没有小帽子的 jeune = 年轻的，戴长音符的 jeûne = 禁食（正是 petit déjeuner 早餐「打破禁食」的词源）！",
+    "family": [
+      {
+        "word": "la jeunesse",
+        "zh": "青春、青年时期；青年人总称",
+        "relation": "派生名词",
+        "note": "un souvenir de jeunesse（青春回忆）。"
+      },
+      {
+        "word": "rajeunir",
+        "zh": "使变年轻、显得年轻",
+        "relation": "派生动词",
+        "note": "Cette coupe de cheveux te rajeunit !（这个发型让你显年轻！）"
+      },
+      {
+        "word": "vieux",
+        "zh": "年老的、旧的",
+        "relation": "反义词",
+        "note": "阳性元音前用 vieil，阴性 vieille；说人年长更礼貌可用 âgé。"
+      },
+      {
+        "word": "âgé",
+        "zh": "年长的、上了年纪的",
+        "relation": "反义词",
+        "note": "les personnes âgées（老年人），礼貌程度远高于 vieux。"
+      },
+      {
+        "word": "nouveau",
+        "zh": "新的、新来的",
+        "relation": "易混词",
+        "note": "高频辨析搭档：jeune 管年龄或新晋，nouveau 管新出现/新买。"
+      }
+    ],
+    "contrast": {
+      "title": "「jeune vs nouveau」年轻与新来的别混用",
+      "items": [
+        {
+          "fr": "jeune",
+          "zh": "年轻的、新晋的（人、动植物、新酒）",
+          "diff": "指生命年纪尚轻或刚步入某身份（un jeune collègue 年轻同事；un jeune conducteur 新手司机）。"
+        },
+        {
+          "fr": "nouveau",
+          "zh": "新的、新来的、另一件（人、物通用）",
+          "diff": "指刚出现、刚更换或刚入职，与年龄无关（un nouveau collègue 新来的同事，哪怕他五十岁）。"
+        }
+      ]
+    }
+  },
+  "laitier": {
+    "breakdown": {
+      "formula": "lait（奶）+ -ier（相关的、生产经营的）→ 乳制的、产奶的；卖奶人",
+      "latin": "由法语名词 lait（继承自拉丁语 lac, lactis 乳、奶）+ 后缀 -ier（拉丁语 -ārius）构成；阴性 laitière",
+      "parts": [
+        {
+          "piece": "lait",
+          "meaning": "奶、牛奶",
+          "en": "lact- / latte"
+        },
+        {
+          "piece": "-ier",
+          "meaning": "后缀：与……有关的、从事……的（阴性 -ière）",
+          "en": "-ary / -er"
+        }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "lactose / lactic",
+        "note": "同源词根！保留了拉丁语原始词根 lact-（奶），法语书卷词同样用 lactose（乳糖）。"
+      },
+      {
+        "en": "latte / galaxy",
+        "note": "趣味同源：意大利语 caffè latte 的 latte 就是「奶」；连英语 galaxy（银河）也来自同一印欧词根的希腊语 gála（奶，即 Milky Way）！"
+      }
+    ],
+    "memoryImage": "逛法国超市一定会在冷藏柜上方看到大字招牌 Produits laitiers（乳制品区）：牛奶、酸奶、黄油、奶酪统统归它管！镜头转到诺曼底牧场，啃青草产奶的奶牛叫 une vache laitière，而法国超市里印着古典名画《倒牛奶的女仆》的著名酸奶品牌，就叫 La Laitière（挤奶女工/卖奶姑娘）！",
+    "simpleTip": "阴性加 -e 并在 i 前标重音符变 laitière（une vache laitière 奶牛，l’industrie laitière 乳业）；超市最高频搭配是复数 les produits laitiers（乳制品）。",
+    "family": [
+      {
+        "word": "le lait",
+        "zh": "牛奶、奶",
+        "relation": "派生名词",
+        "note": "核心原词，如 du lait frais（鲜奶）、café au lait（牛奶咖啡）。"
+      },
+      {
+        "word": "une laiterie",
+        "zh": "乳品厂、奶制品店",
+        "relation": "派生名词",
+        "note": "后缀 -erie 表示生产或售卖场所，类似 boulangerie（面包店）。"
+      },
+      {
+        "word": "un produit",
+        "zh": "产品、制品",
+        "relation": "固定搭配",
+        "note": "les produits laitiers（乳制品），法语营养与购物超高频组合。"
+      },
+      {
+        "word": "le fromage",
+        "zh": "奶酪、芝士",
+        "relation": "关联词",
+        "note": "法国乳制品家族最引以为傲的代表。"
+      }
+    ]
+  },
+  "libre": {
+    "breakdown": {
+      "formula": "libre ← 拉丁语 līber（自由的、不受束缚的）",
+      "latin": "借自拉丁语 līber（自由的，长元音 ī）；与拉丁语 liber（树皮→书，短元音 i，衍生法语 livre 书与 librairie 书店）完全不同源！",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "liberty / liberal / liberate",
+        "note": "货真价实同源词！全都来自拉丁语词根 līber（自由的）。"
+      },
+      {
+        "en": "free",
+        "note": "高频双向陷阱！英语 free 把「自由/有空/空着」和「免费」混为一词，法语 libre 只管「自由、有空、未被占用」，绝不表示「免费」（免费必须用 gratuit）。",
+        "falseFriend": true
+      },
+      {
+        "en": "library",
+        "note": "纯属拼写撞车假朋友！英语 library（图书馆）和法语 librairie（书店）来自拉丁语短音 liber（书），与 libre（自由）毫无血缘关系。",
+        "falseFriend": true
+      }
+    ],
+    "memoryImage": "记牢「没有绳索拴着、也没有人占着」这幅清清爽爽的画面：人没被规矩束缚是「自由的」（un pays libre），日程表没被会议占满是「有空的」（Tu es libre samedi ?），咖啡馆靠窗那张椅子没人坐则是「空着的」（Cette place est libre ?）——唯独碰到价签别拿它当「免费」用！",
+    "simpleTip": "阴阳性同形（un siège libre / une table libre）；约人必问 Tu es libre + 时间 ?，抢座必问 Excusez-moi, cette place est libre ?；要说「免费」请切换 gratuit！",
+    "family": [
+      {
+        "word": "la liberté",
+        "zh": "自由、自由权",
+        "relation": "派生名词",
+        "note": "法国国家格言首位：Liberté, Égalité, Fraternité（自由、平等、博爱）。"
+      },
+      {
+        "word": "libérer",
+        "zh": "释放、解放；腾出（时间/空间）",
+        "relation": "派生动词",
+        "note": "日常高频：se libérer（抽空）、libérer une place（腾出一个位子）。"
+      },
+      {
+        "word": "librement",
+        "zh": "自由地、不受拘束地",
+        "relation": "派生副词",
+        "note": "parler librement（畅所欲言）。"
+      },
+      {
+        "word": "gratuit",
+        "zh": "免费的",
+        "relation": "易混词",
+        "note": "最易因英语 free 混淆的词，专管「不收费」。"
+      },
+      {
+        "word": "occupé",
+        "zh": "忙碌的、被占用的",
+        "relation": "反义词",
+        "note": "洗手间门锁标志：libre（空着）↔ occupé（有人）。"
+      }
+    ],
+    "contrast": {
+      "title": "「libre / gratuit / disponible」拆解英语 free 的三重身份",
+      "items": [
+        {
+          "fr": "libre",
+          "zh": "自由的、空着的、有空的",
+          "diff": "强调「没有束缚或无人占用」（Cette table est libre；Je suis libre demain soir）。"
+        },
+        {
+          "fr": "gratuit",
+          "zh": "免费的、不花钱的",
+          "diff": "专门管钱：不需要付费（Le Wi-Fi est gratuit；une entrée gratuite）。"
+        },
+        {
+          "fr": "disponible",
+          "zh": "有空的、可用的、有货的",
+          "diff": "偏职场日程「方便约见」或商品「有库存可供应」（Ce livre est-il disponible ? Je suis disponible mardi）。"
+        }
+      ]
+    },
+    "derivedCollocations": [
+      {
+        "word": "libérer",
+        "pos": "动词",
+        "intro": "除宏大的「解放」外，日常口语超常用它表示「抽空、腾出空间」：",
+        "items": [
+          {
+            "fr": "se libérer pour le dîner",
+            "zh": "抽出时间去吃晚饭"
+          },
+          {
+            "fr": "libérer la chambre avant midi",
+            "zh": "中午前退房腾出房间"
+          },
+          {
+            "fr": "libérer de l’espace sur son téléphone",
+            "zh": "给手机清理腾出存储空间"
+          }
+        ]
+      }
+    ]
+  }
+}

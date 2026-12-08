@@ -37,13 +37,23 @@ export function emptyKnowledgeBundle(){
 export function expandLookupIndex(compact){
  const out=emptyKnowledgeBundle();
  if(!compact||typeof compact!=='object')return {knowledge:out,knownKeys:[]};
- for(const [form,row] of Object.entries(compact.surface||{})){
-  if(!Array.isArray(row)||!row[0])continue;
-  out.surfaceMap[form]={lemma:row[0],pos:row[1]||'',meaning:row[2]||'',...(row[3]?{reason:row[3]}:{})};
- }
  for(const [key,row] of Object.entries(compact.refs||{})){
   if(!Array.isArray(row)||!row[0])continue;
   out.refStubs[key]={lemma:row[0],pos:row[1]||'',meaning:row[2]||''};
+ }
+ for(const [form,row] of Object.entries(compact.surface||{})){
+  if(typeof row==='string'){
+   const ref=out.refStubs[row];
+   if(ref)out.surfaceMap[form]={lemma:ref.lemma,pos:ref.pos,meaning:ref.meaning};
+   continue;
+  }
+  if(!Array.isArray(row)||!row[0])continue;
+  if(row.length<=2){
+   const ref=out.refStubs[row[0]];
+   if(ref)out.surfaceMap[form]={lemma:ref.lemma,pos:ref.pos,meaning:ref.meaning,reason:row[1]||`句中形式 ${form} → ${ref.lemma}`};
+   continue;
+  }
+  out.surfaceMap[form]={lemma:row[0],pos:row[1]||'',meaning:row[2]||'',...(row[3]?{reason:row[3]}:{})};
  }
  for(const key of compact.enrollable||[])out.enrollable.add(key);
  const knownKeys=[...Object.keys(out.refStubs),...(compact.known||[])];

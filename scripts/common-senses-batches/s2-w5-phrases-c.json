@@ -1,0 +1,397 @@
+{
+  "eau courante": {
+    "pos": "阴性名词短语",
+    "connection": "专指通过市政管网正常通进房屋的「自来水」，而非字面意义上的流动河水；停水时常用 ne plus avoir d’eau courante。",
+    "senses": [
+      { "meaning": "自来水、室内管道供水", "pattern": "avoir l’eau courante / être privé d’eau courante（停水）", "fr": "À cause de travaux dans la rue, l’immeuble n’aura pas d’eau courante entre neuf heures et midi.", "zh": "由于街道施工，这栋楼从九点到十二点会停自来水。", "form": "courante" }
+    ]
+  },
+  "eau potable": {
+    "pos": "阴性名词短语",
+    "connection": "指经过处理、符合卫生标准可以放心直接饮用的「饮用水」（法国街头直饮喷泉常标 Eau potable，不可饮用则标 Eau non potable）。",
+    "senses": [
+      { "meaning": "饮用水、可安全饮用的水", "pattern": "de l’eau potable / une fontaine d’eau potable / eau non potable", "fr": "En France, l’eau du robinet est presque partout de l’eau potable de très bonne qualité.", "zh": "在法国，自来水几乎在各地都是质量很好的安全饮用水。", "form": "potable" }
+    ]
+  },
+  "effectuer des opérations de pompage": {
+    "pos": "正式动词搭配",
+    "connection": "新闻与应急报道中的书面标准搭配，指消防或市政团队开展「抽水/泵送作业」（比口语 pomper 更正式规范）。",
+    "senses": [
+      { "meaning": "进行抽水作业、开展泵送工作", "pattern": "effectuer des opérations de pompage dans …", "fr": "Toute la nuit, les pompiers ont effectué des opérations de pompage dans les parkings inondés.", "zh": "整整一夜，消防员都在进水的停车场开展抽水作业。", "form": "pompage" }
+    ]
+  },
+  "élevé / élevée": {
+    "pos": "形容词 / 过去分词（性数配合）",
+    "connection": "既用于描述价格、温度、水平、海拔「高的、高昂的」，也与 bien / mal 连用评价人的教养「有礼貌/没教养的（bien / mal élevé）」。",
+    "senses": [
+      { "meaning": "高的、高昂的（价格、温度、水平、风险）", "pattern": "un prix élevé / une température élevée / un niveau élevé", "fr": "Dans ce quartier très recherché, les loyers restent malheureusement assez élevés.", "zh": "在这个热门抢手的街区，房租遗憾地依然相当高。", "form": "élevés" },
+      { "meaning": "被抚养长大的；有/没教养的（bien / mal élevé）", "pattern": "un enfant bien élevé（很有教养的孩子）/ mal élevé（没礼貌的）", "fr": "Ses deux petits garçons sont vraiment bien élevés et disent toujours bonjour avec le sourire.", "zh": "她的两个小男孩真有教养，总是笑眯眯地问好。", "form": "élevés" }
+    ]
+  },
+  "emploi du temps": {
+    "pos": "阳性复合名词",
+    "connection": "字面「时间的安排使用」，学生指「课程表」，职场与日常指「日程表、时间安排」（常搭配 chargé 排得满满的）。",
+    "senses": [
+      { "meaning": "课程表、时间表、日程安排", "pattern": "un emploi du temps chargé（日程满满）/ organiser son emploi du temps", "fr": "Cette semaine, mon emploi du temps est très chargé avec trois réunions et un examen vendredi.", "zh": "这周我的日程排得满满当当，有三场会而且周五还有一场考试。", "form": "emploi" }
+    ]
+  },
+  "en amérique du nord": {
+    "pos": "地点介词短语",
+    "connection": "各大洲在法语里均为阴性，表示「在/去北美洲」一律用介词 en 且不加冠词（en Amérique du Nord / en Europe / en Asie）。",
+    "senses": [
+      { "meaning": "在北美洲、去北美洲", "pattern": "vivre / voyager en Amérique du Nord", "fr": "Son cousin travaille depuis quatre ans en Amérique du Nord, d’abord à Montréal puis à Boston.", "zh": "他表哥在北美洲工作四年了，先在蒙特利尔后来去了波士顿。", "form": "Amérique" }
+    ]
+  },
+  "en automne": {
+    "pos": "时间固定短语",
+    "connection": "因为 automne 以元音开头，表达「在秋天」固定用 en automne（注意词中 m 不发音，整词读 [ɑ̃.n‿o.tɔn]）。",
+    "senses": [
+      { "meaning": "在秋天、秋季里", "pattern": "en automne（对比 au printemps / en été / en hiver）", "fr": "En automne, les feuilles dorées recouvrent tous les chemins de la forêt.", "zh": "到了秋天，金黄色的落叶铺满了森林里的所有小路。", "form": "automne" }
+    ]
+  },
+  "en avion": {
+    "pos": "交通方式固定短语",
+    "connection": "进入封闭载具内部出行时法语用 en + 无冠词交通工具，表达「乘飞机、坐飞机去……」（区别 prendre l’avion 用定冠词）。",
+    "senses": [
+      { "meaning": "乘飞机、坐飞机", "pattern": "voyager en avion / partir en avion / aller à … en avion", "fr": "De Paris à Nice, le trajet dure un peu plus d’une heure en avion.", "zh": "从巴黎到尼斯，坐飞机只需要一个多小时。", "form": "avion" }
+    ]
+  },
+  "en bas âge": {
+    "pos": "固定定语/状语短语",
+    "connection": "正式与日常都常见的优雅表达，专指学龄前「年幼的、幼龄的」（最常修饰 enfants：des enfants en bas âge）。",
+    "senses": [
+      { "meaning": "年幼的、幼龄的（常指婴幼儿及学龄前儿童）", "pattern": "des enfants en bas âge", "fr": "Voyager en train de nuit avec deux enfants en bas âge demande un peu d’organisation.", "zh": "带着两个年幼的孩子坐夜班火车需要提前多做些安排。", "form": "âge" }
+    ]
+  },
+  "en bus": {
+    "pos": "交通方式固定短语",
+    "connection": "用 en + 无冠词交通工具表达「乘公交车、坐巴士」（对比 prendre le bus）。",
+    "senses": [
+      { "meaning": "乘公交车、坐巴士", "pattern": "aller au travail en bus / rentrer en bus", "fr": "Quand il pleut fort le matin, je préfère aller au lycée en bus plutôt qu’à vélo.", "zh": "早上下大雨的时候，我更愿意坐公交车去高中而不是骑自行车。", "form": "bus" }
+    ]
+  },
+  "en chemin": {
+    "pos": "地点/时间副词短语",
+    "connection": "既指赶路途中的「在路上、半道上」（en chemin vers 朝……途中），也可构成动词搭配 se mettre en chemin（动身出发上路）。",
+    "senses": [
+      { "meaning": "在路上、途中、顺路", "pattern": "en chemin / s’arrêter en chemin / se mettre en chemin", "fr": "Nous nous sommes arrêtés en chemin dans un petit village pour acheter du pain chaud.", "zh": "我们在半路上的一座小村庄停下来买了热面包。", "form": "chemin" }
+    ]
+  },
+  "en d'autres termes": {
+    "pos": "连接固定表达",
+    "connection": "用来换一种更直白易懂的说法重述前面的意思——「换句话说、换言之、也就是说」（近义 autrement dit）。",
+    "senses": [
+      { "meaning": "换言之、换句话说、也就是说", "pattern": "En d’autres termes, + 解释性句子", "fr": "Les inscriptions sont closes depuis hier ; en d’autres termes, il faudra attendre la session prochaine.", "zh": "报名昨天就截止了；换句话说，得等到下一期了。", "form": "termes" }
+    ]
+  },
+  "en déplacement": {
+    "pos": "职场固定短语",
+    "connection": "职场和商务邮件高频表达，指因公离开常驻办公室「在出差、外出公干」（比 en voyage d’affaires 更简洁常用）。",
+    "senses": [
+      { "meaning": "在出差、外出公干", "pattern": "être en déplacement / partir en déplacement professionnel", "fr": "Notre directrice est en déplacement à Bruxelles jusqu’à jeudi soir.", "zh": "我们女总监在布鲁塞尔出差，要到周四晚上才回来。", "form": "déplacement" }
+    ]
+  },
+  "en direction de": {
+    "pos": "介词短语",
+    "connection": "交通指示牌与地铁广播必听表达——「朝……方向、开往……方向」（站台常见 Direction + 终点站名）。",
+    "senses": [
+      { "meaning": "朝……方向、开往……方向", "pattern": "en direction de + 地点（缩合：en direction du / des）", "fr": "Le prochain train en direction de Marseille entre en gare voie trois.", "zh": "下一趟开往马赛方向的列车正在驶入三号股道。", "form": "direction" }
+    ]
+  },
+  "en espèces": {
+    "pos": "消费固定短语",
+    "connection": "结账付款时表示「用现金（纸币或硬币）支付」（espèces 固定用复数，近义口语 en liquide，对比 par carte 刷卡）。",
+    "senses": [
+      { "meaning": "用现金（支付）", "pattern": "payer en espèces（对比 payer par carte 刷卡）", "fr": "Dans cette petite boulangerie de village, on paie plus souvent en espèces pour une simple baguette.", "zh": "在这家乡村小面包店里，单买一根法棍大家通常更常用现金付账。", "form": "espèces" }
+    ]
+  },
+  "en été": {
+    "pos": "时间固定短语",
+    "connection": "因为 été 以元音开头，表达「在夏天」固定用 en été（区别用 au 的春天 au printemps）。",
+    "senses": [
+      { "meaning": "在夏天、夏季里", "pattern": "en été（对比 au printemps / en automne / en hiver）", "fr": "En été, il fait encore jour très tard et les gens dînent souvent en terrasse.", "zh": "夏天很晚才天黑，人们经常在露天座位吃晚饭。", "form": "été" }
+    ]
+  },
+  "en face de": {
+    "pos": "地点介词短语",
+    "connection": "标明隔着街道、广场或桌子「在……正对面」（不接宾语时直接作副词 en face：habiter juste en face 住在正对面）。",
+    "senses": [
+      { "meaning": "在……正对面、面对着……", "pattern": "en face de + 名词（缩合：en face du / de la / des）", "fr": "Notre café préféré se trouve juste en face de la grande bibliothèque municipale.", "zh": "我们最爱去的那家咖啡馆就在市立大图书馆正对面。", "form": "face" }
+    ]
+  },
+  "en haut": {
+    "pos": "方位副词短语",
+    "connection": "指高处或二楼以上「在上面、在楼上」（反义 en bas 在下面/楼下；后接具体参照物加 de 成 en haut de 在……顶部/上端）。",
+    "senses": [
+      { "meaning": "在上面、在楼上；在……顶部（en haut de）", "pattern": "en haut / monter en haut / en haut de l’escalier / de la page", "fr": "Les chambres des enfants sont en haut, tandis que le salon et la cuisine sont au rez-de-chaussée.", "zh": "孩子们的卧室在楼上，客厅和厨房在一楼。", "form": "haut" }
+    ]
+  },
+  "en hiver": {
+    "pos": "时间固定短语",
+    "connection": "因为 hiver 以哑音 h 开头，表达「在冬天」固定用 en hiver 且发生连诵，读 [ɑ̃.n‿i.vɛʁ]（末尾 r 清晰发音）。",
+    "senses": [
+      { "meaning": "在冬天、冬季里", "pattern": "en hiver（对比 au printemps / en été / en automne）", "fr": "En hiver, nous adorons préparer une grande soupe chaude et des crêpes le dimanche soir.", "zh": "到了冬天，我们周日晚上最爱煮一大锅热汤再摊些可丽饼。", "form": "hiver" }
+    ]
+  },
+  "en outre": {
+    "pos": "书面连接副词短语",
+    "connection": "作文、报告与新闻里极加分的书面递进连接词——「此外、而且、再者」（与 de plus、par ailleurs 近义，比口语 en plus 正式）。",
+    "senses": [
+      { "meaning": "此外、而且、再者（书面递进连接）", "pattern": "En outre, + 句子（句首或分号后使用）", "fr": "Ce nouveau train est plus rapide ; en outre, il consomme nettement moins d’électricité.", "zh": "这趟新列车速度更快；此外，它的耗电量明显更低。", "form": "outre" }
+    ]
+  },
+  "en plus de": {
+    "pos": "介词短语",
+    "connection": "表示叠加补充「除了……之外（还……）」（强调两者都有、累加关系；对比 à part / sauf 的「排除关系」）。",
+    "senses": [
+      { "meaning": "除了……之外还……（叠加而非排除）", "pattern": "en plus de + 名词 / 动词不定式（单用 en plus 作副词：而且、另外）", "fr": "En plus de son travail de graphiste, elle donne deux cours d’aquarelle par semaine.", "zh": "除了平面设计师的本职工作外，她每周还教两节水彩课。", "form": "plus" }
+    ]
+  },
+  "en un mot": {
+    "pos": "总结固定表达",
+    "connection": "用来把前面一长串说明浓缩成一句干脆的结论——「总而言之、一言以蔽之、一句话」（近义 bref）。",
+    "senses": [
+      { "meaning": "总而言之、简而言之、一句话", "pattern": "En un mot, + 总结句或关键词", "fr": "L’hôtel était propre, calme et proche de la plage : en un mot, parfait !", "zh": "酒店干净安静又靠近海滩：一句话，完美！", "form": "mot" }
+    ]
+  },
+  "en vitesse": {
+    "pos": "方式副词短语",
+    "connection": "口语高频方式表达，意为「飞快地、赶紧、仓促迅速地」（常带点赶时间的画面，比 vite 更有匆忙感）。",
+    "senses": [
+      { "meaning": "飞快地、赶紧、匆匆忙忙地", "pattern": "faire qqch en vitesse / partir en vitesse / manger en vitesse", "fr": "Il était déjà en retard, alors il a bu son café en vitesse avant de courir vers le métro.", "zh": "他已经快迟到了，于是飞快喝完咖啡就朝地铁站跑去。", "form": "vitesse" }
+    ]
+  },
+  "etc.": {
+    "pos": "列举缩写表达",
+    "connection": "源自 et cetera（「以及其余诸项」），读作 [ɛt.se.te.ʁa]；法语标点铁律：etc. 前常加逗号，后面只留一个句点，绝不写成 *etc...！",
+    "senses": [
+      { "meaning": "等等（列举未尽项；后面不加省略号）", "pattern": "A, B, C, etc.", "fr": "Sur ce grand marché, on trouve des fromages, du miel, des légumes frais, des fleurs, etc.", "zh": "在这个大集市上能买到奶酪、蜂蜜、新鲜蔬菜、鲜花等等。", "form": "etc" }
+    ]
+  },
+  "être à l'hôpital": {
+    "pos": "固定动词短语",
+    "connection": "表达「住院、在医院接受治疗」或「在医院里（探望/上班）」；注意医院前用 à l’（à l’hôpital）。",
+    "senses": [
+      { "meaning": "住院、在医院里", "pattern": "être à l’hôpital / entrer à l’hôpital（住院）/ sortir de l’hôpital（出院）", "fr": "Son grand-père est resté trois jours à l’hôpital pour quelques examens, mais il rentre demain.", "zh": "他爷爷为了做几项检查住院待了三天，不过明天就能回家了。", "form": "hôpital" }
+    ]
+  },
+  "être à la disposition de": {
+    "pos": "礼貌/正式固定表达",
+    "connection": "职场邮件结尾与客服高频礼貌句：主语为人时意为「随时愿意为您效劳/听候联系」；主语为物品或设施时意为「可供……免费/自由使用」。",
+    "senses": [
+      { "meaning": "（人）随时愿为某人提供帮助、随时恭候联系", "pattern": "Je reste à votre entière disposition pour toute question.", "fr": "N’hésitez pas à m’écrire, je reste à votre disposition pour tout renseignement complémentaire.", "zh": "如有任何需要请随时写信给我，我随时乐意为您补充解答。", "form": "disposition" },
+      { "meaning": "（设施、物品）可供某人使用", "pattern": "être à la disposition des clients / des étudiants", "fr": "Des casiers gratuits sont à la disposition des visiteurs juste à l’entrée du musée.", "zh": "博物馆入口处正好设有免费储物柜供游客使用。", "form": "disposition" }
+    ]
+  },
+  "être à la hauteur de": {
+    "pos": "固定表达",
+    "connection": "评价人或服务的经典表达，意为「达到……的期待/水准、胜任某项重任」（也可省去 de 单说 être à la hauteur「表现称职、不负众望」）。",
+    "senses": [
+      { "meaning": "达到……的标准或期望、胜任……", "pattern": "être à la hauteur de ses attentes / de la tâche / être à la hauteur", "fr": "Tout le monde doutait de son expérience, mais elle s’est montrée largement à la hauteur du défi.", "zh": "大家原本都怀疑她的资历，但她证明了自己完全胜任这项挑战。", "form": "hauteur" }
+    ]
+  },
+  "être censé + infinitif": {
+    "pos": "固定动词结构",
+    "connection": "表示按照规则、计划或常理「应该、本该、照理应当做某事」（常隐含「但实际情况可能并非如此」的意味；censé 随主语性数配合）。",
+    "senses": [
+      { "meaning": "按理应该、本应当做……", "pattern": "être censé(e)(s) + 动词不定式", "fr": "Le colis était censé arriver mardi matin, mais il n’est toujours pas dans la boîte aux lettres.", "zh": "包裹按理周二早上就该到的，可现在还没在信箱里。", "form": "censé" }
+    ]
+  },
+  "être confronté à": {
+    "pos": "书面/新闻固定表达",
+    "connection": "表示不得不正视或迎面遭遇某种难题、困境或现实变化——「面临、遭遇、面对」（confronté 随主语性数配合）。",
+    "senses": [
+      { "meaning": "面对、面临、遭遇（困难、危机、挑战）", "pattern": "être confronté(e)(s) à + 问题/困难/选择", "fr": "De nombreuses villes côtières sont aujourd’hui confrontées à des étés de plus en plus chauds.", "zh": "如今许多沿海城市都面临着越来越炎热的夏天。", "form": "confrontées" }
+    ]
+  },
+  "être difficile à + infinitif": {
+    "pos": "形容词固定句型",
+    "connection": "注意介词分工：主语为具体事物名词时用 à（Ce livre est difficile à lire 这本书很难读）；主语为形式主语 il 时改用 de（Il est difficile de lire ce livre）！",
+    "senses": [
+      { "meaning": "（某事物）难以被……、做起来很困难", "pattern": "具体主语 + être difficile à + 不定式（对比 Il est difficile de + 不定式）", "fr": "Cette nouvelle chanson est très jolie, mais ses paroles rapides sont difficiles à comprendre.", "zh": "这首新歌很好听，但语速飞快的歌词有点难听懂。", "form": "difficiles" }
+    ]
+  },
+  "être dû à": {
+    "pos": "因果固定表达",
+    "connection": "正式说明事故、延误或现象的成因——「是由……引起的、归因于……」（注意 devoir 过去分词性数变化：仅阳性单数 dû 带尖帽，阴性 due、复数 dus / dues 均不带尖帽！）。",
+    "senses": [
+      { "meaning": "由……引起、归因于、由于……", "pattern": "être dû / due / dus / dues à + 原因名词", "fr": "La panne d’électricité dans le quartier était due à une branche tombée pendant l’orage.", "zh": "街区停电是由于暴雨期间一根树枝折断掉落引起的。", "form": "due" }
+    ]
+  },
+  "être en bon état": {
+    "pos": "状态固定短语",
+    "connection": "描述房屋、车辆、二手物品或书籍「状况良好、保存完好」（反义 être en mauvais état 状况很差/破旧）。",
+    "senses": [
+      { "meaning": "状况良好、保存完好、功能正常", "pattern": "être en bon / très bon état（反义：en mauvais état）", "fr": "J’ai acheté ce vélo d’occasion : il a cinq ans, mais il est encore en très bon état.", "zh": "我买了这辆二手自行车：虽然用了五年，但车况依然特别好。", "form": "état" }
+    ]
+  },
+  "être en grève": {
+    "pos": "社会新闻固定表达",
+    "connection": "法国新闻与通勤出行高频句——「正在罢工、处于罢工状态」（发动罢工用 faire grève 或 se mettre en grève）。",
+    "senses": [
+      { "meaning": "正在罢工、处于罢工中", "pattern": "être en grève / faire grève（罢工）", "fr": "Demain, les conducteurs de bus seront en grève, donc je vais prendre mon vélo pour aller travailler.", "zh": "明天公交司机罢工，所以我打算骑自行车去上班。", "form": "grève" }
+    ]
+  },
+  "être en panne": {
+    "pos": "故障固定表达",
+    "connection": "家电、电梯、网络或汽车坏掉停摆时最地道的一句——「出故障了、坏着、抛锚了」（突然坏掉用 tomber en panne；也可引申指「缺货/没灵感」être en panne d’idées）。",
+    "senses": [
+      { "meaning": "出故障、坏了、抛锚了；（比喻）陷入枯竭（en panne de）", "pattern": "être en panne / tomber en panne / être en panne d’essence / d’idées", "fr": "L’ascenseur est encore en panne ce matin, nous devons monter les six étages à pied.", "zh": "今天早上电梯又坏了，我们得自己走上六楼。", "form": "panne" }
+    ]
+  },
+  "être en retard": {
+    "pos": "时间状态固定表达",
+    "connection": "人赴约晚了或火车晚点都用它——「迟到、晚点」（反义 être en avance 提前、être à l’heure 准时；注意说「迟到十分钟」用 avoir dix minutes de retard）。",
+    "senses": [
+      { "meaning": "迟到、晚点、落后于进度", "pattern": "être en retard (de + 时间) / être en retard à un rendez-vous", "fr": "Dépêche-toi un peu, sinon nous allons être en retard pour le début du film !", "zh": "快点儿吧，不然我们看电影开头就要迟到了！", "form": "retard" }
+    ]
+  },
+  "être en train de": {
+    "pos": "进行体固定结构",
+    "connection": "法语表达「正在做某事」的唯一标准进行体结构，后接动词不定式（这里的 train 表示「势头/进程」，与「火车」完全无关！）。",
+    "senses": [
+      { "meaning": "正在做……（强调此刻正在进行）", "pattern": "être en train de + 动词不定式", "fr": "Ne fais pas trop de bruit, Paul est en train de passer un entretien en ligne dans son bureau.", "zh": "别弄出太大动静，保罗正在书房里参加线上视频面试。", "form": "train" }
+    ]
+  },
+  "être en train de + infinitif": {
+    "pos": "进行体完整句式",
+    "connection": "强调说话瞬间或过去某一时刻动作「正在进行中」（现在时表「此刻正在」，未完成过去时 étais en train de 表「当时正在……」，常引出被打断的背景动作）。",
+    "senses": [
+      { "meaning": "正在做某事（现在进行或过去进行背景）", "pattern": "être（现在时 / 未完成过去时）+ en train de + 不定式", "fr": "J’étais en train de préparer le café quand quelqu’un a sonné à la porte.", "zh": "我当时正在煮咖啡，忽然有人按响了门铃。", "form": "train" }
+    ]
+  },
+  "être marié": {
+    "pos": "婚姻状态固定表达",
+    "connection": "描述个人婚姻状况「已婚、结婚了」（marié 随主语性数配合：mariée / mariés；说明与某人结婚用 être marié avec qqn 或 à qqn）。",
+    "senses": [
+      { "meaning": "已婚、结婚了（marié 随主语性数变化）", "pattern": "être marié(e) (avec qqn) / être mariés depuis + 时间", "fr": "Mes parents sont mariés depuis trente ans et ils fêtent leur anniversaire ce week-end.", "zh": "我父母结婚三十年了，这个周末他们要庆祝结婚纪念日。", "form": "mariés" }
+    ]
+  },
+  "être plein de": {
+    "pos": "状态固定短语",
+    "connection": "表达物理容器「装满……」、场所「挤满……」或抽象事物「充满……」（plein 按主语性数变化为 pleine / pleins / pleines；后面名词通常省去冠词）。",
+    "senses": [
+      { "meaning": "装满……、挤满……、充满……", "pattern": "être plein(e)(s) de + 无冠词名词", "fr": "Le samedi matin, la grande place du centre-ville est toujours pleine de fleurs et de fruits frais.", "zh": "周六早上，市中心大广场总是摆满了鲜花和新鲜水果。", "form": "pleine" }
+    ]
+  },
+  "être pressé": {
+    "pos": "状态固定表达",
+    "connection": "日常最自然的「赶时间、很着急」（pressé 随主语性数配合；注意切勿按英语直译成 *être rapide 来表达人赶时间）。",
+    "senses": [
+      { "meaning": "赶时间、很匆忙、急切", "pattern": "être pressé(e) / ne pas être pressé（不赶时间）", "fr": "Excuse-moi, je suis un peu pressée ce matin, je te rappelle ce soir à la maison !", "zh": "抱歉我今早有点赶时间，今晚回到家我再给你回电话！", "form": "pressée" }
+    ]
+  },
+  "être pressé de + infinitif": {
+    "pos": "固定动词结构",
+    "connection": "后接 de + 动词不定式，表达「急着要做……、迫切想早点做……」（近义 avoir hâte de，pressé 按主语性数配合）。",
+    "senses": [
+      { "meaning": "急着做……、迫切想……", "pattern": "être pressé(e)(s) de + 动词不定式", "fr": "Après cette longue semaine d’examens, les étudiants sont pressés de partir en vacances.", "zh": "考完这漫长的一周试之后，学生们都急着去度假了。", "form": "pressés" }
+    ]
+  },
+  "être prêt": {
+    "pos": "状态固定表达",
+    "connection": "表达人或食物、材料「准备好了、就绪了」（prêt 按主语性数变化为 prête / prêts / prêtes；接要做的动作时用 être prêt à + 不定式！）。",
+    "senses": [
+      { "meaning": "准备好了、做好了；准备好做某事（prêt à）", "pattern": "être prêt(e)(s) / être prêt à + 不定式 / Le dîner est prêt !", "fr": "Le dîner est presque prêt, tu peux appeler tout le monde à table !", "zh": "晚饭差不多做好了，你可以叫大家过来开饭啦！", "form": "prêt" }
+    ]
+  },
+  "être privé de": {
+    "pos": "固定表达",
+    "connection": "指因停电停水、故障、禁令或处罚而「没有……、失去/被剥夺……」（privé 按主语性数配合；后面多接无冠词名词）。",
+    "senses": [
+      { "meaning": "没有……、断供……、被剥夺……", "pattern": "être privé(e)(s) de + 无冠词名词（如 d’eau / d’électricité / de liberté）", "fr": "Après la tempête de neige, plusieurs villages de montagne ont été privés d’électricité pendant deux jours.", "zh": "暴雪过后，好几个山村断电了整整两天。", "form": "privés" }
+    ]
+  },
+  "être responsable de": {
+    "pos": "固定表达",
+    "connection": "具有正反两面语境：职场里指「负责管理/主管某事」，事故或过错语境下则指「对……负有责任、是……的肇因」。",
+    "senses": [
+      { "meaning": "负责……、主管……（职务职责）", "pattern": "être responsable de + 项目/部门/活动", "fr": "Dans notre petite association, c’est Léa qui est responsable de l’accueil des nouveaux membres.", "zh": "在我们这个小协会里，是莱娅负责接待新成员。", "form": "responsable" },
+      { "meaning": "对……负有责任、导致……（过错或成因）", "pattern": "être responsable d’un accident / d’un retard", "fr": "Une fuite d’eau sur la conduite principale est responsable de la fermeture de cette avenue.", "zh": "主管道漏水导致了这条大道的封闭。", "form": "responsable" }
+    ]
+  },
+  "être situé": {
+    "pos": "地理位置固定表达",
+    "connection": "介绍城市、酒店、景点或建筑「位于、坐落于某处」的标准书面与旅游表达（situé 按主语性数配合，后接 à / dans / en / près de 等地点介词）。",
+    "senses": [
+      { "meaning": "位于、坐落于（situé 按主语性数变化）", "pattern": "être situé(e)(s) + 地点状语（à / dans / près de / au bord de）", "fr": "Cet hôtel familial est idéalement situé au cœur du quartier historique.", "zh": "这家家庭旅馆位置绝佳，正好坐落在历史街区中心。", "form": "situé" }
+    ]
+  },
+  "être situé à côté de": {
+    "pos": "位置固定句型",
+    "connection": "组合 être situé 与 à côté de，清楚指明某地标或建筑「紧邻……、位于……旁边」（常用于租房广告与路线介绍）。",
+    "senses": [
+      { "meaning": "位于……旁边、紧挨着……", "pattern": "être situé(e) juste à côté du / de la / de l’ / des + 地点", "fr": "Notre nouvelle librairie est située juste à côté de la gare, on ne peut pas la manquer.", "zh": "我们的新书店就在火车站正旁边，绝对不会错过。", "form": "située" }
+    ]
+  },
+  "façon de faire": {
+    "pos": "阴性名词短语",
+    "connection": "日常极高频搭配，意为「做事方式、做法、门道」（常带所有格 sa façon de faire 他/她的做法；类似的还有 façon de parler 说话方式、façon de voir 看法）。",
+    "senses": [
+      { "meaning": "做事方式、做法、处理办法", "pattern": "ma / ta / sa façon de faire / une bonne façon de faire", "fr": "Chacun a sa propre façon de faire la pâte à crêpes, mais celle de mon oncle reste la meilleure.", "zh": "每个人调可丽饼面糊都有自己的做法，不过我叔叔的做法依然最棒。", "form": "façon" }
+    ]
+  },
+  "faire attention à": {
+    "pos": "固定动词短语",
+    "connection": "万能安全与礼貌提醒——「注意……、当心……、留意照看……」（后可接名词、代词，或 faire attention à ne pas + 不定式「小心别……」）。",
+    "senses": [
+      { "meaning": "注意、当心、小心、留意……", "pattern": "faire attention à + 名词 / Fais attention !（小心点！）", "fr": "Fais bien attention aux marches glissantes en descendant dans le jardin après la pluie.", "zh": "雨后下到花园去的时候，当心湿滑的台阶。", "form": "attention" }
+    ]
+  },
+  "faire cuire": {
+    "pos": "烹饪固定动词短语",
+    "connection": "法语食谱核心结构（faire + 不定式表「使……烹熟」）：「把（食材）煮熟/烤熟/煎熟/炖熟」，具体烹饪法由上下文或补充状语决定（au four 烤、à la vapeur 蒸）。",
+    "senses": [
+      { "meaning": "把……烹熟、煮/烤/炖/煎熟", "pattern": "faire cuire + 食材 + au four / à feu doux（小火）/ à l’eau", "fr": "Faites cuire les pommes de terre à l’eau salée pendant vingt minutes à feu moyen.", "zh": "把土豆放进盐水里用中火煮二十分钟。", "form": "cuire" }
+    ]
+  },
+  "faire de la place": {
+    "pos": "固定动词短语",
+    "connection": "整理收纳或待人让座时的地道表达——「腾出地方、挪出空位」（给某人/某物腾地方接 pour 或 à）。",
+    "senses": [
+      { "meaning": "腾出空间、挪出空位、让地方", "pattern": "faire de la place dans … / faire de la place à qqn", "fr": "Je vais ranger ces vieux cartons pour faire un peu de place sur l’étagère du bureau.", "zh": "我来整理一下这些旧纸箱，给书桌架子腾出点地方。", "form": "place" }
+    ]
+  },
+  "faire des achats": {
+    "pos": "消费固定短语",
+    "connection": "指「购物、采购物品（常偏衣物、礼物、用品或网购）」，比买菜买日用食品的 faire les/des courses 更偏消费采购，也可用 faire du shopping。",
+    "senses": [
+      { "meaning": "购物、采买物品", "pattern": "faire des achats en ligne / faire des achats de Noël", "fr": "En décembre, beaucoup de gens font leurs achats de Noël dans les petites boutiques du centre.", "zh": "十二月许多人都会在市中心的小店里采购圣诞礼物。", "form": "achats" }
+    ]
+  },
+  "faire des courses": {
+    "pos": "日常固定短语",
+    "connection": "居家最高频表达，专指去超市、菜市场或面包店「买菜、采购日常食品与生活必需品」（特指自家例行大采购常带定冠词 faire les courses）。",
+    "senses": [
+      { "meaning": "买菜、采购日常用品（超市、集市采购）", "pattern": "faire des courses / faire les courses au supermarché / une liste de courses", "fr": "Avant d’aller faire les courses samedi matin, on vérifie toujours ce qui manque dans le frigo.", "zh": "周六早上去采购之前，我们总会先看看冰箱里缺什么。", "form": "courses" }
+    ]
+  },
+  "faire du sport": {
+    "pos": "运动固定短语",
+    "connection": "泛指「做运动、体育锻炼」的唯一标准表达（注意用单数部分冠词 du，否定变 ne pas faire de sport；指具体某项运动也用 faire du/de la + 运动名，如 faire du tennis / de la natation）。",
+    "senses": [
+      { "meaning": "做运动、进行体育锻炼", "pattern": "faire du sport / ne pas faire assez de sport", "fr": "Même quand il a beaucoup de travail, il garde toujours une heure le mardi pour faire du sport.", "zh": "哪怕工作再忙，他周二也总会留出一小时去锻炼身体。", "form": "sport" }
+    ]
+  },
+  "faire du vélo": {
+    "pos": "运动固定短语",
+    "connection": "表示把骑单车作为健身或休闲活动——「骑自行车（运动/兜风）」（强调通勤交通方式时则常用 aller au travail à vélo）。",
+    "senses": [
+      { "meaning": "骑自行车（运动、休闲兜风）", "pattern": "faire du vélo dans le parc / le long du canal", "fr": "Les enfants adorent faire du vélo sur la grande piste calme au bord de la rivière.", "zh": "孩子们特别喜欢在河边那条宽阔安静的车道上骑自行车。", "form": "vélo" }
+    ]
+  },
+  "faire la cuisine": {
+    "pos": "家务固定短语",
+    "connection": "日常表达「做饭、下厨烧菜」（近义动词 cuisiner；搭配定冠词 la，区别 faire de la cuisine 表示烹饪兴趣）。",
+    "senses": [
+      { "meaning": "做饭、下厨烹饪", "pattern": "faire la cuisine / aimer faire la cuisine", "fr": "Le dimanche, nous aimons prendre notre temps pour faire la cuisine ensemble en écoutant la radio.", "zh": "周日我们喜欢一边听广播，一边不紧不慢地一起下厨做饭。", "form": "cuisine" }
+    ]
+  },
+  "faire la vaisselle": {
+    "pos": "家务固定短语",
+    "connection": "居家家务核心搭配——「洗碗、洗刷餐具」（注意 vaisselle 恒为阴性单数，配定冠词 la）。",
+    "senses": [
+      { "meaning": "洗碗、洗餐具", "pattern": "faire la vaisselle à la main（手洗碗）/ après le repas", "fr": "Qui fait la vaisselle ce soir ? Moi j’ai déjà rangé la table et nettoyé le plan de travail.", "zh": "今晚谁洗碗呀？我已经收拾好餐桌并把料理台擦干净了。", "form": "vaisselle" }
+    ]
+  }
+}

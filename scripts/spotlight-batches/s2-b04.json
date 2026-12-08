@@ -1,0 +1,1430 @@
+{
+  "par": {
+    "breakdown": {
+      "formula": "拉丁语 per（穿过、经由）→ 法语 par",
+      "latin": "拉丁语 per（穿过、凭借、按单位）",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "per",
+        "note": "完全同源！英语 per day / per cent 里的 per 正是拉丁语原形，对应法语 par jour（每天）、pour cent。"
+      },
+      {
+        "en": "by / through",
+        "note": "英语没有单一对应词，par 把 through（穿过）、by（被/通过）和 per（每）合为一体。"
+      }
+    ],
+    "memoryImage": "把 par 想象成一支「穿透通道的箭头」：穿过一扇窗（par la fenêtre）、经由一条路（par le parc）、通过邮寄（par la poste），或是动作「由谁发出」（被动语态 par quelqu’un），再按「每一格」切分频率（par semaine 每周）。",
+    "simpleTip": "被动语态「被某人」、渠道「通过……」、频率「每……」都找 par；表示「目的/给谁」才找 pour。",
+    "family": [
+      {
+        "word": "pour",
+        "zh": "为了、对于",
+        "note": "最常对比的介词：par 表途径/原因/施事，pour 表目的/对象"
+      },
+      {
+        "word": "parfois",
+        "zh": "有时",
+        "note": "par + fois，按次而论"
+      },
+      {
+        "word": "partout",
+        "zh": "到处",
+        "note": "par + tout，穿过所有地方"
+      },
+      {
+        "word": "parce que",
+        "zh": "因为",
+        "note": "par + ce + que，经由这件事→因为"
+      }
+    ],
+    "contrast": {
+      "title": "par vs pour（高频介词核心分界）",
+      "items": [
+        {
+          "fr": "par",
+          "zh": "通过、由、每、沿着",
+          "diff": "强调途径、渠道、原因或被动施事（passer par Paris 经过巴黎；écrit par Paul 保罗所写）"
+        },
+        {
+          "fr": "pour",
+          "zh": "为了、给、前往",
+          "diff": "强调目标、意图、对象或目的地（partir pour Paris 前往巴黎；un cadeau pour Paul 给保罗的礼物）"
+        }
+      ]
+    }
+  },
+  "pardon": {
+    "breakdown": {
+      "formula": "par-（彻底）+ don（给予）→ 彻底宽恕、请原谅",
+      "latin": "古法语 pardonner（源自通俗拉丁语 *perdonare：per- 彻底 + donare 赠予）",
+      "parts": [
+        {
+          "piece": "par-",
+          "meaning": "彻底地、完全地",
+          "en": "per-"
+        },
+        {
+          "piece": "don",
+          "meaning": "给予、馈赠",
+          "en": "donate"
+        }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "pardon",
+        "note": "英语直接借自法语，不仅拼写完全相同，连日常「借过、对不起、没听清请再说一遍」的用法也一脉相承。"
+      }
+    ],
+    "memoryImage": "「彻底（par）把过错豁免赠予（don）对方」就是宽恕！街上轻轻擦肩说 Pardon !，没听清把尾音挑高问 Pardon ?，都是最轻巧顺口的法式礼貌缓冲。",
+    "simpleTip": "降调 Pardon. = 借过/不好意思；升调 Pardon ? = 没听清，麻烦再说一遍；正式道歉常用 Je suis désolé(e) / Excusez-moi。",
+    "family": [
+      {
+        "word": "pardonner",
+        "zh": "原谅、宽恕",
+        "note": "动词原形，后接间接宾语 pardonner à quelqu’un"
+      },
+      {
+        "word": "donner",
+        "zh": "给、给予",
+        "note": "同源核心动词，词根 don-"
+      },
+      {
+        "word": "excuser",
+        "zh": "原谅、体谅",
+        "note": "Excusez-moi 较正式的打扰/致歉语"
+      }
+    ]
+  },
+  "parfois": {
+    "breakdown": {
+      "formula": "par（按/在）+ fois（次）→ 有时候",
+      "latin": "法语复合：par（拉丁语 per）+ fois（拉丁语 vices 轮次、次数）",
+      "parts": [
+        {
+          "piece": "par",
+          "meaning": "按、在……场合",
+          "en": "per"
+        },
+        {
+          "piece": "fois",
+          "meaning": "次、回",
+          "en": "time(s)"
+        }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "sometimes / at times",
+        "note": "字面就是「一次次之中」，对应英语 sometimes。"
+      }
+    ],
+    "memoryImage": "日历上一格格的日子里，不是天天亮灯，只是隔三岔五有几次（par + fois）亮起来——这就是「有时、偶尔」。",
+    "simpleTip": "parfois 和 quelquefois 几乎同义，但 parfois 更凝练、书面口语通吃；放句首或动词后都很自然。",
+    "family": [
+      {
+        "word": "une fois",
+        "zh": "一次、一回",
+        "note": "核心名词，构成一系列时间频率副词"
+      },
+      {
+        "word": "souvent",
+        "zh": "经常",
+        "note": "更高频率"
+      },
+      {
+        "word": "rarement",
+        "zh": "很少",
+        "note": "更低频率"
+      },
+      {
+        "word": "toujours",
+        "zh": "总是",
+        "note": "最高频率"
+      }
+    ],
+    "contrast": {
+      "title": "频率副词阶梯",
+      "items": [
+        {
+          "fr": "toujours",
+          "zh": "总是、一直",
+          "diff": "接近 100% 的常态"
+        },
+        {
+          "fr": "souvent",
+          "zh": "经常、常常",
+          "diff": "高频发生（约 60%–80%）"
+        },
+        {
+          "fr": "parfois",
+          "zh": "有时、偶尔",
+          "diff": "不定时发生（约 20%–40%），口语书面均自然"
+        },
+        {
+          "fr": "rarement",
+          "zh": "很少、难得",
+          "diff": "极低频（约 5%–10%）"
+        }
+      ]
+    }
+  },
+  "partout": {
+    "breakdown": {
+      "formula": "par（穿过、遍及）+ tout（全部）→ 到处、无处不在",
+      "latin": "法语复合：par（per）+ tout（totus 全部）",
+      "parts": [
+        {
+          "piece": "par",
+          "meaning": "穿过、遍及",
+          "en": "through"
+        },
+        {
+          "piece": "tout",
+          "meaning": "一切、全部",
+          "en": "total"
+        }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "everywhere",
+        "note": "法语用「遍及全部（par-tout）」构词，逻辑和英语 through-out（throughout）异曲同工。"
+      }
+    ],
+    "memoryImage": "想象阳光「穿过（par）所有（tout）」角落，从客厅到街头，目光所及全都有——就是 partout！反义则是 nulle part（哪里都不）。",
+    "simpleTip": "partout 本身已含「在……」之意，前面不用加 à 或 dans（说 chercher partout，不说 dans partout）；可加 un peu partout（各处都有一些）。",
+    "family": [
+      {
+        "word": "tout",
+        "zh": "全部、所有",
+        "note": "核心限定词/代词"
+      },
+      {
+        "word": "une part",
+        "zh": "一份、一部分、方向",
+        "note": "构成 quelque part（某处）、nulle part（无处）"
+      },
+      {
+        "word": "par",
+        "zh": "穿过、经由",
+        "note": "前半部分介词"
+      }
+    ]
+  },
+  "pendant": {
+    "breakdown": {
+      "formula": "pendre（悬挂）的现在分词 → 悬而未决的、正在持续期间",
+      "latin": "古法语 pendant（源自 pendre < 拉丁语 pendere 悬挂）",
+      "parts": [
+        {
+          "piece": "pend-",
+          "meaning": "悬挂、持续着",
+          "en": "pending"
+        },
+        {
+          "piece": "-ant",
+          "meaning": "现在分词后缀",
+          "en": "-ing"
+        }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "pending / pendant",
+        "note": "完全同源！英语 pending（悬而未决、待定期间）和 pendant（吊坠）正是从法语 pendant 借去的。"
+      }
+    ],
+    "memoryImage": "把一段时间想象成「挂在空中的一块招牌」：会议还挂在那儿进行着（le débat pendant）→ 演变成「在……期间（pendant le débat）」。所以它只管一段封闭时长，不管现在还在不在继续。",
+    "simpleTip": "区分法语时间介词铁律：pendant = 完整一段时长（在……期间）；depuis = 从过去一直持续到现在；en = 完成某事花掉的用时。",
+    "family": [
+      {
+        "word": "pendre",
+        "zh": "挂、悬挂",
+        "note": "同源动词原形"
+      },
+      {
+        "word": "dépendre",
+        "zh": "取决于、依赖",
+        "note": "de- + pendre，挂在某个条件上"
+      },
+      {
+        "word": "depuis",
+        "zh": "自从……以来",
+        "note": "常与 pendant 对比的时间介词"
+      },
+      {
+        "word": "durant",
+        "zh": "在……整个期间",
+        "note": "同义偏书面，强调贯穿始终"
+      }
+    ],
+    "contrast": {
+      "title": "时间介词 pendant / depuis / pour / en",
+      "items": [
+        {
+          "fr": "pendant",
+          "zh": "在……期间（持续时长）",
+          "diff": "表示一段完整经过的时间（Il a plu pendant deux heures 下了两小时雨）"
+        },
+        {
+          "fr": "depuis",
+          "zh": "自从……（持续至今）",
+          "diff": "起点在过去且此刻仍在进行（J’habite ici depuis trois ans 我住这儿三年了）"
+        },
+        {
+          "fr": "pour",
+          "zh": "打算停留（未来计划时长）",
+          "diff": "强调预定计划的时间（Je pars à Lyon pour trois jours 我去里昂待三天）"
+        },
+        {
+          "fr": "en",
+          "zh": "在……时间内（完成用时）",
+          "diff": "强调做成一件事花费的速度（J’ai lu ce livre en deux jours 我两天就读完了）"
+        }
+      ]
+    }
+  },
+  "peu": {
+    "breakdown": {
+      "formula": "拉丁语 paucus（少量的）→ 古法语 poi → 法语 peu",
+      "latin": "拉丁语 paucus（少量的、不多的）",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "paucity",
+        "note": "同源书语词，源于拉丁语 paucitas（匮乏、稀少）；日常意义对应英语 little / few。"
+      }
+    ],
+    "memoryImage": "记牢法语里最妙的「一字之差定悲喜」：光秃秃一个 peu de 是「几乎没有、太少了」（偏否定：J’ai peu de temps 我没啥时间）；一旦戴上小帽子 un peu de，立马转暖成「还有一点儿」（偏肯定：J’ai un peu de temps 我有点时间）。",
+    "simpleTip": "peu de + 无冠词名词（强调少/不够）；un peu de + 无冠词名词（肯定有一点）；动词/形容词前用 un peu（un peu fatigué 有点累）。",
+    "family": [
+      {
+        "word": "beaucoup",
+        "zh": "很多",
+        "note": "最直接的反义数量副词"
+      },
+      {
+        "word": "moins",
+        "zh": "更少",
+        "note": "peu 的比较级"
+      },
+      {
+        "word": "assez",
+        "zh": "足够、相当",
+        "note": "数量阶梯的中间档"
+      }
+    ],
+    "contrast": {
+      "title": "peu vs un peu（情绪与数量差一截）",
+      "items": [
+        {
+          "fr": "peu",
+          "zh": "很少、几乎不",
+          "diff": "带否定遗憾感（Il a peu d’amis 他朋友很少）"
+        },
+        {
+          "fr": "assez",
+          "zh": "足够、还算",
+          "diff": "刚好够用或达到一定程度（Il a assez de temps 他时间够用）"
+        },
+        {
+          "fr": "beaucoup",
+          "zh": "很多、非常",
+          "diff": "大量（Il a beaucoup d’amis 他有很多朋友）"
+        }
+      ]
+    }
+  },
+  "plus": {
+    "breakdown": {
+      "formula": "拉丁语 plus（更多）→ 法语 plus",
+      "latin": "拉丁语 plus（multus「多」的比较级）",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "plus / plural",
+        "note": "完全同源！英语数学加号 plus、优势 a plus 和复数 plural 都来自拉丁语 plus/pluris。"
+      }
+    ],
+    "memoryImage": "一个词却靠尾音 -s 演两出戏：要往「多」里加（加号、还要更多：J’en veux pluS !）把 s 响亮读出来；一到否定「不再」（Je n’en veux plu_）或接辅音开头形容词（plu_ grand）就把 s 吞掉！",
+    "simpleTip": "发音定生死：Je n’en veux plus（不要了）不读 s；J’en veux plus（还要更多）一定要把 s 读成 [s]！",
+    "family": [
+      {
+        "word": "moins",
+        "zh": "更少",
+        "note": "比较级反义词"
+      },
+      {
+        "word": "plusieurs",
+        "zh": "几个、好几个",
+        "note": "同源词，源自拉丁语比较级词干"
+      },
+      {
+        "word": "plutôt",
+        "zh": "宁可、更确切地说",
+        "note": "plus + tôt 融合而成"
+      },
+      {
+        "word": "pluriel",
+        "zh": "复数",
+        "note": "拉丁语同源词干 plur-"
+      }
+    ],
+    "contrast": {
+      "title": "plus（更多/更）vs ne… plus（不再）vs davantage",
+      "items": [
+        {
+          "fr": "plus",
+          "zh": "更、更多、不再",
+          "diff": "最万能：构比较级/最高级（plus grand），作数量（plus de），配 ne 表「不再」"
+        },
+        {
+          "fr": "moins",
+          "zh": "更少、不如",
+          "diff": "反方向比较（moins cher 更便宜）"
+        },
+        {
+          "fr": "aussi",
+          "zh": "同样、一样",
+          "diff": "同等比较（aussi grand que 一样高）"
+        }
+      ]
+    }
+  },
+  "plusieurs": {
+    "breakdown": {
+      "formula": "拉丁语比较级 *plusiores（更多个）→ 古法语 plusors → 法语 plusieurs",
+      "latin": "通俗拉丁语 *plusiores（由 plus 演变，意为「不止一个」）",
+      "parts": [
+        {
+          "piece": "plus-",
+          "meaning": "更多、不止一个",
+          "en": "plus / plural"
+        },
+        {
+          "piece": "-ieurs",
+          "meaning": "复数化拉丁比较词尾",
+          "en": "-er"
+        }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "plural / several",
+        "note": "词根 plus- 与英语 plural 同源，意思精准对应英语 several（好几个，永远是复数）。"
+      }
+    ],
+    "memoryImage": "比「一个」多出好几个（plus-），但还没多到「许多」——就是手里抓起三五个的「好几个」。它天生自带复数身份，永远不变阴阳性，前面也绝不加 les 或 des。",
+    "simpleTip": "plusieurs 永远直接接复数名词（plusieurs jours / plusieurs personnes），本身不加 -e 也不变单数。",
+    "family": [
+      {
+        "word": "plus",
+        "zh": "更、更多",
+        "note": "同源核心词"
+      },
+      {
+        "word": "quelque",
+        "zh": "几个、某些",
+        "note": "quelques 与 plusieurs 语义相近，但 quelques 偏「少数几个」"
+      },
+      {
+        "word": "certain",
+        "zh": "某些、确信的",
+        "note": "certains 指整体里的「其中一部分」"
+      }
+    ]
+  },
+  "plutôt": {
+    "breakdown": {
+      "formula": "plus（更）+ tôt（早）→ 宁可、更倾向于、相当",
+      "latin": "中古法语 plustost（由 plus + tôt 合并，字面「更早一点→优先选它」）",
+      "parts": [
+        {
+          "piece": "plu-",
+          "meaning": "更",
+          "en": "plus"
+        },
+        {
+          "piece": "tôt",
+          "meaning": "早、快",
+          "en": "soon"
+        }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "rather / sooner",
+        "note": "英语 sooner（宁愿 I’d sooner stay）和 rather（原本正是古英语「更早」！）走过一模一样的语义演变：时间更早 → 心里更优先！"
+      }
+    ],
+    "memoryImage": "把两个选项摆在眼前，心里「更早（plus tôt）」伸手去抓的那一个，就是你的偏爱（plutôt 宁可/更喜欢）！如今法语把它们一分为二：空格分开的 plus tôt 管时间「更早」，连起来的 plutôt 管偏好「宁可/更确切地说/挺……」。",
+    "simpleTip": "记住拼写分工：plus tôt（分开）= 时间更早（反义 plus tard）；plutôt（合写）= 宁可、不如说、相当（plutôt bon 挺好吃）。",
+    "family": [
+      {
+        "word": "tôt",
+        "zh": "早",
+        "note": "后半部分原词"
+      },
+      {
+        "word": "plus",
+        "zh": "更",
+        "note": "前半部分原词"
+      },
+      {
+        "word": "bientôt",
+        "zh": "很快、不久",
+        "note": "同含 tôt 词素的复合副词"
+      }
+    ]
+  },
+  "pour": {
+    "breakdown": {
+      "formula": "拉丁语 pro（为了、朝着、代替）→ 古法语 por → 法语 pour",
+      "latin": "拉丁语 pro（在……前、支持、为了）",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "pro / for",
+        "note": "与英语前缀 pro-（支持、赞成，如 pro-active）完全同源；日常语义对应英语 for / in order to。"
+      }
+    ],
+    "memoryImage": "把 pour 想成一支「指向终点的激光笔」：照向目的（pour apprendre 为了学）、照向收礼人（un cadeau pour toi 给你的）、照向目的地（le train pour Lyon 开往里昂）、照向立场的赞成方（être pour 支持）。",
+    "simpleTip": "pour + 动词不定式 = 「为了做某事」（主语相同）；若前后主语不同，改用 pour que + 虚拟式。",
+    "family": [
+      {
+        "word": "pourquoi",
+        "zh": "为什么",
+        "note": "pour + quoi，为了什么"
+      },
+      {
+        "word": "pourtant",
+        "zh": "然而",
+        "note": "pour + tant 演化而来"
+      },
+      {
+        "word": "par",
+        "zh": "通过、由",
+        "note": "最常与 pour 对比的介词"
+      },
+      {
+        "word": "pourboire",
+        "zh": "小费",
+        "note": "pour + boire，给对方买杯喝的"
+      }
+    ]
+  },
+  "pourquoi": {
+    "breakdown": {
+      "formula": "pour（为了）+ quoi（什么）→ 为什么",
+      "latin": "古法语 por quoi（拉丁语 pro + quid「为了什么/因何」）",
+      "parts": [
+        {
+          "piece": "pour",
+          "meaning": "为了、因为",
+          "en": "for"
+        },
+        {
+          "piece": "quoi",
+          "meaning": "什么",
+          "en": "what"
+        }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "why / what for",
+        "note": "字面就是英语的 what for，合写成一词专管提问原因 why。"
+      }
+    ],
+    "memoryImage": "把「为了（pour）+ 什么（quoi）」焊死在一起，就是追根究底的「为什么」。提问用 pourquoi，回答最经典搭档是 parce que（因为）或 pour（为了）。",
+    "simpleTip": "口语常配 est-ce que（Pourquoi est-ce que tu pars ?）或直接放句首（Pourquoi tu ris ?）；回答问句最地道起手是 Parce que…。",
+    "family": [
+      {
+        "word": "pour",
+        "zh": "为了",
+        "note": "前半部分"
+      },
+      {
+        "word": "quoi",
+        "zh": "什么",
+        "note": "后半部分"
+      },
+      {
+        "word": "parce que",
+        "zh": "因为",
+        "note": "pourquoi 的黄金搭档答语"
+      }
+    ]
+  },
+  "pourtant": {
+    "breakdown": {
+      "formula": "pour（尽管/为了）+ tant（那么多）→ 尽管如此、然而、可是",
+      "latin": "法语复合：pour + tant（拉丁语 pro + tantum），由「尽管有这么多理由」演变为强烈转折",
+      "parts": [
+        {
+          "piece": "pour",
+          "meaning": "尽管、鉴于",
+          "en": "for"
+        },
+        {
+          "piece": "tant",
+          "meaning": "那么多、如此",
+          "en": "so much"
+        }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "yet / however / still",
+        "note": "字面近似英语「for all that（尽管有那么多）」，语气比平淡的 mais 更带「竟然、出乎意料」的劲儿。"
+      }
+    ],
+    "memoryImage": "脑补一个人摊手惊叹：「为了这事费了那么多（pour + tant）功夫，结果竟然还是……！」——这就是 pourtant 自带的「明明……却偏偏……」反差感。",
+    "simpleTip": "pourtant 是副词不是连词，位置很灵活：可放句首、主语后或动词后（Il fait beau ; il reste pourtant chez lui），并且可与 et / mais 连用。",
+    "family": [
+      {
+        "word": "tant",
+        "zh": "这么多、如此",
+        "note": "后半部分词素"
+      },
+      {
+        "word": "cependant",
+        "zh": "然而、不过",
+        "note": "偏书面的转折副词"
+      },
+      {
+        "word": "mais",
+        "zh": "但是",
+        "note": "最基础的转折连词"
+      }
+    ],
+    "contrast": {
+      "title": "转折词 mais / pourtant / cependant",
+      "items": [
+        {
+          "fr": "mais",
+          "zh": "但是",
+          "diff": "最通用连词，只能放分句开头，语气中性"
+        },
+        {
+          "fr": "pourtant",
+          "zh": "然而、却（明明……竟然）",
+          "diff": "副词，位置灵活，强调结果与预期强烈反差，口语极常用"
+        },
+        {
+          "fr": "cependant",
+          "zh": "然而、不过",
+          "diff": "副词，语气较正式客观，多用于书面文章和新闻"
+        }
+      ]
+    }
+  },
+  "près": {
+    "breakdown": {
+      "formula": "拉丁语 presse（紧挨着、压紧）→ 古法语 pres → 法语 près",
+      "latin": "拉丁语 presse（紧靠着，源自 premere 压紧）",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "press",
+        "note": "隐藏同源！拉丁语「压紧（press）」→ 贴得很近 → 法语 près（近）。"
+      }
+    ],
+    "memoryImage": "两样东西「压（press）得紧贴在一起」，中间几乎没有缝隙，就是 près（近）！千万别把戴左斜帽的 près（近）和戴尖帽的 prêt（准备好的）搞混。",
+    "simpleTip": "près 后接地点必须带 de（près de la gare 车站附近）；单独放句尾表「在近处」（Il habite tout près）。",
+    "family": [
+      {
+        "word": "après",
+        "zh": "在……之后",
+        "note": "à + près，紧跟在后面"
+      },
+      {
+        "word": "presque",
+        "zh": "几乎、差不多",
+        "note": "près + que，近到只差一点"
+      },
+      {
+        "word": "prêt",
+        "zh": "准备好的",
+        "note": "高频形近易混词，注意重音符号和词尾字母不同"
+      },
+      {
+        "word": "loin",
+        "zh": "远",
+        "note": "直接反义词"
+      }
+    ],
+    "contrast": {
+      "title": "易混词 près vs prêt vs proche",
+      "items": [
+        {
+          "fr": "près",
+          "zh": "近、附近（副词）",
+          "diff": "永远不变形，搭配 près de + 名词（près du parc）"
+        },
+        {
+          "fr": "prêt",
+          "zh": "准备好的（形容词）",
+          "diff": "有阴阳性变化 prête，搭配 être prêt à（准备做某事）"
+        },
+        {
+          "fr": "proche",
+          "zh": "近的、亲近的（形容词）",
+          "diff": "可修饰空间、时间或人际关系（un ami proche 密友）"
+        }
+      ]
+    }
+  },
+  "presque": {
+    "breakdown": {
+      "formula": "près（近）+ que → 近到几乎就是、差不多",
+      "latin": "法语复合：près（靠近）+ que",
+      "parts": [
+        {
+          "piece": "pres-",
+          "meaning": "靠近、接近",
+          "en": "near"
+        },
+        {
+          "piece": "-que",
+          "meaning": "连接成分",
+          "en": "that"
+        }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "almost / nearly",
+        "note": "构词逻辑和英语 nearly（near + -ly 接近到几乎）完全一致。"
+      }
+    ],
+    "memoryImage": "箭已经飞到「非常靠近（près）」靶心的位置，只差最后毫米——这就是 presque（几乎、差不多）。",
+    "simpleTip": "拼写铁律：presque 的词尾 -e 从不省音（说 presque arrivé / presque impossible，不要写成 presqu’），全法语唯一例外只有合成名词 presqu’île（半岛）！",
+    "family": [
+      {
+        "word": "près",
+        "zh": "近",
+        "note": "核心前半词素"
+      },
+      {
+        "word": "environ",
+        "zh": "大约",
+        "note": "约略数量（围绕上下浮动），presque 则严格指「还差一点点不到」"
+      }
+    ]
+  },
+  "puis": {
+    "breakdown": {
+      "formula": "通俗拉丁语 *postius（更靠后）→ 古法语 puis → 法语 puis",
+      "latin": "通俗拉丁语 *postius（源自 post「在……之后」）",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "post- / then",
+        "note": "与英语前缀 post-（在……之后，如 post-war）同源！"
+      }
+    ],
+    "memoryImage": "把步骤一串串往后（post）推：先做 A，puis（然后）做 B，et puis（而且/再然后）做 C。千万别和动词 pouvoir 的变位 je puis（我可以）混为一谈。",
+    "simpleTip": "puis 本身就能独立连接步骤，口语常说 et puis（再说、然后）；叙述长步骤时和 ensuite 交替使用最自然。",
+    "family": [
+      {
+        "word": "depuis",
+        "zh": "自从……以来",
+        "note": "de + puis，从那之后一直到现在"
+      },
+      {
+        "word": "puisque",
+        "zh": "既然",
+        "note": "puis + que，既然有了前面的事实"
+      },
+      {
+        "word": "ensuite",
+        "zh": "接着、随后",
+        "note": "近义顺序副词"
+      }
+    ]
+  },
+  "quand": {
+    "breakdown": {
+      "formula": "拉丁语 quando（何时、当……时）→ 法语 quand",
+      "latin": "拉丁语 quando（何时）",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "when",
+        "note": "虽拼写不同但同属原始印欧语疑问词根 *kʷ-，拉丁分支变成 qu-（quand），日耳曼分支变成 wh-（when）。"
+      }
+    ],
+    "memoryImage": "一个问号 + 一个时间轴指针：用来问「什么时候」（Tu arrives quand ?），也用来把两件同步发生的事钉在同一个时间点上（Quand il pleut, je lis）。",
+    "simpleTip": "发音细节：quand 与元音开头词联诵时，词尾 d 读成清音 [t]（quand il arrive 读作 [kɑ̃.t‿i.l‿a.ʁiv]），而不是 [d]！另外注意区分 quant à（至于……）。",
+    "family": [
+      {
+        "word": "quand même",
+        "zh": "还是、尽管如此、真够……的",
+        "note": "法语口语神级高频短语"
+      },
+      {
+        "word": "lorsque",
+        "zh": "当……时",
+        "note": "偏书面的时间连词，只能作连词不能提问"
+      }
+    ]
+  },
+  "quarante": {
+    "breakdown": {
+      "formula": "拉丁语 quadrāgintā（4 × 10）→ 法语 quarante（40）",
+      "latin": "拉丁语 quadrāgintā（quattuor 四 + -gintā 十）",
+      "parts": [
+        {
+          "piece": "quar-",
+          "meaning": "四",
+          "en": "quarter / quad-"
+        },
+        {
+          "piece": "-ante",
+          "meaning": "整十后缀（-gintā 演变）",
+          "en": "-ty"
+        }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "quarantine",
+        "note": "大惊喜同源词！英语 quarantine（隔离检疫）正源于意大利语/法语「四十天（quarantaine）」——中世纪威尼斯规定来港船只必须隔离观察 40 天！"
+      }
+    ],
+    "memoryImage": "记住「隔离（quarantine）= 40 天（quarante jours）」，这辈子都不会把 quarante（40）和 quatorze（14）或 cinquante（50）弄混！",
+    "simpleTip": "41 要加 et：quarante et un；42 起用连字符：quarante-deux；形容「四十岁左右」用 la quarantaine。",
+    "family": [
+      {
+        "word": "quatre",
+        "zh": "四（4）",
+        "note": "基础数词"
+      },
+      {
+        "word": "quatorze",
+        "zh": "十四（14）",
+        "note": "十位组数词，注意和 quarante 区分"
+      },
+      {
+        "word": "un quart",
+        "zh": "四分之一、一刻钟",
+        "note": "同源词根 quar-"
+      },
+      {
+        "word": "cinquante",
+        "zh": "五十（50）",
+        "note": "同系列 -ante 整十数词"
+      }
+    ]
+  },
+  "quatorze": {
+    "breakdown": {
+      "formula": "拉丁语 quattuordecim（4 + 10）→ 法语 quatorze（14）",
+      "latin": "拉丁语 quattuordecim（quattuor 四 + decem 十）",
+      "parts": [
+        {
+          "piece": "quator-",
+          "meaning": "四",
+          "en": "four / quad-"
+        },
+        {
+          "piece": "-ze",
+          "meaning": "十（decem 缩合）",
+          "en": "-teen"
+        }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "fourteen / Louis XIV",
+        "note": "法语 11–16 全以 -ze 收尾（onze, douze, treize, quatorze, quinze, seize），正是拉丁语 -decim（十）一路磨损缩成的音节。"
+      }
+    ],
+    "memoryImage": "法国人最熟的日期「le 14 juillet（7 月 14 日法国国庆节）」就是 le quatorze juillet！看到 quator-（四）+ -ze（十）瞬间反应出 14。",
+    "simpleTip": "11–16 统一认准词尾 -ze，17–19 改用 dix-sept / dix-huit / dix-neuf；注意 quatorze（14）与 quarante（40）的拼读区别。",
+    "family": [
+      {
+        "word": "quatre",
+        "zh": "四（4）",
+        "note": "基础数词"
+      },
+      {
+        "word": "quarante",
+        "zh": "四十（40）",
+        "note": "整十数词"
+      },
+      {
+        "word": "quinze",
+        "zh": "十五（15）",
+        "note": "相邻的 -ze 十几数词"
+      },
+      {
+        "word": "seize",
+        "zh": "十六（16）",
+        "note": "最后一个 -ze 十几数词"
+      }
+    ]
+  },
+  "quatre": {
+    "breakdown": {
+      "formula": "拉丁语 quattuor（四）→ 法语 quatre",
+      "latin": "拉丁语 quattuor（四）",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "quarter / quartet",
+        "note": "同源！英语 quarter（四分之一）、quartet（四重奏，法语 quatuor）和 square（正方形四边）全源自拉丁语 quattuor。"
+      }
+    ],
+    "memoryImage": "字母 qu- 发清脆的 [k]，就像四条桌腿稳稳立住（quatre）。记住法国人说 80 是 quatre-vingts（四个二十）——法语二十进制彩蛋全靠它！",
+    "simpleTip": "quatre 永远不加复数 s（哪怕说 quatre chats），唯一词尾加 s 的相关词是 quatre-vingts（80 整）；序数词把 e 去掉加 -ième → quatrième。",
+    "family": [
+      {
+        "word": "quatrième",
+        "zh": "第四",
+        "note": "序数词"
+      },
+      {
+        "word": "un quart",
+        "zh": "四分之一、一刻钟",
+        "note": "il est trois heures et quart 三点一刻"
+      },
+      {
+        "word": "un quartier",
+        "zh": "街区、片区",
+        "note": "原指城市划出的「四分之一分区」"
+      },
+      {
+        "word": "quatorze",
+        "zh": "十四（14）",
+        "note": "4 + 10"
+      },
+      {
+        "word": "quarante",
+        "zh": "四十（40）",
+        "note": "4 × 10"
+      }
+    ]
+  },
+  "que": {
+    "breakdown": {
+      "formula": "拉丁语 quem / quid / quam 合并 → 法语万能小词 que",
+      "latin": "拉丁语关系/疑问代词 quem/quid 与连词 quam/quod 在法语中合流为 que",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "that / what / than",
+        "note": "英语分三个词干的活（从句 that、疑问 what、比较 than），法语全交给短短一个 que，靠句子位置一眼分辨！"
+      }
+    ],
+    "memoryImage": "把 que 想成法语句子的「万能卡扣」：夹在主句和从句之间作连词（Je sais qu’il vient 我知道他来），夹在比较级中间当「比」（plus grand que toi），放在句首问「什么」（Que fais-tu ?），接在名词后指代宾语（le livre que je lis）。",
+    "simpleTip": "在元音或哑音 h 前必须省音为 qu’（qu’il, qu’elle）；关系从句里牢记铁律：后面立刻跟动词用 qui（作主语），后面跟主语+动词用 que（作宾语）！",
+    "family": [
+      {
+        "word": "qui",
+        "zh": "谁；关系代词（作主语）",
+        "note": "与 que 组成法语最核心的从句搭档"
+      },
+      {
+        "word": "quoi",
+        "zh": "什么（重读形）",
+        "note": "介词后或单独提问时代替 que"
+      },
+      {
+        "word": "quel",
+        "zh": "哪个、什么",
+        "note": "修饰名词的疑问/感叹限定词"
+      }
+    ],
+    "contrast": {
+      "title": "关系代词铁律：qui vs que vs où",
+      "items": [
+        {
+          "fr": "qui",
+          "zh": "作从句主语（人/物皆可）",
+          "diff": "紧跟动词，绝不省音（le film qui commence）"
+        },
+        {
+          "fr": "que",
+          "zh": "作从句直接宾语（人/物皆可）",
+          "diff": "紧跟「主语 + 动词」，遇元音省为 qu’（le film que j’aime）"
+        },
+        {
+          "fr": "où",
+          "zh": "表地点或时间",
+          "diff": "「在那里/在那时」（la ville où j’habite；le jour où il est arrivé）"
+        }
+      ]
+    }
+  },
+  "quel": {
+    "breakdown": {
+      "formula": "拉丁语 quālis（怎样的、哪一类的）→ 法语 quel",
+      "latin": "拉丁语 quālis（何种性质的）",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "quality",
+        "note": "隐藏同源！拉丁语 quālis（什么样的）衍生出法语 qualité / 英语 quality（品质、性质）。"
+      }
+    ],
+    "memoryImage": "拿着放大镜打量一个名词：「到底是哪一个、什么样（quālis）的？」放在问句里问「哪个/什么」（Quelle heure est-il ?），放到感叹句里瞬间变成「多么……啊！」（Quelle belle journée !）。",
+    "simpleTip": "quel 必须跟所修饰名词性数配合：阳性 quel / quels，阴性 quelle / quelles——好消息是四种拼写发音完全一样，都读 [kɛl]！",
+    "family": [
+      {
+        "word": "la qualité",
+        "zh": "质量、品质",
+        "note": "同源名词（来自拉丁语 quālis）"
+      },
+      {
+        "word": "quelque",
+        "zh": "某个、一些",
+        "note": "quel + que 合成"
+      },
+      {
+        "word": "qui",
+        "zh": "谁",
+        "note": "指人疑问代词"
+      },
+      {
+        "word": "que",
+        "zh": "什么",
+        "note": "指物疑问代词"
+      }
+    ]
+  },
+  "qui": {
+    "breakdown": {
+      "formula": "拉丁语 quī（谁 / 那个……的人或物）→ 法语 qui",
+      "latin": "拉丁语关系与疑问主格代词 quī",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "who / which / that",
+        "note": "作疑问词只问「人」（who）；但作关系代词时人、物通吃（既可对应 who，也可对应 which/that）！"
+      }
+    ],
+    "memoryImage": "把 qui 想成「站在动词最前面当主角的人」：问句里指着人问「谁干的？」（Qui parle ?）；从句里无论先行词是人还是物，只要在从句里当主语、紧挨着动词，全由 qui 扛大梁！",
+    "simpleTip": "铁律两条：① qui 永远不省音（永远写 qui arrive，绝不写 qu’arrive！）；② 作关系代词看语法成分不看人还是物——作主语就用 qui（le train qui part），只有跟在介词后（avec qui, pour qui）才专指人。",
+    "family": [
+      {
+        "word": "que",
+        "zh": "什么；关系代词（作宾语）",
+        "note": "与 qui 互补的关系代词"
+      },
+      {
+        "word": "quoi",
+        "zh": "什么（介词后指物）",
+        "note": "介词后指人用 qui，指物用 quoi"
+      },
+      {
+        "word": "quel",
+        "zh": "哪个、什么",
+        "note": "接名词的疑问限定词"
+      }
+    ]
+  },
+  "quinze": {
+    "breakdown": {
+      "formula": "拉丁语 quīndecim（5 + 10）→ 法语 quinze（15）",
+      "latin": "拉丁语 quīndecim（quīnque 五 + decem 十）",
+      "parts": [
+        {
+          "piece": "quin-",
+          "meaning": "五",
+          "en": "quintet"
+        },
+        {
+          "piece": "-ze",
+          "meaning": "十（-decim 缩合）",
+          "en": "-teen"
+        }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "quintet / fifteen",
+        "note": "词头 quin- 与英语 quintet（五重奏）同源，正是拉丁语「五」；-ze 则是「十」。"
+      }
+    ],
+    "memoryImage": "听到法语说 dans quinze jours（十五天后），其实法国人算的是含头含尾的「两周后（14 天 + 今天）」！这是法语时间表达里最有生活气息的小习惯之一。",
+    "simpleTip": "记住地道用法：dans quinze jours = 两周后（≈ une quinzaine de jours）；une quinzaine = 大约十五个 / 半个月。",
+    "family": [
+      {
+        "word": "cinq",
+        "zh": "五（5）",
+        "note": "基础数词"
+      },
+      {
+        "word": "cinquante",
+        "zh": "五十（50）",
+        "note": "整十数词"
+      },
+      {
+        "word": "quatorze",
+        "zh": "十四（14）",
+        "note": "前一个 -ze 数词"
+      },
+      {
+        "word": "seize",
+        "zh": "十六（16）",
+        "note": "后一个 -ze 数词"
+      }
+    ]
+  },
+  "rapidement": {
+    "breakdown": {
+      "formula": "rapide（快的）+ -ment（……地）→ 迅速地",
+      "latin": "法语派生：rapide（拉丁语 rapidus 迅猛的）+ 副词后缀 -ment（源自拉丁语 mente「以……心态/方式」）",
+      "parts": [
+        {
+          "piece": "rapide",
+          "meaning": "快的、迅速的",
+          "en": "rapid"
+        },
+        {
+          "piece": "-ment",
+          "meaning": "副词后缀（……地）",
+          "en": "-ly"
+        }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "rapidly",
+        "note": "完全一一对应！rapide ↔ rapid，法语副词后缀 -ment ↔ 英语 -ly。"
+      }
+    ],
+    "memoryImage": "因为 rapide 天生以 -e 结尾、阴阳同形，直接往尾巴上贴一个 -ment 就成了副词 rapidement——像快艇顺水滑过去一样毫无阻碍。",
+    "simpleTip": "口语说「走快点、动作快」常直接用短副词 vite（Viens vite !），而 rapidement 偏中性清晰，既可修饰动作速度也可表「短时间内」（apprendre rapidement）。",
+    "family": [
+      {
+        "word": "rapide",
+        "zh": "快的、迅速的",
+        "note": "形容词原词"
+      },
+      {
+        "word": "vite",
+        "zh": "快、迅速地",
+        "note": "日常高频近义短副词"
+      },
+      {
+        "word": "lentement",
+        "zh": "慢慢地",
+        "note": "直接反义词"
+      }
+    ],
+    "contrast": {
+      "title": "vite vs rapidement",
+      "items": [
+        {
+          "fr": "vite",
+          "zh": "快点、迅速地",
+          "diff": "更短更口语，常用于祈使句和短动作（Parle moins vite ! 说慢点！）"
+        },
+        {
+          "fr": "rapidement",
+          "zh": "迅速地、很快地",
+          "diff": "口语书面通用，修饰过程进展、效率或变化尤其自然（Il a rapidement compris）"
+        }
+      ]
+    }
+  },
+  "rien": {
+    "breakdown": {
+      "formula": "拉丁语 rem（东西、事物）→ 古法语 rien（某物）→ 与 ne 搭配变为「什么也没有」",
+      "latin": "拉丁语 rem（rēs「事物」的宾格）",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "real / nothing",
+        "note": "超级神奇的演变！拉丁语 rēs（事物，也是英语 real「真实的」词根）原本是肯定词「一样东西」，结果整天和 ne 搭档说「连一样东西都没有」，久而久之自己单拎出来就变成了「什么也没有（nothing）」！"
+      }
+    ],
+    "memoryImage": "法语历史上有名的「耶斯佩森否定循环」活化石：本来只是「连丁点东西（rem）都没有」，如今就算口语省掉 ne，单说 Rien ! 别人照样秒懂是「啥也没有」！只在 un rien（一点点）里还留着古义的尾巴。",
+    "simpleTip": "语序铁律：复合过去时里 rien 必须插在助动词和过去分词中间（Je n’ai rien vu，不要说 Je n’ai vu rien！）；单独回应感谢用 De rien（不客气）。",
+    "family": [
+      {
+        "word": "personne",
+        "zh": "没有人；人",
+        "note": "同样经历「肯定名词→否定代词」演变的孪生搭档"
+      },
+      {
+        "word": "jamais",
+        "zh": "从不",
+        "note": "否定家族核心成员"
+      },
+      {
+        "word": "tout",
+        "zh": "一切、所有",
+        "note": "直接反义代词"
+      }
+    ]
+  },
+  "salut": {
+    "breakdown": {
+      "formula": "拉丁语 salūtem（健康、平安）→ 法语 salut（熟人问候/道别）",
+      "latin": "拉丁语 salūs, salūtem（平安、健康、救赎）",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "salute / salvation",
+        "note": "完全同源！英语 salute（致敬）和 salvation（拯救）都来自拉丁语「祝你平安健康（salūs）」。"
+      }
+    ],
+    "memoryImage": "古罗马人见面祝对方「平安健康（salūtem）」→ 现代法语熟人见面挥挥手一句轻快的 Salut !，分开走人时照样一句 Salut !——你好再见一词包办！",
+    "simpleTip": "salut 只用于朋友、同学、熟人之间（跟用 tu 的对象匹配）；见陌生人、长辈或店员必须用 Bonjour / Au revoir。",
+    "family": [
+      {
+        "word": "saluer",
+        "zh": "打招呼、致意",
+        "note": "同源动词"
+      },
+      {
+        "word": "bonjour",
+        "zh": "你好（白天通用礼貌语）",
+        "note": "正式与日常通吃"
+      },
+      {
+        "word": "bonsoir",
+        "zh": "晚上好",
+        "note": "傍晚以后使用"
+      }
+    ]
+  },
+  "sans": {
+    "breakdown": {
+      "formula": "拉丁语 sine（没有、不带）→ 古法语 sens/sans → 法语 sans",
+      "latin": "拉丁语 sine（缺少、不伴随）",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "sans / without",
+        "note": "英语书面或排版里也直接借用 sans（如 sans-serif 无衬线字体，就是「不带衬线的字体」！）。"
+      }
+    ],
+    "memoryImage": "记住字体名 sans-serif（无衬线），一秒锚定 sans = 「不带、去掉、没有」！后面既能直接跟「光杆名词」（un café sans sucre 无糖咖啡），也能跟动词原形（partir sans dire un mot 一言不发就走了）。",
+    "simpleTip": "sans 后接一般泛指名词时省去不定冠词/部分冠词（sans sucre, sans problème，不加 du/un）；接动词用不定式；接从句用 sans que + 虚拟式。",
+    "family": [
+      {
+        "word": "avec",
+        "zh": "和、带着",
+        "note": "最直接的反义介词"
+      },
+      {
+        "word": "sans doute",
+        "zh": "大概、多半（注意不是「毫无疑问」！）",
+        "note": "超高频易错短语，实际表「很可能」"
+      }
+    ]
+  },
+  "sauf": {
+    "breakdown": {
+      "formula": "拉丁语 salvus（完好无损的、保留下来的）→ 法语 sauf（除了；安然无恙的）",
+      "latin": "拉丁语 salvus（安全的、保全的）",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "safe / save",
+        "note": "完全同源！拉丁语 salvus → 英语 safe（安全的）与古意 save（除了，如 all save one）正对应法语 sauf 的「安然无恙」和「除了」！"
+      }
+    ],
+    "memoryImage": "把一群东西放进筐里，单独「保全（salvus）出来、拎在一边」的那一个，就是「除外（sauf）」！所以既有 sain et sauf（安然无恙），又有 tous les jours sauf dimanche（除了周日每天都……）。",
+    "simpleTip": "作介词「除了」时永不变形（sauf moi / sauf erreur 除非弄错）；作形容词「安然无恙」时才变性数（saine et sauve）。",
+    "family": [
+      {
+        "word": "sauver",
+        "zh": "拯救、保存",
+        "note": "同源动词（拉丁语 salvare）"
+      },
+      {
+        "word": "un sauveur",
+        "zh": "救星、拯救者",
+        "note": "同源名词"
+      },
+      {
+        "word": "sain",
+        "zh": "健康的、完好的",
+        "note": "固定搭档 sain et sauf（安然无恙）"
+      }
+    ]
+  },
+  "se": {
+    "breakdown": {
+      "formula": "拉丁语 sē（自己）→ 法语第三人称反身代词 se",
+      "latin": "拉丁语反身代词 sē（他/她/它/他们自己）",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "-self / each other",
+        "note": "对应英语 himself/herself/themselves（反身）以及 each other（相互），但法语必须放在动词前面！"
+      }
+    ],
+    "memoryImage": "把 se 想象成一面小回旋镖：动作从第三人称主语丢出去，又弹回自己身上（il se lève 他起身、elle s’habille 她穿衣），或者在复数主语间来回互抛（ils se parlent 他们互相交谈），有时还充当「被动效果」（ça se mange 这能吃）。",
+    "simpleTip": "元音或哑音 h 前省音为 s’（s’appeler, s’habiller）；凡带 se 的代词式动词，复合过去时一律用助动词 être（Elle s’est levée）。",
+    "family": [
+      {
+        "word": "soi",
+        "zh": "自己（重读代词）",
+        "note": "介词后泛指「自己」（chez soi 在自己家）"
+      },
+      {
+        "word": "me",
+        "zh": "我（第一人称宾格/反身）",
+        "note": "je 的反身对应形式"
+      },
+      {
+        "word": "te",
+        "zh": "你（第二人称宾格/反身）",
+        "note": "tu 的反身对应形式"
+      }
+    ]
+  },
+  "seize": {
+    "breakdown": {
+      "formula": "拉丁语 sēdecim（6 + 10）→ 中古法语 seze → 法语 seize（16）",
+      "latin": "拉丁语 sēdecim（sex 六 + decem 十）",
+      "parts": [
+        {
+          "piece": "sei-",
+          "meaning": "六",
+          "en": "six"
+        },
+        {
+          "piece": "-ze",
+          "meaning": "十（-decim 缩合）",
+          "en": "-teen"
+        }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "sixteen",
+        "note": "法语 11–16 这串 -ze 家族的收官数字！再往后 17 就换规矩拼 dix-sept 了。"
+      },
+      {
+        "en": "seize",
+        "falseFriend": true,
+        "note": "⚠️ 假朋友警报！英语动词 seize（抓住）和法语数词 seize（16）毫无关系——法语「抓住」是 saisir！"
+      }
+    ],
+    "memoryImage": "记住一个大坑避免笑话：法语 seize 读 [sɛz]，是「16」不是英语「抓住（saisir）」！数完 onze(11)-douze(12)-treize(13)-quatorze(14)-quinze(15)-seize(16)，-ze 家族就完美收官。",
+    "simpleTip": "别把法语 seize（16）和英语 seize（抓住，对应法语 saisir）混掉；序数词去掉 e 加 -ième → seizième（巴黎著名的 16 区就是 le seizième）。",
+    "family": [
+      {
+        "word": "six",
+        "zh": "六（6）",
+        "note": "基础数词"
+      },
+      {
+        "word": "soixante",
+        "zh": "六十（60）",
+        "note": "对应整十数词"
+      },
+      {
+        "word": "quinze",
+        "zh": "十五（15）",
+        "note": "前一个 -ze 数词"
+      },
+      {
+        "word": "saisir",
+        "zh": "抓住、理解",
+        "note": "提醒区分英语假朋友 seize"
+      }
+    ]
+  },
+  "selon": {
+    "breakdown": {
+      "formula": "通俗拉丁语 *sublongum（沿着……长度）→ 古法语 selonc → 法语 selon（根据、视……而定）",
+      "latin": "通俗拉丁语 *sublongum（sub 在下 + longum 沿着长度）",
+      "parts": [
+        {
+          "piece": "se-",
+          "meaning": "沿着（sub- 演变）",
+          "en": "along"
+        },
+        {
+          "piece": "-lon",
+          "meaning": "长度、走向（long）",
+          "en": "long"
+        }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "according to / depending on",
+        "note": "原意是「沿着一条线走（along）」，引申为「顺着某个标准或意见走 → 根据、取决于」。"
+      }
+    ],
+    "memoryImage": "想象手里拿一把尺子「沿着（long）」某个人的观点或气象报告往外画线——就是 selon（根据、按照）！口语单说 Ça dépend / C’est selon，就是「那得看情况」。",
+    "simpleTip": "selon 接人称代词用重读形式（selon moi 在我看来）；不要把 selon 和 d’après 混接动词——selon 后接名词或代词，接从句用 selon que。",
+    "family": [
+      {
+        "word": "long",
+        "zh": "长的",
+        "note": "隐藏同源词素（*sub-longum）"
+      },
+      {
+        "word": "d’après",
+        "zh": "按照、据……说",
+        "note": "极近义表达，更偏向引述消息来源或画作摹本"
+      }
+    ]
+  },
+  "sept": {
+    "breakdown": {
+      "formula": "拉丁语 septem（七）→ 古法语 set → 仿拉丁语写回 p 成 sept",
+      "latin": "拉丁语 septem（七）",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "September / seven",
+        "note": "同源！罗马古历以三月为岁首，九月 September 原本就是「第七个月（septem）」；英语 seven 则走日耳曼分支演变而来。"
+      }
+    ],
+    "memoryImage": "古法语本来老老实实写 set、读 [sɛt]，后来文艺复兴学者为了致敬拉丁语 septem 硬把不发音的 p 塞回拼写里！记住：p 永远静音，但 t 一定要清晰读出来 [sɛt]。",
+    "simpleTip": "读音避坑：sept 永远读 [sɛt]，不管后面跟元音还是辅音，字母 p 绝对不发音，字母 t 始终发音（sept jours, sept heures）。",
+    "family": [
+      {
+        "word": "septembre",
+        "zh": "九月",
+        "note": "源自罗马旧历「第七月」"
+      },
+      {
+        "word": "une semaine",
+        "zh": "星期、周",
+        "note": "源自拉丁语 septimana（七天一周期）！"
+      },
+      {
+        "word": "dix-sept",
+        "zh": "十七（17）",
+        "note": "10 + 7"
+      },
+      {
+        "word": "soixante-dix",
+        "zh": "七十（70）",
+        "note": "法国标准用 60 + 10（比利时/瑞士用 septante）"
+      }
+    ]
+  }
+}

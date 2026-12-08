@@ -1,0 +1,671 @@
+{
+  "ouvert": {
+    "pos": "形容词",
+    "connection": "动词 ouvrir 的过去分词形容词化，核心画面是「向外界敞开通道」：既指门窗开启、店铺营业、水电开着，也引申为人思想开明、话题尚无定论。",
+    "senses": [
+      {
+        "meaning": "打开的、敞开的、露天的",
+        "pattern": "une porte ouverte / laisser la fenêtre ouverte / à ciel ouvert",
+        "fr": "Il fait doux ce matin, laisse la fenêtre ouverte pour aérer la chambre.",
+        "zh": "今天早上很暖和，把窗户开着给房间通通风吧。",
+        "form": "ouverte"
+      },
+      {
+        "meaning": "营业的、对外开放的（店铺、博物馆、公园等）",
+        "pattern": "être ouvert(e) de ... à ... / ouvert au public",
+        "fr": "La boulangerie du coin est ouverte tous les jours sauf le lundi.",
+        "zh": "街角那家面包店除了周一外每天都营业。",
+        "form": "ouverte"
+      },
+      {
+        "meaning": "开明的、包容的、坦诚的、乐于接受的",
+        "pattern": "avoir l’esprit ouvert / être ouvert à + 名词",
+        "fr": "Mon nouveau collègue est très ouvert aux idées et aux critiques constructives.",
+        "zh": "我的新同事很开明，乐于听取各种想法和建设性意见。",
+        "form": "ouvert"
+      },
+      {
+        "meaning": "（水龙头、电器）开着的；（问题、结局）开放式的、未定论的",
+        "pattern": "le robinet ouvert / une question ouverte",
+        "fr": "Le professeur a posé une question ouverte pour lancer le débat en classe.",
+        "zh": "老师提了一个开放式问题来引发课堂讨论。",
+        "form": "ouverte"
+      }
+    ]
+  },
+  "pareil": {
+    "pos": "形容词 / 副词",
+    "connection": "源自拉丁语「相等、成对」：放动词后或名词后表「一样的、类似的」，推到名词前带感叹语气表「这样的、如此的」，口语也可直接作副词表「同样地」。",
+    "senses": [
+      {
+        "pos": "形容词",
+        "meaning": "一样的、相同的、类似的（阴性 pareille）",
+        "pattern": "être pareil(le) / pareil à + 名词 / C’est pareil !",
+        "fr": "Ces deux pulls ont presque la même couleur, mais le tissu n’est pas pareil.",
+        "zh": "这两件毛衣颜色差不多，但面料不一样。",
+        "form": "pareil"
+      },
+      {
+        "pos": "形容词",
+        "meaning": "这样的、如此的（放名词前，表惊讶、赞叹或强调）",
+        "pattern": "un pareil / une pareille + 名词",
+        "fr": "Comment as-tu pu garder ton calme dans une pareille situation ?",
+        "zh": "在这样的处境下，你怎么能保持这么冷静？",
+        "form": "pareille"
+      },
+      {
+        "pos": "副词",
+        "meaning": "（口语）同样地、一样地、我也是",
+        "pattern": "faire pareil / Pareil pour moi !",
+        "fr": "Tu prends un café sans sucre ? Moi, je fais toujours pareil le matin.",
+        "zh": "你喝不加糖的咖啡吗？我早上也一直这样。",
+        "form": "pareil"
+      }
+    ]
+  },
+  "parisien": {
+    "pos": "形容词 / 名词",
+    "connection": "在专名 Paris 后加表归属的 -ien：小写形容一切与巴黎或大巴黎地区相关的事物，首字母大写则专指巴黎居民。",
+    "senses": [
+      {
+        "pos": "形容词",
+        "meaning": "巴黎的、巴黎风格的、大巴黎地区的（小写，阴性 parisienne）",
+        "pattern": "le métro parisien / la région parisienne / la vie parisienne",
+        "fr": "Nous adorons l’ambiance des petits cafés parisiens tôt le matin.",
+        "zh": "我们非常喜欢清晨巴黎小咖啡馆里的氛围。",
+        "form": "parisiens"
+      },
+      {
+        "pos": "名词",
+        "meaning": "巴黎人、巴黎居民（首字母大写：un Parisien / une Parisienne）",
+        "pattern": "un Parisien / une Parisienne / les Parisiens",
+        "fr": "En août, beaucoup de Parisiens quittent la ville pour partir au bord de la mer.",
+        "zh": "八月份，许多巴黎人会离开城市去海边度假。",
+        "form": "Parisiens"
+      }
+    ]
+  },
+  "particulier": {
+    "pos": "形容词 / 阳性名词",
+    "connection": "源自「从整体中单挑出来的一小部分」：既可指「特定的、特别的」，也在教学、房产和消费场景中高频指「私人的、个别的、个人（相对机构或商家）」。",
+    "senses": [
+      {
+        "pos": "形容词",
+        "meaning": "特定的、某一个的、专属的（阴性 particulière）",
+        "pattern": "un cas particulier / une ligne particulière / une attention particulière",
+        "fr": "Cette règle de grammaire s’applique dans un cas très particulier.",
+        "zh": "这条语法规则只适用于一种非常特定的情况。",
+        "form": "particulier"
+      },
+      {
+        "pos": "形容词",
+        "meaning": "特别的、独特的、与众不同的；尤其（en particulier）",
+        "pattern": "un goût particulier / rien de particulier / en particulier",
+        "fr": "J’aime toute la cuisine française, mais j’adore les desserts en particulier.",
+        "zh": "法国菜我都喜欢，尤其是甜点我最爱吃。",
+        "form": "particulier"
+      },
+      {
+        "pos": "形容词",
+        "meaning": "私人的、个别的、一对一的（课程、住宅、诊所等）",
+        "pattern": "un cours particulier（私教课）/ un jardin particulier",
+        "fr": "Avant son examen de piano, elle prend un cours particulier chaque samedi.",
+        "zh": "钢琴考试前，她每周六都上一节一对一私教课。",
+        "form": "particulier"
+      },
+      {
+        "pos": "名词·阳性",
+        "meaning": "个人、私人（相对公司、中介或专业机构而言）",
+        "pattern": "un particulier / louer à un particulier",
+        "fr": "Nous avons loué cet appartement directement à un particulier sans passer par une agence.",
+        "zh": "我们直接从个人房东手里租下了这套公寓，没有通过中介。",
+        "form": "particulier"
+      }
+    ]
+  },
+  "perturbateur": {
+    "pos": "形容词 / 名词",
+    "connection": "由 perturber（彻底搅乱）派生，专门刻画打破原有秩序或平静状态的人与因素（阴性 perturbatrice）。",
+    "senses": [
+      {
+        "pos": "形容词",
+        "meaning": "造成干扰的、扰乱性的、破坏原有秩序的（阴性 perturbatrice）",
+        "pattern": "un événement perturbateur / un élément perturbateur",
+        "fr": "Dans un récit, l’élément perturbateur déclenche souvent toute l’aventure.",
+        "zh": "在故事里，突发变故往往会引出整段冒险。",
+        "form": "perturbateur"
+      },
+      {
+        "pos": "名词",
+        "meaning": "捣乱者、闹事者、搅局者",
+        "pattern": "un perturbateur / une perturbatrice",
+        "fr": "Le gardien a calmement demandé au perturbateur de sortir de la salle de concert.",
+        "zh": "保安冷静地请那位捣乱者离开音乐厅。",
+        "form": "perturbateur"
+      }
+    ]
+  },
+  "petit": {
+    "pos": "形容词 / 名词",
+    "connection": "核心意象是「体量或年纪小」，绝大多数时候放名词前表尺寸、年幼或亲切委婉语气；形容人且放名词后/作表语时可带「小气、狭隘」贬义，作名词指小孩或幼崽。",
+    "senses": [
+      {
+        "pos": "形容词",
+        "meaning": "小的、矮小的、规模不大的（通常放名词前，阴性 petite）",
+        "pattern": "un petit / une petite + 名词 / de petits + 复数名词",
+        "fr": "Ils habitent dans un petit village très calme au pied de la montagne.",
+        "zh": "他们住在山脚下一个非常安静的小村庄里。",
+        "form": "petit"
+      },
+      {
+        "pos": "形容词",
+        "meaning": "年幼的、较小的（弟弟/妹妹、孩提时代）",
+        "pattern": "mon petit frère / ma petite sœur / quand j’étais petit(e)",
+        "fr": "Quand j’étais petit, je passais tous mes étés chez mes grands-parents.",
+        "zh": "我小时候每个夏天都在祖父母家度过。",
+        "form": "petit"
+      },
+      {
+        "pos": "形容词",
+        "meaning": "轻微的、短暂的、亲切可爱的（放名词前柔和语气）",
+        "pattern": "un petit café / un petit moment / un petit sourire",
+        "fr": "Attends-moi un petit moment, je mets mon manteau et j’arrive tout de suite.",
+        "zh": "稍微等我一小会儿，我穿上外套马上就来。",
+        "form": "petit"
+      },
+      {
+        "pos": "形容词",
+        "meaning": "心胸狭隘的、小气的、微不足道的（常作表语或放人名词后）",
+        "pattern": "C’est petit (de la part de quelqu’un) / un esprit petit",
+        "fr": "Refuser de prêter ses notes à un camarade absent, je trouve ça vraiment petit.",
+        "zh": "拒绝把笔记借给缺课的同学，我觉得这实在太小气了。",
+        "form": "petit"
+      },
+      {
+        "pos": "名词",
+        "meaning": "小孩、小朋友；（动物的）幼崽",
+        "pattern": "les petits / un petit / les petits du chat",
+        "fr": "Dans le parc, les petits jouent sur les balançoires pendant que les parents discutent.",
+        "zh": "公园里，小朋友们在秋千上玩耍，大人们在一旁聊天。",
+        "form": "petits"
+      }
+    ]
+  },
+  "peuplé": {
+    "pos": "形容词",
+    "connection": "动词 peupler（源自 peuple 人民）的过去分词，既可客观衡量某地居住人口的疏密，也可引申形容某处栖息或充斥着大量某类生物与人物。",
+    "senses": [
+      {
+        "meaning": "有人居住的、人口稠密的（常配 très / peu / densément）",
+        "pattern": "une ville très peuplée / une région peu peuplée",
+        "fr": "Ce quartier est très peuplé, mais on y trouve quand même de jolis parcs.",
+        "zh": "这个街区人口非常稠密，但里面依然有漂亮的公园。",
+        "form": "peuplé"
+      },
+      {
+        "meaning": "栖息着大量……的、满是……（人物/生灵）的",
+        "pattern": "être peuplé(e) de + 名词",
+        "fr": "C’est un vieux roman d’aventures peuplé de marins et de personnages mystérieux.",
+        "zh": "这是一部充满水手与神秘人物的老派冒险小说。",
+        "form": "peuplé"
+      }
+    ]
+  },
+  "plein": {
+    "pos": "形容词 / 副词 / 阳性名词",
+    "connection": "源自拉丁语「装满的」：作形容词放名词后表「满的、充满……」，配 en 放名词前表「正中央/正值顶峰」；口语不变格的 plein de 等同「超多」，名词 le plein 指加满油。",
+    "senses": [
+      {
+        "pos": "形容词",
+        "meaning": "满的、装满的、充满……的（放名词后或作表语，阴性 pleine）",
+        "pattern": "être plein(e) de + 名词 / une rue pleine de monde",
+        "fr": "Le samedi matin, la place du marché est toujours pleine de monde et de couleurs.",
+        "zh": "每周六上午，集市广场总是人头攒动、色彩缤纷。",
+        "form": "pleine"
+      },
+      {
+        "pos": "形容词",
+        "meaning": "正值……的、在……正中央的、露天的（搭配介词 en 前置）",
+        "pattern": "en plein centre / en plein été / en pleine nuit / en plein air",
+        "fr": "Le festival organise un grand concert gratuit en plein air dans le jardin public.",
+        "zh": "艺术节在公园里举办一场免费的大型露天音乐会。",
+        "form": "plein"
+      },
+      {
+        "pos": "形容词",
+        "meaning": "整整的、全额的、全职的",
+        "pattern": "à temps plein（全职）/ à plein tarif（全价）",
+        "fr": "Après son stage, elle a décroché un contrat à temps plein dans cette librairie.",
+        "zh": "实习结束后，她在这家书店拿到了一份全职合同。",
+        "form": "plein"
+      },
+      {
+        "pos": "副词",
+        "meaning": "（口语，不变格）很多、好多、大量（相当于 beaucoup de）",
+        "pattern": "plein de + 名词",
+        "fr": "J’ai plein de photos à te montrer de mon voyage dans les Alpes !",
+        "zh": "我有好多阿尔卑斯山旅行的照片要给你看！",
+        "form": "plein"
+      },
+      {
+        "pos": "名词·阳性",
+        "meaning": "满箱汽油（加满油）",
+        "pattern": "faire le plein (d’essence)",
+        "fr": "Avant de prendre l’autoroute, nous devons nous arrêter pour faire le plein.",
+        "zh": "上高速公路前，我们得停下来把油加满。",
+        "form": "plein"
+      }
+    ]
+  },
+  "possible": {
+    "pos": "形容词 / 阳性名词",
+    "connection": "与 pouvoir 同源，核心指「存在实现的机会」：作形容词表「可能的」或与最高级连用表「尽可能……」，作阳性名词指「力所能及的极限」。",
+    "senses": [
+      {
+        "pos": "形容词",
+        "meaning": "可能的、可行的、能办到的（Il est possible que 后接虚拟式）",
+        "pattern": "Il est possible de + 不定式 / Il est possible que + 虚拟式 / si possible",
+        "fr": "Je préfère réserver une place près de la fenêtre, si possible.",
+        "zh": "如果可以的话，我更想订一个靠窗的座位。",
+        "form": "possible"
+      },
+      {
+        "pos": "形容词",
+        "meaning": "尽可能……的（紧跟在形容词或副词最高级之后）",
+        "pattern": "le plus + 形容词/副词 + possible / dès que possible",
+        "fr": "Réponds-moi le plus vite possible pour que je puisse acheter les billets.",
+        "zh": "请尽快回复我，好让我把票买好。",
+        "form": "possible"
+      },
+      {
+        "pos": "名词·阳性",
+        "meaning": "尽全力、力所能及的一切",
+        "pattern": "faire son possible / faire tout son possible pour + 不定式",
+        "fr": "Ne t’inquiète pas, je vais faire tout mon possible pour arriver à l’heure.",
+        "zh": "别担心，我会尽一切努力准时赶到。",
+        "form": "possible"
+      }
+    ]
+  },
+  "potable": {
+    "pos": "形容词",
+    "connection": "源自拉丁语「喝（pōtāre）」：本义专指水或液体安全卫生、可以直接饮用，口语中进而引申为事物「还凑合、勉强过得去」。",
+    "senses": [
+      {
+        "meaning": "可饮用的、符合直饮标准的",
+        "pattern": "de l’eau potable / eau non potable",
+        "fr": "Dans cette ville, l’eau des fontaines publiques est fraîche et potable.",
+        "zh": "在这座城市里，公共饮水泉的水既清凉又可以直接饮用。",
+        "form": "potable"
+      },
+      {
+        "meaning": "（口语）勉强过得去的、还凑合的",
+        "pattern": "être potable / à peine potable",
+        "fr": "Le premier film était un peu ennuyeux, mais le deuxième était tout à fait potable.",
+        "zh": "第一部电影有点无聊，不过第二部还挺凑合的。",
+        "form": "potable"
+      }
+    ]
+  },
+  "pratique": {
+    "pos": "形容词 / 阴性名词",
+    "connection": "源自古希腊语「动手实践」：作形容词最常指「方便顺手」或「实操应用的（相对理论）」，作阴性名词指「实践、习惯做法与日常练习」。",
+    "senses": [
+      {
+        "pos": "形容词",
+        "meaning": "方便的、顺手的、实用的（日常口语最高频义）",
+        "pattern": "C’est pratique / un objet pratique / des renseignements pratiques",
+        "fr": "Habiter juste à côté de la station de métro est vraiment pratique en hiver.",
+        "zh": "冬天住得紧挨地铁站真是太方便了。",
+        "form": "pratique"
+      },
+      {
+        "pos": "形容词",
+        "meaning": "实践的、实操的、注重实际的（与 théorique 理论的相对）",
+        "pattern": "un exercice pratique / un cas pratique / avoir le sens pratique",
+        "fr": "Chaque cours de chimie comprend une partie théorique et une partie pratique.",
+        "zh": "每节化学课都包含理论部分和实操部分。",
+        "form": "pratique"
+      },
+      {
+        "pos": "名词·阴性",
+        "meaning": "实践、实际操作；练习；习惯做法",
+        "pattern": "en pratique / mettre en pratique / la pratique d’un sport",
+        "fr": "L’idée paraît simple sur le papier, mais en pratique elle demande beaucoup de temps.",
+        "zh": "这个主意纸面上看起来很简单，但实际上要花很多时间。",
+        "form": "pratique"
+      }
+    ]
+  },
+  "précis": {
+    "pos": "形容词 / 阳性名词",
+    "connection": "源自拉丁语「从前面把边缘切齐」：说话不含糊叫「明确的、具体的」，测量和报时毫厘不差叫「精确的、整点的」，精简浓缩的书册作名词叫「简明手册」。",
+    "senses": [
+      {
+        "pos": "形容词",
+        "meaning": "明确的、具体的、详尽不含糊的（阴性 précise）",
+        "pattern": "une réponse précise / un exemple précis / rien de précis",
+        "fr": "Est-ce que tu as une idée précise de ce que tu veux offrir à ta mère ?",
+        "zh": "你心里已经想好具体要送妈妈什么礼物了吗？",
+        "form": "précise"
+      },
+      {
+        "pos": "形容词",
+        "meaning": "精确的、精准的；（时间）整点的",
+        "pattern": "une mesure précise / à huit heures précises",
+        "fr": "Le spectacle commence à vingt heures précises, alors arrivons un peu avant.",
+        "zh": "演出晚上八点整准时开始，所以我们早点儿到吧。",
+        "form": "précises"
+      },
+      {
+        "pos": "名词·阳性",
+        "meaning": "简明手册、概要、提要",
+        "pattern": "un précis de grammaire / un précis d’histoire",
+        "fr": "Pour réviser rapidement, j’utilise un petit précis de grammaire française.",
+        "zh": "为了快速复习，我用了一本小巧的法语语法简明手册。",
+        "form": "précis"
+      }
+    ]
+  },
+  "premier": {
+    "pos": "形容词 / 名词",
+    "connection": "源自拉丁语「第一」：涵盖次序上的「第一」、重要性上的「首要/基本」，并衍生出日期「每月一号」、法国建筑「二楼」及「第一名/首映」等高频名词义。",
+    "senses": [
+      {
+        "pos": "形容词",
+        "meaning": "第一的、最初的、最先的（阴性 première，多放名词前；le premier étage 指中国二楼）",
+        "pattern": "le premier jour / la première fois / au premier étage",
+        "fr": "Je n’oublierai jamais mon premier voyage en train à travers la France.",
+        "zh": "我永远忘不了第一次坐火车穿越法国的旅行。",
+        "form": "premier"
+      },
+      {
+        "pos": "形容词",
+        "meaning": "首要的、最主要的、基础的（原材料、总理、急救等）",
+        "pattern": "le Premier ministre / les matières premières / les premiers secours",
+        "fr": "La santé reste toujours ma première priorité quand je prépare un grand voyage.",
+        "zh": "每次筹备长途旅行，健康永远是我的首要考虑。",
+        "form": "première"
+      },
+      {
+        "pos": "名词",
+        "meaning": "第一名、第一个人；每月一号；首映式/首次经历（une première）",
+        "pattern": "arriver le premier / le premier mai / C’est une première !",
+        "fr": "En France, le premier mai est un jour férié où l’on offre du muguet.",
+        "zh": "在法国，五月一日是法定假日，人们会互赠铃兰花。",
+        "form": "premier"
+      }
+    ]
+  },
+  "pressé": {
+    "pos": "形容词",
+    "connection": "动词 presser（压、挤、催促）的过去分词：被时间推着走的人是「赶时间的、迫不及待的」，被机器压榨出来的水果则是「鲜榨的」。",
+    "senses": [
+      {
+        "meaning": "赶时间的、匆忙的、迫不及待的（形容人）",
+        "pattern": "être pressé(e) / être pressé de + 不定式",
+        "fr": "Excuse-moi, je suis très pressé ce matin, on se rappelle ce soir ?",
+        "zh": "抱歉，我今天早上特别赶时间，咱们今晚再通电话好吗？",
+        "form": "pressé"
+      },
+      {
+        "meaning": "鲜榨的、压榨出的（橙汁、柠檬汁等）",
+        "pattern": "un jus d’orange pressé / un citron pressé",
+        "fr": "Au petit-déjeuner, elle commande toujours un café noir et un jus d’orange pressé.",
+        "zh": "吃早餐时，她总要点一杯黑咖啡和一杯鲜榨橙汁。",
+        "form": "pressé"
+      }
+    ]
+  },
+  "prêt": {
+    "pos": "形容词 / 阳性名词",
+    "connection": "形容词 prêt 源自晚期拉丁语「随时待命」，表「准备好的、愿意的」；同形阳性名词 un prêt 来自同源动词 prêter（借出），专指「贷款、借出」。",
+    "senses": [
+      {
+        "pos": "形容词",
+        "meaning": "准备好的、就绪的；愿意做……的（阴性 prête）",
+        "pattern": "être prêt(e) à + 不定式 / être prêt pour + 名词",
+        "fr": "Le dîner est presque prêt, tu peux déjà mettre la table si tu veux.",
+        "zh": "晚饭快做好了，你要是方便的话可以先摆好餐具。",
+        "form": "prêt"
+      },
+      {
+        "pos": "名词·阳性",
+        "meaning": "贷款、借贷；借出、出借",
+        "pattern": "un prêt bancaire / demander un prêt / le prêt de livres",
+        "fr": "La bibliothèque propose un prêt gratuit de cinq livres pour trois semaines.",
+        "zh": "这家图书馆提供免费借书服务，一次可借五本，借期三周。",
+        "form": "prêt"
+      }
+    ]
+  },
+  "prochain": {
+    "pos": "形容词 / 阳性名词",
+    "connection": "源自拉丁语「在附近」，特指从「此时此刻」出发即将迎来的下一个时间段或车次（与日历周期搭配常后置，与车次/机会搭配常前置）；书面名词指「同胞、世人」。",
+    "senses": [
+      {
+        "pos": "形容词",
+        "meaning": "（日历周期）下一个的、下周的、明年的（通常放名词后）",
+        "pattern": "la semaine prochaine / le mois prochain / l’année prochaine",
+        "fr": "Nous irons rendre visite à nos amis à Lyon la semaine prochaine.",
+        "zh": "我们下周要去里昂看望朋友们。",
+        "form": "prochaine"
+      },
+      {
+        "pos": "形容词",
+        "meaning": "下一班的、下一次的、即将到来的（通常放名词前）",
+        "pattern": "le prochain train / la prochaine fois / au prochain arrêt",
+        "fr": "Ne cours pas, le prochain métro passe dans seulement deux minutes !",
+        "zh": "别跑了，下一班地铁只隔两分钟就来！",
+        "form": "prochain"
+      },
+      {
+        "pos": "名词·阳性",
+        "meaning": "（较书面）同胞、他人、邻人",
+        "pattern": "aider / aimer son prochain",
+        "fr": "Cette association encourage chacun à aider son prochain pendant l’hiver.",
+        "zh": "这家公益协会鼓励大家在冬天互助关爱身边的人。",
+        "form": "prochain"
+      }
+    ]
+  },
+  "propre": {
+    "pos": "形容词",
+    "connection": "拉丁本义为「专属某人的」，法语中发展出关键的位置分义：放名词前回归本义表「自己的」，放名词后或作表语则表「干净的」，配介词 à 还可表「……特有的」。",
+    "senses": [
+      {
+        "meaning": "干净的、整洁的、卫生的（放名词后或作表语；反义 sale）",
+        "pattern": "des mains propres / une chambre propre / au propre",
+        "fr": "La chambre d’hôtel était petite mais très propre et bien lumineuse.",
+        "zh": "酒店房间虽然不大，但非常干净明亮。",
+        "form": "propre"
+      },
+      {
+        "meaning": "自己的、本人的、亲身的（放名词前，前常有主有形容词）",
+        "pattern": "mon / ton / son propre + 名词 / de ses propres yeux",
+        "fr": "Elle rêve d’ouvrir sa propre petite librairie dans son quartier.",
+        "zh": "她梦想着在自己住的街区开一家属于自己的小书店。",
+        "form": "propre"
+      },
+      {
+        "meaning": "……特有的、专属的；字面意义上的",
+        "pattern": "être propre à + 名词 / au sens propre（按字面意思）",
+        "fr": "Chaque région de France a ses spécialités propres et ses traditions.",
+        "zh": "法国每个地区都有各自特有的美食和传统。",
+        "form": "propres"
+      }
+    ]
+  },
+  "puissant": {
+    "pos": "形容词 / 阳性名词",
+    "connection": "源自 pouvoir 的词干 puis-，把「能够」推向极致：修饰人和国家是「强大的、有权势的」，修饰机器与自然力是「大功率的、强劲猛烈的」。",
+    "senses": [
+      {
+        "pos": "形容词",
+        "meaning": "强大的、有权势的、影响力巨大的（阴性 puissante）",
+        "pattern": "un pays puissant / un mouvement puissant",
+        "fr": "Au Moyen Âge, cette cité portuaire était un centre commercial très puissant.",
+        "zh": "中世纪时，这座港口城市是一个非常强大的商业中心。",
+        "form": "puissant"
+      },
+      {
+        "pos": "形容词",
+        "meaning": "功率大的、强劲的、猛烈的（机器、风浪、光线、药效、气味等）",
+        "pattern": "un moteur puissant / un ordinateur puissant / un vent puissant",
+        "fr": "Pour monter des vidéos rapidement, il a acheté un ordinateur plus puissant.",
+        "zh": "为了快速剪辑视频，他买了一台性能更强劲的电脑。",
+        "form": "puissant"
+      },
+      {
+        "pos": "名词·阳性",
+        "meaning": "权贵、大人物（多用复数 les puissants）",
+        "pattern": "les puissants (de ce monde)",
+        "fr": "Dans ses fables, l’écrivain se moque souvent des puissants avec beaucoup d’esprit.",
+        "zh": "在寓言故事里，这位作家常常机智地讽刺权贵。",
+        "form": "puissants"
+      }
+    ]
+  },
+  "quotidien": {
+    "pos": "形容词 / 阳性名词",
+    "connection": "源自拉丁语「每一天」：作形容词形容每天重复的日常事务，作阳性名词既指柴米油盐的「日常生活（au quotidien）」，又指每日出版的「日报」。",
+    "senses": [
+      {
+        "pos": "形容词",
+        "meaning": "每天的、每日的、日常的（阴性 quotidienne）",
+        "pattern": "la vie quotidienne / un trajet quotidien / une routine quotidienne",
+        "fr": "Faire vingt minutes de marche est devenu mon petit plaisir quotidien.",
+        "zh": "每天散步二十分钟已经成了我日常的小乐趣。",
+        "form": "quotidien"
+      },
+      {
+        "pos": "名词·阳性",
+        "meaning": "日常生活、柴米油盐的日子",
+        "pattern": "le quotidien / au quotidien / sortir du quotidien",
+        "fr": "Parler avec des voisins sympas rend le quotidien beaucoup plus agréable.",
+        "zh": "和友善的邻居聊聊天，能让日常生活愉快得多。",
+        "form": "quotidien"
+      },
+      {
+        "pos": "名词·阳性",
+        "meaning": "日报（每天发行的报纸）",
+        "pattern": "un quotidien national / un grand quotidien",
+        "fr": "Mon grand-père achète toujours le même quotidien au kiosque du coin.",
+        "zh": "我爷爷总在街角报亭买同一份日报。",
+        "form": "quotidien"
+      }
+    ]
+  },
+  "reconnu": {
+    "pos": "形容词",
+    "connection": "动词 reconnaître 的过去分词，由「再次认出」引申为实力、口碑或法律效力获得业内或官方的正式「认可、公认」。",
+    "senses": [
+      {
+        "meaning": "公认的、享誉业界的、受到专业认可的",
+        "pattern": "être reconnu(e) pour / comme / un expert reconnu",
+        "fr": "Ce chef cuisinier est reconnu dans toute la région pour ses plats simples et savoureux.",
+        "zh": "这位主厨凭借朴素又美味的菜肴享誉整个大区。",
+        "form": "reconnu"
+      },
+      {
+        "meaning": "（文凭、资格、权益等）获官方或国家承认的",
+        "pattern": "un diplôme reconnu par l’État / officiellement reconnu",
+        "fr": "Cette formation délivre un diplôme reconnu par l’État dans toute la France.",
+        "zh": "这项培训颁发的文凭在全法国都受国家承认。",
+        "form": "reconnu"
+      }
+    ]
+  },
+  "recyclable": {
+    "pos": "形容词",
+    "connection": "由 re-（再）+ cycle（循环）+ -able（能够）组成，专指用完后可以投入回收系统循环再造的物品（区别于已由再生料制成的 recyclé）。",
+    "senses": [
+      {
+        "meaning": "可回收利用的、可循环再造的",
+        "pattern": "un emballage recyclable / les déchets recyclables / non recyclable",
+        "fr": "N’oublie pas de mettre les boîtes en carton dans le bac recyclable.",
+        "zh": "别忘了把纸板盒放进可回收垃圾桶里。",
+        "form": "recyclable"
+      }
+    ]
+  },
+  "responsable": {
+    "pos": "形容词 / 名词",
+    "connection": "源自「能对某事作出回应（réponse）」：作形容词既有褒义的「靠谱负责、掌管某事」，也可客观追究「造成某后果」；作名词则是职场商店高频词「负责人、主管」。",
+    "senses": [
+      {
+        "pos": "形容词",
+        "meaning": "负责……的、有责任心的、成熟靠谱的",
+        "pattern": "être responsable de + 名词 / un comportement responsable",
+        "fr": "Elle est responsable de l’organisation des ateliers pour les nouveaux étudiants.",
+        "zh": "她负责为新生组织各类工作坊活动。",
+        "form": "responsable"
+      },
+      {
+        "pos": "形容词",
+        "meaning": "造成……的、对（不良后果）负有责任的",
+        "pattern": "être responsable d’un accident / d’un retard / d’une panne",
+        "fr": "Un violent orage est responsable de la coupure d’électricité dans le village.",
+        "zh": "一场猛烈的雷暴导致了村里停电。",
+        "form": "responsable"
+      },
+      {
+        "pos": "名词",
+        "meaning": "负责人、主管、经理（阴阳同形：un / une responsable）",
+        "pattern": "le / la responsable du magasin / d’équipe / du projet",
+        "fr": "En cas de problème avec votre commande, demandez à parler au responsable du magasin.",
+        "zh": "如果您的订单有问题，请要求与店长沟通。",
+        "form": "responsable"
+      }
+    ]
+  },
+  "rouge": {
+    "pos": "形容词 / 阳性名词",
+    "connection": "源自拉丁语「红」，涵盖颜色、脸红、红酒、红灯及财务赤字等高频日常用法。",
+    "senses": [
+      {
+        "pos": "形容词",
+        "meaning": "红色的、鲜红的；（脸）涨红的",
+        "pattern": "une robe rouge / des fruits rouges / devenir tout rouge",
+        "fr": "J’adore préparer une tarte aux fruits rouges dès que l’été arrive.",
+        "zh": "一到夏天，我就特别喜欢做一份红果莓子派。",
+        "form": "rouges"
+      },
+      {
+        "pos": "名词·阳性",
+        "meaning": "红色；红酒；交通红灯；财务赤字（dans le rouge）",
+        "pattern": "le rouge / un verre de rouge / le feu passe au rouge / être dans le rouge",
+        "fr": "Attention, le feu vient de passer au rouge, il faut s’arrêter tout de suite !",
+        "zh": "小心，信号灯刚变红灯，得马上停下来！",
+        "form": "rouge"
+      }
+    ]
+  },
+  "sale": {
+    "pos": "形容词",
+    "connection": "源自法兰克语「浑浊暗淡」，呈现鲜明的位置分义：放名词后表「脏的、不干净的」，放名词前则摇身变成口语吐槽词「糟糕的、讨厌的、恶劣的」。",
+    "senses": [
+      {
+        "meaning": "脏的、不干净的、污浊的（放名词后或作表语；反义 propre）",
+        "pattern": "les mains sales / du linge sale / un verre sale",
+        "fr": "Enlève tes chaussures sales dans l’entrée avant de marcher sur le tapis !",
+        "zh": "踩上地毯前，先在玄关把你的脏鞋子脱了！",
+        "form": "sales"
+      },
+      {
+        "meaning": "（口语）糟糕的、讨厌的、恶劣的、倒霉的（放名词前）",
+        "pattern": "un sale temps / une sale journée / un sale rhume / un sale caractère",
+        "fr": "Quel sale temps aujourd’hui : il pleut sans arrêt et le vent est glacial !",
+        "zh": "今天真是个鬼天气：雨下个不停，风还冷得刺骨！",
+        "form": "sale"
+      },
+      {
+        "meaning": "卑劣的、下流的、不光彩的（诡计、勾当等）",
+        "pattern": "un sale coup（卑鄙的一手）/ une sale affaire",
+        "fr": "Annuler le contrat la veille sans prévenir personne, c’est vraiment un sale coup.",
+        "zh": "前一天不打招呼就取消合同，这招实在太不厚道了。",
+        "form": "sale"
+      }
+    ]
+  }
+}

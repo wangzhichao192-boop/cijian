@@ -1,0 +1,132 @@
+[
+  {
+    "key": "autorisé",
+    "lemma": "autorisé",
+    "pos": "形容词 / 过去分词",
+    "meaning": "被允许的、获准的、合法许可的（autoriser 的过去分词，反义 interdit）",
+    "fr": "Le stationnement est autorisé gratuitement sur cette place après dix-neuf heures.",
+    "zh": "晚上七点以后，这个广场上允许免费停车。",
+    "form": "autorisé",
+    "forms": ["autorisé", "autorisée", "autorisés", "autorisées"]
+  },
+  {
+    "key": "bête",
+    "lemma": "bête",
+    "pos": "形容词 / 阴性名词",
+    "meaning": "傻的、笨的、蠢的；名词 une bête 指动物、野兽、虫子",
+    "fr": "Ne sois pas timide, il n’y a jamais de question bête pendant un cours de langue.",
+    "zh": "别害羞，上语言课时从来没有什么傻问题。",
+    "form": "bête",
+    "forms": ["bête", "bêtes"]
+  },
+  {
+    "key": "considérable",
+    "lemma": "considérable",
+    "pos": "形容词",
+    "meaning": "相当大的、可观的、重大的（强调数量、规模或影响惊人）",
+    "fr": "La rénovation de la gare a demandé un effort considérable pendant deux ans.",
+    "zh": "火车站翻修在两年间投入了相当可观的人力物力。",
+    "form": "considérable",
+    "forms": ["considérable", "considérables"]
+  },
+  {
+    "key": "croustillant",
+    "lemma": "croustillant",
+    "pos": "形容词",
+    "meaning": "酥脆的、脆香的（形容刚出炉的面包、法棍或焗烤表皮；口语也指劲爆有趣的八卦）",
+    "fr": "J’adore acheter une baguette encore tiède et bien croustillante le dimanche matin.",
+    "zh": "我最喜欢周日早上买一根还温热酥脆的法棍。",
+    "form": "croustillante",
+    "forms": ["croustillant", "croustillante", "croustillants", "croustillantes"]
+  },
+  {
+    "key": "exclure",
+    "lemma": "exclure",
+    "pos": "动词",
+    "meaning": "排除、不包括、将……拒之门外、开除（反义 inclure）",
+    "fr": "Le médecin n’exclut pas une petite allergie au pollen au début du printemps.",
+    "zh": "医生不排除初春轻微花粉过敏的可能。",
+    "form": "exclut",
+    "forms": ["exclure", "exclus", "exclut", "excluons", "excluez", "excluent", "exclu", "exclue"]
+  },
+  {
+    "key": "grisaille",
+    "lemma": "une grisaille",
+    "pos": "阴性名词",
+    "meaning": "阴沉灰暗的天气；单调沉闷的生活氛围（由 gris 派生）",
+    "fr": "Après deux semaines de grisaille en novembre, ce rayon de soleil fait un bien fou.",
+    "zh": "十一月连着阴沉了两周之后，这一缕阳光让人舒服极了。",
+    "form": "grisaille",
+    "forms": ["grisaille", "grisailles"]
+  },
+  {
+    "key": "griser",
+    "lemma": "griser",
+    "pos": "动词",
+    "meaning": "使微醺、使陶醉、使飘飘然（由 gris「微醺」派生）",
+    "fr": "La vitesse sur la piste enneigée et l’air frais de la montagne le grisent toujours.",
+    "zh": "雪道上的速度和山间清冽的空气总能让他陶醉其中。",
+    "form": "grisent",
+    "forms": ["griser", "grise", "grises", "grisons", "grisez", "grisent", "grisé", "grisée"]
+  },
+  {
+    "key": "grossier",
+    "lemma": "grossier",
+    "pos": "形容词",
+    "meaning": "粗鲁无礼的、粗俗的；粗糙的、明显的（如 une erreur grossière 明显的低级错误）",
+    "fr": "Il s’est excusé aussitôt pour sa remarque un peu grossière pendant le débat.",
+    "zh": "他立刻为自己在辩论中那句略显粗鲁的话道了歉。",
+    "form": "grossière",
+    "forms": ["grossier", "grossière", "grossiers", "grossières"]
+  },
+  {
+    "key": "intelligemment",
+    "lemma": "intelligemment",
+    "pos": "副词",
+    "meaning": "聪明地、明智地、巧妙得体地（由 intelligent 派生，读 [ɛ̃teliʒamɑ̃]）",
+    "fr": "Elle a géré ce malentendu très intelligemment, sans jamais élever la voix.",
+    "zh": "她非常明智地处理了这场误会，自始至终都没有提高嗓门。",
+    "form": "intelligemment",
+    "forms": ["intelligemment"]
+  },
+  {
+    "key": "maigre",
+    "lemma": "maigre",
+    "pos": "形容词",
+    "meaning": "瘦削的、偏瘦的；清淡低脂的；微薄的、贫乏的（如 un maigre repas 一顿清淡简单的饭）",
+    "fr": "Après sa longue grippe, il paraissait un peu maigre mais retrouvait déjà son appétit.",
+    "zh": "生了一场大流感之后，他看起来消瘦了些，不过胃口已经恢复了。",
+    "form": "maigre",
+    "forms": ["maigre", "maigres"]
+  },
+  {
+    "key": "malin",
+    "lemma": "malin",
+    "pos": "形容词",
+    "meaning": "机灵的、精明的、点子巧的；略带狡黠的（阴性不规则变 maligne）",
+    "fr": "C’est très malin d’avoir réservé les billets en ligne avant d’arriver au musée.",
+    "zh": "到博物馆之前就先在网上订好票，你可真机灵。",
+    "form": "malin",
+    "forms": ["malin", "maligne", "malins", "malignes"]
+  },
+  {
+    "key": "méchant",
+    "lemma": "méchant",
+    "pos": "形容词 / 阳性名词",
+    "meaning": "坏的、凶恶的、刻薄的、淘气的（反义 gentil）；名词 le méchant 指反派、坏人",
+    "fr": "Ne t’inquiète pas, ce gros chien aboie fort mais il n’est pas méchant du tout.",
+    "zh": "别担心，这只大狗叫得响，但一点也不凶。",
+    "form": "méchant",
+    "forms": ["méchant", "méchante", "méchants", "méchantes"]
+  },
+  {
+    "key": "mince",
+    "lemma": "mince",
+    "pos": "形容词 / 感叹词",
+    "meaning": "苗条的、纤细的、薄的；口语感叹 Mince ! 表示「哎呀、糟糕！」",
+    "fr": "Pour cette tarte aux pommes, coupe les fruits en tranches très minces.",
+    "zh": "做这道苹果派时，把苹果切成很薄的片。",
+    "form": "minces",
+    "forms": ["mince", "minces"]
+  }
+]

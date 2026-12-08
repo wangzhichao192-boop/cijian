@@ -1,0 +1,189 @@
+{
+  "mode": {
+    "pos": "阳性名词 / 阴性名词（阴阳性完全分义）",
+    "connection": "同源于拉丁语「尺度、样式（modus）」：阳性 un mode 保留了「方式、模式、状态」，阴性 la mode 则演变为「当下风行的样式 → 时尚、潮流」。",
+    "senses": [
+      { "pos": "名词·阳性", "meaning": "方式、方法、生活或运行模式", "pattern": "un mode de vie / un mode de transport / un mode d’emploi（说明书）", "fr": "Dans cette grande ville, le vélo devient un mode de transport très pratique.", "zh": "在这座大城市里，自行车正成为一种非常实用的交通方式。", "form": "mode" },
+      { "pos": "名词·阳性", "meaning": "（电子设备、系统）模式、状态；语法「语式」", "pattern": "en mode avion / en mode silencieux / le mode subjonctif", "fr": "N’oublie pas de mettre ton téléphone en mode silencieux avant le concert.", "zh": "音乐会开始前别忘了把手机调成静音模式。", "form": "mode" },
+      { "pos": "名词·阴性", "meaning": "时尚、时装、流行风潮", "pattern": "la mode / à la mode（时髦的、流行的）/ suivre la mode", "fr": "Cette couleur vert olive est très à la mode cet automne à Paris.", "zh": "这种橄榄绿今年秋天在巴黎非常流行。", "form": "mode" }
+    ]
+  },
+  "mois": {
+    "pos": "阳性名词",
+    "connection": "日历上的「月」（单复数同形 un mois / trois mois），既可计月数，也用于说「在几月（au mois de…）」。",
+    "senses": [
+      { "meaning": "月、月份（单复数同形）", "pattern": "au mois de + 月份 / tous les mois / il y a deux mois", "fr": "Nous déménageons dans notre nouvel appartement au mois de septembre.", "zh": "我们九月份搬进新公寓。", "form": "mois" }
+    ]
+  },
+  "moment": {
+    "pos": "阳性名词",
+    "connection": "既可以表示时间轴上的一瞬间「时刻、片刻」，也可以表示相处或经历的「一段时间、时光」。",
+    "senses": [
+      { "meaning": "时刻、片刻、一会儿", "pattern": "un moment / au moment où（在……的那一刻）/ à tout moment（随时）", "fr": "Attends un petit moment, je vais chercher les clés dans l’entrée.", "zh": "等一小会儿，我去玄关拿钥匙。", "form": "moment" },
+      { "meaning": "时光、一段时间；眼下、目前（en ce moment）", "pattern": "passer un bon moment / en ce moment（目前）/ pour le moment（暂时）", "fr": "En ce moment, je lis un roman policier vraiment passionnant.", "zh": "眼下我正在看一本特别扣人心弦的侦探小说。", "form": "moment" }
+    ]
+  },
+  "monde": {
+    "pos": "阳性名词",
+    "connection": "从宏大的「整个世界」落到日常生活的「人群/大家（tout le monde、du monde）」，再细分到各行各业的「圈子/界」。",
+    "senses": [
+      { "meaning": "世界、地球、全世界", "pattern": "le monde entier / faire le tour du monde / la Coupe du monde", "fr": "Son plus grand rêve est de voyager et de découvrir le monde.", "zh": "他最大的梦想就是去旅行、探索世界。", "form": "monde" },
+      { "meaning": "人们、人群、大家（不可数单数，tout le monde 动词用单数）", "pattern": "tout le monde（所有人）/ il y a du monde（人很多）", "fr": "Le samedi matin, il y a toujours beaucoup de monde sur le marché.", "zh": "周六早上集市上总是人特别多。", "form": "monde" },
+      { "meaning": "（某领域的）界、圈子、天地", "pattern": "le monde du travail / le monde du cinéma / un autre monde", "fr": "Après ses études, elle entre avec enthousiasme dans le monde du travail.", "zh": "毕业之后，她满怀热情地踏入了职场。", "form": "monde" }
+    ]
+  },
+  "monnaie": {
+    "pos": "阴性名词",
+    "connection": "与泛指金钱的 l’argent 不同，monnaie 专指具体交易里的「硬币零钱/找零」与国家发行的「法定货币/币种」。",
+    "senses": [
+      { "meaning": "零钱、硬币、找零（≠ 泛指金钱 l’argent）", "pattern": "avoir de la monnaie / rendre la monnaie（找零）/ faire de la monnaie（换零钱）", "fr": "Excusez-moi, auriez-vous la monnaie d’un billet de vingt euros ?", "zh": "打扰一下，您有二十欧元纸币的零钱能换吗？", "form": "monnaie" },
+      { "meaning": "货币、币种", "pattern": "la monnaie locale / une monnaie étrangère", "fr": "L’euro est la monnaie officielle de vingt pays européens.", "zh": "欧元是二十个欧洲国家的法定货币。", "form": "monnaie" }
+    ]
+  },
+  "mont": {
+    "pos": "阳性名词",
+    "connection": "表示高耸的「山峰」，现代法语主要见于具体山峰专名（le mont Blanc）与固定成语。",
+    "senses": [
+      { "meaning": "山、山峰（多用于地理专名或成语）", "pattern": "le mont Blanc / le Mont-Saint-Michel / promettre monts et merveilles", "fr": "Par temps clair, on aperçoit même le sommet enneigé du mont Blanc.", "zh": "天气晴朗的时候，甚至能望见勃朗峰白雪皑皑的山顶。", "form": "mont" }
+    ]
+  },
+  "montagne": {
+    "pos": "阴性名词",
+    "connection": "既指地理上的「大山、山区（度假好去处）」，也常比喻堆积如山的「一大堆」。",
+    "senses": [
+      { "meaning": "山、山区、山地", "pattern": "à la montagne（在/去山区）/ faire de la randonnée en montagne", "fr": "Cet hiver, nous partons une semaine à la montagne pour faire du ski.", "zh": "今年冬天我们去山区待一周滑雪。", "form": "montagne" },
+      { "meaning": "（比喻）堆积如山的一大堆", "pattern": "une montagne de travail / de dossiers / de linge", "fr": "En rentrant de vacances, il a trouvé une montagne de courriels à lire.", "zh": "休假回来后，他发现有一大堆邮件等着要看。", "form": "montagne" }
+    ]
+  },
+  "monument": {
+    "pos": "阳性名词",
+    "connection": "源自「让人铭记的建筑」，涵盖旅游必看的「历史古迹、地标名胜」和「纪念碑」，也可比喻某领域的「巨擘/丰碑」。",
+    "senses": [
+      { "meaning": "历史古迹、地标建筑、纪念碑", "pattern": "un monument historique / visiter les monuments d’une ville", "fr": "La tour Eiffel reste le monument le plus visité de Paris.", "zh": "埃菲尔铁塔依然是巴黎参观人数最多的地标建筑。", "form": "monument" }
+    ]
+  },
+  "morceau": {
+    "pos": "阳性名词",
+    "connection": "原指「咬下的一小口」，现代既指切割或破碎形成的「一块/一片」，也在音乐里指完整作品中抽出的「一首曲子/乐段」。",
+    "senses": [
+      { "meaning": "一块、一片、一小截（复数 des morceaux）", "pattern": "un morceau de pain / de gâteau / de sucre / en morceaux（碎成块）", "fr": "Tu veux encore un petit morceau de fromage avec ton pain ?", "zh": "你还要再来一小块奶酪配面包吗？", "form": "morceau" },
+      { "meaning": "（音乐）一首曲子、一段乐曲、单曲", "pattern": "un morceau de musique / jouer un morceau au piano", "fr": "La violoniste a joué un très beau morceau classique à la fin du spectacle.", "zh": "小提琴手在演出尾声演奏了一首非常动听的古典乐曲。", "form": "morceau" }
+    ]
+  },
+  "mot": {
+    "pos": "阳性名词",
+    "connection": "从构成语言的最小单元「单词」，延伸为口头吐出的「一句话」以及纸条或短信上写下的「简短留言」。",
+    "senses": [
+      { "meaning": "词、单词、字", "pattern": "un mot de passe（密码）/ un jeu de mots（双关语）/ chercher un mot", "fr": "Je ne connais pas ce mot, je vais vérifier son sens dans le dictionnaire.", "zh": "我不认识这个词，我去词典里查一下它的意思。", "form": "mot" },
+      { "meaning": "一句话、言辞；便条、简短留言", "pattern": "sans dire un mot / laisser un petit mot / en un mot（总而言之）", "fr": "Elle m’a laissé un petit mot sur la table de la cuisine avant de partir.", "zh": "她出门前在厨房桌子上给我留了一张小纸条。", "form": "mot" }
+    ]
+  },
+  "moule": {
+    "pos": "阴性名词 / 阳性名词（不同词源，阴阳性完全分义）",
+    "connection": "两个独立词源恰好拼写相同：阴性 une moule 是海鲜「贻贝/青口贝」，阳性 un moule 是烘焙和工业里的「模具」。",
+    "senses": [
+      { "pos": "名词·阴性", "meaning": "贻贝、青口贝（常用复数 des moules）", "pattern": "des moules-frites（青口贝配薯条）/ des moules marinières", "fr": "Au bord de la mer, nous commandons presque toujours des moules avec des frites.", "zh": "在海边的时候，我们几乎每次都会点青口贝配薯条。", "form": "moules" },
+      { "pos": "名词·阳性", "meaning": "模具、蛋糕烤模", "pattern": "un moule à gâteau / un moule à tarte / verser dans un moule", "fr": "Beurrez légèrement le moule avant d’y verser la pâte au chocolat.", "zh": "把巧克力面糊倒进去之前，先在模具里轻轻抹一层黄油。", "form": "moule" }
+    ]
+  },
+  "mouvement": {
+    "pos": "阳性名词",
+    "connection": "源自 mouvoir（移动），涵盖物体的「运动」、人体的「动作」、集体的「社会运动/艺术流派」以及音乐的「乐章」。",
+    "senses": [
+      { "meaning": "动作、移动、运转", "pattern": "faire un mouvement / en mouvement / un faux mouvement（闪到/扭伤动作）", "fr": "J’ai mal au dos depuis que j’ai fait un faux mouvement en portant cette boîte.", "zh": "自从搬那个箱子闪了一下之后，我的背就一直疼。", "form": "mouvement" },
+      { "meaning": "社会运动、罢工行动；艺术或思想流派", "pattern": "un mouvement social / un mouvement artistique", "fr": "En raison d’un mouvement social, plusieurs lignes de bus sont perturbées aujourd’hui.", "zh": "由于一场社会抗议行动，今天多条公交线路受到影响。", "form": "mouvement" }
+    ]
+  },
+  "moyen": {
+    "pos": "阳性名词 / 形容词",
+    "connection": "源自「居中（mediānus）」：作形容词表示不偏不倚的「中等的、平均的」，作名词则指连接目标与现实的「手段、方法」，用复数时更常指现实的「财力、经济条件」。",
+    "senses": [
+      { "pos": "名词·阳性", "meaning": "方法、手段、工具", "pattern": "un moyen de transport / trouver un moyen de + 不定式 / au moyen de", "fr": "Le train de nuit est un excellent moyen d’économiser une nuit d’hôtel.", "zh": "夜班火车是省下一晚酒店费用的绝佳办法。", "form": "moyen" },
+      { "pos": "名词·阳性（常用复数）", "meaning": "财力、经济条件、资源能力（les moyens）", "pattern": "avoir les moyens de + 不定式（负担得起）/ vivre selon ses moyens", "fr": "Pour l’instant, nous n’avons pas encore les moyens d’acheter un appartement.", "zh": "眼下我们还没有足够的财力买一套公寓。", "form": "moyens" },
+      { "pos": "形容词", "meaning": "平均的、中等的；一般的、不怎么样的（阴性 moyenne）", "pattern": "un âge moyen / un niveau moyen / C’est moyen（口语：挺一般的）", "fr": "L’âge moyen des participants à cet atelier est d’environ trente ans.", "zh": "参加这个工作坊的人平均年龄大约三十岁。", "form": "moyen" }
+    ]
+  },
+  "multiplication": {
+    "pos": "阴性名词",
+    "connection": "核心都是「成倍增加」：数学里是「乘法运算」，新闻与社会语境里则是某事物数量的「倍增、大量增多」。",
+    "senses": [
+      { "meaning": "（数学）乘法", "pattern": "faire une multiplication / une table de multiplication（乘法口诀表）", "fr": "À l’école primaire, les élèves révisent leurs tables de multiplication chaque matin.", "zh": "小学里，学生们每天早上都要背乘法表。", "form": "multiplication" },
+      { "meaning": "（现象、数量）大量增加、激增、倍增", "pattern": "la multiplication des + 复数名词", "fr": "On observe depuis quelques années une multiplication des pistes cyclables en ville.", "zh": "近几年可以看到城里的自行车道成倍增加。", "form": "multiplication" }
+    ]
+  },
+  "musée": {
+    "pos": "阳性名词（注意：以 -ée 结尾却为阳性！）",
+    "connection": "收藏并展出艺术品、文物或科学展品的「博物馆」（记住与 un lycée 一样是阳性 -ée 例外）。",
+    "senses": [
+      { "meaning": "博物馆、美术馆", "pattern": "un musée d’art / aller au musée / le musée du Louvre", "fr": "Samedi après-midi, nous allons visiter le nouveau musée d’art moderne près du fleuve.", "zh": "周六下午我们打算去参观河边那座新的现代艺术博物馆。", "form": "musée" }
+    ]
+  },
+  "musique": {
+    "pos": "阴性名词",
+    "connection": "泛指听觉艺术「音乐」，搭配动词注意定冠词与部分冠词之别（aimer la musique vs écouter de la musique）。",
+    "senses": [
+      { "meaning": "音乐、乐曲", "pattern": "écouter de la musique / faire de la musique / la musique classique", "fr": "Pour mieux se concentrer, il écoute souvent de la musique douce sans paroles.", "zh": "为了更专心，他经常听没有歌词的轻音乐。", "form": "musique" }
+    ]
+  },
+  "nation": {
+    "pos": "阴性名词",
+    "connection": "强调共享文化、历史与公民认同的「民族、国民共同体」，区别于地理概念 un pays 和政府机关 un État。",
+    "senses": [
+      { "meaning": "民族、国民共同体、国家", "pattern": "les Nations unies（联合国）/ une jeune nation", "fr": "Chaque année, des représentants de dizaines de nations se réunissent à cette conférence.", "zh": "每年都有来自数十个国家的代表齐聚这场会议。", "form": "nations" }
+    ]
+  },
+  "nettoyage": {
+    "pos": "阳性名词",
+    "connection": "由 nettoyer 派生，指系统或彻底的「清洁、清理」工作，包括大扫除、衣物干洗（nettoyage à sec）和电子设备清理。",
+    "senses": [
+      { "meaning": "清洁、清理、大扫除；干洗（nettoyage à sec）", "pattern": "un grand nettoyage / un nettoyage à sec / un produit de nettoyage", "fr": "Ce manteau en laine ne passe pas en machine, il demande un nettoyage à sec.", "zh": "这件羊毛大衣不能机洗，需要干洗。", "form": "nettoyage" }
+    ]
+  },
+  "nièce": {
+    "pos": "阴性名词",
+    "connection": "兄弟或姐妹的女儿，兼指中文的「侄女」与「外甥女」（对应阳性 un neveu）。",
+    "senses": [
+      { "meaning": "侄女、外甥女", "pattern": "ma nièce / mes neveux et nièces", "fr": "J’ai acheté un grand album illustré pour l’anniversaire de ma petite nièce.", "zh": "我为小侄女的生日买了一本大绘本。", "form": "nièce" }
+    ]
+  },
+  "noël": {
+    "pos": "专有名词",
+    "connection": "基督教与法国文化中最重要的岁末家庭团聚节日「圣诞节」（不加冠词 à Noël）。",
+    "senses": [
+      { "meaning": "圣诞节", "pattern": "à Noël / Joyeux Noël ! / le Père Noël / un sapin de Noël", "fr": "Chaque année, toute la famille se retrouve chez mes grands-parents pour Noël.", "zh": "每年全家人都会聚到我祖父母家过圣诞节。", "form": "Noël" }
+    ]
+  },
+  "nom": {
+    "pos": "阳性名词",
+    "connection": "指人或事物的「名称/名字」，在法国正式表格里特指「姓氏（与 prénom 名相对）」，也在语法中指「名词」。",
+    "senses": [
+      { "meaning": "姓氏（填表时 Nom = 姓，Prénom = 名）；人的名字", "pattern": "un nom de famille / écrire son nom et son prénom", "fr": "Sur ce formulaire, indiquez d’abord votre nom de famille puis votre prénom.", "zh": "在这张表格上，请先写您的姓，再写您的名。", "form": "nom" },
+      { "meaning": "名称、名字（街道、物品、作品）；名声", "pattern": "le nom d’une rue / au nom de（以……名义）/ se faire un nom（成名）", "fr": "J’ai oublié le nom exact de ce petit café près de la gare.", "zh": "我忘了火车站附近那家小咖啡馆的确切名字。", "form": "nom" },
+      { "meaning": "（语法）名词", "pattern": "un nom masculin / féminin / un nom propre（专有名词）", "fr": "En français, chaque nom possède un genre masculin ou féminin.", "zh": "在法语里，每个名词都有阳性或阴性的词性。", "form": "nom" }
+    ]
+  },
+  "nord": {
+    "pos": "阳性名词",
+    "connection": "地理罗盘四方位之一的「北方、北部」，也延伸出形象成语 perdre le nord（迷失方向、慌神）。",
+    "senses": [
+      { "meaning": "北方、北部（反义 le sud）", "pattern": "au nord (de) / vers le nord / perdre le nord（找不着北、慌了神）", "fr": "Lille est une grande ville chaleureuse située dans le nord de la France.", "zh": "里尔是一座位于法国北部的热情大城市。", "form": "nord" }
+    ]
+  },
+  "note": {
+    "pos": "阴性名词",
+    "connection": "围绕「写下的标记（nota）」铺开四条主线：手写「笔记」、考试「分数」、消费「账单」、乐谱「音符」，还可指香水或食物中的一丝「气息/风味」。",
+    "senses": [
+      { "meaning": "分数、成绩（法国学校常为 20 分制）", "pattern": "une bonne / mauvaise note / avoir seize sur vingt", "fr": "Elle est très fière parce qu’elle a eu une excellente note à son examen oral.", "zh": "她非常骄傲，因为她在口语考试中拿了个极好的分数。", "form": "note" },
+      { "meaning": "笔记、记录、简短备忘", "pattern": "prendre des notes / relire ses notes / une note de service", "fr": "Pendant la conférence, je prends toujours quelques notes dans mon carnet.", "zh": "听讲座的时候，我总会在本子上记些笔记。", "form": "notes" },
+      { "meaning": "账单（酒店、修理、餐馆）；（比喻）代价", "pattern": "payer la note / une note salée（高额账单）", "fr": "Nous avons réglé la note de l’hôtel avant de prendre le train du matin.", "zh": "我们在坐早班火车前结清了酒店账单。", "form": "note" },
+      { "meaning": "音符；（香水/茶酒的）一丝香气、基调", "pattern": "une note de musique / une fausse note（走音）/ une note de vanille", "fr": "Ce thé vert laisse en bouche une légère note de jasmin.", "zh": "这款绿茶入口后会留下一丝淡淡的茉莉清香。", "form": "note" }
+    ]
+  },
+  "nuit": {
+    "pos": "阴性名词",
+    "connection": "指天黑入睡后的「夜晚、黑夜、整宿」，既可计量住宿夜数，也构成大量生动表达（nuit blanche 熬通宵）。",
+    "senses": [
+      { "meaning": "夜晚、黑夜、一夜（反义 le jour）", "pattern": "la nuit / de nuit / toute la nuit / passer une nuit blanche（熬通宵）", "fr": "Après cette longue marche en montagne, j’ai dormi profondément toute la nuit.", "zh": "在山里走了那么久之后，我一整晚都睡得特别沉。", "form": "nuit" }
+    ]
+  }
+}

@@ -1,0 +1,172 @@
+[
+  {
+    "key": "comestible",
+    "lemma": "comestible",
+    "pos": "形容词",
+    "meaning": "可食用的、无毒可吃的（阴阳同形；液体「可饮用」用 potable）",
+    "fr": "Avant de cueillir des champignons en forêt, vérifie toujours qu’ils sont bien comestibles.",
+    "zh": "在森林里采蘑菇之前，一定要确认它们确实是可以食用的。",
+    "form": "comestibles",
+    "forms": ["comestible", "comestibles"]
+  },
+  {
+    "key": "correct",
+    "lemma": "correct",
+    "pos": "形容词",
+    "meaning": "正确的、得体的、合乎规范的；还不错的（阴性 correcte）",
+    "fr": "Pour cet entretien d’embauche, il vaut mieux porter une tenue simple et correcte.",
+    "zh": "参加这场求职面试，最好穿一套简洁得体的衣服。",
+    "form": "correcte",
+    "forms": ["correct", "correcte", "corrects", "correctes"]
+  },
+  {
+    "key": "cycle",
+    "lemma": "un cycle",
+    "pos": "阳性名词",
+    "meaning": "循环、周期；（教育）学段；自行车（较书面）",
+    "fr": "À l’école primaire, les élèves apprennent comment fonctionne le cycle de l’eau.",
+    "zh": "在小学里，学生们会学习水循环是如何运转的。",
+    "form": "cycle",
+    "forms": ["cycle", "cycles"]
+  },
+  {
+    "key": "francilien",
+    "lemma": "francilien",
+    "pos": "形容词 / 名词",
+    "meaning": "法兰西岛（大巴黎）大区的；大巴黎居民（大写 Francilien，阴性 francilienne）",
+    "fr": "Chaque matin, des millions de voyageurs empruntent le réseau de transports francilien.",
+    "zh": "每天早晨，数以百万计的乘客乘坐法兰西岛大区的公共交通网络。",
+    "form": "francilien",
+    "forms": ["francilien", "francilienne", "franciliens", "franciliennes"]
+  },
+  {
+    "key": "irresponsable",
+    "lemma": "irresponsable",
+    "pos": "形容词 / 名词",
+    "meaning": "不负责任的、轻率的（阴阳同形）",
+    "fr": "Conduire en regardant son téléphone est un comportement dangereux et irresponsable.",
+    "zh": "边看手机边开车是一种危险又不负责任的行为。",
+    "form": "irresponsable",
+    "forms": ["irresponsable", "irresponsables"]
+  },
+  {
+    "key": "méconnu",
+    "lemma": "méconnu",
+    "pos": "形容词",
+    "meaning": "鲜为人知的、被忽视的、被低估的（méconnaître 的过去分词）",
+    "fr": "Ce petit musée expose les œuvres d’une peintre longtemps méconnue du grand public.",
+    "zh": "这家小博物馆展出的是一位长久以来鲜为人知的女画家的作品。",
+    "form": "méconnue",
+    "forms": ["méconnu", "méconnue", "méconnus", "méconnues"]
+  },
+  {
+    "key": "pratiquement",
+    "lemma": "pratiquement",
+    "pos": "副词",
+    "meaning": "几乎、差不多（同 presque）；实际上、在实践中",
+    "fr": "Avec le nouveau train rapide, il faut pratiquement deux heures de moins pour rejoindre Lyon.",
+    "zh": "乘坐新款高速列车，去里昂差不多省了两个小时。",
+    "form": "pratiquement",
+    "forms": ["pratiquement"]
+  },
+  {
+    "key": "précisément",
+    "lemma": "précisément",
+    "pos": "副词",
+    "meaning": "确切地、精准地；恰恰、正是",
+    "fr": "C’est précisément ce point du contrat que nous devons relire ensemble avant de signer.",
+    "zh": "签字前我们需要一起重读的恰恰就是合同里的这一点。",
+    "form": "précisément",
+    "forms": ["précisément"]
+  },
+  {
+    "key": "premièrement",
+    "lemma": "premièrement",
+    "pos": "副词",
+    "meaning": "第一、首先（用于条理清晰地列举理由或步骤）",
+    "fr": "Premièrement, vérifie ton passeport ; deuxièmement, imprime la réservation d’hôtel.",
+    "zh": "第一，检查你的护照；第二，把酒店预订单打印出来。",
+    "form": "Premièrement",
+    "forms": ["premièrement", "Premièrement"]
+  },
+  {
+    "key": "provincial",
+    "lemma": "provincial",
+    "pos": "形容词 / 名词",
+    "meaning": "外省的、地方的（相对巴黎）；外省人（阴性 provinciale，阳性复数 provinciaux）",
+    "fr": "Après dix ans à Paris, ils ont choisi la douceur d’une petite ville provinciale.",
+    "zh": "在巴黎生活十年后，他们选择了一座外省小城的恬静生活。",
+    "form": "provinciale",
+    "forms": ["provincial", "provinciale", "provinciaux", "provinciales"]
+  },
+  {
+    "key": "recyclé",
+    "lemma": "recyclé",
+    "pos": "形容词",
+    "meaning": "再生的、由回收材料制成的（recycler 的过去分词）",
+    "fr": "Cette papeterie vend de jolis carnets fabriqués en papier recyclé.",
+    "zh": "这家文具店出售用再生纸制作的漂亮笔记本。",
+    "form": "recyclé",
+    "forms": ["recyclé", "recyclée", "recyclés", "recyclées"]
+  },
+  {
+    "key": "rempli",
+    "lemma": "rempli",
+    "pos": "形容词",
+    "meaning": "装满的、填好的、充实的（remplir 的过去分词）",
+    "fr": "N’oubliez pas de déposer le formulaire rempli et signé à l’accueil avant vendredi.",
+    "zh": "别忘了在周五前把填好并签字的表格交到前台。",
+    "form": "rempli",
+    "forms": ["rempli", "remplie", "remplis", "remplies"]
+  },
+  {
+    "key": "rougeur",
+    "lemma": "une rougeur",
+    "pos": "阴性名词",
+    "meaning": "发红、红晕、皮肤泛红",
+    "fr": "Le froid d’hiver laisse souvent des rougeurs sur les joues après une longue promenade.",
+    "zh": "冬天的寒风常常在长途散步后让脸颊泛起红晕。",
+    "form": "rougeurs",
+    "forms": ["rougeur", "rougeurs"]
+  },
+  {
+    "key": "rubis",
+    "lemma": "un rubis",
+    "pos": "阳性名词",
+    "meaning": "红宝石（词尾 s 不发音，单复数同形）",
+    "fr": "Sa grand-mère lui a offert une vieille bague ornée d’un petit rubis.",
+    "zh": "她祖母送了她一枚镶着一颗小红宝石的老戒指。",
+    "form": "rubis",
+    "forms": ["rubis"]
+  },
+  {
+    "key": "surpeuplé",
+    "lemma": "surpeuplé",
+    "pos": "形容词",
+    "meaning": "人口过剩的、过度拥挤的（sur- + peuplé）",
+    "fr": "En juillet, certaines plages du littoral deviennent vite surpeuplées dès midi.",
+    "zh": "七月份，海岸边的一些沙滩一到中午就很快变得人满为患。",
+    "form": "surpeuplées",
+    "forms": ["surpeuplé", "surpeuplée", "surpeuplés", "surpeuplées"]
+  },
+  {
+    "key": "théorique",
+    "lemma": "théorique",
+    "pos": "形容词",
+    "meaning": "理论的、理论上的（阴阳同形，反义 pratique）",
+    "fr": "Pour obtenir le permis de conduire, il faut d’abord réussir l’examen théorique.",
+    "zh": "想要拿到驾照，首先必须通过理论考试。",
+    "form": "théorique",
+    "forms": ["théorique", "théoriques"]
+  },
+  {
+    "key": "troubler",
+    "lemma": "troubler",
+    "pos": "动词",
+    "meaning": "打扰、搅浑（水）；使心绪不宁、使局促不安",
+    "fr": "Ce bruit soudain dans le couloir a troublé le silence de la bibliothèque.",
+    "zh": "走廊里突然传来的响声打破了图书馆的宁静。",
+    "form": "troublé",
+    "forms": ["troubler", "trouble", "troubles", "troublons", "troublez", "troublent", "troublé", "troublée", "troublés", "troublées"]
+  }
+]

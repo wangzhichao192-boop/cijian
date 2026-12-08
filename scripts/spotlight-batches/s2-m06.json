@@ -1,0 +1,908 @@
+{
+  "avant": {
+    "breakdown": {
+      "formula": "晚期拉丁语 abante（ab 自 + ante 在前）→ 法语 avant（时间在先 / 前面）",
+      "latin": "晚期拉丁语 abante（由 ante「在……之前」强化而来）",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "avant-garde / advance / before",
+        "note": "英语直接借了法语 avant-garde（先锋派，字面「走在最前面的前卫部队」），advance 也同源于法语 avancer！"
+      }
+    ],
+    "memoryImage": "把 avant 想成时间轴上的「更早一格」（avant le dîner 晚饭前），记住它和 devant 的清晰分工：时间先后用 avant，物理空间「面对面在前面」用 devant（devant la gare 车站门前）！",
+    "simpleTip": "三大句型记牢：① avant + 名词（avant midi）；② avant de + 动词不定式（avant de partir 出发前，注意必须带 de！）；③ avant que + 虚拟式（avant qu’il parte）。",
+    "family": [
+      {
+        "word": "avancer",
+        "zh": "前进、提前",
+        "note": "由 avant 派生的核心动词"
+      },
+      {
+        "word": "devant",
+        "zh": "在……前面（空间）",
+        "note": "最常与 avant 对比的空间介词"
+      },
+      {
+        "word": "après",
+        "zh": "在……之后",
+        "note": "直接时间反义介词"
+      },
+      {
+        "word": "avant-hier",
+        "zh": "前天",
+        "note": "avant + hier"
+      }
+    ],
+    "contrast": {
+      "title": "avant vs devant（时间在前 vs 空间在前）",
+      "items": [
+        {
+          "fr": "avant",
+          "zh": "在……之前（时间/顺序）",
+          "diff": "主要用于时间和先后次序（avant le repas 饭前；arriver avant Paul 比保罗先到）"
+        },
+        {
+          "fr": "devant",
+          "zh": "在……前面（物理空间）",
+          "diff": "指正对着的物理位置（devant la porte 在门前；devant le miroir 在镜子前）"
+        }
+      ]
+    }
+  },
+  "avec": {
+    "breakdown": {
+      "formula": "通俗拉丁语 *apud hoc（连同这个一起）→ 古法语 avuec → 法语 avec",
+      "latin": "通俗拉丁语 *apud hoc（在……旁边 + 这个）",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "with",
+        "note": "与英语 with 高度对应：既管「和某人一起」、又管「用某工具」、还管「带着某特征或态度」。"
+      }
+    ],
+    "memoryImage": "把 avec 想成一根把两样东西系在一起的绳结：人和人同行（avec mes amis），人手里握着工具（écrire avec un stylo），动作带着情绪（avec plaisir 乐意地），甚至咖啡里加上牛奶（du café avec du lait）！",
+    "simpleTip": "avec 接抽象名词表方式时通常省冠词（avec plaisir, avec soin, avec patience）；地道口语 faire avec = 凑合着用、只能接受现状。",
+    "family": [
+      {
+        "word": "sans",
+        "zh": "没有、不带",
+        "note": "最直接的反义介词"
+      },
+      {
+        "word": "ensemble",
+        "zh": "一起",
+        "note": "副词搭档（不接宾语时用）"
+      }
+    ]
+  },
+  "bien": {
+    "breakdown": {
+      "formula": "拉丁语 bene（好地、妥善地）→ 法语 bien",
+      "latin": "拉丁语 bene（副词：好地；与 bonus「好的」对应）",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "benefit / well",
+        "note": "英语 benefit（益处）、benevolent（仁慈的）都来自拉丁语 bene！法语 bien 除了对应副词 well，还能加强程度（「很、确实」），甚至作名词 le bien 指「善/财产」！"
+      }
+    ],
+    "memoryImage": "牢记法语「好」的分工：修饰名词「好人/好菜」用形容词 bon；修饰动作「说得好/睡得好」或表示「确实/挺/舒服」全找副词 bien！尤其在 aimer bien 里，bien 反而把「深爱」拉柔和成了「挺喜欢/有好感」！",
+    "simpleTip": "小心反直觉搭配：J’aime bien Paul = 我挺喜欢保罗（朋友好感），语气反而比 J’aime Paul（我爱保罗）更轻！另外 bien sûr = 当然，eh bien = 嗯/那么。",
+    "family": [
+      {
+        "word": "mieux",
+        "zh": "更好地",
+        "note": "bien 的不规则比较级"
+      },
+      {
+        "word": "bon",
+        "zh": "好的（形容词）",
+        "note": "修饰名词的对应形容词"
+      },
+      {
+        "word": "mal",
+        "zh": "不好地",
+        "note": "直接反义副词"
+      },
+      {
+        "word": "bientôt",
+        "zh": "很快、不久",
+        "note": "bien + tôt"
+      },
+      {
+        "word": "le bien-être",
+        "zh": "幸福感、身心安适",
+        "note": "bien + être"
+      }
+    ]
+  },
+  "exactement": {
+    "breakdown": {
+      "formula": "exact(e)（精确的）+ -ment（……地）→ 确切地、正是如此",
+      "latin": "法语派生：exact（拉丁语 exactus 精确称量过的）+ 副词后缀 -ment",
+      "parts": [
+        {
+          "piece": "exacte",
+          "meaning": "精确的、准确的",
+          "en": "exact"
+        },
+        {
+          "piece": "-ment",
+          "meaning": "副词后缀（……地）",
+          "en": "-ly"
+        }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "exactly",
+        "note": "完全同源且用法百分百一致，对话里单说一声 Exactement ! 就是最干脆的「没错，正是这样！」。"
+      }
+    ],
+    "memoryImage": "像钟表指针严丝合缝卡进刻度槽里（exactement à midi 正好十二点），对话里接对方话头说 Exactement ! 则是「正合我意、说得太准了」！",
+    "simpleTip": "发音留心：ct 在 exactement 里不省略，清晰读成 [ɛɡ.zak.tə.mɑ̃]；单独作答 Exactement ! 非常适合日常附和。",
+    "family": [
+      {
+        "word": "exact",
+        "zh": "准确的、精确的",
+        "note": "形容词原词"
+      },
+      {
+        "word": "précis",
+        "zh": "精确的、明确的",
+        "note": "高频近义形容词"
+      }
+    ]
+  },
+  "excepté": {
+    "breakdown": {
+      "formula": "ex-（向外）+ cept-（拿取，拉丁语 capere）→ 单独拿出去 → 除……以外",
+      "latin": "动词 excepter（拉丁语 exceptare「取出、除外」）的过去分词虚化为介词",
+      "parts": [
+        {
+          "piece": "ex-",
+          "meaning": "向外、出去",
+          "en": "ex-"
+        },
+        {
+          "piece": "-cepté",
+          "meaning": "拿取（拉丁语 capere）",
+          "en": "except / accept"
+        }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "except / exception",
+        "note": "完全同源！拉丁语 ex-capere（拿出去）→ except（除外）；反过来 ad-capere（拿进来）→ accepter / accept（接受）！"
+      }
+    ],
+    "memoryImage": "把一筐苹果摆在桌上，伸手把烂的那一个「往外（ex）拿（cept）」出来——剩下的全算，唯有它除外（excepté）！",
+    "simpleTip": "语体比日常的 sauf 略偏正式书面；放在名词前面作介词时永不变形（excepté cette page），放到名词后面则变成过去分词需性数配合（cette page exceptée）。",
+    "family": [
+      {
+        "word": "une exception",
+        "zh": "例外",
+        "note": "同源核心名词（à l’exception de 除……以外）"
+      },
+      {
+        "word": "exceptionnel",
+        "zh": "例外的、非凡的",
+        "note": "同源形容词"
+      },
+      {
+        "word": "sauf",
+        "zh": "除……以外",
+        "note": "最常用的日常同义介词"
+      },
+      {
+        "word": "hormis",
+        "zh": "除……以外（较正式）",
+        "note": "书面同义介词"
+      }
+    ]
+  },
+  "finalement": {
+    "breakdown": {
+      "formula": "final(e)（最后的）+ -ment（……地）→ 最终、结果还是、归根结底",
+      "latin": "法语派生：final（拉丁语 finalis 终点的，源自 finis 终点）+ 副词后缀 -ment",
+      "parts": [
+        {
+          "piece": "finale",
+          "meaning": "最后的、终局的",
+          "en": "final"
+        },
+        {
+          "piece": "-ment",
+          "meaning": "副词后缀",
+          "en": "-ly"
+        }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "finally / eventually / after all",
+        "note": "同源对应，但法语口语说 Finalement, je reste chez moi 经常带「一番犹豫改变主意后，最后还是决定……」的反转感（近似英语 after all / in the end），而不只是「好不容易终于（enfin）」！"
+      }
+    ],
+    "memoryImage": "原本计划 A，中间纠结了一圈，最后尘埃落定拍板 B——这就是法语口语最高频的 Finalement…（结果还是 / 最终决定）！",
+    "simpleTip": "区分 finalement vs enfin：盼了很久松口气「总算/终于」用 enfin（Enfin les vacances !）；经过权衡或波折「最后结果/改主意还是」用 finalement。",
+    "family": [
+      {
+        "word": "la fin",
+        "zh": "结束、终点",
+        "note": "核心同源名词"
+      },
+      {
+        "word": "finir",
+        "zh": "结束、完成",
+        "note": "同源动词"
+      },
+      {
+        "word": "enfin",
+        "zh": "终于、总算；总之",
+        "note": "常与 finalement 辨析的副词"
+      }
+    ],
+    "contrast": {
+      "title": "finalement vs enfin",
+      "items": [
+        {
+          "fr": "finalement",
+          "zh": "最终、结果还是",
+          "diff": "强调经过犹豫、波折或改主意后的最终结论（Finalement, j’ai pris le train）"
+        },
+        {
+          "fr": "enfin",
+          "zh": "终于、总算；哎呀/总之",
+          "diff": "强调漫长等待后的如释重负（Il est enfin arrivé ! 他可算到了！）"
+        }
+      ]
+    }
+  },
+  "hâtivement": {
+    "breakdown": {
+      "formula": "hâtive（仓促的，hâtif 的阴性）+ -ment（……地）→ 仓促地、匆忙地",
+      "latin": "法语派生：hâte（古法兰克语 *haist「急迫」，尖帽 â 标记古拼写 haste 脱落的 s）→ hâtif → hâtivement",
+      "parts": [
+        {
+          "piece": "hât-",
+          "meaning": "急忙、催促（hâte）",
+          "en": "haste"
+        },
+        {
+          "piece": "-ive-",
+          "meaning": "形容词阴性后缀（-if → -ive）",
+          "en": "-ive"
+        },
+        {
+          "piece": "-ment",
+          "meaning": "副词后缀",
+          "en": "-ly"
+        }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "hastily / haste",
+        "note": "尖帽规则大显身手！把 hât- 里的 â 还原成 as → hast-，立刻露出英语同源词 haste（匆忙）/ hastily（仓促地）！"
+      }
+    ],
+    "memoryImage": "出门前只剩三分钟，抓起包胡乱塞了两件衣服就冲出去（préparer son sac hâtivement）——不仅快，还带着「来不及细想、略显潦草」的急促感。",
+    "simpleTip": "以 -if 结尾的形容词变副词，先变阴性 -ive 再加 -ment（hâtif → hâtive → hâtivement；actif → activement）；注意 h 是嘘音 h，不联诵不省音。",
+    "family": [
+      {
+        "word": "la hâte",
+        "zh": "急忙、迫切（avoir hâte de 迫不及待）",
+        "note": "核心名词"
+      },
+      {
+        "word": "se hâter",
+        "zh": "赶紧、抓紧",
+        "note": "同源动词"
+      },
+      {
+        "word": "rapidement",
+        "zh": "迅速地（中性褒义）",
+        "note": "对比：rapidement 偏高效快，hâtivement 偏草率匆忙"
+      }
+    ]
+  },
+  "heureusement": {
+    "breakdown": {
+      "formula": "heureuse（幸运的/幸福的，heureux 阴性）+ -ment（……地）→ 幸好、幸运地",
+      "latin": "法语派生：heureux（源自古法语 eur「命运/好运」< 拉丁语 augurium 占卜吉兆，后受 heure 影响加了 h）+ -ment",
+      "parts": [
+        {
+          "piece": "heureuse",
+          "meaning": "幸运的、幸福的",
+          "en": "fortunate / happy"
+        },
+        {
+          "piece": "-ment",
+          "meaning": "副词后缀",
+          "en": "-ly"
+        }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "fortunately / luckily",
+        "note": "注意词源冷知识：heureux/heureusement 表面像 heure（小时），其实源自拉丁语「吉兆（augurium）」！副词最常用作句首感叹「幸好、多亏了（fortunately）」。"
+      }
+    ],
+    "memoryImage": "刚冲进屋檐下一秒，外面倾盆大雨就砸下来了——长舒一口气脱口而出：Heureusement qu’on est rentrés !（幸好咱们进屋了！）",
+    "simpleTip": "两种高频用法：① 单独放句首（Heureusement, le train avait cinq minutes de retard）；② 接完整从句 Heureusement que + 直陈式（幸好……）！反义是 malheureusement（遗憾的是）。",
+    "family": [
+      {
+        "word": "heureux",
+        "zh": "幸福的、幸运的、高兴的",
+        "note": "形容词原词"
+      },
+      {
+        "word": "malheureusement",
+        "zh": "不幸的是、遗憾的是",
+        "note": "直接反义副词"
+      },
+      {
+        "word": "le bonheur",
+        "zh": "幸福、好运",
+        "note": "bon + heur（好兆头→幸福）"
+      }
+    ]
+  },
+  "hier": {
+    "breakdown": {
+      "formula": "拉丁语 herī（昨天）→ 古法语 ier → 仿拉丁语写回静音 h 成 hier",
+      "latin": "拉丁语 herī（昨日）",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "yesterday",
+        "note": "和英语 yesterday 的前半部分 yester- 竟是远古印欧语同源词根 *ǵʰyes-（昨日）！"
+      }
+    ],
+    "memoryImage": "时间轴往前翻一页：hier（昨天）、avant-hier（前天），配对往后翻：demain（明天）、après-demain（后天）。开头的 h 是哑音 h，所以说「昨天的报纸」自然省音成 le journal d’hier！",
+    "simpleTip": "发音顺口溜：hier 读单音节 [jɛʁ]（像「耶尔」）；哑音 h 必须省音（d’hier, jusqu’à hier）；说「昨晚」是 hier soir（不加 le）。",
+    "family": [
+      {
+        "word": "demain",
+        "zh": "明天",
+        "note": "对称未来副词"
+      },
+      {
+        "word": "aujourd’hui",
+        "zh": "今天",
+        "note": "时间轴中心词"
+      },
+      {
+        "word": "avant-hier",
+        "zh": "前天",
+        "note": "avant + hier"
+      }
+    ]
+  },
+  "hormis": {
+    "breakdown": {
+      "formula": "hors（在外面）+ mis（放，mettre 过去分词）→ 放到圈子外面 → 除……以外",
+      "latin": "古法语 hors mis（拉丁语 foris 在外 + missus 放置）合成一词",
+      "parts": [
+        {
+          "piece": "hor-",
+          "meaning": "在……外面（hors）",
+          "en": "out / outside"
+        },
+        {
+          "piece": "-mis",
+          "meaning": "放置（mettre 过去分词）",
+          "en": "put / placed"
+        }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "except (for) / barring",
+        "note": "构词超级直观：把某一项「放到圈外（hors + mis）」，语体比 sauf 更正式凝练，新闻和文章里很常见。"
+      }
+    ],
+    "memoryImage": "画一个大圆圈代表全部规则，伸手把唯一例外「放到（mis）圈外（hors）」——一眼看穿 hormis = 「除了……以外」！",
+    "simpleTip": "介词 hormis 永不变形，直接接名词或代词（hormis quelques détails 除了一些细节外），语体偏书面正式，日常口语多用 sauf。",
+    "family": [
+      {
+        "word": "mettre",
+        "zh": "放、置",
+        "note": "后半部分 -mis 的动词原形"
+      },
+      {
+        "word": "dehors",
+        "zh": "在外面",
+        "note": "de + hors，与前半部分 hor- 同源"
+      },
+      {
+        "word": "sauf",
+        "zh": "除……以外（日常最常用）",
+        "note": "高频口语同义介词"
+      },
+      {
+        "word": "excepté",
+        "zh": "除……以外（书面）",
+        "note": "书面近义介词"
+      }
+    ]
+  },
+  "huit": {
+    "breakdown": {
+      "formula": "拉丁语 octō（八）→ 古法语 uit → 中世纪为区分 u/v 笔形在词首加 h 成 huit",
+      "latin": "拉丁语 octō（八；中世纪手抄本里 u 与 v 常混淆，故在 uit 前加 h 防误读为 vit！）",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "eight / October / octagon",
+        "note": "同源！拉丁语 octō 在英语留下了 October（古罗马第八月）和 octagon（八边形），在法语演变成 huit！"
+      }
+    ],
+    "memoryImage": "中世纪抄写员怕读者把 uit 看成 vit，在前面画了个防伪字母 h——结果这个 h 成了「嘘音 h」，拒绝省音、拒绝联诵（说 le huit mai，绝不说 l’huit）！而且法国人管「一周（含头尾）」常说 huit jours（就像管两周叫 quinze jours）！",
+    "simpleTip": "两大考点：① huit 前不省音不联诵（le huit mars / les huit élèves 不联诵）；② 尾音 t 在辅音前静音（huit livres [ɥi]），单读或元音前响亮发音（huit heures [ɥi.t‿œʁ]）；huit jours = 一星期。",
+    "family": [
+      {
+        "word": "dix-huit",
+        "zh": "十八（18）",
+        "note": "10 + 8"
+      },
+      {
+        "word": "octobre",
+        "zh": "十月",
+        "note": "源自罗马旧历「第八月（octō）」"
+      }
+    ]
+  },
+  "ici": {
+    "breakdown": {
+      "formula": "古法语 ci（源自通俗拉丁语 ecce hic「看这儿」）前加 i- → 现代法语 ici（这里）",
+      "latin": "通俗拉丁语 *ecce hic（瞧这里）→ 古法语 ci → 现代 ici",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "here",
+        "note": "清晰对应英语 here，而古形 -ci 至今活在 voici（看这儿）、celui-ci（这一个）、ce jour-ci（这一天）里！"
+      }
+    ],
+    "memoryImage": "脚踩在当下站的位置点两下：ici（这里），和指向别处的 là / là-bas 遥遥相对。接时间时 d’ici + 时间 表示「从现在起到……之前」（d’ici demain 明天之前）！",
+    "simpleTip": "高频地道组合：par ici（这边走）、d’ici peu（不久之后）、d’ici vendredi（周五之前）、jusqu’ici（到现在为止/到这里为止）。",
+    "family": [
+      {
+        "word": "là",
+        "zh": "那里；在场",
+        "note": "最直接的对应指示副词"
+      },
+      {
+        "word": "voici",
+        "zh": "这是、看这里",
+        "note": "保留了古形 -ci"
+      }
+    ]
+  },
+  "il": {
+    "breakdown": {
+      "formula": "拉丁语指示代词 ille（那个人/那个）→ 法语第三人称阳性单数主语代词 il",
+      "latin": "拉丁语 ille（那个，既演变出主语 il，也演变出定冠词 le！）",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "he / it",
+        "note": "既指男性（he），又指任何阳性名词（it，如 un livre → il），还充当所有天气/时间/存在句的「无人称假主语」（il pleut, il est midi, il y a, il faut）！"
+      }
+    ],
+    "memoryImage": "il 有三套工装：① 指男性「他」；② 指阳性事物「它」（Le bus arrive, il est à l’heure）；③ 戴上隐身帽当「天气与句型支架」（Il fait beau / Il y a du soleil / Il faut partir）！",
+    "simpleTip": "绝不要按中文「这里有/必须」漏掉主语 il：说「下雨了」必带 il（Il pleut），说「有……」必带 il（Il y a），说「几点了」必带 il（Il est huit heures）。",
+    "family": [
+      {
+        "word": "ils",
+        "zh": "他们（阳性/男女混合复数）",
+        "note": "复数主语形"
+      },
+      {
+        "word": "elle",
+        "zh": "她；它（阴性）",
+        "note": "阴性单数对称主语"
+      },
+      {
+        "word": "lui",
+        "zh": "他（重读）；给他/她",
+        "note": "对应重读与间宾代词"
+      }
+    ]
+  },
+  "ils": {
+    "breakdown": {
+      "formula": "il（他）+ 复数标记 -s → ils（他们：全男性或男女混合群体）",
+      "latin": "源自拉丁语指示代词 illī（那些人），后类推加上法语复数 -s",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "they (masculine / mixed)",
+        "note": "英语一个 they 不分性别，法语复数则严格分：只要群体里有哪怕一位男性或阳性名词，一律用 ils；全员阴性才用 elles！"
+      }
+    ],
+    "memoryImage": "单数 il 和复数 ils 在辅音前读音一模一样都是 [il]！那怎么听出是单数还是复数？靠两招：元音前联诵 [il.z‿]（Ils ont / Ils arrivent）以及后面动词的复数读音（il vient vs ils viennent）！",
+    "simpleTip": "发音诀窍：辅音前 ils 里的 s 静音（ils parlent 与 il parle 同音），元音或哑音 h 前必须联诵 [z]（ils aiment [il.z‿ɛm]）。",
+    "family": [
+      {
+        "word": "il",
+        "zh": "他；它（单数）",
+        "note": "单数主语形"
+      },
+      {
+        "word": "elles",
+        "zh": "她们；它们（纯阴性复数）",
+        "note": "纯阴性复数对称主语"
+      },
+      {
+        "word": "leur",
+        "zh": "给他们；他们的",
+        "note": "对应间宾与领属词"
+      }
+    ]
+  },
+  "jamais": {
+    "breakdown": {
+      "formula": "古法语 jà（已经/任何时候，< 拉丁语 iam）+ mais（更多，< 拉丁语 magis）→ 原意「任何时候（ever）」，与 ne 搭档后演变为「从不（never）」",
+      "latin": "拉丁语 iam（已经）+ magis（更多）→ 古法语 ja mais",
+      "parts": [
+        {
+          "piece": "ja-",
+          "meaning": "任何时候（拉丁语 iam）",
+          "en": "already / ever"
+        },
+        {
+          "piece": "-mais",
+          "meaning": "再、更（拉丁语 magis）",
+          "en": "more"
+        }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "never / ever",
+        "note": "和 rien / personne 一样走了「肯定词被 ne 染黑成否定词」的经典演变！平时和 ne 连用是 never，但在肯定条件句或最高级里依然保留古义 ever（si jamais 如果万一）！"
+      }
+    ],
+    "memoryImage": "两个用法秒记清：带 ne（或单独回答）= 铁板一块的「从不」（Je ne bois jamais de café / — Tu y es allé ? — Jamais !）；藏在 si jamais（万一/如果哪天）或 à jamais（永远）里时，它的古义「任何时候/永远」就会瞬间复活！",
+    "simpleTip": "千万别在 ne… jamais 里再多塞一个 pas（说 Je n’ai jamais vu ça，绝不说 Je n’ai pas jamais vu ça！）！复合过去时里 jamais 夹在助动词和过去分词中间。",
+    "family": [
+      {
+        "word": "toujours",
+        "zh": "总是",
+        "note": "最直接反义时间副词"
+      },
+      {
+        "word": "mais",
+        "zh": "但是",
+        "note": "后半部分同源于拉丁语 magis"
+      },
+      {
+        "word": "rien",
+        "zh": "什么也没有",
+        "note": "同经历「肯转否」演变的否定家族伙伴"
+      }
+    ]
+  },
+  "je": {
+    "breakdown": {
+      "formula": "拉丁语 ego（我）→ 通俗拉丁语 eo → 古法语 jo / je → 现代法语 je",
+      "latin": "拉丁语第一人称单数主格 ego",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "I / ego",
+        "note": "和英语 I 以及心理学术语 ego（自我）全源自原始印欧语同一个「我」词根！但注意法语 je 在句中不用大写（只有放句首才大写 Je），不像英语 I 处处大写！"
+      }
+    ],
+    "memoryImage": "法语里最常开口的第一个词，遇元音或哑音 h 自动贴上去省音成 j’（J’aime, J’habite），顺滑无比。记住它不能像英语 I 那样到处大写，也不能单独站在句外回答问题（单独说「我」必须换 moi）！",
+    "simpleTip": "书写两大铁律：① 句中小写 je（除非句首）；② 元音或哑音 h 前必须省音为 j’（j’ai, j’arrive），嘘音 h 前不省音（je hais）。",
+    "family": [
+      {
+        "word": "me",
+        "zh": "我（动词前宾语/反身）",
+        "note": "非重读宾格"
+      },
+      {
+        "word": "moi",
+        "zh": "我（重读形）",
+        "note": "独立/介词后重读形"
+      },
+      {
+        "word": "mon",
+        "zh": "我的",
+        "note": "第一人称领属限定词"
+      }
+    ]
+  },
+  "juste": {
+    "breakdown": {
+      "formula": "拉丁语 iūstus（合乎法度、公正的）→ 法语 juste（公正的 / 正确的 / 刚好的 / 仅仅）",
+      "latin": "拉丁语 iūstus（源自 iūs「法律、准则」）",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "just / justice",
+        "note": "完全同源！英语 just（公正的 / 刚刚 / 仅仅）和法语 juste 的一词多义简直一脉相承，从「合乎尺度」一路延伸出「公平」「答对」「刚好紧巴巴」「就在/恰好」！"
+      }
+    ],
+    "memoryImage": "拿一把极其精准的天平：两边分毫不差是「公平公正（une décision juste）」；答案卡进标准线是「正确/音准（une réponse juste / chanter juste）」；位置贴着参照点是「正好就在（juste en face 就在正对面）」；预算或时间一点不宽裕就是「刚刚好/有点紧（C’est un peu juste）」！",
+    "simpleTip": "常用地道短语：C’est juste（对/没错；也有「有点紧巴巴」之意）、juste à côté（就在隔壁）、juste avant（就在……之前）、au juste（确切地说）。",
+    "family": [
+      {
+        "word": "la justice",
+        "zh": "正义、司法",
+        "note": "同源核心名词"
+      },
+      {
+        "word": "injuste",
+        "zh": "不公平的",
+        "note": "in- 否定前缀反义词"
+      },
+      {
+        "word": "justement",
+        "zh": "正好、恰恰、说得对",
+        "note": "法语口语极高频副词"
+      }
+    ]
+  },
+  "là": {
+    "breakdown": {
+      "formula": "拉丁语 illāc（往那边、在那里）→ 古法语 la → 加左斜重音符成 là（与冠词 la 区分）",
+      "latin": "拉丁语指示副词 illāc",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "there / here",
+        "note": "注意法语日常口语的大特点：虽然字面是「那里（there）」，但法国人极其常用 être là 来指「在这儿/在场/在家」（Je suis là ! 我在这儿呢！），远比 ici 高频！"
+      }
+    ],
+    "memoryImage": "头上那条重音斜杠就是把指示词 là（那里/在场）和阴性冠词 la（那位/那个）一刀切开的标志！记住日常敲门或打电话第一句：Tu es là ?（你在吗/你在家吗？）——回答：Oui, je suis là !（我在！）",
+    "simpleTip": "和 ici 对比：强调「远在那边」常加长成 là-bas；贴在名词后面加连字符表强调「那个……」（ce jour-là 那天、ce livre-là 那本书）。",
+    "family": [
+      {
+        "word": "ici",
+        "zh": "这里",
+        "note": "近指对应副词"
+      },
+      {
+        "word": "voilà",
+        "zh": "那就是、好了",
+        "note": "voi + là 合成"
+      },
+      {
+        "word": "là-bas",
+        "zh": "在那边、远方",
+        "note": "明确指较远处的「那里」"
+      }
+    ]
+  },
+  "le": {
+    "breakdown": {
+      "formula": "拉丁语指示代词 ille / illum（那个）→ 演变为法语定冠词 le 与直接宾语代词 le",
+      "latin": "拉丁语 ille, illum（在通俗拉丁语中弱化，同时催生定冠词与第三人称宾语代词）",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "the / him / it",
+        "note": "同一个词身兼两职，看后面接谁一眼秒分：接名词是定冠词「这个/这泛类（the）」，接动词是直接宾语代词「他/它/这件事（him/it）」！"
+      }
+    ],
+    "memoryImage": "记牢法语定冠词比英语 the 管得更宽：表达「普遍喜好（J’aime le café 我喜欢咖啡）」「抽象概念（la vie 生活）」「身体部位（se laver les mains 洗手）」和「每周习惯（le lundi 每周一）」，全都必须请出 le/la/les！",
+    "simpleTip": "三大必记规则：① 元音/哑音 h 前省音为 l’；② 碰到介词 à / de 时，à + le = au，de + le = du，à + les = aux，de + les = des（绝不说 à le / de le！）；③ 作中性宾语代词时可代替一整件事（Je le sais 我知道这件事）。",
+    "family": [
+      {
+        "word": "un",
+        "zh": "一个（不定冠词）",
+        "note": "与定冠词 le 对应的泛指冠词"
+      },
+      {
+        "word": "il",
+        "zh": "他（主语代词）",
+        "note": "同源于拉丁语 ille"
+      },
+      {
+        "word": "lui",
+        "zh": "给他/她（间接宾语）",
+        "note": "与直接宾语 le 互补"
+      }
+    ]
+  },
+  "leur": {
+    "breakdown": {
+      "formula": "拉丁语 illōrum（他们/她们的）→ 古法语 lor → 法语 leur（间宾代词「给他们」/ 领属限定词「他们的」）",
+      "latin": "拉丁语 ille 的复数属格 illōrum",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "to them / their / theirs",
+        "note": "法语最容易多写一个 s 的陷阱词！紧贴动词前表「给他们（to them）」时永远绝不加 s；放在复数名词前表「他们的（their）」时才加 s 变 leurs！"
+      }
+    ],
+    "memoryImage": "用一条死规矩消灭 99% 的拼写错：「动词前，永无 s；名词前，看复数」！Je leur parle（我跟他们说话——动词前，绝不写 leurs！）；C’est leur chat（他们的猫——单数名词）；Ce sont leurs amis（他们的朋友们——复数名词才加 s！）",
+    "simpleTip": "三层分工一目了然：① 动词前间宾 leur（永不加 s）；② 名词前限定词 leur / leurs（随名词单复数）；③ 加定冠词成独立物主代词 le leur / la leur / les leurs（他们的那个）。",
+    "family": [
+      {
+        "word": "lui",
+        "zh": "给他/她（单数间宾）",
+        "note": "leur 作间接宾语时的单数对应词"
+      },
+      {
+        "word": "ils",
+        "zh": "他们",
+        "note": "对应主语代词"
+      },
+      {
+        "word": "notre",
+        "zh": "我们的",
+        "note": "同属复数人称领属限定词"
+      }
+    ]
+  },
+  "loin": {
+    "breakdown": {
+      "formula": "拉丁语 longē（遥远地，源自 longus 长）→ 古法语 loing → 法语 loin（远）",
+      "latin": "拉丁语 longē（拉长了的距离→远方）",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "long / far",
+        "note": "和 long（长的）是亲兄弟！把距离拉得很长（longē）就是「远（loin）」；日常语义精准对应英语 far。"
+      }
+    ],
+    "memoryImage": "站在山坡上望向拉得很长很长的地平线——空间远用 loin de（离……远），时间久远也用 loin，连「差得远着呢」都能说 loin de là！",
+    "simpleTip": "后接参照地点必加 de（loin de la gare 离车站远）；固定佳句：de loin（从远处；远远地，如 C’est de loin le meilleur 这远远是最好的）、plus loin（更远处/下文）。",
+    "family": [
+      {
+        "word": "long",
+        "zh": "长的",
+        "note": "拉丁语同源词根 long-"
+      },
+      {
+        "word": "éloigner",
+        "zh": "使远离",
+        "note": "é- + loin，拉开距离"
+      },
+      {
+        "word": "lointain",
+        "zh": "遥远的（形容词）",
+        "note": "修饰名词时替代副词 loin"
+      },
+      {
+        "word": "près",
+        "zh": "近",
+        "note": "直接反义副词"
+      }
+    ]
+  },
+  "lorsque": {
+    "breakdown": {
+      "formula": "lors（在那时，< 古法语 l’ore「那个时刻」）+ que → 当……的时候",
+      "latin": "古法语 l’ore（定冠词 + 拉丁语 hōra 小时/时刻）加副词 -s 变 lors，再合 que 成 lorsque",
+      "parts": [
+        {
+          "piece": "lors",
+          "meaning": "在那时（源自 heure 时刻）",
+          "en": "at that hour"
+        },
+        {
+          "piece": "que",
+          "meaning": "连词引导词",
+          "en": "that / when"
+        }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "when",
+        "note": "隐藏同源！lors 里竟然藏着 heure（小时，英语 hour）——字面就是「在那个时刻（at the hour that）」！"
+      }
+    ],
+    "memoryImage": "把 lorsque 想成穿上西装的 quand：意思和连词 quand（「当……时」）几乎完全一致，但在书面文章和正式讲述中显得更优雅讲究——而且记住 lorsque 绝不能用来提问「什么时候？」！",
+    "simpleTip": "两大规则：① 只能作连词「当……时」，提问必须用 quand；② 仅在 il / ils / elle / elles / on / un / une 前省音成 lorsqu’（lorsqu’il pleut）；接名词用 lors de（在……期间，如 lors de mon voyage）。",
+    "family": [
+      {
+        "word": "quand",
+        "zh": "什么时候；当……时",
+        "note": "最常用的日常对应词（既可提问也可作连词）"
+      },
+      {
+        "word": "une heure",
+        "zh": "小时、钟点",
+        "note": "隐藏的词源老祖宗（hōra → l’ore → lors）！"
+      },
+      {
+        "word": "alors",
+        "zh": "那时、那么",
+        "note": "à + lors，同一词素家族"
+      }
+    ]
+  },
+  "lui": {
+    "breakdown": {
+      "formula": "通俗拉丁语 *illui（拉丁语 ille 的与格 illī 演变）→ 法语 lui（重读「他」/ 间宾「给他或她」）",
+      "latin": "通俗拉丁语 *illui（同时衍生出阳性重读代词与男女通用的间接宾语代词）",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "him / to him / to her",
+        "note": "法语初学最经典的易混点：放介词后或独立重读时，lui 只指男「他」（女用 elle）；但放动词前作间接宾语时，lui 男女通用（「给他」和「给她」全用 lui）！"
+      }
+    ],
+    "memoryImage": "画一张一秒分清的站位图：站在介词后（avec lui 和他 / avec elle 和她）分男女；一旦跑进动词前当间接宾语（Je lui parle 我跟他/她说话），lui 就戴上「男女通吃卡」，把 à lui 和 à elle 全包了！",
+    "simpleTip": "千万别说 Je elle parle！不管对象是男生还是女生，只要是「给某人/向某人（à + 人）」，放到动词前一律用 lui（Je lui téléphone 我给他/她打电话）；复数一律用 leur。",
+    "family": [
+      {
+        "word": "il",
+        "zh": "他（主语）",
+        "note": "阳性单数主语"
+      },
+      {
+        "word": "elle",
+        "zh": "她（主语/重读形）",
+        "note": "介词后指女性用 elle，但动词前间宾仍用 lui"
+      },
+      {
+        "word": "leur",
+        "zh": "给他们/她们（复数间宾）",
+        "note": "lui 作间宾时的复数形式"
+      },
+      {
+        "word": "lui-même",
+        "zh": "他自己、他本人",
+        "note": "强调自身"
+      }
+    ]
+  },
+  "ma": {
+    "breakdown": {
+      "formula": "拉丁语阴性 meam（我的）→ 古法语 ma → 现代法语 ma（辅音开头阴性单数前）",
+      "latin": "拉丁语 mea, meam（meus「我的」的阴性单数形）",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "my (feminine singular)",
+        "note": "仅取决于后面的名词是不是辅音/嘘音 h 开头的阴性单数，和说话人本人男女毫无关系——男生照样说 ma sœur, ma voiture！"
+      }
+    ],
+    "memoryImage": "女生和男生都能大大方方说 ma famille（我的家）、ma tasse（我的杯子）；唯有后面阴性名词以元音或哑音 h 开头（如 amie, école, histoire）时，ma 会礼貌让位给 mon（mon amie），免得两个元音撞车打架！",
+    "simpleTip": "避坑口诀：辅音阴单用 ma（ma mère, ma chambre），元音/哑音 h 阴单立刻换 mon（mon adresse, mon idée），复数一律 mes。",
+    "family": [
+      {
+        "word": "mon",
+        "zh": "我的（阳性单数/元音阴单）",
+        "note": "同套领属限定词"
+      },
+      {
+        "word": "mes",
+        "zh": "我的（复数）",
+        "note": "同套复数形"
+      },
+      {
+        "word": "une madame",
+        "zh": "女士、夫人",
+        "note": "ma + dame（我的贵妇人）历史融合词！"
+      }
+    ]
+  }
+}

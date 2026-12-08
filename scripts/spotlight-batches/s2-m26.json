@@ -1,0 +1,533 @@
+{
+  "travail": {
+    "breakdown": {
+      "formula": "通俗拉丁语 *tripālium（tri- 三 + pālus 木桩 → 古代束缚牲口或审讯用的三桩架）→ 古法语 travail（辛劳、煎熬）→ 现代法语 un travail（工作、劳动、作品；复数 travaux 指工程施工）",
+      "latin": "拉丁语 *tripālium（历史演变极其戏剧化：从「煎熬受苦」一路软化成日常中性的「工作、劳动」！）",
+      "parts": []
+    },
+    "englishLinks": [
+      { "en": "work / job / roadworks (pl.)", "note": "英语书面词 travail（苦役/艰辛）保留了古法语老义！现代法语记住两大必背细节：① 不可数泛指「工作」常配单数（aller au travail 去上班、chercher du travail 找工作）；② 不规则复数 des travaux 特指「建筑施工、道路维修、室内装修」（en travaux 正在施工中）！" }
+    ],
+    "memoryImage": "平时朝九晚五上班叫 aller au travail，把一份方案打磨完美被夸 « Beau travail ! »（干得漂亮！）；一旦在街上看到黄黑围栏写着 « Attention, travaux ! »，复数 travaux 就立刻变身「前方施工」啦！",
+    "simpleTip": "阳性名词，不规则复数 des travaux（不是 *travails）！常用搭配：aller au travail（去上班）、du travail d’équipe（团队合作）、un travail à temps partiel（兼职工作）、en travaux（施工装修中）。",
+    "family": [
+      { "word": "travailler", "zh": "工作、学习、用功", "note": "直接同源核心动词" },
+      { "word": "un emploi", "zh": "职位、受雇工作", "note": "职场辨析词（偏岗位与就业）" },
+      { "word": "un métier", "zh": "职业、手艺、行当", "note": "职场辨析词（偏技能工种）" }
+    ]
+  },
+  "tri": {
+    "breakdown": {
+      "formula": "由动词 trier（挑选、按类分开，源自通俗拉丁语 *trītāre「磨碎筛选谷物」）去掉词尾形成的阳性名词 → un tri（分类、分拣、整理）",
+      "latin": "由法语 trier 派生（英语医疗术语 triage「急诊分诊」正是从法语 triage 借去的！）",
+      "parts": []
+    },
+    "englishLinks": [
+      { "en": "sorting / recycling separation", "note": "在法国生活几乎天天见到的环保招牌词就是 le tri / le tri sélectif（垃圾分类）！除此之外，换季整理衣柜把旧衣服筛掉也叫 faire du tri（整理断舍离）！" }
+    ],
+    "memoryImage": "厨房里并排放着不同颜色的垃圾桶，把玻璃瓶、纸箱和厨余各归其位就是 faire le tri（垃圾分类）；周末翻箱倒柜清掉不再穿的旧衣，也是痛快地 faire un grand tri dans ses affaires！",
+    "simpleTip": "阳性名词。两大高频搭配：le tri sélectif（垃圾分类回收）、faire du tri（整理筛选、断舍离）。",
+    "family": [
+      { "word": "trier", "zh": "分类、分拣、筛选", "note": "直接源头动词" },
+      { "word": "une poubelle", "zh": "垃圾桶", "note": "垃圾分类高频搭档" },
+      { "word": "un déchet", "zh": "垃圾、废弃物", "note": "环保分类高频搭档" }
+    ]
+  },
+  "université": {
+    "breakdown": {
+      "formula": "拉丁语 ūniversitās（全体、集合，由 ūnus「一」+ vertere「转向」→ 汇聚为一的整体）→ 中世纪特指「师生行会共同体」→ une université（大学）",
+      "latin": "拉丁语 ūniversitās（与 univers「宇宙」、universel「普遍的」同源于「合而为一的整体」！）",
+      "parts": [
+        { "piece": "uni-", "meaning": "一、合一（ūnus）", "en": "uni-" },
+        { "piece": "-vers-", "meaning": "转向、汇聚（vertere）", "en": "universe / reverse" },
+        { "piece": "-ité", "meaning": "阴性抽象/机构后缀", "en": "-ity" }
+      ]
+    },
+    "englishLinks": [
+      { "en": "university", "note": "与英语 university 完全同源！法国大学生日常聊天嫌 université 太长，十有八九直接简称 la fac（源自 faculté 学院：Je vais à la fac 我去学校/大学上课）！" }
+    ],
+    "memoryImage": "中世纪欧洲学者和学生聚成一整个追求真理的「共同体（ūniversitās）」，演变成今天的 une université！记住法国高等教育的两大体系：公立综合性大学叫 l’université（口语 la fac），精英工程师与商学院则称 les grandes écoles！",
+    "simpleTip": "阴性名词。常用表达：aller à l’université（上大学）、étudier à l’université（在大学就读）、la cité universitaire（大学城宿舍）；口语高频同义简称：la fac。",
+    "family": [
+      { "word": "un étudiant", "zh": "大学生（阴性 une étudiante）", "note": "大学校园主体人物" },
+      { "word": "une école", "zh": "学校、专门学院", "note": "教育机构搭档（les grandes écoles）" },
+      { "word": "étudier", "zh": "学习、攻读", "note": "核心动作动词" }
+    ]
+  },
+  "vacances": {
+    "breakdown": {
+      "formula": "拉丁语 vacāns（动词 vacāre「空着、空闲」的现在分词）→ 阴性复数 les vacances（不用上学上班的空闲日子 → 假期、休假）",
+      "latin": "拉丁语 vacāre（空闲——英语 vacation 借自法语同源词，英语 vacant「空缺的」也同根！）",
+      "parts": []
+    },
+    "englishLinks": [
+      { "en": "vacation / holidays (⚠️ 日常永远用阴性复数！)", "note": "与英语 vacation 同源！但语法习惯有两大必记点：① 表示「假期/度假」必须用阴性复数 les vacances / des vacances（Bonnes vacances ! 祝假期愉快，注意阴性复数 Bonnes！）；② 单数 une vacance 意思完全不同，专指「职位空缺（un poste vacant）」！" }
+    ],
+    "memoryImage": "把课表和日程表统统「清空（vacāre）」，拖起行李箱冲向海边或山里：partir en vacances（去度假）、être en vacances（正在休假）、les grandes vacances（法国学生长达两个月的暑假）！",
+    "simpleTip": "阴性复数名词！高频搭配：partir en vacances（去度假）、être en vacances（在休假）、Bonnes vacances !（假期愉快！）、les vacances scolaires / d’été（学校假期/暑假）。",
+    "family": [
+      { "word": "un voyage", "zh": "旅行、旅途", "note": "度假高频搭档" },
+      { "word": "une plage", "zh": "海滩", "note": "夏日度假场景词" },
+      { "word": "se reposer", "zh": "休息、休整", "note": "假期放松核心动词" }
+    ]
+  },
+  "vague": {
+    "breakdown": {
+      "formula": "① 阴性名词 une vague（波浪、热浪/风潮）← 古诺斯语 vágr（海浪、涌动的水）｜ ② 形容词 vague（模糊的、含糊的）← 拉丁语 vagus（漫无目的游荡的）",
+      "latin": "一对词源完全不同的同形词：北欧维京航海带来的海浪 une vague vs 拉丁语漫游而来的形容词 vague（模糊）！",
+      "parts": []
+    },
+    "englishLinks": [
+      { "en": "wave (n. f.) / vague (adj.)", "note": "一次秒分两层意思：带阴性冠词的 une vague 是海边拍岸的「浪花」（和新闻高频词 une vague de chaleur 热浪、une vague de froid 寒潮）；作形容词则是英语直接借去的 vague（模糊不清的：une idée vague 模糊的想法）！" }
+    ],
+    "memoryImage": "维京船乘风破浪把海浪 une vague 带进诺曼底和法语，后来引申为席卷而来的热浪和潮流（la Nouvelle Vague 法国电影新浪潮！）；而另一边拉丁词 vague 则像雾里看花一样「模糊不清」！",
+    "simpleTip": "① 阴性名词 une vague（海浪、浪潮：une vague de chaleur 热浪、la Nouvelle Vague 新浪潮）；② 形容词男女同形 vague（模糊的、不确切的：avoir une vague idée 有个模糊印象）。",
+    "family": [
+      { "word": "la mer", "zh": "大海", "note": "海浪场景核心词" },
+      { "word": "la chaleur", "zh": "炎热、热量", "note": "新闻高频搭配（une vague de chaleur 热浪）" },
+      { "word": "flou", "zh": "模糊的、不清的", "note": "形容词义近义词（画面/概念模糊）" }
+    ]
+  },
+  "vaisselle": {
+    "breakdown": {
+      "formula": "拉丁语 vās（容器）→ 通俗拉丁语复数指小词 vāscella（一套小盘碗器皿）→ 按阴性单数集合名词继承为 la vaisselle（餐具、碗碟）",
+      "latin": "拉丁语 vāscella（与 un vase「花瓶」、un vaisseau「船只/血管」共享「容器」词根 vās！）",
+      "parts": []
+    },
+    "englishLinks": [
+      { "en": "dishes / crockery (⚠️ 法语恒用阴性单数！)", "note": "英语说 *do the dishes* 用复数，但法语把桌上的盘子、碗、杯子打包成一个阴性单数集合名词 la vaisselle！所以「洗碗」永远说 faire la vaisselle（单数！），洗碗机就是 un lave-vaisselle！" }
+    ],
+    "memoryImage": "晚饭吃饱喝足，水槽里堆成小山的一整套盘碗（la vaisselle）等着收拾：勤快动手叫 faire la vaisselle，交给机器代劳就放进 le lave-vaisselle（洗碗机）！",
+    "simpleTip": "阴性单数集合名词（不用于复数）。居家必背三连：faire la vaisselle（洗碗）、un lave-vaisselle（洗碗机）、du liquide vaisselle（洗洁精）。",
+    "family": [
+      { "word": "une assiette", "zh": "餐盘、碟子", "note": "餐具成员词" },
+      { "word": "un bol", "zh": "碗", "note": "餐具成员词" },
+      { "word": "laver", "zh": "洗、清洗", "note": "洗碗机（lave-vaisselle）构词动词" }
+    ]
+  },
+  "valeur": {
+    "breakdown": {
+      "formula": "拉丁语 valēre（强健、有力、有价值）→ 晚期拉丁语 valōrem → 古法语 valur → une valeur（价值、数值；复数 valeurs 指价值观）",
+      "latin": "拉丁语 valōrem（与动词 valoir「值、值得」、形容词 valable「有效的」、英语 value 全同根！）",
+      "parts": [
+        { "piece": "val-", "meaning": "有价值、有效（valoir / valēre）", "en": "value / valid" },
+        { "piece": "-eur", "meaning": "阴性抽象性质名词后缀", "en": "-or / -our" }
+      ]
+    },
+    "englishLinks": [
+      { "en": "value / worth / values", "note": "与英语 value 完全同源！记住三条常用脉络：① 经济或实用「价值」（avoir de la valeur 很值钱/有价值、un objet de valeur 贵重物品）；② 复数 les valeurs 指做人做事的「价值观/原则」；③ 超地道短语 mettre en valeur = 突出展现、衬托出光彩！" }
+    ],
+    "memoryImage": "一件传家古董有很高的 une grande valeur（价值），一位朋友坚守诚实善良的 ses valeurs（价值观），而一束柔和的灯光把画作衬托得格外动人就是 mettre le tableau en valeur（凸显其美感）！",
+    "simpleTip": "阴性名词（以 -eur 结尾表抽象性质的名词大多为阴性，如 la chaleur、la couleur、la valeur）。必背搭配：mettre en valeur（突出展现、衬托）、une valeur sûre（靠得住的经典选择）、les valeurs（价值观）。",
+    "family": [
+      { "word": "valoir", "zh": "值（多少钱）、值得（valoir la peine）", "note": "直接同源核心动词" },
+      { "word": "un prix", "zh": "价格；奖项", "note": "衡量价值的常见对照词" },
+      { "word": "un principe", "zh": "原则、准则", "note": "复数「价值观」近义词" }
+    ]
+  },
+  "vélo": {
+    "breakdown": {
+      "formula": "vélocipède（19 世纪发明的早期脚踏车，由拉丁语 vēlōx「飞快的」+ pēs「脚」拼成「飞脚车」）的现代日常截短词 → un vélo（自行车）",
+      "latin": "由拉丁词根复合词 vélocipède 截短而来（与英语 velocity「速度」同源！）",
+      "parts": [
+        { "piece": "vélo-", "meaning": "快速、疾驰（拉丁语 vēlōx）", "en": "velocity" }
+      ]
+    },
+    "englishLinks": [
+      { "en": "bicycle / bike", "note": "日常法语里 un vélo 远比书面味稍重的 une bicyclette 常用得多！法国人骑车上班、周末环湖骑行以及鼎鼎大名的环法自行车赛（le Tour de France）全离不开它——巴黎满街的共享单车就叫 Vélib’（vélo + liberté 自由）！" }
+    ],
+    "memoryImage": "双脚一踩踏板「飞快（vēlōx）」驰骋在塞纳河畔的自行车道（une piste cyclable）上！记住两个必考介词：泛指运动说 faire du vélo（骑自行车锻炼），作交通方式说 aller au travail à vélo（骑车去上班，也可用 en vélo）！",
+    "simpleTip": "阳性名词。核心搭配：faire du vélo（骑自行车）、à vélo（骑车出行）、un vélo électrique（电动助力自行车）、une piste cyclable（自行车道）。",
+    "family": [
+      { "word": "un pied", "zh": "脚", "note": "原词 vélocipède 的后半词根对应词（pēs）" },
+      { "word": "un pneu", "zh": "轮胎", "note": "单车配件高频词" },
+      { "word": "une roue", "zh": "车轮", "note": "单车配件高频词" }
+    ]
+  },
+  "vendeur": {
+    "breakdown": {
+      "formula": "vend-（动词 vendre「卖、出售」）+ -eur（施事者/职业后缀）→ un vendeur（售货员、店员、卖家；阴性 une vendeuse）",
+      "latin": "由法语 vendre（← 拉丁语 vēndere「出售」）+ 后缀 -eur 构成（英语 vendor 正来自古法语同词！）",
+      "parts": [
+        { "piece": "vend-", "meaning": "出售、售卖（vendre）", "en": "vendor / vending" },
+        { "piece": "-eur", "meaning": "动作发出者/职业后缀（阴性 -euse）", "en": "-er / -or" }
+      ]
+    },
+    "englishLinks": [
+      { "en": "salesperson / shop assistant / seller", "note": "与英语 vendor（商贩/供应商）完全同源！进法国服装店或书店找人帮忙拿尺码、找书，那位热情迎上来的店员就是 le vendeur / la vendeuse；二手平台和房屋交易中的「卖家」也叫 le vendeur！" }
+    ],
+    "memoryImage": "商铺柜台里微笑递上购物袋的售货员（le vendeur / la vendeuse），站在柜台外挑货付款的顾客（le client / la cliente），买卖双方一拍即合！",
+    "simpleTip": "阳性 un vendeur，阴性变 -euse 为 une vendeuse。对应动词 vendre（卖），名词 une vente（销售、拍卖）；交易另一方是 un acheteur（买家）或 un client（顾客）。",
+    "family": [
+      { "word": "vendre", "zh": "卖、出售", "note": "直接源头动词" },
+      { "word": "un client", "zh": "顾客、客户", "note": "商铺场景对应角色" },
+      { "word": "un magasin", "zh": "商店", "note": "工作场所搭档" }
+    ]
+  },
+  "vendredi": {
+    "breakdown": {
+      "formula": "拉丁语 Veneris diēs（爱与美之神「维纳斯之日」→ 金星日）→ 古法语 vendredi → un vendredi（星期五）",
+      "latin": "拉丁语 Veneris（维纳斯）+ diēs（日）——法语周一到周六全按古典天体与罗马众神命名（月、火、水、木、金、土！）",
+      "parts": [
+        { "piece": "vendre-", "meaning": "维纳斯、金星（拉丁语 Venus / Veneris）", "en": "Venus" },
+        { "piece": "-di", "meaning": "日子、天（拉丁语 diēs）", "en": "diurnal" }
+      ]
+    },
+    "englishLinks": [
+      { "en": "Friday", "note": "浪漫对照：英语 Friday 纪念北欧爱神 Frigg，法语 vendredi 纪念罗马爱神维纳斯（Venus），中西日韩则对应「金曜日（金星）」，全人类星期五竟然供奉着同一颗星！语法注意：星期一律阳性小写，vendredi 指单次「这/下周五」，加定冠词 le vendredi 指「每周五」！" }
+    ],
+    "memoryImage": "熬完周一到周四，终于迎来爱神维纳斯坐镇的周五（vendredi）——下班走出办公室，大家笑着互道 « Bon week-end ! »，法国人还常调侃周五晚上是最适合放松的 le vendredi soir！",
+    "simpleTip": "阳性名词，首字母小写。单次说 vendredi prochain（下周五），习惯说 le vendredi（每周五：Le vendredi soir, on commande souvent des pizzas 每周五晚上我们常点披萨）。",
+    "family": [
+      { "word": "un samedi", "zh": "星期六", "note": "紧接其后的周末第一天" },
+      { "word": "un jeudi", "zh": "星期四", "note": "前一天（朱庇特木星日）" },
+      { "word": "une semaine", "zh": "星期、周", "note": "时间单位上位词" }
+    ]
+  },
+  "vent": {
+    "breakdown": {
+      "formula": "拉丁语 ventus（风、气流）→ 古法语 vent → un vent（风）",
+      "latin": "拉丁语 ventus（与英语 wind 是古老印欧表亲，而英语 ventilation「通风」直接借自法语同族！）",
+      "parts": []
+    },
+    "englishLinks": [
+      { "en": "wind / ventilation", "note": "英语 ventilation（通风换气）里的 vent- 就是法语的「风」！报天气说「今天风很大」用固定句型 Il y a beaucoup de vent（注意不用 *Il vente，现代极少用）；还有个爆火年轻人口语 prendre un vent / mettre un vent = 「热脸贴冷屁股、被人冷落无视（像迎面吹来一阵冷风）」！" }
+    ],
+    "memoryImage": "秋日街头一阵呼啸的 le vent 吹起落叶，关紧门窗或拉起挡风屏风（un paravent）！顺手学句超地道的聊天表达：Il fait du vent / Il y a du vent（起风了）；要是发消息半天没人回，朋友会打趣说你 « pris un vent »（吃了一阵闭门冷风）！",
+    "simpleTip": "阳性名词（末尾 t 静音读 [vɑ̃]）。常用表达：Il y a du vent（刮风了）、un vent fort / frais（大风/凉风）、en plein vent（在迎风处）。",
+    "family": [
+      { "word": "un paravent", "zh": "屏风、挡风板", "note": "para-（挡）+ vent（风）" },
+      { "word": "la pluie", "zh": "雨", "note": "天气现象搭档" },
+      { "word": "le temps", "zh": "天气；时间", "note": "气象话题核心词" }
+    ]
+  },
+  "ventre": {
+    "breakdown": {
+      "formula": "拉丁语 venter（宾格 ventrem，腹部、肚子）→ 古法语 ventre → un ventre（肚子、腹部）",
+      "latin": "拉丁语 ventrem（与英语 ventral「腹部的」、ventricle「心室」完全同根！）",
+      "parts": []
+    },
+    "englishLinks": [
+      { "en": "belly / stomach / abdomen", "note": "看病和日常最地道的「肚子痛」永远说 J’ai mal au ventre（不要机械套英语说 *mal à l’estomac，法语 l’estomac 特指医学解剖上的「胃部」，日常肚子疼全用 le ventre）！" }
+    ],
+    "memoryImage": "吃撑了摸着圆滚滚的 le ventre，或者吃坏东西捂着肚子对医生说 « J’ai mal au ventre »！要是饿得前胸贴后背，法语说 avoir le ventre vide（空着肚子），俯卧趴着睡叫 dormir sur le ventre！",
+    "simpleTip": "阳性名词。日常高频表达：avoir mal au ventre（肚子疼）、dormir sur le ventre（趴着睡）、avoir le ventre plein / vide（吃饱了/空着肚子）。",
+    "family": [
+      { "word": "un dos", "zh": "背部、后背", "note": "身体前后对应部位（sur le dos 仰睡 vs sur le ventre 趴睡）" },
+      { "word": "une poitrine", "zh": "胸部、胸膛", "note": "躯干相邻部位" },
+      { "word": "un corps", "zh": "身体", "note": "身体上位词" }
+    ]
+  },
+  "verre": {
+    "breakdown": {
+      "formula": "拉丁语 vitrum（玻璃）→ 古法语 voirre → 现代法语 un verre（玻璃材料 → 玻璃杯、一杯饮品 → 眼镜片）",
+      "latin": "拉丁语 vitrum（保留拉丁词干 vitr- 的同源词是 une vitre「窗玻璃」和 une vitrine「橱窗」！）",
+      "parts": []
+    },
+    "englishLinks": [
+      { "en": "glass (material / drinking glass / lens)", "note": "跟英语 glass 一样一词三用：① 材质「玻璃」（une bouteille en verre 玻璃瓶，法国绿色垃圾回收箱专收 le verre！）；② 喝水喝酒的无柄「玻璃杯」（un verre d’eau 一杯水、boire / prendre un verre 约出去喝一杯！）；③ 眼镜上的「镜片」（des verres de lunettes）！" }
+    ],
+    "memoryImage": "下班后法国朋友发消息 « On va prendre un verre ce soir ? »（今晚去喝一杯吗？——绝不是只喝一杯白开水，而是约去咖啡馆或小酒馆小聚聊天！）；喝完果汁顺手把空玻璃瓶投进街头的 le verre（玻璃回收箱）！",
+    "simpleTip": "阳性名词。注意与三个常见同音词 [vɛʁ] 区分：un verre（玻璃/杯子）、vert（绿色的）、vers（朝向/约莫）、un ver（虫子）！高频搭配：prendre un verre（小酌聚聚）、un verre d’eau（一杯水）、en verre（玻璃制的）。",
+    "family": [
+      { "word": "une tasse", "zh": "带把手的茶杯、咖啡杯", "note": "饮具核心辨析词" },
+      { "word": "une bouteille", "zh": "瓶子", "note": "玻璃容器高频搭档" },
+      { "word": "des lunettes", "zh": "眼镜", "note": "「镜片」义关联词（les verres des lunettes）" }
+    ]
+  },
+  "veste": {
+    "breakdown": {
+      "formula": "拉丁语 vestis（衣服、装束）→ 经意大利语 veste 传入法语 → une veste（短外套、夹克、西装上衣）",
+      "latin": "拉丁语 vestis（与 vêtir「给……穿衣」、un vêtement「衣服」和英语 vest 同源，但英法现代指的衣物不一样！）",
+      "parts": []
+    },
+    "englishLinks": [
+      { "en": "jacket / blazer (⚠️ faux ami ≠ sleeveless vest!)", "note": "衣柜头号假朋友！美式英语 vest 是无袖「马甲/背心」（法语叫 un gilet），英式 vest 甚至是「贴身汗衫」！而法语 une veste 指的是带长袖的「夹克、短外套、西装上衣」（长款厚大衣则是 un manteau）！" }
+    ],
+    "memoryImage": "春秋微凉出门顺手抓起一件齐腰短外套套上，那就是 une veste（une veste en jean 牛仔夹克、une veste de costume 西装外套）；冬天寒风刺骨再换成过膝长款 un manteau（大衣）！",
+    "simpleTip": "阴性名词。衣柜必备区分：une veste（短款夹克/西装上衣）、un manteau（厚长大衣）、un gilet（无袖马甲/开襟针织衫）；口语搞笑短语 prendre une veste = 「惨遭拒绝/栽大跟头」。",
+    "family": [
+      { "word": "un manteau", "zh": "大衣、厚外套", "note": "长厚冬装对照词" },
+      { "word": "un vêtement", "zh": "衣服、服装", "note": "同源上位大类词（拉丁语 vestis）" },
+      { "word": "un pantalon", "zh": "长裤", "note": "穿搭搭档（veste et pantalon 西服套装）" }
+    ],
+    "contrast": {
+      "title": "une veste vs un manteau（外套辨析，避开英语 vest 陷阱）",
+      "items": [
+        { "fr": "une veste", "zh": "夹克、短外套、西装上衣（带袖，≠ 英语无袖背心 vest）", "diff": "春秋轻便或正式短款上装：une veste en cuir（皮夹克）、une veste de costume（西装上衣）" },
+        { "fr": "un manteau", "zh": "长款大衣、冬装厚外套", "diff": "冬季御寒穿在外层的长厚外套：Il gèle dehors, mets ton manteau d’hiver（外面结冰了，穿上你的冬大衣）" }
+      ]
+    }
+  },
+  "viande": {
+    "breakdown": {
+      "formula": "拉丁语 vīvenda（动词 vīvere「活着」的动名词复数 → 维持生命所需的食物）→ 古法语 viande（食物）→ 现代收窄专指 une viande（肉、肉类）",
+      "latin": "拉丁语 vīvere（竟然和 la vie「生活/生命」、vivre「活着」是同一个词根！古人把最顶饱的口粮直接叫做「续命之物」！）",
+      "parts": []
+    },
+    "englishLinks": [
+      { "en": "meat", "note": "英语旧书面词 viands（佳肴食物）保留了古法语泛指「食物」的老义！现代法语里 une viande 专指「肉类」：牛肉、羊肉归为 la viande rouge（红肉），鸡鸭小牛归为 la viande blanche（白肉），买肉的肉铺则是 une boucherie！" }
+    ],
+    "memoryImage": "解开一个冷门又好记的词源彩蛋：viande 的老祖宗竟然是 vivre（活着）——因为在物资匮乏的中世纪，能端上桌的一块肉真是让人活下去的硬菜！点菜表明饮食习惯必用：Je ne mange pas de viande（我不吃肉）！",
+    "simpleTip": "阴性名词，泛指食用多用部分冠词 de la viande（否定变 pas de viande）。常见搭配：de la viande rouge / blanche（红肉/白肉）、de la viande hachée（肉末/肉馅）。",
+    "family": [
+      { "word": "vivre", "zh": "活着、生活", "note": "奇妙的底层同源动词（拉丁语 vīvere）" },
+      { "word": "un poulet", "zh": "鸡肉、小鸡", "note": "常见肉类食材" },
+      { "word": "un poisson", "zh": "鱼、鱼肉", "note": "餐桌蛋白对照食材" }
+    ]
+  },
+  "victime": {
+    "breakdown": {
+      "formula": "拉丁语 victima（古代祭坛上供奉神灵的牺牲品）→ 法语 une victime（受害者、受灾者、罹难者）",
+      "latin": "拉丁语 victima（后引申为在事故、灾难、欺诈或不公中承受伤害的一方——法语中恒为阴性 une victime！）",
+      "parts": []
+    },
+    "englishLinks": [
+      { "en": "victim", "note": "与英语 victim 几乎同形！务必记住语法铁律：une victime 永远是阴性名词（就像 une personne 一样），即便指男性受害者依然说 une victime！此外法国新闻里也常把房屋或企业拟人化写成 être victime de（遭受……侵害/受灾），甚至有句可爱习语 être victime de son succès = 「大获成功以至于忙不过来/卖断货」！" }
+    ],
+    "memoryImage": "新闻里最常见的固定句型是 être victime de + 灾害或意外（être victime d’un vol 遭窃、être victime d’une inondation 遭水灾）；而排队排到街尾的小面包店老板笑着叹气说自己 est victime de son succès（太受欢迎导致供不应求）！",
+    "simpleTip": "恒为阴性名词（une victime，不论性别）。核心句型：être victime de + 名词（遭受……之害、成为……受害者）、faire des victimes（造成人员伤亡）、être victime de son succès（因太成功而应接不暇）。",
+    "family": [
+      { "word": "un accident", "zh": "事故、意外", "note": "新闻报道高频搭档" },
+      { "word": "un vol", "zh": "盗窃；航班", "note": "高频搭配（être victime d’un vol 遭失窃）" },
+      { "word": "une personne", "zh": "人", "note": "同款「恒为阴性」人物名词拍档" }
+    ]
+  },
+  "vie": {
+    "breakdown": {
+      "formula": "拉丁语 vīta（生命、生活、一生，与 vīvere「活着」同源）→ 古法语 vie → une vie（生活、生命、人生）",
+      "latin": "拉丁语 vīta（拉丁原形词干 vit- 留在法语 vital「至关重要的」、vitamine「维生素——维系生命之胺」里！）",
+      "parts": []
+    },
+    "englishLinks": [
+      { "en": "life / living / vital", "note": "连不懂法语的人都会脱口而出那句全球最著名的法语哲学叹息：« C’est la vie ! »（「这就是生活嘛！」——遇到小波折时洒脱耸肩一笑！）另外法语里「谋生/挣钱养家」形象地叫 gagner sa vie（「赢得自己的生活」）！" }
+    ],
+    "memoryImage": "短短三个字母装下整个人生：la vie quotidienne（日常生活）、la qualité de vie（生活质量）、toute ma vie（我这一辈子）、en vie（活着的）、gagner sa vie（谋生）——再顺手记牢它的拉丁原干兄弟 vital（性命攸关的）！",
+    "simpleTip": "阴性名词。五大高频表达：C’est la vie !（这就是生活！）、la vie quotidienne（日常生活）、gagner sa vie（谋生）、sauver la vie à qqn（救某人的命）、en vie（活着）。",
+    "family": [
+      { "word": "vivre", "zh": "活着、生活、经历", "note": "直接同源核心动词" },
+      { "word": "vivant", "zh": "活着的、充满生气的", "note": "同源常用形容词" },
+      { "word": "la mort", "zh": "死亡", "note": "直接反义词" }
+    ]
+  },
+  "village": {
+    "breakdown": {
+      "formula": "拉丁语 vīlla（乡间农庄地产）→ 派生形容词 vīllāticus（乡村的）→ 古法语 village → un village（村庄、乡村小镇）",
+      "latin": "拉丁语 vīlla（与 une ville「城市」源自同一词根：ville 涨成了大都市，加 -age 的 village 留在了宁静乡村！）",
+      "parts": [
+        { "piece": "vill-", "meaning": "聚落、乡庄（拉丁语 vīlla）", "en": "villa / village" },
+        { "piece": "-age", "meaning": "阳性集合/场所名词后缀", "en": "-age" }
+      ]
+    },
+    "englishLinks": [
+      { "en": "village", "note": "英语 village 完全原封不动借自法语！在法国，许多人口几百到两千、保留着石头老屋、广场喷泉和小教堂的绝美古村落都叫 un village（全法还专门评出「法国最美村庄」Les Plus Beaux Villages de France）！" }
+    ],
+    "memoryImage": "一座依山傍水的普罗旺斯石头小村，清晨广场上传来集市的喧闹声——那是 un petit village（小村庄）；而高楼林立、地铁纵横的大都会则是它少了个后缀的姐妹 une ville（城市）！",
+    "simpleTip": "阳性名词（-age 结尾多为阳性）。记住性别对比：un village（村庄，阳性）vs une ville（城市，阴性）！村民叫 un villageois / une villageoise。",
+    "family": [
+      { "word": "une ville", "zh": "城市、城镇", "note": "同源对照词（阴性！）" },
+      { "word": "la campagne", "zh": "乡下、农村", "note": "乡村生活场景搭档" },
+      { "word": "un habitant", "zh": "居民、村民", "note": "人口居住搭档" }
+    ]
+  },
+  "ville": {
+    "breakdown": {
+      "formula": "拉丁语 vīlla（罗马乡村庄园）→ 中世纪围绕庄园聚集而成的居民点 → 现代法语 une ville（城市、城镇）",
+      "latin": "拉丁语 vīlla（现代重借的「别墅」un/une villa 仍保留着原词面貌，而本土自然演变出的 une ville 早已指代整座城市！）",
+      "parts": []
+    },
+    "englishLinks": [
+      { "en": "city / town", "note": "英语把 city（大城）和 town（城镇）分两个词，但法语里不管百万人口大都市还是几万人的小城，统统都是 une ville（大城市说 une grande ville）！另外「在城里/去市中心逛街」固定省冠词说 en ville（aller en ville 进城逛街）！" }
+    ],
+    "memoryImage": "周六约朋友 « On va en ville cet après-midi ? »（下午去市中心逛逛吗？）——走进 le centre-ville（市中心），路过宏伟的 l’hôtel de ville（市政厅，别当成酒店，其实就是大城市的 mairie 市政府大楼！）。",
+    "simpleTip": "阴性名词，注意双写 ll 在此发清晰 [l]，不发 [j]，整词读 [vil]（与 mille [mil]「一千」、tranquille [tʁɑ̃.kil]「安静」并称法语最著名三大 -ille 发 [il] 例外！）。高频搭配：en ville（在/去城里）、le centre-ville（市中心）、l’hôtel de ville（市政厅）。",
+    "family": [
+      { "word": "un village", "zh": "村庄", "note": "同源对照词（阳性！）" },
+      { "word": "un quartier", "zh": "街区、社区", "note": "城市内部片区" },
+      { "word": "une capitale", "zh": "首都", "note": "城市上位特殊词" }
+    ]
+  },
+  "vin": {
+    "breakdown": {
+      "formula": "拉丁语 vīnum（葡萄酒）→ 古法语 vin → un vin（葡萄酒）",
+      "latin": "拉丁语 vīnum（与英语 wine 共享环地中海最古老的酿酒词汇！）",
+      "parts": []
+    },
+    "englishLinks": [
+      { "en": "wine / vinegar (同源彩蛋！)", "note": "与英语 wine 同源！顺手送你一个一秒记住的超级法语彩蛋：厨房里的「醋」叫 le vinaigre，拆开就是 vin（酒）+ aigre（酸）——「变酸了的葡萄酒」就是醋，英语 vinegar 正是从法语 vinaigre 借过去的！" }
+    ],
+    "memoryImage": "法餐桌上摇晃的高脚杯里泛起宝石色泽：un vin rouge（红葡萄酒）、un vin blanc（白葡萄酒）、un vin rosé（桃红酒），冬天圣诞集市里捧在手心暖呼呼的香料热红酒则叫 un vin chaud！",
+    "simpleTip": "阳性名词（读 [vɛ̃]）。注意与同音词 vingt（二十，[vɛ̃]）和 il vint（venir 简单过去时）区分！点酒搭配：un verre de vin rouge / blanc（一杯红/白葡萄酒）、une bouteille de vin（一瓶葡萄酒）。",
+    "family": [
+      { "word": "un verre", "zh": "玻璃杯（un verre de vin）", "note": "餐饮最高频搭配" },
+      { "word": "une bouteille", "zh": "瓶子（une bouteille de vin）", "note": "餐饮最高频搭配" },
+      { "word": "un raisin", "zh": "葡萄", "note": "酿酒原料水果" }
+    ]
+  },
+  "vitesse": {
+    "breakdown": {
+      "formula": "vite（快、迅速）+ -esse（阴性抽象性质名词后缀，类似 gentillesse、richesse）→ 快的程度 → une vitesse（速度、车速；汽车变速挡位）",
+      "latin": "由法语副词/古形容词 vite + 抽象后缀 -esse 派生",
+      "parts": [
+        { "piece": "vit-", "meaning": "快、迅速（vite）", "en": "—" },
+        { "piece": "-esse", "meaning": "阴性性质抽象名词后缀", "en": "-ness / -ess" }
+      ]
+    },
+    "englishLinks": [
+      { "en": "speed / gear (car)", "note": "对应英语 speed！法国高铁大名鼎鼎的简称 TGV 拆开正是 Train à Grande Vitesse（高速列车）！在驾驶学校学开手动挡汽车时，une vitesse 还专指变速箱的「挡位」（passer la deuxième vitesse 挂二挡、une boîte de vitesses 变速箱）！" }
+    ],
+    "memoryImage": "疾驰而过的法国高铁 TGV 就是 Train à Grande Vitesse（高速列车）！公路限速牌写着 limitation de vitesse，紧急赶时间狂奔则是 à toute vitesse（全速地），遇到红灯就要 ralentir（减速）！",
+    "simpleTip": "阴性名词。三大高频搭配：à grande / toute vitesse（高速/全速地）、la limitation de vitesse（限速）、passer une vitesse（汽车换挡）。",
+    "family": [
+      { "word": "vite", "zh": "快地、迅速地", "note": "直接构词源头副词" },
+      { "word": "rapide", "zh": "快速的、迅速的", "note": "形容词搭档（une vitesse rapide）" },
+      { "word": "un train", "zh": "火车（TGV = Train à Grande Vitesse）", "note": "高速列车高频关联词" }
+    ]
+  },
+  "voie": {
+    "breakdown": {
+      "formula": "拉丁语 via（道路、通道、途径）→ 古法语 voie → une voie（道路、车道、铁路轨道；途径方式）",
+      "latin": "拉丁语 via（英语经由 via 直接保留了拉丁原形，法语则演变成 voie，同时生出 voyage「旅行」和 envoyer「发送/送上路」！）",
+      "parts": []
+    },
+    "englishLinks": [
+      { "en": "way / track (railway) / lane / channel", "note": "乘法国火车必认高频词！站台大屏幕上写着 « TGV 6204, Voie 7 »，指的就是「7 号股道/站台轨道」（广播常提醒 ne pas traverser les voies 切勿横穿铁轨）！此外它还指高速公路的「车道」（une route à deux voies）和抽象的「途径/方向」（en voie de disparition 濒临灭绝）！" }
+    ],
+    "memoryImage": "在巴黎里昂火车站抬头盯紧蓝色发车大屏，等 Voie（股道号）一跳出来就推箱子快步走过去！同时记住别跟同音词 une voix（声音/嗓音）写混：voie 带 e 是脚下的「道路/轨道」，voix 带 x 是喉咙里的「声音」！",
+    "simpleTip": "阴性名词（读 [vwa]，与 une voix「声音」完全同音！）。四大常见搭配：voie + 数字（火车站第几号轨道）、traverser les voies（横穿铁轨）、par voie postale（通过邮寄方式）、en voie de（处于……进程中）。",
+    "family": [
+      { "word": "un voyage", "zh": "旅行", "note": "同源于拉丁语 via（道路）" },
+      { "word": "envoyer", "zh": "发送、寄出", "note": "en + voie（送上路 → 寄送！）" },
+      { "word": "une voix", "zh": "声音、嗓音、选票", "note": "必防同音异义词（voie 路 vs voix 声）" }
+    ],
+    "contrast": {
+      "title": "une voie vs une voix（完全同音 [vwa] 的必辨一对！）",
+      "items": [
+        { "fr": "une voie", "zh": "轨道、车道、通道、途径", "diff": "结尾是 -e，源自拉丁语 via（路）：Le train pour Lyon part de la voie douze（去里昂的火车从 12 号轨道发车）" },
+        { "fr": "une voix", "zh": "人声、嗓音；选票", "diff": "结尾是 -x，源自拉丁语 vōx（声）：Elle a une très jolie voix（她的嗓音非常好听）、à voix haute（大声地）" }
+      ]
+    }
+  },
+  "voisin": {
+    "breakdown": {
+      "formula": "拉丁语 vīcīnus（同住一个街区/村落的人，源自 vīcus「村落、街区」）→ 古法语 voisin → un voisin（邻居） / voisin（邻近的、隔壁的）",
+      "latin": "拉丁语 vīcīnus（英语 vicinity「附近/邻近地区」正是同源亲戚！）",
+      "parts": []
+    },
+    "englishLinks": [
+      { "en": "neighbor / neighboring", "note": "既是楼上楼下住隔壁的「邻居」（mon voisin / ma voisine），也是火车飞机里坐你旁边的「邻座」（mon voisin de siège），还能直接当形容词用表示「邻近的、相邻的」（un pays voisin 邻国、la table voisine 隔壁桌）！" }
+    ],
+    "memoryImage": "搬进新公寓第一天敲开隔壁门微笑打招呼：« Bonjour, je suis votre nouveau voisin ! »（您好，我是您的新邻居！）——注意发音大变身：阳性 voisin 末尾发鼻音 [vwa.zɛ̃]，阴性 voisine 末尾清晰发 [n] 读 [vwa.zin]！",
+    "simpleTip": "阳性 un voisin [vwa.zɛ̃]，阴性 une voisine [vwa.zin]；作形容词同样配合（les pays voisins 邻国、la rue voisine 旁边那条街）。社区邻里关系叫 le voisinage。",
+    "family": [
+      { "word": "un quartier", "zh": "街区、社区", "note": "邻里居住环境搭档" },
+      { "word": "un immeuble", "zh": "居民楼、大楼", "note": "城市邻里常见场景" },
+      { "word": "proche", "zh": "近的、亲近的", "note": "形容词义近义词" }
+    ]
+  },
+  "voiture": {
+    "breakdown": {
+      "formula": "拉丁语 vectūra（搬运、载运工具，源自 vehere「运载」）→ 古法语 veiture → une voiture（汽车；火车车厢）",
+      "latin": "拉丁语 vectūra（与英语 vehicle「车辆」、vector「向量」共享印欧语「运载」根！）",
+      "parts": []
+    },
+    "englishLinks": [
+      { "en": "car / train coach", "note": "日常 95% 指马路上跑的「小汽车」（conduire une voiture 开车、aller en voiture 乘车去）！但买法铁 TGV 火车票时一定要看懂第二个高频义：车票上印着 « Voiture 14, Place 62 » 绝不是让你找汽车，而是「14 号火车车厢，62 号座位」！" }
+    ],
+    "memoryImage": "拉丁语的「载人车驾（vectūra）」一路从马车开进现代：马路上自己掌方向盘的是 une voiture（汽车），高铁站台上标着大号数字让你对号上车的每一节客车厢同样叫 une voiture（货车车厢才叫 un wagon）！",
+    "simpleTip": "阴性名词。两大必记场景：① 汽车：en voiture（乘汽车）、louer une voiture（租车）、une voiture électrique（电动车）；② 火车票：voiture 8（8 号车厢）；出发催促口语：En voiture !（上车出发啦！）。",
+    "family": [
+      { "word": "conduire", "zh": "驾驶、开车", "note": "开车核心动词" },
+      { "word": "un train", "zh": "火车", "note": "「火车车厢」义高频场景" },
+      { "word": "une route", "zh": "公路、道路", "note": "行车场景搭档" }
+    ]
+  },
+  "vol": {
+    "breakdown": {
+      "formula": "由动词 voler（拉丁语 volāre「飞翔」）去掉词尾构成的阳性名词 → ① un vol（飞行、航班）｜ ② 16 世纪借猎鹰飞扑抓走猎物的画面，voler 衍生出「偷窃」义 → un vol（盗窃、失窃）",
+      "latin": "同一个动词 voler 生出天壤之别的两大高频义：天空里的「航班飞行」和治安里的「偷盗」！（英语 volley「凌空抽射」也同源！）",
+      "parts": []
+    },
+    "englishLinks": [
+      { "en": "flight / theft", "note": "机场和报警场景全用这一个短词！出行区分：天空里那架金属机身叫 un avion（飞机），你买的这一趟起降班次叫 un vol（un vol direct 直飞航班、rater son vol 误机）；而钱包被扒了去警局报案则是 déclarer un vol（报失窃案）！" }
+    ],
+    "memoryImage": "一只老鹰展翅高飞是 un vol（飞行 → 航班）；下一秒老鹰俯冲下来一把叼走猎物不还，就演变成了 un vol（偷窃）——难怪小偷叫 un voleur，竟然字面跟「飞翔」同根！",
+    "simpleTip": "阳性名词（末尾 l 清晰发音 [vɔl]）。出行必背：un vol direct（直飞航班）、un vol retardé / annulé（晚点/取消的航班）；防盗常用：un vol à la tire（扒窃）、être victime d’un vol（东西被偷）。",
+    "family": [
+      { "word": "voler", "zh": "飞翔；偷窃", "note": "直接源头双义动词" },
+      { "word": "un avion", "zh": "飞机", "note": "航空辨析词（avion 指飞机机身，vol 指航班）" },
+      { "word": "un aéroport", "zh": "机场", "note": "乘机场景搭档" }
+    ],
+    "contrast": {
+      "title": "un vol vs un avion（航班 vs 飞机）",
+      "items": [
+        { "fr": "un vol", "zh": "航班、飞行行程（另义：盗窃）", "diff": "指具体的班次与航程：Mon vol pour Montréal décolle à quinze heures（我飞蒙特利尔的航班十五点起飞）" },
+        { "fr": "un avion", "zh": "飞机（交通工具本身）", "diff": "指实体飞行器或出行方式：prendre l’avion（坐飞机）、voyager en avion（乘飞机旅行）" }
+      ]
+    }
+  },
+  "voyage": {
+    "breakdown": {
+      "formula": "拉丁语 viāticum（源自 via「道路」→ 上路必备的盘缠、旅费）→ 古法语 voiage → 现代法语 un voyage（旅行、旅途）",
+      "latin": "拉丁语 viāticum（后直接借入英语变成 voyage，但英语 voyage 偏航海远行，法语 un voyage 则泛指一切陆海空旅行！）",
+      "parts": [
+        { "piece": "voy-", "meaning": "道路、行程（via / une voie）", "en": "via / convoy" },
+        { "piece": "-age", "meaning": "阳性活动/行程名词后缀", "en": "-age" }
+      ]
+    },
+    "englishLinks": [
+      { "en": "trip / journey / travel (⚠️ 比英语 voyage 广得多！)", "note": "英语 voyage 专指跨海或太空远航，但法语 un voyage 是最日常的「旅行/出差」总称：无论是周末坐火车去南法（un beau voyage）、商务出差（un voyage d’affaires）还是蜜月（un voyage de noces），统统用它！" }
+    ],
+    "memoryImage": "背上背包踏上「远路（via）」，出发前朋友挥手道一声 « Bon voyage ! »（旅途愉快！）——记住区分：整趟出门旅游是 un voyage，每天家到公司那段固定通勤路线则是 un trajet！",
+    "simpleTip": "阳性名词。核心搭配：faire un voyage（去旅行）、Bon voyage !（一路顺风/旅途愉快！）、un voyage d’affaires（出差）、une agence de voyages（旅行社）。",
+    "family": [
+      { "word": "voyager", "zh": "旅行、出游", "note": "直接同源动词" },
+      { "word": "un voyageur", "zh": "旅客、旅行者", "note": "同源人物名词（法铁广播高频称呼）" },
+      { "word": "une voie", "zh": "道路、铁轨、途径", "note": "同源底层词（拉丁语 via）" }
+    ]
+  },
+  "retrouver": {
+    "breakdown": {
+      "formula": "re-（重新、再次）+ trouver（找到）→ 失而复得地「重新找到」，以及跟熟人朋友「重逢、碰面、在某地汇合」→ retrouver",
+      "latin": "由法语前缀 re- + trouver 合成（第一组规则动词，复合时态用 avoir；反身 se retrouver 用 être！）",
+      "parts": [
+        { "piece": "re-", "meaning": "重新、再次", "en": "re-" },
+        { "piece": "trouver", "meaning": "找到、发现", "en": "retrieve (同源)" }
+      ]
+    },
+    "englishLinks": [
+      { "en": "find again / meet up with / retrieve", "note": "英语 retrieve（取回/找回）源自古法语同根词 retrover！在日常法语里 retrouver 有两大高频义：对东西是「找回丢了的物品」（J’ai retrouvé mes clés 我找回钥匙了），对人则是「跟约好的人碰面/重逢」（On se retrouve devant le cinéma à 19 h 晚上七点我们在电影院门口碰面！）" }
+    ],
+    "memoryImage": "翻遍沙发终于「重新找到（re-trouver）」失踪的眼镜；周末傍晚在街角咖啡馆跟老朋友欣喜「重逢碰面」（retrouver ses amis / se retrouver au café）——记住跟熟人约好汇合用法语 retrouver / se retrouver 最地道（而 rencontrer 偏初次结识或偶遇）！",
+    "simpleTip": "第一组规则动词（je retrouve / nous retrouvons）。必分一对超高频词：retrouver qqn = 与约好的熟人「碰面、汇合、重逢」；rencontrer qqn = 「初次结识」或街上「偶遇」。",
+    "family": [
+      { "word": "trouver", "zh": "找到、发现；觉得", "note": "直接基础动词" },
+      { "word": "rencontrer", "zh": "遇见、初次结识", "note": "核心辨析词（偶遇/初识 vs 约好碰面）" },
+      { "word": "perdre", "zh": "丢失、输掉", "note": "「失而复得」反义搭档" }
+    ],
+    "contrast": {
+      "title": "retrouver vs rencontrer（都是「见到/碰面」）",
+      "items": [
+        { "fr": "retrouver", "zh": "重新找到（失物）；与约好的熟人碰面/重逢", "diff": "强调失而复得或提前约好的汇合：Je retrouve mes amis au café à dix-huit heures（我六点去咖啡馆和朋友们汇合）" },
+        { "fr": "rencontrer", "zh": "结识（新朋友）；偶然遇见", "diff": "强调初次认识或不期而遇：J’ai rencontré une ancienne collègue par hasard dans le métro（我在地铁里偶遇了一位老同事）" }
+      ]
+    }
+  },
+  "yaourt": {
+    "breakdown": {
+      "formula": "土耳其语 yoğurt（发酵凝乳）→ 18 世纪经法语音译借入 → un yaourt（酸奶；亦见拼写 yogourt / yoghourt）",
+      "latin": "直接借自土耳其语 yoğurt（法语里开头 y 表现如辅音，绝不省音、绝不连诵！）",
+      "parts": []
+    },
+    "englishLinks": [
+      { "en": "yogurt / yoghurt", "note": "与英语 yogurt 同源自土耳其语！必记两大趣味亮点：① 语法发音上开头的 y 视同嘘音 h（不省音、不连诵），必须说 le yaourt（不是 *l’yaourt）和 des yaourts（不连读 [z]）；② 爆笑法国口语 chanter en yaourt（「用酸奶腔唱歌」）= 记不住外语歌词时含含糊糊瞎哼蒙混过关！" }
+    ],
+    "memoryImage": "法国超市冷藏柜里一整排壮观的酸奶墙——原味酸奶叫 un yaourt nature，饭后经常直接挖一勺当日常甜点！顺手记住搞笑短语 chanter en yaourt：哼英文歌忘词时那堆像嘴里含了酸奶一样含糊不清的音节，法国人管那叫「唱酸奶语」！",
+    "simpleTip": "阳性名词，不省音不连诵（le yaourt / un yaourt nature 原味酸奶 / des yaourts aux fruits 水果酸奶）；末尾 t 通常发音，读 [ja.uʁt]。",
+    "family": [
+      { "word": "le lait", "zh": "牛奶", "note": "酸奶制作原料" },
+      { "word": "un fromage", "zh": "奶酪", "note": "法式餐后乳制品搭档" },
+      { "word": "un dessert", "zh": "甜点", "note": "法餐日常把酸奶归作餐后甜点" }
+    ]
+  }
+}

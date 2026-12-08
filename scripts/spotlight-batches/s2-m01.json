@@ -1,0 +1,1832 @@
+{
+  "artificiel": {
+    "breakdown": {
+      "formula": "artificiel ← 拉丁语 artificiālis = art(i)-（技艺）+ -fic-（制造）+ -iel（……的）",
+      "latin": "借自古典拉丁语 artificiālis（凭技艺造出的），源自 artificium（手工技艺、巧工）= ars, artis（技艺）+ facere（制作）",
+      "parts": [
+        {
+          "piece": "art(i)-",
+          "meaning": "技艺、手工（同 art）",
+          "en": "art"
+        },
+        {
+          "piece": "-fic-",
+          "meaning": "制造、制作（源自 facere）",
+          "en": "-fy / factory"
+        },
+        {
+          "piece": "-iel",
+          "meaning": "形容词后缀「……的」",
+          "en": "-ial"
+        }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "artificial",
+        "note": "完全同源！英语借自拉丁语与古法语，拼写几乎相同，只是法语把 -ial 写作 -iel（阴性 -ielle）"
+      },
+      {
+        "en": "artifice / artifact",
+        "note": "同根家族：由「技艺 + 制作」构出，分别指「巧计/手法」与「人工制品/文物」"
+      }
+    ],
+    "memoryImage": "拆开看就是「用人的技艺（art）亲手造出来（fic）的」：放在科技和生活里，它是与天然（naturel）相对的「人造的、人工的」（人工智能、人造光）；挪到表情和谈吐上，太像刻意「做出来」的样子，就成了「不自然的、矫揉造作的」。",
+    "simpleTip": "阴性双写 l 加 e：artificielle；最常见高频搭配是 l’intelligence artificielle（人工智能，简称 IA），同源名词还藏在 un feu d’artifice（烟花）里。",
+    "family": [
+      {
+        "word": "un artifice",
+        "zh": "技巧、巧计；烟火",
+        "relation": "同族词",
+        "note": "核心同源名词，高频固定搭配 un feu d’artifice（烟花）"
+      },
+      {
+        "word": "artificiellement",
+        "zh": "人工地、人为地",
+        "relation": "派生副词",
+        "note": "由阴性形式 artificielle + -ment 构成"
+      },
+      {
+        "word": "un art",
+        "zh": "艺术、技艺",
+        "relation": "同族词",
+        "note": "共享拉丁词根 ars, artis（手工技艺）"
+      },
+      {
+        "word": "naturel",
+        "zh": "自然的、天然的",
+        "relation": "反义词",
+        "note": "最核心反义搭档，如 lumière naturelle vs lumière artificielle"
+      }
+    ],
+    "contrast": {
+      "title": "「artificiel / naturel / faux」辨析",
+      "items": [
+        {
+          "fr": "artificiel",
+          "zh": "人工的、不自然的",
+          "diff": "强调「经由人力/技术制造，非天生」，如 une fleur artificielle（人造花）、un sourire artificiel（勉强做作的笑）"
+        },
+        {
+          "fr": "naturel",
+          "zh": "天然的、自然的",
+          "diff": "反义词，强调天生如此、不加雕饰，如 un jus naturel、un geste naturel"
+        },
+        {
+          "fr": "faux",
+          "zh": "假的、错误的、伪造的",
+          "diff": "强调「与真实不符或以假乱真」，如 un faux billet（假钞）、une fausse réponse（错误答案）"
+        }
+      ]
+    }
+  },
+  "audiovisuel": {
+    "breakdown": {
+      "formula": "audio-（听觉）+ visuel（视觉的）→ 视听的、声像结合的",
+      "latin": "20 世纪法语现代复合词（仿自英语 audio-visual），结合拉丁语 audīre（听）与 vidēre（看）的派生词根",
+      "parts": [
+        {
+          "piece": "audio-",
+          "meaning": "听觉、声音（源自拉丁语 audīre 听）",
+          "en": "audio / audible"
+        },
+        {
+          "piece": "visuel",
+          "meaning": "视觉的（源自拉丁语 vidēre 看）",
+          "en": "visual"
+        }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "audiovisual",
+        "note": "完全对应！法语连写成一个词，词尾按规律把英语的 -ual 变成法语的 -uel"
+      },
+      {
+        "en": "audience / vision",
+        "note": "前半与 audience（听众）同出「听」，后半与 vision（视觉）同出「看」，合起来就是声画同步"
+      }
+    ],
+    "memoryImage": "耳朵听的（audio-）加上眼睛看的（visuel），把声音和画面装进同一个镜头里，就是「视听的」；在法国新闻和职场里，它摇身一变成阳性名词 l’audiovisuel，直接代指整个「广播、电视与影视传媒行业」。",
+    "simpleTip": "阴性双写 l 加 e：audiovisuelle；作阳性名词 l’audiovisuel 时专指「视听传媒/广电影视业」（如 travailler dans l’audiovisuel）。",
+    "family": [
+      {
+        "word": "visuel",
+        "zh": "视觉的",
+        "relation": "同族词",
+        "note": "后半部分原词，如 une mémoire visuelle（视觉记忆）"
+      },
+      {
+        "word": "une audition",
+        "zh": "听觉、试音、听证会",
+        "relation": "同族词",
+        "note": "与前半 audio- 同出拉丁语 audīre（听）"
+      },
+      {
+        "word": "un auditeur",
+        "zh": "听众、旁听生",
+        "relation": "同族词",
+        "note": "广播电台常说 chers auditeurs（亲爱的听众朋友们）"
+      },
+      {
+        "word": "voir",
+        "zh": "看见",
+        "relation": "同族词",
+        "note": "拉丁语 vidēre 在法语里的核心直系动词"
+      }
+    ]
+  },
+  "autonome": {
+    "breakdown": {
+      "formula": "autonome ← 希腊语 autónomos = auto-（自己）+ -nome（法则）",
+      "latin": "借自古希腊语 αὐτόνομος（按自己的法则生活的），由 αὐτός（自己）+ νόμος（法律、规则）构成",
+      "parts": [
+        {
+          "piece": "auto-",
+          "meaning": "自己、自身",
+          "en": "auto-"
+        },
+        {
+          "piece": "-nome",
+          "meaning": "法则、管理（源自希腊语 nómos）",
+          "en": "-nomy / economy"
+        }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "autonomous",
+        "note": "完全同源！法语希腊源形容词常以 -e 结尾，规律对应英语的 -ous"
+      },
+      {
+        "en": "autonomy / economy",
+        "note": "对应名词 autonomy（autonomie）；后半 -nom-（法则/管理）也出现在 economy（家政管理法则）、astronomy（星辰法则）里"
+      }
+    ],
+    "memoryImage": "「自己（auto）给自己定规矩（nome）」，不用别人处处搀着、管着：地区自己治理是「自治的」，孩子或老人能打理生活是「能自理的、独立的」，机器或汽车不用人工操控还能自带电力跑起来，就是「自主运行/自动驾驶的」。",
+    "simpleTip": "阴阳性同形（un élève autonome / une voiture autonome）；派生名词 l’autonomie 除了「自主权」，聊手机和电动车时几乎必指「电池续航能力」！",
+    "family": [
+      {
+        "word": "une autonomie",
+        "zh": "自主权、自理能力；续航时间",
+        "relation": "派生名词",
+        "note": "高频实用词，如 une bonne autonomie de batterie（电池续航不错）"
+      },
+      {
+        "word": "automatique",
+        "zh": "自动的",
+        "relation": "同族词",
+        "note": "共享希腊前缀 auto-（自身），如 une porte automatique"
+      },
+      {
+        "word": "indépendant",
+        "zh": "独立的、不从属的",
+        "relation": "同族词",
+        "note": "最常与 autonome 辨析的近义词"
+      }
+    ],
+    "contrast": {
+      "title": "「autonome / indépendant」辨析",
+      "items": [
+        {
+          "fr": "autonome",
+          "zh": "自主的、能自理的、独立运行的",
+          "diff": "侧重「自己能运转、无需旁人照料或遥控」，如 un enfant autonome（能自理的孩子）、une voiture autonome（自动驾驶汽车）"
+        },
+        {
+          "fr": "indépendant",
+          "zh": "独立的、自由职业的",
+          "diff": "侧重「不从属、不受他人支配或经济独立」，如 un pays indépendant（独立国家）、un travailleur indépendant（自由职业者）"
+        }
+      ]
+    }
+  },
+  "autre": {
+    "breakdown": {
+      "formula": "autre ← 古法语 altre ← 拉丁语 alter（两者中的另一个）",
+      "latin": "直接继承自拉丁语 alter（两者中的另一方）；古法语里辅音前的 l 规律元音化为 u（altre → autre），与 chaud（calidus）、sauter（saltāre）同出一套音变",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "alter / alternative",
+        "note": "完全同源！英语 alter（改变、变成另一个样）和 alternative（备选方案）完整保留了拉丁语的 l，法语则把它柔化成了 au"
+      },
+      {
+        "en": "altruism",
+        "note": "英语「利他主义」直接借自法语 altruisme，源自同族代词 autrui（他人）"
+      }
+    ],
+    "memoryImage": "先用手指点住眼前这一个，再把视线移向旁边剩下的那个——拉丁语 alter 原指「两者中的另一方」，后来扩展成一切「另外的、其余的、不一样的」。所以它既能做「换一个」，也能接在 tout 后面强调「截然不同」。",
+    "simpleTip": "复数不定冠词遇到 autre 必须由 des 缩成 d’（说 d’autres amis，不说 des autres amis）；只有指「其他人的（de + les autres）」时才会出现 des autres。",
+    "family": [
+      {
+        "word": "autrement",
+        "zh": "否则、以另一种方式",
+        "relation": "派生副词",
+        "note": "autre + -ment，常用于 autrement dit（换句话说）"
+      },
+      {
+        "word": "autrui",
+        "zh": "他人、别人",
+        "relation": "同族词",
+        "note": "偏书面或法律道德语境，如 le respect d’autrui（尊重他人）"
+      },
+      {
+        "word": "une alternative",
+        "zh": "替代方案、二选一",
+        "relation": "同族词",
+        "note": "拉丁同源词根 alter- 的书面借词"
+      },
+      {
+        "word": "même",
+        "zh": "相同的、同一个",
+        "relation": "反义词",
+        "note": "与 autre 组成经典对照：le même livre vs un autre livre"
+      }
+    ],
+    "contrast": {
+      "title": "「autre / différent / même」辨析",
+      "items": [
+        {
+          "fr": "autre",
+          "zh": "另一个、其他的",
+          "diff": "常放名词前，强调「换一个/再拿一个」（Donne-moi un autre verre 再给我一个杯子）"
+        },
+        {
+          "fr": "différent",
+          "zh": "不同的、有差异的",
+          "diff": "常放名词后，强调「性质或内容不一样」（Nous avons des goûts différents 我们口味不同）"
+        },
+        {
+          "fr": "même",
+          "zh": "同一个、相同的",
+          "diff": "反义对照，放名词前表「同一」（Nous prenons le même train 我们坐同一班火车）"
+        }
+      ]
+    }
+  },
+  "bancaire": {
+    "breakdown": {
+      "formula": "bancaire = banc-（银行，来自 banque）+ -aire（属于……的）",
+      "latin": "法语 19 世纪由 banque（借自意大利语 banca「兑换商的长凳/柜台」，溯源日耳曼语 *bankiz「长凳」）+ 拉丁源后缀 -aire 派生；结尾的 qu 在 a 前改写为 c",
+      "parts": [
+        {
+          "piece": "banc-",
+          "meaning": "银行（来自 banque，原指换钱长凳）",
+          "en": "bank / bench"
+        },
+        {
+          "piece": "-aire",
+          "meaning": "形容词后缀「属于……的」",
+          "en": "-ary"
+        }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "bank / banking",
+        "note": "完全同源！英语 bank 和 bench（长凳）出自同一个日耳曼语词根——文艺复兴时期意大利换钱商就是摆张木凳做金融生意"
+      },
+      {
+        "en": "budgetary / military",
+        "note": "法语关系形容词后缀 -aire 规律对应英语 -ary，一眼就能认出「某领域的」"
+      }
+    ],
+    "memoryImage": "法语里「公园长凳（un banc）」和「银行（une banque）」竟然是失散多年的亲兄弟！当年换钱商就在广场的长凳上点算硬币，如果破产就把凳子砸烂（banca rotta → banqueroute 破产）。记住 banc-，一切银行卡、账户、转账都顺理成章。",
+    "simpleTip": "阴阳性同形，永远放在名词后面（un compte bancaire / une carte bancaire）；在法国日常付款时，银行卡常直接简称为 CB。",
+    "family": [
+      {
+        "word": "une banque",
+        "zh": "银行",
+        "relation": "同族词",
+        "note": "原词名词，如 aller à la banque（去银行）"
+      },
+      {
+        "word": "un banquier",
+        "zh": "银行家、银行理财顾问",
+        "relation": "同族词",
+        "note": "banque + 职业后缀 -ier，阴性 une banquière"
+      },
+      {
+        "word": "un banc",
+        "zh": "长凳、长椅",
+        "relation": "同族词",
+        "note": "同源日耳曼词根！最初的银行正是在长凳上摆摊兑换货币"
+      }
+    ],
+    "derivedCollocations": [
+      {
+        "word": "bancaire",
+        "pos": "形容词",
+        "intro": "法国日常生活办手续、消费时最高频的四个银行搭配：",
+        "items": [
+          {
+            "fr": "une carte bancaire (CB)",
+            "zh": "银行卡（刷卡支付最常用词）"
+          },
+          {
+            "fr": "un compte bancaire",
+            "zh": "银行账户"
+          },
+          {
+            "fr": "un virement bancaire",
+            "zh": "银行转账"
+          },
+          {
+            "fr": "des frais bancaires",
+            "zh": "银行手续费、账户管理费"
+          }
+        ]
+      }
+    ]
+  },
+  "bas": {
+    "breakdown": {
+      "formula": "bas ← 古法语 bas ← 晚期拉丁语 bassus（矮的、低的）",
+      "latin": "直接继承自晚期拉丁语 bassus（低矮、粗短的；再往前的语源学界尚无定论）",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "bass",
+        "note": "完全同源！英语音乐里的「低音、贝斯」正来自拉丁语 bassus / 意大利语 basso——音高位置「低」就是低音"
+      },
+      {
+        "en": "base（卑鄙的）/ debase",
+        "note": "英语作贬义形容词 base（卑劣的）和动词 debase（贬低）来自法语 bas；注意表示「底座/基础」的名词 base 源自希腊语 básis，只是拼写碰巧撞车"
+      }
+    ],
+    "memoryImage": "把 bas 想成一根往下压的刻度指针：物理高度压低是「矮天花板、矮茶几（table basse）」，价格和温度压低是「低价、低温」，音量压低是「轻声细语（à voix basse / parler bas）」，年龄靠起点低处则是「年幼（en bas âge）」。",
+    "simpleTip": "阴性双写 s 加 e：basse（阳性单复数同形 bas，词尾 s 不发音）；注意形容人「个子矮」必须用 petit(e)，不用 bas(se)！作副词时词形不变（parler bas）。",
+    "family": [
+      {
+        "word": "baisser",
+        "zh": "降低、调低、低头",
+        "relation": "派生动词",
+        "note": "高频动词，如 baisser le volume（调低音量）、baisser les prix（降价）"
+      },
+      {
+        "word": "une baisse",
+        "zh": "下降、下跌",
+        "relation": "派生名词",
+        "note": "如 une baisse des températures（气温下降）"
+      },
+      {
+        "word": "là-bas",
+        "zh": "在那边、在远处",
+        "relation": "复合词",
+        "note": "là + bas，口语指较远处的高频副词"
+      },
+      {
+        "word": "haut",
+        "zh": "高的",
+        "relation": "反义词",
+        "note": "最核心反义词，对应 en haut（在楼上/上面）vs en bas（在楼下/下面）"
+      }
+    ],
+    "contrast": {
+      "title": "「bas / petit / court」辨析",
+      "items": [
+        {
+          "fr": "bas",
+          "zh": "低的（高度、价格、声音、位置）",
+          "diff": "指垂直位置或数值低，如 un plafond bas（低天花板）、à voix basse（小声）；不用来形容人个子矮"
+        },
+        {
+          "fr": "petit",
+          "zh": "小的、个子矮的",
+          "diff": "指整体尺寸小，也是形容人身高「矮」的标准词（Il est assez petit 他个子挺矮）"
+        },
+        {
+          "fr": "court",
+          "zh": "短的（长度、时间）",
+          "diff": "指水平长度或时长短，如 un trajet court（短途）、une jupe courte（短裙）"
+        }
+      ]
+    }
+  },
+  "basque": {
+    "breakdown": {
+      "formula": "basque ← 拉丁语 Vascones（比利牛斯山西部的古民族名）",
+      "latin": "源自古典拉丁语族名 Vascō, Vascōnis（复数 Vascones）；受当地语音影响词首 v- 读作 b-（同一族名也演变为法国西南的 Gascogne「加斯科涅」）",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "Basque",
+        "note": "拼写完全相同，指横跨法国西南与西班牙北部的巴斯克地区、民族及巴斯克语；注意英语永远首字母大写，而法语作形容词和语言名时小写"
+      }
+    ],
+    "memoryImage": "打开法国地图看最西南靠大西洋的那一角：红白绿旗帜、白墙红木窗的小镇、热烈的橄榄球赛，还有欧洲最神秘、跟法语和西班牙语毫无亲缘关系的孤立语言——这就是魅力十足的巴斯克（le Pays basque）。",
+    "simpleTip": "记住法语民族词大小写铁律：作形容词（la côte basque、le gâteau basque）和语言名（parler basque）一律小写；只有指「巴斯克人」（un Basque / une Basque）时才大写！",
+    "family": [
+      {
+        "word": "un pays",
+        "zh": "国家、地区、故乡",
+        "relation": "固定搭配",
+        "note": "组成 le Pays basque（巴斯克地区），这里 pays 指具有独特文化的地域"
+      },
+      {
+        "word": "une langue",
+        "zh": "语言",
+        "relation": "固定搭配",
+        "note": "la langue basque（巴斯克语）是西欧极少数非印欧语系语言之一"
+      },
+      {
+        "word": "un béret",
+        "zh": "贝雷帽",
+        "relation": "同族词",
+        "note": "经典「法式贝雷帽」传统上就叫 le béret basque，发源于比利牛斯山这一带"
+      }
+    ]
+  },
+  "beau": {
+    "breakdown": {
+      "formula": "beau ← 古法语 bel ← 拉丁语 bellus（俊美的、悦人的）",
+      "latin": "直接继承自拉丁语 bellus（美好的、俊俏的，原为 bonus 的爱称小词）；古法语单数 bel 在复数 bels 里把 l 元音化演变成 beaux，再倒推出单数 beau，而旧形式 bel 留在元音前",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "beauty / embellish",
+        "note": "完全同源！英语 beauty 借自法语 beauté，embellish（美化、润色）来自法语 embellir"
+      },
+      {
+        "en": "belle / beau",
+        "note": "英语直接原样借用法语的阴阳性形式：belle 指「佳人、美人」，beau 略带复古地指「男友、追求者」"
+      }
+    ],
+    "memoryImage": "古法语的 bel 并没有消失，只是像礼帽一样专门留在元音或哑音 h 开头的阳性单数名词前防撞音（un bel été / un bel homme）。从眼前好看的风景与晴天（il fait beau），再延伸到令人赞叹的好成绩（un beau succès），都是让人眼前一亮的「美」。",
+    "simpleTip": "五个形态必背：beau（阳单辅音前）、bel（阳单元音/哑音 h 前）、belle（阴单）、beaux（阳复）、belles（阴复），通常放名词前！另记超高频惯用语 avoir beau + 不定式 = 「尽管……却白费力气」。",
+    "family": [
+      {
+        "word": "la beauté",
+        "zh": "美、美丽、美人",
+        "relation": "派生名词",
+        "note": "如 un salon de beauté（美容院）、la beauté du paysage"
+      },
+      {
+        "word": "embellir",
+        "zh": "美化、变美",
+        "relation": "派生动词",
+        "note": "em- + bel + -ir，第二组规则动词"
+      },
+      {
+        "word": "un beau-père",
+        "zh": "岳父、公公、继父",
+        "relation": "复合词",
+        "note": "法语姻亲关系习惯加 beau-/belle-（字面带礼貌赞美之意），如 belle-mère、beau-frère"
+      },
+      {
+        "word": "joli",
+        "zh": "漂亮的、好看的",
+        "relation": "同族词",
+        "note": "最常与 beau 辨析的日常近义形容词"
+      }
+    ],
+    "contrast": {
+      "title": "「beau / joli / mignon」辨析",
+      "items": [
+        {
+          "fr": "beau",
+          "zh": "美丽的、英俊的、极好的",
+          "diff": "美感最大气全面，可形容人俊美、风光壮丽、天气晴好（il fait beau）及抽象佳事（un beau projet）"
+        },
+        {
+          "fr": "joli",
+          "zh": "漂亮的、秀气好看的",
+          "diff": "偏向「小巧精致、悦目讨喜」，如 une jolie robe（漂亮的裙子）、un joli village（秀气的小村），较少形容成年男性"
+        },
+        {
+          "fr": "mignon",
+          "zh": "可爱的、萌的",
+          "diff": "偏向「招人疼爱、小巧乖萌」，多形容孩子、小动物或小物件，如 un chat mignon"
+        }
+      ]
+    },
+    "derivedCollocations": [
+      {
+        "word": "beau",
+        "pos": "形容词",
+        "intro": "跳出字面「美丽」，法国人天天脱口而出的四个黄金句式：",
+        "items": [
+          {
+            "fr": "Il fait beau.",
+            "zh": "天气很好、晴朗。"
+          },
+          {
+            "fr": "avoir beau + 不定式",
+            "zh": "尽管……还是白搭（J’ai beau essayer, je n’y arrive pas.）"
+          },
+          {
+            "fr": "un beau geste",
+            "zh": "一个高尚暖心的举动"
+          },
+          {
+            "fr": "un beau jour",
+            "zh": "有一天、总有一天"
+          }
+        ]
+      }
+    ]
+  },
+  "blanc": {
+    "breakdown": {
+      "formula": "blanc ← 古法语 blanc ← 法兰克语 *blank（发亮的、洁白的）",
+      "latin": "经由通俗拉丁语 *blancus 借自法兰克语 *blank（闪亮的、白的），取代了古典拉丁语 albus（仅残留在 aube「黎明」、album「相册」等词中）",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "blank",
+        "note": "完全同源！英语 blank（空白的、茫然的）直接借自法语 blanc，精准继承了「白纸未填、一片空白」的引申义"
+      },
+      {
+        "en": "blanch",
+        "note": "英语烹饪词 blanch（焯水、漂白）和「吓得面色刷白」正是借自法语同源动词 blanchir"
+      }
+    ],
+    "memoryImage": "一块「发亮洁白、什么也没写上去的画布」：最直观是雪白、白酒（vin blanc）和蛋清（blanc d’œuf）；啥也没填是「空白页（page blanche）」和「模拟考（examen blanc，不算正式成绩）」；整晚睁眼没睡着像一片空白，就是「通宵失眠（nuit blanche）」！",
+    "simpleTip": "阴性特殊拼写加 -he：blanche（阳性尾音 c 不发音，读 /blɑ̃/；阴性读 /blɑ̃ʃ/）；千万记住 une nuit blanche 不是「白色的夜」，而是「一夜未眠/熬通宵」！",
+    "family": [
+      {
+        "word": "blanchir",
+        "zh": "变白、漂白、焯水",
+        "relation": "派生动词",
+        "note": "blanc 阴性词干 blanch- + -ir，第二组动词"
+      },
+      {
+        "word": "la blancheur",
+        "zh": "洁白、白皙",
+        "relation": "派生名词",
+        "note": "如 la blancheur de la neige（雪的洁白）"
+      },
+      {
+        "word": "une blanchisserie",
+        "zh": "洗衣房、漂洗店",
+        "relation": "派生名词",
+        "note": "原指漂洗白色床单桌布的作坊，现指洗衣店"
+      },
+      {
+        "word": "noir",
+        "zh": "黑色的",
+        "relation": "反义词",
+        "note": "最经典颜色反义词，如 en noir et blanc（黑白的）"
+      }
+    ],
+    "contrast": {
+      "title": "「blanc / clair / pâle」辨析",
+      "items": [
+        {
+          "fr": "blanc",
+          "zh": "白色的、空白的",
+          "diff": "指纯正白色或未填内容，如 une feuille blanche（白纸）、un vin blanc（白葡萄酒）"
+        },
+        {
+          "fr": "clair",
+          "zh": "浅色的、明亮的",
+          "diff": "指色调偏浅或光线充足，如 bleu clair（浅蓝）、une pièce claire（明亮的房间）"
+        },
+        {
+          "fr": "pâle",
+          "zh": "苍白的、淡的",
+          "diff": "常形容人脸色无血色或色调发淡，如 avoir le teint pâle（脸色苍白）"
+        }
+      ]
+    },
+    "derivedCollocations": [
+      {
+        "word": "blanc",
+        "pos": "形容词",
+        "intro": "法国文化里极有画面感的四个「白」字表达：",
+        "items": [
+          {
+            "fr": "passer une nuit blanche",
+            "zh": "熬通宵、整夜没合眼"
+          },
+          {
+            "fr": "un examen blanc",
+            "zh": "模拟考试"
+          },
+          {
+            "fr": "donner carte blanche",
+            "zh": "全权放手授权（给空白支票般的自由）"
+          },
+          {
+            "fr": "un blanc d’œuf",
+            "zh": "鸡蛋清"
+          }
+        ]
+      }
+    ]
+  },
+  "bleu": {
+    "breakdown": {
+      "formula": "bleu ← 古法语 bleu ← 法兰克语 *blāo（蓝色的、青紫的）",
+      "latin": "经中世纪拉丁语 blāvus 借自法兰克语 *blāo（蓝、青紫）；与 blanc 一样，法语不少基本颜色词来自早期日耳曼语借入",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "blue",
+        "note": "完全同源！英语的 blue 正是中古时期从古法语 bleu 借过去的，连蓝纹奶酪（blue cheese / du bleu）的叫法都一脉相承"
+      },
+      {
+        "en": "cordon bleu",
+        "note": "英语直接借用法语「蓝带大厨/顶级厨艺」，源自法国旧王室骑士团的蓝色绶带"
+      }
+    ],
+    "memoryImage": "除了抬头看见的蓝天大海，法国人还把 bleu 用在三个超接地气的生活画面里：皮肤撞出一块青紫淤青叫 un bleu，刚入行的菜鸟新手叫 un bleu（源自旧时新兵的蓝色军服），点牛排只要表面微煎、里面几乎还是生的也叫 un steak bleu！",
+    "simpleTip": "复数老老实实加 -s（des yeux bleus，别错写成 -x！法语里以 -eu 结尾的词大多加 -x，但 bleu 和 pneu 是两大例外）；复合色词不变性数（des robes bleu marine 藏青色裙子）。",
+    "family": [
+      {
+        "word": "bleuir",
+        "zh": "变蓝、使发青",
+        "relation": "派生动词",
+        "note": "bleu + -ir，第二组动词，如 ses doigts bleuissent de froid（他手指冻得发青）"
+      },
+      {
+        "word": "bleuâtre",
+        "zh": "略带蓝色的、淡青的",
+        "relation": "派生形容词",
+        "note": "后缀 -âtre 表「略带某种颜色」，如 une lumière bleuâtre"
+      },
+      {
+        "word": "clair",
+        "zh": "浅色的、淡的",
+        "relation": "固定搭配",
+        "note": "与颜色搭配成复合色 bleu clair（浅蓝色），整体不变性数"
+      },
+      {
+        "word": "foncé",
+        "zh": "深色的",
+        "relation": "固定搭配",
+        "note": "与颜色搭配成 bleu foncé（深蓝色），整体不变性数"
+      }
+    ]
+  },
+  "bon": {
+    "breakdown": {
+      "formula": "bon ← 古法语 bon ← 拉丁语 bonus（好的、善的、合意的）",
+      "latin": "直接继承自拉丁语 bonus（好的、道德高尚的、令人愉快的）；其不规则比较级 meilleur 来自拉丁语另一词根 melior",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "bonus",
+        "note": "完全同源！英语 bonus 就是拉丁语原形，意为「额外的好处、奖金」"
+      },
+      {
+        "en": "bon appétit / bon voyage",
+        "note": "英语直接原样借用的法式礼貌祝福，完美体现 bon「愿你顺心惬意」的核心温度"
+      },
+      {
+        "en": "benefit / bounty",
+        "note": "同出拉丁语 bonus / bene 大家族，核心都是「好、益处、慷慨」"
+      }
+    ],
+    "memoryImage": "bon 就像法语里最温暖的一声点赞：放嘴里是「好吃、真香（c’est bon / ça sent bon）」，挑东西是「对的、正好合用（le bon numéro）」，挂在嘴边过渡语气是「好吧、行了（Bon, on y va !）」，印在纸上还能当「优惠券/礼券（un bon d’achat）」！",
+    "simpleTip": "阴性双写 n 加 e：bonne；通常放名词前，但形容人时换位置会变意思——un bon homme（老实人/家伙）vs un homme bon（仁慈善良的人）。比较级必须用 meilleur，绝不能说 plus bon！",
+    "family": [
+      {
+        "word": "meilleur",
+        "zh": "更好的、最好的",
+        "relation": "同族词",
+        "note": "bon 的不规则比较级与最高级（le meilleur），绝不说 plus bon"
+      },
+      {
+        "word": "bien",
+        "zh": "好地、很好",
+        "relation": "同族词",
+        "note": "对应副词，来自拉丁语 bene（bonus 的副词形）"
+      },
+      {
+        "word": "la bonté",
+        "zh": "善良、仁慈",
+        "relation": "派生名词",
+        "note": "源自拉丁语 bonitās，如 la bonté du cœur"
+      },
+      {
+        "word": "le bonheur",
+        "zh": "幸福、快乐",
+        "relation": "复合词",
+        "note": "bon + heur（古法语「好运/机缘」），字面「好机缘 → 幸福」"
+      },
+      {
+        "word": "mauvais",
+        "zh": "坏的、糟糕的",
+        "relation": "反义词",
+        "note": "最核心反义词，如 bon temps vs mauvais temps"
+      }
+    ],
+    "derivedCollocations": [
+      {
+        "word": "bon",
+        "pos": "形容词",
+        "intro": "每天听上十遍的法语地道高频短语：",
+        "items": [
+          {
+            "fr": "Ah bon ?",
+            "zh": "真的吗？是吗？（表示惊讶或确认）"
+          },
+          {
+            "fr": "C’est bon !",
+            "zh": "真好吃！／行了、搞定了！"
+          },
+          {
+            "fr": "Il fait bon.",
+            "zh": "天气真宜人、不冷不热很舒服。"
+          },
+          {
+            "fr": "Ça sent bon !",
+            "zh": "好香啊！"
+          }
+        ]
+      }
+    ]
+  },
+  "étonné": {
+    "breakdown": {
+      "formula": "étonné ← 动词 étonner ← 古法语 estoner ← 通俗拉丁语 *extonāre（震如雷鸣）",
+      "latin": "由动词 étonner 的过去分词形容词化；源自通俗拉丁语 *extonāre = ex-（彻底）+ tonāre（打雷），原意「像被雷劈中一样震呆」",
+      "parts": [
+        {
+          "piece": "é- (ex-)",
+          "meaning": "彻底地、向外震动",
+          "en": "ex-"
+        },
+        {
+          "piece": "tonn- (tonāre)",
+          "meaning": "打雷、轰鸣（同 tonnerre）",
+          "en": "thunder / astonish"
+        },
+        {
+          "piece": "-é",
+          "meaning": "过去分词/形容词后缀「感到……的」",
+          "en": "-ed"
+        }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "astonish / stun",
+        "note": "完全同源！英语 astonish（使惊讶）和 stun（震晕、惊呆）都借自古法语 estoner——古法语的 es- 在现代法语里丢掉 s 变成了 é-"
+      },
+      {
+        "en": "thunder",
+        "note": "底层同根！与法语 tonnerre（雷声）共享「雷鸣」词根，étonné 字面就是「被一声惊雷震懵了」"
+      }
+    ],
+    "memoryImage": "古时候这个词力道大得很，字面是「被一声晴天霹雳（tonnerre）震得呆住」！传到现代法语里语气温和了不少，变成日常看到出乎意料的事时，眉梢一挑的那句「真没想到、挺吃惊的（Je suis étonné !）」。",
+    "simpleTip": "千万分清 -é 和 -ant：人「感到惊讶」用 étonné(e)（Je suis étonné de te voir ici），事「令人惊讶」用 étonnant(e)（C’est étonnant）；接 que 从句时须用虚拟式（Je suis étonné qu’il vienne）。",
+    "family": [
+      {
+        "word": "étonner",
+        "zh": "使惊讶、使吃惊",
+        "relation": "同族词",
+        "note": "动词原形，常用于自反形式 s’étonner de（对……感到惊讶）"
+      },
+      {
+        "word": "étonnant",
+        "zh": "令人惊讶的、惊人的",
+        "relation": "派生形容词",
+        "note": "现在分词形容词，用来修饰事物，如 une histoire étonnante"
+      },
+      {
+        "word": "un étonnement",
+        "zh": "惊讶、惊奇",
+        "relation": "派生名词",
+        "note": "如 à mon grand étonnement（令我大吃一惊的是）"
+      },
+      {
+        "word": "le tonnerre",
+        "zh": "雷、雷声",
+        "relation": "同族词",
+        "note": "共享拉丁词根 tonāre（打雷），词源上的亲戚！"
+      },
+      {
+        "word": "surpris",
+        "zh": "惊讶的、感到意外的",
+        "relation": "同族词",
+        "note": "最常用的近义词，源自 surprendre（出其不意）"
+      }
+    ],
+    "contrast": {
+      "title": "「étonné / étonnant / surpris」辨析",
+      "items": [
+        {
+          "fr": "étonné",
+          "zh": "感到吃惊的（修饰人）",
+          "diff": "描述人的内心反应，常因某事出乎预料或觉得稀奇（Elle est étonnée de cette nouvelle）"
+        },
+        {
+          "fr": "étonnant",
+          "zh": "令人吃惊的（修饰事物）",
+          "diff": "描述引起惊讶的对象本身（C’est une nouvelle étonnante）"
+        },
+        {
+          "fr": "surpris",
+          "zh": "感到意外的、被吓一跳的",
+          "diff": "更强调「突然袭来、措手不及的意外感」，也可指收到惊喜（être agréablement surpris）"
+        }
+      ]
+    }
+  },
+  "exact": {
+    "breakdown": {
+      "formula": "exact ← 拉丁语 exāctus = ex-（彻底）+ act（执行、核验，源自 agere）",
+      "latin": "16 世纪借自拉丁语 exāctus（精确计量的、一丝不苟的），原为动词 exigere（ex- 彻底 + agere 推动/称量「严格核验到底」）的过去分词",
+      "parts": [
+        {
+          "piece": "ex-",
+          "meaning": "彻底地、向外",
+          "en": "ex-"
+        },
+        {
+          "piece": "act (agere)",
+          "meaning": "执行、称量、核验（同 agir）",
+          "en": "act / exact"
+        }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "exact",
+        "note": "拼写与核心意思完全相同！但法语还有一个英语少见的实用义：形容人「准时、守时」（être exact à un rendez-vous）"
+      },
+      {
+        "en": "act / action",
+        "note": "共享拉丁核心词根 ag-/act-（做、推动），和法语动词 agir（行动）是一家子"
+      }
+    ],
+    "memoryImage": "古罗马的司秤官把砝码「彻底（ex-）称验（act-）到位」，多一分少一分都不行——结果一点不差就是「准确的（une heure exacte）」，回答完全命中靶心就脱口而出「没错！（C’est exact !）」，人像钟表一样分秒不差赴约则是「守时的」。",
+    "simpleTip": "发音小心：阳性 exact 末尾的 c 要读、t 通常不读（/ɛɡ.zak/，正式场合偶读 t）；阴性 exacte 必须清楚读出 /t/（/ɛɡ.zakt/）。",
+    "family": [
+      {
+        "word": "exactement",
+        "zh": "确切地、正是如此",
+        "relation": "派生副词",
+        "note": "口语极高频赞同词，直接单说 Exactement !（说得太对了！）"
+      },
+      {
+        "word": "une exactitude",
+        "zh": "准确性、精确；守时",
+        "relation": "派生名词",
+        "note": "如 répondre avec exactitude（准确作答）"
+      },
+      {
+        "word": "inexact",
+        "zh": "不准确的、有误的",
+        "relation": "反义词",
+        "note": "否定前缀 in- + exact，如 une information inexacte"
+      },
+      {
+        "word": "agir",
+        "zh": "行动、起作用",
+        "relation": "同族词",
+        "note": "同出拉丁词根 agere（推动、做）"
+      },
+      {
+        "word": "précis",
+        "zh": "精确的、明确的",
+        "relation": "同族词",
+        "note": "最常一起比较的近义词"
+      }
+    ],
+    "contrast": {
+      "title": "「exact / précis / juste」辨析",
+      "items": [
+        {
+          "fr": "exact",
+          "zh": "准确无误的、守时的",
+          "diff": "强调「和标准、事实或时间零误差」，如 l’heure exacte（准确时间）、un calcul exact（精确无误的计算）"
+        },
+        {
+          "fr": "précis",
+          "zh": "精确细致的、明确的",
+          "diff": "强调「细节清楚、不含糊」，如 une question précise（具体明确的问题）、une description précise"
+        },
+        {
+          "fr": "juste",
+          "zh": "正确的、恰当的、公正的",
+          "diff": "侧重「对/合理/刚刚好」，如 une réponse juste（正确答案）、un prix juste（公道价格）"
+        }
+      ]
+    }
+  },
+  "facile": {
+    "breakdown": {
+      "formula": "facile ← 拉丁语 facilis = fac-（做，源自 facere）+ -ile（易于……的）",
+      "latin": "15 世纪借自拉丁语 facilis（容易做的、随和的），由动词 facere（做，法语 faire 的源头）+ 后缀 -ilis 构成",
+      "parts": [
+        {
+          "piece": "fac- (facere)",
+          "meaning": "做、制作（同 faire）",
+          "en": "fact / facility"
+        },
+        {
+          "piece": "-ile (-ilis)",
+          "meaning": "易于……的、能够……的",
+          "en": "-ile"
+        }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "facile",
+        "note": "半假朋友！两词完全同源，但法语 facile 是最日常中性的「容易的（easy）」，而英语 facile 多带贬义，指「流于表面、轻率敷衍的」",
+        "falseFriend": true
+      },
+      {
+        "en": "facilitate / facility",
+        "note": "完全同源！英语 facilitate 对应法语 faciliter（使容易、促进），facility 对应 la facilité（轻松、熟练、便利）"
+      }
+    ],
+    "memoryImage": "拉丁语里 facere 是「做」（演变成法语 faire），加上 -ile 就是「做起来毫不费劲的」！从作业简单好做（un exercice facile），延伸到人脾气好、相处不费劲（être facile à vivre 随和好相处），再延伸到不费脑子的「轻率批评（une critique facile）」。",
+    "simpleTip": "介词搭配黄金法则：主语是具体人/物或 c’est 指代前文用 à（Ce livre est facile à lire / C’est facile à faire）；用形式主语 il est 引出动作时用 de（Il est facile de faire une erreur）。",
+    "family": [
+      {
+        "word": "facilement",
+        "zh": "容易地、轻松地",
+        "relation": "派生副词",
+        "note": "如 apprendre facilement（轻松学会）"
+      },
+      {
+        "word": "la facilité",
+        "zh": "容易、轻松、天分",
+        "relation": "派生名词",
+        "note": "如 avoir des facilités en langues（有语言天赋）"
+      },
+      {
+        "word": "faciliter",
+        "zh": "使容易、方便、促进",
+        "relation": "派生动词",
+        "note": "如 faciliter la vie（让生活更方便）"
+      },
+      {
+        "word": "difficile",
+        "zh": "困难的",
+        "relation": "反义词",
+        "note": "同源反义词，源自拉丁语 dis-（不）+ facilis（容易的）"
+      },
+      {
+        "word": "faire",
+        "zh": "做、制作",
+        "relation": "同族词",
+        "note": "同出拉丁核心动词 facere"
+      }
+    ],
+    "contrast": {
+      "title": "「facile / simple」辨析",
+      "items": [
+        {
+          "fr": "facile",
+          "zh": "容易的、不费力的",
+          "diff": "强调「难度低、做起来不吃力」，反义词 difficile（un examen facile 容易的考试）"
+        },
+        {
+          "fr": "simple",
+          "zh": "简单的、朴素的、单纯的",
+          "diff": "强调「结构不复杂、不花哨」，反义词 compliqué（une robe simple 素雅的裙子、une idée simple 朴素的想法）"
+        }
+      ]
+    }
+  },
+  "fatigué": {
+    "breakdown": {
+      "formula": "fatigué ← 动词 fatiguer ← 拉丁语 fatīgāre（使筋疲力尽）",
+      "latin": "由动词 fatiguer（15 世纪借自拉丁语 fatīgāre「耗尽力气、使疲惫」）的过去分词形容词化而成",
+      "parts": [
+        {
+          "piece": "fatig(u)-",
+          "meaning": "耗损精力、使劳累",
+          "en": "fatigue"
+        },
+        {
+          "piece": "-é",
+          "meaning": "过去分词/形容词后缀「感到……的」",
+          "en": "-ed"
+        }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "fatigue / fatigued",
+        "note": "完全同源！英语名词 fatigue 直接借自法语 la fatigue，但英语里 fatigued 偏正式，法语 fatigué 则是每天挂在嘴边的「累了（tired）」"
+      }
+    ],
+    "memoryImage": "像手机电量掉到只剩最后一格红条：人跑完一整天电量耗尽是「疲倦的（Je suis fatigué）」，心理上听腻了烦透了是「厌倦受够了（fatigué de + 名词/不定式）」，连穿久了磨变形的旧鞋、老化的发动机也能拟人地说「累旧了（des chaussures fatiguées）」！",
+    "simpleTip": "拼写高频陷阱：动词 fatiguer 和形容词 fatigué（感到累的）都带字母 u，但形容词 fatigant / fatigante（令人累的）却没有 u！切记别多写。",
+    "family": [
+      {
+        "word": "la fatigue",
+        "zh": "疲劳、疲倦",
+        "relation": "同族词",
+        "note": "核心名词，如 tomber de fatigue（累趴下）"
+      },
+      {
+        "word": "fatiguer",
+        "zh": "使疲倦；se fatiguer 劳累",
+        "relation": "同族词",
+        "note": "如 Ne te fatigue pas !（别累着自己！）"
+      },
+      {
+        "word": "fatigant",
+        "zh": "令人疲倦的、费神的",
+        "relation": "派生形容词",
+        "note": "修饰使人累的事物，注意没有 u，如 une journée fatigante"
+      },
+      {
+        "word": "épuisé",
+        "zh": "筋疲力尽的、精疲力竭的",
+        "relation": "同族词",
+        "note": "程度比 fatigué 更重的近义词，如 Je suis complètement épuisé"
+      }
+    ],
+    "contrast": {
+      "title": "「fatigué / fatigant / épuisé」辨析",
+      "items": [
+        {
+          "fr": "fatigué",
+          "zh": "感到疲倦的、用旧的",
+          "diff": "形容人「觉得累」（Je suis fatigué）或物品磨损老化（un vieux sac fatigué）"
+        },
+        {
+          "fr": "fatigant",
+          "zh": "令人累的、累人的",
+          "diff": "形容让人消耗精力的工作、行程或人（un voyage fatigant 累人的旅途），注意拼写无 u"
+        },
+        {
+          "fr": "épuisé",
+          "zh": "精疲力竭的、售罄的",
+          "diff": "比 fatigué 强一档，表「彻底掏空」；还可指书或商品「卖光断货」"
+        }
+      ]
+    }
+  },
+  "fermé": {
+    "breakdown": {
+      "formula": "fermé ← 动词 fermer ← 拉丁语 firmāre（使牢固、扣紧）",
+      "latin": "由动词 fermer（源自拉丁语 firmāre「加固、栓牢」，来自 firmus「稳固的」）的过去分词形容词化而成",
+      "parts": [
+        {
+          "piece": "ferm- (firmāre)",
+          "meaning": "栓牢、扣紧、关闭",
+          "en": "firm"
+        },
+        {
+          "piece": "-é",
+          "meaning": "过去分词/形容词后缀「处于……状态的」",
+          "en": "-ed"
+        }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "firm",
+        "note": "底层完全同源！拉丁语 firmus（稳固的）既给了英语 firm 和法语 ferme（坚定的），又由「把门闩插牢」演变成法语 fermer（关）和 fermé（关着的）"
+      },
+      {
+        "en": "confirm / affirm",
+        "note": "同样共享拉丁词根 firm-（加固、弄牢）"
+      }
+    ],
+    "memoryImage": "古时候关门最重要的一步是把木门闩「牢牢扣紧（firmāre）」，于是「扣牢」一路演变成了「关上（fermer）」！门窗和店铺落锁是「关着的（fermé）」，眉头紧锁不肯交流的神情或固执的念头，也就顺理成章叫「封闭的（un visage fermé / un esprit fermé）」。",
+    "simpleTip": "发音别跟「农场（une ferme）」混了：fermé 词尾有清晰闭口音 /e/，ferme 词尾 e 不发音；博物馆或餐厅说「每周一闭馆/休息」最地道结构是 fermé le lundi。",
+    "family": [
+      {
+        "word": "fermer",
+        "zh": "关闭、关上、合上",
+        "relation": "同族词",
+        "note": "核心动词，如 fermer la porte / les yeux（关门/闭眼）"
+      },
+      {
+        "word": "la fermeture",
+        "zh": "关闭、停业；拉链",
+        "relation": "派生名词",
+        "note": "如 l’heure de fermeture（打烊时间）、une fermeture éclair（拉链）"
+      },
+      {
+        "word": "ferme",
+        "zh": "坚定的、结实的",
+        "relation": "同族词",
+        "note": "同源词根，保留了拉丁语 firmus「稳固」的本义"
+      },
+      {
+        "word": "ouvert",
+        "zh": "开着的、开放的、开朗的",
+        "relation": "反义词",
+        "note": "最核心反义词，涵盖物理开关与性格心态两个维度"
+      }
+    ],
+    "contrast": {
+      "title": "「fermé / ouvert / clos」辨析",
+      "items": [
+        {
+          "fr": "fermé",
+          "zh": "关着的、闭馆的、封闭的",
+          "diff": "日常最通用，可指门窗、商店停业、是非题（question fermée）或冷漠防备的神情"
+        },
+        {
+          "fr": "ouvert",
+          "zh": "开着的、营业的、开放的",
+          "diff": "直接反义词，既指门开着、店开着，也指思想开明（un esprit ouvert）"
+        },
+        {
+          "fr": "clos",
+          "zh": "闭合的、围起来的、已了结的",
+          "diff": "偏书面或固定搭配，常指「到此结束」或封闭场地，如 le débat est clos（讨论到此为止）"
+        }
+      ]
+    }
+  },
+  "ferroviaire": {
+    "breakdown": {
+      "formula": "ferroviaire ← 意大利语 ferroviario = ferro-（铁）+ -vi-（路）+ -aire（……的）",
+      "latin": "19 世纪末借自意大利语 ferroviario（源自 ferrovia「铁路」= ferro「铁」< 拉丁语 ferrum + via「路」< 拉丁语 via），套用法语后缀 -aire",
+      "parts": [
+        {
+          "piece": "ferro- (ferrum)",
+          "meaning": "铁（同法语 fer）",
+          "en": "ferrous"
+        },
+        {
+          "piece": "-vi- (via)",
+          "meaning": "道路、轨道（同法语 voie）",
+          "en": "via / viaduct"
+        },
+        {
+          "piece": "-aire",
+          "meaning": "形容词后缀「属于……的」",
+          "en": "-ary"
+        }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "ferrous / via",
+        "note": "前半与英语 ferrous（含铁的）同源，铁的元素符号 Fe 也来自拉丁语 ferrum；中间 -vi- 正是英语介词 via（经由），合起来就是「铁的路 = 铁路的」"
+      }
+    ],
+    "memoryImage": "法语管铁路叫三个词的 chemin de fer（铁之路），偏偏不好直接变出单个形容词；于是干脆向隔壁意大利借来了工整的 ferro（铁）+ via（路）+ -aire！看到它眼前就浮现出两条笔直的铁轨穿过站台。",
+    "simpleTip": "阴阳性同形，永远放在名词之后；收听法国新闻或坐 SNCF 火车时，le réseau ferroviaire（铁路网）和 le trafic ferroviaire（铁路运输/运行）几乎天天能听到。",
+    "family": [
+      {
+        "word": "le fer",
+        "zh": "铁；熨斗",
+        "relation": "同族词",
+        "note": "法语本土直系词，组成 un chemin de fer（铁路）"
+      },
+      {
+        "word": "une voie",
+        "zh": "道路、铁轨、站台股道",
+        "relation": "同族词",
+        "note": "与 -vi- 同出拉丁语 via，法国火车站播报「第 4 站台轨道」就说 voie 4"
+      },
+      {
+        "word": "un train",
+        "zh": "火车",
+        "relation": "固定搭配",
+        "note": "铁路运输的核心交通工具"
+      },
+      {
+        "word": "routier",
+        "zh": "公路的、道路的",
+        "relation": "同族词",
+        "note": "交通领域最常并列对比的形容词"
+      }
+    ],
+    "contrast": {
+      "title": "交通领域「ferroviaire / routier / aérien」辨析",
+      "items": [
+        {
+          "fr": "ferroviaire",
+          "zh": "铁路的",
+          "diff": "与火车和铁轨相关，如 le trafic ferroviaire（铁路运行）、une gare ferroviaire"
+        },
+        {
+          "fr": "routier",
+          "zh": "公路的、道路的",
+          "diff": "来自 route，与汽车和公路相关，如 la sécurité routière（道路交通安全）"
+        },
+        {
+          "fr": "aérien",
+          "zh": "航空的、空中的",
+          "diff": "来自 air，与飞机和民航相关，如 une compagnie aérienne（航空公司）"
+        }
+      ]
+    },
+    "derivedCollocations": [
+      {
+        "word": "ferroviaire",
+        "pos": "形容词",
+        "intro": "法国新闻广播与出行场景最常见的四大搭配：",
+        "items": [
+          {
+            "fr": "le réseau ferroviaire",
+            "zh": "铁路网"
+          },
+          {
+            "fr": "le trafic ferroviaire",
+            "zh": "铁路交通、列车运行"
+          },
+          {
+            "fr": "le transport ferroviaire",
+            "zh": "铁路运输"
+          },
+          {
+            "fr": "une ligne ferroviaire",
+            "zh": "铁路线路"
+          }
+        ]
+      }
+    ]
+  },
+  "fondant": {
+    "breakdown": {
+      "formula": "fondant = fond-（融化，来自 fondre）+ -ant（正在……的）",
+      "latin": "动词 fondre（继承自拉丁语 fundere「浇注、熔化」）的现在分词形容词化与名词化",
+      "parts": [
+        {
+          "piece": "fond- (fundere)",
+          "meaning": "融化、浇注",
+          "en": "foundry / fuse"
+        },
+        {
+          "piece": "-ant",
+          "meaning": "现在分词/形容词后缀「正在……的」",
+          "en": "-ing"
+        }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "fondant",
+        "note": "英语烘焙直接借自法语，常指翻糖糖皮；但在法国餐厅菜单上，un fondant au chocolat 指的是「入口即化的软心/熔岩巧克力蛋糕」，别搞混！"
+      },
+      {
+        "en": "fondue",
+        "note": "源自同一动词 fondre 的阴性过去分词 fondu(e)——芝士慢慢融化成的热锅，就是著名的芝士火锅"
+      },
+      {
+        "en": "foundry / fuse",
+        "note": "底层共享拉丁动词 fundere / fūsus（熔化浇铸），金属铸造厂（foundry）和熔断/融合（fuse）都在这一族里"
+      }
+    ],
+    "memoryImage": "拿小勺轻轻切开温热的巧克力蛋糕，里面丝滑醇厚的巧克力酱像小河一样慢慢化开（fondre），送进嘴里几乎不用嚼就化在舌尖——这就是法国美食里最高赞美之一的 fondant！",
+    "simpleTip": "作形容词时阴性为 fondante（une poire fondante 软糯多汁的梨）；在甜品菜单上直接作阳性名词 un fondant（尤其是 un fondant au chocolat）出现频率超高！",
+    "family": [
+      {
+        "word": "fondre",
+        "zh": "融化、溶化、骤降",
+        "relation": "同族词",
+        "note": "原形动词，如 la neige fond au soleil（雪在太阳下融化）"
+      },
+      {
+        "word": "fondu",
+        "zh": "融化的",
+        "relation": "派生形容词",
+        "note": "过去分词，如 du fromage fondu（融化的奶酪）；阴性名词 une fondue 即芝士火锅"
+      },
+      {
+        "word": "moelleux",
+        "zh": "松软绵密的",
+        "relation": "同族词",
+        "note": "甜点口感近义词，比 fondant 更偏蓬松柔软、不强调流心感"
+      },
+      {
+        "word": "croustillant",
+        "zh": "酥脆的",
+        "relation": "反义词",
+        "note": "甜品烘焙最经典对比口感，如 croustillant dehors, fondant dedans（外酥里嫩/外脆内滑）"
+      }
+    ],
+    "contrast": {
+      "title": "法餐口感「fondant / moelleux / croustillant」辨析",
+      "items": [
+        {
+          "fr": "fondant",
+          "zh": "入口即化的、软滑流心的",
+          "diff": "强调在口中如黄油或巧克力般润泽融化（un fondant au chocolat、une viande fondante）"
+        },
+        {
+          "fr": "moelleux",
+          "zh": "松软绵密的、有弹性的",
+          "diff": "强调质地蓬松柔软，也用于靠垫或半甜葡萄酒（un gâteau moelleux、un coussin moelleux）"
+        },
+        {
+          "fr": "croustillant",
+          "zh": "酥脆的、嘎吱作响的",
+          "diff": "反面口感，形容刚烤好外皮脆响的法棍、可颂或派皮（une baguette bien croustillante）"
+        }
+      ]
+    }
+  },
+  "fort": {
+    "breakdown": {
+      "formula": "fort ← 古法语 fort ← 拉丁语 fortis（强壮的、坚固的、有力的）",
+      "latin": "直接继承自拉丁语 fortis（强健的、勇敢的、坚实的）；同词根也通过晚期拉丁语 fortia 演变为名词 force（力量）",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "fort / fortress",
+        "note": "完全同源！英语要塞/堡垒（fort）直接借自法语阳性名词 un fort，原意就是「坚固之处」"
+      },
+      {
+        "en": "force / effort / comfort",
+        "note": "全是拉丁语 fortis 大家族：force 是力量，effort 是使劲儿，comfort 字面是「共同变强 → 安慰」"
+      },
+      {
+        "en": "forte",
+        "note": "英语说某人的拿手强项（that’s not my forte），正是直接借自法语的 ce n’est pas mon fort！"
+      }
+    ],
+    "memoryImage": "把 fort 想象成一只拉满的「力量仪表盘」：指到人身上是体格「强壮」或某科「擅长厉害（fort en maths）」；指到风雨、咖啡、发烧和音量上是「猛烈、浓烈、声音大」；换成不变副词贴在动词后，就是「大声地（parler fort）、下得很大（pleuvoir fort）」。",
+    "simpleTip": "词性变色龙绝不能混：作形容词须变性数（une pluie forte、elle est forte en anglais，阳性 t 不发音）；作副词修饰动词时永远不变（Elles parlent fort，绝不加 e 或 s！）。",
+    "family": [
+      {
+        "word": "la force",
+        "zh": "力量、力气、长处",
+        "relation": "同族词",
+        "note": "核心同源名词，如 avoir de la force（有力气）、à force de（由于不断……）"
+      },
+      {
+        "word": "fortement",
+        "zh": "强烈地、极大地",
+        "relation": "派生副词",
+        "note": "由阴性 forte + -ment 构成，如 fortement conseillé（强烈建议）"
+      },
+      {
+        "word": "renforcer",
+        "zh": "加强、巩固",
+        "relation": "派生动词",
+        "note": "re- + en- + force + -er，如 renforcer la sécurité"
+      },
+      {
+        "word": "un effort",
+        "zh": "努力、尽力",
+        "relation": "同族词",
+        "note": "由 ex- + fort 演变，意为「把力气使出来」"
+      },
+      {
+        "word": "faible",
+        "zh": "虚弱的、微弱的、薄弱的",
+        "relation": "反义词",
+        "note": "最核心反义词，对应 un point fort（强项）vs un point faible（弱项）"
+      }
+    ],
+    "contrast": {
+      "title": "「fort / dur / puissant」辨析",
+      "items": [
+        {
+          "fr": "fort",
+          "zh": "强壮的、猛烈的、浓的、擅长的",
+          "diff": "用途最全能，涵盖体力、风雨、口味浓淡、音量和学科擅长（un café fort、fort en maths）"
+        },
+        {
+          "fr": "dur",
+          "zh": "坚硬的、艰难的、严厉的",
+          "diff": "侧重物理质地硬或过程吃力辛苦（du pain dur 硬面包、une journée dure 辛苦的一天）"
+        },
+        {
+          "fr": "puissant",
+          "zh": "强大的、功率大的、有权势的",
+          "diff": "侧重机械功率、威力或政治经济实力（un moteur puissant 强劲的发动机、un pays puissant）"
+        }
+      ]
+    },
+    "derivedCollocations": [
+      {
+        "word": "fort",
+        "pos": "形容词 / 副词",
+        "intro": "涵盖擅长、强项、音量与天气的四大超实用表达：",
+        "items": [
+          {
+            "fr": "être fort(e) en maths / en français",
+            "zh": "擅长数学／法语很好"
+          },
+          {
+            "fr": "un point fort",
+            "zh": "强项、亮点、优势"
+          },
+          {
+            "fr": "parler fort / crier fort",
+            "zh": "大声说话／大声喊叫（副词不变）"
+          },
+          {
+            "fr": "Ce n’est pas mon fort.",
+            "zh": "这可不是我的强项。"
+          }
+        ]
+      }
+    ]
+  },
+  "fou": {
+    "breakdown": {
+      "formula": "fou ← 古法语 fol ← 拉丁语 follis（风箱、鼓风皮囊 → 脑子空空的人）",
+      "latin": "继承自古法语 fol（复数 fols 音变为 fous，进而类推出单数 fou），溯源晚期拉丁语 follis（鼓风囊、吹满气的皮袋 → 比喻轻浮空洞、失常的人）",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "fool / folly",
+        "note": "完全同源！英语 fool（傻瓜）和 folly（愚行、荒唐）直接借自古法语 fol 和 folie——你看 fol 和 fool 是不是一眼相认！"
+      },
+      {
+        "en": "follicle",
+        "note": "底层共享拉丁语 follis（小皮囊、囊袋），英语在医学里指「毛囊」"
+      }
+    ],
+    "memoryImage": "古罗马人笑话头脑不冷静的人像一只只装满空气的「鼓风皮囊（follis）」！传到现代法语里，除了本义「疯狂、糊涂（Tu es fou ! 你疯了吧）」，法国人更爱拿它做热情夸张：迷恋某件事叫「痴迷（fou de musique）」，街上挤爆了叫「人山人海（un monde fou）」！",
+    "simpleTip": "和 beau 一样的五形态规律：fou（阳单辅音前）、fol（阳单元音/哑音 h 前，多见于固定搭配 un fol espoir）、folle（阴单）、fous（阳复）、folles（阴复）；表达「痴迷于」用 être fou / folle de…。",
+    "family": [
+      {
+        "word": "une folie",
+        "zh": "疯狂、狂热、一时冲动的事",
+        "relation": "派生名词",
+        "note": "常用 faire une folie（奢侈放纵一回）、aimer à la folie（爱得发狂）"
+      },
+      {
+        "word": "follement",
+        "zh": "疯狂地、极其、非常",
+        "relation": "派生副词",
+        "note": "由阴性 folle + -ment 构成，如 follement amoureux（爱得死去活来）"
+      },
+      {
+        "word": "affoler",
+        "zh": "使惊慌失措、令……发狂",
+        "relation": "派生动词",
+        "note": "a- + fol + -er，口语常劝人 Ne t’affole pas !（别慌！）"
+      },
+      {
+        "word": "raisonnable",
+        "zh": "理智的、合理的",
+        "relation": "反义词",
+        "note": "与 fou（疯狂荒唐）形成鲜明对照，如 un prix fou vs un prix raisonnable"
+      }
+    ],
+    "contrast": {
+      "title": "「fou / bête / dingue」辨析",
+      "items": [
+        {
+          "fr": "fou",
+          "zh": "疯狂的、痴迷的、惊人的",
+          "diff": "语义最宽，既可严肃指精神失常，也可口语夸人/夸事「极棒、极多」（un succès fou 巨大成功）"
+        },
+        {
+          "fr": "bête",
+          "zh": "笨的、傻乎乎的、低级的",
+          "diff": "侧重「缺心眼、犯傻」，如 une erreur bête（低级蠢错）、Quelle question bête !"
+        },
+        {
+          "fr": "dingue",
+          "zh": "疯癫的、太绝了、离谱的",
+          "diff": "地道口语高频词，相当于轻松版 fou，极常用于 C’est dingue !（太离谱/太牛了！）"
+        }
+      ]
+    }
+  },
+  "froid": {
+    "breakdown": {
+      "formula": "froid ← 古法语 froit ← 拉丁语 frīgidus（寒冷的、冷淡的）",
+      "latin": "直接继承自拉丁语 frīgidus（寒冷的、冷漠的，源自 frīgēre「发冷」）；现代拼写末尾的 d 是后来参照拉丁原形补回的，不发音",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "frigid / refrigerator",
+        "note": "完全同源！拉丁词根 frīg- 既演变成最口语的法语 froid，也构成了英语的 frigid（严寒的、冷淡的）和 refrigerator（冰箱——法语冰箱叫 frigo！）"
+      }
+    ],
+    "memoryImage": "一阵寒气吹过：皮肤摸到的是低温「寒冷（de l’eau froide、il fait froid）」，吹进人际关系里是「冷漠、冷场（un accueil froid、jeter un froid）」，但留在头脑里却成了绝佳品质——「冷静沉着（garder la tête froide / son sang-froid）」！",
+    "simpleTip": "两大初级雷区必避：说天气冷用 Il fait froid（不用 Il est froid）；说人觉得冷用 J’ai froid（用 avoir！千万别说 Je suis froid，那意思是「我这人很冷漠」）。阳性尾音 d 不发音，阴性 froide 读出 /d/。",
+    "family": [
+      {
+        "word": "refroidir",
+        "zh": "使冷却、变凉、泼冷水",
+        "relation": "派生动词",
+        "note": "re- + froid + -ir，如 ton café va refroidir（你的咖啡要凉了）"
+      },
+      {
+        "word": "la froideur",
+        "zh": "冷淡、冷漠；寒意",
+        "relation": "派生名词",
+        "note": "多形容态度冰冷，如 répondre avec froideur（冷淡回应）"
+      },
+      {
+        "word": "le sang-froid",
+        "zh": "冷静、沉着、镇定",
+        "relation": "复合词",
+        "note": "高频褒义词！garder son sang-froid = 保持冷静不慌"
+      },
+      {
+        "word": "frais",
+        "zh": "凉爽的、新鲜的",
+        "relation": "同族词",
+        "note": "温度阶梯里的舒适「微凉」，如 il fait frais（天气凉爽）"
+      },
+      {
+        "word": "chaud",
+        "zh": "热的、温暖的",
+        "relation": "反义词",
+        "note": "最核心反义词，对应 avoir chaud vs avoir froid"
+      }
+    ],
+    "contrast": {
+      "title": "冷度阶梯「frais / froid / glacé」辨析",
+      "items": [
+        {
+          "fr": "frais",
+          "zh": "凉爽的、微凉的、新鲜的",
+          "diff": "温和宜人的凉，不刺骨（une soirée fraîche 凉爽的傍晚、de l’eau fraîche 凉白开/清爽冷水）"
+        },
+        {
+          "fr": "froid",
+          "zh": "冷的、寒冷的、冷淡的",
+          "diff": "明显感到发冷或没有温度（un hiver froid、un plat froid），也形容态度冷漠"
+        },
+        {
+          "fr": "glacé",
+          "zh": "冰冷刺骨的、冰镇的",
+          "diff": "程度最重，来自 glace（冰），如 un vent glacé（刺骨寒风）、un café glacé（冰咖啡）"
+        }
+      ]
+    },
+    "derivedCollocations": [
+      {
+        "word": "froid",
+        "pos": "形容词 / 阳性名词",
+        "intro": "从天气到人际关系的四个必会固定搭配：",
+        "items": [
+          {
+            "fr": "avoir froid / faire froid",
+            "zh": "（人）觉得冷／（天气）冷"
+          },
+          {
+            "fr": "garder la tête froide",
+            "zh": "保持冷静理智的头脑"
+          },
+          {
+            "fr": "être en froid avec quelqu’un",
+            "zh": "与某人闹别扭、关系冷淡疏远"
+          },
+          {
+            "fr": "jeter un froid",
+            "zh": "弄得冷场、气氛一下子僵住"
+          }
+        ]
+      }
+    ]
+  },
+  "gastronomique": {
+    "breakdown": {
+      "formula": "gastronomique = gastro-（胃）+ -nom-（法则）+ -ique（……的）",
+      "latin": "19 世纪初由 gastronomie（借自古希腊语 γαστρονομία = γαστήρ「胃」+ νόμος「法则/技艺」）+ 形容词后缀 -ique 派生",
+      "parts": [
+        {
+          "piece": "gastro-",
+          "meaning": "胃、腹（来自希腊语 gastḗr）",
+          "en": "gastric"
+        },
+        {
+          "piece": "-nom-",
+          "meaning": "法则、讲究（来自希腊语 nómos）",
+          "en": "-nomy"
+        },
+        {
+          "piece": "-ique",
+          "meaning": "形容词后缀「……的」",
+          "en": "-ic"
+        }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "gastronomic / gastronomy",
+        "note": "完全同源！英语从法语借走这个充满法式精致感的词，后缀规律对应：法语 -ique ↔ 英语 -ic"
+      },
+      {
+        "en": "gastric / autonomous",
+        "note": "前半 gastro- 与医学词 gastric（胃的）同根，后半 -nom-（法则）与 autonome 同根——把「伺候胃的法则」做成一门艺术，就是美食学！"
+      }
+    ],
+    "memoryImage": "「胃（gastro-）的法则（-nom-）」——法国人把吃饭这件事认真研究成了一门庄严的学问！所以它不只是「能吃」，而是带着米其林摆盘、地方风土传承和细品慢尝的「美食文化的、高端精致餐饮的」。",
+    "simpleTip": "阴阳性同形，永远放名词之后；在法国看到 un restaurant gastronomique（口语常简称 un gastro），意味着正规主厨精致料理，价位和礼仪都高于日常小酒馆（bistrot）或小餐馆（brasserie）。",
+    "family": [
+      {
+        "word": "la gastronomie",
+        "zh": "美食学、精致饮食文化",
+        "relation": "同族词",
+        "note": "原词名词，如 la gastronomie française（法国美食文化）"
+      },
+      {
+        "word": "un gastronome",
+        "zh": "美食家、懂吃的行家",
+        "relation": "同族词",
+        "note": "指精通饮食文化、讲究品味的人，比 gourmand 更偏鉴赏行家"
+      },
+      {
+        "word": "culinaire",
+        "zh": "烹饪的、厨艺的",
+        "relation": "同族词",
+        "note": "最常对比的饮食形容词，偏重厨房烹调技艺本身"
+      },
+      {
+        "word": "gourmand",
+        "zh": "爱吃美食的、馋嘴的",
+        "relation": "同族词",
+        "note": "法国人极爱的褒义词，形容热爱甜点美食、享受好胃口的人"
+      }
+    ],
+    "contrast": {
+      "title": "「gastronomique / culinaire」辨析",
+      "items": [
+        {
+          "fr": "gastronomique",
+          "zh": "美食文化的、高端精致餐饮的",
+          "diff": "自带高端品味与享乐滤镜，如 un restaurant gastronomique（高级餐厅）、une capitale gastronomique（美食之都）"
+        },
+        {
+          "fr": "culinaire",
+          "zh": "烹饪的、厨艺的",
+          "diff": "来自拉丁语 culīna（厨房），偏中性实用，指做菜这门操作，如 un livre culinaire、un atelier culinaire（烹饪工坊）"
+        }
+      ]
+    }
+  },
+  "gêné": {
+    "breakdown": {
+      "formula": "gêné ← 动词 gêner ← 古法语 gehenne（折磨、束缚）+ -é",
+      "latin": "动词 gêner 的过去分词形容词化；名词 gêne 源自古法语 gehenne（酷刑、煎熬，借自圣经拉丁语 gehenna），词中尖音符 ê 见证了原本 eh 的缩合；词义从「肉体受折磨/挤压」一路温和化为「碍事、局促、不好意思」",
+      "parts": [
+        {
+          "piece": "gên- (gêner)",
+          "meaning": "妨碍、束缚、使不自在",
+          "en": "hinder / Gehenna"
+        },
+        {
+          "piece": "-é",
+          "meaning": "过去分词/形容词后缀「感到……的」",
+          "en": "-ed"
+        }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "embarrassed / awkward",
+        "note": "英语无高频同源日常词，语义精准对应 embarrassed（不好意思）或 hindered（受妨碍）；但它在词源上竟与英语圣经词 Gehenna（欣嫩子谷/炼狱）同源，从「受煎熬」慢慢软化成今天的「浑身不自在」"
+      }
+    ],
+    "memoryImage": "这个词的身世自带反差萌：中世纪原本是「受刑煎熬」，后来变成「空间太窄动弹不得（物理受碍）」，再软化成心里那点「放不开、局促尴尬、不好意思（心理发紧）」——甚至兜里钱紧张时，法国人也会含蓄地说「最近有点 gêné（手头拮据）」。",
+    "simpleTip": "头顶的尖音符 ê 千万别丢！牢记三个地道句型：心理不好意思用 être gêné(e) de + 不定式；物理受干扰用 être gêné(e) par…（如 gêné par le bruit 被噪音吵到）；说事儿「令人尴尬」则用 gênant(e)。",
+    "family": [
+      {
+        "word": "gêner",
+        "zh": "妨碍、打扰、使尴尬",
+        "relation": "同族词",
+        "note": "超实用动词，客气问人常说 Ça vous gêne si j’ouvre la fenêtre ?（我开窗您介意吗？）"
+      },
+      {
+        "word": "une gêne",
+        "zh": "尴尬、拘束、不适、窘迫",
+        "relation": "同族词",
+        "note": "原词名词，如 ressentir une gêne（感到一阵尴尬/身体不适）"
+      },
+      {
+        "word": "gênant",
+        "zh": "令人尴尬的、碍事的",
+        "relation": "派生形容词",
+        "note": "修饰事物或场面，如 un silence gênant（令人尴尬的沉默）"
+      },
+      {
+        "word": "timide",
+        "zh": "害羞的、腼腆的",
+        "relation": "同族词",
+        "note": "常与 gêné 对比：timide 是天性害羞，gêné 多是当下情境引起的不自在"
+      }
+    ],
+    "contrast": {
+      "title": "「gêné / gênant / timide」辨析",
+      "items": [
+        {
+          "fr": "gêné",
+          "zh": "感到尴尬/不好意思的、受妨碍的",
+          "diff": "形容人当下的状态或感受（Je suis gêné de te déranger 打扰你真不好意思；gêné par le soleil 被阳光刺得难受）"
+        },
+        {
+          "fr": "gênant",
+          "zh": "令人尴尬的、碍事的",
+          "diff": "形容制造尴尬或麻烦的事物/场面（une question gênante 让人尴尬的问题）"
+        },
+        {
+          "fr": "timide",
+          "zh": "害羞的、内向胆怯的",
+          "diff": "描述长期性格特质，即使没发生尴尬事也容易腼腆（un enfant timide 害羞的孩子）"
+        }
+      ]
+    }
+  },
+  "général": {
+    "breakdown": {
+      "formula": "général ← 拉丁语 generālis = génér-（种类/整体，来自 genus）+ -al（……的）",
+      "latin": "12 世纪借自拉丁语 generālis（属于一整个类别的、普遍的），源自 genus, generis（种、类、族）+ -ālis；军衔「将军」原是 capitaine général（统领全军的总长官）的简称",
+      "parts": [
+        {
+          "piece": "génér- (genus)",
+          "meaning": "类别、全体（同 genre）",
+          "en": "genre / genus"
+        },
+        {
+          "piece": "-al (-ālis)",
+          "meaning": "形容词后缀「属于……的」",
+          "en": "-al"
+        }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "general",
+        "note": "拼写与全部核心词义完全一致！英语从法语原样借入，连「总体的/普遍的」和军衔「将军」两重身份都一并继承"
+      },
+      {
+        "en": "genre / generation / generous",
+        "note": "同出拉丁词根 gen-/gener-（出生、族类），从「同一大类」引申出涵盖全体的「总体」"
+      }
+    ],
+    "memoryImage": "站在高处俯瞰「一整个大类（genus）」而不是盯着某个角落：把大家共同规律拎出来就是「普遍的、总体的（en général 总的来说、une idée générale）」，统管全局的大管家则是「总经理（directeur général）」和「全军统帅——将军（un général）」！",
+    "simpleTip": "阳性复数按 -al 词规律变 -aux：des principes généraux / des généraux（但阴性复数老实加 s：des idées générales）；句首超顺口连接语 en général = 「一般来说、通常」。",
+    "family": [
+      {
+        "word": "généralement",
+        "zh": "通常、一般而言",
+        "relation": "派生副词",
+        "note": "由阴性 générale + -ment 构成，与 en général 几乎互换"
+      },
+      {
+        "word": "généraliser",
+        "zh": "推广、普及；以偏概全",
+        "relation": "派生动词",
+        "note": "如 Il ne faut pas généraliser（不能以偏概全）"
+      },
+      {
+        "word": "un genre",
+        "zh": "种类、类型、体裁",
+        "relation": "同族词",
+        "note": "拉丁语 genus 的法语本土直系名词，词源亲兄弟！"
+      },
+      {
+        "word": "particulier",
+        "zh": "特别的、个别的、私人的",
+        "relation": "反义词",
+        "note": "最核心反义词，对应 en général（一般来说）vs en particulier（尤其是）"
+      }
+    ],
+    "contrast": {
+      "title": "「général / particulier / précis」辨析",
+      "items": [
+        {
+          "fr": "général",
+          "zh": "总体的、普遍的、概括的",
+          "diff": "着眼大局与普遍规律，不纠结个别细节（une règle générale 普遍规则、la culture générale 通识常识）"
+        },
+        {
+          "fr": "particulier",
+          "zh": "个别的、特殊的、私人的",
+          "diff": "反义词，聚焦单个特例或私人范畴（un cas particulier 特例、un cours particulier 一对一私教课）"
+        },
+        {
+          "fr": "précis",
+          "zh": "具体明确的、精确的",
+          "diff": "与「泛泛概括」相对，强调信息细化清晰（une idée générale 大致想法 vs une idée précise 明确想法）"
+        }
+      ]
+    },
+    "derivedCollocations": [
+      {
+        "word": "général",
+        "pos": "形容词",
+        "intro": "日常生活与新闻职场里最常见的四个「总」字搭配：",
+        "items": [
+          {
+            "fr": "en général",
+            "zh": "一般来说、通常"
+          },
+          {
+            "fr": "la culture générale",
+            "zh": "通识知识、百科常识"
+          },
+          {
+            "fr": "un directeur général (DG)",
+            "zh": "总经理、首席执行官"
+          },
+          {
+            "fr": "une grève générale",
+            "zh": "全国总罢工"
+          }
+        ]
+      }
+    ]
+  }
+}

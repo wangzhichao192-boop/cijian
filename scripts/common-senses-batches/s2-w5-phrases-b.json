@@ -1,0 +1,407 @@
+{
+  "bien sûr": {
+    "pos": "固定表达",
+    "connection": "表示爽快肯定或认为理所当然——「当然、肯定、自然」；单独答话礼貌自然，在句中可作插入语，加强语气回应则说 bien sûr que oui / non（当然是 / 当然不）。",
+    "senses": [
+      { "meaning": "当然、没问题（爽快答应或肯定回应）", "pattern": "Bien sûr ! / Bien sûr que oui ! / Bien sûr que non !", "fr": "Tu peux me prêter ton parapluie pour rentrer ? — Oui, bien sûr, prends-le !", "zh": "你能把伞借我回家用一下吗？——当然可以，拿去吧！", "form": "sûr" },
+      { "meaning": "当然、自然（句中插入语，表顺理成章或轻微让步）", "pattern": "Bien sûr, + 句子（常与 mais 呼应）", "fr": "Le voyage est un peu long, bien sûr, mais le paysage en vaut vraiment la peine.", "zh": "这趟路程当然有点长，但风景真的非常值得。", "form": "sûr" }
+    ]
+  },
+  "bientôt": {
+    "pos": "时间副词",
+    "connection": "表示离现在很近的未来「不久、很快、马上」，常与现在时、最近将来时或简单将来时连用；道别时固定说 à bientôt（回头见、很快再见）。",
+    "senses": [
+      { "meaning": "不久、很快、马上", "pattern": "动词 + bientôt / très bientôt", "fr": "Les vacances d’été commencent bientôt, nous avons déjà réservé les billets de train.", "zh": "暑假很快就要开始了，我们已经把火车票订好了。", "form": "bientôt" },
+      { "meaning": "回头见、不久后再见（礼貌道别语 à bientôt）", "pattern": "À bientôt ! / À très bientôt !", "fr": "Merci pour cette belle soirée, je rentre vite avant la pluie, à très bientôt !", "zh": "谢谢今晚的美好时光，趁着下雨前我先赶紧回家了，回头见！", "form": "bientôt" }
+    ]
+  },
+  "billet d'avion": {
+    "pos": "阳性名词短语",
+    "connection": "出行必备表达，指「机票」（billet 为阳性，d’avion 无冠词；对比火车票 un billet de train、往返机票 un billet d’avion aller-retour）。",
+    "senses": [
+      { "meaning": "机票、飞机票", "pattern": "un billet d’avion / réserver un billet d’avion / un billet aller-retour", "fr": "Il vaut mieux acheter son billet d’avion plusieurs semaines à l’avance pour payer moins cher.", "zh": "最好提前几周买机票，这样价格会便宜不少。", "form": "billet" }
+    ]
+  },
+  "bombe lacrymogène": {
+    "pos": "阴性名词短语",
+    "connection": "阴性名词短语，按语境分别指个人便携防卫用的「催泪喷雾罐」或治安新闻中常见的「催泪弹」（复数形式为 des bombes lacrymogènes）。",
+    "senses": [
+      { "meaning": "催泪喷雾罐、防狼喷雾（日常便携防卫用品）", "pattern": "une bombe lacrymogène / des bombes lacrymogènes", "fr": "Au contrôle de sécurité du musée, l’agent rappelle que les bombes lacrymogènes sont interdites dans le sac.", "zh": "在博物馆安检处，工作人员提醒包里禁止携带催泪喷雾罐。", "form": "lacrymogènes" },
+      { "meaning": "催泪弹、催泪瓦斯（新闻报道与治安场景）", "pattern": "lancer des bombes lacrymogènes / utiliser une bombe lacrymogène", "fr": "Dans le reportage télévisé, les journalistes expliquent que la police a utilisé des bombes lacrymogènes près de la place.", "zh": "在电视报道里，记者说明警方在广场附近使用了催泪弹。", "form": "lacrymogènes" }
+    ]
+  },
+  "bonjour": {
+    "pos": "问候固定表达",
+    "connection": "法国日常社交的基本敲门砖，从清晨到傍晚进店、乘车或开口问路前都必说「你好」（傍晚天黑后改说 bonsoir）；也可作阳性名词表示「问候」。",
+    "senses": [
+      { "meaning": "你好、您好（白天通用礼貌问候语）", "pattern": "Bonjour madame / monsieur ! / Bonjour à tous !", "fr": "En entrant dans une boulangerie en France, on dit toujours bonjour avant de commander son pain.", "zh": "在法国走进面包店时，点面包之前总会先说一声你好。", "form": "bonjour" },
+      { "meaning": "问好、代为问候（搭配 passer / dire le bonjour à qqn）", "pattern": "dire bonjour à qqn / passer le bonjour à qqn", "fr": "Tu passeras bien le bonjour à tes parents quand tu les verras ce week-end.", "zh": "这周末见到你父母时，一定替我向他们问好。", "form": "bonjour" }
+    ]
+  },
+  "bonsoir": {
+    "pos": "问候固定表达",
+    "connection": "傍晚（一般从下午六点左右或天色渐暗起）及夜间见面时的礼貌问候「晚上好」；与用于晚间道别的 bonne soirée / bonne nuit 区分，bonsoir 主要用于见面打招呼。",
+    "senses": [
+      { "meaning": "晚上好（傍晚及夜间见面时的礼貌问候）", "pattern": "Bonsoir madame / monsieur ! / Bonsoir tout le monde !", "fr": "Bonsoir tout le monde, installez-vous confortablement, le concert va commencer dans cinq minutes.", "zh": "大家晚上好，请坐好安顿下来，音乐会五分钟后就要开始了。", "form": "Bonsoir" }
+    ]
+  },
+  "bureau de tabac": {
+    "pos": "阳性名词短语",
+    "connection": "法国街头标志性的「烟草报刊店、烟杂店」（门外多挂红色菱形招牌），除烟草外也售卖邮票、报刊、彩票和交通卡充值，口语常简称 un tabac。",
+    "senses": [
+      { "meaning": "烟草报刊店、烟杂店（口语简称 un tabac）", "pattern": "un bureau de tabac / passer au bureau de tabac", "fr": "Je passe vite au bureau de tabac du coin acheter des timbres pour envoyer cette carte postale.", "zh": "我赶紧去街角的烟草杂货店买几张邮票，好寄这张明信片。", "form": "tabac" }
+    ]
+  },
+  "ça suffit": {
+    "pos": "固定表达",
+    "connection": "口语超高频表达：语气强硬时用于叫停让人不满的行为「够了、到此为止！」；语气平和时则表示分量或数量「这就足够了、够用了」。",
+    "senses": [
+      { "meaning": "够了、行了、到此为止（制止争吵或不满行为）", "pattern": "Ça suffit ! / Bon, ça suffit maintenant ! / Ça suffit comme ça !", "fr": "Les enfants, arrêtez de vous disputer pour la télécommande, ça suffit maintenant !", "zh": "孩子们，别再为了遥控器吵架了，到此为止吧！", "form": "suffit" },
+      { "meaning": "这就足够了、够用（表示数量或分量正好）", "pattern": "Merci, ça suffit ! / Ça suffit largement.", "fr": "Encore un peu de soupe ? — Non merci, ça suffit largement, c’était délicieux.", "zh": "再来点汤吗？——不用了谢谢，完全够了，味道好极了。", "form": "suffit" }
+    ]
+  },
+  "carte de crédit": {
+    "pos": "阴性名词短语",
+    "connection": "指「信用卡」（carte 为阴性）；不过在法国日常结账时，本地人常把借记卡与各类银行卡统称为 une carte bancaire（简称 CB），刷卡付钱说 payer par carte。",
+    "senses": [
+      { "meaning": "信用卡（日常刷卡支付亦常说 carte bancaire）", "pattern": "une carte de crédit / payer par carte de crédit", "fr": "Pour réserver une voiture de location à l’aéroport, l’agence demande souvent une carte de crédit.", "zh": "在机场预订租车时，租车行往往会要求提供信用卡。", "form": "crédit" }
+    ]
+  },
+  "carte de réduction": {
+    "pos": "阴性名词短语",
+    "connection": "指坐火车、看电影、逛博物馆或购物时可享票价减免的「优惠卡、折扣卡」（例如法国国铁青年优惠卡），carte 为阴性名词。",
+    "senses": [
+      { "meaning": "优惠卡、折扣卡", "pattern": "une carte de réduction / présenter sa carte de réduction", "fr": "Avec ma carte de réduction étudiante, le billet de train pour Lyon coûte trente pour cent moins cher.", "zh": "用我的学生优惠卡，去里昂的火车票便宜了百分之三十。", "form": "réduction" }
+    ]
+  },
+  "ce jour-là": {
+    "pos": "时间副词短语",
+    "connection": "用指示词 ce + 名词 + -là 指向远离当下的「那一天、当天」（对比 ce jour-ci 或 aujourd’hui），在叙述往事或关键节点时直接作时间状语，无需加介词。",
+    "senses": [
+      { "meaning": "那一天、当天（直接作状语，不加介词）", "pattern": "Ce jour-là, + 句子 / depuis ce jour-là（从那天起）", "fr": "Ce jour-là, il neigeait tellement fort que tous les bus scolaires ont été annulés.", "zh": "那一天雪下得太大了，所有校车都被取消了。", "form": "jour-là" }
+    ]
+  },
+  "ce n'est pas la peine": {
+    "pos": "固定表达",
+    "connection": "表示「没必要、用不着、不值得费事」；后接动作时固定加介词 de + 动词不定式，单用可礼貌婉拒他人客气帮忙（口语常略去 ne 说 c’est pas la peine）。",
+    "senses": [
+      { "meaning": "没必要做某事、不值得费劲……（后接 de + 不定式）", "pattern": "ce n’est pas la peine de + 动词不定式（口语：c’est pas la peine de）", "fr": "Ce n’est pas la peine d’apporter un parapluie, la météo annonce du soleil toute la journée.", "zh": "没必要带雨伞，天气预报说一整天都是晴天。", "form": "peine" },
+      { "meaning": "不用了、不必客气（单用婉拒好意）", "pattern": "Non, merci, ce n’est pas la peine !", "fr": "Tu veux que je t’aide à monter ta valise ? — Non, merci, ce n’est pas la peine, elle est légère.", "zh": "要我帮你把行李箱搬上去吗？——不用麻烦了，谢谢，它很轻的。", "form": "peine" }
+    ]
+  },
+  "ce soir": {
+    "pos": "时间副词短语",
+    "connection": "直接充当时间状语表示「今天晚上、今晚」（不加介词；同类表达有 ce matin 今早、cet après-midi 今天下午、demain soir 明晚）。",
+    "senses": [
+      { "meaning": "今天晚上、今晚", "pattern": "ce soir / à ce soir !（今晚见！）", "fr": "Qu’est-ce que tu fais ce soir ? On pourrait aller voir le nouveau film au cinéma du quartier.", "zh": "你今晚做什么？我们可以去社区电影院看那部新片。", "form": "soir" }
+    ]
+  },
+  "centre commercial": {
+    "pos": "阳性名词短语",
+    "connection": "指汇集超市、品牌店和餐饮的「大型购物中心、商业综合体」；复数形式商业形容词按规则变为 -aux：des centres commerciaux。",
+    "senses": [
+      { "meaning": "购物中心、商业综合体（复数 des centres commerciaux）", "pattern": "un centre commercial / aller au centre commercial", "fr": "Le samedi après-midi, le grand centre commercial près de la gare est souvent plein de monde.", "zh": "周六下午，火车站附近那个大购物中心常常挤满了人。", "form": "commercial" }
+    ]
+  },
+  "centre-ville": {
+    "pos": "阳性复合名词",
+    "connection": "指城市的商业与历史核心区「市中心」（书写带连字符）；虽含阴性名词 ville，但整个复合词随 centre 作阳性，表达「在/去市中心」用 au centre-ville 或 en centre-ville，复数 des centres-villes。",
+    "senses": [
+      { "meaning": "市中心、城区中心（阳性，用 au / en centre-ville）", "pattern": "le centre-ville / habiter au centre-ville / en centre-ville", "fr": "Le centre-ville historique est réservé aux piétons, il est donc très agréable de s’y promener.", "zh": "历史老城区的市中心仅供行人通行，在那里散步非常惬意。", "form": "centre-ville" }
+    ]
+  },
+  "cet après-midi": {
+    "pos": "时间副词短语",
+    "connection": "表示「今天下午」，直接作时间状语不加介词；因 après-midi 以元音开头且常规按阳性处理，指示形容词标准用 cet（口语中偶尔亦见阴性 cette après-midi）。",
+    "senses": [
+      { "meaning": "今天下午（直接作状语，不加介词）", "pattern": "cet après-midi / à cet après-midi !（下午见！）", "fr": "Cet après-midi, j’ai un cours de natation à quinze heures puis je passe à la bibliothèque.", "zh": "今天下午三点我有一节游泳课，之后去一趟图书馆。", "form": "après-midi" }
+    ]
+  },
+  "chef-d'œuvre": {
+    "pos": "阳性复合名词",
+    "connection": "指艺术、文学、电影或工艺领域登峰造极的「杰作、名作」；注意两点关键规则：复数只变前面为 des chefs-d’œuvre，且发音中 f 不发音，读作 [ʃɛ.dœvʁ]。",
+    "senses": [
+      { "meaning": "杰作、名作、传世代表作（复数 des chefs-d’œuvre，f 不发音）", "pattern": "un chef-d’œuvre / un vrai chef-d’œuvre de + 名词", "fr": "Le musée du Louvre expose de nombreux chefs-d’œuvre célèbres dans le monde entier.", "zh": "卢浮宫博物馆展出了许多享誉世界的艺术杰作。", "form": "chefs-d’œuvre" }
+    ]
+  },
+  "chemin de fer": {
+    "pos": "阳性名词短语",
+    "connection": "正式、历史或交通系统语境中指「铁路、铁道」（复数 des chemins de fer，常见于法国国铁 SNCF 全称；日常出行说坐火车则更直接用 prendre le train）。",
+    "senses": [
+      { "meaning": "铁路、铁道（阳性，复数 des chemins de fer）", "pattern": "le chemin de fer / une ligne de chemin de fer / voyager par le chemin de fer", "fr": "Au dix-neuvième siècle, la construction du chemin de fer a beaucoup facilité les voyages entre les régions.", "zh": "十九世纪铁路的修建极大地方便了各个地区之间的出行。", "form": "chemin" }
+    ]
+  },
+  "choisir une formule": {
+    "pos": "动词短语",
+    "connection": "法国餐厅点餐和办理会员服务的高频表达：formule 在餐饮中专指固定搭配的「套餐」（如前菜+主菜），在通信、健身等行业也指「资费或会员方案」。",
+    "senses": [
+      { "meaning": "（在餐厅）选一个套餐", "pattern": "choisir une formule déjeuner / formule entrée + plat", "fr": "À midi, ce petit bistrot propose de choisir une formule entrée et plat pour quinze euros.", "zh": "中午这家小餐馆可以十五欧元选一份前菜加主菜的套餐。", "form": "formule" },
+      { "meaning": "（办理服务或会员）选择套餐方案", "pattern": "choisir une formule d’abonnement / une formule mensuelle", "fr": "Pour la salle de sport, tu peux choisir une formule mensuelle sans engagement.", "zh": "办健身房会员时，你可以选一个无需绑定合约的月付方案。", "form": "formule" }
+    ]
+  },
+  "cinquantaine de boutiques": {
+    "pos": "阴性数量名词短语",
+    "connection": "示范法语用「约数名词 + de + 复数名词」表达概数的实用结构：une cinquantaine de 表示「大约五十个左右」（同类还有 une dizaine de 十来个、une vingtaine de 二十来个、une centaine de 一百来个）。",
+    "senses": [
+      { "meaning": "五十家左右的商店（une cinquantaine de 表「约五十」）", "pattern": "une cinquantaine de + 复数名词", "fr": "Cette galerie couverte rassemble une cinquantaine de boutiques indépendantes et deux cafés.", "zh": "这条拱廊街汇集了五十家左右的独立小店和两家咖啡馆。", "form": "cinquantaine" }
+    ]
+  },
+  "côte d'azur": {
+    "pos": "阴性专有名词",
+    "connection": "法国东南部濒临地中海的著名旅游海岸线「蔚蓝海岸」（涵盖尼斯、戛纳、芒通等城市）；书写时 Côte 与 Azur 首字母大写，表示「去/在蔚蓝海岸」固定配介词 sur（sur la Côte d’Azur）。",
+    "senses": [
+      { "meaning": "法国蔚蓝海岸（搭配介词 sur：sur la Côte d’Azur）", "pattern": "la Côte d’Azur / partir en vacances sur la Côte d’Azur", "fr": "Chaque été, de nombreux voyageurs partent profiter du soleil et de la mer sur la Côte d’Azur.", "zh": "每年夏天都有许多游客前往法国蔚蓝海岸享受阳光与大海。", "form": "Côte" }
+    ]
+  },
+  "cours d'eau": {
+    "pos": "阳性名词短语",
+    "connection": "地理与环保话题中对溪流、江河、运河等流动水体的统称「水道、河流」；注意 cours 本身以 s 结尾，单复数完全同形（un / des cours d’eau），且 s 不发音。",
+    "senses": [
+      { "meaning": "水道、河流（单复数同形，un / des cours d’eau）", "pattern": "un cours d’eau / longer un cours d’eau / protéger les cours d’eau", "fr": "Le sentier de randonnée suit un petit cours d’eau très clair au milieu de la forêt.", "zh": "这条徒步小径沿着森林深处一条非常清澈的小河流延伸。", "form": "cours" }
+    ]
+  },
+  "cuire à la vapeur": {
+    "pos": "烹饪动词短语",
+    "connection": "厨房与点餐常用表达「蒸、清蒸」（把食材放去蒸常说 faire cuire à la vapeur；修饰成品菜肴用过去分词 cuit(e) à la vapeur，如 légumes cuits à la vapeur 清蒸蔬菜）。",
+    "senses": [
+      { "meaning": "蒸、清蒸（烹调方式）", "pattern": "cuire / faire cuire à la vapeur / cuit(e) à la vapeur", "fr": "Pour garder toutes les vitamines des légumes, je préfère les faire cuire à la vapeur dix minutes.", "zh": "为了保留蔬菜的全部维生素，我更喜欢把它们清蒸十分钟。", "form": "vapeur" }
+    ]
+  },
+  "cuire au four": {
+    "pos": "烹饪动词短语",
+    "connection": "食谱高频表达「用烤箱烤、烘烤」（à + le four 缩合为 au four；表「把食材放进烤箱烤」常用 faire cuire … au four，配温度说 à 180 degrés）。",
+    "senses": [
+      { "meaning": "用烤箱烤、烘烤", "pattern": "cuire / faire cuire au four à 180 °C / cuit(e) au four", "fr": "Laissez la tarte aux pommes cuire au four pendant trente-cinq minutes jusqu’à ce qu’elle soit dorée.", "zh": "把苹果挞放进烤箱烤三十五分钟，直到表面呈金黄色。", "form": "four" }
+    ]
+  },
+  "curry de poisson": {
+    "pos": "阳性名词短语",
+    "connection": "菜单与美食话题中的常见菜名「鱼咖喱、咖喱鱼」（法语菜名常采用「风味 + de + 主食材」结构，curry 为阳性名词）。",
+    "senses": [
+      { "meaning": "鱼咖喱、咖喱鱼", "pattern": "un curry de poisson / préparer un curry de poisson au lait de coco", "fr": "Pour le dîner de vendredi, j’ai préparé un curry de poisson doux avec du riz parfumé.", "zh": "周五的晚餐我做了一道口味温和的鱼咖喱配香米饭。", "form": "curry" }
+    ]
+  },
+  "d'abord": {
+    "pos": "顺序副词短语",
+    "connection": "梳理步骤与论述逻辑的起手词「首先、先」，常与 ensuite / puis（然后）、enfin（最后）呼应；加强语气说 tout d’abord，叙事中也可对比后来变化表「起初」。",
+    "senses": [
+      { "meaning": "首先、先（引出第一步或首要理由）", "pattern": "D’abord, … ensuite, … enfin, … / tout d’abord", "fr": "Pour réussir cette recette, lave d’abord les légumes, puis coupe-les en petits dés.", "zh": "要想做好这道菜，先把蔬菜洗净，然后再切成小丁。", "form": "d’abord" },
+      { "meaning": "起初、一开始（对比随后的改变）", "pattern": "d’abord … puis … / d’abord … mais …", "fr": "Nous avions d’abord prévu de camper, mais la pluie nous a fait choisir un petit hôtel.", "zh": "我们一开始原本打算露营，但下起雨来就改订了一家小旅馆。", "form": "d’abord" }
+    ]
+  },
+  "d'accord": {
+    "pos": "固定表达",
+    "connection": "日常交流万能答词：单用表示「好的、行、没问题」，搭配 être（être d’accord avec qqn / sur qqch）表示「赞同某人/就某事达成一致」，句尾升调 D’accord ? 用于征询确认「好吗？明白吗？」。",
+    "senses": [
+      { "meaning": "好的、行、没问题（答应提议或确认安排）", "pattern": "D’accord ! / Très bien, c’est d’accord ! / D’accord ?", "fr": "On se retrouve devant l’entrée du cinéma à dix-neuf heures trente ? — D’accord, j’y serai !", "zh": "我们晚上七点半在电影院门口碰头好吗？——好的，我准时到！", "form": "D’accord" },
+      { "meaning": "同意、赞成（固定搭配 être d’accord avec qqn / sur qqch）", "pattern": "être d’accord avec qqn / être d’accord sur un point / ne pas être d’accord", "fr": "Je suis tout à fait d’accord avec toi : ce plan est beaucoup plus simple et plus rapide.", "zh": "我完全同意你的看法：这个方案简单快捷多了。", "form": "d’accord" }
+    ]
+  },
+  "d'habitude": {
+    "pos": "频率副词短语",
+    "connection": "表示惯常规律「平时、通常、照例」，特别适合用来引出和今天例外情况的对比；前加 comme 构成 comme d’habitude 意为「像往常一样、老样子」。",
+    "senses": [
+      { "meaning": "平时、通常、一般而言", "pattern": "D’habitude, + 句子（常与 mais aujourd’hui 对比）", "fr": "D’habitude je bois du thé le matin, mais aujourd’hui j’avais envie d’un grand café.", "zh": "平时我早上都是喝茶的，不过今天突然想喝一大杯咖啡。", "form": "D’habitude" },
+      { "meaning": "像往常一样、一如既往（固定搭配 comme d’habitude）", "pattern": "comme d’habitude", "fr": "Comme d’habitude, mon voisin sort promener son chien juste avant le lever du soleil.", "zh": "像往常一样，我邻居总是在日出前夕出门遛狗。", "form": "d’habitude" }
+    ]
+  },
+  "dans quelques jours": {
+    "pos": "时间介词短语",
+    "connection": "体现时间介词 dans 的核心用法：后接时长表示从现在往后推算「几天后、过几天」（常配将来时或表将来的现在时；注意与表过去「几天前」的 il y a quelques jours 区分）。",
+    "senses": [
+      { "meaning": "几天后、过几天（从当前时刻往后推算）", "pattern": "dans + 时间长度（dans quelques jours / dans deux semaines）", "fr": "Les résultats de l’examen seront publiés sur le site de l’université dans quelques jours.", "zh": "考试成绩几天后就会公布在大学网站上。", "form": "jours" }
+    ]
+  },
+  "de bonne heure": {
+    "pos": "时间副词短语",
+    "connection": "地道且自然的日常表达，意为「很早、一大早」（与 tôt 近义），最常与起床、出发、回家或睡觉等生活动作搭配（se lever / partir / rentrer de bonne heure）。",
+    "senses": [
+      { "meaning": "很早、一大早、早早地", "pattern": "se lever de bonne heure / partir de bonne heure / rentrer de bonne heure", "fr": "Demain nous prenons le premier train, donc il faudra nous lever de très bonne heure.", "zh": "明天我们要赶头班火车，所以得一大早就起床。", "form": "heure" }
+    ]
+  },
+  "de cette façon": {
+    "pos": "方式副词短语",
+    "connection": "承接前文提出的办法、习惯或步骤，意为「用这种方式、这样一来」，与 de cette manière 同义，口语和书面解释方案时都很好用。",
+    "senses": [
+      { "meaning": "用这种方式、这样一来", "pattern": "De cette façon, + 句子 / faire qqch de cette façon", "fr": "Range tes clés toujours au même endroit : de cette façon, tu ne les perdras plus jamais.", "zh": "把钥匙一直收在同一个地方：用这种方式，你就再也不会弄丢了。", "form": "façon" }
+    ]
+  },
+  "de plus": {
+    "pos": "递进连接副词",
+    "connection": "书面语与正式口语中稳重清晰的递进衔接词「此外、而且、再者」，常置于句首或以逗号隔开插入句中（轻松聊天时更常用 en plus）。",
+    "senses": [
+      { "meaning": "此外、而且、再者（补充更有分量的理由或信息）", "pattern": "De plus, + 句子 / … et, de plus, …（口语近义 en plus）", "fr": "Cet appartement est lumineux et calme ; de plus, il se trouve à deux minutes du métro.", "zh": "这套公寓既明亮又安静；此外，它离地铁站只有两分钟路程。", "form": "plus" }
+    ]
+  },
+  "de temps en temps": {
+    "pos": "频率副词短语",
+    "connection": "表示低频率的间歇习惯「时不时、偶尔、有时」，与 parfois 意思相近，但节奏明快自然，口语与书面语皆常用。",
+    "senses": [
+      { "meaning": "时不时、偶尔、间或", "pattern": "动词 + de temps en temps / De temps en temps, + 句子", "fr": "Même si je préfère cuisiner à la maison, j’aime bien aller au restaurant de temps en temps.", "zh": "尽管我更喜欢在家做饭，但偶尔去趟餐厅也挺开心的。", "form": "temps" }
+    ]
+  },
+  "de toute façon": {
+    "pos": "话语副词短语",
+    "connection": "口语超高频收尾与定调词「无论如何、反正」，用来在列举各种可能后直接给出结论（也可见复数写法 de toutes façons，单数更规范常见）。",
+    "senses": [
+      { "meaning": "无论如何、反正、不管怎样", "pattern": "De toute façon, + 句子（变体：de toutes façons）", "fr": "Ne t’inquiète pas pour l’horaire du bus : de toute façon, je peux venir te chercher en voiture.", "zh": "别担心公交车时刻表了：反正我可以开车来接你。", "form": "façon" }
+    ]
+  },
+  "de toutes sortes": {
+    "pos": "固定修饰短语",
+    "connection": "紧跟复数名词之后作定语，意为「各种各样的、形形色色的」（也可放在名词前说 toutes sortes de + 复数名词，意思完全相同）。",
+    "senses": [
+      { "meaning": "各种各样的、各式各样的", "pattern": "复数名词 + de toutes sortes（同义：toutes sortes de + 复数名词）", "fr": "Dans ce grand marché couvert, on trouve des fromages de toutes sortes venus de toute la France.", "zh": "在这个大型室内集市里，可以找到来自法国各地的各种奶酪。", "form": "sortes" }
+    ]
+  },
+  "découvrir la gastronomie locale": {
+    "pos": "动词短语",
+    "connection": "旅行与文化主题里的经典搭配「探索当地美食、品尝地方风味」（gastronomie 为阴性名词，故形容词配合为 locale）。",
+    "senses": [
+      { "meaning": "探索当地美食、体验地方饮食文化", "pattern": "découvrir la gastronomie locale / goûter aux spécialités locales", "fr": "Quand je voyage dans une nouvelle région, mon plus grand plaisir est de découvrir la gastronomie locale.", "zh": "每当我去一个新地区旅行，最大的乐趣就是探索当地美食。", "form": "gastronomie" }
+    ]
+  },
+  "déçu / déçue": {
+    "pos": "形容词（阳性 déçu，阴性 déçue）",
+    "connection": "表示因期待落空而感到「失望的、扫兴的」（性数变化为 déçu / déçue / déçus / déçues）；后接失望原因时固定搭配介词 par 或 de（être déçu par qqch / de + 不定式）。",
+    "senses": [
+      { "meaning": "失望的、扫兴的（后接 par + 名词 / de + 不定式或名词）", "pattern": "être déçu(e) par qqch / être déçu(e) de + 不定式", "fr": "Elle était un peu déçue de ne pas trouver son livre préféré dans cette librairie.", "zh": "在这家书店里没找到自己最喜欢的书，她感到有点失望。", "form": "déçue" }
+    ]
+  },
+  "demain soir": {
+    "pos": "时间副词短语",
+    "connection": "直接作时间状语表示「明天晚上、明晚」（前面不加介词；同理还有 demain matin 明早、demain après-midi 明天下午、hier soir 昨晚）。",
+    "senses": [
+      { "meaning": "明天晚上、明晚", "pattern": "demain soir / à demain soir !（明晚见！）", "fr": "Nous organisons un petit dîner entre amis demain soir, est-ce que tu es libre ?", "zh": "我们明天晚上打算办个朋友间的小聚餐，你有空吗？", "form": "demain" }
+    ]
+  },
+  "demander quelque chose à quelqu'un": {
+    "pos": "动词核心句型",
+    "connection": "使用 demander 时最需牢记的配价结构：物作直接宾语、人必须带介词 à（切勿套用英语语序漏掉 à！）；同时覆盖「向某人询问」与「向某人索要/请求」两层高频含义。",
+    "senses": [
+      { "meaning": "向某人询问某事（人前必须加 à）", "pattern": "demander qqch à qqn / demander l’heure à un passant", "fr": "Si tu ne connais pas le nom de cette rue, tu peux demander un renseignement à la libraire.", "zh": "如果你不知道这条街的名字，可以向书店女店员打听一下。", "form": "demander" },
+      { "meaning": "向某人索要或请求某物（亦可接 à qqn de faire qqch）", "pattern": "demander de l’aide à qqn / demander à qqn de + 不定式", "fr": "J’ai demandé un verre d’eau fraîche au serveur avant de commander le plat principal.", "zh": "在点主菜之前，我向服务员要了一杯凉白开。", "form": "demandé" }
+    ]
+  },
+  "demander son chemin": {
+    "pos": "动词短语",
+    "connection": "地道搭配「问路」；注意名词 chemin 前要配与主语一致的主有形容词（je demande mon chemin / tu demandes ton chemin / il demande son chemin），而非定冠词。",
+    "senses": [
+      { "meaning": "问路、打听路线（搭配与主语一致的主有形容词 mon / ton / son）", "pattern": "demander mon / ton / son chemin (à qqn)", "fr": "Comme mon téléphone n’avait plus de batterie, j’ai demandé mon chemin à un habitant du quartier.", "zh": "因为手机没电了，我向街区里的一位居民问了路。", "form": "chemin" }
+    ]
+  },
+  "demander un avis": {
+    "pos": "动词短语",
+    "connection": "表示「征求意见、请教看法」；直接问具体某人的想法时更常换成主有形容词 demander son / ton / votre avis à qqn（如 Je peux te demander ton avis ?）。",
+    "senses": [
+      { "meaning": "征求意见、询问看法", "pattern": "demander un avis / demander son avis à qqn sur qqch", "fr": "Avant de choisir la couleur des murs, nous avons demandé un avis à notre amie architecte.", "zh": "在决定墙面颜色之前，我们向做建筑师的朋友征求了意见。", "form": "avis" }
+    ]
+  },
+  "depuis ce jour-là": {
+    "pos": "时间介词短语",
+    "connection": "表示「从那天起（一直延续到当下或叙述参照点）」；depuis 强调持续性，如果状态延续至今，主句常直接用直陈式现在时，不必改用完成时。",
+    "senses": [
+      { "meaning": "从那天起、自那天以来", "pattern": "Depuis ce jour-là, + 现在时 / 复合过去时 / 未完成过去时", "fr": "Il a découvert le plaisir du vélo à vingt ans et, depuis ce jour-là, il roule presque tous les dimanches.", "zh": "他二十岁时体会到了骑行的乐趣，从那天起几乎每个周日都会出去骑车。", "form": "jour-là" }
+    ]
+  },
+  "depuis lors": {
+    "pos": "书面时间副词短语",
+    "connection": "偏书面雅致的时间衔接表达，意为「从那以后、此后」，相当于日常更常用的 depuis ce moment-là（注意 lors 末尾的 s 不发音，读作 [lɔʁ]）。",
+    "senses": [
+      { "meaning": "从那以后、此后、自那时起（较书面）", "pattern": "Depuis lors, + 句子 / 动词 + depuis lors", "fr": "Le petit village a ouvert un musée en 2015 et, depuis lors, il accueille beaucoup plus de visiteurs.", "zh": "这座小村庄在 2015 年建了一座博物馆，从那以后接待的游客多了不少。", "form": "lors" }
+    ]
+  },
+  "derrière la maison": {
+    "pos": "地点介词短语",
+    "connection": "方位介词 derrière 后直接跟名词，绝不加 de（不要误写成 *derrière de la maison），表示「在房子后面」（反义为 devant la maison 在房子前面）。",
+    "senses": [
+      { "meaning": "在房子后面（derrière 后直接接名词，不加 de）", "pattern": "derrière la maison / devant la maison", "fr": "Nous avons planté deux pommiers et quelques herbes aromatiques dans le jardin derrière la maison.", "zh": "我们在房子后面的花园里种了两棵苹果树和一些香草。", "form": "derrière" }
+    ]
+  },
+  "dès le début de": {
+    "pos": "时间介词短语",
+    "connection": "介词 dès 带有「一到某个节点就立刻、早在……」的强调意味，因此 dès le début de 比普通的 au début de 更突出「从……一开始就」的迅即或全程贯穿。",
+    "senses": [
+      { "meaning": "从……一开始就、早在……之初", "pattern": "dès le début de + 名词（如 l’année / la réunion / du film）", "fr": "Dès le début du film, la musique et les couleurs créent une atmosphère très chaleureuse.", "zh": "从电影一开始，配乐和色彩就营造出了非常温暖的氛围。", "form": "début" }
+    ]
+  },
+  "dès lors": {
+    "pos": "书面副词短语",
+    "connection": "书面语、新闻与评论文章的常见衔接词：时间上表「从那时起、随即」（常标明转折起点），逻辑上也常引申为「因此、由此一来」（注意 lors 中 s 不发音）。",
+    "senses": [
+      { "meaning": "从那时起、随即（强调局面的转折起点）", "pattern": "Dès lors, + 句子", "fr": "Ils se sont rencontrés pendant ce stage d’été et, dès lors, ils sont restés amis pour la vie.", "zh": "他们在那次暑期实习中相识，从那时起便成了一生的朋友。", "form": "lors" },
+      { "meaning": "因此、由此一来（逻辑推论衔接，较书面）", "pattern": "Dès lors, + 结论句 / dès lors que（既然、只要）", "fr": "Le budget est voté ; dès lors, la mairie peut lancer les travaux dès le mois prochain.", "zh": "预算已经表决通过；因此，市政府下个月就可以启动工程。", "form": "lors" }
+    ]
+  },
+  "dès que": {
+    "pos": "时间连词短语",
+    "connection": "引导时间状语从句，表示「一……就……、一旦……就……」（在元音和哑音 h 前省音成 dès qu’）；注意谈论将来事件时，dès que 从句内法语习惯用直陈式将来时（不用现在时代替）。",
+    "senses": [
+      { "meaning": "一……就……、一旦……就……（后接直陈式从句，表将来用将来时）", "pattern": "dès que / dès qu’ + 直陈式从句", "fr": "Envoie-moi un petit message dès que tu arriveras à la gare, je viendrai t’ouvrir.", "zh": "你一到火车站就给我发条消息，我下来给你开门。", "form": "dès" }
+    ]
+  },
+  "descendre de l'avion": {
+    "pos": "动词短语",
+    "connection": "表示离开交通工具「下飞机」（从车船飞机下来统一用 descendre de：descendre du train / du bus / de la voiture）；表「从某处下来」作不及物动词，复合过去时助动词用 être。",
+    "senses": [
+      { "meaning": "下飞机（复合过去时以 être 作助动词）", "pattern": "descendre de l’avion / du train / du bus（对比 monter dans l’avion）", "fr": "Nous sommes descendus de l’avion à midi et nous avons tout de suite senti l’air doux du sud.", "zh": "我们中午下了飞机，立刻感受到了南方柔和温暖的空气。", "form": "descendus" }
+    ]
+  },
+  "deux fois par semaine": {
+    "pos": "频率表达短语",
+    "connection": "法语表达周期频率的标准句式「次数 + par + 无冠词时间单位」——「每周两次」（同理 une fois par jour 每天一次、trois fois par mois 每月三次；par 后绝不加定冠词）。",
+    "senses": [
+      { "meaning": "每周两次（表频率结构：数字 + fois + par + 无冠词时间名词）", "pattern": "deux fois par semaine / une fois par jour / trois fois par mois", "fr": "Je vais courir au parc deux fois par semaine pour garder la forme malgré le travail.", "zh": "尽管工作忙，我还是每周去公园跑两次步来保持体能。", "form": "semaine" }
+    ]
+  },
+  "dire au revoir à quelqu'un": {
+    "pos": "动词短语",
+    "connection": "日常礼貌表达「向某人告别、和某人说再见」；告别的对象必须由介词 à 引出，换成间接宾语人称代词时用 lui / leur（如 je vais leur dire au revoir）。",
+    "senses": [
+      { "meaning": "向某人道别、和某人说再见（人前必用 à）", "pattern": "dire au revoir à qqn / lui dire au revoir", "fr": "Avant de monter dans le train, elle a pris quelques minutes pour dire au revoir à sa famille.", "zh": "上火车之前，她花了几分钟和家人一一告别。", "form": "revoir" }
+    ]
+  },
+  "disposer de": {
+    "pos": "固定动词短语",
+    "connection": "比 avoir 更显正式精准的动词结构，意为「拥有……可供使用、手头可支配……（设施、空间、时间或预算）」，在酒店介绍、工作邮件与说明文中非常常见。",
+    "senses": [
+      { "meaning": "拥有……可供使用、配备有……（房间、设施、资源）", "pattern": "disposer d’un / d’une + 名词 / disposer de + 复数或不可数名词", "fr": "Chaque chambre de cet hôtel dispose d’un petit balcon avec vue sur la mer.", "zh": "这家酒店的每间客房都配有一个能看到海景的小阳台。", "form": "dispose" },
+      { "meaning": "（时间、资金）可供支配、留有……余地", "pattern": "disposer de deux heures / disposer d’un budget suffisant", "fr": "Nous disposons seulement d’une demi-heure avant la fermeture du guichet, dépêchons-nous.", "zh": "离窗口关闭我们只剩下半个小时可用，咱们快点吧。", "form": "disposons" }
+    ]
+  },
+  "dix-huit": {
+    "pos": "基数词",
+    "connection": "数字「18」（书写必须带连字符）；读音中 dix 词尾的 x 在元音前浊化为 [z]，整体读作 [di.zɥit]，且末尾的 t 发音清晰。",
+    "senses": [
+      { "meaning": "十八、18（读作 [di.zɥit]，x 浊化为 [z]）", "pattern": "dix-huit ans / dix-huit heures / le dix-huit mai", "fr": "En France, on obtient le droit de vote dès qu’on a dix-huit ans.", "zh": "在法国，年满十八岁就能获得选举权。", "form": "dix-huit" }
+    ]
+  },
+  "dix-neuf": {
+    "pos": "基数词",
+    "connection": "数字「19」（书写带连字符）；读音中 x 浊化为 [z]，读作 [diz.nœf]，在 ans 和 heures 前词尾的 f 还会按联诵规则浊化为 [v]（如 dix-neuf heures [diz.nœ.vœʁ]）。",
+    "senses": [
+      { "meaning": "十九、19（读作 [diz.nœf]，连诵 ans / heures 时 f 读 [v]）", "pattern": "dix-neuf ans / dix-neuf heures / dix-neuf euros", "fr": "Le restaurant ouvre ses portes à dix-neuf heures précises pour le service du soir.", "zh": "这家餐厅晚上七点整开门迎客。", "form": "dix-neuf" }
+    ]
+  },
+  "dix-sept": {
+    "pos": "基数词",
+    "connection": "数字「17」（书写带连字符）；注意与 dix-huit / dix-neuf 不同，这里 x 发清音 [s]，sept 里的 p 不发音，整体读作 [di.sɛt]。",
+    "senses": [
+      { "meaning": "十七、17（读作 [di.sɛt]，p 不发音）", "pattern": "dix-sept euros / dix-sept heures / le dix-sept mars", "fr": "Ce petit livre de poche ne coûte que dix-sept euros dans la librairie du quartier.", "zh": "这本小巧的口袋书在社区书店只要十七欧元。", "form": "dix-sept" }
+    ]
+  },
+  "donner sur": {
+    "pos": "固定动词短语",
+    "connection": "租房、订酒店与描写建筑布局的必会搭配，主语多为房间、窗户、阳台或门，意为「朝向、面向、正对着……（街道、花园、庭院或大海）」。",
+    "senses": [
+      { "meaning": "（房间、门窗、阳台）朝向、面向、通向", "pattern": "La fenêtre / La chambre / Le balcon donne sur + 地点", "fr": "Notre chambre d’hôtel donne sur une cour intérieure très calme pleine de fleurs.", "zh": "我们的酒店房间正对着一个开满鲜花、十分安静的内庭院。", "form": "donne" }
+    ]
+  },
+  "donner un ordre": {
+    "pos": "动词短语",
+    "connection": "表示上级、指挥者或权威方「下达命令、发号施令」；命令的对象由介词 à 引出（donner un ordre à qqn），复数常说 donner des ordres（注意 ordre 为阳性名词）。",
+    "senses": [
+      { "meaning": "下命令、发号施令（ordre 为阳性，对象前用 à）", "pattern": "donner un ordre à qqn / donner des ordres / obéir à un ordre", "fr": "Le capitaine a donné un ordre clair à l’équipage avant l’arrivée de la tempête.", "zh": "暴风雨来临前，船长向船员下达了一道明确的命令。", "form": "ordre" }
+    ]
+  }
+}

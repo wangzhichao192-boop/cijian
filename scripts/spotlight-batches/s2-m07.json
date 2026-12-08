@@ -1,0 +1,871 @@
+{
+  "maintenant": {
+    "breakdown": {
+      "formula": "main（手）+ tenant（拿着）→ 正攥在手里的时候 → 现在、此刻",
+      "latin": "通俗拉丁语 manu tenendo（手里正拿着的当下）→ 古法语 maintenant（立刻、现在）",
+      "parts": [
+        {
+          "piece": "main-",
+          "meaning": "手",
+          "en": "manual"
+        },
+        {
+          "piece": "-tenant",
+          "meaning": "拿着、握着（tenir）",
+          "en": "tenable / hold"
+        }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "maintain / now",
+        "note": "英语 maintain（维持）与法语 maintenir（保持）同出「用手稳稳托住（main + tenir）」；把时间拉到「正握在手里这一刻」就成了 maintenant（现在）！"
+      }
+    ],
+    "memoryImage": "低头看一眼自己正握在手心里的东西（main-tenant）——不是已经放下的过去，也不是还没够着的未来，正是「眼下这一秒（现在）」！",
+    "simpleTip": "常放句首或动词后；搭配 dès maintenant（从现在起）、jusqu’à maintenant（直到现在）、maintenant que + 从句（既然现在……）。",
+    "family": [
+      {
+        "word": "la main",
+        "zh": "手",
+        "note": "前半词素"
+      },
+      {
+        "word": "tenir",
+        "zh": "拿着、保持",
+        "note": "后半词素原形"
+      },
+      {
+        "word": "maintenir",
+        "zh": "维持、保持",
+        "note": "同源动词"
+      },
+      {
+        "word": "actuellement",
+        "zh": "目前、现阶段",
+        "note": "偏书面，指当前这一时期（而非此时此刻）"
+      }
+    ]
+  },
+  "mais": {
+    "breakdown": {
+      "formula": "拉丁语 magis（更多、反而更……）→ 古法语 mais（进一步、可是）→ 现代法语 mais（但是）",
+      "latin": "拉丁语 magis（更、宁可；后来在通俗拉丁语中接管转折功能）",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "but / more",
+        "note": "拉丁语 magis 本意「更多」，在法语保留为转折连词 mais（但是），在「从此不再（jamais）」和「从此以后（désormais）」里还藏着它！"
+      }
+    ],
+    "memoryImage": "法语最常用的刹车转弯键：前半句顺着说，mais 一声掉头转折；在口语里放句首还能当语气助词（Mais oui ! 那当然啦！Mais non ! 哪有啊！）。",
+    "simpleTip": "记住地道口语短语：Mais oui !（那当然！）、Mais non !（才不是呢！）、Mais bien sûr !（那肯定的！）。注意连词 mais 平时词尾 s 不发音 [mɛ]。",
+    "family": [
+      {
+        "word": "jamais",
+        "zh": "从不",
+        "note": "jà + mais，历史上含同一词素 mais"
+      },
+      {
+        "word": "pourtant",
+        "zh": "然而、却",
+        "note": "语气更强烈的转折副词"
+      },
+      {
+        "word": "cependant",
+        "zh": "然而、不过",
+        "note": "偏书面的转折副词"
+      }
+    ]
+  },
+  "mal": {
+    "breakdown": {
+      "formula": "拉丁语 male（副词：糟糕地）/ malum（名词：痛苦、坏事）→ 法语 mal",
+      "latin": "拉丁语 male / malum（不良、疼痛、恶）",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "mal- / badly / pain",
+        "note": "英语坏前缀 mal-（malfunction 故障、malnutrition 营养不良）和 dismal 都直接同源！法语里它既是副词「不好地」（反义 bien），又是名词「疼痛/困难」（avoir mal à）！"
+      }
+    ],
+    "memoryImage": "千万别把副词 mal 和形容词 mauvais 搞混：评价人/物「糟糕、坏」用形容词 mauvais（un mauvais film），评价动作「做得不好、睡不好、感觉不舒服」用副词 mal（J’ai mal dormi）；说到身体哪里疼，一句 J’ai mal à la tête（我头疼）立马搞定！",
+    "simpleTip": "三大必记搭配：① avoir mal à + 身体部位（……疼）；② avoir du mal à + 不定式（做某事有困难）；③ pas mal (de)（还不错 / 挺多的）！",
+    "family": [
+      {
+        "word": "mauvais",
+        "zh": "坏的、糟糕的（形容词）",
+        "note": "修饰名词时的对应形容词"
+      },
+      {
+        "word": "bien",
+        "zh": "好地（副词）",
+        "note": "最直接反义词"
+      },
+      {
+        "word": "malade",
+        "zh": "生病的",
+        "note": "词头 mal- 同源（拉丁语 male habitus 状态不好）"
+      },
+      {
+        "word": "malheureux",
+        "zh": "不幸的、难过的",
+        "note": "mal + heureux"
+      },
+      {
+        "word": "un malentendu",
+        "zh": "误会",
+        "note": "mal + entendu（听歪了）"
+      }
+    ],
+    "contrast": {
+      "title": "mal vs mauvais（副词/名词 vs 形容词）",
+      "items": [
+        {
+          "fr": "mal",
+          "zh": "不好地；疼痛、困难",
+          "diff": "副词修饰动词（dormir mal 没睡好；se sentir mal 不舒服）；名词表疼痛（avoir mal au dos）"
+        },
+        {
+          "fr": "mauvais",
+          "zh": "坏的、糟糕的、难吃的",
+          "diff": "形容词修饰名词（un mauvais temps 坏天气；une mauvaise idée 馊主意）"
+        }
+      ]
+    }
+  },
+  "malgré": {
+    "breakdown": {
+      "formula": "mal（违背、不好）+ gré（意愿）→ 违背某人意愿 → 尽管、不顾",
+      "latin": "古法语 mal gré（拉丁语 malus 坏的 + gratus 心甘情愿的）",
+      "parts": [
+        {
+          "piece": "mal-",
+          "meaning": "违背、不合",
+          "en": "mal-"
+        },
+        {
+          "piece": "-gré",
+          "meaning": "意愿、心意",
+          "en": "agree / grateful"
+        }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "agree / despite",
+        "note": "隐藏惊喜！-gré 来自拉丁语 gratus（顺心/乐意，也是英语 agree 和 grateful 的词根）——mal-gré 字面就是「违背心意（against one’s will）」，后来泛化为「尽管（despite）」！"
+      }
+    ],
+    "memoryImage": "脑补迎着逆风硬往前走：哪怕违背心意（mal-gré），哪怕雨下得再大（malgré la pluie），照样出发！记住它背后藏着一个大坑——malgré 是介词，后面绝不能直接加 que 接句子！",
+    "simpleTip": "法语头号语法避坑：说「尽管下雨」用 malgré la pluie（直接接名词/代词，如 malgré tout 尽管如此）；要接完整句子必须换 bien que + 虚拟式，绝对不要说 malgré que！",
+    "family": [
+      {
+        "word": "agréable",
+        "zh": "令人愉快的、宜人的",
+        "note": "à + gré，合人心意（与 malgré 的 -gré 同源！）"
+      },
+      {
+        "word": "bien que",
+        "zh": "尽管（连词，接从句+虚拟式）",
+        "note": "需要接完整句子时替代 malgré"
+      },
+      {
+        "word": "pourtant",
+        "zh": "然而、却",
+        "note": "表达同方向让步转折的副词"
+      }
+    ]
+  },
+  "me": {
+    "breakdown": {
+      "formula": "拉丁语 mē（我，宾格）→ 法语非重读宾语/反身代词 me",
+      "latin": "拉丁语第一人称单数宾格 mē",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "me / myself",
+        "note": "拼写和英语 me 一模一样，但法语同时包揽直接宾语、间接宾语和反身代词，而且必须站到动词前面（Il me parle 他跟我说话）。"
+      }
+    ],
+    "memoryImage": "第一人称三剑客：发动作当主语用 je，贴在动词前面挨动作打用 me（元音/哑音 h 前省为 m’），站到介词后或独立重读用 moi！",
+    "simpleTip": "遇元音或哑音 h 必须省音为 m’（Il m’appelle, Je m’appelle）；肯定命令式里跳到动词后面变成 moi（Aide-moi ! 帮帮我！）。",
+    "family": [
+      {
+        "word": "je",
+        "zh": "我（主语）",
+        "note": "第一人称主语代词"
+      },
+      {
+        "word": "moi",
+        "zh": "我（重读形）",
+        "note": "介词后/独立重读/肯定命令式"
+      },
+      {
+        "word": "mon",
+        "zh": "我的",
+        "note": "第一人称领属限定词"
+      }
+    ]
+  },
+  "merci": {
+    "breakdown": {
+      "formula": "拉丁语 mercēdem（报酬、恩惠）→ 古法语 grand merci（深谢大恩）→ 法语 merci（谢谢）",
+      "latin": "拉丁语 mercēs, mercēdem（报偿→中世纪基督教拉丁语引申为「慈悲、恩典」）",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "mercy / merchant",
+        "note": "完全同源！英语 mercy（怜悯、恩慈）直接借自古法语 merci；法语古义至今保留在 à la merci de（任由……摆布）里，而日常 merci 成了最温暖的「谢谢」！"
+      }
+    ],
+    "memoryImage": "中世纪人受人帮助，感激地说「多谢大恩（grand merci）」→ 现代浓缩成每天挂在嘴边的 Merci !（Merci beaucoup 非常感谢；Non merci 不用了谢谢）。",
+    "simpleTip": "用法小贴士：感谢某事用 merci pour + 名词 或 merci de + 动词不定式/名词（Merci de votre aide / Merci d’être venu 谢谢你来）！",
+    "family": [
+      {
+        "word": "remercier",
+        "zh": "感谢、致谢；解雇（委婉）",
+        "note": "由 merci 派生的核心动词"
+      },
+      {
+        "word": "un marchand",
+        "zh": "商人",
+        "note": "同源词根 merc-（贸易、报偿）"
+      },
+      {
+        "word": "un marché",
+        "zh": "集市、市场",
+        "note": "同源词根 merc-"
+      }
+    ]
+  },
+  "mieux": {
+    "breakdown": {
+      "formula": "拉丁语 melius（更好地，bene 的比较级）→ 中古法语 mieulx → 法语 mieux",
+      "latin": "拉丁语 melius（副词 bene「好地」的不规则比较级）",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "better (adv.) / ameliorate",
+        "note": "英语正式动词 ameliorate（改善）正来自同一拉丁词根 melior！记住法语严格分工：mieux 是副词 bien 的比较级，绝不修饰名词！"
+      }
+    ],
+    "memoryImage": "牢记法语「好词四宫格」：形容词好 bon → 更好 meilleur（修饰名词：un meilleur café）；副词好 bien → 更好 mieux（修饰动词/状态：parler mieux 说得更好、aller mieux 身体好转、valoir mieux 最好还是……）！",
+    "simpleTip": "绝对避坑：永远不说 plus bien！副词比较级一律用 mieux；另外高频神句：Tant mieux !（太好了！）、Il vaut mieux + 不定式（最好还是……）、faire de son mieux（竭尽全力）。",
+    "family": [
+      {
+        "word": "bien",
+        "zh": "好地（副词原级）",
+        "note": "mieux 是 bien 的不规则比较级"
+      },
+      {
+        "word": "meilleur",
+        "zh": "更好的（形容词比较级）",
+        "note": "bon 的比较级，用来修饰名词"
+      },
+      {
+        "word": "bon",
+        "zh": "好的（形容词原级）",
+        "note": "四宫格成员之一"
+      }
+    ]
+  },
+  "moi": {
+    "breakdown": {
+      "formula": "拉丁语重读宾格 mē → 古法语 mei/moi → 法语重读代词 moi",
+      "latin": "拉丁语 mē 的重读演变（与非重读 me 同源分流）",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "me (stressed) / ego",
+        "note": "专门站「需要独自发声或重读」的位置：介词后（avec moi）、单独回答（C’est moi ! / Moi aussi !）、强调（Moi, j’aime…）以及肯定命令式（Dis-moi !）。"
+      }
+    ],
+    "memoryImage": "敲门时门外喊的那一声 C’est moi !（是我！），或者聊天时随口接一句 Moi aussi !（我也是！）——不能光秃秃说 C’est je，凡是需要挺直腰板独当一面，全派 moi 上场！",
+    "simpleTip": "肯定命令式动词后用 moi（Passe-moi le sel 递给我盐），但一变成否定命令式立刻缩回动词前变回 me（Ne me dis pas ça）！",
+    "family": [
+      {
+        "word": "je",
+        "zh": "我（主语）",
+        "note": "主语形"
+      },
+      {
+        "word": "me",
+        "zh": "我（非重读宾语）",
+        "note": "动词前非重读形"
+      },
+      {
+        "word": "toi",
+        "zh": "你（重读形）",
+        "note": "第二人称对称形式"
+      },
+      {
+        "word": "mon",
+        "zh": "我的",
+        "note": "领属限定词"
+      }
+    ]
+  },
+  "moins": {
+    "breakdown": {
+      "formula": "拉丁语 minus（更少）→ 古法语 meins → 法语 moins",
+      "latin": "拉丁语 minus（更少、减去）",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "minus / less",
+        "note": "完全同源！英语 minus（减号/负号）正是拉丁语原形；法语里 moins 既管比较级「更少/不如」、数学「减/零下」，还管钟点「差几分（dix heures moins le quart 十点差一刻）」！"
+      }
+    ],
+    "memoryImage": "把 moins 当成一个「往下调低的滑块」：调低温度（moins cinq degrés 零下五度）、调低价格（moins cher 更便宜）、把表针往回拨（huit heures moins dix 八点差十分），或者定下保底线（au moins 至少）！",
+    "simpleTip": "高频词组打包记：au moins（至少）、du moins（至少/起码）、de moins en moins（越来越少）、moins de + 无冠词名词（少于……）。",
+    "family": [
+      {
+        "word": "plus",
+        "zh": "更、更多",
+        "note": "直接反义比较副词"
+      },
+      {
+        "word": "peu",
+        "zh": "少、一点",
+        "note": "moins 是 peu 的比较级"
+      },
+      {
+        "word": "moindre",
+        "zh": "更小的、丝毫的",
+        "note": "同源书语形容词（le moindre doute 丝毫怀疑）"
+      }
+    ]
+  },
+  "mon": {
+    "breakdown": {
+      "formula": "拉丁语 meum（我的）→ 古法语 mun → 法语 mon",
+      "latin": "拉丁语 meus, meum（我的）",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "my",
+        "note": "英语一个 my 通吃所有名词，法语则按后面名词性数分 mon（阳单/元音开头阴单）、ma（辅音开头阴单）、mes（复数）；历史上 mon + sieur 更是直接融合成了 monsieur（先生）！"
+      }
+    ],
+    "memoryImage": "每次叫法国人 Monsieur，其实字面都在叫「我的老爷（mon + sieur）」！记住 mon 的听觉强迫症：哪怕后面名词是阴性（amie, école, histoire），只要以元音或哑音 h 开头，一律请 mon 上场防撞音（mon amie，绝不说 ma amie）！",
+    "simpleTip": "口诀：阳性单数用 mon，辅音阴单用 ma，元音/哑音 h 阴单借用 mon（mon école, mon adresse），复数一律 mes。",
+    "family": [
+      {
+        "word": "ma",
+        "zh": "我的（辅音开头阴性单数）",
+        "note": "同套领属限定词"
+      },
+      {
+        "word": "mes",
+        "zh": "我的（复数）",
+        "note": "复数不区分阴阳"
+      },
+      {
+        "word": "un monsieur",
+        "zh": "先生",
+        "note": "mon + sieur 历史融合词！"
+      },
+      {
+        "word": "ton",
+        "zh": "你的",
+        "note": "第二人称对称形式"
+      },
+      {
+        "word": "son",
+        "zh": "他的/她的",
+        "note": "第三人称对称形式"
+      }
+    ]
+  },
+  "neuf": {
+    "breakdown": {
+      "formula": "① 数词 9：拉丁语 novem → neuf；② 形容词「全新的」：拉丁语 novus → neuf / neuve",
+      "latin": "同形异源：数词 9 源自 novem；形容词「全新」源自 novus（与 nouveau 同源）",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "nine / November / brand-new",
+        "note": "数词 neuf 与英语 November（古罗马旧历第九月）同源；形容词 neuf（阴性 neuve）则与英语 new / novel 同源，专指「刚出厂、没用过的崭新」！"
+      }
+    ],
+    "memoryImage": "一对长相一模一样的双胞胎：① 站在名词前面数数的是数字 9（neuf livres 九本书）；② 站在名词后面（且阴性变 neuve）的是「刚拆封全新」（une voiture neuve 全新车，反义二手 d’occasion）！",
+    "simpleTip": "发音彩蛋：数字 9 平时读 [nœf]，唯独在 neuf heures（九点）和 neuf ans（九岁）里联诵把 f 浊化读成 [v]（[nœ.v‿œʁ] / [nœ.v‿ɑ̃]）！另外「有什么新鲜事？」= Quoi de neuf ?。",
+    "family": [
+      {
+        "word": "nouveau",
+        "zh": "新的（新换的/另一件）",
+        "note": "与形容词 neuf 同源，但 nouveau 可指新买的二手物，neuf 指崭新未用"
+      },
+      {
+        "word": "novembre",
+        "zh": "十一月",
+        "note": "源自罗马旧历「第九月（novem）」"
+      },
+      {
+        "word": "dix-neuf",
+        "zh": "十九（19）",
+        "note": "10 + 9"
+      }
+    ]
+  },
+  "non": {
+    "breakdown": {
+      "formula": "拉丁语 nōn（不、不是）→ 法语 non",
+      "latin": "拉丁语否定词 nōn（源于古拉丁语 *ne oinom「连一个也不」）",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "no / non-",
+        "note": "完全同源！英语前缀 non-（non-stop, non-smoking）与法语（non-fumeur 无烟区）一模一样；记住法语否定动词用 ne… pas，独立说「不」才用 non！"
+      }
+    ],
+    "memoryImage": "把 non 想成一块干脆的红牌：单独摇头拒绝用 Non（加一句 Non merci 更礼貌）；贴在名词/形容词前面加连字符就能造出反义概念（un espace non-fumeur 禁烟区）。",
+    "simpleTip": "三大实用表达：Non merci（不用了谢谢）、Moi non plus（我也不，用来附和否定句！）、Mais non !（才不是呢！）。",
+    "family": [
+      {
+        "word": "oui",
+        "zh": "是、对",
+        "note": "肯定回答反义词"
+      },
+      {
+        "word": "si",
+        "zh": "不，是的（反驳否定问句）",
+        "note": "专门推翻否定疑问的第三种回答"
+      }
+    ]
+  },
+  "normalement": {
+    "breakdown": {
+      "formula": "normal(e)（正常的）+ -ment（……地）→ 正常地、按理说、通常",
+      "latin": "法语派生：normal（拉丁语 normālis 符合矩尺标准的）+ 副词后缀 -ment",
+      "parts": [
+        {
+          "piece": "normale",
+          "meaning": "正常的（阴性形）",
+          "en": "normal"
+        },
+        {
+          "piece": "-ment",
+          "meaning": "副词后缀（……地）",
+          "en": "-ly"
+        }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "normally",
+        "note": "同源对应，但法语口语放句首说 Normalement, il arrive à huit heures 时，经常带着「按理说/不出意外的话（in theory / hopefully）」的留余地语气！"
+      }
+    ],
+    "memoryImage": "法国人聊计划时的最爱开场白——Normalement…（按理说不出岔子的话……），既说明常规安排，又礼貌地留出一丝法式弹性！",
+    "simpleTip": "注意两种语境：放动词后常指「正常运转地」（fonctionner normalement）；放句首常译作「按理说、不出意外的话」。",
+    "family": [
+      {
+        "word": "normal",
+        "zh": "正常的、普通的",
+        "note": "形容词原词"
+      },
+      {
+        "word": "une norme",
+        "zh": "标准、规范",
+        "note": "核心词根名词"
+      }
+    ]
+  },
+  "notre": {
+    "breakdown": {
+      "formula": "拉丁语 noster（我们的）→ 古法语 nostre → 脱落 s 成 notre（复数 nos）",
+      "latin": "拉丁语 noster（第一人称复数领属限定词）",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "our / Notre-Dame",
+        "note": "全人类最熟的法语词组 Notre-Dame（巴黎圣母院）字面就是「我们的圣母（Our Lady）」！不管后面名词阳阴性，单数一律用 notre。"
+      }
+    ],
+    "memoryImage": "念一声 Notre-Dame de Paris，一秒锁死 notre = 「我们的（单数，阴阳同形）」！顺便记好它的戴帽孪生兄弟：无帽 notre 放名词前（notre maison），戴尖帽 le/la nôtre 是独立代词「我们的那一个」（C’est la nôtre）。",
+    "simpleTip": "单数阴阳同形都用 notre（notre père / notre mère），复数一律换成 nos（nos amis）；发音区别：notre 读开口 [nɔtʁ]，戴帽代词 nôtre 读闭口长音 [notʁ]。",
+    "family": [
+      {
+        "word": "nous",
+        "zh": "我们",
+        "note": "对应主语/宾语代词"
+      },
+      {
+        "word": "votre",
+        "zh": "您的、你们的",
+        "note": "第二人称复数对称形式（复数 vos）"
+      },
+      {
+        "word": "leur",
+        "zh": "他们的/她们的",
+        "note": "第三人称复数对称形式"
+      }
+    ]
+  },
+  "nous": {
+    "breakdown": {
+      "formula": "拉丁语 nōs（我们）→ 法语 nous",
+      "latin": "拉丁语第一人称复数代词 nōs",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "we / us / ourselves",
+        "note": "英语分 we / us / ourselves 三个词，法语省事到一个 nous 全部通吃（主语、直宾、间宾、反身、重读全长一样）！"
+      }
+    ],
+    "memoryImage": "法语里最省心的多面手代词：放句首当主语（Nous partons），贴动词前当宾语/反身（Il nous voit / Nous nous levons），放介词后重读（Chez nous 在我们家）——全是一个 nous！只是日常口语当主语时，法国人十有八九爱偷懒换成 on（On part !）。",
+    "simpleTip": "书面和正式场合主语用 nous（动词配 -ons），日常口语主语几乎都用 on + 第三人称单数动词，但宾语和重读位依然必须用 nous（On nous attend 大家在等我们）。",
+    "family": [
+      {
+        "word": "on",
+        "zh": "我们（口语）；人们",
+        "note": "日常口语替代主语 nous 的高频搭档"
+      },
+      {
+        "word": "notre",
+        "zh": "我们的",
+        "note": "对应领属限定词"
+      },
+      {
+        "word": "vous",
+        "zh": "您；你们",
+        "note": "第二人称复数对称万能代词"
+      }
+    ]
+  },
+  "oh": {
+    "breakdown": {
+      "formula": "拟声感叹词 oh（拉丁语 o / 人类自然惊叹声）",
+      "latin": "自然感叹语音词，无词缀拆解",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "oh",
+        "note": "和英语 oh 一样，靠语调决定情绪：惊喜、恍然大悟、失望、感叹甚至法式经典口头禅 Oh là là !。"
+      }
+    ],
+    "memoryImage": "法语情绪放大镜：惊艳时 Oh, c’est beau !，有点夸张或头疼时拉长音一声 Oh là là !（哎呀妈呀/哇塞/天哪，喜怒皆可用！）。",
+    "simpleTip": "注意 Oh là là ! 在法语里绝不只有英语梗里的暧昧意味，法国人遇到堵车、下雨、好消息、可爱小猫全都会随口来一句 Oh là là !。",
+    "family": [
+      {
+        "word": "zut",
+        "zh": "哎呀、糟了",
+        "note": "表达温和懊恼的常用感叹词"
+      },
+      {
+        "word": "bravo",
+        "zh": "好样的、真棒",
+        "note": "表达赞叹喝彩的感叹词"
+      }
+    ]
+  },
+  "on": {
+    "breakdown": {
+      "formula": "拉丁语 homō（人，主格）→ 古法语 hom / om → 法语泛指主语代词 on",
+      "latin": "拉丁语 homō（一个人，与 homme「男人/人类」同出一源！）",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "one / people / we",
+        "note": "隐藏大揭秘！法语 on 原本和 homme（人）是同一个拉丁词 homō 的主宾格分化！所以原义是「人们/某人（one）」，现代口语更几乎完全接管了「我们（we）」！"
+      }
+    ],
+    "memoryImage": "因为 on 出身是个名词（人），所以文雅书面语里跟在 et / ou / si / que 后面时，偶尔还会给它戴上古董定冠词变成 l’on（si l’on veut，纯为读着顺口防撞音，意思完全不变）！",
+    "simpleTip": "语法铁律：无论 on 意思是「人们」还是「我们」，后面动词永远按第三人称单数 il/elle 变位（On va / On est）；但当它指「我们」时，后面的形容词或 être 过去分词可按实际性数配合（On est fatigués / contentes）。",
+    "family": [
+      {
+        "word": "un homme",
+        "zh": "男人、人类",
+        "note": "与 on 同源于拉丁语 homō/hominem！"
+      },
+      {
+        "word": "nous",
+        "zh": "我们（正式主语/宾语）",
+        "note": "on 作「我们」时对应的宾语和重读形仍用 nous"
+      }
+    ]
+  },
+  "onze": {
+    "breakdown": {
+      "formula": "拉丁语 ūndecim（1 + 10）→ 法语 onze（11）",
+      "latin": "拉丁语 ūndecim（ūnus 一 + decem 十）",
+      "parts": [
+        {
+          "piece": "on-",
+          "meaning": "一（ūnus 演变）",
+          "en": "one / uni-"
+        },
+        {
+          "piece": "-ze",
+          "meaning": "十（-decim 缩合）",
+          "en": "-teen"
+        }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "eleven",
+        "note": "法语 11–16 统一 -ze 家族的老大！"
+      }
+    ],
+    "memoryImage": "onze 有个超级倔强的发音脾气——它虽然以元音 o 开头，却像嘘音 h 一样拒绝省音、拒绝联诵！所以法国人永远说 le onze mai（5 月 11 日，绝不说 l’onze）、les onze joueurs（s 不联诵）！",
+    "simpleTip": "考试必考特例：onze（和 huit）前不省音、不联诵——说 le onze juillet（不说 l’onze），de onze heures（不说 d’onze heures）！",
+    "family": [
+      {
+        "word": "un",
+        "zh": "一（1）",
+        "note": "词头 on- 同源基础数词"
+      },
+      {
+        "word": "douze",
+        "zh": "十二（12）",
+        "note": "下一个 -ze 数词"
+      },
+      {
+        "word": "dix",
+        "zh": "十（10）",
+        "note": "词尾 -ze 的来源"
+      }
+    ]
+  },
+  "où": {
+    "breakdown": {
+      "formula": "拉丁语 ubī（在哪里）→ 古法语 ou → 加左斜重音符号成 où（专门与 ou「或者」区分）",
+      "latin": "拉丁语 ubī（在何处）",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "where / when",
+        "note": "法语唯一一个靠 ù 上的左斜重音区分词义的词！无帽 ou = or（或者）；戴帽 où = where（哪里），而且作关系代词时既能指地点，又能指时间（when）！"
+      }
+    ],
+    "memoryImage": "把 ù 头顶那条小斜杠想象成一根「指路的路标箭头」——有路标（où）就是问「去哪儿 / 在哪儿」，没路标（ou）就是二选一的「或者」！",
+    "simpleTip": "重要进阶用法：法语说「我出生的那一天 / 那一年」不是用 quand，而是用关系代词 où（le jour où je suis né / l’année où nous sommes allés à Paris）！",
+    "family": [
+      {
+        "word": "ou",
+        "zh": "或者",
+        "note": "仅差重音符号的同音词"
+      },
+      {
+        "word": "partout",
+        "zh": "到处",
+        "note": "常连用 partout où（无论去哪儿）"
+      },
+      {
+        "word": "quand",
+        "zh": "什么时候、当……时",
+        "note": "注意时间先行词后用 où 不用 quand"
+      }
+    ],
+    "contrast": {
+      "title": "où vs ou（一撇之差）",
+      "items": [
+        {
+          "fr": "où",
+          "zh": "哪里；在那里/在那时",
+          "diff": "带重音符号 ù，表地点或时间（Où habites-tu ? / la rue où j’habite）"
+        },
+        {
+          "fr": "ou",
+          "zh": "或者、还是",
+          "diff": "无重音符号，表选择（thé ou café ? 茶还是咖啡？）"
+        }
+      ]
+    }
+  },
+  "oui": {
+    "breakdown": {
+      "formula": "古法语 oïl（源自通俗拉丁语 hoc ille「正是如此」）→ 现代法语 oui（是）",
+      "latin": "通俗拉丁语 hoc ille（这个就是）→ 法国北方古语 oïl（因此法语母语区称 langue d’oïl「奥依语」！）",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "yes",
+        "note": "超有文化味的词源：中世纪法国北方答「是」说 oïl（→ 现代 oui），南方答「是」说 òc（→ 催生了奥克语 Occitan 和地名 Languedoc 朗格多克）！"
+      }
+    ],
+    "memoryImage": "记住法语答「是」的三岔口：回答肯定问句用 oui（Tu viens ? — Oui !），推翻否定问句千万别用 oui，必须掏出王牌 si（Tu ne viens pas ? — Si, je viens ! 不，我来！）！",
+    "simpleTip": "回答肯定疑问用 oui，反驳否定疑问用 si；口语亲切表达「好呀/嗯」常说 ouais（只限熟人，正式场合必用 oui）。",
+    "family": [
+      {
+        "word": "si",
+        "zh": "不，是的（反驳否定问句）",
+        "note": "法语独有的肯定反驳词"
+      },
+      {
+        "word": "non",
+        "zh": "不、不是",
+        "note": "否定回答反义词"
+      }
+    ]
+  },
+  "outre": {
+    "breakdown": {
+      "formula": "拉丁语 ultrā（在……之外、越过）→ 古法语 oltre → 法语 outre（除……之外还 / 越过）",
+      "latin": "拉丁语 ultrā（超出、在更远处）",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "ultra- / outrage / besides",
+        "note": "完全同源！英语前缀 ultra-（超、极）保留了拉丁原形，英语 outrage（暴行/义愤，原意「越界过分」）则是直接借自法语 outre + -age！"
+      }
+    ],
+    "memoryImage": "把 outre 想成「跨出边界之外，还要再往上加码」：地理上跨过大海是 outre-mer（海外省/海外领地），逻辑上「除了已经说的这些之外，还要再加上……」就是 outre + 名词 / en outre（此外）！",
+    "simpleTip": "精准区分「除了」两兄弟：sauf 是做减法（把例外踢出去），outre 是做加法（除了 A 之外，还有 B！）；书面连接词 en outre = 此外、而且。",
+    "family": [
+      {
+        "word": "sauf",
+        "zh": "除……以外（排除）",
+        "note": "与 outre（追加）方向刚好相反"
+      },
+      {
+        "word": "la mer",
+        "zh": "海",
+        "note": "构成常见词 outre-mer（海外）"
+      }
+    ],
+    "contrast": {
+      "title": "「除了」做加法 vs 做减法：outre vs sauf",
+      "items": [
+        {
+          "fr": "outre",
+          "zh": "除了……之外还（做加法）",
+          "diff": "把新项叠加进去（Outre le français, elle parle espagnol 除了法语，她还会西语）"
+        },
+        {
+          "fr": "sauf",
+          "zh": "除了……以外都（做减法）",
+          "diff": "把例外排除出去（Tout le monde est venu sauf Paul 除了保罗大家都来了）"
+        }
+      ]
+    }
+  },
+  "seulement": {
+    "breakdown": {
+      "formula": "seule（单独的，阴性）+ -ment（……地）→ 仅仅、只、不过",
+      "latin": "法语派生：seul(e)（拉丁语 sōlus 唯一的）+ 副词后缀 -ment",
+      "parts": [
+        {
+          "piece": "seule",
+          "meaning": "唯一的、单独的",
+          "en": "sole"
+        },
+        {
+          "piece": "-ment",
+          "meaning": "副词后缀",
+          "en": "-ly"
+        }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "solely / only",
+        "note": "词根和构词都与英语 solely（唯一地）完全同源对应。"
+      }
+    ],
+    "memoryImage": "把一堆选项用聚光灯缩到「孤零零唯独（seule）那一个」，就是 seulement（只、仅仅）！放到句首时还能轻转一下折：「只不过……（Seulement, il pleut）」。",
+    "simpleTip": "表「只、仅仅」时，seulement 和 ne… que 可互换，但不要叠用（说 J’ai seulement deux euros 或 Je n’ai que deux euros，不要说 Je n’ai que seulement…！）；另外 Si seulement ! = 要是……就好了！。",
+    "family": [
+      {
+        "word": "seul",
+        "zh": "独自的、唯一的",
+        "note": "词源形容词"
+      },
+      {
+        "word": "que",
+        "zh": "仅（与 ne 构成 ne… que）",
+        "note": "地道同义限制句型"
+      }
+    ]
+  },
+  "si": {
+    "breakdown": {
+      "formula": "① 连词「如果/是否」：拉丁语 sī → si；② 副词「如此」与应答词「不，是的」：拉丁语 sīc（如此）→ si",
+      "latin": "同形双源：条件连词源自拉丁语 sī；程度副词与反驳词源自拉丁语 sīc（这样、确实如此）",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "if / whether / so / yes",
+        "note": "短小精悍的二字母全能王！身兼英语 if（如果）、whether（是否）、so（如此）以及英语没有的「反驳否定问句的 yes」四大绝活！"
+      }
+    ],
+    "memoryImage": "记牢 si 的三张面孔：① 放分句前设条件/问是否（Si tu veux 如果你愿意；Je ne sais pas s’il vient 我不知道他来不来）；② 放形容词/副词前表「那么、如此」（Il est si gentil ! 他这么好！）；③ 专怼否定问句（Tu n’aimes pas le café ? — Si ! 不，我喜欢！）。",
+    "simpleTip": "省音与时态双铁律：① si 只在 il / ils 前省音成 s’il / s’ils，在 elle / on / un 前绝不省音（写 si elle, si on）！② 条件句「如果将来……」里，si 后面绝不用将来时，必须用现在时（Si tu viens demain，不说 Si tu viendras）！",
+    "family": [
+      {
+        "word": "oui",
+        "zh": "是（回应肯定问句）",
+        "note": "与应答词 si 互补"
+      },
+      {
+        "word": "non",
+        "zh": "不",
+        "note": "否定回答"
+      },
+      {
+        "word": "très",
+        "zh": "很、非常",
+        "note": "与程度副词 si 对比：si 常带感叹或引出 que 结果从句"
+      }
+    ]
+  },
+  "simplement": {
+    "breakdown": {
+      "formula": "simple（简单的）+ -ment（……地）→ 简单地、简朴地、只是",
+      "latin": "法语派生：simple（拉丁语 simplex 单一折叠的→不复杂的）+ 副词后缀 -ment",
+      "parts": [
+        {
+          "piece": "simple",
+          "meaning": "简单的、朴素的",
+          "en": "simple"
+        },
+        {
+          "piece": "-ment",
+          "meaning": "副词后缀（……地）",
+          "en": "-ly"
+        }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "simply",
+        "note": "完全同源对应！既可修饰生活方式「简朴地（vivre simplement）」，也可表示解释原因「只不过、仅仅是（tout simplement）」。"
+      }
+    ],
+    "memoryImage": "因为 simple 天然以 -e 结尾，直接贴上 -ment 成为 simplement：一顿简简单单的午饭（déjeuner simplement），或者一句干脆的解释（C’est tout simplement magnifique 简直美极了）。",
+    "simpleTip": "超高频地道加强搭配：tout simplement（简简单单就是、简直就是、只不过是）。",
+    "family": [
+      {
+        "word": "simple",
+        "zh": "简单的、朴素的",
+        "note": "形容词原词"
+      },
+      {
+        "word": "seulement",
+        "zh": "只、仅仅",
+        "note": "表「只是」时的近义副词"
+      }
+    ]
+  }
+}

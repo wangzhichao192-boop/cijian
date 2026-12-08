@@ -1,0 +1,572 @@
+{
+  "bière": {
+    "pos": "名词·阴性",
+    "connection": "日常高频指「啤酒」（可数点一杯 une bière，不可数喝一些 de la bière）；法语另有一个同形异源的阴性名词 une bière，专指「棺材、灵柩」。",
+    "senses": [
+      {
+        "meaning": "啤酒（可数表一杯/一瓶，不可数用部分冠词 de la bière）",
+        "pattern": "une bière (pression / blonde / brune) / boire de la bière",
+        "fr": "Après la promenade, nous avons bu une bière bien fraîche en terrasse.",
+        "zh": "散步回来后，我们在露台上喝了一杯冰爽的啤酒。",
+        "form": "bière"
+      },
+      {
+        "meaning": "（同形异源，较正式）棺材、灵柩",
+        "pattern": "la mise en bière（入殓）",
+        "fr": "La famille s’est réunie en silence avant la mise en bière.",
+        "zh": "入殓前，家人静静地聚在了一起。",
+        "form": "bière"
+      }
+    ]
+  },
+  "billet": {
+    "pos": "名词·阳性",
+    "connection": "源自古法语「一小张凭证纸条」：凭它乘长途车、坐飞机或进场看演出是「车票/门票」，凭它付钱是「纸币钞票」，写几行文字则是「便条/博客文章」。",
+    "senses": [
+      {
+        "meaning": "车票、机票、门票（长途交通、博物馆、演出等）",
+        "pattern": "un billet de train / d’avion / de concert / un billet aller-retour",
+        "fr": "J’ai réservé mon billet de train pour Lyon deux semaines à l’avance.",
+        "zh": "我提前两周订好了去里昂的火车票。",
+        "form": "billet"
+      },
+      {
+        "meaning": "纸币、钞票（billet de banque 的简称，对应硬币 pièce）",
+        "pattern": "un billet de dix / vingt euros / payer en billets",
+        "fr": "Désolé, je n’ai qu’un billet de cinquante euros sur moi.",
+        "zh": "不好意思，我身上只有一张五十欧元的纸币。",
+        "form": "billet"
+      },
+      {
+        "meaning": "便条、短简；博客文章、专栏短评",
+        "pattern": "un billet de blog / un billet doux（情书小纸条）",
+        "fr": "Chaque dimanche, elle publie un nouveau billet de voyage sur son blog.",
+        "zh": "每个周日，她都会在博客上发表一篇新的旅行短文。",
+        "form": "billet"
+      }
+    ]
+  },
+  "biologie": {
+    "pos": "名词·阴性",
+    "connection": "由希腊词根「生命 + 学科」构成，专指研究生命现象的「生物学/生物课」（不指活生生的单个生物体），在医疗场景中也指「医学化验检验」。",
+    "senses": [
+      {
+        "meaning": "生物学、生命科学；生物课（口语常简称 la bio）",
+        "pattern": "étudier la biologie / un cours de biologie / un professeur de biologie",
+        "fr": "Ma sœur adore la biologie et souhaite travailler dans la recherche.",
+        "zh": "我妹妹非常喜欢生物学，希望以后从事科研工作。",
+        "form": "biologie"
+      },
+      {
+        "meaning": "（医学）生物化验、临床检验",
+        "pattern": "un laboratoire de biologie médicale（医学检验中心）",
+        "fr": "Je dois passer au laboratoire de biologie demain matin pour une prise de sang.",
+        "zh": "我明天早上得去医学检验中心抽血化验。",
+        "form": "biologie"
+      }
+    ]
+  },
+  "bœuf": {
+    "pos": "名词·阳性",
+    "connection": "源自拉丁语「公牛」：既指农田里的阉公牛（复数 des bœufs 读 [bø]），也指餐桌上的牛肉（du bœuf）；口语里还衍生出「极强、轰动」与乐手「即兴合奏」。",
+    "senses": [
+      {
+        "meaning": "牛肉（烹饪食材，常配部分冠词 du bœuf）",
+        "pattern": "du bœuf / un steak de bœuf / un bœuf bourguignon",
+        "fr": "Ce soir, mon grand-père prépare un bœuf bourguignon qui mijote depuis midi.",
+        "zh": "今晚我爷爷做勃艮第红酒炖牛肉，从中午就开始慢炖了。",
+        "form": "bœuf"
+      },
+      {
+        "meaning": "阉公牛、耕牛（单数读 [bœf]，复数 des bœufs 读 [bø]）",
+        "pattern": "un bœuf / des bœufs",
+        "fr": "Autrefois, les paysans utilisaient des bœufs pour labourer les champs.",
+        "zh": "从前，农民用耕牛来犁地。",
+        "form": "bœufs"
+      },
+      {
+        "meaning": "（口语）乐手即兴合奏；惊人的、轰动的（作修饰语）",
+        "pattern": "faire un bœuf（即兴合奏）/ un succès ou un effet bœuf（大获成功/轰动效果）",
+        "fr": "Après le concert, les musiciens ont fait un bœuf dans le petit café voisin.",
+        "zh": "音乐会结束后，乐手们在隔壁小咖啡馆里来了一场即兴合奏。",
+        "form": "bœuf"
+      }
+    ]
+  },
+  "bois": {
+    "pos": "名词·阳性",
+    "connection": "源于日耳曼语「树林」：一片树木组成「小树林」，砍下来做家具或燃料的材料仍叫「木头、木材」，进而比喻形状如树枝分叉的「鹿角」与「木管乐器」。",
+    "senses": [
+      {
+        "meaning": "木头、木材、木柴（不可数，表材质用 en bois）",
+        "pattern": "du bois / en bois / du bois de chauffage",
+        "fr": "Ils ont acheté une grande table en bois pour la salle à manger.",
+        "zh": "他们给餐厅买了一张大木桌。",
+        "form": "bois"
+      },
+      {
+        "meaning": "小树林、林地（可数，规模通常小于 forêt）",
+        "pattern": "un bois / se promener dans les bois",
+        "fr": "En automne, nous aimons marcher dans le bois près du village.",
+        "zh": "秋天的时候，我们喜欢在村子附近的小树林里散步。",
+        "form": "bois"
+      },
+      {
+        "meaning": "（复数）鹿角；管弦乐团的木管乐器组",
+        "pattern": "les bois d’un cerf / jouer des bois",
+        "fr": "Nous avons aperçu un grand cerf avec de magnifiques bois au bord du chemin.",
+        "zh": "我们在小路边瞥见了一只长着漂亮鹿角的大公鹿。",
+        "form": "bois"
+      }
+    ]
+  },
+  "boîte": {
+    "pos": "名词·阴性",
+    "connection": "核心画面是「有固定边界、能装东西的硬质容器」：从盒子、信箱、罐头出发，法语口语把它幽默地引申为装上班族的「公司」和装舞客的「夜店」。",
+    "senses": [
+      {
+        "meaning": "盒子、箱子、匣子；信箱、电子收件箱",
+        "pattern": "une boîte en carton / une boîte aux lettres / une boîte mail",
+        "fr": "Peux-tu vérifier la boîte aux lettres en rentrant de la boulangerie ?",
+        "zh": "你从面包店回来时能顺便看看信箱吗？",
+        "form": "boîte"
+      },
+      {
+        "meaning": "罐头、金属罐；一盒/一罐的量",
+        "pattern": "une boîte de conserve / une boîte de chocolats / en boîte",
+        "fr": "Il me reste deux boîtes de tomates pour préparer la sauce ce soir.",
+        "zh": "我还剩两罐番茄，今晚正好拿来做酱汁。",
+        "form": "boîtes"
+      },
+      {
+        "meaning": "（口语）公司、单位、企业",
+        "pattern": "travailler dans une grande / petite boîte",
+        "fr": "Mon frère vient de changer de travail pour rejoindre une petite boîte à Nantes.",
+        "zh": "我哥哥刚换了工作，去了南特的一家小公司。",
+        "form": "boîte"
+      },
+      {
+        "meaning": "（口语）夜店、舞厅（boîte de nuit 的简称）",
+        "pattern": "une boîte de nuit / aller en boîte / sortir en boîte",
+        "fr": "Samedi soir, mes amis sont sortis en boîte jusqu’à trois heures du matin.",
+        "zh": "周六晚上，我的朋友们去夜店玩到了凌晨三点。",
+        "form": "boîte"
+      }
+    ]
+  },
+  "bol": {
+    "pos": "名词·阳性",
+    "connection": "餐具义借自英语 bowl，指无把手的大圆碗及「一碗的量」（引申出 un bol d’air「一口新鲜空气」）；口语中另有常见俚语义「运气」。",
+    "senses": [
+      {
+        "meaning": "碗、大圆碗；一碗的量（以及固定搭配 un bol d’air 透透气）",
+        "pattern": "un bol de café / de céréales / de soupe / prendre un bol d’air",
+        "fr": "Chaque matin, elle boit un grand bol de thé chaud avec une tartine.",
+        "zh": "每天早上，她都会喝一大碗热茶配一片涂酱面包。",
+        "form": "bol"
+      },
+      {
+        "meaning": "（口语）运气、好运（尤常用于否定 pas de bol「真倒霉」）",
+        "pattern": "avoir du bol / ne pas avoir de bol / Pas de bol !",
+        "fr": "Tu as vraiment eu du bol de trouver une place juste devant la gare !",
+        "zh": "你正好在火车站门口找到车位，运气真是太好了！",
+        "form": "bol"
+      }
+    ]
+  },
+  "bombe": {
+    "pos": "名词·阴性",
+    "connection": "源自表示「轰鸣巨响」的词根：核心指「炸弹」与令人震惊的重磅消息；也因高压喷射特征用于各种「气雾喷雾罐」，口语更用来形容飞快速度或惊艳美人。",
+    "senses": [
+      {
+        "meaning": "炸弹、爆炸物；（比喻）重磅震惊的消息",
+        "pattern": "une bombe / faire l’effet d’une bombe",
+        "fr": "L’annonce de sa démission a fait l’effet d’une bombe dans toute l’entreprise.",
+        "zh": "他辞职的消息在整个公司引发了重磅轰动。",
+        "form": "bombe"
+      },
+      {
+        "meaning": "喷雾罐、气雾罐（装有加压喷射液体的罐子）",
+        "pattern": "une bombe de peinture（喷漆罐）/ une bombe aérosol / anti-moustiques",
+        "fr": "L’artiste utilise plusieurs bombes de peinture pour créer cette fresque murale.",
+        "zh": "这位艺术家用了好几罐喷漆来创作这幅壁画。",
+        "form": "bombes"
+      },
+      {
+        "meaning": "（口语）极迷人的大美人；固定短语 à toute bombe（飞快地、全速地）",
+        "pattern": "rouler / arriver à toute bombe / être une vraie bombe",
+        "fr": "Il est arrivé à toute bombe à vélo pour ne pas rater le début du film.",
+        "zh": "他骑车风驰电掣地赶过来，免得错过电影开场。",
+        "form": "bombe"
+      }
+    ]
+  },
+  "bonbon": {
+    "pos": "名词·阳性 / 副词（口语）",
+    "connection": "叠说两个 bon（好吃的）构成「糖果」；在日常口语里与动词 coûter 搭配，转作副词形容「贵得要命」。",
+    "senses": [
+      {
+        "pos": "名词·阳性",
+        "meaning": "糖果（软糖、硬糖、水果糖等统称，常作复数 des bonbons）",
+        "pattern": "un bonbon / un paquet de bonbons / manger des bonbons",
+        "fr": "Les enfants ont reçu plein de bonbons à la fin de la fête d’anniversaire.",
+        "zh": "生日派对结束时，孩子们收到了好多糖果。",
+        "form": "bonbons"
+      },
+      {
+        "pos": "副词",
+        "meaning": "（口语）很贵、花一大笔钱（固定搭配 coûter bonbon）",
+        "pattern": "coûter bonbon（贵得肉疼）",
+        "fr": "Réparer cette vieille voiture au garage m’a coûté bonbon.",
+        "zh": "把这辆老车送去修车行修，花了我一大笔钱。",
+        "form": "bonbon"
+      }
+    ]
+  },
+  "bord": {
+    "pos": "名词·阳性",
+    "connection": "源自「船舷、侧沿」：往外看是物体的「边缘」和水陆相接的「海边/湖边」，往里跨就是「在船上/飞机上（à bord）」，抽象化则表示「濒临某种状态（au bord de）」。",
+    "senses": [
+      {
+        "meaning": "边缘、边沿、沿口（桌子、杯口、道路等的外缘）",
+        "pattern": "le bord de la table / au bord de la route / le bord du verre",
+        "fr": "Ne pose pas ta tasse trop près du bord de la table, elle va tomber.",
+        "zh": "别把杯子放得离桌边太近，会掉下去的。",
+        "form": "bord"
+      },
+      {
+        "meaning": "水边、岸边（海边、湖边、河畔）",
+        "pattern": "au bord de la mer / au bord du lac / au bord de la rivière",
+        "fr": "Nous avons pique-niqué au bord du lac sous les grands arbres.",
+        "zh": "我们在大树下的湖边野餐了。",
+        "form": "bord"
+      },
+      {
+        "meaning": "船上、飞机上、车内（交通工具内部）",
+        "pattern": "à bord (de) / monter à bord / un tableau de bord（仪表盘）",
+        "fr": "Tous les passagers sont déjà montés à bord avant le départ du bateau.",
+        "zh": "开船前，所有乘客都已经登船了。",
+        "form": "bord"
+      },
+      {
+        "meaning": "濒临、快要、接近（抽象状态的临界点）",
+        "pattern": "être au bord des larmes / au bord de l’épuisement / au bord de la crise",
+        "fr": "À la fin de ce film très émouvant, toute la salle était au bord des larmes.",
+        "zh": "这部感人电影结束时，全场观众都快感动落泪了。",
+        "form": "bord"
+      }
+    ]
+  },
+  "bouche": {
+    "pos": "名词·阴性",
+    "connection": "以人的「嘴、口腔」为核心，既生出大量饮食与表情习语，也借「吞吐通道」的意象指地铁站出入口、通风口以及人际间的口耳相传。",
+    "senses": [
+      {
+        "meaning": "嘴、口腔（人的嘴；常见于饮食与表情习语）",
+        "pattern": "ouvrir la bouche / avoir l’eau à la bouche（垂涎欲滴）/ rester bouche bée（目瞪口呆）",
+        "fr": "L’odeur de ce pain tout chaud me donne vraiment l’eau à la bouche.",
+        "zh": "这刚出炉的面包香味真是让我垂涎欲滴。",
+        "form": "bouche"
+      },
+      {
+        "meaning": "出入口、开口（地铁口、通风口、消防栓口等）",
+        "pattern": "une bouche de métro（地铁口）/ une bouche d’aération / d’incendie",
+        "fr": "Retrouvons-nous à dix-huit heures juste devant la bouche de métro.",
+        "zh": "我们晚上六点就在地铁口正前方碰面吧。",
+        "form": "bouche"
+      },
+      {
+        "meaning": "口碑、口耳相传（复合词 le bouche-à-oreille）",
+        "pattern": "le bouche-à-oreille / de bouche à oreille",
+        "fr": "Ce petit restaurant ne fait pas de publicité, il marche grâce au bouche-à-oreille.",
+        "zh": "这家小餐馆不做广告，全靠大家口耳相传。",
+        "form": "bouche-à-oreille"
+      }
+    ]
+  },
+  "boucherie": {
+    "pos": "名词·阴性",
+    "connection": "由肉贩（boucher）加店铺后缀 -erie 构成，日常指街边肉店或超市鲜肉区，也指肉贩行业，引申则可比喻惨烈的屠杀场面。",
+    "senses": [
+      {
+        "meaning": "肉店、肉铺；超市生鲜肉类区",
+        "pattern": "aller à la boucherie / le rayon boucherie",
+        "fr": "Je passe à la boucherie du quartier acheter du rôti pour dimanche.",
+        "zh": "我去街区肉店买块烤肉，周日吃。",
+        "form": "boucherie"
+      },
+      {
+        "meaning": "屠宰业、肉铺行业",
+        "pattern": "travailler dans la boucherie / un apprentissage en boucherie",
+        "fr": "Son oncle travaille dans la boucherie depuis plus de trente ans.",
+        "zh": "他叔叔干肉铺这行已经三十多年了。",
+        "form": "boucherie"
+      },
+      {
+        "meaning": "（比喻、较口语或新闻）大屠杀、血腥惨剧、一片狼藉",
+        "pattern": "une vraie boucherie",
+        "fr": "Ce livre d’histoire décrit la boucherie des tranchées pendant la guerre.",
+        "zh": "这本历史书描写了战争期间战壕里的惨烈屠杀。",
+        "form": "boucherie"
+      }
+    ]
+  },
+  "été": {
+    "pos": "名词·阳性 / 动词·过去分词",
+    "connection": "法语最常见的同形异源双胞胎：带冠词或指示词（l’été / cet été / en été）是阳性名词「夏天」，紧跟助动词 avoir（j’ai été）则是动词 être 的过去分词。",
+    "senses": [
+      {
+        "pos": "名词·阳性",
+        "meaning": "夏天、夏季（四季皆阳性，表「在夏天」用 en été）",
+        "pattern": "en été / cet été / un été chaud / les vacances d’été",
+        "fr": "En été, les journées sont longues et on dîne souvent dans le jardin.",
+        "zh": "夏天白昼很长，我们经常在花园里吃晚饭。",
+        "form": "été"
+      },
+      {
+        "pos": "动词·过去分词",
+        "meaning": "（动词 être 的过去分词）曾是、在过、去过（同形异源）",
+        "pattern": "avoir + été（如 j’ai été / il a été）",
+        "fr": "Nous avons été très heureux de revoir nos anciens camarades hier soir.",
+        "zh": "昨晚重新见到老同学，我们非常开心。",
+        "form": "été"
+      }
+    ]
+  },
+  "étranger": {
+    "pos": "形容词 / 名词·阳性 / 名词·人称",
+    "connection": "源自拉丁语「来自外面（extrā）」：作形容词表「外国的」或「与某事无关的/陌生的」；作单数定冠词名词 l’étranger 指「国外」，作人称名词 un étranger 指「外国人」或「陌生人」。",
+    "senses": [
+      {
+        "pos": "形容词",
+        "meaning": "外国的、外来的、涉外的（阴性 étrangère）",
+        "pattern": "une langue étrangère / un diplôme étranger / un pays étranger",
+        "fr": "Apprendre une langue étrangère demande surtout de la régularité.",
+        "zh": "学一门外语最重要的是持之以恒。",
+        "form": "étrangère"
+      },
+      {
+        "pos": "形容词",
+        "meaning": "与……无关的、局外的、陌生的",
+        "pattern": "être étranger / étrangère à + 名词",
+        "fr": "Il affirme être totalement étranger à cette dispute.",
+        "zh": "他声称自己与这场争执毫无关系。",
+        "form": "étranger"
+      },
+      {
+        "pos": "名词·阳性",
+        "meaning": "国外、海外（固定单数定冠词 l’étranger）",
+        "pattern": "à l’étranger（在国外/出国）/ revenir de l’étranger",
+        "fr": "Beaucoup d’étudiants choisissent de passer un semestre à l’étranger.",
+        "zh": "很多大学生选择去国外交流一个学期。",
+        "form": "étranger"
+      },
+      {
+        "pos": "名词·人称",
+        "meaning": "外国人；陌生人、外人（阴性 une étrangère）",
+        "pattern": "un étranger / une étrangère / accueillir des étrangers",
+        "fr": "Dans ce village accueillant, aucun étranger ne reste seul bien longtemps.",
+        "zh": "在这个热情好客的村子里，外地人从来不会孤单太久。",
+        "form": "étranger"
+      }
+    ]
+  },
+  "étudiant": {
+    "pos": "名词·人称 / 形容词",
+    "connection": "动词 étudier 的现在分词转化而来：作名词专指高等教育阶段的「大学生」（区别于中小学生 élève），作形容词修饰与高校校园相关的生活、城市或优惠票价。",
+    "senses": [
+      {
+        "pos": "名词·人称",
+        "meaning": "大学生、高校学生（阴性 une étudiante，表身份不加冠词）",
+        "pattern": "être étudiant(e) en + 专业 / un logement étudiant",
+        "fr": "Elle est étudiante en architecture et habite près du campus.",
+        "zh": "她是建筑系大学生，住在校园附近。",
+        "form": "étudiante"
+      },
+      {
+        "pos": "形容词",
+        "meaning": "大学生的、高校的、校园的",
+        "pattern": "la vie étudiante / une ville étudiante / un tarif étudiant（学生票价）",
+        "fr": "Ce musée propose un tarif étudiant très avantageux sur présentation de la carte.",
+        "zh": "这家博物馆凭学生证提供非常优惠的学生票价。",
+        "form": "étudiant"
+      }
+    ]
+  },
+  "europe": {
+    "pos": "名词·阴性·专名",
+    "connection": "首字母大写的阴性专有名词，地理上指「欧洲大陆」，在新闻与政治经济语境中也高频代指「欧盟与欧洲一体化整体」。",
+    "senses": [
+      {
+        "meaning": "欧洲、欧洲大陆（在/去欧洲用 en Europe）",
+        "pattern": "en Europe / d’Europe / l’Europe du Nord",
+        "fr": "Cet été, ils voyagent en train à travers plusieurs pays en Europe.",
+        "zh": "今年夏天，他们乘火车游历欧洲的几个国家。",
+        "form": "Europe"
+      },
+      {
+        "meaning": "欧盟、欧洲政治与经济共同体（新闻常见代称）",
+        "pattern": "les institutions de l’Europe / construire l’Europe",
+        "fr": "Ce débat porte sur les nouvelles règles de l’Europe en matière d’énergie.",
+        "zh": "这场讨论聚焦于欧盟在能源领域的新规。",
+        "form": "Europe"
+      }
+    ]
+  },
+  "européen": {
+    "pos": "形容词 / 名词·人称",
+    "connection": "与 Europe 配套：作形容词小写，修饰欧洲或欧盟的事物（阴性 européenne）；作人称名词首字母大写，指「欧洲人」。",
+    "senses": [
+      {
+        "pos": "形容词",
+        "meaning": "欧洲的、欧盟的（小写，阴性 européenne）",
+        "pattern": "l’Union européenne / une capitale européenne / le cinéma européen",
+        "fr": "Strasbourg accueille chaque mois les séances du Parlement européen.",
+        "zh": "斯特拉斯堡每个月都举行欧洲议会会议。",
+        "form": "européen"
+      },
+      {
+        "pos": "名词·人称",
+        "meaning": "欧洲人（首字母大写：un Européen / une Européenne）",
+        "pattern": "les Européens / un jeune Européen",
+        "fr": "De nombreux Européens aiment découvrir de nouvelles régions en train.",
+        "zh": "许多欧洲人喜欢乘火车探索新的地区。",
+        "form": "Européens"
+      }
+    ]
+  },
+  "événement": {
+    "pos": "名词·阳性",
+    "connection": "源自「走出来、发生之事」：既指自然或历史上发生的「大事、事件」（以及委婉指添丁的 heureux événement），也高频指人为筹办的文化体育「活动、盛会」。",
+    "senses": [
+      {
+        "meaning": "事件、大事（历史、新闻或生活中的重要发生；un heureux événement 喜事/生子）",
+        "pattern": "un événement historique / important / un heureux événement",
+        "fr": "Ce journal raconte les grands événements qui ont marqué le XXe siècle.",
+        "zh": "这家报纸回顾了影响二十世纪的重大历史事件。",
+        "form": "événements"
+      },
+      {
+        "meaning": "活动、盛会（有组织筹办的演出、展览、比赛、节庆）",
+        "pattern": "organiser / participer à un événement culturel / sportif",
+        "fr": "Le festival de musique est le plus grand événement culturel de la ville.",
+        "zh": "音乐节是这座城市规模最大的文化盛事。",
+        "form": "événement"
+      }
+    ]
+  },
+  "excuse": {
+    "pos": "名词·阴性",
+    "connection": "源自「摆脱指控」：单复数分工清晰——复数 excuses 多表真诚的「道歉、歉意」，单数 une excuse 则多表开脱或推辞的「借口、理由」。",
+    "senses": [
+      {
+        "meaning": "歉意、道歉（多用复数 excuses）",
+        "pattern": "présenter / faire ses excuses à qqn / Toutes mes excuses ! / accepter des excuses",
+        "fr": "Je vous présente toutes mes excuses pour ce léger retard.",
+        "zh": "对于这一点小小的迟到，我向您致以诚挚的歉意。",
+        "form": "excuses"
+      },
+      {
+        "meaning": "借口、托词、理由（多用单数 une excuse）",
+        "pattern": "trouver / inventer une excuse / une bonne ou mauvaise excuse",
+        "fr": "Il trouve toujours une bonne excuse pour ne pas faire la vaisselle.",
+        "zh": "他总能找到冠冕堂皇的借口不洗碗。",
+        "form": "excuse"
+      }
+    ]
+  },
+  "explication": {
+    "pos": "名词·阴性",
+    "connection": "字面是「把折叠缠绕的东西摊开」：对知识或步骤展开就是「讲解、说明」，探寻现象背后缘由是「原因」，两人发生误会坐下来摊开说则是「谈清楚、当面澄清」。",
+    "senses": [
+      {
+        "meaning": "解释、说明、讲解",
+        "pattern": "donner / demander une explication / une explication claire",
+        "fr": "Merci pour vos explications très claires, j’ai enfin compris la règle.",
+        "zh": "谢谢您非常清晰的讲解，我终于明白这条规则了。",
+        "form": "explications"
+      },
+      {
+        "meaning": "原因、缘由；当面摊牌、谈清楚",
+        "pattern": "trouver une explication à qqch / avoir une explication avec qqn",
+        "fr": "Après ce malentendu, ils ont eu une longue explication très calme.",
+        "zh": "那场误会之后，他们心平气和地长谈了一次把话说清楚了。",
+        "form": "explication"
+      }
+    ]
+  },
+  "exposition": {
+    "pos": "名词·阴性",
+    "connection": "核心画面是「放到外面显现」：艺术品陈列出来是「展览（口语 expo）」，事物置于阳光或风险下是「暴露、曝光」，房屋朝向太阳的一面则是「采光朝向」。",
+    "senses": [
+      {
+        "meaning": "展览、画展、博览会（口语高频简称 une expo）",
+        "pattern": "une exposition de peinture / de photos / visiter une exposition",
+        "fr": "Nous allons visiter la nouvelle exposition de photos au musée samedi.",
+        "zh": "我们周六要去博物馆看新的摄影展。",
+        "form": "exposition"
+      },
+      {
+        "meaning": "暴露、接触、曝光（阳光、噪音、风险或摄影曝光）",
+        "pattern": "l’exposition au soleil / au bruit / aux risques",
+        "fr": "Les médecins déconseillent une longue exposition au soleil à midi.",
+        "zh": "医生不建议中午长时间暴晒在阳光下。",
+        "form": "exposition"
+      },
+      {
+        "meaning": "（房屋、房间的）朝向、采光方位",
+        "pattern": "une belle exposition (plein sud / est)",
+        "fr": "Cet appartement est très lumineux grâce à son exposition plein sud.",
+        "zh": "这套公寓因为正南朝向，采光非常明亮。",
+        "form": "exposition"
+      }
+    ]
+  },
+  "fac": {
+    "pos": "名词·阴性",
+    "connection": "口语把 faculté（大学学院）截短成最利落的 fac，既泛指法国公立综合性大学校园，也指大学里的各个专业学院。",
+    "senses": [
+      {
+        "meaning": "（口语）大学、公立高校（日常替代 université）",
+        "pattern": "aller à la fac / étudier à la fac / les amis de la fac",
+        "fr": "Cette année, je vais à la fac à vélo quand il fait beau.",
+        "zh": "今年天气好的时候，我都骑自行车去大学上课。",
+        "form": "fac"
+      },
+      {
+        "meaning": "（口语）大学学院、学部（faculté 的简称）",
+        "pattern": "la fac de droit / de médecine / de lettres / de sciences",
+        "fr": "Elle s’est inscrite à la fac de médecine dès la fin du lycée.",
+        "zh": "高中一毕业，她就报读了医学院。",
+        "form": "fac"
+      }
+    ]
+  },
+  "face": {
+    "pos": "名词·阴性",
+    "connection": "核心意象是「朝向外侧、正对着的那一面」：从物体的表面、硬币正面和正面脸部出发，在现代法语中极高频地构成「在对面（en face de）」「面对（face à）」「应对（faire face à）」。",
+    "senses": [
+      {
+        "meaning": "（物体的）面、表面、一面；硬币正面",
+        "pattern": "les faces d’un cube / la face nord / jouer à pile ou face（抛硬币猜正反）",
+        "fr": "Nous avons tiré à pile ou face pour décider quel film regarder.",
+        "zh": "我们抛硬币猜正反，决定了看哪部电影。",
+        "form": "face"
+      },
+      {
+        "meaning": "正面、面部、脸（多用于正面角度 de face、面对面或成语 perdre la face；日常说人脸多用 visage）",
+        "pattern": "de face / face à face / perdre la face（丢脸）",
+        "fr": "Sur cette photo prise de face, il ressemble beaucoup à son père.",
+        "zh": "在这张正面照里，他长得非常像他爸爸。",
+        "form": "face"
+      },
+      {
+        "meaning": "对面、面对、应对（高频固定短语的核心词）",
+        "pattern": "en face de（在……对面）/ face à（面对）/ faire face à（应对、直面）",
+        "fr": "La petite boulangerie se trouve juste en face de notre immeuble.",
+        "zh": "那家小面包店就在我们这栋楼正对面。",
+        "form": "face"
+      }
+    ]
+  }
+}

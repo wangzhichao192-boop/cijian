@@ -1,0 +1,24 @@
+[
+  {
+    "key": "opérer",
+    "lemma": "opérer",
+    "pos": "动词",
+    "meaning": "动手术、施行手术；操作、实施（变革/检查）；发挥作用、见效（与 une opération 同源自拉丁语 operārī）",
+    "fr": "Le chirurgien va opérer mon grand-père mardi matin à l’hôpital.",
+    "zh": "外科医生周二早上将在医院为我爷爷动手术。",
+    "form": "opérer",
+    "forms": ["opérer", "opère", "opères", "opérons", "opérez", "opèrent", "opéré", "opérée", "opérés", "opérait"],
+    "referenceOnly": true
+  },
+  {
+    "key": "omelette",
+    "lemma": "une omelette",
+    "pos": "阴性名词",
+    "meaning": "法式煎蛋卷、炒蛋饼（常用搭配 une omelette au fromage / aux herbes；谚语 on ne fait pas d’omelette sans casser d’œufs 不打碎鸡蛋做不成煎蛋卷）",
+    "fr": "Le soir, quand je rentre tard, je prépare souvent une petite omelette aux herbes.",
+    "zh": "晚上回家晚的时候，我常常煎一份简单的香草蛋卷。",
+    "form": "omelette",
+    "forms": ["omelette", "omelettes"],
+    "referenceOnly": true
+  }
+]

@@ -1,0 +1,136 @@
+{
+  "actuel": {
+    "pos": "形容词（阴性 actuelle）",
+    "connection": "经典英法假朋友提醒：不等于英语 actual（实际的），法语 actuel 专指时间上的「当前的、目前的、现行的」。",
+    "senses": [
+      { "meaning": "目前的、当前的、现行的（≠ 英语 actual「实际的」）", "pattern": "la situation actuelle / le gouvernement actuel / à l’heure actuelle（目前）", "fr": "À l’heure actuelle, le télétravail fait partie du quotidien de nombreux salariés.", "zh": "在目前这个阶段，远程办公已经成为许多上班族的日常。", "form": "actuelle" }
+    ]
+  },
+  "actuellement": {
+    "pos": "时间副词",
+    "connection": "同样避开英语 actually（实际上）的假朋友陷阱：法语 actuellement 永远表示时间「目前、现在、眼下」（= 英语 currently）。",
+    "senses": [
+      { "meaning": "目前、现在、眼下（= currently，≠ actually）", "pattern": "actuellement / vivre actuellement à …", "fr": "Il travaille actuellement sur un documentaire consacré aux métiers d’art en Normandie.", "zh": "他目前正在制作一部关于诺曼底传统手工艺行业的纪录片。", "form": "actuellement" }
+    ]
+  },
+  "boulot": {
+    "pos": "阳性口语名词",
+    "connection": "法国人聊天时比 travail 还要高频的日常口语词「工作、活儿」（metro, boulot, dodo「地铁、上班、睡觉」形象调侃枯燥通勤生活）。",
+    "senses": [
+      { "meaning": "工作、活儿、上班（日常口语，同 travail）", "pattern": "aller au boulot / avoir du boulot / Au boulot !（干活啦！）", "fr": "Allez, fini la pause café, on se remet au boulot pour terminer ce dossier avant midi !", "zh": "好啦，喝咖啡休息结束，咱们继续干活，争取中午前搞定这份文件！", "form": "boulot" }
+    ]
+  },
+  "cela": {
+    "pos": "中性指示代词",
+    "connection": "比口语 ça 更正式书面，指代前面刚提过的一整件事、一句话或抽象概念——「这、那、这件事」（高频结构 cela fait + 时间 + que = 已经……久了）。",
+    "senses": [
+      { "meaning": "这、那、这件事（正式书面，对应口语 ça）", "pattern": "cela dépend / cela veut dire / cela fait … que（已经……了）", "fr": "Cela fait déjà trois ans que nous habitons dans ce petit quartier près du canal.", "zh": "我们搬到运河边这个小街区住已经整整三年了。", "form": "Cela" }
+    ]
+  },
+  "chaque": {
+    "pos": "泛指限定词（永远接单数名词，无复数形）",
+    "connection": "表示逐个涵盖群体中的每一个成员——「每个、每一」（永远紧接可数单数名词且不加冠词；独用作代词时须换成 chacun / chacune）。",
+    "senses": [
+      { "meaning": "每个、每一（永远接单数名词，不可单独作代词）", "pattern": "chaque jour / chaque matin / chaque année / chaque fois", "fr": "Chaque dimanche matin, les voisins se retrouvent devant la boulangerie pour discuter.", "zh": "每周日早上，邻居们都会在面包店门前碰面聊天。", "form": "Chaque" }
+    ]
+  },
+  "cheveu": {
+    "pos": "阳性名词（复数 des cheveux）",
+    "connection": "单数指「一根头发」，日常描述发型和发色几乎恒用复数 les cheveux（注意不规则复数加 x！）。",
+    "senses": [
+      { "meaning": "头发（多用复数 les cheveux）；一根头发（单数 un cheveu）", "pattern": "avoir les cheveux longs / courts / bouclés / se couper les cheveux（剪头发）", "fr": "Pour l’été, elle a décidé de se couper les cheveux beaucoup plus courts.", "zh": "为了过夏天，她决定把头发剪得短很多。", "form": "cheveux" }
+    ]
+  },
+  "confidence": {
+    "pos": "阴性名词",
+    "connection": "避开英语 confidence（自信，法语用 la confiance！）：法语 une confidence 专指悄悄托付给挚友的「私房话、心事、秘密倾诉」。",
+    "senses": [
+      { "meaning": "私房话、悄悄话、私下吐露的秘密（≠ 自信 la confiance）", "pattern": "faire une confidence à qqn（向某人吐露秘密）/ en confidence（私下里）", "fr": "Elle m’a fait une petite confidence : elle prépare en secret un voyage surprise pour son frère.", "zh": "她悄悄跟我说了个小秘密：她正偷偷给弟弟准备一场惊喜旅行。", "form": "confidence" }
+    ]
+  },
+  "content": {
+    "pos": "形容词（阴性 contente）",
+    "connection": "日常最高频的情绪词之一——「高兴的、满意的、开心的」（对某事感到高兴/满意用 être content de + 名词/不定式，接从句用 être content que + 虚拟式）。",
+    "senses": [
+      { "meaning": "高兴的、开心的、满意的", "pattern": "être content(e) de + 名词/不定式 / être content que + 虚拟式", "fr": "Je suis vraiment très contente de vous revoir tous réunis autour de cette grande table !", "zh": "看到大家重新聚在这张大餐桌旁，我真的特别开心！", "form": "contente" }
+    ]
+  },
+  "désormais": {
+    "pos": "书面时间副词",
+    "connection": "常用于正式公告、新闻和书面叙述，标示一个明确转折点——「从今以后、今后」（叙述过去则表「从那时起」），比口语 maintenant / à partir de maintenant 更郑重。",
+    "senses": [
+      { "meaning": "从今以后、今后；从那时起", "pattern": "Désormais, + 句子", "fr": "Désormais, les billets de musée peuvent aussi être présentés directement sur votre téléphone.", "zh": "从今以后，博物馆门票也可以直接在手机上出示了。", "form": "Désormais" }
+    ]
+  },
+  "dessein": {
+    "pos": "阳性书面名词",
+    "connection": "与日常高频的 un dessin（图画、素描）仅差一个 e，但意思截然不同：un dessein 指深思熟虑的「意图、目的、宏图计划」（高频短语 à dessein = 故意地）。",
+    "senses": [
+      { "meaning": "意图、目的、计谋、计划（区别 un dessin 图画）", "pattern": "un grand dessein / à dessein（故意地、有意地）", "fr": "Dans ce roman policier, l’inspecteur cherche à comprendre le véritable dessein du mystérieux inconnu.", "zh": "在这部侦探小说里，警探设法弄清那名神秘陌生人的真正意图。", "form": "dessein" }
+    ]
+  },
+  "ensuite": {
+    "pos": "时间顺承副词",
+    "connection": "叙述步骤与经过时最自然的连接词——「然后、接着、随后」（常与 d’abord 首先、puis 然后、enfin 最后搭档串联段落）。",
+    "senses": [
+      { "meaning": "然后、接着、随后", "pattern": "D’abord …, ensuite …, enfin …", "fr": "Nous visitons d’abord la cathédrale, ensuite nous déjeunons sur la petite place du marché.", "zh": "我们先参观大教堂，接着去集市小广场吃午饭。", "form": "ensuite" }
+    ]
+  },
+  "environ": {
+    "pos": "数量副词",
+    "connection": "用于时间、距离、金额或人数前后，表示估测「大约、左右」（可放数字前 environ vingt minutes，也可放数字后 vingt minutes environ）。",
+    "senses": [
+      { "meaning": "大约、左右（修饰数量、时间、距离）", "pattern": "environ + 数字 / 数字 + environ", "fr": "La marche jusqu’au refuge en montagne dure environ deux heures à un rythme tranquille.", "zh": "按悠闲的步速走到山间木屋大约需要两个小时。", "form": "environ" }
+    ]
+  },
+  "environs": {
+    "pos": "阳性复数名词",
+    "connection": "恒用复数 les environs，专指一座城市或村庄外围的「周边地区、郊区一带、附近」（类似 les alentours）。",
+    "senses": [
+      { "meaning": "附近、周边地区、近郊（恒用复数）", "pattern": "les environs de + 城市 / dans les environs（在附近一带）", "fr": "Les environs de Dijon sont célèbres dans le monde entier pour leurs vignobles historiques.", "zh": "第戎周边地区以其历史悠久的葡萄园闻名世界。", "form": "environs" }
+    ]
+  },
+  "licencier": {
+    "pos": "第一组及物动词",
+    "connection": "法国职场新闻常见动词，专指雇主因经济或过失原因正式「解雇、裁员、辞退员工」（对应名词 un licenciement 裁员/解雇；切勿按英语 license 误解为发执照！）。",
+    "senses": [
+      { "meaning": "解雇、辞退、裁员（≠ 英语 license 颁发执照）", "pattern": "licencier un employé / un salarié", "fr": "En France, une entreprise doit suivre une procédure très stricte avant de licencier un salarié.", "zh": "在法国，企业在解雇一名员工之前必须遵循非常严格的法律程序。", "form": "licencier" }
+    ]
+  },
+  "citerne": {
+    "pos": "阴性名词",
+    "connection": "指用来储存雨水、饮用水或燃料的大型封闭「蓄水罐、储液槽」，也常组合为 un camion-citerne（运水车/油罐车）。",
+    "senses": [
+      { "meaning": "蓄水罐、储液槽；运水罐/油罐车（camion-citerne）", "pattern": "une citerne d’eau de pluie / un camion-citerne", "fr": "Ils ont installé une grande citerne dans le jardin pour arroser le potager avec l’eau de pluie.", "zh": "他们在花园里装了一个大蓄水罐，好用来收集雨水浇菜园。", "form": "citerne" }
+    ]
+  },
+  "déficience": {
+    "pos": "阴性书面名词",
+    "connection": "医学、教育与技术报告常用词，指身体机能、营养或系统运转中的「缺陷、不足、功能障碍」（如 déficience visuelle 视力障碍）。",
+    "senses": [
+      { "meaning": "缺陷、不足、功能障碍", "pattern": "une déficience visuelle / auditive / technique", "fr": "Ce nouveau musée propose des parcours adaptés aux visiteurs ayant une déficience visuelle.", "zh": "这座新博物馆为有视力障碍的参观者提供了无障碍导览路线。", "form": "déficience" }
+    ]
+  },
+  "confort": {
+    "pos": "阳性名词",
+    "connection": "日常指居住、交通或衣物带来的物质「舒适、舒适度、便利设施」（tout confort 设施齐全），区别心理安慰（le réconfort）。",
+    "senses": [
+      { "meaning": "舒适、舒适度、便利居住条件（≠ 心理安慰 le réconfort）", "pattern": "le confort moderne / tout confort（设施齐全）/ pour votre confort", "fr": "Les nouveaux trains régionaux offrent beaucoup plus de confort et des prises à chaque siège.", "zh": "新型大区列车舒适度提升了很多，每个座位都配有电源插座。", "form": "confort" }
+    ]
+  },
+  "retrouver": {
+    "pos": "第一组及物动词 / 代词式 se retrouver",
+    "connection": "由 re-（重新）+ trouver（找到）构成，既指失物、状态或记忆的「失而复得/找回」，也高频用于与约好的亲友「碰面、汇合、重逢」。",
+    "senses": [
+      { "meaning": "重新找到、找回（失物）；恢复（精力、平静、健康）", "pattern": "retrouver ses clés / retrouver le calme / retrouver son chemin", "fr": "J’ai enfin retrouvé mes clés dans la poche de mon manteau d’hiver.", "zh": "我终于在冬大衣的口袋里找回了我的钥匙。", "form": "retrouvé" },
+      { "meaning": "与（约好的亲友）碰面、汇合、重逢；处于某境地（se retrouver）", "pattern": "retrouver des amis / se retrouver à + 地点（碰头、集合）", "fr": "On se retrouve devant l’entrée du cinéma à dix-neuf heures trente ?", "zh": "我们晚上七点半在电影院入口前碰面好吗？", "form": "retrouve" }
+    ]
+  },
+  "cou": {
+    "pos": "阳性名词（注意区分同音词 un coup 击打/一下）",
+    "connection": "指连接头与肩膀的「脖子、颈部」，读音 [ku] 与 un coup（击打、一次）和 le coût（成本）完全相同，拼写无尾辅音。",
+    "senses": [
+      { "meaning": "脖子、颈部", "pattern": "autour du cou（绕在脖子上）/ avoir mal au cou（脖子疼）", "fr": "Enroule bien cette écharpe en laine autour de ton cou avant de sortir dans le vent froid.", "zh": "迎着冷风出门前，把这条羊毛围巾好好绕在脖子上。", "form": "cou" }
+    ]
+  }
+}

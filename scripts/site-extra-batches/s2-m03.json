@@ -1,0 +1,262 @@
+[
+  {
+    "key": "anormal",
+    "lemma": "anormal",
+    "pos": "形容词",
+    "meaning": "反常的、不正常的（阴性 anormale，阳性复数 anormaux）",
+    "fr": "Il fait vingt-cinq degrés en février, cette chaleur est vraiment anormale.",
+    "zh": "二月份竟然有二十五度，这种炎热实在反常。",
+    "form": "anormale",
+    "forms": ["anormal", "anormale", "anormaux", "anormales"]
+  },
+  {
+    "key": "arabe",
+    "lemma": "arabe",
+    "pos": "形容词 / 阳性名词",
+    "meaning": "阿拉伯的、阿拉伯语的；阿拉伯语（l’arabe）",
+    "fr": "Mon voisin parle couramment le français, l’anglais et l’arabe.",
+    "zh": "我的邻居法语、英语和阿拉伯语都说得很流利。",
+    "form": "arabe",
+    "forms": ["arabe", "arabes"]
+  },
+  {
+    "key": "célibataire",
+    "lemma": "célibataire",
+    "pos": "形容词 / 名词",
+    "meaning": "单身的、未婚的；单身人士",
+    "fr": "Mon frère aîné est encore célibataire et aime beaucoup voyager seul.",
+    "zh": "我哥哥目前还是单身，特别喜欢独自旅行。",
+    "form": "célibataire",
+    "forms": ["célibataire", "célibataires"]
+  },
+  {
+    "key": "de même",
+    "lemma": "de même",
+    "pos": "固定表达",
+    "meaning": "同样地、也一样（常用于衔接同类情况或礼貌回祝）",
+    "fr": "Passez un très bon week-end ! — Merci beaucoup, de même pour vous !",
+    "zh": "祝您周末愉快！——非常感谢，也祝您一样愉快！",
+    "form": "de même",
+    "forms": ["de même"]
+  },
+  {
+    "key": "divorcé",
+    "lemma": "divorcé",
+    "pos": "形容词 / 名词",
+    "meaning": "离异的、离婚的（divorcer 的过去分词）",
+    "fr": "Ses parents sont divorcés, mais ils s’entendent toujours très bien.",
+    "zh": "他的父母离异了，但彼此相处得依然很好。",
+    "form": "divorcés",
+    "forms": ["divorcé", "divorcée", "divorcés", "divorcées"]
+  },
+  {
+    "key": "énumérer",
+    "lemma": "énumérer",
+    "pos": "动词",
+    "meaning": "列举、逐一数出（源自拉丁语 numerus 数字）",
+    "fr": "Le guide a énuméré les cinq monuments incontournables de la ville.",
+    "zh": "导游一一列举了这座城市必看的五座古迹。",
+    "form": "énuméré",
+    "forms": ["énumérer", "énumère", "énumères", "énumérons", "énumérez", "énumèrent", "énuméré"]
+  },
+  {
+    "key": "immoral",
+    "lemma": "immoral",
+    "pos": "形容词",
+    "meaning": "不道德的、违背伦理的（阴性 immorale，阳性复数 immoraux）",
+    "fr": "Beaucoup de citoyens jugent cette pratique commerciale profondément immorale.",
+    "zh": "许多公民认为这种商业做法极不道德。",
+    "form": "immorale",
+    "forms": ["immoral", "immorale", "immoraux", "immorales"]
+  },
+  {
+    "key": "islam",
+    "lemma": "l’islam",
+    "pos": "阳性名词",
+    "meaning": "伊斯兰教",
+    "fr": "Ce cours d’histoire présente les grandes étapes de la naissance de l’islam.",
+    "zh": "这门历史课介绍了伊斯兰教诞生的主要阶段。",
+    "form": "islam",
+    "forms": ["islam"]
+  },
+  {
+    "key": "islamique",
+    "lemma": "islamique",
+    "pos": "形容词",
+    "meaning": "伊斯兰教的、伊斯兰的（多用于宗教、艺术、历史等语境）",
+    "fr": "Le musée du Louvre possède une très riche collection d’art islamique.",
+    "zh": "卢浮宫博物馆收藏着极其丰富的伊斯兰艺术品。",
+    "form": "islamique",
+    "forms": ["islamique", "islamiques"]
+  },
+  {
+    "key": "magnifiquement",
+    "lemma": "magnifiquement",
+    "pos": "副词",
+    "meaning": "极其出色地、美妙绝伦地",
+    "fr": "Cette vieille maison en pierre a été magnifiquement rénovée.",
+    "zh": "这座古老的石砌房子翻修得美极了。",
+    "form": "magnifiquement",
+    "forms": ["magnifiquement"]
+  },
+  {
+    "key": "méchant",
+    "lemma": "méchant",
+    "pos": "形容词",
+    "meaning": "凶恶的、刻薄的、恶意的；淘气的（阴性 méchante）",
+    "fr": "Ne t’inquiète pas, ce gros chien n’est pas méchant du tout.",
+    "zh": "别担心，这只大狗一点也不凶。",
+    "form": "méchant",
+    "forms": ["méchant", "méchante", "méchants", "méchantes"]
+  },
+  {
+    "key": "médicalement",
+    "lemma": "médicalement",
+    "pos": "副词",
+    "meaning": "在医学上、从医疗角度来看",
+    "fr": "Le repos complet est médicalement conseillé après cette opération.",
+    "zh": "这次手术后，从医学角度建议充分静养。",
+    "form": "médicalement",
+    "forms": ["médicalement"]
+  },
+  {
+    "key": "merveilleusement",
+    "lemma": "merveilleusement",
+    "pos": "副词",
+    "meaning": "绝妙地、好极了、极其美妙地",
+    "fr": "Ces deux jeunes musiciens jouent merveilleusement bien ensemble.",
+    "zh": "这两位年轻乐手合奏得美妙极了。",
+    "form": "merveilleusement",
+    "forms": ["merveilleusement"]
+  },
+  {
+    "key": "métropole",
+    "lemma": "une métropole",
+    "pos": "阴性名词",
+    "meaning": "大都会、大都市；法国欧洲本土（相对海外省）",
+    "fr": "Lyon est devenue une grande métropole culturelle et économique.",
+    "zh": "里昂已成为一座重要的文化与经济大都会。",
+    "form": "métropole",
+    "forms": ["métropole", "métropoles"]
+  },
+  {
+    "key": "minimal",
+    "lemma": "minimal",
+    "pos": "形容词",
+    "meaning": "最小的、最低限度的（阴性 minimale，阳性复数 minimaux）",
+    "fr": "Pour cette randonnée, un équipement minimal suffit largement.",
+    "zh": "这次徒步只需要最基础的装备就绰绰有余。",
+    "form": "minimal",
+    "forms": ["minimal", "minimale", "minimaux", "minimales"]
+  },
+  {
+    "key": "mœurs",
+    "lemma": "les mœurs",
+    "pos": "阴性复数名词",
+    "meaning": "风俗习惯、社会风尚、习俗（源自拉丁语 mōrēs）",
+    "fr": "Les romans du XIXe siècle décrivent très finement les mœurs de leur époque.",
+    "zh": "19 世纪的小说非常细腻地描绘了当时的社会风尚。",
+    "form": "mœurs",
+    "forms": ["mœurs"]
+  },
+  {
+    "key": "mondain",
+    "lemma": "mondain",
+    "pos": "形容词",
+    "meaning": "上流社交界的、应酬的、世俗的（阴性 mondaine；切勿与 mondial「全球的」混淆）",
+    "fr": "Il préfère les dîners entre amis proches aux grandes soirées mondaines.",
+    "zh": "比起盛大的上流社交晚宴，他更喜欢和挚友吃顿家常饭。",
+    "form": "mondaines",
+    "forms": ["mondain", "mondaine", "mondains", "mondaines"]
+  },
+  {
+    "key": "mondialement",
+    "lemma": "mondialement",
+    "pos": "副词",
+    "meaning": "全世界地、举世地（高频搭配 mondialement connu 举世闻名）",
+    "fr": "La cuisine lyonnaise est mondialement reconnue pour sa richesse.",
+    "zh": "里昂美食因其丰富精致而举世闻名。",
+    "form": "mondialement",
+    "forms": ["mondialement"]
+  },
+  {
+    "key": "moralement",
+    "lemma": "moralement",
+    "pos": "副词",
+    "meaning": "在道德上；在精神上",
+    "fr": "Ses amis l’ont soutenu moralement tout au long de cette année difficile.",
+    "zh": "在艰难的这一年里，朋友们一直在精神上支持着他。",
+    "form": "moralement",
+    "forms": ["moralement"]
+  },
+  {
+    "key": "noirceur",
+    "lemma": "la noirceur",
+    "pos": "阴性名词",
+    "meaning": "漆黑、黑暗；阴暗面、险恶",
+    "fr": "Une petite lampe éclairait à peine la noirceur du couloir.",
+    "zh": "一盏小灯勉强照亮了走廊的漆黑。",
+    "form": "noirceur",
+    "forms": ["noirceur", "noirceurs"]
+  },
+  {
+    "key": "oralement",
+    "lemma": "oralement",
+    "pos": "副词",
+    "meaning": "口头地、口头上",
+    "fr": "Le professeur nous a expliqué la consigne oralement avant l’exercice.",
+    "zh": "老师在练习前口头向我们讲解了题目要求。",
+    "form": "oralement",
+    "forms": ["oralement"]
+  },
+  {
+    "key": "orateur",
+    "lemma": "un orateur",
+    "pos": "阳性名词",
+    "meaning": "演说家、演讲者、发言人（阴性 une oratrice）",
+    "fr": "L’orateur a captivé toute la salle dès ses premières phrases.",
+    "zh": "演讲者刚说出头几句话就抓住了全场的注意力。",
+    "form": "orateur",
+    "forms": ["orateur", "orateurs", "oratrice", "oratrices"]
+  },
+  {
+    "key": "ordinaire",
+    "lemma": "ordinaire",
+    "pos": "形容词",
+    "meaning": "普通的、寻常的、平凡的（固定短语 d’ordinaire 通常）",
+    "fr": "C’était un mardi tout à fait ordinaire, sans rien de particulier.",
+    "zh": "那是一个再普通不过的星期二，没什么特别的事。",
+    "form": "ordinaire",
+    "forms": ["ordinaire", "ordinaires"]
+  },
+  {
+    "key": "psychologique",
+    "lemma": "psychologique",
+    "pos": "形容词",
+    "meaning": "心理的、心理学的",
+    "fr": "Ce film est un portrait psychologique très juste d’une famille moderne.",
+    "zh": "这部电影对现代家庭做了极其精准的心理刻画。",
+    "form": "psychologique",
+    "forms": ["psychologique", "psychologiques"]
+  },
+  {
+    "key": "tout de même",
+    "lemma": "tout de même",
+    "pos": "固定表达",
+    "meaning": "尽管如此、毕竟、还是（与 quand même 近义，略偏正式）",
+    "fr": "Le vent soufflait fort, mais nous avons tout de même continué la promenade.",
+    "zh": "风刮得很大，不过我们还是继续往前散步了。",
+    "form": "tout de même",
+    "forms": ["tout de même"]
+  },
+  {
+    "key": "urbain",
+    "lemma": "urbain",
+    "pos": "形容词",
+    "meaning": "城市的、市区的（阴性 urbaine，反义 rural 乡村的）",
+    "fr": "Le vélo devient un moyen de transport urbain de plus en plus populaire.",
+    "zh": "自行车正成为越来越受欢迎的城市交通方式。",
+    "form": "urbain",
+    "forms": ["urbain", "urbaine", "urbains", "urbaines"]
+  }
+]

@@ -1,0 +1,174 @@
+{
+  "avant": {
+    "pos": "介词 / 副词 / 阳性名词",
+    "connection": "核心意象是「在时间或次序上靠前」：作介词接时间或动作（avant de + 不定式），作副词表「以前、提前」，作名词指车辆或船只的「前部」。",
+    "senses": [
+      { "pos": "介词", "meaning": "在……之前（时间或先后顺序；接动词用 avant de）", "pattern": "avant + 名词 / avant de + 不定式 / avant que + 虚拟式", "fr": "Vérifie bien que tu as tes clés avant de fermer la porte.", "zh": "关门前仔细检查一下你带钥匙了没有。", "form": "avant" },
+      { "pos": "副词", "meaning": "从前、以前、事先、提前", "pattern": "avant / comme avant（像从前一样）", "fr": "Avant, ce quartier était beaucoup plus calme le week-end.", "zh": "以前这个街区周末比现在安静多了。", "form": "Avant" },
+      { "pos": "名词·阳性", "meaning": "（车、船等的）前部、前方；向前（en avant）", "pattern": "à l’avant de / aller de l’avant", "fr": "J’aime bien m’asseoir à l’avant du bus pour voir la route.", "zh": "我喜欢坐在公交车前排看路。", "form": "avant" }
+    ]
+  },
+  "avec": {
+    "pos": "介词",
+    "connection": "核心意象是「伴随在一起」，由此分出同行的人、使用的工具、附带的特征与做事的态度方式。",
+    "senses": [
+      { "meaning": "和、跟……一起（陪伴或共同参与）", "pattern": "avec + 人", "fr": "Dimanche, je vais déjeuner chez mes parents avec mon frère.", "zh": "周日我要和哥哥一起去爸妈家吃午饭。", "form": "avec" },
+      { "meaning": "用、借助（工具或手段）", "pattern": "avec + 工具/器物", "fr": "Il dessine toujours ses croquis avec un simple crayon noir.", "zh": "他总是用一支普通的黑铅笔画草图。", "form": "avec" },
+      { "meaning": "带有、配有；以……态度/方式", "pattern": "avec + 特征名词 / avec plaisir / avec soin", "fr": "Je prends un grand thé vert avec un peu de citron, s’il vous plaît.", "zh": "请问我要一大杯绿茶加一点柠檬。", "form": "avec" }
+    ]
+  },
+  "bien": {
+    "pos": "副词 / 阳性名词",
+    "connection": "核心价值是「良好、到位」：修饰动词表「做好/顺利」，修饰形容词/动词表「很/确实」，搭配 être 表「舒适/合适」，名词化 le bien 则指「善/益处/财产」。",
+    "senses": [
+      { "pos": "副词", "meaning": "好地、妥善地、顺利地（修饰动词；反义 mal）", "pattern": "动词 + bien / aller bien / dormir bien", "fr": "J’ai très bien dormi cette nuit et je me sens en pleine forme.", "zh": "我昨晚睡得特别香，现在感觉精力十足。", "form": "bien" },
+      { "pos": "副词", "meaning": "很、非常、确实、当然（加强语气或表确认）", "pattern": "bien + 形容词/副词 / bien sûr（当然）/ vouloir bien（乐意）", "fr": "Tu as bien pris ton passeport avant de partir à la gare ?", "zh": "去火车站前你确实带上护照了吧？", "form": "bien" },
+      { "pos": "形容词", "meaning": "好的、舒适的、挺不错的（口语作表语，不变形）", "pattern": "être bien / c’est bien", "fr": "On est vraiment bien sur cette petite terrasse au soleil.", "zh": "坐在这方晒着太阳的小露台上真是舒坦。", "form": "bien" },
+      { "pos": "名词·阳性", "meaning": "益处、好处（faire du bien）；善；财产（常用复数 les biens）", "pattern": "faire du bien à / le bien et le mal", "fr": "Une longue marche dans la forêt fait toujours beaucoup de bien.", "zh": "在森林里长长地散一次步总是特别有益身心。", "form": "bien" }
+    ]
+  },
+  "exactement": {
+    "pos": "副词",
+    "connection": "既用于修饰时间、位置、数字的「精确分毫不差」，也常在对话中独立应答表「没错、正是这样」。",
+    "senses": [
+      { "meaning": "确切地、准确地、刚好；没错正是这样", "pattern": "exactement + 时间/数量 / Exactement !", "fr": "Le train est arrivé exactement à l’heure prévue.", "zh": "火车一分不差地准点到站了。", "form": "exactement" }
+    ]
+  },
+  "excepté": {
+    "pos": "介词",
+    "connection": "由动词 excepter（除外）的过去分词虚化而来，置于名词前标出被排除在规则之外的例外，略偏书面。",
+    "senses": [
+      { "meaning": "除……以外（排除例外，较书面）", "pattern": "excepté + 名词 / 重读代词", "fr": "Tous les commerces du village ferment tôt, excepté la boulangerie.", "zh": "村里所有商铺都关得很早，唯独面包店除外。", "form": "excepté" }
+    ]
+  },
+  "finalement": {
+    "pos": "副词",
+    "connection": "标示一番变化、权衡或等待之后的「最终结果」；口语里极常用来引出改变主意后的最终决定。",
+    "senses": [
+      { "meaning": "最终、最后、结果还是", "pattern": "finalement + 句子 / 动词 + finalement", "fr": "Nous voulions partir à vélo, mais finalement nous avons pris le train.", "zh": "我们本来想骑车出发，但最后还是坐了火车。", "form": "finalement" }
+    ]
+  },
+  "hâtivement": {
+    "pos": "副词",
+    "connection": "源自 hâte（急忙），强调在时间紧迫或不够从容的情况下「匆忙草率地」完成某事。",
+    "senses": [
+      { "meaning": "仓促地、匆忙草率地", "pattern": "动词 + hâtivement", "fr": "Il a fermé sa valise hâtivement pour ne pas rater son train.", "zh": "为了不错过火车，他仓促地合上了行李箱。", "form": "hâtivement" }
+    ]
+  },
+  "heureusement": {
+    "pos": "副词",
+    "connection": "由 heureux 派生，最常用于评价整件事「幸好、多亏了」，偶也修饰动词表「幸福美满地」。",
+    "senses": [
+      { "meaning": "幸好、幸运的是、多亏了", "pattern": "Heureusement, + 句子 / Heureusement que + 从句", "fr": "Heureusement que j’avais pris un parapluie ce matin !", "zh": "幸好我今天早上带了把雨伞！", "form": "Heureusement" }
+    ]
+  },
+  "hier": {
+    "pos": "副词",
+    "connection": "标定昨天这一天（哑音 h 需省音为 d’hier），搭配 matin / après-midi / soir 时中间不加冠词。",
+    "senses": [
+      { "meaning": "昨天、昨日", "pattern": "hier / hier soir（昨晚）/ d’hier（昨天的）", "fr": "Hier soir, nous avons cuisiné une grande soupe de légumes ensemble.", "zh": "昨晚我们一起煮了一大锅蔬菜汤。", "form": "Hier" }
+    ]
+  },
+  "hormis": {
+    "pos": "介词",
+    "connection": "源自古法语「放到圈外（hors mis）」，书面或正式语境下引出被排除的一项，意思同 sauf。",
+    "senses": [
+      { "meaning": "除……以外（较正式书面）", "pattern": "hormis + 名词 / 代词", "fr": "Hormis quelques nuages le matin, toute la journée a été ensoleillée.", "zh": "除了早上飘了几朵云，一整天都阳光明媚。", "form": "Hormis" }
+    ]
+  },
+  "huit": {
+    "pos": "数词",
+    "connection": "基础数词 8（开头为嘘音 h，拒绝省音与联诵）；法语口语习惯用 huit jours 指「一星期」。",
+    "senses": [
+      { "meaning": "八（8）；一周（huit jours）", "pattern": "huit + 名词 / le huit + 月份（不省音）/ huit jours（一周）", "fr": "Nous partons pour huit jours à la montagne dès samedi.", "zh": "我们周六就出发去山里待一周。", "form": "huit" }
+    ]
+  },
+  "ici": {
+    "pos": "副词",
+    "connection": "近指说话人所处的「这里」，加上介词 d’ici 则转向时间轴表「从现在起到某时之前」。",
+    "senses": [
+      { "meaning": "这里、此处", "pattern": "ici / par ici（这边）/ près d’ici（离这儿近）", "fr": "Viens t’asseoir ici, on voit très bien le jardin depuis cette table.", "zh": "来坐这儿吧，从这张桌子能把花园看得清清楚楚。", "form": "ici" },
+      { "meaning": "从现在起到……之前（d’ici + 时间）", "pattern": "d’ici + 时间点或时长（d’ici demain / d’ici une semaine）", "fr": "J’aurai fini de lire ce roman d’ici la fin de la semaine.", "zh": "到本周末之前我就能把这本小说读完。", "form": "ici" }
+    ]
+  },
+  "il": {
+    "pos": "代词",
+    "connection": "第三人称阳性单数主语代词，除指人「他」和阳性物「它」外，更是法语天气、时间、存在等无人称句型的必用主语支架。",
+    "senses": [
+      { "meaning": "他；它（指代男性或阳性单数名词）", "pattern": "il + 第三人称单数动词", "fr": "J’adore ce vieux marché, il est très animé le dimanche matin.", "zh": "我超爱这个老集市，周日早上它特别热闹。", "form": "il" },
+      { "meaning": "（无人称形式主语，中文不译，用于天气、时间、il y a、il faut 等）", "pattern": "il fait beau / il pleut / il est midi / il y a / il faut", "fr": "Il fait déjà nuit à dix-huit heures en hiver.", "zh": "冬天傍晚六点天就已经黑了。", "form": "Il" }
+    ]
+  },
+  "jamais": {
+    "pos": "副词",
+    "connection": "最核心用法是与 ne 构成否定「从不」；但在无否定词的疑问、条件或最高级结构中，仍保留原义「曾经、任何时候」。",
+    "senses": [
+      { "meaning": "从不、从未（与 ne 连用，或单独回答表「从未」）", "pattern": "ne + 动词 + jamais / Jamais !", "fr": "Je n’ai jamais oublié le goût du premier croissant mangé à Paris.", "zh": "我从未忘记在巴黎吃到的第一个可颂的味道。", "form": "jamais" },
+      { "meaning": "曾经、万一、永远（用于肯定条件/最高级/固定表达）", "pattern": "si jamais（如果万一）/ plus que jamais（比以往任何时候都）/ à jamais（永远）", "fr": "Si jamais tu passes par Lyon, appelle-moi pour prendre un café !", "zh": "如果哪天你正好路过里昂，一定要打电话约我喝杯咖啡！", "form": "jamais" }
+    ]
+  },
+  "juste": {
+    "pos": "形容词 / 副词",
+    "connection": "源自「合乎准则尺度」：评价裁决是「公正」，评价答案或音高是「正确/准」，评价预算或尺寸是「刚好有点紧」；作副词则是「正好、恰好、仅仅」。",
+    "senses": [
+      { "pos": "副词", "meaning": "正好、恰好、就在（强调空间或时间紧挨着）；仅仅、只是", "pattern": "juste + 介词/副词（juste en face / juste avant）/ juste + 名词或动词", "fr": "La pharmacie se trouve juste en face de la boulangerie.", "zh": "药店就在面包店正对面。", "form": "juste" },
+      { "pos": "形容词", "meaning": "公正的、公平的；正确的、准确的", "pattern": "une décision juste / une réponse juste / chanter juste", "fr": "Ta remarque est très juste, il faut vérifier ce détail.", "zh": "你的意见非常中肯，我们确实得核实这个细节。", "form": "juste" },
+      { "pos": "形容词", "meaning": "刚够的、紧巴巴的、略显偏紧的（时间、钱或衣服尺寸）", "pattern": "être un peu juste（时间/钱/尺码有点紧）", "fr": "Dix minutes pour changer de train, c’est un peu juste !", "zh": "只有十分钟转乘火车，时间有点紧巴巴的！", "form": "juste" }
+    ]
+  },
+  "là": {
+    "pos": "副词",
+    "connection": "指示副词，既表「那里」，在日常法语里更常表示「在场、在这儿、在家」，也可加连字符贴在名词后表特指。",
+    "senses": [
+      { "meaning": "那里、那边；在这里、在场、在家（常与 être 连用）", "pattern": "être là / rester là / par là（那边/大概那块）", "fr": "Est-ce que Paul est là aujourd’hui ou il travaille de chez lui ?", "zh": "保罗今天在场吗，还是他在家办公？", "form": "là" },
+      { "meaning": "那个……（连字符接在名词后加强指代）", "pattern": "ce / cette / ces + 名词 + -là（如 ce jour-là 那天）", "fr": "Je garde un très bon souvenir de ce voyage-là.", "zh": "我对那次旅行保留着非常美好的回忆。", "form": "voyage-là" }
+    ]
+  },
+  "le": {
+    "pos": "定冠词 / 代词",
+    "connection": "位于名词前是定冠词（特指或泛指整类事物，阴性 la，复数 les）；位于动词前则是直接宾语代词（他/它/这件事）。",
+    "senses": [
+      { "pos": "定冠词", "meaning": "这/那（特指）；（用于喜好、抽象概念、每周习惯的泛指冠词）", "pattern": "le / la / l’ / les + 名词（à+le=au, de+le=du）", "fr": "Le dimanche matin, j’aime prendre mon temps avec le journal.", "zh": "每周日早上我都喜欢慢慢翻看报纸。", "form": "Le" },
+      { "pos": "代词", "meaning": "他、它（指代阳性单数直接宾语）；这件事（中性代词，指代整句话）", "pattern": "主语 + le (l’) + 动词（如 Je le connais / Je le sais）", "fr": "Ce roman est superbe, je le relis avec plaisir chaque hiver.", "zh": "这本小说太棒了，我每年冬天都津津有味地重读它。", "form": "le" }
+    ]
+  },
+  "leur": {
+    "pos": "代词 / 限定词",
+    "connection": "动词前永不加 s，表间接宾语「给他们/她们」；名词前作领属限定词，随后面名词单复数变 leur / leurs；加定冠词 le/la/les 后成独立物主代词。",
+    "senses": [
+      { "pos": "代词", "meaning": "给他们、给她们、向他们（动词前间接宾语，永远不加 s）", "pattern": "主语 + leur + 动词（替代 à eux / à elles）", "fr": "J’ai écrit une longue carte postale et je vais leur envoyer ça demain.", "zh": "我写了一张长长的明信片，明天寄给他们。", "form": "leur" },
+      { "pos": "限定词", "meaning": "他们的、她们的（单数名词前用 leur，复数名词前用 leurs）", "pattern": "leur + 单数名词 / leurs + 复数名词", "fr": "Les enfants ont rangé leur chambre et tous leurs cahiers.", "zh": "孩子们把房间和所有本子都收拾整齐了。", "form": "leur" },
+      { "pos": "代词·物主代词", "meaning": "他们的那个、她们的那些（独立替代已提过的名词）", "pattern": "le leur / la leur / les leurs", "fr": "Notre appartement est petit, mais le leur donne sur un grand jardin.", "zh": "我们的公寓不大，但他们的那套正对着一个大花园。", "form": "leur" }
+    ]
+  },
+  "loin": {
+    "pos": "副词",
+    "connection": "源自拉丁语「长距离」，表示空间遥远、时间久远，以及程度上的「远远超出/差得远」。",
+    "senses": [
+      { "meaning": "远、在远处、离……远", "pattern": "loin de + 地点 / pas loin（不远）/ plus loin（更远）", "fr": "La gare n’est pas loin d’ici, tu peux y aller à pied.", "zh": "火车站离这儿不远，你可以走过去。", "form": "loin" },
+      { "meaning": "远远地、远非（表程度差距）", "pattern": "de loin（远远地）/ loin de + 不定式（远非）", "fr": "C’est de loin le meilleur pain de tout le quartier.", "zh": "这远远是整个街区最好吃的面包。", "form": "loin" }
+    ]
+  },
+  "lorsque": {
+    "pos": "连词",
+    "connection": "与连词 quand 同义，表「当……的时候」，语气更偏书面优雅，不能用于疑问句。",
+    "senses": [
+      { "meaning": "当……的时候（书面连词，在 il/elle/on/un 前省音为 lorsqu’）", "pattern": "lorsque + 从句（接名词用 lors de）", "fr": "Lorsqu’il pleut en automne, j’adore rester lire près de la fenêtre.", "zh": "秋天一下雨，我就特别喜欢待在窗边看书。", "form": "Lorsqu’il" }
+    ]
+  },
+  "lui": {
+    "pos": "代词",
+    "connection": "两套核心站位必须分清：介词后/重读位只指男性「他」；放动词前作间接宾语则男女通用「给他/给她」。",
+    "senses": [
+      { "meaning": "给他、给她、向他/她（动词前间接宾语，男女通用）", "pattern": "主语 + lui + 动词（替代 à + 某人）", "fr": "C’est l’anniversaire de ma sœur, je lui ai choisi un beau livre.", "zh": "今天是我姐姐生日，我给她挑了一本漂亮的书。", "form": "lui" },
+      { "meaning": "他（重读人称代词，用于介词后、独立回答或主语强调，仅指男性）", "pattern": "avec / pour / chez lui / Lui, il…", "fr": "Nous passons dîner chez lui samedi soir.", "zh": "周六晚上我们去他家吃晚饭。", "form": "lui" }
+    ]
+  },
+  "ma": {
+    "pos": "限定词",
+    "connection": "第一人称单数阴性领属限定词，仅用于辅音或嘘音 h 开头的阴性单数名词前（遇元音或哑音 h 改用 mon）。",
+    "senses": [
+      { "meaning": "我的（用于辅音/嘘音 h 开头的阴性单数名词前）", "pattern": "ma + 阴性单数名词（元音前改 mon，复数改 mes）", "fr": "J’appelle souvent ma grand-mère le dimanche après-midi.", "zh": "我经常在周日下午给奶奶打电话。", "form": "ma" }
+    ]
+  }
+}

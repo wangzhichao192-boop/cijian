@@ -1,0 +1,179 @@
+{
+  "maintenant": {
+    "pos": "副词",
+    "connection": "源自「正握在手里」，指此时此刻或如今这个阶段；引出从句 maintenent que 表「既然如今……」。",
+    "senses": [
+      { "meaning": "现在、此刻、如今", "pattern": "maintenant / dès maintenant（从现在起）/ jusqu’à maintenant", "fr": "Il fait plus doux maintenant, on peut manger sur la terrasse.", "zh": "现在天气暖和多了，我们可以在露台上吃饭了。", "form": "maintenant" },
+      { "meaning": "既然现在、如今……（引出原因背景）", "pattern": "maintenant que + 从句", "fr": "Maintenant que tu habites près du parc, on va se voir plus souvent.", "zh": "既然你现在住在公园附近，我们就能更常见面了。", "form": "Maintenant" }
+    ]
+  },
+  "mais": {
+    "pos": "连词 / 感叹词",
+    "connection": "核心功能是引出转折或对比；在口语句首则常作生动语气助词，加强肯定、反驳或惊讶。",
+    "senses": [
+      { "pos": "连词", "meaning": "但是、可是、然而", "pattern": "……，mais + 转折句 / non seulement…, mais encore…", "fr": "Ce petit hôtel est simple, mais il est très propre et calme.", "zh": "这家小旅馆很简朴，但非常干净安静。", "form": "mais" },
+      { "pos": "感叹词", "meaning": "哎呀、那（加强口语语气：Mais oui / Mais non）", "pattern": "Mais oui ! / Mais non ! / Mais si !", "fr": "Tu peux m’aider deux minutes ? — Mais bien sûr, avec plaisir !", "zh": "你能帮我两分钟吗？——那当然了，乐意效劳！", "form": "Mais" }
+    ]
+  },
+  "mal": {
+    "pos": "副词 / 阳性名词",
+    "connection": "副词与 bien 相对表「不好地、难以」；名词指身体的「疼痛」、做事的「困难」以及抽象的「坏事/危害」。",
+    "senses": [
+      { "pos": "副词", "meaning": "不好地、糟糕地、不太顺利地（反义 bien）", "pattern": "动词 + mal / aller mal / se sentir mal", "fr": "J’ai mal dormi cette nuit à cause de l’orage.", "zh": "因为昨晚打雷下雨，我没睡好。", "form": "mal" },
+      { "pos": "名词·阳性", "meaning": "疼痛、不舒服（avoir mal à + 部位）", "pattern": "avoir mal à la tête / au dos / aux pieds", "fr": "Après cinq heures de marche, j’ai un peu mal aux pieds.", "zh": "走了五个小时之后，我的脚有点疼。", "form": "mal" },
+      { "pos": "名词·阳性", "meaning": "困难、费劲（avoir du mal à + 不定式）", "pattern": "avoir du mal à + 动词不定式", "fr": "Au début, j’avais du mal à comprendre quand les gens parlaient vite.", "zh": "一开始大家说得快时，我听懂起来很费劲。", "form": "mal" },
+      { "pos": "副词", "meaning": "还不错、相当好；挺多的（固定短语 pas mal）", "pattern": "C’est pas mal / pas mal de + 名词", "fr": "Il y avait pas mal de monde ce matin au marché.", "zh": "今天早上集市上人还挺多的。", "form": "mal" }
+    ]
+  },
+  "malgré": {
+    "pos": "介词",
+    "connection": "源自「违背意愿」，直接接名词或代词表让步「尽管、不顾」（绝不直接接 que 从句）。",
+    "senses": [
+      { "meaning": "尽管、不顾、虽然有……", "pattern": "malgré + 名词 / 重读代词（malgré tout 尽管如此）", "fr": "Malgré la pluie et le vent, le concert sur la place a bien eu lieu.", "zh": "尽管刮风下雨，广场上的音乐会还是照常举行了。", "form": "Malgré" }
+    ]
+  },
+  "me": {
+    "pos": "代词",
+    "connection": "位于动词前的第一人称单数非重读代词，包揽直接宾语、间接宾语和反身代词。",
+    "senses": [
+      { "meaning": "我（作直接或间接宾语，位于动词前）", "pattern": "主语 + me (m’) + 动词", "fr": "Peux-tu me montrer sur la carte où se trouve la gare ?", "zh": "你能在地图上指给我看火车站在哪儿吗？", "form": "me" },
+      { "meaning": "我自己（作代词式动词的反身代词）", "pattern": "je + me (m’) + 代词式动词", "fr": "Je me prépare un grand bol de thé avant de commencer à lire.", "zh": "开始看书前我给自己泡一大碗茶。", "form": "me" }
+    ]
+  },
+  "merci": {
+    "pos": "感叹词 / 阳性名词",
+    "connection": "最常用的致谢与礼貌拒绝用语；也可作名词表示「一声谢谢」（或阴性古义 à la merci de 任凭摆布）。",
+    "senses": [
+      { "pos": "感叹词", "meaning": "谢谢、感谢；不用了谢谢（Non merci）", "pattern": "Merci beaucoup / Merci pour + 名词 / Merci de + 不定式", "fr": "Merci beaucoup d’être venu nous chercher à la gare !", "zh": "非常感谢你来火车站接我们！", "form": "Merci" },
+      { "pos": "名词·阳性", "meaning": "一声谢谢、谢意", "pattern": "un grand merci à + 人", "fr": "Un grand merci à toute l’équipe pour cette belle soirée.", "zh": "非常感谢整个团队带来这个美好的夜晚。", "form": "merci" }
+    ]
+  },
+  "mieux": {
+    "pos": "副词 / 阳性名词",
+    "connection": "副词 bien 的不规则比较级，既修饰动词「更好地」，又用于身体/局势「好转」以及「最好还是（il vaut mieux）」；名词化 le mieux 指「最佳/尽力」。",
+    "senses": [
+      { "pos": "副词", "meaning": "更好地、更出色地（bien 的比较级）", "pattern": "动词 + mieux (+ que) / le mieux（最好地）", "fr": "Depuis qu’il écoute la radio chaque matin, il comprend beaucoup mieux le français.", "zh": "自从每天早上听广播以来，他法语听懂得多多了。", "form": "mieux" },
+      { "pos": "副词", "meaning": "好转、舒服些（身体或处境）；最好还是", "pattern": "aller mieux / il vaut mieux + 不定式 / tant mieux（太好了）", "fr": "Tu as l’air d’aller beaucoup mieux aujourd’hui, tant mieux !", "zh": "你今天看起来气色好多了，太好了！", "form": "mieux" },
+      { "pos": "名词·阳性", "meaning": "尽最大努力、最好的一面", "pattern": "faire de son mieux", "fr": "Ne t’inquiète pas, tu as fait de ton mieux pour cet examen.", "zh": "别担心，这场考试你已经尽力了。", "form": "mieux" }
+    ]
+  },
+  "moi": {
+    "pos": "代词",
+    "connection": "第一人称单数重读代词，专用于介词后、独立回答、主语强调和肯定命令式。",
+    "senses": [
+      { "meaning": "我（用于介词后、独立回答或主语强调）", "pattern": "avec / pour / chez moi / C’est moi / Moi aussi", "fr": "Moi, je préfère marcher un peu plutôt que de prendre le bus.", "zh": "我呢，我宁愿走一会儿路也不想坐公交。", "form": "Moi" },
+      { "meaning": "我（用于肯定命令式动词之后）", "pattern": "动词-moi !", "fr": "Attends-moi deux minutes devant la boulangerie, j’arrive !", "zh": "在面包店门口等我两分钟，我马上来！", "form": "Attends-moi" }
+    ]
+  },
+  "moins": {
+    "pos": "副词 / 介词",
+    "connection": "源自拉丁语 minus，统一表「减少/更低」：构成降级比较、表示数量更少、数学减号/零下温度以及钟点「差几分」。",
+    "senses": [
+      { "meaning": "更少、不如（构成比较级与最高级）", "pattern": "moins + 形容词/副词 (+ que) / moins de + 无冠词名词", "fr": "Ce trajet en train est moins cher et plus reposant que l’avion.", "zh": "坐火车这趟行程比飞机便宜，也更轻松。", "form": "moins" },
+      { "meaning": "减、零下；钟点「差几分」", "pattern": "dix heures moins le quart / moins trois degrés", "fr": "Il est huit heures moins dix, il est temps de partir à la gare.", "zh": "现在七点五十（八点差十分）了，该动身去车站了。", "form": "moins" },
+      { "meaning": "至少、起码（au moins / du moins）", "pattern": "au moins + 数量 / 句子", "fr": "Il faut compter au moins vingt minutes à pied jusqu’au musée.", "zh": "走到博物馆至少得算二十分钟。", "form": "moins" }
+    ]
+  },
+  "mon": {
+    "pos": "限定词",
+    "connection": "第一人称单数领属限定词，随后面名词性数变化（mon / ma / mes），且在元音或哑音 h 开头的阴性单数名词前也用 mon。",
+    "senses": [
+      { "meaning": "我的（用于阳性单数或元音/哑音 h 开头阴性单数名词前）", "pattern": "mon + 名词（辅音阴单 ma，复数 mes）", "fr": "J’ai oublié mon carnet et mon écharpe dans la salle de classe.", "zh": "我把笔记本和围巾忘在教室里了。", "form": "mon" }
+    ]
+  },
+  "neuf": {
+    "pos": "数词 / 形容词",
+    "connection": "两个同形异源高频词：放名词前是数字「九（9）」，放名词后（阴性 neuve）是形容词「全新的、未用过的」。",
+    "senses": [
+      { "pos": "数词", "meaning": "九（9；在 neuf heures / neuf ans 前 f 联诵读 [v]）", "pattern": "neuf + 复数名词 / neuf heures", "fr": "La librairie ouvre ses portes à neuf heures précises.", "zh": "这家书店九点整开门。", "form": "neuf" },
+      { "pos": "形容词", "meaning": "全新的、崭新的、没用过的（阴性 neuve，常放名词后）", "pattern": "名词 + neuf / neuve / Quoi de neuf ?（有什么新鲜事？）", "fr": "Il est tout content de sortir avec ses chaussures neuves.", "zh": "他穿着崭新的鞋子出门，心里乐坏了。", "form": "neuves" }
+    ]
+  },
+  "non": {
+    "pos": "副词 / 感叹词",
+    "connection": "用于独立否定回答、礼貌婉拒，或在短语与复合词中直接否定单个概念。",
+    "senses": [
+      { "pos": "感叹词", "meaning": "不、不是（独立否定回答或婉拒）", "pattern": "Non, merci / Mais non !", "fr": "Tu veux encore un peu de café ? — Non merci, ça va très bien.", "zh": "你还要再来点咖啡吗？——不用了谢谢，够了。", "form": "Non" },
+      { "pos": "副词", "meaning": "也不（non plus）；不是……而是（non pas… mais）；非……（前缀）", "pattern": "moi non plus / non seulement… mais aussi", "fr": "Je n’ai pas encore vu ce film. — Moi non plus, on y va samedi ?", "zh": "我还没看过这部电影。——我也没看过，我们周六一起去？", "form": "non" }
+    ]
+  },
+  "normalement": {
+    "pos": "副词",
+    "connection": "既描述事物「按正常方式运转」，也在口语中频繁用于句首表「按理说、不出意外的话」。",
+    "senses": [
+      { "meaning": "按理说、通常、不出意外的话", "pattern": "Normalement, + 句子", "fr": "Normalement, le colis devrait arriver chez nous demain matin.", "zh": "按理说，包裹明天早上应该会送到我们家。", "form": "Normalement" },
+      { "meaning": "正常地、照常地", "pattern": "fonctionner / vivre normalement", "fr": "Après la réparation, le chauffage fonctionne de nouveau normalement.", "zh": "修好之后，暖气又正常运转了。", "form": "normalement" }
+    ]
+  },
+  "notre": {
+    "pos": "限定词",
+    "connection": "单数阴阳同形，标示「我们共同拥有的单数事物」（复数切换为 nos）。",
+    "senses": [
+      { "meaning": "我们的（修饰任何单数名词，阴阳同形）", "pattern": "notre + 单数名词（复数 nos）", "fr": "Notre train part de la voie quatre dans dix minutes.", "zh": "我们的火车十分钟后从四号站台发车。", "form": "Notre" }
+    ]
+  },
+  "nous": {
+    "pos": "代词",
+    "connection": "第一人称复数全能代词，主语、宾语、反身与重读形式完全同形。",
+    "senses": [
+      { "meaning": "我们（主语、宾语或介词后重读形）", "pattern": "Nous + 动词(-ons) / 动词前 nous / chez nous", "fr": "Nos amis nous attendent chez nous pour fêter son anniversaire.", "zh": "我们的朋友们正在我们家等我们一起庆祝他的生日。", "form": "nous" }
+    ]
+  },
+  "on": {
+    "pos": "代词",
+    "connection": "源自「人（homo）」，核心分两大义项：泛指「人们/有人/大家（常代被动）」，以及现代口语最高频的「我们」；动词永远按第三人称单数变位。",
+    "senses": [
+      { "meaning": "我们（现代法语日常口语最常用的主语，替代 nous）", "pattern": "On + 第三人称单数动词", "fr": "On mange ensemble à la cafétéria à midi ?", "zh": "中午我们一起去自助餐厅吃饭吗？", "form": "On" },
+      { "meaning": "人们、大家、有人（泛指不特定主体，常用来避免被动语态）", "pattern": "On dit que… / On parle français ici", "fr": "En France, on mange souvent le fromage juste avant le dessert.", "zh": "在法国，人们通常在甜点前吃奶酪。", "form": "on" }
+    ]
+  },
+  "où": {
+    "pos": "副词 / 关系代词",
+    "connection": "带重音符号 ù 专管地点与时间：作疑问词问「哪里」，作关系代词既指地点「在那里」也指时间「在那时」。",
+    "senses": [
+      { "pos": "副词", "meaning": "哪里、何处（直接或间接疑问）", "pattern": "Où (+ est-ce que) + 句子 / d’où（从哪里）/ par où（经由哪里）", "fr": "Où est-ce que tu as acheté ce joli carnet bleu ?", "zh": "你是在哪儿买到这个漂亮的蓝色笔记本的？", "form": "Où" },
+      { "pos": "关系代词", "meaning": "在那里、……的地方（引导地点定语从句）", "pattern": "地点名词 + où + 从句", "fr": "Voici la petite boulangerie où j’achète toujours mes croissants.", "zh": "这就是我总来买可颂的那家小面包店。", "form": "où" },
+      { "pos": "关系代词", "meaning": "在那时、……的时候（引导时间定语从句）", "pattern": "时间名词（le jour / le moment / l’année）+ où + 从句", "fr": "Je me souviens très bien du jour où nous sommes arrivés à Paris.", "zh": "我清清楚楚记得我们抵达巴黎的那一天。", "form": "où" }
+    ]
+  },
+  "oui": {
+    "pos": "副词 / 感叹词",
+    "connection": "用于回答肯定问句或表示同意、听到了；反驳否定问句时需改用 si。",
+    "senses": [
+      { "meaning": "是、对、好的（肯定应答或赞同）", "pattern": "Oui / Oui, bien sûr / Mais oui !", "fr": "Est-ce que cette place est libre ? — Oui, je vous en prie.", "zh": "这个座位空着吗？——是的，请坐。", "form": "Oui" }
+    ]
+  },
+  "outre": {
+    "pos": "介词",
+    "connection": "源自拉丁语「越过、在……之外」，现代主要作「除了……之外还（做加法追加）」及书面连接语 en outre（此外）。",
+    "senses": [
+      { "meaning": "除……之外还（表示追加，不同于排除的 sauf）", "pattern": "outre + 名词 / en outre（此外、而且）", "fr": "Outre le français et l’anglais, elle lit couramment l’italien.", "zh": "除了法语和英语，她还能流畅阅读意大利语。", "form": "Outre" }
+    ]
+  },
+  "seulement": {
+    "pos": "副词",
+    "connection": "核心表数量或范围上的「只、仅仅」，置于句首则常带转折「只不过、可是」。",
+    "senses": [
+      { "meaning": "只、仅仅、才", "pattern": "动词 + seulement / seulement + 数量或名词", "fr": "Il reste seulement deux places libres dans le dernier train.", "zh": "最后一班火车上只剩两个空位了。", "form": "seulement" },
+      { "meaning": "只不过、只是（放句首引出轻微转折或条件）", "pattern": "Seulement, + 句子 / Si seulement + 未完成过去时 !", "fr": "J’aimerais bien venir avec vous ; seulement, je travaille samedi matin.", "zh": "我很想和你们一起去，只不过我周六早上要上班。", "form": "seulement" }
+    ]
+  },
+  "si": {
+    "pos": "连词 / 副词 / 感叹词",
+    "connection": "三种词性靠位置一秒区分：句首/从句首是「如果/是否」，形容词/副词前是「如此/那么」，单独反驳否定问句则是「不，是的」。",
+    "senses": [
+      { "pos": "连词", "meaning": "如果、假如（引导条件或假设从句；仅在 il/ils 前省音为 s’il）", "pattern": "si + 现在时/未完成过去时（绝不直接接将来时）", "fr": "S’il fait beau dimanche, nous irons pique-niquer au bord du lac.", "zh": "如果周日天气好，我们就去湖边野餐。", "form": "S’il" },
+      { "pos": "连词", "meaning": "是否（引导间接疑问从句）", "pattern": "savoir / demander + si + 从句", "fr": "Je ne sais pas si le musée est encore ouvert après dix-huit heures.", "zh": "我不知道博物馆六点以后是不是还开着。", "form": "si" },
+      { "pos": "副词", "meaning": "如此、这么、那么（修饰形容词或副词）", "pattern": "si + 形容词/副词 (+ que)", "fr": "Ce petit village est si calme qu’on entend les oiseaux chanter.", "zh": "这个小村庄如此安静，连鸟叫声都听得见。", "form": "si" },
+      { "pos": "感叹词", "meaning": "不，是的！（专门反驳否定疑问或否定陈述）", "pattern": "否定句？— Si (+ 肯定句) !", "fr": "Tu n’aimes pas le fromage ? — Si, j’adore ça !", "zh": "你不喜欢吃奶酪吗？——不，我超爱吃！", "form": "Si" }
+    ]
+  },
+  "simplement": {
+    "pos": "副词",
+    "connection": "既修饰行为方式「简朴地、简单地」，也常用来淡化原因「只不过、仅仅就是」。",
+    "senses": [
+      { "meaning": "简单地、简朴地、质朴地", "pattern": "vivre / s’habiller / déjeuner simplement", "fr": "Pendant les vacances, nous aimons vivre simplement près de la mer.", "zh": "放假时我们喜欢在海边过简简单单的日子。", "form": "simplement" },
+      { "meaning": "仅仅、只不过、简直就是（常说 tout simplement）", "pattern": "(tout) simplement + 形容词 / 句子", "fr": "Je t’appelle tout simplement pour prendre de tes nouvelles.", "zh": "我给你打电话只不过是问候一下你的近况。", "form": "simplement" }
+    ]
+  }
+}

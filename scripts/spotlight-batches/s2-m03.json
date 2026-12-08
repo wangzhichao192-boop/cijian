@@ -1,0 +1,1764 @@
+{
+  "local": {
+    "breakdown": {
+      "formula": "local ← 晚期拉丁语 locālis = locus（地点）+ -ālis（……的）",
+      "latin": "拉丁语 locālis（地方的、局部的），源自 locus（地点、位置）",
+      "parts": [
+        {
+          "piece": "loc- (locus)",
+          "meaning": "地点、位置",
+          "en": "location / local"
+        },
+        {
+          "piece": "-al (-ālis)",
+          "meaning": "形容词后缀，表「属于……的」",
+          "en": "-al"
+        }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "local (adj.)",
+        "note": "完全同源！形容词用法高度一致，均指「当地的、本地的」或医疗上的「局部的」（une anesthésie locale 局部麻醉）。"
+      },
+      {
+        "en": "local (noun) / locale",
+        "note": "作名词时小心假朋友！法语阳性名词 un local（复数 des locaux）指「办公/商用房间、活动场地」，不是英语口语里的「本地人」或「街角酒吧」。",
+        "falseFriend": true
+      }
+    ],
+    "memoryImage": "把拉丁词根 locus 想象成地图上扎下去的一枚图钉：图钉扎在某座城镇，围出来的就是「当地的（des produits locaux）」；扎在身体某一小块，就是「局部的（une douleur locale）」；圈出一间屋子做办公室或社团据点，就直接名词化成了 un local（场所），复数 les locaux 常指整家公司的办公场地！",
+    "simpleTip": "阳性复数按 -al → -aux 变 locaux（des produits locaux、les locaux de l’entreprise），阴性为 locale / locales。",
+    "family": [
+      {
+        "word": "un lieu",
+        "zh": "地点、场所",
+        "relation": "同族词",
+        "note": "同样源自拉丁语 locus：lieu 是通俗口语演变，local 是书语借入"
+      },
+      {
+        "word": "localiser",
+        "zh": "定位、找到位置",
+        "relation": "派生动词",
+        "note": "local + -iser，如 localiser un téléphone 定位手机"
+      },
+      {
+        "word": "une localité",
+        "zh": "城镇、村镇、地方",
+        "relation": "派生名词",
+        "note": "指地理或行政意义上的一处聚居地"
+      },
+      {
+        "word": "louer",
+        "zh": "租借、出租",
+        "relation": "同族词",
+        "note": "源自拉丁语 locāre（安置、出租），与 location 同源"
+      },
+      {
+        "word": "une location",
+        "zh": "租赁、租借",
+        "relation": "同族词",
+        "note": "如 la location de voiture 租车、un appartement en location 出租公寓"
+      }
+    ],
+    "contrast": {
+      "title": "「local / régional / national」辨析",
+      "items": [
+        {
+          "fr": "local",
+          "zh": "当地的、本市镇的",
+          "diff": "聚焦单个城市、街区或村镇范围，也可指身体「局部的」（un marché local 当地集市）"
+        },
+        {
+          "fr": "régional",
+          "zh": "地区的、大区的",
+          "diff": "覆盖省或大区范围（une spécialité régionale 地方特色菜；un train régional 区间列车）"
+        },
+        {
+          "fr": "national",
+          "zh": "全国性的、国家的",
+          "diff": "覆盖整个国家层面（la fête nationale 国庆节）"
+        }
+      ]
+    }
+  },
+  "long": {
+    "breakdown": {
+      "formula": "long ← 古法语 long ← 拉丁语 longus（长的、漫长的）",
+      "latin": "拉丁语 longus（空间上绵长的、时间上长久的）",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "long",
+        "note": "与英语 long 上溯同一印欧词根且拼写完全一致，两门语言都同时用于空间长度与时间跨度。"
+      },
+      {
+        "en": "prolong / longitude",
+        "note": "同源派生词，分别对应法语 prolonger（延长）和 longitude（经度）。"
+      }
+    ],
+    "memoryImage": "把 long 想象成一根能随意拉长的皮尺：横向拉开量距离和物体（un long chemin 长路、des cheveux longs 长发），顺着表盘拉开量时间（une longue attente 漫长的等待）。拼读上记住一个小机关：阴性 longue 必须插进无声的 u 来保住硬音 [g]（读 [lɔ̃ɡ]），而阳性词尾 g 平时不读，遇元音联诵时反而变清读 [k]（如 un long hiver）。",
+    "simpleTip": "阳性 long [lɔ̃]，阴性 longue [lɔ̃ɡ]（切记加 u）；高频固定短语 le long de（沿着）、à la longue（久而久之）。",
+    "family": [
+      {
+        "word": "une longueur",
+        "zh": "长度、长段",
+        "relation": "派生名词",
+        "note": "long + -ueur，如 la longueur d’une piscine 泳池长度"
+      },
+      {
+        "word": "longtemps",
+        "zh": "很久、长时间",
+        "relation": "同族词",
+        "note": "long + temps 融合副词，如 Il y a longtemps 很久以前"
+      },
+      {
+        "word": "allonger",
+        "zh": "拉长、伸长；使躺下",
+        "relation": "派生动词",
+        "note": "a- + long + -er；代动词 s’allonger 表「躺下休息」"
+      },
+      {
+        "word": "prolonger",
+        "zh": "延长、续期",
+        "relation": "同族词",
+        "note": "pro- + long + -er，如 prolonger un séjour 延长停留"
+      },
+      {
+        "word": "court",
+        "zh": "短的、短暂的",
+        "relation": "反义词",
+        "note": "空间与时间长度上最直接的反义词"
+      }
+    ],
+    "contrast": {
+      "title": "「long / grand / large」辨析",
+      "items": [
+        {
+          "fr": "long",
+          "zh": "长的、漫长的",
+          "diff": "强调沿单一方向延伸的长度或持续时间（un long voyage 长途旅行；des cheveux longs 长发）"
+        },
+        {
+          "fr": "grand",
+          "zh": "高的、大的",
+          "diff": "强调身高、面积、规模或重要程度（un grand jardin 大花园；il est grand 他个子高）"
+        },
+        {
+          "fr": "large",
+          "zh": "宽的、宽敞的",
+          "diff": "专指横向宽度，别按英语误解为「大」（une avenue large 宽阔的大道）"
+        }
+      ]
+    }
+  },
+  "magnifique": {
+    "breakdown": {
+      "formula": "magnifique ← 拉丁语 magnificus = magnus（宏大的）+ -ficus（造就的）",
+      "latin": "拉丁语 magnificus（宏伟的、壮丽的），源自 magnus（大）+ facere（做、造）",
+      "parts": [
+        {
+          "piece": "magni- (magnus)",
+          "meaning": "宏大的、伟岸的",
+          "en": "magnify / magnitude"
+        },
+        {
+          "piece": "-fique (-ficus)",
+          "meaning": "造就……的、呈现……的（源自 facere）",
+          "en": "-fic (terrific)"
+        }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "magnificent",
+        "note": "完全同源！现代法语口语里 magnifique 用得比英语 magnificent 更轻快高频，赞美风景、天气、穿搭、音乐会都能顺口说 C’est magnifique !。"
+      },
+      {
+        "en": "magnify",
+        "note": "同样由 magnus（大）+ facere（使成为）构成，字面「使变大→放大」。"
+      }
+    ],
+    "memoryImage": "拆开字面就是「造得（facere）极其宏大（magnus）」。古罗马人拿它夸宫殿气派、出手阔绰，如今法国人把它用成了万能高级赞美词：壮丽海景、晴朗好天、一道精致甜点，甚至朋友的暖心举动，都可以眼睛发亮地赞一句 Magnifique !（太美了！太棒了！）。",
+    "simpleTip": "阴阳性同形（un paysage magnifique / une vue magnifique）；本身已含极高程度，一般不再配 très，可配 vraiment / tout simplement。",
+    "family": [
+      {
+        "word": "magnifiquement",
+        "zh": "极其出色地、美妙绝伦地",
+        "relation": "派生副词",
+        "note": "magnifique + -ment，如 jouer magnifiquement 演奏得精彩绝伦"
+      },
+      {
+        "word": "une magnificence",
+        "zh": "富丽堂皇、宏伟气派",
+        "relation": "派生名词",
+        "note": "偏书面，形容宫殿、庆典或自然景观的壮丽"
+      },
+      {
+        "word": "majeur",
+        "zh": "主要的、重大的；成年的",
+        "relation": "同族词",
+        "note": "源自拉丁语 maior，即 magnus「大」的比较级"
+      },
+      {
+        "word": "faire",
+        "zh": "做、制造",
+        "relation": "同族词",
+        "note": "源自拉丁语 facere，正是后缀 -fique 背后的动词词根"
+      }
+    ],
+    "contrast": {
+      "title": "「magnifique / superbe / merveilleux」辨析",
+      "items": [
+        {
+          "fr": "magnifique",
+          "zh": "壮丽的、美极了",
+          "diff": "偏视觉惊艳、宏大气派或极高美感（une vue magnifique 壮丽景色；C’est magnifique !）"
+        },
+        {
+          "fr": "superbe",
+          "zh": "极佳的、漂亮的",
+          "diff": "口语极顺口，可夸外貌、作品、天气或球技（un superbe film 很棒的电影）"
+        },
+        {
+          "fr": "merveilleux",
+          "zh": "奇妙的、美妙极了",
+          "diff": "偏情感温暖、梦幻感或难忘体验（un séjour merveilleux 美妙的假期）"
+        }
+      ]
+    }
+  },
+  "malade": {
+    "breakdown": {
+      "formula": "malade ← 古法语 malade ← 晚期拉丁语 male habitus = male（不好）+ habitus（状态）",
+      "latin": "晚期拉丁语 male habitus（体况不佳的），由 male（坏、不好）与 habitus（状态，源自 habēre）长期连读缩合而成",
+      "parts": [
+        {
+          "piece": "mal- (male)",
+          "meaning": "不好地、糟糕地",
+          "en": "mal- (malady)"
+        },
+        {
+          "piece": "-ade (habitus)",
+          "meaning": "体况、所处状态（语音高度缩合）",
+          "en": "habit (同源词干)"
+        }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "malady",
+        "note": "英语书面词 malady（疾病、弊病）直接借自法语派生名词 maladie；日常「生病的」对应英语 sick / ill。"
+      },
+      {
+        "en": "mal- (前缀)",
+        "note": "共享拉丁词根 mal-（不好），如英语 malfunction（故障）、malnutrition（营养不良）。"
+      }
+    ],
+    "memoryImage": "古罗马人说一个人病倒了，最初委婉地说他 male habitus——「状态不大好」。几百年说快了，两词揉成了一个 malade。今天它既指身体发烧感冒或晕车（être malade），作名词指病人（un / une malade），在法语口语里还爱夸张地指「你疯了吧！」（Tu es malade !）或「狂热迷」（un malade de sport 运动狂人）。",
+    "simpleTip": "阴阳性同形（il / elle est malade）；「生病了（从健康转入生病）」常用 tomber malade，名词 un / une malade 指「病人、患者」。",
+    "family": [
+      {
+        "word": "une maladie",
+        "zh": "疾病、病症",
+        "relation": "派生名词",
+        "note": "malade + -ie，如 une maladie grave 重病、un congé maladie 病假"
+      },
+      {
+        "word": "mal",
+        "zh": "不好地；疼痛",
+        "relation": "同族词",
+        "note": "共享拉丁词根 male，如 avoir mal à la tête 头痛"
+      },
+      {
+        "word": "maladif",
+        "zh": "体弱多病的、病态的",
+        "relation": "派生形容词",
+        "note": "阴性 maladive，如 une timidité maladive 病态的害羞"
+      },
+      {
+        "word": "guérir",
+        "zh": "治愈、康复",
+        "relation": "反义词",
+        "note": "从生病状态恢复健康，如 guérir d’un rhume 感冒痊愈"
+      }
+    ],
+    "contrast": {
+      "title": "「malade / fatigué / blessé」辨析",
+      "items": [
+        {
+          "fr": "malade",
+          "zh": "生病的、不适的",
+          "diff": "因患病、发烧或晕车等身体不适，口语也表「疯了」（tomber malade 生病）"
+        },
+        {
+          "fr": "fatigué",
+          "zh": "累的、疲惫的",
+          "diff": "体力或精力消耗后的困倦乏力，并非生病（être fatigué après le travail 下班后累了）"
+        },
+        {
+          "fr": "blessé",
+          "zh": "受伤的",
+          "diff": "指身体外伤或心理创伤（être blessé à la main 手受伤了）"
+        }
+      ]
+    }
+  },
+  "marié": {
+    "breakdown": {
+      "formula": "marié ← marier（结婚/证婚）的过去分词 ← 拉丁语 marītāre（源自 marītus 丈夫）",
+      "latin": "拉丁语 marītātus（已婚的），源自 marītāre（嫁娶、结为夫妇）← marītus（丈夫）",
+      "parts": [
+        {
+          "piece": "mari- (marītus)",
+          "meaning": "丈夫、婚姻",
+          "en": "marry / marital"
+        },
+        {
+          "piece": "-é",
+          "meaning": "第一组动词过去分词后缀，表既成状态",
+          "en": "-ed (married)"
+        }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "married",
+        "note": "完全同源！英语 marry / married 借自古法语 marier；但注意法语「自己结婚」须用代动词 se marier，及物动词 marier 多指「给别人主持婚礼/嫁女儿」。"
+      },
+      {
+        "en": "marital",
+        "note": "同源词，共享拉丁词根 marīt-（婚姻的）。"
+      }
+    ],
+    "memoryImage": "一路拆开就能串起整张婚礼照片：un mari（丈夫）→ se marier（结婚）→ 过去分词 marié 就是「已婚的」。而在婚礼当天，穿上礼服和婚纱的主角直接叫 le marié（新郎）、la mariée（新娘），合照里大家齐声祝福的对象就是 les jeunes mariés（新婚夫妇）！",
+    "simpleTip": "表示「与某人已婚」用 être marié(e) avec quelqu’un（书面可用 à）；阴性务必加 -e 写作 mariée（读音相同，拼写易漏）。",
+    "family": [
+      {
+        "word": "un mari",
+        "zh": "丈夫",
+        "relation": "同族词",
+        "note": "源自拉丁语 marītus，是整族婚姻词的核心根词"
+      },
+      {
+        "word": "se marier",
+        "zh": "结婚",
+        "relation": "派生动词",
+        "note": "自己结婚须用代动词：se marier avec quelqu’un"
+      },
+      {
+        "word": "un mariage",
+        "zh": "婚礼；婚姻",
+        "relation": "派生名词",
+        "note": "mari- + -age，既指婚礼仪式也指婚姻生活"
+      },
+      {
+        "word": "célibataire",
+        "zh": "单身的、未婚的",
+        "relation": "反义词",
+        "note": "填表及日常交谈中最常用的婚姻状况反义词"
+      }
+    ],
+    "contrast": {
+      "title": "「marié / célibataire / divorcé」辨析",
+      "items": [
+        {
+          "fr": "marié",
+          "zh": "已婚的；新郎/新娘",
+          "diff": "处于婚姻关系中（être marié avec…），作名词特指婚礼上的新郎、新娘"
+        },
+        {
+          "fr": "célibataire",
+          "zh": "单身的、未婚的",
+          "diff": "既指法律意义上的未婚，日常也指目前没有伴侣"
+        },
+        {
+          "fr": "divorcé",
+          "zh": "离异的、离婚的",
+          "diff": "源自 divorcer 的过去分词，表示已解除婚姻关系"
+        }
+      ]
+    }
+  },
+  "maternel": {
+    "breakdown": {
+      "formula": "maternel ← 古法语 maternel ← 拉丁语 māternus（母亲的）+ 后缀 -el（源自 māter 母亲）",
+      "latin": "拉丁语 māter（母亲）→ māternus（母亲的），古法语加形容词后缀 -el 构成 maternel",
+      "parts": [
+        {
+          "piece": "matern- (māter)",
+          "meaning": "母亲、母性",
+          "en": "maternal / maternity"
+        },
+        {
+          "piece": "-el",
+          "meaning": "形容词后缀，表「属于……的」",
+          "en": "-al"
+        }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "maternal",
+        "note": "完全同源！含义高度对应（母亲的、母性的、母系的），如 amour maternel（母爱）、grand-mère maternelle（外祖母）。"
+      },
+      {
+        "en": "maternity",
+        "note": "同源派生词，对应法语 maternité（母性、产科、产假 congé de maternité）。"
+      }
+    ],
+    "memoryImage": "认准 mater- 就是「母亲（māter）」：妈妈怀里的温柔是 l’amour maternel（母爱），妈妈那边的外公外婆是 les grands-parents maternels（母系祖辈），牙牙学语跟着妈妈习得的第一门语言叫 la langue maternelle（母语），连法国 3 到 6 岁小朋友上的幼儿园也贴心地叫作 l’école maternelle（口语简称 la maternelle）！",
+    "simpleTip": "阴性双写 l 加 e：maternelle（如 langue maternelle 母语、école maternelle 幼儿园）；与父系/父亲的 paternel 精准成对。",
+    "family": [
+      {
+        "word": "une mère",
+        "zh": "母亲、妈妈",
+        "relation": "同族词",
+        "note": "拉丁语 māter 经法语口语演变而来的核心词"
+      },
+      {
+        "word": "une maternité",
+        "zh": "母性；产科医院、产科病房",
+        "relation": "派生名词",
+        "note": "如 un congé de maternité 产假、naître à la maternité 在产科出生"
+      },
+      {
+        "word": "materner",
+        "zh": "像母亲般悉心照料、过度呵护",
+        "relation": "派生动词",
+        "note": "常带轻微调侃，指像照顾小孩一样无微不至地照顾别人"
+      },
+      {
+        "word": "paternel",
+        "zh": "父亲的、父系的",
+        "relation": "反义词",
+        "note": "与 maternel 完美对仗，如 grand-père paternel 祖父"
+      }
+    ],
+    "contrast": {
+      "title": "「maternel / paternel / familial」辨析",
+      "items": [
+        {
+          "fr": "maternel",
+          "zh": "母亲的、母系的、母语的",
+          "diff": "对应母亲一方，固定搭配 langue maternelle（母语）、école maternelle（幼儿园）"
+        },
+        {
+          "fr": "paternel",
+          "zh": "父亲的、父系的",
+          "diff": "对应父亲一方（amour paternel 父爱、côté paternel 父系一边）"
+        },
+        {
+          "fr": "familial",
+          "zh": "家庭的、家人的",
+          "diff": "涵盖整个家庭成员与家庭氛围（un repas familial 家庭聚餐）"
+        }
+      ]
+    }
+  },
+  "mauvais": {
+    "breakdown": {
+      "formula": "mauvais ← 古法语 malvais ← 通俗拉丁语 *malifātius = male（坏）+ fātum（命运）",
+      "latin": "通俗拉丁语 *malifātius（命运不佳的），由 male（不好）+ fātum（命运）融合，经古法语 malvais（al → au 音变）演变为 mauvais",
+      "parts": [
+        {
+          "piece": "mau- (male)",
+          "meaning": "坏的、不好的",
+          "en": "mal-"
+        },
+        {
+          "piece": "-vais (fātum)",
+          "meaning": "命运（古义已褪去）",
+          "en": "fate"
+        }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "mal- / fate",
+        "note": "词源暗藏 mal-（坏，如 malfunction）与 fate（命运）：古人本指「命不好、倒霉」，后来命运义褪去，演变成法语最常用的「坏的、差的、错误的」（对应英语 bad / wrong）。"
+      }
+    ],
+    "memoryImage": "古人叹一个人 mauvais，最初叹的是他「命不好（mal + fate）」，如今它早已卸下命运色彩，成了 bon 的头号反义词：天气糟（il fait mauvais）、咖啡难喝（ce café est mauvais）、主意烂（une mauvaise idée），甚至「打错电话、坐错车、走错路」（le mauvais numéro / le mauvais train）——英语里用 wrong 的地方，法语也照样交给 mauvais！",
+    "simpleTip": "常放名词前（un mauvais film），配复数不定冠词常缩为 de mauvais résultats；注意区分：mauvais 是形容词，修饰动词的副词「不好地」必须用 mal。",
+    "family": [
+      {
+        "word": "mal",
+        "zh": "不好地；疼痛、坏处",
+        "relation": "同族词",
+        "note": "同源词根 male；作副词修饰动词（parler mal），别和形容词 mauvais 混用"
+      },
+      {
+        "word": "pire",
+        "zh": "更糟的、更坏的",
+        "relation": "同族词",
+        "note": "mauvais 的不规则比较级，尤其用于抽象坏事（c’est encore pire 更糟）"
+      },
+      {
+        "word": "un malheur",
+        "zh": "不幸、灾祸",
+        "relation": "同族词",
+        "note": "由 mal + heur（古义「命运」）构成，与 mauvais 造词思路如出一辙"
+      },
+      {
+        "word": "bon",
+        "zh": "好的、美味的",
+        "relation": "反义词",
+        "note": "mauvais 在绝大多数语境下最直接的反义词"
+      }
+    ],
+    "contrast": {
+      "title": "「mauvais / mal / méchant」辨析",
+      "items": [
+        {
+          "fr": "mauvais",
+          "zh": "坏的、差的、错误的（形容词）",
+          "diff": "修饰名词或作表语，涵盖品质差、味道糟、天气坏和选错（le mauvais chemin 走错的路）"
+        },
+        {
+          "fr": "mal",
+          "zh": "不好地（副词）；疼痛（名词）",
+          "diff": "修饰动词或形容词（Il dort mal 他睡得不好；J’ai mal au ventre 我肚子疼）"
+        },
+        {
+          "fr": "méchant",
+          "zh": "凶恶的、刻薄的（形容词）",
+          "diff": "专指人或动物品性恶劣、言语伤人或小孩淘气（un chien méchant 恶犬）"
+        }
+      ]
+    }
+  },
+  "médical": {
+    "breakdown": {
+      "formula": "médical ← 中世纪拉丁语 medicālis = medicus（医生）+ -ālis（……的）",
+      "latin": "拉丁语 medicus（医生、医治的，源自 medērī 治疗）+ 后缀 -ālis",
+      "parts": [
+        {
+          "piece": "médic- (medicus)",
+          "meaning": "医生、医疗、治病",
+          "en": "medic / medicine"
+        },
+        {
+          "piece": "-al (-ālis)",
+          "meaning": "形容词后缀，表「属于……的」",
+          "en": "-al"
+        }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "medical",
+        "note": "完全同源且词义精准对等，仅法语多了尖音符 é（un dossier médical 病历、une équipe médicale 医疗团队）。"
+      },
+      {
+        "en": "medicine / remedy",
+        "note": "共享拉丁词根 med-（医治、照料），对应法语 la médecine（医学）与 un remède（疗法、良药）。"
+      }
+    ],
+    "memoryImage": "看到词干 médic-，脑海里就浮现穿白大褂的大夫：看诊预约叫 un rendez-vous médical，报名健身房常要交的体检证明叫 un certificat médical，医院里的救治护理叫 les soins médicaux——凡是围绕看病、诊断与医学体系的事，通通归 médical 管。",
+    "simpleTip": "阳性复数按 -al → -aux 变为 médicaux（des soins médicaux），阴性为 médicale / médicales；表示具体吃进嘴里的「药品」用名词 un médicament，别和医学 la médecine 混用。",
+    "family": [
+      {
+        "word": "un médecin",
+        "zh": "医生",
+        "relation": "同族词",
+        "note": "源自拉丁语 medicus，职业名词（无论男女均常用 un médecin）"
+      },
+      {
+        "word": "la médecine",
+        "zh": "医学、医术",
+        "relation": "同族词",
+        "note": "指学科或医疗行业，如 faire des études de médecine 读医学"
+      },
+      {
+        "word": "un médicament",
+        "zh": "药物、药品",
+        "relation": "同族词",
+        "note": "药房购买的具体药物，如 prendre un médicament 吃药"
+      },
+      {
+        "word": "médicalement",
+        "zh": "在医学上、从医疗角度",
+        "relation": "派生副词",
+        "note": "médicale + -ment，如 médicalement recommandé 医学上建议的"
+      }
+    ],
+    "contrast": {
+      "title": "「médical / médecine / médicament」辨析",
+      "items": [
+        {
+          "fr": "médical",
+          "zh": "医疗的、医学的（形容词）",
+          "diff": "修饰检查、团队、证明或研究（un examen médical 体检；la recherche médicale 医学研究）"
+        },
+        {
+          "fr": "la médecine",
+          "zh": "医学、医术（阴性名词）",
+          "diff": "指学科与行医事业，日常不指药片（étudier la médecine 学医）"
+        },
+        {
+          "fr": "un médicament",
+          "zh": "药物、药品（阳性名词）",
+          "diff": "指具体服用或涂抹的药物（acheter des médicaments à la pharmacie 去药房买药）"
+        }
+      ]
+    }
+  },
+  "même": {
+    "breakdown": {
+      "formula": "même ← 古法语 mesme / meisme ← 通俗拉丁语 *metipsimus（极度强调的「它自身」）",
+      "latin": "通俗拉丁语 *metipsimus（加强成分 -met + ipse「自身、本人」+ 最高级后缀 -issimus）；ê 上的长音符正是古法语 mesme 脱落 s 的印记",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "same / very / even",
+        "note": "英语没有单一对应词，而是拆给三个词分担法语 même 的角色：名词前表 same（同一个），名词/代词后表 very / -self（正是/本人），作副词表 even（甚至）。"
+      }
+    ],
+    "memoryImage": "把 même 想象成一只头戴小帽 ê（纪念古法语 mesme 里消失的 s）的变色龙，站哪儿就变身成什么：站名词前面（le même livre）把两个对象重叠成「同一个」；站名词或重读代词后面（le jour même / moi-même）像探照灯打在目标身上，强调「正是那天 / 我本人」；跳到句中不变形当副词（même les enfants），就是情绪加码的「甚至连……也」！",
+    "simpleTip": "位置定词义与配合：① 定冠词 + même + 名词 = 同一个（变复数 mêmes）；② 名词/重读代词 + même = 正是/本人（变复数）；③ 副词「甚至」永不变形。",
+    "family": [
+      {
+        "word": "quand même",
+        "zh": "还是、尽管如此",
+        "relation": "固定搭配",
+        "note": "口语极高频转折词：哪怕如此还是……（Il pleut, mais je sors quand même）"
+      },
+      {
+        "word": "même si",
+        "zh": "即使、哪怕",
+        "relation": "固定搭配",
+        "note": "引导让步从句，后接直陈式（注意：si 在 il/ils 前省音为 s’il）"
+      },
+      {
+        "word": "de même",
+        "zh": "同样地、也一样",
+        "relation": "固定搭配",
+        "note": "用于呼应前文或礼貌回祝（Bonne journée ! — De même !）"
+      },
+      {
+        "word": "tout de même",
+        "zh": "毕竟、尽管如此",
+        "relation": "固定搭配",
+        "note": "与 quand même 近义，略偏正式或带轻微惊讶感"
+      }
+    ],
+    "contrast": {
+      "title": "「même / pareil / identique」辨析",
+      "items": [
+        {
+          "fr": "même",
+          "zh": "同一个；正是；甚至",
+          "diff": "前置表同一个（le même train），后置表正是/本人（ce jour même），作副词表「甚至」"
+        },
+        {
+          "fr": "pareil",
+          "zh": "一样的、相似的",
+          "diff": "作表语或放名词后，口语极高频（C’est pareil 这都一样；un pull pareil 同款毛衣）"
+        },
+        {
+          "fr": "identique",
+          "zh": "一模一样的、完全相同的",
+          "diff": "强调细节分毫不差（deux clés identiques 两把完全一样的钥匙）"
+        }
+      ]
+    }
+  },
+  "merveilleux": {
+    "breakdown": {
+      "formula": "merveilleux = merveille（奇迹、奇观）+ -eux（充满……的）",
+      "latin": "古法语 merveillos ← merveille（源自拉丁语 mīrābilia 令人惊奇之物，来自 mīrārī 惊叹）+ -eux（拉丁语 -ōsus）",
+      "parts": [
+        {
+          "piece": "merveill- (mīrābilia)",
+          "meaning": "奇迹、令人惊奇赞叹之物",
+          "en": "marvel"
+        },
+        {
+          "piece": "-eux (-ōsus)",
+          "meaning": "形容词后缀，表「充满……的」",
+          "en": "-ous (marvelous)"
+        }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "marvelous / marvellous",
+        "note": "完全同源！英语借自古法语 merveillos，词干 merveil- ↔ marvel- 与后缀 -eux ↔ -ous 规律对应。"
+      },
+      {
+        "en": "miracle / admire",
+        "note": "共享拉丁词根 mīr-（惊奇、赞叹），对应法语 un miracle（奇迹）与 admirer（钦佩、欣赏）。"
+      }
+    ],
+    "memoryImage": "眼前装满奇迹（merveille + -eux），看一切都像被洒了星光：一段令人回味无穷的旅行叫 un voyage merveilleux，一位让人如沐春风的朋友叫 un ami merveilleux，连翻开童话书推开的那扇魔幻大门背后，也正是 le monde merveilleux（奇幻世界）！",
+    "simpleTip": "阳性单复数同形（merveilleux），阴性按 -eux → -euse 变 merveilleuse / merveilleuses；置于名词前（une merveilleuse soirée）时抒情赞叹味更浓。",
+    "family": [
+      {
+        "word": "une merveille",
+        "zh": "奇迹、奇观、极品",
+        "relation": "同族词",
+        "note": "核心名词；高频短语 à merveille 表「非常顺利、好极了」"
+      },
+      {
+        "word": "s’émerveiller",
+        "zh": "惊叹、赞叹不已",
+        "relation": "派生动词",
+        "note": "é- + merveille + -er，如 s’émerveiller devant un coucher de soleil"
+      },
+      {
+        "word": "merveilleusement",
+        "zh": "绝妙地、好极了",
+        "relation": "派生副词",
+        "note": "merveilleuse + -ment，如 Ils s’entendent merveilleusement bien"
+      },
+      {
+        "word": "un miracle",
+        "zh": "奇迹",
+        "relation": "同族词",
+        "note": "共享拉丁词根 mīr-，书语借入保留了原形词根"
+      },
+      {
+        "word": "admirer",
+        "zh": "欣赏、钦佩",
+        "relation": "同族词",
+        "note": "拉丁语 ad- + mīrārī，字面「对着某物心生惊叹」"
+      }
+    ],
+    "contrast": {
+      "title": "「merveilleux / formidable / extraordinaire」辨析",
+      "items": [
+        {
+          "fr": "merveilleux",
+          "zh": "极好的、美妙神奇的",
+          "diff": "带温暖、梦幻或令人惊叹的幸福感，也指童话的「奇幻的」（une soirée merveilleuse）"
+        },
+        {
+          "fr": "formidable",
+          "zh": "棒极了、了不起的",
+          "diff": "口语极高频的正面赞叹，注意是英语假朋友（不是「可怕的」）"
+        },
+        {
+          "fr": "extraordinaire",
+          "zh": "非凡的、非同寻常的",
+          "diff": "强调远远超出普通水准（une mémoire extraordinaire 惊人的记忆力）"
+        }
+      ]
+    }
+  },
+  "métropolitain": {
+    "breakdown": {
+      "formula": "métropolitain ← 晚期拉丁语 mētropolitānus ← 希腊语 mētropolis = mētēr（母）+ polis（城）",
+      "latin": "晚期拉丁语 mētropolitānus（大都会的），转借自古希腊语 μητρόπολις（mētēr 母亲 + polis 城市）",
+      "parts": [
+        {
+          "piece": "métro- (mētēr)",
+          "meaning": "母亲、母体",
+          "en": "metropolis"
+        },
+        {
+          "piece": "-polit- (polis)",
+          "meaning": "城市、城邦",
+          "en": "politics / police"
+        },
+        {
+          "piece": "-ain (-ānus)",
+          "meaning": "形容词后缀，表「属于……的」",
+          "en": "-an (metropolitan)"
+        }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "metropolitan",
+        "note": "完全同源！英语多指「大都市的」，而法语在新闻、天气预报与快递规则里极高频指「法国欧洲本土的」（la France métropolitaine，相对海外省）。"
+      },
+      {
+        "en": "metro",
+        "note": "法语 le métro 和英语 metro 都源自巴黎地铁最初的全称 Chemin de fer métropolitain（大都会铁路）的截短！"
+      }
+    ],
+    "memoryImage": "古希腊人把母邦中心城市称作「母城（mētēr + polis → métropole）」。这个「母城」意象在法国分出三条超好记的分支：一是大城市连片发展的「大都会区」（une aire métropolitaine）；二是巴黎「大都会铁路」截短成了风靡世界的 le métro（地铁）；三是相对海外省（瓜德罗普、留尼汪等），欧洲大陆上的法国本土就叫 la France métropolitaine！",
+    "simpleTip": "看法国网购邮费或新闻里出现 en France métropolitaine，意思是「仅限法国欧洲本土（不含海外省/领地）」；阴性为 métropolitaine。",
+    "family": [
+      {
+        "word": "un métro",
+        "zh": "地铁",
+        "relation": "派生名词",
+        "note": "Chemin de fer métropolitain 的简称，日常超高频词"
+      },
+      {
+        "word": "une métropole",
+        "zh": "大都会；法国本土",
+        "relation": "同族词",
+        "note": "如 la métropole de Lyon 里昂大都会；rentrer en métropole 回法国本土"
+      },
+      {
+        "word": "politique",
+        "zh": "政治的；政策",
+        "relation": "同族词",
+        "note": "共享希腊词根 polis（城邦、城市事务）"
+      },
+      {
+        "word": "maternel",
+        "zh": "母亲的、母语的",
+        "relation": "同族词",
+        "note": "希腊语 mētēr 与拉丁语 māter 上溯同一印欧「母亲」词根"
+      }
+    ],
+    "contrast": {
+      "title": "「métropolitain / urbain / national」辨析",
+      "items": [
+        {
+          "fr": "métropolitain",
+          "zh": "（法国）本土的；大都会的",
+          "diff": "特指法国欧洲本土（相对海外省），或以特大城市为核心的都会区"
+        },
+        {
+          "fr": "urbain",
+          "zh": "城市的、市区的",
+          "diff": "与乡村 rural 相对，泛指城市生活与市政设施（les transports urbains 城市交通）"
+        },
+        {
+          "fr": "national",
+          "zh": "国家的、全国性的",
+          "diff": "涵盖本土与海外领地在内的整个国家范围"
+        }
+      ]
+    }
+  },
+  "moindre": {
+    "breakdown": {
+      "formula": "moindre ← 古法语 meindre ← 拉丁语 minor（更小的，parvus 的比较级）",
+      "latin": "拉丁语 minor（更小的、次要的），主格经法语口语演变成为 moindre，同源书语借词则是 mineur",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "minor / minus",
+        "note": "完全同源！源自拉丁语比较级 minor（更小/更少）；法语里分化出通俗词 moindre（更轻微/哪怕一点点）和书语词 mineur（次要的/未成年人）一对同源双生词。"
+      }
+    ],
+    "memoryImage": "moindre 天生自带比较级基因，最擅长把分量缩到「几乎看不见的一丁点儿」：单用表「更小、更低、更轻」（à moindre coût 以更低成本）；一旦戴上定冠词 le / la moindre 进到否定句或条件句，就化身极具表现力的「哪怕一丝一毫」——Je n’ai pas la moindre idée（我一丁点头绪都没有）、au moindre bruit（一有风吹草动）！",
+    "simpleTip": "阴阳性同形（le moindre détail / la moindre erreur），放名词前；本身已是比较级，切忌前面再加 plus！高频救命口语：Je n’ai pas la moindre idée（我毫无头绪）。",
+    "family": [
+      {
+        "word": "moins",
+        "zh": "更少；减",
+        "relation": "同族词",
+        "note": "源自拉丁语中性比较级 minus，同属一族"
+      },
+      {
+        "word": "mineur",
+        "zh": "次要的、轻微的；未成年人",
+        "relation": "同族词",
+        "note": "与 moindre 是拉丁语 minor 的「书语/通俗」同源双生词"
+      },
+      {
+        "word": "minimal",
+        "zh": "最小的、最低限度的",
+        "relation": "同族词",
+        "note": "源自拉丁语最高级 minimus，如 un salaire minimal 最低工资"
+      },
+      {
+        "word": "diminuer",
+        "zh": "减少、降低",
+        "relation": "同族词",
+        "note": "di- + minuere（使变小），如 diminuer le bruit 降低噪音"
+      }
+    ],
+    "contrast": {
+      "title": "「moindre / plus petit / mineur」辨析",
+      "items": [
+        {
+          "fr": "moindre",
+          "zh": "更轻微的；哪怕一丝一毫",
+          "diff": "放名词前，主攻抽象程度与否定强调（ne… pas le moindre doute 毫无怀疑；à moindre coût 更低成本）"
+        },
+        {
+          "fr": "petit（plus petit）",
+          "zh": "更小的",
+          "diff": "通用比较级，可指具体尺寸、年龄或数量（un appartement plus petit 更小的公寓）"
+        },
+        {
+          "fr": "mineur",
+          "zh": "次要的；未成年的",
+          "diff": "放名词后，偏正式或法律语境（un incident mineur 小插曲；un enfant mineur 未成年儿童）"
+        }
+      ]
+    }
+  },
+  "mondial": {
+    "breakdown": {
+      "formula": "mondial = monde（世界）+ -ial（……的），源自拉丁语 mundus（世界）",
+      "latin": "中世纪拉丁语 mundiālis（世界的），源自古典拉丁语 mundus（宇宙、世界）",
+      "parts": [
+        {
+          "piece": "mond- (mundus)",
+          "meaning": "世界、全球",
+          "en": "mundane (同源假朋友)"
+        },
+        {
+          "piece": "-ial (-iālis)",
+          "meaning": "形容词后缀，表「属于……的」",
+          "en": "-ial"
+        }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "mundane",
+        "note": "同源假朋友！虽共享拉丁词根 mundus（尘世、世界），英语 mundane 演变成了「平淡无奇的、琐碎的」；表达「世界的、全球的」英语用 worldwide / global，法语用 mondial。",
+        "falseFriend": true
+      },
+      {
+        "en": "Mondial",
+        "note": "英语体育报道常直接借用法语名词 le Mondial 指「世界杯、世锦赛」。"
+      }
+    ],
+    "memoryImage": "双手捧起地球仪转一圈——凡是把整个 monde（世界）囊括在内的事务都贴上 mondial 标签：世界纪录（un record mondial）、世界大战（la Seconde Guerre mondiale）、经济全球化（la mondialisation）；到了法国球迷嘴里，大写 le Mondial 更直接代指四年一度的足球「世界杯」！",
+    "simpleTip": "阳性复数按 -al → -aux 变为 mondiaux（les marchés mondiaux），阴性为 mondiale；注意区分同源词 mondain（上流社交界的、世俗的）。",
+    "family": [
+      {
+        "word": "un monde",
+        "zh": "世界；人群",
+        "relation": "同族词",
+        "note": "核心名词，构成 tout le monde（所有人）、beaucoup de monde（很多人）"
+      },
+      {
+        "word": "la mondialisation",
+        "zh": "全球化",
+        "relation": "派生名词",
+        "note": "mondial + -isation，新闻与社科高频词"
+      },
+      {
+        "word": "mondialement",
+        "zh": "全世界地、全球闻名地",
+        "relation": "派生副词",
+        "note": "mondiale + -ment，如 mondialement connu 举世闻名"
+      },
+      {
+        "word": "mondain",
+        "zh": "社交界的、世俗的",
+        "relation": "同族词",
+        "note": "同样来自 monde，专指上流社会交际场合，切勿与 mondial 混淆"
+      }
+    ],
+    "contrast": {
+      "title": "「mondial / international / global」辨析",
+      "items": [
+        {
+          "fr": "mondial",
+          "zh": "世界的、全球的",
+          "diff": "覆盖整个地球范围（une crise mondiale 全球危机；un record mondial 世界纪录）"
+        },
+        {
+          "fr": "international",
+          "zh": "国际的",
+          "diff": "侧重国家与国家之间的交流合作（un vol international 国际航班）"
+        },
+        {
+          "fr": "global",
+          "zh": "整体的、全面的；全球的",
+          "diff": "法语传统核心义是「总体的、一揽子的」（une vue globale 整体视角），也受英语影响表「全球的」"
+        }
+      ]
+    }
+  },
+  "moral": {
+    "breakdown": {
+      "formula": "moral ← 拉丁语 mōrālis = mōs / mōris（习俗、操守）+ -ālis（……的）",
+      "latin": "拉丁语 mōrālis（道德的、品行的），由西塞罗据 mōs（复数 mōrēs 习俗、操守）造出",
+      "parts": [
+        {
+          "piece": "mor- (mōs/mōris)",
+          "meaning": "风俗、行为准则、操守",
+          "en": "moral / mores"
+        },
+        {
+          "piece": "-al (-ālis)",
+          "meaning": "形容词后缀，表「属于……的」",
+          "en": "-al"
+        }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "moral (adj.)",
+        "note": "形容词完全同源，意为「道德的、精神上的」（un devoir moral 道德义务、un soutien moral 精神支持）。"
+      },
+      {
+        "en": "morale",
+        "note": "阴阳拼写陷阱！英语 morale（士气、心态）对应法语阳性无 e 的 le moral（avoir le moral 心情好/有干劲）；而法语带 e 的阴性 la morale 意思是「道德规范、寓言寓意」（英语 morals / moral of a story）！",
+        "falseFriend": true
+      }
+    ],
+    "memoryImage": "拉丁语 mōrēs 原指群体共同遵循的「风俗操守」，演变成形容词 moral（道德的；精神层面的）。更要记住法语超经典的「阴阳分家」：阳性 le moral 管心情与士气（garder le moral 保持好心态、remonter le moral 鼓舞士气）；阴性 la morale 管道德与道理（la morale de l’histoire 故事的寓意、faire la morale 说教）！",
+    "simpleTip": "死守阴阳分界：le moral（阳性）= 心情、士气；la morale（阴性）= 道德、寓意、说教；形容词阳性复数 moraux（des principes moraux）。",
+    "family": [
+      {
+        "word": "la morale",
+        "zh": "道德、伦理；故事的寓意",
+        "relation": "派生名词",
+        "note": "阴性名词！常见表达 faire la morale à quelqu’un（给某人说教）"
+      },
+      {
+        "word": "les mœurs",
+        "zh": "风俗习惯、社会风尚",
+        "relation": "同族词",
+        "note": "拉丁语复数 mōrēs 经法语口语演变而来，常作阴性复数"
+      },
+      {
+        "word": "moralement",
+        "zh": "道德上、精神上",
+        "relation": "派生副词",
+        "note": "morale + -ment，如 soutenir quelqu’un moralement 精神上支持某人"
+      },
+      {
+        "word": "immoral",
+        "zh": "不道德的",
+        "relation": "反义词",
+        "note": "im-（否定前缀）+ moral"
+      }
+    ],
+    "contrast": {
+      "title": "「moral / physique / psychologique」辨析",
+      "items": [
+        {
+          "fr": "moral",
+          "zh": "道德的；精神上的",
+          "diff": "既指是非伦理（un choix moral），也相对身体指精神层面（une fatigue morale 精神疲惫）"
+        },
+        {
+          "fr": "physique",
+          "zh": "身体的、物理的",
+          "diff": "与 moral / mental 相对，指肉体或物质层面（un effort physique 体力消耗）"
+        },
+        {
+          "fr": "psychologique",
+          "zh": "心理的、心理学的",
+          "diff": "侧重心理学专业层面或深层心理机制（un suivi psychologique 心理辅导）"
+        }
+      ]
+    }
+  },
+  "municipal": {
+    "breakdown": {
+      "formula": "municipal ← 拉丁语 mūnicipālis ← mūnicipium（自治市镇）= mūnus（义务）+ capere（承担）",
+      "latin": "拉丁语 mūnicipālis（市镇的），源自 mūnicipium（共同承担公职与义务的自治城镇 ← mūnus + capere）",
+      "parts": [
+        {
+          "piece": "muni- (mūnus)",
+          "meaning": "公共职责、共同义务",
+          "en": "community (同源)"
+        },
+        {
+          "piece": "-cip- (capere)",
+          "meaning": "承担、接纳",
+          "en": "participate"
+        },
+        {
+          "piece": "-al (-ālis)",
+          "meaning": "形容词后缀，表「属于……的」",
+          "en": "-al (municipal)"
+        }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "municipal",
+        "note": "拼写与词义完全一致，均指「市政的、市镇的」（le conseil municipal 市议会、la bibliothèque municipale 市立图书馆）。"
+      },
+      {
+        "en": "commune / community",
+        "note": "共享拉丁词根 mūnus（共同承担的义务），对应法国最基层行政区划 la commune（市镇）。"
+      }
+    ],
+    "memoryImage": "在法国生活几乎天天都会见到 municipal：家门口的市立泳池叫 la piscine municipale，市立图书馆叫 la bibliothèque municipale，归市长管辖的市政警察叫 la police municipale，每六年投一次票选市长和市议员则是新闻里常简说的 les municipales（市政选举）！",
+    "simpleTip": "阳性复数按 -al → -aux 变 municipaux（les services municipaux 市政部门），阴性复数 les municipales 在新闻中可直接作名词指「市政选举」。",
+    "family": [
+      {
+        "word": "une municipalité",
+        "zh": "市政府、市镇当局",
+        "relation": "派生名词",
+        "note": "municipal + -ité，指由市长和市议会构成的基层政府"
+      },
+      {
+        "word": "une commune",
+        "zh": "市镇（法国最基层行政区）",
+        "relation": "同族词",
+        "note": "共享词根 mūnus，法国全国共有三万多个市镇（communes）"
+      },
+      {
+        "word": "commun",
+        "zh": "共同的、公共的",
+        "relation": "同族词",
+        "note": "com- + mūnus，如 les transports en commun 公共交通"
+      },
+      {
+        "word": "une communauté",
+        "zh": "社区、共同体",
+        "relation": "同族词",
+        "note": "共享 mūnus 词根，指共同生活或协作的群体"
+      }
+    ],
+    "contrast": {
+      "title": "「municipal / public / local」辨析",
+      "items": [
+        {
+          "fr": "municipal",
+          "zh": "市政的、市立的",
+          "diff": "特指由市镇政府（mairie）管理或运营的机构与设施（la piscine municipale 市立泳池）"
+        },
+        {
+          "fr": "public",
+          "zh": "公共的、公立的",
+          "diff": "层级更广，包含国家、大区到市镇的所有公共服务（un jardin public 公园；une école publique 公立学校）"
+        },
+        {
+          "fr": "local",
+          "zh": "当地的、本地的",
+          "diff": "强调地理贴近当地，不限于政府机构（un commerce local 当地商铺）"
+        }
+      ]
+    }
+  },
+  "musulman": {
+    "breakdown": {
+      "formula": "musulman ← 土耳其语 müslüman / 波斯语 musulmān ← 阿拉伯语 muslim（伊斯兰教徒）",
+      "latin": "非拉丁词源：16 世纪经奥斯曼土耳其语与波斯语传入法语，源头为阿拉伯语 muslim（与 islam 共享三辅音词根 s-l-m「顺服、和平」）",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "Muslim",
+        "note": "完全同源！英语直接贴近阿拉伯语 muslim，法语则保留了经波斯语与土耳其语带来的 -an 词尾，读作 [myzylmɑ̃]。"
+      },
+      {
+        "en": "Islam",
+        "note": "共享阿拉伯语词根 s-l-m（顺服、安宁），法语对应名词 l’islam（伊斯兰教）。"
+      }
+    ],
+    "memoryImage": "沿着丝绸之路记住这个词的拼写：阿拉伯语 muslim 经过波斯语和土耳其语添上 -man 尾音，16 世纪进入法语定型为 musulman。读音上注意法语的鼻化变化：阳性 musulman 结尾发鼻元音 [ɑ̃]，阴性 musulmane 一加 e 就吐出清晰的 [n]，读作 [myzylman]！",
+    "simpleTip": "阴性加 -e 为 musulmane；法语里表示宗教信徒的名词（un musulman / un chrétien）通常首字母小写，区别于国籍名词（un Français 大写）。",
+    "family": [
+      {
+        "word": "l’islam",
+        "zh": "伊斯兰教",
+        "relation": "同族词",
+        "note": "共享阿拉伯语词根 s-l-m，指宗教本身（通常小写）"
+      },
+      {
+        "word": "islamique",
+        "zh": "伊斯兰教的、伊斯兰的",
+        "relation": "同族词",
+        "note": "islam + -ique，侧重教义、历史艺术或制度，如 l’art islamique"
+      }
+    ],
+    "contrast": {
+      "title": "「musulman / islamique / arabe」辨析",
+      "items": [
+        {
+          "fr": "musulman",
+          "zh": "穆斯林的、伊斯兰教徒",
+          "diff": "指信仰伊斯兰教的人或与信徒生活相关的文化（une famille musulmane；le monde musulman）"
+        },
+        {
+          "fr": "islamique",
+          "zh": "伊斯兰教的",
+          "diff": "侧重宗教教义、历史艺术或制度层面（l’architecture islamique 伊斯兰建筑）"
+        },
+        {
+          "fr": "arabe",
+          "zh": "阿拉伯的、阿拉伯语的",
+          "diff": "指语言、民族或阿拉伯文化圈，与宗教身份并非同一概念（parler arabe 说阿拉伯语）"
+        }
+      ]
+    }
+  },
+  "national": {
+    "breakdown": {
+      "formula": "national = nation（国家、民族）+ -al（……的），源自拉丁语 nātiō（出生、族群）",
+      "latin": "拉丁语 nātiō（出生、族群，源自 nāscī 出生）→ 法语 nation + 后缀 -al",
+      "parts": [
+        {
+          "piece": "nation (nātiō)",
+          "meaning": "国家、民族（本义：出生之地/族群）",
+          "en": "nation"
+        },
+        {
+          "piece": "-al (-ālis)",
+          "meaning": "形容词后缀，表「属于……的」",
+          "en": "-al"
+        }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "national",
+        "note": "拼写与词义完全重合！注意法语读音为 [nasjɔnal]（t 读 [s]，o 读开放 [ɔ]）。"
+      },
+      {
+        "en": "native / natal",
+        "note": "共享拉丁词根 nāt-（出生，源自 nāscī），与法语 naître（出生）、natal（出生的，如 ville natale 故乡）一脉相承。"
+      }
+    ],
+    "memoryImage": "nation 背后竟藏着 naître（出生）——在同一片土地上出生、成长起来的共同体就是民族与国家。凡是代表全国的标志都带 national：7 月 14 日法国国庆叫 la fête nationale，国家公园叫 un parc national，而驾车穿行法国时为了省高速公路费走的免费国道，干脆简称为 une nationale（route nationale）！",
+    "simpleTip": "阳性复数按 -al → -aux 变 nationaux（les parcs nationaux），阴性为 nationale；口语 prendre la nationale = 走免费国道（相对收费高速 l’autoroute）。",
+    "family": [
+      {
+        "word": "une nation",
+        "zh": "国家、民族",
+        "relation": "同族词",
+        "note": "核心名词，如 les Nations unies 联合国"
+      },
+      {
+        "word": "une nationalité",
+        "zh": "国籍",
+        "relation": "派生名词",
+        "note": "national + -ité，填表高频词：Quelle est votre nationalité ?"
+      },
+      {
+        "word": "international",
+        "zh": "国际的",
+        "relation": "派生形容词",
+        "note": "inter-（之间）+ national，如 un aéroport international 国际机场"
+      },
+      {
+        "word": "naître",
+        "zh": "出生、诞生",
+        "relation": "同族词",
+        "note": "源自同一拉丁词根 nāscī，连起 nation / natal / naissance"
+      },
+      {
+        "word": "une naissance",
+        "zh": "出生、诞生",
+        "relation": "同族词",
+        "note": "如 la date de naissance 出生日期、le lieu de naissance 出生地"
+      }
+    ],
+    "contrast": {
+      "title": "「national / international / régional」辨析",
+      "items": [
+        {
+          "fr": "national",
+          "zh": "国家的、全国性的",
+          "diff": "覆盖一国全境或代表国家层面（la fête nationale 国庆节；l’équipe nationale 国家队）"
+        },
+        {
+          "fr": "international",
+          "zh": "国际的",
+          "diff": "跨越国界、多国之间的（une compétition internationale 国际赛事）"
+        },
+        {
+          "fr": "régional",
+          "zh": "地区的、大区的",
+          "diff": "限于国内某一地区或大区（un journal régional 地方报）"
+        }
+      ]
+    }
+  },
+  "noir": {
+    "breakdown": {
+      "formula": "noir ← 古法语 neir / noir ← 拉丁语 nigrum（niger 的宾格：黑色的、暗黑的）",
+      "latin": "拉丁语 niger（黑色的、阴暗的），经古法语语音演变定型为 noir",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "film noir",
+        "note": "英语直接借自法语的电影术语「黑色电影」，精准保留了 noir 阴郁、冷峻、暗黑的氛围义。"
+      },
+      {
+        "en": "denigrate",
+        "note": "同源书语动词（抹黑、诋毁），字面源自拉丁语 dē- + nigrāre（涂黑），与 noir 共享拉丁词根 niger。"
+      }
+    ],
+    "memoryImage": "noir 远不止调色盘上的一格黑：天黑透了、房间关灯了叫 il fait noir / dans le noir（在黑暗中）；不加奶的咖啡和巧克力叫 un café noir / du chocolat noir；心头罩满乌云叫 avoir des idées noires（胡思乱想、情绪低落）；躲在台面下不报税偷偷干活则叫 travailler au noir（打黑工）！",
+    "simpleTip": "阴性加 -e 写作 noire（与阳性发音完全相同 [nwaʁ]）；必背高频组合：dans le noir（在黑暗中）、en noir et blanc（黑白）、travailler au noir（打黑工）。",
+    "family": [
+      {
+        "word": "noircir",
+        "zh": "变黑、涂黑；抹黑",
+        "relation": "派生动词",
+        "note": "noir + -cir（第二组动词），如 le ciel noircit 天色暗了下来"
+      },
+      {
+        "word": "la noirceur",
+        "zh": "漆黑、黑暗；阴暗面",
+        "relation": "派生名词",
+        "note": "noir + -ceur，既可指夜色之黑，也指人心的阴暗"
+      },
+      {
+        "word": "blanc",
+        "zh": "白色的",
+        "relation": "反义词",
+        "note": "色彩上最直接的反义词，如 une photo en noir et blanc 黑白照片"
+      }
+    ],
+    "contrast": {
+      "title": "「noir / sombre / foncé」辨析",
+      "items": [
+        {
+          "fr": "noir",
+          "zh": "黑色的；漆黑的；阴郁的",
+          "diff": "指纯黑色或完全无光，也可形容悲观情绪（un chat noir；il fait noir；des idées noires）"
+        },
+        {
+          "fr": "sombre",
+          "zh": "昏暗的、阴沉的",
+          "diff": "强调光线不足或气氛压抑，不一定是纯黑色（un couloir sombre 昏暗的走廊）"
+        },
+        {
+          "fr": "foncé",
+          "zh": "深色的",
+          "diff": "专门修饰其他颜色表色度偏深（bleu foncé 深蓝；marron foncé 深棕）"
+        }
+      ]
+    }
+  },
+  "normal": {
+    "breakdown": {
+      "formula": "normal ← 拉丁语 nōrmālis = nōrma（木匠直角尺、准则）+ -ālis（……的）",
+      "latin": "拉丁语 nōrmālis（合乎规矩的），源自 nōrma（木匠画直角的曲尺，引申为准则、标准）",
+      "parts": [
+        {
+          "piece": "norm- (nōrma)",
+          "meaning": "直角尺、规范、标准",
+          "en": "norm"
+        },
+        {
+          "piece": "-al (-ālis)",
+          "meaning": "形容词后缀，表「符合……的」",
+          "en": "-al"
+        }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "normal / norm",
+        "note": "完全同源！除「正常的」外，法语口语常用 C’est normal ! 回应道谢，表示「应该的、别客气、理所当然」。"
+      },
+      {
+        "en": "abnormal / enormous",
+        "note": "同源词族：偏离标准尺是 anormal（反常），远远撑破标准尺就是 énorme（巨大）！"
+      }
+    ],
+    "memoryImage": "古罗马木匠手里有一把画直角的曲尺叫 nōrma——沿着尺子画出来的线端正合矩，就是 normal（正常的、理所当然的）；偏离尺子叫 anormal（反常），大到装不进尺子叫 énorme（巨大）。另外在法国高教界，École normale supérieure（巴黎高等师范学院）里的 normale 则保留了「树立教学典范→师范的」本色。",
+    "simpleTip": "阳性复数按 -al → -aux 变 normaux（des résultats normaux），阴性为 normale；高频句型 Il est normal que + 虚拟式（……是很正常的），口语常说 C’est normal（理所当然/别客气）。",
+    "family": [
+      {
+        "word": "une norme",
+        "zh": "标准、规范",
+        "relation": "同族词",
+        "note": "核心名词，如 les normes de sécurité 安全标准"
+      },
+      {
+        "word": "normalement",
+        "zh": "正常情况下、按理说",
+        "relation": "派生副词",
+        "note": "normale + -ment，口语高频：Normalement, il arrive à midi"
+      },
+      {
+        "word": "anormal",
+        "zh": "反常的、不正常的",
+        "relation": "反义词",
+        "note": "a-（否定前缀）+ normal，阳性复数 anormaux"
+      },
+      {
+        "word": "énorme",
+        "zh": "巨大的、庞大的",
+        "relation": "同族词",
+        "note": "源自拉丁语 ēnormis = ex-（超出）+ nōrma（标准）"
+      }
+    ],
+    "contrast": {
+      "title": "「normal / habituel / ordinaire」辨析",
+      "items": [
+        {
+          "fr": "normal",
+          "zh": "正常的、合乎情理的",
+          "diff": "强调符合规律或情理，也表「理所当然」（C’est normal d’hésiter 犹豫很正常）"
+        },
+        {
+          "fr": "habituel",
+          "zh": "习惯的、惯常的",
+          "diff": "强调个人反复养成的习惯（prendre son chemin habituel 走常走的路）"
+        },
+        {
+          "fr": "ordinaire",
+          "zh": "普通的、平凡的",
+          "diff": "强调平常不稀奇，有时带平淡无奇之感（un repas ordinaire 一顿家常便饭）"
+        }
+      ]
+    }
+  },
+  "nouveau": {
+    "breakdown": {
+      "formula": "nouveau ← 古法语 novel / nouvel ← 晚期拉丁语 novellus（源自拉丁语 novus 新的）",
+      "latin": "拉丁语 novellus（新鲜的、年轻的，novus「新」的指小形式），因词尾原带 -l，故在元音/哑音 h 前保留 nouvel，阴性为 nouvelle",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "novel / novelty",
+        "note": "完全同源！英语借自古法语 novel / novelté，对应法语 nouveau 与 nouveauté；但英语名词 novel 指「长篇小说」（法语用 un roman），而法语 une nouvelle 指「消息、短篇小说」。"
+      },
+      {
+        "en": "nouveau",
+        "note": "英语直接借用了 Art Nouveau（新艺术风格）、nouveau riche（暴发户）等法语词组。"
+      }
+    ],
+    "memoryImage": "记住 nouveau 的两手绝活：第一手是形态变身——它祖宗本来叫 nouvel（novellus），所以在元音或哑音 h 开头的阳性单数名词前会现出原形（un nouvel ami、un nouvel appartement），阴性是 nouvelle；第二手是位置变义——放名词前指「新换的、另一个」（une nouvelle voiture 哪怕买的是二手车，只要是刚换的就用前置），放名词后才强调「风格新颖、前所未见」（une méthode nouvelle）！",
+    "simpleTip": "四形记牢：nouveau（辅音前阳单）/ nouvel（元音或哑音 h 前阳单）/ nouvelle（阴单）/ nouveaux（阳复）；短语 de nouveau = 再次、重新。",
+    "family": [
+      {
+        "word": "une nouvelle",
+        "zh": "消息、新闻；短篇小说",
+        "relation": "派生名词",
+        "note": "阴性名词化，复数 des nouvelles 表「近况」，如 donner de ses nouvelles 报平安"
+      },
+      {
+        "word": "une nouveauté",
+        "zh": "新事物、新品",
+        "relation": "派生名词",
+        "note": "如 les nouveautés du cinéma 院线新片"
+      },
+      {
+        "word": "renouveler",
+        "zh": "更新、续办、再次提出",
+        "relation": "派生动词",
+        "note": "re- + nouvel + -er，如 renouveler son passeport 换发护照"
+      },
+      {
+        "word": "neuf",
+        "zh": "全新的、未用过的",
+        "relation": "同族词",
+        "note": "直接继承拉丁语 novus，侧重刚出厂还没用过的新"
+      },
+      {
+        "word": "ancien",
+        "zh": "旧的、从前的、前任的",
+        "relation": "反义词",
+        "note": "放名词前表「前任/从前的」，与前置 nouveau 精准对应"
+      }
+    ]
+  },
+  "numérique": {
+    "breakdown": {
+      "formula": "numérique ← 拉丁语 numerus（数字、数目）+ 法语后缀 -ique（……的）",
+      "latin": "拉丁语 numerus（数字、计数）+ 后缀 -ique（拉丁语 -icus）",
+      "parts": [
+        {
+          "piece": "numér- (numerus)",
+          "meaning": "数字、数目",
+          "en": "number / numeric"
+        },
+        {
+          "piece": "-ique (-icus)",
+          "meaning": "形容词后缀，对应英语 -ic",
+          "en": "-ic"
+        }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "numeric / numerical",
+        "note": "完全同源！词尾 -ique ↔ -ic 规律对应，均指「数字的、数值的」。"
+      },
+      {
+        "en": "digital",
+        "note": "翻译映射提醒（二者并非同源）：英语说 digital（digital book / camera）时，地道法语首选 numérique（un livre numérique 电子书）；法语 digital 源自拉丁语 digitus（手指），最常用于 empreinte digitale（指纹）。"
+      }
+    ],
+    "memoryImage": "把电脑与网络世界想象成一串奔腾的 0 和 1（拉丁语 numerus 数字）——法语比英语更直白，凡是把图像、文字、声音编成数字信号的「数码/数字化」事物，通通叫 numérique！在法国书店买电子书叫 un livre numérique，讨论数字科技行业则直接名词化叫 le numérique。",
+    "simpleTip": "阴阳性同形（un clavier numérique 数字键盘 / une montre numérique 电子表）；想把英语 digital 翻成法语时，优先用 numérique 而非 digital。",
+    "family": [
+      {
+        "word": "un numéro",
+        "zh": "号码、编号、期刊号",
+        "relation": "同族词",
+        "note": "经意大利语源自拉丁语 numerus，如 numéro de téléphone 电话号码"
+      },
+      {
+        "word": "un nombre",
+        "zh": "数量、数目",
+        "relation": "同族词",
+        "note": "拉丁语 numerus 经法语口语演变而来的常用名词"
+      },
+      {
+        "word": "numériser",
+        "zh": "数字化、扫描成电子版",
+        "relation": "派生动词",
+        "note": "numér- + -iser，如 numériser de vieilles photos 把老照片扫描存档"
+      },
+      {
+        "word": "énumérer",
+        "zh": "列举、一一数出",
+        "relation": "同族词",
+        "note": "é- + numerus + -er，逐条报数清单"
+      }
+    ],
+    "contrast": {
+      "title": "「numérique / digital / électronique」辨析",
+      "items": [
+        {
+          "fr": "numérique",
+          "zh": "数字的、数码的",
+          "diff": "对应英语 digital 的最地道法语词（un livre numérique 电子书；les outils numériques 数字工具）"
+        },
+        {
+          "fr": "digital",
+          "zh": "手指的；（受英语影响偶表）数字的",
+          "diff": "源自拉丁语 digitus（手指），标准法语最常用于 empreinte digitale（指纹）"
+        },
+        {
+          "fr": "électronique",
+          "zh": "电子的",
+          "diff": "侧重电路、电子设备或邮件载体（un courrier électronique 电子邮件）"
+        }
+      ]
+    }
+  },
+  "occidental": {
+    "breakdown": {
+      "formula": "occidental ← 拉丁语 occidentālis ← occidēns（落日、西方）= ob-（向下）+ cadere（落下）",
+      "latin": "拉丁语 occidentālis（西方的），源自 occidēns（太阳沉落的方向 ← ob- + cadere 落下）+ -ālis",
+      "parts": [
+        {
+          "piece": "oc- (ob-)",
+          "meaning": "向下、朝向",
+          "en": "oc- (occur)"
+        },
+        {
+          "piece": "-cid- (cadere)",
+          "meaning": "落下、沉落",
+          "en": "accident / coincide"
+        },
+        {
+          "piece": "-ental (-entālis)",
+          "meaning": "属于……方向的",
+          "en": "-ental (occidental)"
+        }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "occidental / Occident",
+        "note": "完全同源！英语里偏向正式书面（日常常用 Western），而法语里 occidental 则是「西部的、西方的」最地道高频的形容词。"
+      },
+      {
+        "en": "accident / occasion",
+        "note": "共享拉丁词根 cadere（落下）：太阳「落下」的方向是 occident（西方），飞来横祸「落」到头上就是 accident（事故），恰好「落」到手边的时机是 occasion（机会）。"
+      }
+    ],
+    "memoryImage": "抬头看看太阳就能永不记混东西一对词：occidental 藏着 cadere（落下）——太阳沉落的方向是西方；反义词 oriental 藏着 orīrī（升起）——太阳升起的方向是东方！于是地理上的「西海岸（la côte occidentale）」与文化上的「西方国家（les pays occidentaux）」自然而然连成一线。",
+    "simpleTip": "阳性复数按 -al → -aux 变 occidentaux（les pays occidentaux），阴性为 occidentale；作名词指「西方人」时首字母大写：un Occidental / les Occidentaux。",
+    "family": [
+      {
+        "word": "l’occident",
+        "zh": "西方、欧美世界",
+        "relation": "同族词",
+        "note": "专指西方文明与世界时首字母常大写（l’Occident）"
+      },
+      {
+        "word": "oriental",
+        "zh": "东部的、东方的",
+        "relation": "反义词",
+        "note": "源自拉丁语 orīrī（太阳升起），与 occidental 精准对仗"
+      },
+      {
+        "word": "un accident",
+        "zh": "事故、意外",
+        "relation": "同族词",
+        "note": "ad- + cadere（落下），与 occidental 共享拉丁词根 cadere"
+      },
+      {
+        "word": "une occasion",
+        "zh": "机会、场合",
+        "relation": "同族词",
+        "note": "ob- + cadere（落到面前的时机），与 occidēns 同源"
+      }
+    ],
+    "contrast": {
+      "title": "「occidental / oriental / ouest」辨析",
+      "items": [
+        {
+          "fr": "occidental",
+          "zh": "西部的、西方的（形容词）",
+          "diff": "修饰地理西部或西方文化（la côte occidentale 西海岸；les pays occidentaux 西方国家）"
+        },
+        {
+          "fr": "oriental",
+          "zh": "东部的、东方的（形容词）",
+          "diff": "反义形容词，源自「日出」（la culture orientale 东方文化）"
+        },
+        {
+          "fr": "l’ouest",
+          "zh": "西、西边（阳性名词）",
+          "diff": "日常指南针方位名词，常说 à l’ouest de（在……以西），不随名词变性数"
+        }
+      ]
+    }
+  },
+  "occupé": {
+    "breakdown": {
+      "formula": "occupé ← occuper（占据、使忙碌）的过去分词 ← 拉丁语 occupāre = ob- + capere（抓住、占领）",
+      "latin": "拉丁语 occupātus（被占据的、忙碌的），源自 occupāre（占领、占用 ← ob- + capere 抓、拿）",
+      "parts": [
+        {
+          "piece": "oc- (ob-)",
+          "meaning": "迎面、彻底地",
+          "en": "oc-"
+        },
+        {
+          "piece": "-cup- (capere)",
+          "meaning": "抓、占据",
+          "en": "occupy / capture"
+        },
+        {
+          "piece": "-é",
+          "meaning": "过去分词后缀，表既成状态",
+          "en": "-ed"
+        }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "occupied",
+        "note": "完全同源！说座位、房间、电话线路被占用时两语一致；但说「人很忙」时，英语日常用 busy，法语直接用 être occupé(e)！"
+      },
+      {
+        "en": "occupation",
+        "note": "同源词但语义偏斜：法语 une occupation 多指「消遣、手头事务、占领」，问「职业」法语更常用 une profession / un métier。",
+        "falseFriend": true
+      }
+    ],
+    "memoryImage": "「被紧紧抓住、占满了（ob + capere）」就是 occupé 的全部画面：咖啡馆椅子上放了包，那是「有人占座」（Cette place est occupée）；洗手间门锁亮红灯，那是「里面有人」（Occupé !）；电话嘟嘟响，那是「占线」（La ligne est occupée）；一个人的时间表被事情排满，自然就是「很忙」（Je suis très occupé）！",
+    "simpleTip": "作形容词须随主语性数配合（elle est occupée）；表「正忙着做某事」用 être occupé(e) à + 不定式；反义词是 libre（有空/空着）。",
+    "family": [
+      {
+        "word": "occuper",
+        "zh": "占据、担任；使忙碌",
+        "relation": "派生动词",
+        "note": "原形动词，如 occuper un poste 担任职位、occuper son temps 消磨时间"
+      },
+      {
+        "word": "s’occuper",
+        "zh": "照顾、处理、负责",
+        "relation": "派生动词",
+        "note": "超高频代动词 s’occuper de + 人/事，如 Je m’occupe des billets 票我来搞定"
+      },
+      {
+        "word": "une occupation",
+        "zh": "事务、消遣；占领",
+        "relation": "派生名词",
+        "note": "如 trouver une occupation pour les enfants 给孩子找点事做"
+      },
+      {
+        "word": "libre",
+        "zh": "空闲的、空着的",
+        "relation": "反义词",
+        "note": "无论问人有没有空还是问座位有没有人，反义词都是 libre"
+      }
+    ],
+    "contrast": {
+      "title": "「occupé / libre / pris」辨析",
+      "items": [
+        {
+          "fr": "occupé",
+          "zh": "忙的；被占用的；占线的",
+          "diff": "适用面最广：人忙、座位有人、厕所门牌或电话占线（Je suis occupé；La ligne est occupée）"
+        },
+        {
+          "fr": "libre",
+          "zh": "空闲的、空着的",
+          "diff": "直接反义词（Tu es libre demain ? 你明天有空吗？；Cette table est libre ? 这张桌空着吗？）"
+        },
+        {
+          "fr": "pris",
+          "zh": "已有约的、被占了的",
+          "diff": "prendre 的过去分词，常说日程已排满（Je suis pris ce soir 我今晚已有安排）或已有伴侣"
+        }
+      ]
+    }
+  },
+  "oral": {
+    "breakdown": {
+      "formula": "oral ← 拉丁语 ōrālis = ōs / ōris（嘴、口）+ -ālis（……的）",
+      "latin": "拉丁语 ōrālis（口的、口头的），源自 ōs（属格 ōris：嘴、口）+ 后缀 -ālis",
+      "parts": [
+        {
+          "piece": "or- (ōs/ōris)",
+          "meaning": "嘴、口",
+          "en": "oral / oration"
+        },
+        {
+          "piece": "-al (-ālis)",
+          "meaning": "形容词后缀，表「与……有关的」",
+          "en": "-al"
+        }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "oral",
+        "note": "拼写与形容词词义完全一致，均指「口头的」及医学「口服的」（un examen oral 口试、par voie orale 口服）。"
+      },
+      {
+        "en": "orator / adore",
+        "note": "同源词族！拉丁语 ōs（嘴）派生出 ōrāre（演说、祈祷）：登台用嘴演说的人是 orateur（演说家），朝神灵口头祈愿就是 adorer（崇拜→非常喜爱）。"
+      }
+    ],
+    "memoryImage": "拉丁语 ōs 就是「嘴巴」，凡是靠嘴说出来或从嘴里吃进去的事都归 oral 管：语言课上和书面（à l’écrit）对着练的叫 à l’oral（口语/口头上），药盒上的「口服」叫 par voie orale，而法国学生每到考试季最屏息以待的 passer un oral（口试），更是直接把形容词名词化成了 l’oral！",
+    "simpleTip": "阳性复数按 -al → -aux 变 oraux（des examens oraux），阴性为 orale（la compréhension orale 听力理解）；必记成对短语：à l’oral（口头上）vs à l’écrit（书面上）。",
+    "family": [
+      {
+        "word": "oralement",
+        "zh": "口头地",
+        "relation": "派生副词",
+        "note": "orale + -ment，如 répondre oralement 口头回答"
+      },
+      {
+        "word": "un orateur",
+        "zh": "演说家、发言人",
+        "relation": "同族词",
+        "note": "源自拉丁语 ōrātor，同属 ōs / ōrāre（用嘴说）词族"
+      },
+      {
+        "word": "adorer",
+        "zh": "非常喜爱、崇拜",
+        "relation": "同族词",
+        "note": "ad- + ōrāre（向……口头祈祷）→ 崇拜→热爱"
+      },
+      {
+        "word": "écrit",
+        "zh": "书面的；笔试",
+        "relation": "反义词",
+        "note": "语言学习与考试中的直接搭档：l’écrit（笔试）vs l’oral（口试）"
+      }
+    ],
+    "contrast": {
+      "title": "「oral / écrit / verbal」辨析",
+      "items": [
+        {
+          "fr": "oral",
+          "zh": "口头的、口语的；口试",
+          "diff": "与 écrit 相对，高频用于口语能力、口试及口服药物（compréhension orale 听力理解；passer l’oral）"
+        },
+        {
+          "fr": "écrit",
+          "zh": "书面的；笔试",
+          "diff": "与 oral 相对，指落笔写下来的内容或笔试（expression écrite 书面表达；à l’écrit 书面上）"
+        },
+        {
+          "fr": "verbal",
+          "zh": "言语的、口头的（常指措辞或协议）",
+          "diff": "源自 verbum（言词），多指语言表达或口头约定（un accord verbal 口头协议；la violence verbale 言语暴力）"
+        }
+      ]
+    }
+  }
+}

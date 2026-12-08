@@ -1,0 +1,156 @@
+{
+  "intelligence": {
+    "pos": "阴性名词",
+    "connection": "源自「在事物之间分辨读懂（inter-legere）」，涵盖人的智慧才智、理解力以及当代的「人工智能（IA）」。",
+    "senses": [
+      { "meaning": "智力、智慧、理解力、聪明才智", "pattern": "une grande intelligence / faire preuve d’intelligence", "fr": "Dans ce roman, l’héroïne résout le mystère grâce à son intelligence.", "zh": "在这本小说里，女主角凭借自己的智慧解开了谜团。", "form": "intelligence" },
+      { "meaning": "人工智能（固定搭配 intelligence artificielle，简称 IA）", "pattern": "l’intelligence artificielle (l’IA)", "fr": "De nombreux métiers évoluent vite avec l’intelligence artificielle.", "zh": "许多职业正随着人工智能的发展而迅速变化。", "form": "intelligence" }
+    ]
+  },
+  "intempéries": {
+    "pos": "阴性复数名词",
+    "connection": "几乎恒用复数 les intempéries，总括影响出行或生活的暴雨、大风、冰雪等恶劣天气。",
+    "senses": [
+      { "meaning": "恶劣天气、风雨灾害（常用复数）", "pattern": "à cause des intempéries / en raison des intempéries", "fr": "En raison des intempéries, plusieurs trains circulent avec du retard.", "zh": "由于恶劣天气，多趟列车晚点运行。", "form": "intempéries" }
+    ]
+  },
+  "interdiction": {
+    "pos": "阴性名词",
+    "connection": "由 interdire 派生，表示官方或场所明文发布的「禁令、禁止规定」。",
+    "senses": [
+      { "meaning": "禁止、禁令", "pattern": "interdiction de + 不定式 / lever une interdiction（解除禁令）", "fr": "Ce panneau rappelle l’interdiction de fumer dans tout le parc.", "zh": "这块牌子提醒整个公园内禁止吸烟。", "form": "interdiction" }
+    ]
+  },
+  "intérêt": {
+    "pos": "阳性名词",
+    "connection": "核心都是「与己攸关」：心理上值得在意的是「兴趣/关注」，现实中带来好处的是「利益/意义」，金融中钱生钱的是「利息」。",
+    "senses": [
+      { "meaning": "兴趣、关注、趣味", "pattern": "un centre d’intérêt / porter de l’intérêt à / sans intérêt", "fr": "Ce film présente un grand intérêt pour tous ceux qui aiment l’histoire.", "zh": "这部电影对所有热爱历史的人来说都极具看点。", "form": "intérêt" },
+      { "meaning": "利益、好处、意义；最好还是（avoir intérêt à）", "pattern": "dans l’intérêt de / avoir intérêt à + 不定式 / Quel est l’intérêt ?", "fr": "Tu as tout intérêt à réserver ton billet de train dès cette semaine.", "zh": "为了划算起见，你最好这周就把火车票订好。", "form": "intérêt" },
+      { "meaning": "（金融）利息（常用复数 les intérêts）", "pattern": "un taux d’intérêt（利率）/ payer des intérêts", "fr": "La banque propose un petit livret d’épargne avec un taux d’intérêt fixe.", "zh": "银行提供一种固定利率的小额储蓄账户。", "form": "intérêt" }
+    ]
+  },
+  "intérieur": {
+    "pos": "阳性名词 / 形容词",
+    "connection": "空间上指建筑或物体的「内部、室内」，引申指家居装潢风格、国家「内政」以及人的「内心世界」。",
+    "senses": [
+      { "pos": "名词·阳性", "meaning": "内部、里面、室内；家居室内环境", "pattern": "à l’intérieur (de) / un bel intérieur", "fr": "Il commence à pleuvoir, rentrons prendre le café à l’intérieur !", "zh": "开始下雨了，我们进屋里喝咖啡吧！", "form": "intérieur" },
+      { "pos": "形容词", "meaning": "内部的、室内的；内心的、内政的（阴性 intérieure）", "pattern": "une cour intérieure / la paix intérieure / le commerce intérieur", "fr": "Les chambres qui donnent sur la cour intérieure sont très silencieuses.", "zh": "朝向内院的房间非常安静。", "form": "intérieure" }
+    ]
+  },
+  "internet": {
+    "pos": "阳性名词",
+    "connection": "日常高频搭配多不带冠词（sur Internet 在网上、un site Internet 网站）。",
+    "senses": [
+      { "meaning": "互联网、因特网（在网上固定用介词 sur Internet）", "pattern": "sur Internet / chercher sur Internet / un site Internet", "fr": "Aujourd’hui, presque tout le monde réserve ses billets sur Internet.", "zh": "如今几乎人人都在网上订票。", "form": "Internet" }
+    ]
+  },
+  "intrus": {
+    "pos": "阳性名词",
+    "connection": "源自「硬挤进来的人或物」，生活里指「闯入者/不速之客」，在法语教材练习里则是超高频的「异类词/不同类项」。",
+    "senses": [
+      { "meaning": "闯入者、不速之客（阴性 une intruse）", "pattern": "un intrus dans la maison / dans le jardin", "fr": "Le chien aboie dès qu’il sent un intrus près du portail.", "zh": "只要感觉到门口有不速之客，狗就会叫起来。", "form": "intrus" },
+      { "meaning": "（练习题中）异类、混入同组的不同类项目", "pattern": "chasser l’intrus / trouver l’intrus", "fr": "Dans chaque liste de quatre mots, trouvez l’intrus et expliquez pourquoi.", "zh": "在每组四个词里找出不同类的那一个，并说明理由。", "form": "intrus" }
+    ]
+  },
+  "italien": {
+    "pos": "形容词 / 阳性名词",
+    "connection": "遵循法语国籍与语言大小写规范：形容词和语言小写，指「意大利人」作名词时首字母大写（阴性 italienne）。",
+    "senses": [
+      { "pos": "形容词", "meaning": "意大利的、意大利语的（小写，阴性 italienne）", "pattern": "la cuisine italienne / un film italien", "fr": "Nous avons dîné dans un excellent petit restaurant italien hier soir.", "zh": "昨晚我们在一家极棒的意大利小餐馆吃了晚饭。", "form": "italien" },
+      { "pos": "名词·阳性", "meaning": "意大利语（首字母小写）", "pattern": "l’italien / parler italien", "fr": "Comme elle parle déjà français, elle comprend assez vite l’italien.", "zh": "因为她本来就会法语，学起意大利语理解得挺快。", "form": "italien" },
+      { "pos": "名词·人称", "meaning": "意大利人（首字母大写：un Italien / une Italienne）", "pattern": "un Italien / une Italienne / les Italiens", "fr": "Les Italiens prennent très au sérieux la cuisson des pâtes !", "zh": "意大利人对意面的火候可是非常认真的！", "form": "Italiens" }
+    ]
+  },
+  "jambe": {
+    "pos": "阴性名词",
+    "connection": "专指人的「腿」（以及裤腿 une jambe de pantalon；家具桌腿用 un pied）。",
+    "senses": [
+      { "meaning": "腿（人体下肢）；裤腿", "pattern": "avoir mal aux jambes / se dégourdir les jambes（活动活动腿脚）", "fr": "Après trois heures de train, ça fait du bien de se dégourdir les jambes.", "zh": "坐了三个小时火车后，下来溜达溜达伸伸腿真舒服。", "form": "jambes" }
+    ]
+  },
+  "jardin": {
+    "pos": "阳性名词",
+    "connection": "涵盖私家「花园/菜园」、法国城市古典「园林公园」（如卢森堡公园）以及比喻义「内心小秘密花园（jardin secret）」。",
+    "senses": [
+      { "meaning": "花园、菜园、公共园林公园", "pattern": "un jardin public / un jardin potager（菜园）/ faire du jardinage", "fr": "Le dimanche, beaucoup de Parisiens aiment lire au Jardin du Luxembourg.", "zh": "周日很多巴黎人喜欢去卢森堡公园看书。", "form": "Jardin" },
+      { "meaning": "（比喻）私密内心世界、小秘密（un jardin secret）", "pattern": "avoir son jardin secret", "fr": "Même entre très bons amis, chacun aime garder son petit jardin secret.", "zh": "哪怕是铁哥们之间，每个人也都喜欢保留一点自己的小秘密。", "form": "jardin" }
+    ]
+  },
+  "jeudi": {
+    "pos": "阳性名词",
+    "connection": "星期四（首字母小写）：无冠词指单次「这/下周四」，加定冠词 le jeudi 指「每周四」。",
+    "senses": [
+      { "meaning": "星期四（jeudi 单次；le jeudi 每周四）", "pattern": "jeudi prochain / le jeudi（每周四）", "fr": "Le jeudi soir, le musée reste ouvert jusqu’à vingt et une heures.", "zh": "每周四晚上，这家博物馆都会延迟开放到九点。", "form": "jeudi" }
+    ]
+  },
+  "jour": {
+    "pos": "阳性名词",
+    "connection": "核心围着「白昼/日历天」展开：计数天数与日期、天亮白昼（反义 nuit）、某天（un jour）以及「最新状态（à jour）」。",
+    "senses": [
+      { "meaning": "天、日子（用于计数、日期、每周习惯）", "pattern": "trois jours / tous les jours（每天）/ un jour（某天、总有一天）", "fr": "Nous partons passer quatre jours en Normandie dès vendredi matin.", "zh": "我们周五一早就出发去诺曼底玩四天。", "form": "jours" },
+      { "meaning": "白天、天光、天亮（反义 la nuit）", "pattern": "il fait jour（天亮了）/ en plein jour（大白天）/ le lever du jour", "fr": "En juin, il fait encore jour à vingt-deux heures.", "zh": "六月份晚上十点天还是亮的。", "form": "jour" },
+      { "meaning": "最新的、跟上进度的（à jour / mettre à jour 更新）", "pattern": "être à jour / mettre à jour（更新）", "fr": "Pense à mettre à jour ton adresse avant la rentrée.", "zh": "开学前记得把你的地址更新一下。", "form": "jour" }
+    ]
+  },
+  "journal": {
+    "pos": "阳性名词",
+    "connection": "源自「每日（jour）」，由此包揽每日出版的「报纸」、每日播报的「电视新闻」和每日记录的「日记」（复数 journaux）。",
+    "senses": [
+      { "meaning": "报纸、报刊（复数 des journaux）", "pattern": "lire le journal / un journal quotidien（日报）", "fr": "Mon grand-père achète toujours son journal papier au café du coin.", "zh": "我爷爷总是在街角咖啡馆买他的纸质报纸。", "form": "journal" },
+      { "meaning": "日记（un journal intime）；电视/广播新闻节目（le journal télévisé）", "pattern": "un journal intime / le journal de vingt heures", "fr": "Pendant tout son voyage en train, elle a tenu un petit journal de bord.", "zh": "整个火车旅行期间，她一直坚持写着一本小旅行日记。", "form": "journal" }
+    ]
+  },
+  "journée": {
+    "pos": "阴性名词",
+    "connection": "带时段容量后缀 -ée，强调「一整天里度过的时光与经历」（绝不是英语「旅行 journey」）。",
+    "senses": [
+      { "meaning": "一天、一整天、白天的时光", "pattern": "toute la journée / passer une bonne journée / Bonne journée !", "fr": "Merci pour votre aide et passez une très belle journée !", "zh": "谢谢您的帮忙，祝您度过美好的一天！", "form": "journée" }
+    ]
+  },
+  "jus": {
+    "pos": "阳性名词",
+    "connection": "源自拉丁语「原汁」，既指水果蔬菜鲜榨的「果汁」，也指烹调肉类的「原味肉汁」，口语还戏称咖啡或电力。",
+    "senses": [
+      { "meaning": "果汁、果蔬汁；烹饪肉汁", "pattern": "un jus d’orange / un jus de fruits / le jus de cuisson", "fr": "Au petit-déjeuner, je prends volontiers un grand verre de jus d’orange frais.", "zh": "吃早餐时我挺爱来一大杯鲜榨橙汁。", "form": "jus" }
+    ]
+  },
+  "kilo": {
+    "pos": "阳性名词",
+    "connection": "kilogramme 的日常简称「公斤、千克」，买菜和量体重几乎全用它。",
+    "senses": [
+      { "meaning": "公斤、千克（kilogramme 简称）", "pattern": "un kilo de + 无冠词名词 / peser … kilos", "fr": "Je vais prendre un kilo de pommes et un demi-kilo de cerises, s’il vous plaît.", "zh": "请问我要一公斤苹果和半公斤樱桃。", "form": "kilo" }
+    ]
+  },
+  "lait": {
+    "pos": "阳性名词",
+    "connection": "指「牛奶」与各类「奶汁/植物奶」，以及护肤品中的「乳液（un lait hydratant）」。",
+    "senses": [
+      { "meaning": "牛奶、乳汁；植物奶", "pattern": "du lait / un café au lait / du lait d’amande", "fr": "Est-ce que tu veux un peu de lait chaud dans ton thé ?", "zh": "你茶里想加一点热牛奶吗？", "form": "lait" }
+    ]
+  },
+  "langage": {
+    "pos": "阳性名词",
+    "connection": "区别于具体某门外语（une langue）：langage 指「语言表达能力」「措辞语体风格」「非言语符号系统」以及「计算机编程语言」。",
+    "senses": [
+      { "meaning": "语言表达方式、措辞风格、语体", "pattern": "un langage familier / soutenu / clair（口语/正式/清晰措辞）", "fr": "Ce professeur sait expliquer des idées complexes dans un langage très simple.", "zh": "这位老师懂得用非常浅显的语言讲解复杂的概念。", "form": "langage" },
+      { "meaning": "语言系统（肢体语言、计算机编程语言、动物交流系统）", "pattern": "le langage corporel / un langage de programmation", "fr": "Cet étudiant apprend son deuxième langage informatique ce semestre.", "zh": "这名学生这学期正在学他的第二门计算机编程语言。", "form": "langage" }
+    ]
+  },
+  "langue": {
+    "pos": "阴性名词",
+    "connection": "承袭拉丁语 lingua 的双重含义：嘴里发声品味的「舌头」与民族交流的「具体语言」。",
+    "senses": [
+      { "meaning": "语言（特指法语、中文、英语等自然语言）", "pattern": "une langue maternelle / une langue étrangère / parler trois langues", "fr": "Apprendre une nouvelle langue ouvre une fenêtre sur toute une culture.", "zh": "学习一门新语言就像推开一扇通往整片文化的窗户。", "form": "langue" },
+      { "meaning": "舌头", "pattern": "tirer la langue（吐舌头）/ sur le bout de la langue（话到嘴边）", "fr": "Attends, j’ai le titre de ce film juste sur le bout de la langue !", "zh": "等等，这部电影的片名我就在嘴边上，马上就想起来！", "form": "langue" }
+    ]
+  },
+  "lecteur": {
+    "pos": "阳性名词",
+    "connection": "源自「阅读（lire / lect-）」，既指看书看报的人「读者」，也指读取音频、视频或卡片数据的「播放器/读卡器」。",
+    "senses": [
+      { "meaning": "读者、爱读书的人（阴性 une lectrice）", "pattern": "un grand lecteur / les lecteurs d’un journal", "fr": "L’auteur a répondu avec chaleur aux questions de ses lecteurs à la librairie.", "zh": "作者在书店热情回答了读者们的提问。", "form": "lecteurs" },
+      { "meaning": "播放器、读卡器、读取设备", "pattern": "un lecteur audio / un lecteur de carte bancaire", "fr": "Pose simplement ta carte sur le lecteur pour payer sans contact.", "zh": "只要把卡贴在读卡器上就能非接触付款。", "form": "lecteur" }
+    ]
+  }
+}

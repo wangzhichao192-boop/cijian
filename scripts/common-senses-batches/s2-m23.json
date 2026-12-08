@@ -1,0 +1,580 @@
+{
+  "salon": {
+    "pos": "阳性名词",
+    "connection": "源自意大利语「大房间（salone）」，在现代法语里最核心是家中的「客厅」，再向外延伸为接待顾客的理发/茶艺「沙龙门店」、大型行业「展览会/博览会」以及文艺雅集或贵宾「休息室」。",
+    "senses": [
+      {
+        "meaning": "客厅、起居室（日常最高频义）",
+        "pattern": "dans le salon / le canapé du salon / un salon lumineux",
+        "fr": "Le dimanche après-midi, toute la famille se retrouve dans le salon pour regarder un film.",
+        "zh": "周日下午，全家人都会聚在客厅里一起看电影。",
+        "form": "salon"
+      },
+      {
+        "meaning": "专业沙龙、门店（理发店、美容院、茶室等）",
+        "pattern": "un salon de coiffure（理发店）/ un salon de thé（茶室）/ un salon de beauté",
+        "fr": "J’ai pris rendez-vous au salon de coiffure du quartier pour me faire couper les cheveux jeudi.",
+        "zh": "我预约了周四去街区里的理发店剪头发。",
+        "form": "salon"
+      },
+      {
+        "meaning": "展览会、博览会、车展/书展",
+        "pattern": "le Salon du livre（书展）/ le Salon de l’auto（车展）/ un salon professionnel",
+        "fr": "Chaque printemps, des milliers de lecteurs viennent rencontrer leurs auteurs préférés au Salon du livre.",
+        "zh": "每年春天，成千上万的读者都会来到书展与喜爱的作家见面。",
+        "form": "Salon"
+      },
+      {
+        "meaning": "（机场/车站）贵宾休息室；（历史文化）文艺沙龙",
+        "pattern": "un salon d’attente / un salon VIP / un salon littéraire",
+        "fr": "Comme notre vol avait deux heures de retard, nous avons patienté dans un petit salon calme.",
+        "zh": "由于我们的航班延误了两个小时，大家就在一间安静的休息室里等着。",
+        "form": "salon"
+      }
+    ]
+  },
+  "samedi": {
+    "pos": "阳性名词",
+    "connection": "源自晚期拉丁语「安息日之日」，首字母小写：无冠词指单次「这/下周六」，加定冠词 le samedi 指习惯性「每周六」。",
+    "senses": [
+      {
+        "meaning": "星期六、周六（samedi 单次；le samedi 每周六）",
+        "pattern": "samedi prochain / le samedi（每周六）/ samedi matin / samedi soir",
+        "fr": "Le samedi matin, j’adore prendre mon temps au marché avant de boire un café en terrasse.",
+        "zh": "每周六早上，我都特别喜欢慢悠悠逛完集市，再去露天座喝杯咖啡。",
+        "form": "samedi"
+      }
+    ]
+  },
+  "sandwich": {
+    "pos": "阳性名词",
+    "connection": "借自英语人名头衔，进入法语后主要指面包房里现做的「法棍夹心面包/三明治」（点馅料用 au / à la / aux），口语也用于「夹在中间」的生动比喻。",
+    "senses": [
+      {
+        "meaning": "三明治、法棍夹心面包（复数 des sandwichs / sandwiches）",
+        "pattern": "un sandwich au jambon / au poulet / au fromage / manger un sandwich",
+        "fr": "Comme je n’ai qu’une demi-heure pour déjeuner, je vais prendre un sandwich au poulet à la boulangerie.",
+        "zh": "因为我只有半小时午饭时间，我打算去面包房买个鸡肉法棍三明治。",
+        "form": "sandwich"
+      },
+      {
+        "meaning": "（口语比喻）夹在两头之间、两面受挤（être pris en sandwich）",
+        "pattern": "être pris en sandwich entre A et B / un homme-sandwich（广告牌行人）",
+        "fr": "Dans le métro à huit heures du matin, j’étais pris en sandwich entre deux gros sacs à dos.",
+        "zh": "早上八点的地铁里，我被两个大双肩包夹在了中间。",
+        "form": "sandwich"
+      }
+    ]
+  },
+  "santé": {
+    "pos": "阴性名词 / 感叹词",
+    "connection": "源自拉丁语「健全完好（sānitās）」，作名词指个人身心「健康」与国家的「医疗卫生」事业；端起酒杯轻碰时单用 « Santé ! » 则是法语最地道热情的「干杯！」。",
+    "senses": [
+      {
+        "pos": "名词·阴性",
+        "meaning": "健康、身心健康状况（固定用介词 en：être en bonne santé）",
+        "pattern": "être en bonne santé / faire attention à sa santé / la santé mentale / un problème de santé",
+        "fr": "Marcher trente minutes chaque jour fait beaucoup de bien à la santé physique et mentale.",
+        "zh": "每天步行三十分钟对身体和心理健康都非常有益。",
+        "form": "santé"
+      },
+      {
+        "pos": "名词·阴性",
+        "meaning": "医疗卫生事业、公共卫生系统",
+        "pattern": "le ministère de la Santé / les professionnels de santé / la santé publique",
+        "fr": "Les professionnels de santé conseillent de bien dormir et de boire régulièrement de l’eau.",
+        "zh": "医护人员建议保证充足睡眠，并定时补充水分。",
+        "form": "santé"
+      },
+      {
+        "pos": "感叹词",
+        "meaning": "干杯！祝你健康！（碰杯祝酒最常用语）",
+        "pattern": "Santé ! / À ta santé ! / À votre santé !",
+        "fr": "On lève nos verres pour fêter ton nouveau travail : santé à toi !",
+        "zh": "大家举起杯子庆祝你找到新工作：干杯，祝你健康顺利！",
+        "form": "santé"
+      }
+    ]
+  },
+  "science": {
+    "pos": "阴性名词",
+    "connection": "源自拉丁语「知道、系统认知（scientia）」，既指整体「科学」与自然科学/人文社科各门「学科」，也在固定表达中指深厚的「学识、技艺」。",
+    "senses": [
+      {
+        "meaning": "科学、科学研究体系（复数 les sciences 常泛指理科或各学科）",
+        "pattern": "les sciences naturelles / les sciences humaines / le progrès de la science / la science-fiction",
+        "fr": "Depuis le lycée, elle se passionne pour les sciences et rêve de travailler dans un laboratoire.",
+        "zh": "从高中起，她就对科学充满热情，梦想着将来在实验室工作。",
+        "form": "sciences"
+      },
+      {
+        "meaning": "某一门具体学科、学问",
+        "pattern": "la science politique / les sciences économiques / une science exacte",
+        "fr": "Il étudie la science politique à Lyon et souhaite ensuite devenir journaliste.",
+        "zh": "他在里昂攻读政治学，之后希望能成为一名记者。",
+        "form": "science"
+      },
+      {
+        "meaning": "（固定表达/书面）渊博学识、高超本领",
+        "pattern": "avoir la science infuse（讽刺：自以为无所不知）/ un homme de science",
+        "fr": "Personne n’a la science infuse : c’est normal de faire des erreurs quand on débute.",
+        "zh": "没人天生就无所不知：刚开始学的时候犯点错是很正常的。",
+        "form": "science"
+      }
+    ]
+  },
+  "séance": {
+    "pos": "阴性名词",
+    "connection": "源自古动词「就座（seoir）」，本义是「坐在一起的一整段时间」，因此凡是有固定开场与结束的活动单元——一场电影、一次健身课、一次拍摄或一次议会开会——都叫 une séance。",
+    "senses": [
+      {
+        "meaning": "（电影院）一场放映、场次",
+        "pattern": "la séance de 20 heures / aller à la dernière séance / réserver pour une séance",
+        "fr": "Dépêchons-nous, la séance de dix-neuf heures commence dans dix minutes !",
+        "zh": "快点吧，晚上七点那场电影还有十分钟就要开场了！",
+        "form": "séance"
+      },
+      {
+        "meaning": "（运动、学习、康复、摄影等）一次课程、一节训练、一次拍摄/疗程",
+        "pattern": "une séance de sport / de yoga / de révision / une séance photo",
+        "fr": "Après une bonne séance de sport, je me sens toujours beaucoup plus détendu.",
+        "zh": "痛痛快快练完一节健身课之后，我总是觉得整个人放松多了。",
+        "form": "séance"
+      },
+      {
+        "meaning": "（议会、法庭、学术或官方机构）一次会议、开庭",
+        "pattern": "ouvrir la séance / lever la séance（休会）/ une séance publique / séance tenante（当场）",
+        "fr": "Le président de l’association a ouvert la séance en remerciant tous les bénévoles présents.",
+        "zh": "协会主席首先感谢了到场的所有志愿者，随后宣布会议开始。",
+        "form": "séance"
+      }
+    ]
+  },
+  "secret": {
+    "pos": "阳性名词 / 形容词",
+    "connection": "源自拉丁语「从公开事物中筛出放一旁（sēcrētus）」，作名词指「秘密、独家秘诀、保密状态」，作形容词指「隐秘的、不公开的」或形容人「口风紧、深藏不露的」。",
+    "senses": [
+      {
+        "pos": "名词·阳性",
+        "meaning": "秘密、不愿公开的心事或信息",
+        "pattern": "garder un secret / confier un secret à qqn / révéler un secret",
+        "fr": "Je te confie un secret : nous préparons une fête surprise pour l’anniversaire de Paul.",
+        "zh": "我告诉你个秘密：我们正在给保罗筹备一场惊喜生日派对。",
+        "form": "secret"
+      },
+      {
+        "pos": "名词·阳性",
+        "meaning": "秘诀、窍门、关键奥妙",
+        "pattern": "le secret de la réussite / le secret d’une bonne recette",
+        "fr": "Quel est le secret de ta grand-mère pour réussir une tarte aux pommes aussi fondante ?",
+        "zh": "你奶奶把苹果派烤得这么绵软香甜，到底有什么秘诀呀？",
+        "form": "secret"
+      },
+      {
+        "pos": "名词·阳性",
+        "meaning": "保密状态、职业保密义务；私下里（en secret）",
+        "pattern": "en secret（暗中、私下）/ le secret professionnel / le secret médical",
+        "fr": "Il prépare son voyage en secret depuis des mois pour surprendre ses parents.",
+        "zh": "为了给父母一个惊喜，他几个月来一直在悄悄准备这次旅行。",
+        "form": "secret"
+      },
+      {
+        "pos": "形容词",
+        "meaning": "秘密的、隐秘的；寡言内敛、守口如瓶的（阴性 secrète）",
+        "pattern": "un code secret（密码）/ un jardin secret（内心小世界）/ être très secret(e)",
+        "fr": "Ne partage jamais ton code secret de carte bancaire, même avec quelqu’un que tu connais.",
+        "zh": "千万别把银行卡密码告诉任何人，哪怕是你认识的人。",
+        "form": "secret"
+      }
+    ]
+  },
+  "secrétaire": {
+    "pos": "阳性/阴性名词",
+    "connection": "源自中世纪「替上司保管机密文书的亲信」，因此既指公司诊所里的「行政秘书」和国际组织/政界的「秘书长、国务秘书」（男女同形，靠冠词区分），也借指带暗格抽屉的古典「写字台」（恒为阳性）。",
+    "senses": [
+      {
+        "pos": "名词·阳性/阴性",
+        "meaning": "秘书、行政文秘（阴阳性同形：un secrétaire / une secrétaire）",
+        "pattern": "une secrétaire médicale / le secrétaire de direction / laisser un message à la secrétaire",
+        "fr": "La secrétaire du cabinet médical m’a rappelé pour déplacer mon rendez-vous à mardi matin.",
+        "zh": "诊所的女秘书给我回电，把我的预约改到了周二上午。",
+        "form": "secrétaire"
+      },
+      {
+        "pos": "名词·阳性/阴性",
+        "meaning": "秘书长、书记、国务秘书（机构、社团或政府要职）",
+        "pattern": "le secrétaire général / la secrétaire générale / un secrétaire d’État（国务秘书）",
+        "fr": "Le secrétaire général de l’association rédige le compte rendu après chaque assemblée.",
+        "zh": "协会秘书长会在每次全体大会之后起草会议纪要。",
+        "form": "secrétaire"
+      },
+      {
+        "pos": "名词·阳性",
+        "meaning": "古典写字台、带翻盖与抽屉的书桌（固定阳性 un secrétaire）",
+        "pattern": "un vieux secrétaire en bois / les tiroirs du secrétaire",
+        "fr": "Dans le bureau de mon grand-père, il y a encore un ancien secrétaire en chêne plein de vieilles lettres.",
+        "zh": "我爷爷的书房里至今还摆着一张古老的橡木写字台，抽屉里装满了旧信件。",
+        "form": "secrétaire"
+      }
+    ]
+  },
+  "sécurité": {
+    "pos": "阴性名词",
+    "connection": "源自拉丁语「无忧无虑（sēcūritās）」，法语中一词囊括日常人身与交通「安全（safety）」、防盗安检与网络「安保（security）」以及法国全民医保「社会保障体系（la Sécurité sociale）」。",
+    "senses": [
+      {
+        "meaning": "安全、平安、安全防护（对应英语 safety 与 security）",
+        "pattern": "être en sécurité / la sécurité routière / une ceinture de sécurité / les consignes de sécurité",
+        "fr": "N’oubliez pas d’attacher votre ceinture de sécurité avant le démarrage de la voiture.",
+        "zh": "汽车发动前，大家别忘了系好安全带。",
+        "form": "sécurité"
+      },
+      {
+        "meaning": "安保、安检、网络安全",
+        "pattern": "le contrôle de sécurité / un agent de sécurité（保安）/ la sécurité informatique",
+        "fr": "À l’aéroport, il faut arriver tôt parce que la file au contrôle de sécurité est souvent longue.",
+        "zh": "去机场得早点到，因为过安检的队伍经常排得很长。",
+        "form": "sécurité"
+      },
+      {
+        "meaning": "社会保障体系、法国国家医保（la Sécurité sociale，口语简称 la Sécu）",
+        "pattern": "la Sécurité sociale / un numéro de Sécurité sociale",
+        "fr": "En arrivant en France pour étudier, il faut rapidement demander son affiliation à la Sécurité sociale.",
+        "zh": "来法国留学安顿下来后，需要尽快办理法国国家医保注册手续。",
+        "form": "Sécurité"
+      }
+    ]
+  },
+  "semaine": {
+    "pos": "阴性名词",
+    "connection": "源自拉丁语「七天一组（septimāna）」，既指日历上的「一周、七天」及频率「每周（par semaine）」，也在 en semaine 中专指相对周末的「工作日、平时」。",
+    "senses": [
+      {
+        "meaning": "周、星期、七天时段",
+        "pattern": "cette semaine / la semaine prochaine / la semaine dernière / deux fois par semaine",
+        "fr": "Je vais à la piscine deux fois par semaine pour garder un bon rythme.",
+        "zh": "我每周去两次游泳馆，好保持不错的生活节奏。",
+        "form": "semaine"
+      },
+      {
+        "meaning": "工作日、平时（周一至周五，与周末 le week-end 相对）",
+        "pattern": "en semaine（在工作日/平时）/ la semaine de travail",
+        "fr": "En semaine, je rentre souvent tard, donc je cuisine plutôt des plats simples et rapides.",
+        "zh": "工作日我经常回家比较晚，所以多半只做些简单快手的菜。",
+        "form": "semaine"
+      }
+    ]
+  },
+  "sentiment": {
+    "pos": "阳性名词",
+    "connection": "由动词 sentir（感受）名词化而来，核心是内心深处相对持久的「情感、感受、爱意」，也极常用于表达温和委婉的个人「直觉、印象、看法」。",
+    "senses": [
+      {
+        "meaning": "情感、心境、深层感受（复数 des sentiments 常指爱慕/深厚感情）",
+        "pattern": "un sentiment de joie / de liberté / exprimer ses sentiments / avoir des sentiments pour qqn",
+        "fr": "Il n’est pas toujours facile d’exprimer clairement ses sentiments devant les gens qu’on aime.",
+        "zh": "在自己在意的人面前坦率表达内心感情，其实并不总是件容易的事。",
+        "form": "sentiments"
+      },
+      {
+        "meaning": "感觉、直觉、隐约的印象或看法",
+        "pattern": "avoir le sentiment que + 陈述式 / avoir le sentiment de + 动词原形",
+        "fr": "J’ai le sentiment que cette nouvelle organisation va nous faire gagner beaucoup de temps.",
+        "zh": "我有种感觉，这套新的工作安排会帮我们省下不少时间。",
+        "form": "sentiment"
+      }
+    ]
+  },
+  "septembre": {
+    "pos": "阳性名词",
+    "connection": "源自古罗马旧历第七月 September（septem = 七），现代为一年第九个月「九月」（首字母小写，注意字母 p 必须发音 [sɛp.tɑ̃bʁ]），在法国尤为象征暑期后的开学返工季。",
+    "senses": [
+      {
+        "meaning": "九月（首字母小写，p 清晰发音 [sɛp.tɑ̃bʁ]）",
+        "pattern": "en septembre / au mois de septembre / début septembre / la rentrée de septembre",
+        "fr": "En septembre, la ville retrouve toute son énergie avec le retour des étudiants et des familles.",
+        "zh": "到了九月，随着学生和各家各户结束假期归来，整座城市又恢复了满满的活力。",
+        "form": "septembre"
+      }
+    ]
+  },
+  "serveur": {
+    "pos": "阳性名词（阴性 serveuse）",
+    "connection": "由 servir（端送/服务）+ -eur 构成，既指餐厅咖啡馆里点菜上菜的「服务员」，也顺理成章延伸为向用户提供数据与网页的计算机「服务器」，以及网球/排球场上的「发球手」。",
+    "senses": [
+      {
+        "meaning": "（餐厅、咖啡馆、酒吧）服务员、侍者（女性作 une serveuse）",
+        "pattern": "appeler le serveur / un serveur souriant / travailler comme serveur",
+        "fr": "Le serveur nous a conseillé le plat du jour et nous a tout de suite apporté une carafe d’eau.",
+        "zh": "服务员向我们推荐了今日特菜，还马上端来了一扎凉水。",
+        "form": "serveur"
+      },
+      {
+        "meaning": "（计算机、网络）服务器（恒为阳性）",
+        "pattern": "un serveur informatique / un serveur web / le serveur est en panne",
+        "fr": "Impossible de télécharger le fichier ce matin : le serveur de l’université est en maintenance.",
+        "zh": "今天上午没法下载这份文件：学校的服务器正在维护中。",
+        "form": "serveur"
+      },
+      {
+        "meaning": "（网球、排球、乒乓球）发球者（女性作 une serveuse）",
+        "pattern": "le serveur lance la balle / mettre la pression sur le serveur",
+        "fr": "À ce moment décisif du match, le serveur prend une grande inspiration avant de frapper la balle.",
+        "zh": "在比赛的这个关键时刻，发球手深吸了一口气才挥拍发球。",
+        "form": "serveur"
+      }
+    ]
+  },
+  "service": {
+    "pos": "阳性名词",
+    "connection": "源自拉丁语「为人效力（servitium）」，在现代法语中高度多义且个个高频：既指人与人之间的「帮忙」、商业与公共「服务」、公司医院里的「职能部门/科室」，也指成套「餐具茶具」和网球「发球」。",
+    "senses": [
+      {
+        "meaning": "帮忙、效劳、人情（核心动词搭配 rendre / demander un service）",
+        "pattern": "rendre service à qqn / demander un service à qqn / À votre service !",
+        "fr": "Est-ce que je peux te demander un petit service ? Pourrais-tu arroser mes plantes ce week-end ?",
+        "zh": "能请你帮个小忙吗？这个周末可以帮我给盆栽浇一下水吗？",
+        "form": "service"
+      },
+      {
+        "meaning": "服务、公共服务、设施运行状态",
+        "pattern": "le service client / les services publics / service compris / hors service（故障停用）",
+        "fr": "L’ascenseur est encore hors service aujourd’hui, alors nous devons monter par les escaliers.",
+        "zh": "电梯今天又坏了停用，所以我们只好爬楼梯上去。",
+        "form": "service"
+      },
+      {
+        "meaning": "（企业、医院、行政机构的）部门、科室",
+        "pattern": "le service informatique / le service des urgences / le service des ressources humaines",
+        "fr": "Elle vient de rejoindre le service communication d’une maison d’édition à Paris.",
+        "zh": "她刚刚加入巴黎一家出版社的公关传播部门。",
+        "form": "service"
+      },
+      {
+        "meaning": "成套餐具/茶具；（球类运动）发球",
+        "pattern": "un service à thé / un service de table / un service gagnant（发球得分）",
+        "fr": "Mes parents nous ont offert un très beau service à thé en porcelaine pour notre nouvel appartement.",
+        "zh": "为了庆祝我们搬进新公寓，我父母送了一套非常漂亮的瓷质茶具。",
+        "form": "service"
+      }
+    ]
+  },
+  "siècle": {
+    "pos": "阳性名词",
+    "connection": "源自拉丁语「一个时代、一百年（saeculum）」，正式语境指精确的百年时间单位「世纪」（常配罗马数字），口语里也爱夸张用来形容「好久好久」。",
+    "senses": [
+      {
+        "meaning": "世纪、一百年（常配罗马数字与介词 au）",
+        "pattern": "au XIXe siècle / au XXIe siècle / le siècle des Lumières / il y a deux siècles",
+        "fr": "Ce pont de pierre a été construit au XVIIe siècle et traverse toujours la rivière aujourd’hui.",
+        "zh": "这座石桥建于十七世纪，至今依然横跨在河面上。",
+        "form": "siècle"
+      },
+      {
+        "meaning": "（口语夸张）好久好久、漫长岁月",
+        "pattern": "ça fait un siècle que... / attendre des siècles",
+        "fr": "Quel plaisir de te revoir, ça fait un siècle qu’on n’avait pas pris un café ensemble !",
+        "zh": "再次见到你真开心，咱们简直有好久好久没一起喝咖啡了！",
+        "form": "siècle"
+      }
+    ]
+  },
+  "sncf": {
+    "pos": "专有名词（阴性）",
+    "connection": "Société nationale des chemins de fer français 的首字母缩略词，因为中心词 Société 为阴性，固定用阴性冠词 la SNCF，逐字母读作 [ɛs.ɛn.se.ɛf]。",
+    "senses": [
+      {
+        "pos": "专名·阴性",
+        "meaning": "法国国家铁路公司（法国国铁），统管 TGV 高铁、城际列车与大区列车等全法铁路运营",
+        "pattern": "la SNCF / un billet SNCF / le site de la SNCF / une carte de réduction SNCF",
+        "fr": "J’ai réservé mon billet de train directement sur l’application de la SNCF pour profiter d’un tarif réduit.",
+        "zh": "我直接在法国国铁的手机应用上订了火车票，好享受优惠票价。",
+        "form": "SNCF"
+      }
+    ]
+  },
+  "sœur": {
+    "pos": "阴性名词",
+    "connection": "源自拉丁语「姐妹（soror）」，日常核心指血缘「姐姐或妹妹」（需加 grande / petite 区分长幼），在天主教语境中也尊称女性修士为「修女」。",
+    "senses": [
+      {
+        "meaning": "姐姐、妹妹、姐妹（靠 grande / petite 或 aînée / cadette 区分大小）",
+        "pattern": "ma grande sœur / ma petite sœur / frères et sœurs / une belle-sœur",
+        "fr": "Ma petite sœur habite à Toulouse, mais nous nous appelons presque tous les dimanches.",
+        "zh": "我妹妹住在图卢兹，但我们几乎每个周日都会通电话。",
+        "form": "sœur"
+      },
+      {
+        "meaning": "（宗教）修女（置于名前作尊称时大写 Sœur）",
+        "pattern": "une sœur religieuse / Sœur + 教名",
+        "fr": "Dans ce vieux documentaire, une sœur raconte comment elle a créé une école de quartier.",
+        "zh": "在这部老纪录片里，一位修女讲述了自己当年如何创办社区学校的故事。",
+        "form": "sœur"
+      }
+    ]
+  },
+  "soif": {
+    "pos": "阴性名词",
+    "connection": "源自拉丁语「口渴（sitis）」，实义指生理上的「口渴」（必配动词 avoir 且无冠词：avoir soif），再自然引申为对知识、自由或梦想的「强烈渴望」。",
+    "senses": [
+      {
+        "meaning": "口渴、干渴（固定短语 avoir soif / avoir très soif，绝不用 être）",
+        "pattern": "avoir soif / avoir très soif / mourir de soif / boire à sa soif",
+        "fr": "Il fait tellement chaud cet après-midi que j’ai tout le temps soif.",
+        "zh": "今天下午天气实在太热了，我一直觉得口渴。",
+        "form": "soif"
+      },
+      {
+        "meaning": "（比喻）渴望、渴求（固定搭配 avoir soif de + 名词）",
+        "pattern": "avoir soif de savoir / d’apprendre / de liberté / une soif d’aventure",
+        "fr": "À vingt ans, il avait une immense soif de voyages et de découvertes.",
+        "zh": "二十岁那年，他对远行与探索世界怀着无比强烈的渴望。",
+        "form": "soif"
+      }
+    ]
+  },
+  "soir": {
+    "pos": "阳性名词",
+    "connection": "源自拉丁语副词「晚（sērō）」，主要充当一天里的晚间「时间坐标点」（今晚、昨晚、每天晚上、晚上几点），与强调整晚过程或晚间派对的 une soirée 形成精准分工。",
+    "senses": [
+      {
+        "meaning": "晚上、傍晚（定位具体某晚、钟点或习惯性每晚）",
+        "pattern": "ce soir / hier soir / demain soir / le soir（每天晚上）/ à 20 heures du soir",
+        "fr": "Le soir, j’évite de regarder mon téléphone avant de dormir pour mieux me reposer.",
+        "zh": "每天晚上睡前我都会尽量少看手机，好让自己休息得更踏实。",
+        "form": "soir"
+      },
+      {
+        "meaning": "某天晚上（故事叙述）；从早到晚（du matin au soir）",
+        "pattern": "un soir d’été / un beau soir / du matin au soir / tard le soir",
+        "fr": "Un soir d’automne, nous avons longé la rivière en écoutant les musiciens de rue.",
+        "zh": "在一个秋天的傍晚，我们沿着河岸散步，一路听着街头艺人演奏。",
+        "form": "soir"
+      }
+    ]
+  },
+  "soirée": {
+    "pos": "阴性名词",
+    "connection": "由 soir 加时段容量后缀 -ée 构成，把「晚上」展开成充满经历与氛围的「一整个晚间时光」，并由此顺理成章指晚上举办的「晚会、派对、聚会活动」。",
+    "senses": [
+      {
+        "meaning": "晚间、一整个晚上（强调持续过程、体验或分别祝福）",
+        "pattern": "passer une bonne soirée / toute la soirée / en fin de soirée / Bonne soirée !",
+        "fr": "Merci pour ton aide aujourd’hui, rentre bien et passe une très bonne soirée !",
+        "zh": "谢谢你今天帮忙，路上注意安全，祝你晚上愉快！",
+        "form": "soirée"
+      },
+      {
+        "meaning": "晚会、派对、晚间聚会或主题之夜",
+        "pattern": "organiser une soirée / une soirée entre amis / une soirée cinéma / une robe de soirée",
+        "fr": "Nos voisins organisent une petite soirée sur leur terrasse samedi pour fêter leur emménagement.",
+        "zh": "我们邻居周六晚上要在自家露台办一场小聚会，庆祝乔迁新居。",
+        "form": "soirée"
+      }
+    ]
+  },
+  "soleil": {
+    "pos": "阳性名词 / 专有名词",
+    "connection": "源自通俗拉丁语「太阳」的小称 *sōliculus，既指天文学上的恒星「太阳」（常大写 le Soleil），也指日常洒满大地的「阳光、晴朗日照」，还常用来比喻带来温暖欢乐的人或物。",
+    "senses": [
+      {
+        "pos": "名词·阳性",
+        "meaning": "阳光、日照、晴好天气（出太阳必用 Il y a du soleil）",
+        "pattern": "Il y a du soleil / au soleil / prendre un coup de soleil（晒伤）/ des lunettes de soleil",
+        "fr": "Il y a un magnifique soleil ce matin, on pourrait prendre le petit déjeuner sur le balcon !",
+        "zh": "今天早上阳光好灿烂，我们可以在阳台上吃早饭！",
+        "form": "soleil"
+      },
+      {
+        "pos": "专有名词",
+        "meaning": "太阳（太阳系恒星，天文语境常大写 le Soleil）",
+        "pattern": "le lever du soleil / le coucher du soleil / autour du Soleil",
+        "fr": "Les enfants apprennent à l’école que la Terre met un an à tourner autour du Soleil.",
+        "zh": "孩子们在学校里学到，地球绕太阳公转一圈需要一年时间。",
+        "form": "Soleil"
+      },
+      {
+        "pos": "名词·阳性",
+        "meaning": "（比喻）光芒、带来温暖喜悦的人或事物（un rayon de soleil）",
+        "pattern": "un vrai rayon de soleil / entrer comme un soleil",
+        "fr": "Avec son humour et sa gentillesse, cette petite fille est un vrai rayon de soleil pour toute la famille.",
+        "zh": "凭着那股机灵劲儿和善良，这个小姑娘简直是全家人的一缕暖阳。",
+        "form": "soleil"
+      }
+    ]
+  },
+  "sommeil": {
+    "pos": "阳性名词",
+    "connection": "源自通俗拉丁语「睡眠」的小称 *somniculus，核心一词兼顾「睡眠状态」与「困倦睡意」（表达「我困了」必用 avoir sommeil，绝不用 être）。",
+    "senses": [
+      {
+        "meaning": "睡眠、睡觉状态与质量",
+        "pattern": "manquer de sommeil / un sommeil profond / léger / trouver le sommeil（入睡）",
+        "fr": "Quand je bois du café trop tard dans l’après-midi, j’ai beaucoup de mal à trouver le sommeil.",
+        "zh": "要是我下午太晚喝咖啡，晚上就很难顺利入睡。",
+        "form": "sommeil"
+      },
+      {
+        "meaning": "睡意、困意（固定短语 avoir sommeil，无冠词）",
+        "pattern": "avoir sommeil / avoir très sommeil / tomber de sommeil（困得不行）",
+        "fr": "Excuse-moi, je vais rentrer tôt ce soir : je tombe de sommeil après cette longue journée.",
+        "zh": "不好意思，我今晚得早点回去了：忙完这漫长的一天我困得睁不开眼啦。",
+        "form": "sommeil"
+      }
+    ]
+  },
+  "sommet": {
+    "pos": "阳性名词",
+    "connection": "源自拉丁语「最高处（summum）」，从实体的「山顶、物体顶端」自然升华为事业技艺的「巅峰」、国家首脑齐聚的「国际峰会」以及几何图形的「顶点」。",
+    "senses": [
+      {
+        "meaning": "山顶、峰顶、物体最高端",
+        "pattern": "atteindre le sommet / au sommet d’une montagne / les sommets enneigés",
+        "fr": "Après trois heures de marche, nous sommes enfin arrivés au sommet et la vue était incroyable.",
+        "zh": "走了三个小时山路后，我们终于登上了山顶，眼前的风景美极了。",
+        "form": "sommet"
+      },
+      {
+        "meaning": "（比喻）巅峰、顶峰、最高水准",
+        "pattern": "au sommet de sa carrière / au sommet de sa forme / un match au sommet",
+        "fr": "Cette pianiste est aujourd’hui au sommet de son art et joue dans les plus grandes salles du monde.",
+        "zh": "这位女钢琴家如今正处于艺术巅峰，在世界各地的顶级音乐厅巡演。",
+        "form": "sommet"
+      },
+      {
+        "meaning": "（政治、外交）峰会、最高层首脑会议",
+        "pattern": "un sommet européen / un sommet sur le climat / une réunion au sommet",
+        "fr": "Les dirigeants de plusieurs pays se réunissent cette semaine à Paris pour un sommet sur le climat.",
+        "zh": "多国领导人本周齐聚巴黎，出席一场气候峰会。",
+        "form": "sommet"
+      },
+      {
+        "meaning": "（几何、数学）顶点",
+        "pattern": "les sommets d’un triangle / d’un cube",
+        "fr": "Le professeur a tracé un triangle au tableau et a nommé ses trois sommets A, B et C.",
+        "zh": "老师在黑板上画了一个三角形，把它的三个顶点标为 A、B、C。",
+        "form": "sommets"
+      }
+    ]
+  },
+  "sorte": {
+    "pos": "阴性名词",
+    "connection": "源自拉丁语「抽签分得的类别（sortem）」，日常核心用于分类与温和比喻的「种类、一种（une sorte de）」，并在高频连词与副词短语中表达「方式、程度与结果（de sorte que / faire en sorte de / en quelque sorte）」。",
+    "senses": [
+      {
+        "meaning": "种类、类别、品种（常用 une sorte de + 无冠词名词；复数 toutes sortes de 各种各样）",
+        "pattern": "une sorte de + 无冠词名词 / toutes sortes de / de cette sorte",
+        "fr": "Sur cet étal du marché, on trouve toutes sortes de fromages de montagne et de miels locaux.",
+        "zh": "集市上这个摊位摆着各式各样的山地奶酪和当地蜂蜜。",
+        "form": "sortes"
+      },
+      {
+        "meaning": "方式、结果、程度（构成核心固定短语：faire en sorte de / de sorte que / en quelque sorte）",
+        "pattern": "faire en sorte de + 动词原形（设法做到）/ de sorte que（以便、以致）/ en quelque sorte（在某种程度上）",
+        "fr": "Nous allons faire en sorte de terminer la présentation avant midi pour avoir le temps de la relire.",
+        "zh": "我们会设法在中午前完成演示文稿，好留出时间通读检查一遍。",
+        "form": "sorte"
+      }
+    ]
+  }
+}

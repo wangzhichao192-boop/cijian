@@ -1,0 +1,1454 @@
+{
+  "lecture": {
+    "breakdown": {
+      "formula": "lect-（阅读、读懂，拉丁语 legere / lēctus）+ -ure（表行为或结果的阴性后缀）→ une lecture（阅读、读物、解读、播放）",
+      "latin": "中世纪拉丁语 lēctūra（诵读、阅读，源自拉丁语 legere「挑选、阅读」；与 lire、lecteur、leçon、légende 同族！）",
+      "parts": [
+        {
+          "piece": "lect-",
+          "meaning": "阅读（lire 的拉丁词干 lēct-）",
+          "en": "legible / lecturer"
+        },
+        {
+          "piece": "-ure",
+          "meaning": "表示行为或结果的阴性后缀",
+          "en": "-ure"
+        }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "lecture",
+        "falseFriend": true,
+        "note": "⚠️ 超级高频假朋友！英语 lecture 演变成了「大学讲授课/演讲」，但现代法语 une lecture 绝不是讲座或大课，而是「阅读、读物、解读」以及电子设备的「播放（bouton de lecture）」！说「讲座」要用 une conférence，说「大学大课」要用 un cours (magistral)！"
+      }
+    ],
+    "memoryImage": "中世纪大学里教授拿着书「朗读（lectura）」给学生听：英语记住了「老师在台前讲课（lecture）」，法语却忠实守住了「捧书阅读（la lecture）」！更妙的是，数字时代按一下手机上的三角形 bouton de lecture，其实是让播放器去「读取播放」音频视频！",
+    "simpleTip": "阴性名词（une lecture）；千万别用它说「听讲座」！「听讲座」是 assister à une conférence，「给孩子读书」是 faire la lecture à un enfant，祝人看书愉快直接说 Bonne lecture !",
+    "family": [
+      {
+        "word": "lire",
+        "zh": "阅读、朗读",
+        "relation": "同族词",
+        "note": "核心同源动词（拉丁语 legere）"
+      },
+      {
+        "word": "un lecteur",
+        "zh": "读者；播放器、读卡器",
+        "relation": "同族词",
+        "note": "同源于 lēct-，阴性 une lectrice"
+      },
+      {
+        "word": "une relecture",
+        "zh": "重读、校对复查",
+        "relation": "派生名词",
+        "note": "re-（再）+ lecture（发邮件、交论文前必做）"
+      },
+      {
+        "word": "une leçon",
+        "zh": "课、功课；教训",
+        "relation": "同族词",
+        "note": "口语演变而来的隐藏同源词（拉丁语 lēctiō）"
+      }
+    ],
+    "contrast": {
+      "title": "「阅读／讲座／课程」假朋友辨析",
+      "items": [
+        {
+          "fr": "une lecture",
+          "zh": "阅读、读物、解读；播放",
+          "diff": "对应英语 reading / playback，绝不指大学讲课（aimer la lecture、faire la lecture）"
+        },
+        {
+          "fr": "une conférence",
+          "zh": "专题讲座、报告会、会议",
+          "diff": "面向公众或学术听众的专题演讲（donner / assister à une conférence）"
+        },
+        {
+          "fr": "un cours",
+          "zh": "课程、一节课；大课",
+          "diff": "学校或培训班的常规授课（un cours de français、un cours magistral 大学阶梯教室大课）"
+        }
+      ]
+    },
+    "derivedCollocations": [
+      {
+        "word": "une lecture",
+        "pos": "阴性名词",
+        "intro": "从捧书阅读到音视频播放，这些搭配天天用得上：",
+        "items": [
+          {
+            "fr": "faire la lecture à un enfant",
+            "zh": "给孩子朗读故事"
+          },
+          {
+            "fr": "Bonne lecture !",
+            "zh": "祝您阅读愉快！（书店/通讯常用结语）"
+          },
+          {
+            "fr": "avoir deux lectures d’un texte",
+            "zh": "对一篇文章有两种解读"
+          },
+          {
+            "fr": "appuyer sur le bouton de lecture",
+            "zh": "按下播放键"
+          }
+        ]
+      }
+    ]
+  },
+  "légende": {
+    "breakdown": {
+      "formula": "lég-（阅读，拉丁语 legere）+ -ende（拉丁语动形词词尾 -enda「应当被……的东西」）→ une légende（应当诵读的故事→传说；地图图例；照片图注）",
+      "latin": "中世纪拉丁语 legenda（「应当阅读之物」，legere 的中性复数动形词——与 lire「阅读」竟是亲戚！）",
+      "parts": [
+        {
+          "piece": "lég-",
+          "meaning": "阅读（拉丁语 legere）",
+          "en": "legible / lecture"
+        },
+        {
+          "piece": "-ende",
+          "meaning": "应当被……之物（拉丁语 -enda）",
+          "en": "-end (agenda)"
+        }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "legend",
+        "note": "完全同源！英语 legend 和法语一样，既指「传说/传奇」，也指地图角落的「图例」；不过注意：新闻照片或漫画下方那行「图注/说明文字」英语常说 caption，法语照样叫 une légende！"
+      },
+      {
+        "en": "agenda",
+        "note": "同款拉丁语 -enda 构词彩蛋：agenda 字面是「应当做的事（agere）」，legenda 字面就是「应当读的东西（legere）」！"
+      }
+    ],
+    "memoryImage": "一条词源金线瞬间串通三个看似毫不相干的意思：都是「应当去读的文字」！中世纪修道院饭桌上要诵读的圣徒故事成了「传说（une légende）」，硬币与地图旁必须读懂才能看明符号的说明成了「图例」，发照片配的那行必读小字成了「图注」！",
+    "simpleTip": "阴性名词（une légende）；看图看报必背：la légende d’une photo（照片图注）、la légende d’une carte（地图图例）；形容人名垂青史用 entrer dans la légende（载入传奇）。",
+    "family": [
+      {
+        "word": "légendaire",
+        "zh": "传说中的、传奇般的",
+        "relation": "派生形容词",
+        "note": "既可指神话传说，也常夸人或地方「久负盛名」（un accueil légendaire）"
+      },
+      {
+        "word": "lire",
+        "zh": "阅读",
+        "relation": "同族词",
+        "note": "底层同源拉丁词根 legere"
+      },
+      {
+        "word": "une carte",
+        "zh": "地图；卡片",
+        "relation": "固定搭配",
+        "note": "la légende d’une carte（地图图例）"
+      }
+    ],
+    "contrast": {
+      "title": "「传说／神话／童话」相关词辨析",
+      "items": [
+        {
+          "fr": "une légende",
+          "zh": "传说、传奇；图例、图注",
+          "diff": "常带有模糊历史人物或地方背景的奇异故事（如亚瑟王），另兼指图注与地图图例"
+        },
+        {
+          "fr": "un mythe",
+          "zh": "神话；大众迷思",
+          "diff": "解释宇宙起源、神祇命运的宏大故事（希腊神话），也指广泛流传却不实的「迷思」"
+        },
+        {
+          "fr": "un conte",
+          "zh": "童话、民间故事",
+          "diff": "明确虚构、富于奇幻想象的文学或口头故事（un conte de fées 童话）"
+        }
+      ]
+    }
+  },
+  "légume": {
+    "breakdown": {
+      "formula": "légume ← 拉丁语 legūmen（手采的豆荚类植物）→ 法语词义大幅扩展为全部「蔬菜」",
+      "latin": "借自拉丁语 legūmen（豆科、豆荚类作物，传统上与 legere「采摘」相联系）",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "legume",
+        "falseFriend": true,
+        "note": "⚠️ 经典假朋友！英语 legume 严格保留了拉丁旧义，只指「豆类/豆科植物」（法语对应 une légumineuse 或 un légume sec）；而法语 un légume 就是日常统称的「蔬菜（vegetable）」——胡萝卜、西红柿、西葫芦全算！"
+      }
+    ],
+    "memoryImage": "古罗马人用手摘下的豆荚叫 legūmen；传到法国菜市场后，摊位上的胡萝卜、韭葱、茄子、西兰花全被大方收编进 les fruits et légumes（蔬果）！别忘了法语还有句幽默口语：管瘫在沙发上刷剧一动不动的人叫 faire le légume，管大人物戏称 une grosse légume！",
+    "simpleTip": "虽然以 -e 结尾，标准语法却是阳性名词（un légume / des légumes verts）！想专指扁豆、鹰嘴豆这类「干豆类」，说 les légumes secs。",
+    "family": [
+      {
+        "word": "une légumineuse",
+        "zh": "豆科植物、豆类",
+        "relation": "同族词",
+        "note": "对应英语 legume 的精确农业/营养学术语"
+      },
+      {
+        "word": "un fruit",
+        "zh": "水果",
+        "relation": "固定搭配",
+        "note": "超市标配分区：les fruits et légumes"
+      },
+      {
+        "word": "une carotte",
+        "zh": "胡萝卜",
+        "relation": "同族词",
+        "note": "常见蔬菜代表（des légumes de saison 时令蔬菜）"
+      },
+      {
+        "word": "un haricot",
+        "zh": "四季豆、菜豆",
+        "relation": "同族词",
+        "note": "保留原豆荚概念的常见蔬菜（des haricots verts）"
+      }
+    ]
+  },
+  "lentille": {
+    "breakdown": {
+      "formula": "lent-（扁豆，拉丁语 lēns / lentis）+ -ille（指小阴性后缀，拉丁语 -īcula）→ une lentille（小扁豆 → 凸透镜 → 隐形眼镜）",
+      "latin": "继承自古法语 lentille ← 俗拉丁语 *lentīcula（小扁豆，lēns 的指小形式）",
+      "parts": [
+        {
+          "piece": "lent-",
+          "meaning": "扁豆（拉丁语 lēns）",
+          "en": "lentil / lens"
+        },
+        {
+          "piece": "-ille",
+          "meaning": "指小阴性后缀（拉丁语 -īcula）",
+          "en": "-icle"
+        }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "lentil",
+        "note": "完全同源，指厨房里营养丰富的「扁豆」（法国名菜 *petit salé aux lentilles* 咸猪肉炖扁豆就用它）！"
+      },
+      {
+        "en": "lens",
+        "note": "大呼神奇的同源彩蛋！英语光学词 lens（镜片/镜头） 直接取自拉丁语 lēns（扁豆）——只因两面微凸的光学镜片剖面长得活像一颗扁豆！法语干脆一词兼管「扁豆 + 透镜 + 隐形眼镜」！"
+      }
+    ],
+    "memoryImage": "把一颗圆润扁平、中间微鼓的小扁豆放进光学实验室：放大看它的侧面轮廓，不就是一块标准的双凸透镜吗？把这块小小「扁豆镜片」轻轻贴在眼球上，就成了现代人每天戴的 des lentilles (de contact)（隐形眼镜）！",
+    "simpleTip": "阴性名词，日常无论吃扁豆还是戴隐形眼镜几乎都用复数：manger des lentilles（吃扁豆）、porter des lentilles（戴隐形眼镜，全称 des lentilles de contact）。",
+    "family": [
+      {
+        "word": "des lunettes",
+        "zh": "框架眼镜",
+        "relation": "同族词",
+        "note": "戴隐形眼镜（des lentilles）的常见替代搭档"
+      },
+      {
+        "word": "un contact",
+        "zh": "接触、联系",
+        "relation": "固定搭配",
+        "note": "des lentilles de contact（隐形眼镜全称）"
+      },
+      {
+        "word": "optique",
+        "zh": "光学的、视觉的",
+        "relation": "固定搭配",
+        "note": "une lentille optique（光学透镜）"
+      },
+      {
+        "word": "un œil",
+        "zh": "眼睛（复数 les yeux）",
+        "relation": "同族词",
+        "note": "mettre ses lentilles（戴上隐形眼镜）"
+      }
+    ]
+  },
+  "lettre": {
+    "breakdown": {
+      "formula": "lettre ← 古法语 letre ← 拉丁语 littera（单数指字母，复数 litterae 指书信与文献学问）",
+      "latin": "继承自拉丁语 littera（文字字符；复数 litterae「书信、文学」）",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "letter",
+        "note": "英语直接借自古法语 *letre*，同样同时保留了「字母」和「书信」两条核心脉络！"
+      },
+      {
+        "en": "literal / literature",
+        "note": "学术借词保留了拉丁双写 tt，对应法语 littéral（字面的）和 la littérature（文学），与法语复数 les lettres（文科/文学）紧密呼应！"
+      }
+    ],
+    "memoryImage": "一个字母（une lettre）一个字母拼成句子，装进信封寄出去就成了一封信（une lettre），在法国找工作、申大学少不了的敲门砖叫 une lettre de motivation（动机信），而一整排字母汇聚成千百年文字精华，就是复数 les lettres（文学、文科）！",
+    "simpleTip": "阴性名词（une lettre）；高频实操短语：une boîte aux lettres（信箱）、une lettre de motivation（求职/申请动机信）、à la lettre（严格照字面执行）。",
+    "family": [
+      {
+        "word": "littéral",
+        "zh": "字面的、逐字的",
+        "relation": "同族词",
+        "note": "保留拉丁拼写 litt-（une traduction littérale 直译）"
+      },
+      {
+        "word": "la littérature",
+        "zh": "文学、文学作品",
+        "relation": "同族词",
+        "note": "由字母文字累积而成的文学"
+      },
+      {
+        "word": "un courrier",
+        "zh": "信件、邮件（集合称呼）",
+        "relation": "同族词",
+        "note": "指邮递来的全部来信或电子邮件（un courrier électronique）"
+      },
+      {
+        "word": "une enveloppe",
+        "zh": "信封",
+        "relation": "同族词",
+        "note": "装纸质信件（une lettre）的信封"
+      }
+    ],
+    "derivedCollocations": [
+      {
+        "word": "une lettre",
+        "pos": "阴性名词",
+        "intro": "法语学习和留法生活里最常碰到的四组高频表达：",
+        "items": [
+          {
+            "fr": "une lettre de motivation",
+            "zh": "（求职/升学）动机信"
+          },
+          {
+            "fr": "une boîte aux lettres",
+            "zh": "信箱、邮筒"
+          },
+          {
+            "fr": "suivre une recette à la lettre",
+            "zh": "严格照着菜谱一步不差地做"
+          },
+          {
+            "fr": "faire des études de lettres",
+            "zh": "攻读文科／文学专业"
+          }
+        ]
+      }
+    ]
+  },
+  "licence": {
+    "breakdown": {
+      "formula": "lic-（允许、许可，拉丁语 licēre）+ -ence（抽象阴性名词后缀）→ une licence（许可资格 → 大学三年制本科学士学位；特许证）",
+      "latin": "借自拉丁语 licentia（允许、自由权；中世纪大学颁发的 licentia docendi「授课许可」演变为今天的法国本科学位！）",
+      "parts": [
+        {
+          "piece": "lic-",
+          "meaning": "被允许、合法（拉丁语 licēre）",
+          "en": "licit / illicit"
+        },
+        {
+          "piece": "-ence",
+          "meaning": "阴性抽象名词后缀",
+          "en": "-ence"
+        }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "licence / license",
+        "falseFriend": true,
+        "note": "⚠️ 极易踩坑的部分假朋友！英语 licence 只有「许可证/执照」义，绝不指大学学位；而在法国，une licence 最核心的用法反而是「大学三年制本科学士学位（L1–L3，Bac+3）」！另外「驾照」法语绝对不说 licence，必须说 le permis de conduire！"
+      }
+    ],
+    "memoryImage": "中世纪巴黎大学毕业时，学校发给学生一张「允许执教的资格证（*licentia*）」——穿越七百年，它成了如今法国高教 LMD 体系（Licence 本科 3 年 → Master 硕士 2 年 → Doctorat 博士 3 年）的第一级学位！当然，健身俱乐部参赛证（une licence de tennis）或软件授权（une licence de logiciel）依然保留着「官方许可」本意。",
+    "simpleTip": "阴性名词（une licence）；记住法国留学三部曲：Licence（本科）→ Master（硕士）→ Doctorat（博士）；驾照永远用 le permis de conduire，别受英语 driving licence 干扰！",
+    "family": [
+      {
+        "word": "un master",
+        "zh": "硕士学位（法国 LMD 体系第二级）",
+        "relation": "同族词",
+        "note": "紧接在 licence 后的两年制研究生学位"
+      },
+      {
+        "word": "un doctorat",
+        "zh": "博士学位（法国 LMD 体系最高级）",
+        "relation": "同族词",
+        "note": "LMD 体系第三级学位"
+      },
+      {
+        "word": "un diplôme",
+        "zh": "文凭、毕业证书",
+        "relation": "同族词",
+        "note": "各类学位与资格证书的总称"
+      },
+      {
+        "word": "une université",
+        "zh": "大学",
+        "relation": "固定搭配",
+        "note": "préparer une licence à l’université（在大学读本科）"
+      }
+    ],
+    "contrast": {
+      "title": "「学位／执照／文凭」防错辨析",
+      "items": [
+        {
+          "fr": "une licence",
+          "zh": "大学本科学士学位；特许/参赛/软件许可证",
+          "diff": "法国三年制本科（une licence de droit），也指体育注册证、商业/软件授权，但不指驾照"
+        },
+        {
+          "fr": "un permis",
+          "zh": "执照、通行许可（特指驾照/建筑许可等）",
+          "diff": "受英语干扰最易错！驾照必须用 le permis de conduire，钓鱼证、施工许可也用 permis"
+        },
+        {
+          "fr": "un diplôme",
+          "zh": "文凭、学位证（统称）",
+          "diff": "泛指通过考试获得的各类学历或职业文凭（obtenir son diplôme）"
+        }
+      ]
+    }
+  },
+  "lieu": {
+    "breakdown": {
+      "formula": "lieu ← 古法语 lieu ← 拉丁语 locum（地点、处所，主格 locus）",
+      "latin": "继承自拉丁语 locus / locum（地点、位置；与 local、localiser 共享 loc- 词根！）",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "in lieu of / local",
+        "note": "英语正式短语 in lieu of（代替）正是直接照搬法语 au lieu de！同时它和英语 local（当地的）、location（地点）共享拉丁词根 *loc-*！"
+      }
+    ],
+    "memoryImage": "画一张「时间与空间的锚点图」：事情落到某个坐标上真真切切上演了，就是 avoir lieu（发生、举行）；把 B 放到原本属于 A 的位置顶替掉 A，就是 au lieu de（代替、而不是）；租房搬进搬出逐项核查房屋「地点现状」，就是留法必签的 un état des lieux！",
+    "simpleTip": "阳性名词，不规则复数加 -x：un lieu → des lieux！必背两大高频铁三角：avoir lieu（发生/举行，永不加冠词！）与 au lieu de + 名词/不定式（代替/而不是）。",
+    "family": [
+      {
+        "word": "local",
+        "zh": "当地的、地方的",
+        "relation": "同族词",
+        "note": "保留拉丁词根 loc-（les produits locaux 当地特产）"
+      },
+      {
+        "word": "localiser",
+        "zh": "定位、确定位置",
+        "relation": "同族词",
+        "note": "拉丁词根 loc- 的动词派生"
+      },
+      {
+        "word": "un endroit",
+        "zh": "地方、处所",
+        "relation": "同族词",
+        "note": "日常口语最常用的「地方」，比 lieu 更随和具体"
+      }
+    ],
+    "derivedCollocations": [
+      {
+        "word": "un lieu",
+        "pos": "阳性名词",
+        "intro": "这四个围绕 lieu 打造的固定结构几乎每篇法语阅读和听力都会出现：",
+        "items": [
+          {
+            "fr": "La réunion a lieu demain.",
+            "zh": "会议明天举行。（avoir lieu 发生/举行）"
+          },
+          {
+            "fr": "au lieu de rester à la maison",
+            "zh": "与其待在家里／而不是待在家里"
+          },
+          {
+            "fr": "en premier lieu",
+            "zh": "首先、第一点"
+          },
+          {
+            "fr": "faire un état des lieux",
+            "zh": "（租房时）做房屋现状检查记录"
+          }
+        ]
+      }
+    ]
+  },
+  "ligne": {
+    "breakdown": {
+      "formula": "ligne ← 古法语 ligne ← 拉丁语 līnea（亚麻细线 → 拉直画出的线条；源自 līnum「亚麻」）",
+      "latin": "继承自拉丁语 līnea（亚麻绳线，源自 līnum「亚麻」——竟和紧挨着的 un linge「衣物织品」同出一源！）",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "line",
+        "note": "完全同源同脉络！画纸上的「线条」、本子上的「一行」、地铁/铁路「线路」、电话「通话线」以及保持身材（garder la ligne）全由它承包！"
+      },
+      {
+        "en": "online",
+        "note": "当代最高频直译对应：英语 online → 法语 en ligne（在网上、在线：acheter en ligne 网购、un cours en ligne 网课、être en ligne 在线/正在通话）！"
+      }
+    ],
+    "memoryImage": "古罗马泥瓦匠绷紧一根亚麻细线（*līnea*）弹墨打直——这根线延伸到纸上成了「线条」和「文字的一行（à la ligne 另起一行）」，铺到城市地图上成了「地铁/铁路线路（la ligne 1）」，接入互联网成了「在线（en ligne）」，勾勒到人身上就成了「苗条身材曲线（garder la ligne）」！",
+    "simpleTip": "阴性名词（une ligne），gn 发腭化鼻音 [ɲ] 读 [liɲ]；高频实操：en ligne（在线/网上）、la ligne 4 du métro（地铁 4 号线）、sauter une ligne（空一行）。",
+    "family": [
+      {
+        "word": "aligner",
+        "zh": "排成一行、对齐",
+        "relation": "派生动词",
+        "note": "a- + ligne + -er（s’aligner 排队看齐）"
+      },
+      {
+        "word": "le lin",
+        "zh": "亚麻、亚麻布",
+        "relation": "同族词",
+        "note": "拉丁源头 līnum「亚麻」的直接继承词"
+      },
+      {
+        "word": "un linge",
+        "zh": "衣物、家用织物",
+        "relation": "同族词",
+        "note": "同源拉丁词根 līnum「亚麻」的孪生兄弟"
+      },
+      {
+        "word": "un métro",
+        "zh": "地铁",
+        "relation": "固定搭配",
+        "note": "prendre la ligne 1 du métro（乘地铁 1 号线）"
+      }
+    ],
+    "derivedCollocations": [
+      {
+        "word": "une ligne",
+        "pos": "阴性名词",
+        "intro": "从出行、写作到网购与健身，记住这四组地道说法：",
+        "items": [
+          {
+            "fr": "acheter des billets en ligne",
+            "zh": "在网上买票"
+          },
+          {
+            "fr": "prendre la ligne 6 du métro",
+            "zh": "乘坐地铁 6 号线"
+          },
+          {
+            "fr": "lire entre les lignes",
+            "zh": "读懂言外之意（字里行间）"
+          },
+          {
+            "fr": "garder la ligne",
+            "zh": "保持身材、不发胖"
+          }
+        ]
+      }
+    ]
+  },
+  "linge": {
+    "breakdown": {
+      "formula": "linge ← 古法语 linge（亚麻制的，名词化）← 拉丁语 līneus（亚麻做的，源自 līnum「亚麻」）",
+      "latin": "继承自拉丁语 līneus（亚麻织成的；与 le lin 亚麻、une ligne 亚麻线→线条 同源！）",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "linen",
+        "note": "同源词！早期法语用布料名指代亚麻床单、毛巾和贴身衣物，后来不论棉麻化纤，凡是待洗/洗好的衣物（du linge sale / propre）和家用床品毛巾（le linge de maison）统统叫 le linge！"
+      },
+      {
+        "en": "lingerie",
+        "note": "英语直接借自法语 la lingerie（女士内衣）——它正是 linge 的派生词，原意是「贴身穿着的细亚麻织品」！"
+      }
+    ],
+    "memoryImage": "想象家里的洗衣篮和阳台晾衣绳：丢进洗衣机滚筒里那一堆待洗的衣服、袜子和床单毛巾，法国人一般不说 *laver les vêtements*，而用集合词 laver le linge / étendre le linge（洗衣服/晾衣服）！",
+    "simpleTip": "阳性名词（un linge），表「待洗或刚洗完的一堆衣物」时是不可数集合名词，只用单数：du linge sale（脏衣服）、étendre le linge（晾衣服）、le linge de maison（床单毛巾等家用织品）。",
+    "family": [
+      {
+        "word": "le lin",
+        "zh": "亚麻、亚麻布",
+        "relation": "同族词",
+        "note": "底层同源植物/布料名（une chemise en lin）"
+      },
+      {
+        "word": "la lingerie",
+        "zh": "女士内衣、贴身内衣店",
+        "relation": "派生名词",
+        "note": "由 linge 派生并借入英语"
+      },
+      {
+        "word": "une serviette",
+        "zh": "毛巾、浴巾；餐巾",
+        "relation": "同族词",
+        "note": "属于 le linge de toilette（洗浴织品）"
+      },
+      {
+        "word": "un drap",
+        "zh": "床单",
+        "relation": "同族词",
+        "note": "属于 le linge de lit（床上用品）"
+      }
+    ],
+    "contrast": {
+      "title": "「衣物／洗衣服」居家高频词辨析",
+      "items": [
+        {
+          "fr": "un linge",
+          "zh": "待洗衣物、家用织品；一块布",
+          "diff": "强调洗护和居家布艺集合（laver / étendre / plier le linge，le linge de maison）"
+        },
+        {
+          "fr": "un vêtement",
+          "zh": "衣服、服装（常作复数 les vêtements）",
+          "diff": "强调穿在身上、出门逛街买的服饰穿搭（un magasin de vêtements、porter des vêtements chauds）"
+        },
+        {
+          "fr": "une lessive",
+          "zh": "洗衣服（整套洗衣活）；洗衣液/粉",
+          "diff": "指「洗衣服」这项家务（faire une lessive / la lessive）或倒入洗衣机的洗涤剂"
+        }
+      ]
+    }
+  },
+  "lit": {
+    "breakdown": {
+      "formula": "lit ← 古法语 lit ← 拉丁语 lectus（床榻、卧铺）",
+      "latin": "继承自拉丁语 lectus（床、榻；注意和 lire 的变位 il lit「他读」完全不同源，只是凑巧拼写一样！）",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "litter",
+        "note": "意想不到的同源线索！英语 litter 借自古法语 *litière*（由 lit 派生，原指「担架/铺床的稻草」），后来才演变成宠物猫砂和散落杂物！"
+      }
+    ],
+    "memoryImage": "劳累一天钻进温暖的被窝叫 aller au lit（上床睡觉），早晨顺手拉平被子叫 faire son lit（整理床铺）；把河水日夜躺卧的细长凹槽也叫 le lit d’une rivière（河床），法语和中文竟不约而同用了同一幅比喻画！",
+    "simpleTip": "阳性名词，词尾 t 不发音读 [li]！别跟动词 lire（读）的第三人称单数 il lit 搞混：名词总带冠词（un lit double 双人床、au lit 在床上）。",
+    "family": [
+      {
+        "word": "la literie",
+        "zh": "寝具、床垫被褥总称",
+        "relation": "派生名词",
+        "note": "家具店里卖床架与床垫的分区"
+      },
+      {
+        "word": "un matelas",
+        "zh": "床垫",
+        "relation": "同族词",
+        "note": "铺在床架上的核心寝具"
+      },
+      {
+        "word": "un drap",
+        "zh": "床单",
+        "relation": "同族词",
+        "note": "changer les draps du lit（换床单）"
+      },
+      {
+        "word": "une chambre",
+        "zh": "卧室、房间",
+        "relation": "同族词",
+        "note": "放床的房间（une chambre à deux lits 双床房）"
+      }
+    ]
+  },
+  "livraison": {
+    "breakdown": {
+      "formula": "livr-（交付、送达，来自 livrer）+ -aison（表动作结果的阴性后缀，源自拉丁语 -ātiōnem）→ une livraison（配送、送货上门）",
+      "latin": "法语派生自 livrer（← 拉丁语 līberāre「放开、交出」）；词尾 -aison 是拉丁语 -ātiōnem 的古法语自然演变形态！",
+      "parts": [
+        {
+          "piece": "livr-",
+          "meaning": "交付、递送（livrer）",
+          "en": "deliver"
+        },
+        {
+          "piece": "-aison",
+          "meaning": "表动作与结果的阴性后缀",
+          "en": "-ation"
+        }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "delivery",
+        "note": "完全同源！英语 de- + liver 与法语 livrer / livraison 共享同一拉丁动词 *līberāre*（原意「松手放开 → 交到对方手里」），网购页面上最常见的 livraison gratuite 就是「包邮/免费配送」！"
+      },
+      {
+        "en": "liberate / liberty",
+        "note": "底层同源彩蛋：*līberāre* 来自拉丁语 *līber*（自由 → 法语 libre）：商家把货从手里「释放交付」到顾客手中，就是 la livraison！"
+      }
+    ],
+    "memoryImage": "在法国网购结账页最后一步，几乎必见这几个词：adresse de livraison（收货地址）、délai de livraison（配送时效）、frais de livraison（运费）、livraison à domicile（送货上门）——想象快递小哥（le livreur）把包裹亲手「交（livrer）」到你门前！",
+    "simpleTip": "阴性名词（une livraison）；网购高频三连：livraison gratuite（包邮）、livraison à domicile（送货上门）、en point relais（送到自提点）。",
+    "family": [
+      {
+        "word": "livrer",
+        "zh": "送货、配送、交付",
+        "relation": "同族词",
+        "note": "基础动词（livrer un colis 送快递）"
+      },
+      {
+        "word": "un livreur",
+        "zh": "快递员、送货员",
+        "relation": "同族词",
+        "note": "送外卖或送快递的小哥（阴性 une livreuse）"
+      },
+      {
+        "word": "un colis",
+        "zh": "包裹、快递件",
+        "relation": "固定搭配",
+        "note": "la livraison d’un colis（快递派送）"
+      },
+      {
+        "word": "une commande",
+        "zh": "订单；点单",
+        "relation": "固定搭配",
+        "note": "passer une commande（下单）后等 livraison"
+      }
+    ]
+  },
+  "livre": {
+    "breakdown": {
+      "formula": "【双源同形词】un livre（阳性·书）← 拉丁语 liber（树皮内层→书卷）；une livre（阴性·磅/英镑）← 拉丁语 lībra（天平、重量单位）",
+      "latin": "两个毫无血缘关系的拉丁词在法语里拼成了完全相同的 livre，全靠冠词阴阳性别一刀切开！",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "library",
+        "falseFriend": true,
+        "note": "⚠️ 警惕关联假朋友！英语 library（图书馆）虽与法语 un livre（书）同源于拉丁语 *liber*，但法语同根词 une librairie 指「书店」，不是图书馆！「图书馆」必须说 une bibliothèque！"
+      },
+      {
+        "en": "Libra / lb (pound)",
+        "note": "解开阴性同形词密码！星座天秤座 Libra 和英磅缩写 lb 来自拉丁语 *lībra*，对应法语阴性 une livre（法国菜场至今常说 *une livre de cerises* = 500 克/半公斤，以及 la livre sterling 英镑）！"
+      }
+    ],
+    "memoryImage": "记住法语最著名的「一字之差变性又变义」：左手捧着阳性 un livre（一本书），古人曾剥开树皮内层（*liber*）写字成卷；右手在菜市场电子秤（*lībra*）上称阴性 une livre de fraises（半公斤草莓），去伦敦旅游掏出阴性 la livre sterling（英镑）！",
+    "simpleTip": "千万看清冠词性别！un livre（阳）= 书（un livre de poche 口袋书）；une livre（阴）= 半公斤/磅、英镑；另外别和形容词 libre（自由的，来自不同词根 līber）拼混！",
+    "family": [
+      {
+        "word": "une librairie",
+        "zh": "书店（注意不是图书馆！）",
+        "relation": "同族词",
+        "note": "保留拉丁词根 libr-（买书的地方）"
+      },
+      {
+        "word": "une bibliothèque",
+        "zh": "图书馆；书柜",
+        "relation": "同族词",
+        "note": "借书看书的地方，别与 librairie 混淆"
+      },
+      {
+        "word": "un auteur",
+        "zh": "作者、作家",
+        "relation": "同族词",
+        "note": "写书的人（l’auteur d’un livre）"
+      },
+      {
+        "word": "une page",
+        "zh": "页、书页",
+        "relation": "同族词",
+        "note": "tourner la page（翻页；开启新篇章）"
+      }
+    ]
+  },
+  "logiciel": {
+    "breakdown": {
+      "formula": "logic-（逻辑，源自 logique）+ -iel（仿照 matériel「硬件」造出的阳性名词后缀）→ un logiciel（软件、计算机程序）",
+      "latin": "1969 年法国计算机界巧手自造新词（1972 年官方确立），用 logique + -iel 完美对仗 matériel「硬件」，成功替代英语借词 software！",
+      "parts": [
+        {
+          "piece": "logic-",
+          "meaning": "逻辑（来自 logique）",
+          "en": "logic"
+        },
+        {
+          "piece": "-iel",
+          "meaning": "仿照 matériel 构成的阳性科技后缀",
+          "en": "-ial / -ware"
+        }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "software / logic",
+        "note": "英语用 *hard-ware / soft-ware*（硬物/软物）对比，法语则用 le matériel（物质硬件） vs le logiciel（逻辑软件）对仗——电脑硬件负责实体运行，软件给它注入「逻辑指令」，是不是比英语还优雅？"
+      }
+    ],
+    "memoryImage": "拆开 logic-iel 和 matér-iel 并排一摆，瞬间秒记两个高频 IT 词！电脑机箱键盘这些摸得着的物理器件是 le matériel，里面跑着逻辑代码的办公程序、剪辑工具、开源系统全是 un logiciel（如 *un logiciel libre* 开源自由软件）！",
+    "simpleTip": "阳性名词（un logiciel）；常见搭配：installer / télécharger / mettre à jour un logiciel（安装/下载/更新软件），un logiciel libre（开源/自由软件）；法语政经新闻也爱说 changer de logiciel（换一套思维模式）。",
+    "family": [
+      {
+        "word": "logique",
+        "zh": "逻辑的；逻辑学",
+        "relation": "同族词",
+        "note": "直接构词词基"
+      },
+      {
+        "word": "un matériel",
+        "zh": "硬件、器材、设备",
+        "relation": "反义词",
+        "note": "与 logiciel 完美对仗的硬件搭档"
+      },
+      {
+        "word": "un ordinateur",
+        "zh": "电脑、计算机",
+        "relation": "同族词",
+        "note": "同样是法语自造的经典科技词"
+      },
+      {
+        "word": "une application",
+        "zh": "应用程序、手机 App",
+        "relation": "同族词",
+        "note": "手机上常简称 une appli，电脑端大程序多叫 un logiciel"
+      }
+    ]
+  },
+  "lundi": {
+    "breakdown": {
+      "formula": "lun-（月亮，拉丁语 lūna）+ -di（日，拉丁语 diēs）→ lundi（月亮之日 → 星期一）",
+      "latin": "继承自古法语 lundi ← 晚期拉丁语 lūnae diēs（月亮之日）",
+      "parts": [
+        {
+          "piece": "lun-",
+          "meaning": "月亮（拉丁语 lūna → la lune）",
+          "en": "lunar / Moon"
+        },
+        {
+          "piece": "-di",
+          "meaning": "日（拉丁语 diēs，星期一至六通用）",
+          "en": "-day"
+        }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "Monday / lunar",
+        "note": "拉丁语「月亮之日」被各语种神同步：法语 lundi（lune 月 + di 日）、英语 Monday（Moon’s day）、日语/古汉语「月曜日」指向同一轮明月！词根 lun- 也直接对应英语 lunar（月球的）！"
+      }
+    ],
+    "memoryImage": "周一睁开眼开启新一周，记住月亮女神掌管第一天：lun-di！更重要的是记住法国文化小常识：在法国很多博物馆、发廊和小餐馆 le lundi（每周一）都会闭门歇业！",
+    "simpleTip": "阳性名词，首字母小写！核心语法分水岭：lundi（不加冠词）= 这个/下个星期一（单次）；le lundi（加定冠词 le）= 每周一（习惯规律：Le lundi, je vais à la piscine）。",
+    "family": [
+      {
+        "word": "la lune",
+        "zh": "月亮、月球",
+        "relation": "同族词",
+        "note": "直接共享词根 lun-（lune + di → lundi）"
+      },
+      {
+        "word": "mardi",
+        "zh": "星期二（火星之日）",
+        "relation": "同族词",
+        "note": "紧接周一的后一天"
+      },
+      {
+        "word": "dimanche",
+        "zh": "星期日（主日）",
+        "relation": "同族词",
+        "note": "前一天，唯一把 di- 放在词首的星期词"
+      },
+      {
+        "word": "une semaine",
+        "zh": "星期、一周",
+        "relation": "同族词",
+        "note": "le début de la semaine（一周的开始）"
+      }
+    ]
+  },
+  "luxembourg": {
+    "breakdown": {
+      "formula": "古高地德语 Lucilin（小的）+ burhuc / burg（城堡、堡垒 → 法语 -bourg）→ le Luxembourg（原意「小城堡」→ 卢森堡）",
+      "latin": "公元 963 年历史文献记作 Lucilinburhuc（「小城堡」），由山崖古堡发展为卢森堡市及卢森堡大公国",
+      "parts": [
+        {
+          "piece": "Luxem-",
+          "meaning": "小的（古高地德语 lucilin）",
+          "en": "little"
+        },
+        {
+          "piece": "-bourg",
+          "meaning": "城堡、市镇（古日耳曼语 burg）",
+          "en": "-burg / borough"
+        }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "Luxembourg",
+        "note": "同源专名，词尾 -bourg 与英语地名里的 -burgh（Edinburgh）、德语 -burg（Hamburg）完全同源！记住在法国，le Luxembourg 既指欧洲邻国「卢森堡」，也常特指巴黎左岸超有名的「卢森堡公园（le Jardin du Luxembourg）」！"
+      }
+    ],
+    "memoryImage": "悬崖上一座精巧的「小城堡（Lucilinburhuc）」长成了一个袖珍富裕的法语区欧洲小国！学法语时一看到 Luxembourg 要留意上下文：带国名介词 au Luxembourg 是去卢森堡大公国；在巴黎聊散步，au Luxembourg 八成是去卢森堡公园晒太阳！",
+    "simpleTip": "作为国家是阳性国名（不以 -e 结尾），所以「在/去卢森堡」必须用 au Luxembourg，「来自卢森堡」用 du Luxembourg；作为首都卢森堡市则用城市介词 à Luxembourg。",
+    "family": [
+      {
+        "word": "luxembourgeois",
+        "zh": "卢森堡的；卢森堡语；卢森堡人",
+        "relation": "派生形容词",
+        "note": "加 -ois 构成的形容词与居民词"
+      },
+      {
+        "word": "un jardin",
+        "zh": "花园、公园",
+        "relation": "固定搭配",
+        "note": "巴黎必去地标 le Jardin du Luxembourg（卢森堡公园）"
+      },
+      {
+        "word": "la Belgique",
+        "zh": "比利时",
+        "relation": "同族词",
+        "note": "同属比荷卢及欧洲法语区邻国"
+      },
+      {
+        "word": "la France",
+        "zh": "法国",
+        "relation": "同族词",
+        "note": "与卢森堡接壤的法语大国"
+      }
+    ]
+  },
+  "luxembourgeois": {
+    "breakdown": {
+      "formula": "Luxembourg（卢森堡）+ -ois（表示国家/地区归属与语言的后缀，阴性 -oise）→ luxembourgeois（卢森堡的；卢森堡语；大写指卢森堡人）",
+      "latin": "由国名 Luxembourg 加法语常用地名后缀 -ois 派生（同款还有 chinois、suédois、hongrois！）",
+      "parts": [
+        {
+          "piece": "Luxembourg-",
+          "meaning": "卢森堡",
+          "en": "Luxembourg"
+        },
+        {
+          "piece": "-ois",
+          "meaning": "国籍/地区/语言后缀（阴性 -oise）",
+          "en": "-ese / -ish"
+        }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "Luxembourgish / Luxembourger",
+        "note": "英语要分成两个词，法语一套词形搞定全部，只靠首字母大小写严格分工：形容词和语言小写（une ville luxembourgeoise、le luxembourgeois），指人作名词首字母大写（un Luxembourgeois、une Luxembourgeoise）！"
+      }
+    ],
+    "memoryImage": "套用法语国籍词万能模具 -ois / -oise：就像 chinois → chinoise、suédois → suédoise 一样，luxembourgeois 阳性尾音静音 s 读 [ʒwa]，变阴性 luxembourgeoise 加上 e 后 s 浊化发音读 [ʒwaz]！",
+    "simpleTip": "牢记大小写铁律：un passeport luxembourgeois（形容词小写）、parler luxembourgeois（语言小写）、un Luxembourgeois / une Luxembourgeoise（卢森堡人必须大写）！",
+    "family": [
+      {
+        "word": "le Luxembourg",
+        "zh": "卢森堡（国家/首都）",
+        "relation": "同族词",
+        "note": "原国名专名"
+      },
+      {
+        "word": "l’Europe",
+        "zh": "欧洲",
+        "relation": "同族词",
+        "note": "卢森堡为欧盟核心创始国之一"
+      }
+    ]
+  },
+  "lycée": {
+    "breakdown": {
+      "formula": "lycée ← 拉丁语 Lycēum ← 古希腊语 Lýkeion（雅典吕克昂学园，亚里士多德讲学处）",
+      "latin": "借自拉丁语 Lycēum（← 古希腊语 Λύκειον），1802 年由拿破仑正式定名为法国公立高中的名称",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "lyceum / high school",
+        "note": "与英语古典词 lyceum 同源（纪念亚里士多德在雅典授课的林荫学园）！但对照现代学校体系千万别踩坑：法国 le collège 是初中，le lycée 才是高中（高一 seconde、高二 première、高三 terminale，毕业参加法国高考 le baccalauréat）！"
+      }
+    ],
+    "memoryImage": "古希腊哲学大师亚里士多德在雅典吕克昂（Lýkeion）林荫道上边散步边讲学——两千年后拿破仑借了这个响亮名字，成了今天全法青少年 15 到 18 岁备战高考（le bac）的「高中（un lycée）」！",
+    "simpleTip": "超大性别陷阱！虽以 -ée 结尾却是阳性名词（un lycée）——和 un musée（博物馆）一样，来自古希腊语 -eion 的词在法语里全是阳性！说「上高中」用 aller au lycée。",
+    "family": [
+      {
+        "word": "un lycéen",
+        "zh": "高中生（阴性 une lycéenne）",
+        "relation": "派生名词",
+        "note": "在 lycée 就读的学生"
+      },
+      {
+        "word": "le baccalauréat",
+        "zh": "法国高中毕业会考（简称 le bac）",
+        "relation": "同族词",
+        "note": "高中最后一年（terminale）的升学大考"
+      },
+      {
+        "word": "un collège",
+        "zh": "初中（注意不是大学！）",
+        "relation": "同族词",
+        "note": "上 lycée 之前的四年制初中阶段"
+      },
+      {
+        "word": "une université",
+        "zh": "大学",
+        "relation": "同族词",
+        "note": "高中毕业通过会考后的去处"
+      }
+    ],
+    "contrast": {
+      "title": "法国学校体系阶梯辨析（小心 collège 假朋友！）",
+      "items": [
+        {
+          "fr": "une école",
+          "zh": "学校（统称）；小学（école primaire）",
+          "diff": "既可泛指所有学校，在学制中特指幼儿园（maternelle）和小学（primaire）"
+        },
+        {
+          "fr": "un collège",
+          "zh": "初中（11–15 岁）",
+          "diff": "⚠️ 假朋友！绝不是英语的「大学学院」，在法国专指四年制初级中学"
+        },
+        {
+          "fr": "un lycée",
+          "zh": "高中（15–18 岁）",
+          "diff": "三年制高级中学（seconde → première → terminale），毕业考 le bac"
+        },
+        {
+          "fr": "une université",
+          "zh": "大学、高校",
+          "diff": "高等教育机构，口语常简称 la fac（la faculté）"
+        }
+      ]
+    }
+  },
+  "lycéen": {
+    "breakdown": {
+      "formula": "lycé(e)（高中）+ -en（表示归属/成员的后缀，阴性双写 n 为 -enne）→ un lycéen（高中生）",
+      "latin": "由 lycée 直接派生，遵循 -éen → -éenne 变阴性规律（同 européen / européenne！）",
+      "parts": [
+        {
+          "piece": "lycé-",
+          "meaning": "高中（lycée）",
+          "en": "lyceum / high school"
+        },
+        {
+          "piece": "-en",
+          "meaning": "表示归属/在校生的后缀（阴性 -enne）",
+          "en": "-ean / -ian"
+        }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "high school student",
+        "note": "法语对各学段学生划分得极其精细：小学生 un écolier、初中生 un collégien、高中生 un lycéen、大学生 un étudiant——千万别把高中生顺口叫成 étudiant（étudiant 在法国专指大学生！）"
+      }
+    ],
+    "memoryImage": "看拼写和发音的巧妙变化：男生 un lycéen 结尾是清脆鼻元音 [li.se.ɛ̃]，女生 une lycéenne 双写 n 加 e 打开口腔读 [li.se.ɛn]——背着书包站在高中校门口准备考 bac 的少年们就是 les lycéens！",
+    "simpleTip": "阳性 un lycéen [li.se.ɛ̃]，阴性 une lycéenne [li.se.ɛn]；还可直接作形容词（la vie lycéenne 高中生生活、un journal lycéen 高中校报）。",
+    "family": [
+      {
+        "word": "un lycée",
+        "zh": "高中",
+        "relation": "同族词",
+        "note": "原词基"
+      },
+      {
+        "word": "un collégien",
+        "zh": "初中生（阴性 une collégienne）",
+        "relation": "同族词",
+        "note": "同模式 -ien 构成的初中阶段学生"
+      },
+      {
+        "word": "un étudiant",
+        "zh": "大学生（阴性 une étudiante）",
+        "relation": "同族词",
+        "note": "专指高等教育阶段的大学生"
+      },
+      {
+        "word": "un élève",
+        "zh": "中小学生、学员",
+        "relation": "同族词",
+        "note": "从小学到高中课堂上都通用的「学生」统称"
+      }
+    ]
+  },
+  "magasin": {
+    "breakdown": {
+      "formula": "magasin ← 阿拉伯语 makhāzin（货仓、库房，单数 makhzan），经地中海商贸传入法语后由「货仓」演变为「商店」",
+      "latin": "中世纪经意大利语 magazzino / 奥克语 magazin 借自阿拉伯语 مخازن (makhāzin「储藏货物的仓库」)",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "magazine",
+        "falseFriend": true,
+        "note": "⚠️ 必防头号假朋友！法语 un magasin（无 -e）是「商店」，而「杂志」拼作 un magazine（有 -e）！两词实为同源亲戚：阿拉伯语「仓库」→ 存放商品出售的地方成了 un magasin（商店），汇集各色文章的「知识仓库」成了 un magazine（杂志）！"
+      }
+    ],
+    "memoryImage": "一条丝绸之路与地中海商贸史活在你的购物袋里：阿拉伯商人堆满香料布匹的「货仓（*makhāzin*）」，在法国街头变成了琳琅满目的「商店（un magasin）」和老佛爷那种气派的「百货商场（un grand magasin）」！周末去逛街扫货就说 faire les magasins！",
+    "simpleTip": "阳性名词（un magasin），词尾 -in 发鼻音 [ɛ̃]（[ma.ɡa.zɛ̃]），而「杂志」un magazine 词尾发 [zin]（[ma.ɡa.zin]）——看拼写差个 e，听发音也截然不同！",
+    "family": [
+      {
+        "word": "un magazine",
+        "zh": "杂志、期刊（带 -e！）",
+        "relation": "同族词",
+        "note": "同源假朋友，读音 [ma.ɡa.zin]"
+      },
+      {
+        "word": "une boutique",
+        "zh": "小店、专卖店、精品店",
+        "relation": "同族词",
+        "note": "比 magasin 更小巧精致的特色铺子"
+      },
+      {
+        "word": "un supermarché",
+        "zh": "超市",
+        "relation": "同族词",
+        "note": "日常买食品日用品的大型自助商店"
+      },
+      {
+        "word": "un vendeur",
+        "zh": "店员、售货员",
+        "relation": "同族词",
+        "note": "商店里接待顾客的店员（阴性 une vendeuse）"
+      }
+    ],
+    "contrast": {
+      "title": "「商店／小店／杂志」拼写与用法辨析",
+      "items": [
+        {
+          "fr": "un magasin",
+          "zh": "商店、店铺、商场",
+          "diff": "最通用的「商店」（un magasin de chaussures、un grand magasin 百货公司、faire les magasins 逛街）"
+        },
+        {
+          "fr": "une boutique",
+          "zh": "小店、精品店、专卖店",
+          "diff": "偏小巧有格调或品牌专属的门市店（une petite boutique de souvenirs、une boutique en ligne 网店）"
+        },
+        {
+          "fr": "un magazine",
+          "zh": "杂志、画报（带词尾 -e）",
+          "diff": "⚠️ 假朋友！读音结尾为 [zin]，专指定期出版的杂志或电视杂志节目，绝不是商店"
+        }
+      ]
+    }
+  },
+  "main": {
+    "breakdown": {
+      "formula": "main ← 古法语 main ← 拉丁语 manus（手；掌控与支配权）",
+      "latin": "继承自拉丁语 manus（手；古拉丁语中少数以 -us 结尾却为阴性的名词，法语忠实保留了阴性 une main！）",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "manual / manicure",
+        "note": "拉丁词根 *manus*（手）在英语里大放异彩：manual（手工的/手册 → 法语 manuel）、manuscript（手稿）、manicure（手部护理/美甲）、manipulate（用手摆弄→操纵）全和 une main 一家人！"
+      },
+      {
+        "en": "maintain",
+        "note": "连英语 maintain 都是借自法语合成动词 maintenir = main（手）+ tenir（握住）→ 用手稳稳托住，即「维持」！"
+      }
+    ],
+    "memoryImage": "伸出你的双手，法语半壁江山的生动成语全在掌心：初次见面客气握一下是 serrer la main，朋友搬家去搭把手是 donner un coup de main，手艺人一针一线做出来是 fait main / à la main，买环保实惠的旧物是 de seconde main（二手）！",
+    "simpleTip": "阴性名词（une main），切记不要凭感觉用成阳性！最地道高频口语：Tu peux me donner un coup de main ?（你能帮我搭把手吗？）、laver ses mains → se laver les mains（洗手用自反动词+定冠词）。",
+    "family": [
+      {
+        "word": "manuel",
+        "zh": "手工的、体力的；手册",
+        "relation": "同族词",
+        "note": "拉丁词干 man- 派生（un travail manuel 手工活）"
+      },
+      {
+        "word": "maintenir",
+        "zh": "维持、保持、固定住",
+        "relation": "同族词",
+        "note": "main（手）+ tenir（握住）的透明复合动词"
+      },
+      {
+        "word": "la main-d’œuvre",
+        "zh": "劳动力、人工",
+        "relation": "派生名词",
+        "note": "干活（œuvre）的双手（main）→ 劳动力"
+      },
+      {
+        "word": "un doigt",
+        "zh": "手指",
+        "relation": "同族词",
+        "note": "手部核心关联词"
+      }
+    ],
+    "derivedCollocations": [
+      {
+        "word": "une main",
+        "pos": "阴性名词",
+        "intro": "法语母语者每天脱口而出的四组「手」搭配：",
+        "items": [
+          {
+            "fr": "donner un coup de main à quelqu’un",
+            "zh": "帮某人一把、搭把手"
+          },
+          {
+            "fr": "serrer la main à un collègue",
+            "zh": "和同事握手"
+          },
+          {
+            "fr": "un gâteau fait à la main",
+            "zh": "手工制作的蛋糕"
+          },
+          {
+            "fr": "acheter un vélo de seconde main",
+            "zh": "买一辆二手自行车"
+          }
+        ]
+      }
+    ]
+  },
+  "mairie": {
+    "breakdown": {
+      "formula": "mair(e)（市长/镇长，拉丁语 māior）+ -ie（表示机构、职权或其办公大楼的阴性后缀）→ une mairie（市镇政府、市政厅）",
+      "latin": "由 maire（← 拉丁语 māior「更大的、领头人」）加阴性机构后缀 -ie 派生（类似 boulangerie、pharmacie！）",
+      "parts": [
+        {
+          "piece": "mair-",
+          "meaning": "市长、镇长（maire ← 拉丁语 māior）",
+          "en": "mayor"
+        },
+        {
+          "piece": "-ie",
+          "meaning": "机构、职能或办公场所后缀",
+          "en": "-y / -ry"
+        }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "mayor / town hall",
+        "note": "词干 un maire 与英语 mayor 同源于拉丁语 *māior*（领头者）。在法国，无论只有几百人的小村庄还是巴黎的 20 个区，市民办出生证明、登记选民以及办理具有法律效力的民事婚礼（se marier à la mairie），全都去 la mairie！"
+      }
+    ],
+    "memoryImage": "每个法国小镇广场上飘着红白蓝三色旗、刻着 « Liberté, Égalité, Fraternité » 的那栋体面建筑，就是 la mairie！在法国只有 à la mairie 由市长主持签字的婚礼才受法律承认，之后新人才会视情况去教堂办仪式！",
+    "simpleTip": "阴性名词（une mairie）；行政与生活必懂：aller à la mairie（去市政厅办事）、se marier à la mairie（在市政厅登记结婚）。在大城市里，市中心最具象征意义的市政厅主楼常称 l’hôtel de ville。",
+    "family": [
+      {
+        "word": "un maire",
+        "zh": "市长、镇长",
+        "relation": "同族词",
+        "note": "原词基，主持市镇事务的民选首长"
+      },
+      {
+        "word": "une commune",
+        "zh": "市镇（法国最基础的地方行政单位）",
+        "relation": "同族词",
+        "note": "全法三万多个 commune 各设有一座 mairie"
+      },
+      {
+        "word": "un hôtel de ville",
+        "zh": "（大城市的）市政厅大楼",
+        "relation": "同族词",
+        "note": "大城市市政主楼的正式称呼，行政职能同 mairie"
+      },
+      {
+        "word": "un mariage",
+        "zh": "婚礼、婚姻",
+        "relation": "固定搭配",
+        "note": "le mariage civil a lieu à la mairie（民事婚礼在市政厅举行）"
+      }
+    ]
+  },
+  "maison": {
+    "breakdown": {
+      "formula": "maison ← 古法语 maison ← 拉丁语 mānsiōnem（旅途停留之处、居所，源自 manēre「停留、居住」）",
+      "latin": "继承自拉丁语 mānsiō / mānsiōnem（驻留处，源自 manēre「留下」；词尾 -iōnem 演变为 -on，故为阴性 une maison！）",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "mansion / maisonette",
+        "note": "⚠️ 注意语义落差！英语 mansion 借自古法语 *maison*，后来专指「豪宅大公馆」；而现代法语 une maison 就是最朴素的「房子、独栋屋、家」！另外英语 remain / permanent 也共享拉丁词根 *manēre*（停留）——让人安稳停驻下来的地方就是家！"
+      }
+    ],
+    "memoryImage": "从古罗马驿站「停留落脚处（*mānsiō*）」一路演化成法语最有温度的词：带院子的独栋小楼是 une maison，下班推开家门叫 rentrer à la maison，去法餐馆菜单上看到 tarte maison / plat fait maison 千万别错过——那是主厨引以为傲的「本店手工自制」！",
+    "simpleTip": "阴性名词（une maison）；必背短语 à la maison（在家）；作「自制的」时直接紧跟名词后且不变性数（des desserts maison 自制甜点，不加 s！）；法国租房时，une maison 指独栋房，楼房里的单元套间叫 un appartement。",
+    "family": [
+      {
+        "word": "un appartement",
+        "zh": "公寓、套房",
+        "relation": "同族词",
+        "note": "与独栋 maison 对应的楼房单元住宅"
+      },
+      {
+        "word": "un logement",
+        "zh": "住房、住所（统称）",
+        "relation": "同族词",
+        "note": "租房或政府文件中泛指各类住处（chercher un logement）"
+      },
+      {
+        "word": "un foyer",
+        "zh": "家庭、温馨的家；炉膛",
+        "relation": "同族词",
+        "note": "更偏情感温馨或「户/家庭单位」的概念"
+      },
+      {
+        "word": "chez",
+        "zh": "在……家、在……那里",
+        "relation": "同族词",
+        "note": "来自拉丁语 casa（小屋），chez moi = à la maison"
+      }
+    ],
+    "contrast": {
+      "title": "「房子／公寓／住所」居住词辨析",
+      "items": [
+        {
+          "fr": "une maison",
+          "zh": "独栋房屋；家（à la maison）；老字号",
+          "diff": "建筑上特指带门户或院落的独栋房；搭配 à la maison 泛指「在家」（无论住楼房还是独栋）"
+        },
+        {
+          "fr": "un appartement",
+          "zh": "公寓、单元套房（口语简称 un appart）",
+          "diff": "一栋楼房（un immeuble）里分套居住的单元住宅"
+        },
+        {
+          "fr": "un logement",
+          "zh": "住房、住处（中性总称）",
+          "diff": "涵盖房子、公寓、学生宿舍等一切可居住空间（un logement étudiant、chercher un logement）"
+        }
+      ]
+    },
+    "derivedCollocations": [
+      {
+        "word": "une maison",
+        "pos": "阴性名词",
+        "intro": "从日常生活、美食菜单到法国知名机构，maison 无处不在：",
+        "items": [
+          {
+            "fr": "rester / rentrer à la maison",
+            "zh": "待在家里／回家"
+          },
+          {
+            "fr": "une tarte aux pommes maison",
+            "zh": "本店手工自制苹果派（不变形容词）"
+          },
+          {
+            "fr": "une maison d’édition",
+            "zh": "出版社"
+          },
+          {
+            "fr": "une maison de couture",
+            "zh": "高级时装屋／时尚品牌"
+          }
+        ]
+      }
+    ]
+  },
+  "maître": {
+    "breakdown": {
+      "formula": "maître ← 中古法语 maistre（尖帽 î 标示脱落的 s）← 拉丁语 magistrum（掌管者、导师，源自 magis「更多」）",
+      "latin": "继承自拉丁语 magister / magistrum（主管、首领、老师；古拼写 maistre 脱落 s 后留下尖帽 î！）",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "master",
+        "note": "尖帽还原法则一秒通关：把 maître 里的 î 还原成 is/as → 立刻显出英语 master！两词共享「大师、主人、掌控者」义项，法语里还特别保留了「小学男老师」与「律师/公证人尊称（Maître）」！"
+      },
+      {
+        "en": "magistrate / maestro",
+        "note": "同源拉丁词根 *magister*（掌握更高职权或造诣的人），连音乐界称指挥大师的意大利借词 maestro 也是一脉相承！"
+      }
+    ],
+    "memoryImage": "一顶尖帽 î 戴出「头号掌舵人」的气场：在法国小学教室里，小朋友仰着脸喊 maître / maîtresse（老师）；在公园草坪上，小狗摇着尾巴奔向 son maître（狗主人）；在法庭上，无论男女律师都尊称一句 Maître（大律师）；而在艺术与厨房里，炉火纯青者则是 un grand maître（大师）！",
+    "simpleTip": "阳性 un maître，小学女老师与女主人用阴性 une maîtresse；但称呼律师或公证人时男女一律用 Maître（缩写 Me，如 Maître Moreau）！高频成语：être maître de soi（能克制自己）。",
+    "family": [
+      {
+        "word": "une maîtresse",
+        "zh": "小学女老师；女主人",
+        "relation": "派生名词",
+        "note": "maître 的阴性对应词（小学课堂超常见）"
+      },
+      {
+        "word": "maîtriser",
+        "zh": "精通、熟练掌握；控制住",
+        "relation": "派生动词",
+        "note": "maîtriser une langue（精通一门语言）、maîtriser la situation（控制局面）"
+      },
+      {
+        "word": "une maîtrise",
+        "zh": "精通、掌控力、自控力",
+        "relation": "派生名词",
+        "note": "avoir une bonne maîtrise du français（法语驾驭自如）"
+      },
+      {
+        "word": "un avocat",
+        "zh": "律师；牛油果",
+        "relation": "同族词",
+        "note": "法国称呼律师必冠尊称 Maître"
+      }
+    ],
+    "contrast": {
+      "title": "「老师」不同学段与正式度辨析",
+      "items": [
+        {
+          "fr": "un maître",
+          "zh": "小学男老师（阴性 une maîtresse）；大师、主人",
+          "diff": "法国小学生和家长口中最亲切的小学老师称呼（官方职称为 professeur des écoles）"
+        },
+        {
+          "fr": "un professeur",
+          "zh": "中学/大学老师、教授（口语简称 un prof）",
+          "diff": "初中、高中、大学及各类技能课最通用称呼（un professeur de français / de piano）"
+        },
+        {
+          "fr": "un enseignant",
+          "zh": "教师、教育工作者（中性职业统称）",
+          "diff": "涵盖从小学到大学所有任课教师的正式书面职业统称（阴性 une enseignante）"
+        }
+      ]
+    }
+  },
+  "maman": {
+    "breakdown": {
+      "formula": "maman ← 幼儿亲昵叠音 ma-（对照拉丁语 mamma）+ 亲切鼻音尾 -an（与 papa 遥相呼应）",
+      "latin": "源自全人类幼儿最早习得的双唇音叠词（对照拉丁语 mamma），法语定型为带有温暖鼻音的 maman",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "mom / mum / mama",
+        "note": "无需死记硬背的跨语言人类共识：英语 *mama / mom*、中文「妈妈」、法语 maman 都源自婴儿最容易发出的双唇叠音！不过注意法语习惯：即使成年人跟家人聊天或温柔提起母亲，说 ma maman / une jeune maman（新手妈妈）也极其自然，绝不显得幼稚！"
+      }
+    ],
+    "memoryImage": "放学铃声一响，法国小学门口此起彼伏的呼唤声是 « Maman ! »（直接呼喊不加冠词！），老师向家长打招呼时会亲切地说 « Bonjour, vous êtes la maman de Léo ? »（您是莱奥的妈妈吧？）——比正式的 *la mère* 多了一层柔软的烟火温情。",
+    "simpleTip": "阴性名词（une maman），尾音 -an 发鼻元音 [ma.mɑ̃]！直接当面喊妈妈不加冠词（Maman, je rentre !）；填写表格、说「母亲节（la fête des Mères）」或正式场合则用 une mère。",
+    "family": [
+      {
+        "word": "une mère",
+        "zh": "母亲、妈妈（中性/正式）",
+        "relation": "同族词",
+        "note": "较正式、客观的对应词（la fête des Mères 母亲节）"
+      },
+      {
+        "word": "un papa",
+        "zh": "爸爸（亲切口语）",
+        "relation": "同族词",
+        "note": "与 maman 完美配对的叠音亲昵称呼"
+      },
+      {
+        "word": "un parent",
+        "zh": "父母之一（复数 les parents 父母）",
+        "relation": "同族词",
+        "note": "家长统称（les parents d’élèves 学生家长）"
+      },
+      {
+        "word": "une famille",
+        "zh": "家庭、家人",
+        "relation": "同族词",
+        "note": "亲情核心词汇"
+      }
+    ],
+    "contrast": {
+      "title": "「妈妈／母亲」语气温度辨析",
+      "items": [
+        {
+          "fr": "une maman",
+          "zh": "妈妈、妈咪、宝妈",
+          "diff": "亲切温暖的日常称呼与口语指称，直接呼唤说 Maman !，也常说 une jeune maman（新手妈妈）"
+        },
+        {
+          "fr": "une mère",
+          "zh": "母亲（中性、正式、书面或生物学义）",
+          "diff": "用于正式介绍、行政表格与固定文化词（ma mère、la fête des Mères、une mère de famille）"
+        }
+      ]
+    }
+  }
+}

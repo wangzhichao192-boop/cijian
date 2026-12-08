@@ -1,0 +1,550 @@
+{
+  "numéro": {
+    "pos": "阳性名词",
+    "connection": "核心都是用来识别、排序的专属「编号牌」：既指电话、门牌、车次等号码，也指报刊的「期号」和舞台上编号演出的「节目段落」。",
+    "senses": [
+      {
+        "meaning": "号码、编号（电话号、门牌号、房间号、车次等，不做数量加减）",
+        "pattern": "un numéro de téléphone / de rue / de chambre / de vol",
+        "fr": "Tu peux me redonner ton numéro de téléphone ? J’ai changé de portable.",
+        "zh": "你能把你的电话号码再发我一遍吗？我换新手机了。",
+        "form": "numéro"
+      },
+      {
+        "meaning": "（报刊、杂志的）期、号",
+        "pattern": "le dernier numéro / le numéro d’octobre / un numéro spécial",
+        "fr": "J’ai acheté le dernier numéro de ce magazine sur le cinéma français.",
+        "zh": "我买了这本法国电影杂志最新的一期。",
+        "form": "numéro"
+      },
+      {
+        "meaning": "（马戏、魔术、喜剧）节目、表演段落；（口语）活宝、怪人",
+        "pattern": "un numéro de cirque / de magie / Quel numéro !（真是个活宝！）",
+        "fr": "Les enfants ont beaucoup applaudi pendant le numéro de magie.",
+        "zh": "魔术节目表演期间，孩子们拼命鼓掌。",
+        "form": "numéro"
+      }
+    ]
+  },
+  "octobre": {
+    "pos": "阳性名词",
+    "connection": "一年中的第十个月（首字母小写），搭配介词 en（en octobre）或 au mois d’octobre 表示「在十月」。",
+    "senses": [
+      {
+        "meaning": "十月（首字母小写）",
+        "pattern": "en octobre / au mois d’octobre / le 15 octobre / début octobre",
+        "fr": "En octobre, les arbres du parc prennent de superbes couleurs dorées.",
+        "zh": "十月份，公园里的树木全都染上了绚丽的金黄色。",
+        "form": "octobre"
+      }
+    ]
+  },
+  "odeur": {
+    "pos": "阴性名词",
+    "connection": "完全中性的嗅觉词，指空气或物体散发出的任何「气味」，必须依靠上下文或形容词判断是香气还是异味。",
+    "senses": [
+      {
+        "meaning": "气味、味道（中性词，可香可臭）",
+        "pattern": "une bonne odeur / une mauvaise odeur / une odeur de + 无冠词名词",
+        "fr": "Dès le matin, une délicieuse odeur de café frais remplit toute la cuisine.",
+        "zh": "一大早，诱人的现磨咖啡香味就弥漫了整个厨房。",
+        "form": "odeur"
+      }
+    ]
+  },
+  "œil": {
+    "pos": "阳性名词",
+    "connection": "核心为视觉器官「眼睛」（不规则复数 les yeux），由此引申出「目光/扫一眼（coup d’œil）」「眼力」以及「在某人看来（aux yeux de）」。",
+    "senses": [
+      {
+        "meaning": "眼睛、眼球（不规则复数 des yeux / les yeux）",
+        "pattern": "un œil / les yeux bleus / ouvrir les yeux / avoir mal aux yeux",
+        "fr": "Après huit heures devant l’écran, j’ai les yeux un peu fatigués.",
+        "zh": "对着屏幕工作了八个小时后，我的眼睛有点累了。",
+        "form": "yeux"
+      },
+      {
+        "meaning": "目光、眼神、一眼、眼力",
+        "pattern": "jeter un coup d’œil à（扫一眼、看看）/ avoir bon œil（眼力好）/ garder un œil sur（照看）",
+        "fr": "Peux-tu jeter un coup d’œil à ma lettre avant que je l’envoie ?",
+        "zh": "在我把信寄出去之前，你能帮我扫一眼看看吗？",
+        "form": "œil"
+      },
+      {
+        "meaning": "眼光、看法、立场（固定搭配 aux yeux de 在……眼里）",
+        "pattern": "aux yeux de quelqu’un / à mes yeux（在我看来）",
+        "fr": "Aux yeux de ses collègues, Claire est toujours calme et très fiable.",
+        "zh": "在同事们眼里，克莱尔一向沉着又非常靠谱。",
+        "form": "yeux"
+      }
+    ]
+  },
+  "œuf": {
+    "pos": "阳性名词",
+    "connection": "日常烹饪指「鸡蛋、禽蛋」（注意单数读 [œf]、复数 les œufs 读 [le.zø]），生物学指「卵」，并衍生出「如履薄冰（marcher sur des œufs）」等生动成语。",
+    "senses": [
+      {
+        "meaning": "鸡蛋、蛋（单数读 [œf]，复数 les œufs 读 [le.zø]）",
+        "pattern": "un œuf au plat（煎蛋）/ un œuf dur（白煮蛋）/ un œuf à la coque（溏心蛋）/ une boîte d’œufs",
+        "fr": "Le dimanche matin, je prépare souvent un œuf au plat avec du pain grillé.",
+        "zh": "周日早上，我常常做一个煎蛋配烤面包。",
+        "form": "œuf"
+      },
+      {
+        "meaning": "（成语与引申）蛋壳般小心翼翼的处境；动物的卵",
+        "pattern": "marcher sur des œufs（如履薄冰、说话办事极小心）/ pondre des œufs（下蛋、产卵）",
+        "fr": "Depuis leur petite dispute, tout le monde marche sur des œufs au bureau.",
+        "zh": "自从他们闹了点小别扭，办公室里人人说话都小心翼翼如履薄冰。",
+        "form": "œufs"
+      }
+    ]
+  },
+  "œuvre": {
+    "pos": "阴性名词",
+    "connection": "核心源于拉丁语「劳作与成果（opera）」：凝结创意的成品是「艺术/文学作品」，众人长期投入的是「公益事业」，落到实处行动则是「实施（mettre en œuvre）」。",
+    "senses": [
+      {
+        "meaning": "作品（艺术、文学、音乐等创作成果）",
+        "pattern": "une œuvre d’art / une œuvre littéraire / les œuvres d’un peintre",
+        "fr": "Cette exposition rassemble plus de cinquante œuvres célèbres du peintre.",
+        "zh": "这场展览汇集了这位画家的五十多幅著名作品。",
+        "form": "œuvres"
+      },
+      {
+        "meaning": "慈善事业、公益组织、长期投入的事业",
+        "pattern": "une œuvre caritative / une bonne œuvre（善举）/ faire œuvre utile",
+        "fr": "Chaque hiver, notre quartier soutient une œuvre caritative pour les familles.",
+        "zh": "每年冬天，我们社区都会资助一家面向困难家庭的公益慈善机构。",
+        "form": "œuvre"
+      },
+      {
+        "meaning": "行动、实施、投入运转（固定短语 mettre en œuvre / à l’œuvre）",
+        "pattern": "mettre en œuvre（实施、落实）/ se mettre à l’œuvre（着手干活）/ voir quelqu’un à l’œuvre",
+        "fr": "La mairie va mettre en œuvre un nouveau plan pour protéger les arbres.",
+        "zh": "市政府将实施一项保护树木的新方案。",
+        "form": "œuvre"
+      }
+    ]
+  },
+  "offre": {
+    "pos": "阴性名词",
+    "connection": "源自 offrir「端到面前给人挑选」：涵盖公共与商业领域的「供给/服务」、雇主递出的「招聘岗位」、商业「报价」以及商家的「特价优惠」。",
+    "senses": [
+      {
+        "meaning": "提供的产品或服务、供应量（经济学「供给」，对应 la demande）",
+        "pattern": "une offre de transport / de services / l’offre et la demande（供求关系）",
+        "fr": "La ville améliore son offre de transport en ajoutant de nouveaux bus le soir.",
+        "zh": "市政府在晚间增开新公交车，以改善交通服务供给。",
+        "form": "offre"
+      },
+      {
+        "meaning": "招聘信息、录用机会；报价、出价",
+        "pattern": "une offre d’emploi（招聘启事）/ faire une offre（报价）/ accepter une offre",
+        "fr": "Elle a répondu à une offre d’emploi très intéressante à Lyon.",
+        "zh": "她应聘了里昂一个非常诱人的招聘岗位。",
+        "form": "offre"
+      },
+      {
+        "meaning": "优惠、特价促销活动",
+        "pattern": "une offre spéciale / une offre promotionnelle / profiter d’une offre",
+        "fr": "Cette offre spéciale sur les billets de train reste valable jusqu’à dimanche.",
+        "zh": "这项火车票特价优惠活动有效期一直持续到周日。",
+        "form": "offre"
+      }
+    ]
+  },
+  "oiseau": {
+    "pos": "阳性名词",
+    "connection": "日常泛指各类「鸟类」（复数 des oiseaux），并借小鸟习性衍生出空间短语「直线距离（à vol d’oiseau）」与指代人的「夜猫子（un oiseau de nuit）」。",
+    "senses": [
+      {
+        "meaning": "鸟、鸟类（复数 des oiseaux）",
+        "pattern": "le chant des oiseaux / un oiseau migrateur（候鸟）/ à vol d’oiseau（直线距离）",
+        "fr": "Au printemps, j’aime ouvrir la fenêtre pour écouter le chant des oiseaux.",
+        "zh": "春天我喜欢推开窗户，听听鸟儿的叫声。",
+        "form": "oiseaux"
+      },
+      {
+        "meaning": "（比喻与固定搭配）指某类习性鲜明的人（夜猫子、稀缺人物）",
+        "pattern": "un oiseau de nuit（夜猫子）/ un oiseau rare（罕见人才、难得一见的人）",
+        "fr": "Mon frère est un vrai oiseau de nuit : il préfère travailler après minuit.",
+        "zh": "我弟弟是个十足的夜猫子：他更喜欢午夜之后干活。",
+        "form": "oiseau"
+      }
+    ]
+  },
+  "oncle": {
+    "pos": "阳性名词",
+    "connection": "统称父母双方的男性平辈长辈（伯父、叔父、舅父、姑父、姨父），与女性称谓 une tante 对应。",
+    "senses": [
+      {
+        "meaning": "伯父、叔父、舅父、姑父、姨父",
+        "pattern": "mon oncle / chez mon oncle et ma tante / un grand-oncle（叔祖父、舅公）",
+        "fr": "Pendant les vacances d’été, nous passons souvent une semaine chez mon oncle en Bretagne.",
+        "zh": "暑假期间，我们常常去布列塔尼的叔叔家住上一周。",
+        "form": "oncle"
+      }
+    ]
+  },
+  "opéra": {
+    "pos": "阳性名词",
+    "connection": "源自意大利语「音乐作品」，既指舞台表演艺术「歌剧」，也指上演歌剧的华丽建筑「歌剧院」，在法式甜品店还是经典的「歌剧院咖啡巧克力蛋糕」。",
+    "senses": [
+      {
+        "meaning": "歌剧（音乐戏剧艺术及具体剧目）",
+        "pattern": "un opéra de Mozart / aimer l’opéra / un chanteur d’opéra",
+        "fr": "Ce soir, l’orchestre joue un célèbre opéra de Mozart en version complète.",
+        "zh": "今晚乐团将演出莫扎特的一部著名歌剧全本。",
+        "form": "opéra"
+      },
+      {
+        "meaning": "歌剧院（演出场馆与地标建筑）",
+        "pattern": "aller à l’opéra / l’Opéra Garnier / devant l’opéra",
+        "fr": "Nous avons rendez-vous devant les marches de l’opéra à dix-neuf heures.",
+        "zh": "我们约好了晚上七点在歌剧院台阶前碰面。",
+        "form": "opéra"
+      },
+      {
+        "meaning": "歌剧院蛋糕（法式经典咖啡巧克力千层方糕）",
+        "pattern": "un gâteau opéra / commander un opéra à la pâtisserie",
+        "fr": "À la pâtisserie, j’hésite toujours entre une tarte au citron et un opéra au chocolat.",
+        "zh": "在甜品店里，我总是在柠檬塔和巧克力歌剧院蛋糕之间犹豫不决。",
+        "form": "opéra"
+      }
+    ]
+  },
+  "opération": {
+    "pos": "阴性名词",
+    "connection": "核心都是「按步骤对特定对象动手处理」，由此覆盖工程与日常「作业/行动」、医院「外科手术」、数学「运算」及银行业务「交易操作」。",
+    "senses": [
+      {
+        "meaning": "操作、作业、有组织的行动或商业活动",
+        "pattern": "une opération de nettoyage / de secours / une opération commerciale（促销活动）",
+        "fr": "L’opération de nettoyage de la plage a réuni plus de cent bénévoles samedi.",
+        "zh": "周六的海滩清理行动召集了一百多位志愿者。",
+        "form": "opération"
+      },
+      {
+        "meaning": "（医学）手术、外科手术",
+        "pattern": "subir une opération / une opération du genou / une salle d’opération（手术室）",
+        "fr": "Après son opération du genou, il doit marcher doucement pendant trois semaines.",
+        "zh": "做完膝盖手术后，他得慢慢走上三个星期。",
+        "form": "opération"
+      },
+      {
+        "meaning": "（数学）四则运算；（金融）银行交易、业务操作",
+        "pattern": "une opération mathématique / une opération bancaire / par carte",
+        "fr": "Je vérifie chaque semaine mes dernières opérations bancaires sur mon téléphone.",
+        "zh": "我每周都会在手机上核对最近的银行交易明细。",
+        "form": "opérations"
+      }
+    ]
+  },
+  "orange": {
+    "pos": "阴性名词 / 形容词 / 阳性名词",
+    "connection": "以地中海鲜亮柑橘水果（阴性 une orange，可数可变复数）为源头，借果皮色泽命名颜色：作颜色形容词性数永远不变（绝不加 s），作颜色名词为阳性（l’orange）。",
+    "senses": [
+      {
+        "pos": "名词·阴性",
+        "meaning": "橙子（可数名词，复数 des oranges）",
+        "pattern": "une orange / presser des oranges / un jus d’orange",
+        "fr": "En hiver, j’achète toujours un filet d’oranges pour faire du jus frais le matin.",
+        "zh": "冬天我总会买一网兜橙子，早上榨鲜橙汁喝。",
+        "form": "oranges"
+      },
+      {
+        "pos": "形容词",
+        "meaning": "橙色的、橘黄色的（性数永远不变，绝不加 s！）",
+        "pattern": "une veste orange / des fleurs orange / un feu orange（交通黄灯）",
+        "fr": "Elle porte une belle écharpe et des gants orange pour égayer son manteau noir.",
+        "zh": "她戴着一条漂亮的围巾和一副橙色手套，来点亮她的黑色大衣。",
+        "form": "orange"
+      },
+      {
+        "pos": "名词·阳性",
+        "meaning": "橙色、橘色（颜色总称，阳性单数）",
+        "pattern": "l’orange / aimer l’orange / habillé en orange",
+        "fr": "L’orange est une couleur chaleureuse qui rappelle tout de suite l’automne.",
+        "zh": "橙色是一种温暖的色彩，让人立刻联想到秋天。",
+        "form": "orange"
+      }
+    ]
+  },
+  "ordinateur": {
+    "pos": "阳性名词",
+    "connection": "由「秩序（ordre）」词族创造的现代科技词，泛指台式或便携式「计算机、电脑」，口语常简称 un ordi。",
+    "senses": [
+      {
+        "meaning": "电脑、计算机（口语常简称 un ordi）",
+        "pattern": "un ordinateur portable（笔记本电脑）/ un ordinateur de bureau（台式机）/ sur ordinateur",
+        "fr": "J’emporte mon ordinateur portable à la bibliothèque pour rédiger mon rapport.",
+        "zh": "我带着笔记本电脑去图书馆写报告。",
+        "form": "ordinateur"
+      }
+    ]
+  },
+  "ordonnance": {
+    "pos": "阴性名词",
+    "connection": "源自 ordonner「正式规定安排」，在日常生活里最常指医生开具的「处方单」，在政法领域则指政府或法官颁布的「行政法令/法院裁定」。",
+    "senses": [
+      {
+        "meaning": "（医学）处方、药方",
+        "pattern": "une ordonnance médicale / un médicament sur ordonnance（处方药）/ sans ordonnance（非处方药）",
+        "fr": "Pour acheter cet antibiotique à la pharmacie, il faut présenter une ordonnance du médecin.",
+        "zh": "去药房买这种抗生素，必须出示医生的处方单。",
+        "form": "ordonnance"
+      },
+      {
+        "meaning": "（政法）政府法令、行政命令；法院裁定",
+        "pattern": "une ordonnance du gouvernement / du juge / prendre une ordonnance",
+        "fr": "Le gouvernement a publié une nouvelle ordonnance pour simplifier cette démarche administrative.",
+        "zh": "政府颁布了一项新法令，以简化这项行政手续。",
+        "form": "ordonnance"
+      }
+    ]
+  },
+  "ordre": {
+    "pos": "阳性名词",
+    "connection": "核心画面是「排成规整的序列（拉丁语 ōrdō）」：物归其位是「秩序/整洁」，先后排列是「顺序」，权威发话要求依规执行是「命令」，也可表大致「数量级/类别」（注意不含点餐/购物订单！）。",
+    "senses": [
+      {
+        "meaning": "顺序、次序、排列",
+        "pattern": "dans l’ordre / par ordre alphabétique（按字母顺序）/ l’ordre du jour（会议议程）",
+        "fr": "Les noms des participants sont classés par ordre alphabétique sur la liste.",
+        "zh": "名单上参与者的姓名按字母顺序排列。",
+        "form": "ordre"
+      },
+      {
+        "meaning": "秩序、整洁、条理（反义 le désordre）",
+        "pattern": "mettre de l’ordre（整理）/ être en ordre（整齐有序、手续齐全）/ l’ordre public",
+        "fr": "Avant de partir en voyage, vérifie que tous tes papiers sont bien en ordre.",
+        "zh": "出发旅行之前，先检查一下你所有证件手续是不是都齐备了。",
+        "form": "ordre"
+      },
+      {
+        "meaning": "命令、指令（上级、警方或官方下达，≠ 购物订单 une commande）",
+        "pattern": "donner un ordre / obéir à un ordre / jusqu’à nouvel ordre（在接到新通知前）",
+        "fr": "Le capitaine a donné l’ordre de fermer immédiatement le port à cause de la tempête.",
+        "zh": "由于暴风雨来袭，船长下令立即关闭港口。",
+        "form": "ordre"
+      },
+      {
+        "meaning": "大致数量级、范围；方面、性质",
+        "pattern": "de l’ordre de（大约在……左右）/ un problème d’ordre technique（技术层面的问题）",
+        "fr": "Le budget prévu pour ces travaux est de l’ordre de cinq mille euros.",
+        "zh": "这项工程的预算大约在五千欧元左右。",
+        "form": "ordre"
+      }
+    ]
+  },
+  "ordure": {
+    "pos": "阴性名词",
+    "connection": "源自古法语「肮脏（ord）」，现代日常指生活「垃圾、废物」时几乎固定用复数 les ordures；单数在口语里则转作极重的贬义词骂人「人渣」。",
+    "senses": [
+      {
+        "meaning": "垃圾、生活废物（几乎固定用复数 les ordures）",
+        "pattern": "les ordures ménagères（生活垃圾）/ sortir les ordures / un sac d’ordures",
+        "fr": "Dans notre rue, le camion passe ramasser les ordures ménagères chaque mardi matin.",
+        "zh": "在我们这条街上，垃圾车每周二早上都会来清运生活垃圾。",
+        "form": "ordures"
+      },
+      {
+        "meaning": "（口语·强贬义）人渣、败类、卑鄙小人",
+        "pattern": "quelle ordure ! / se comporter comme une vraie ordure",
+        "fr": "Dans ce roman policier, le traître se comporte comme une vraie ordure avec ses anciens amis.",
+        "zh": "在这本侦探小说里，那个叛徒对昔日朋友的所作所为简直像个十足的人渣。",
+        "form": "ordure"
+      }
+    ]
+  },
+  "oreille": {
+    "pos": "阴性名词",
+    "connection": "指人或动物的听觉器官「耳朵」，进而引申为「听觉敏锐度、音乐乐感」以及「倾听与安心（dormir sur ses deux oreilles）」。",
+    "senses": [
+      {
+        "meaning": "耳朵（人体或动物听觉器官）",
+        "pattern": "avoir mal aux oreilles / des boucles d’oreilles（耳环）/ chuchoter à l’oreille",
+        "fr": "Avec ce vent froid d’hiver, mets ton bonnet pour te couvrir les oreilles !",
+        "zh": "冬天寒风这么冷，把帽子戴上遮住耳朵吧！",
+        "form": "oreilles"
+      },
+      {
+        "meaning": "听力、音乐乐感；倾听与关注",
+        "pattern": "avoir l’oreille musicale（有乐感）/ tendre l’oreille（竖起耳朵听）/ dormir sur ses deux oreilles（高枕无忧）",
+        "fr": "Ma tante a une très bonne oreille musicale et retrouve vite une mélodie au piano.",
+        "zh": "我姑姑乐感极佳，很快就能在钢琴上把一段旋律弹出来。",
+        "form": "oreille"
+      }
+    ]
+  },
+  "ouest": {
+    "pos": "阳性名词",
+    "connection": "借自古英语 west，既指罗盘和地图上的「西方、西部地区」，在当代法国年轻人日常口语里还衍生出超有趣的固定表达「être à l’ouest（蒙圈、不在状态）」。",
+    "senses": [
+      {
+        "meaning": "西方、西边、西部地区（方向与地理方位）",
+        "pattern": "à l’ouest (de) / vers l’ouest / le vent d’ouest / dans l’ouest de la France",
+        "fr": "La Bretagne se trouve tout à l’ouest de la France, face à l’océan Atlantique.",
+        "zh": "布列塔尼位于法国最西部，面向大西洋。",
+        "form": "ouest"
+      },
+      {
+        "meaning": "（口语）走神、蒙圈、完全不在状态（固定表达 être à l’ouest）",
+        "pattern": "être à l’ouest / être complètement à l’ouest",
+        "fr": "Excuse-moi, j’ai très mal dormi cette nuit, je suis un peu à l’ouest ce matin.",
+        "zh": "不好意思，昨晚我没睡好，今天早上脑子有点蒙圈不在状态。",
+        "form": "ouest"
+      }
+    ]
+  },
+  "outil": {
+    "pos": "阳性名词",
+    "connection": "源自拉丁语「实用器具」，由实体手工维修用的「工具（词尾 l 不发音读 [u.ti]）」自然延伸至办公、学习和数字化领域的「手段/实用工具」。",
+    "senses": [
+      {
+        "meaning": "工具、手工器具（锤子、扳手等，词尾 l 静音读 [u.ti]）",
+        "pattern": "une boîte à outils（工具箱）/ un outil de bricolage / de jardinage",
+        "fr": "Pour réparer la chaise, je vais chercher ma boîte à outils dans le garage.",
+        "zh": "为了修好这把椅子，我去车库拿我的工具箱。",
+        "form": "outils"
+      },
+      {
+        "meaning": "（引申）手段、实用工具、学习或数字软件工具",
+        "pattern": "un outil de travail / un outil pédagogique / un outil numérique",
+        "fr": "Un bon dictionnaire reste un outil indispensable pour progresser en français.",
+        "zh": "一本好词典始终是提高法语水平不可或缺的实用工具。",
+        "form": "outil"
+      }
+    ]
+  },
+  "ouverture": {
+    "pos": "阴性名词",
+    "connection": "围绕「从封闭走向敞开」展开：涵盖门窗与商店的「开启/开业/营业时间」、实体墙面上的「开口通道」、待人处世的「思想开明」以及歌剧音乐的「序曲」。",
+    "senses": [
+      {
+        "meaning": "打开、开启；商店/场馆开业与开放；开幕式（反义 la fermeture）",
+        "pattern": "les horaires d’ouverture（营业时间）/ la cérémonie d’ouverture（开幕式）/ l’ouverture d’un magasin",
+        "fr": "Les horaires d’ouverture de la bibliothèque sont affichés sur la porte d’entrée.",
+        "zh": "图书馆的开放时间贴在大门上。",
+        "form": "ouverture"
+      },
+      {
+        "meaning": "（建筑或物体上的）开口、孔洞、门窗通道",
+        "pattern": "une ouverture dans le mur / une large ouverture sur la terrasse",
+        "fr": "Cette grande ouverture sur le jardin laisse entrer beaucoup de lumière naturelle.",
+        "zh": "这扇面向花园的大落地开口让充足的自然光洒进屋里。",
+        "form": "ouverture"
+      },
+      {
+        "meaning": "思想开放、包容开明、乐于接受新事物",
+        "pattern": "l’ouverture d’esprit（思想开明）/ faire preuve d’ouverture",
+        "fr": "Voyager seul développe souvent la curiosité et l’ouverture d’esprit.",
+        "zh": "独自旅行往往能培养好奇心和开明包容的心态。",
+        "form": "ouverture"
+      },
+      {
+        "meaning": "（音乐）序曲；（棋类或谈判）开局、初步示好",
+        "pattern": "l’ouverture d’un opéra / une ouverture aux échecs",
+        "fr": "Dès les premières notes de l’ouverture, toute la salle devient silencieuse.",
+        "zh": "序曲的第一个音符刚一响起，整个大厅便安静了下来。",
+        "form": "ouverture"
+      }
+    ]
+  },
+  "ouvrier": {
+    "pos": "阳性名词 / 形容词",
+    "connection": "源自拉丁语「做工之人（opera）」，作名词指工厂或建筑一线「工人（阴性 une ouvrière）」，作形容词指与工人群体相关的「工人的、工人阶级的」。",
+    "senses": [
+      {
+        "pos": "名词·阳性",
+        "meaning": "工人、产业工人、建筑工人（阴性 une ouvrière）",
+        "pattern": "un ouvrier qualifié（技术工人）/ un ouvrier du bâtiment（建筑工人）/ les ouvriers d’une usine",
+        "fr": "Les ouvriers commencent les travaux de rénovation de la place dès sept heures.",
+        "zh": "工人们早上七点就开始广场的翻修施工。",
+        "form": "ouvriers"
+      },
+      {
+        "pos": "形容词",
+        "meaning": "工人的、工人阶级的、工业劳工的（阴性 ouvrière）",
+        "pattern": "la classe ouvrière（工人阶级）/ un quartier ouvrier（工人社区）/ une abeille ouvrière（工蜂）",
+        "fr": "Autrefois, c’était un vieux quartier ouvrier rempli de petits ateliers.",
+        "zh": "从前这里是一片遍布小作坊的老工人社区。",
+        "form": "ouvrier"
+      }
+    ]
+  },
+  "paiement": {
+    "pos": "阳性名词",
+    "connection": "由动词 payer 名词化而来，既指刷卡、现金或转账的「支付动作与方式」，也指合同与账单上的「付款项、付款期限」。",
+    "senses": [
+      {
+        "meaning": "支付、付款、结账（动作或方式）",
+        "pattern": "un moyen / mode de paiement / le paiement sans contact / le paiement par carte",
+        "fr": "Aujourd’hui, presque toutes les boulangeries acceptent le paiement sans contact.",
+        "zh": "如今几乎所有面包房都支持非接触闪付。",
+        "form": "paiement"
+      },
+      {
+        "meaning": "付款款项、付款期限、到账支付记录",
+        "pattern": "un délai de paiement（付款期限）/ un retard de paiement（逾期付款）/ confirmer un paiement",
+        "fr": "Vous recevrez un courriel dès que votre paiement sera confirmé.",
+        "zh": "您的款项一旦确认到账，您就会收到一封电子邮件。",
+        "form": "paiement"
+      }
+    ]
+  },
+  "pain": {
+    "pos": "阳性名词",
+    "connection": "法国人餐桌的灵魂主食「面包」（绝不是英语「疼痛」！），泛指用不可数 du pain，具体品类可数 un pain，并衍生出「生计」「手头大堆活儿」以及「块状物（如一块肥皂）」等引申义。",
+    "senses": [
+      {
+        "meaning": "面包（泛指多用部分冠词 du pain；具体品类或整只用 un pain）",
+        "pattern": "acheter du pain / un pain complet（全麦面包）/ un pain au chocolat（巧克力可颂）",
+        "fr": "Je passe à la boulangerie acheter du pain chaud pour le dîner.",
+        "zh": "我顺路去面包房买点热乎乎的面包配晚饭。",
+        "form": "pain"
+      },
+      {
+        "meaning": "（习语与比喻）生计、饭碗；待办的大堆工作（avoir du pain sur la planche）",
+        "pattern": "gagner son pain（谋生）/ avoir du pain sur la planche（有一大堆活儿等着干）",
+        "fr": "Avec tous ces dossiers à terminer avant vendredi, nous avons du pain sur la planche !",
+        "zh": "周五前有这么多文件要赶完，我们手头可有一大堆活儿要干！",
+        "form": "pain"
+      },
+      {
+        "meaning": "（引申）呈面包条块状的物体（肥皂块、冰块等）",
+        "pattern": "un pain de savon（一块肥皂）/ un pain de glace（一大块冰）",
+        "fr": "Pour éviter le plastique, j’utilise maintenant un simple pain de savon solide.",
+        "zh": "为了减少塑料包装，我现在改用一块简单的固体香皂。",
+        "form": "pain"
+      }
+    ]
+  },
+  "panne": {
+    "pos": "阴性名词",
+    "connection": "源自古帆船停驶待命的海事画面，现代全面表示机械设备的「故障、抛锚」、水电网油的「中断/耗尽」以及大脑灵感的「枯竭停摆」。",
+    "senses": [
+      {
+        "meaning": "（机器、车辆、电梯等）故障、抛锚、失灵",
+        "pattern": "être en panne（坏了）/ tomber en panne（突然坏了、抛锚）/ une panne de voiture / d’ascenseur",
+        "fr": "L’ascenseur est encore en panne ce matin, il faut monter cinq étages à pied !",
+        "zh": "今天早上电梯又坏了，得走着爬五层楼！",
+        "form": "panne"
+      },
+      {
+        "meaning": "（电力、网络、燃料等供应）中断、停电、断网、耗尽",
+        "pattern": "une panne d’électricité / de courant（停电）/ une panne de réseau（断网）/ tomber en panne d’essence（没油抛锚）",
+        "fr": "L’orage d’hier soir a provoqué une panne de courant dans tout le village.",
+        "zh": "昨晚的雷暴导致整个村子停了电。",
+        "form": "panne"
+      },
+      {
+        "meaning": "（比喻）卡壳、灵感枯竭、陷入停滞",
+        "pattern": "être en panne d’inspiration / en panne d’idées（江郎才尽、想不出点子）",
+        "fr": "Quand je suis en panne d’idées pour écrire, je vais marcher vingt minutes dehors.",
+        "zh": "写东西卡壳没灵感的时候，我就去外头走上二十分钟。",
+        "form": "panne"
+      }
+    ]
+  }
+}

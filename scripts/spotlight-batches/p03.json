@@ -1977,8 +1977,8 @@
         "note": "完全同源！中世纪借自法语，且法英同样身兼「确定的」与「某个的」双重含义——不过法语用「放在名词前还是后」把两层意思切得明明白白！"
       }
     ],
-    "memoryImage": "记住「前虚后实」四字口诀就永不混淆！当 certain 偷偷跑到名词**前面**，它就像蒙着一层薄纱，变得模模糊糊指「某个、某些（un certain charme 某种魅力、certains amis 某些朋友）」；只有稳稳站在名词**后面**或跟在 être 后面，它才摘下面纱铁口直断表示「确定无疑（un succès certain、Je suis certain）」！",
-    "simpleTip": "超高频语法考点：复数 certains / certaines 放名词前直接充当限定词，前面**绝不加 des**！说 certains jours（某些日子），千万别说 des certains jours！",
+    "memoryImage": "记住「前虚后实」四字口诀就永不混淆！当 certain 偷偷跑到名词前面，它就像蒙着一层薄纱，变得模模糊糊指「某个、某些（un certain charme 某种魅力、certains amis 某些朋友）」；只有稳稳站在名词后面或跟在 être 后面，它才摘下面纱铁口直断表示「确定无疑（un succès certain、Je suis certain）」！",
+    "simpleTip": "超高频语法考点：复数 certains / certaines 放名词前直接充当限定词，前面绝不加 des！说 certains jours（某些日子），千万别说 des certains jours！",
     "family": [
       {
         "word": "certainement",
@@ -2095,7 +2095,7 @@
         {
           "fr": "la chair",
           "zh": "肉、血肉；果肉",
-          "diff": "同样读 /ʃɛʁ/ 但末尾**无 -e**！源自拉丁语 caro（肉），与椅子毫无关系，如 la chair de poule（鸡皮疙瘩）。"
+          "diff": "同样读 /ʃɛʁ/ 但末尾无 -e！源自拉丁语 caro（肉），与椅子毫无关系，如 la chair de poule（鸡皮疙瘩）。"
         }
       ]
     }
@@ -2224,8 +2224,8 @@
         "note": "功能同时覆盖英语 each 和 every，但严守一条红线：chaque 只能修饰名词，绝不能像英语 each 那样单独当主语或宾语！"
       }
     ],
-    "memoryImage": "把 chaque 想象成一把只给单人座检票的小检票员：它身后永远只能紧紧跟着**一个单数名词**（chaque jour 每一天、chaque personne 每个人），从来不带冠词，也从来不肯孤零零独自上台——要单独上台当主角，必须派出它的亲兄弟 chacun！",
-    "simpleTip": "两大高频考场雷区：① chaque 后永远接**单数**名词且不加冠词（chaque matin，绝不写 chaque les matins）；② 不能单独使用，说「每人十欧元」用 dix euros chacun（不是 dix euros chaque）！",
+    "memoryImage": "把 chaque 想象成一把只给单人座检票的小检票员：它身后永远只能紧紧跟着一个单数名词（chaque jour 每一天、chaque personne 每个人），从来不带冠词，也从来不肯孤零零独自上台——要单独上台当主角，必须派出它的亲兄弟 chacun！",
+    "simpleTip": "两大高频考场雷区：① chaque 后永远接单数名词且不加冠词（chaque matin，绝不写 chaque les matins）；② 不能单独使用，说「每人十欧元」用 dix euros chacun（不是 dix euros chaque）！",
     "family": [
       {
         "word": "chacun",
@@ -2560,8 +2560,8 @@
         "note": "惊艳同源词！拉丁语 cāritās（珍爱、仁爱）→ 法语 charité → 英语 charity（慈善）！"
       }
     ],
-    "memoryImage": "把拉丁语 cārus 理解成「沉甸甸的分量」：心里舍不得放手的人叫「亲爱的（Cher ami）」；钱包舍不得掏钱买的东西叫「昂贵的（un sac cher）」！位置一换意思秒变——贴在名字**前面**是离心脏最近的「亲爱的」，甩在名词**后面**是挂在价格标签上的「贵」！",
-    "simpleTip": "必考两铁律：① 阴性加闭口重音写成 chère（ma chère amie / une robe chère）；② 跟在 coûter / payer / vendre 后做副词时**永远不变性数**，哪怕主语是阴性复数也必须写 Ces robes coûtent cher（绝不写 chères）！",
+    "memoryImage": "把拉丁语 cārus 理解成「沉甸甸的分量」：心里舍不得放手的人叫「亲爱的（Cher ami）」；钱包舍不得掏钱买的东西叫「昂贵的（un sac cher）」！位置一换意思秒变——贴在名字前面是离心脏最近的「亲爱的」，甩在名词后面是挂在价格标签上的「贵」！",
+    "simpleTip": "必考两铁律：① 阴性加闭口重音写成 chère（ma chère amie / une robe chère）；② 跟在 coûter / payer / vendre 后做副词时永远不变性数，哪怕主语是阴性复数也必须写 Ces robes coûtent cher（绝不写 chères）！",
     "family": [
       {
         "word": "chérir",
@@ -2610,7 +2610,7 @@
       }
     ],
     "memoryImage": "想象你出门前发现钥匙不见了，急得在客厅里绕着圈（circus → circāre）一圈又一圈地四处打量翻找——这就是 chercher 的原生画面！而且加上 aller / venir（aller chercher）就是「跑一趟把人或物找回来」，瞬间变身日常超高频义「去接人／去取快递买面包」！",
-    "simpleTip": "中国人学法语第一大高频坑：受英语 look for 干扰总想加 pour！牢记 chercher 是**直接及物动词**，说 Je cherche mes clés（找钥匙），绝对不许说 chercher pour！",
+    "simpleTip": "中国人学法语第一大高频坑：受英语 look for 干扰总想加 pour！牢记 chercher 是直接及物动词，说 Je cherche mes clés（找钥匙），绝对不许说 chercher pour！",
     "family": [
       {
         "word": "rechercher",

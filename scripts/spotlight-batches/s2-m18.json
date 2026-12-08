@@ -1,0 +1,1217 @@
+{
+  "numéro": {
+    "breakdown": {
+      "formula": "意大利语 numero（编号、号码）→ 16 世纪商业借入法语 un numéro（与法语固有词 nombre 同源于拉丁语 numerus！）",
+      "latin": "拉丁语 numerus（数、计数）的「同源双生词」：民间自然演变成 nombre（数量多少），经意大利商贸借回成 numéro（识别编号）",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "number / issue / act",
+        "falseFriend": true,
+        "note": "⚠️ 英语一个 number 包打天下，法语却严格拆成三兄弟：un numéro 专指用来识别排序的「号码/编号」（电话号、门牌号、房间号、杂志期号、马戏节目），绝不用来表示「数量多少（un nombre）」或「单个阿拉伯数字（un chiffre）」！"
+      }
+    ],
+    "memoryImage": "把 un numéro 想象成挂在每样东西脖子上的专属「身份牌」：酒店前台的房间钥匙牌（le numéro de chambre）、手机里存的电话（un numéro de téléphone）、公交站牌上的线路（le bus numéro 21）、报亭里刚出的十月刊（le numéro d’octobre），甚至马戏团报幕单上编号登台的精彩节目（un numéro de magie）！",
+    "simpleTip": "阳性名词（un numéro）；牢记法语「数字三兄弟」铁律：电话/门牌/期号用 numéro，数量多少用 nombre（un grand nombre de），单个数字 0–9 或统计数据用 chiffre！口语夸人或调侃人是「活宝/怪咖」会说 Quel numéro !",
+    "family": [
+      {
+        "word": "numéroter",
+        "zh": "给……编号、标上号码",
+        "note": "直接派生动词（numéroter les pages 给书页编页码）"
+      },
+      {
+        "word": "un nombre",
+        "zh": "数量、数目、数值",
+        "note": "同源于拉丁语 numerus 的双生词，表「有多少」"
+      },
+      {
+        "word": "un chiffre",
+        "zh": "阿拉伯数字（0–9）；统计数据",
+        "note": "三剑客必辨析搭档（un code à quatre chiffres）"
+      },
+      {
+        "word": "numérique",
+        "zh": "数字的、数码的",
+        "note": "拉丁词根 numer- 派生形容词（法语官方对应 digital）"
+      }
+    ],
+    "contrast": {
+      "title": "un numéro vs un nombre vs un chiffre（英语常都叫 number！）",
+      "items": [
+        {
+          "fr": "un numéro",
+          "zh": "号码、编号、期刊号、舞台节目",
+          "diff": "用于识别与排序的标签，不做数量加减（un numéro de téléphone / de rue / de magazine）"
+        },
+        {
+          "fr": "un nombre",
+          "zh": "数量、数目、数学上的数",
+          "diff": "回答「有多少」或表示运算数值（un grand nombre d’invités 大批宾客、un nombre pair 偶数）"
+        },
+        {
+          "fr": "un chiffre",
+          "zh": "单个数字（0–9）；财报/统计数据",
+          "diff": "构成数字的单个符号或宏观统计指标（un mot de passe à six chiffres、les chiffres du tourisme）"
+        }
+      ]
+    }
+  },
+  "octobre": {
+    "breakdown": {
+      "formula": "octo-（八，拉丁语 octō）+ -bre（古罗马月份后缀）→ 拉丁语 Octōber → 古法语 octobre → 法语 octobre（十月）",
+      "latin": "拉丁语 Octōber mēnsis（古罗马历法以三月为岁首，十月当时排第「八」，后人增补一月二月却保留了旧名！）",
+      "parts": [
+        {
+          "piece": "octo-",
+          "meaning": "八（拉丁语 octō）",
+          "en": "octo- (octopus / octagon)"
+        },
+        {
+          "piece": "-bre",
+          "meaning": "古罗马月份词尾",
+          "en": "-ber"
+        }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "October / octopus / octagon",
+        "note": "完全同源！词头 octo-（八）把 octobre 和英语八爪鱼 octopus、八边形 octagon 串成一家；九到十二月（septembre 7、octobre 8、novembre 9、décembre 10）全都因古罗马三月开年而集体错位两位！"
+      }
+    ],
+    "memoryImage": "翻开古罗马日历，三月（mars）是第一页，往下数到第八页正好写着 octo-bre（第八月）！虽然后来元月和二月插了队，它依然顶着「老八」的名字走进十月金秋。在法国，en octobre 正是落叶铺街、秋意最浓、孩子们迎来万圣节秋假（les vacances de la Toussaint）的时节。",
+    "simpleTip": "阳性名词，首字母一律小写（切勿受英语影响大写！）；「在十月」说 en octobre 或 au mois d’octobre；具体日期直接用 le 15 octobre（无需加介词）。",
+    "family": [
+      {
+        "word": "septembre",
+        "zh": "九月",
+        "note": "同系列数字月份（源自拉丁语 septem「七」）"
+      },
+      {
+        "word": "novembre",
+        "zh": "十一月",
+        "note": "同系列数字月份（源自拉丁语 novem「九」）"
+      },
+      {
+        "word": "décembre",
+        "zh": "十二月",
+        "note": "同系列数字月份（源自拉丁语 decem「十」）"
+      },
+      {
+        "word": "un octogone",
+        "zh": "八边形",
+        "note": "共享印欧语「八」词根（希腊语 oktō-）"
+      }
+    ]
+  },
+  "odeur": {
+    "breakdown": {
+      "formula": "拉丁语 odōrem（气味，odor 宾格）→ 古法语 odor / odeur → 法语 une odeur",
+      "latin": "拉丁语 odor, odōris（气味；拉丁语阳性 -or 抽象名词进入法语后几乎清一色变成阴性 -eur，如 couleur、fleur、chaleur、odeur！）",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "odor / odour / deodorant",
+        "note": "完全同源！英语 odor 和止汗除味剂 deodorant（字面「去气味」）都来自拉丁语 *odor*。注意法语 une odeur 彻底中性——不像英语里 odor 常偏难闻，法语说面包香、咖啡香最自然的就是 une bonne odeur de pain / de café！"
+      }
+    ],
+    "memoryImage": "清晨推开面包房玻璃门，扑面而来的烤法棍暖香是 une bonne odeur de pain chaud；忘记倒掉的垃圾袋传出怪味则是 une mauvaise odeur。单看 odeur 本身不带褒贬，全靠身边的形容词或名词来点亮鼻子里的画面！",
+    "simpleTip": "阴性名词（une odeur，千万别按阳性说 un odeur！）；说明什么东西的气味用 une odeur de + 无冠词名词（une odeur de fumée 烟味、une odeur de pluie 雨后泥土气）。",
+    "family": [
+      {
+        "word": "l’odorat",
+        "zh": "嗅觉",
+        "note": "保留拉丁词干 odor- 的感官名词"
+      },
+      {
+        "word": "inodore",
+        "zh": "无气味的、无味的",
+        "note": "in-（无）+ odor-（气味）派生形容词"
+      },
+      {
+        "word": "un parfum",
+        "zh": "香水、芳香；冰淇淋口味",
+        "note": "偏愉悦香气或调香（与中性 odeur 相对）"
+      },
+      {
+        "word": "sentir",
+        "zh": "闻到、散发出气味",
+        "note": "核心嗅觉动词（ça sent bon 真香）"
+      }
+    ]
+  },
+  "œil": {
+    "breakdown": {
+      "formula": "拉丁语 oculus（眼睛）→ 古法语 ueil → 法语 un œil（复数拉丁语 oculōs 经音变滑化成 des yeux！）",
+      "latin": "拉丁语 oculus（眼睛；正式与医学衍生词完整保留了拉丁词干 ocul-，如 oculaire！）",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "ocular / monocle / trompe-l’œil",
+        "note": "英语 ocular（眼部的）、monocle（单片眼镜）和 binoculars（双筒望远镜）全都藏着法语 œil 的拉丁祖先 *oculus*！美术史术语 trompe-l’œil（错视画，字面「骗过眼睛」）更是英语原封不动借自法语！"
+      }
+    ],
+    "memoryImage": "法语最出名的「单复数变脸魔术」：一只眼是 un œil（联诵 [œ̃.nœj]），两只眼立刻大变身为 deux yeux（联诵 [dø.zjø]）！由实体的眼睛望出去，飞快扫一眼叫 jeter un coup d’œil（瞥一眼），「在某人看来」叫 aux yeux de quelqu’un，哪怕针眼、嫩芽眼也都被法国人形象地称为 un œil！",
+    "simpleTip": "阳性名词，必背不规则复数 un œil → des yeux（les yeux 必须联诵读 [le.zjø]！）；高频黄金表达：jeter un coup d’œil à（看一眼、浏览一下）、aux yeux de（在……眼里/看来）、fermer les yeux sur（对……睁一只眼闭一只眼）。",
+    "family": [
+      {
+        "word": "oculaire",
+        "zh": "眼部的；目击的",
+        "note": "保留拉丁词干 ocul-（un témoin oculaire 目击证人）"
+      },
+      {
+        "word": "un regard",
+        "zh": "目光、眼神、看法",
+        "note": "语义高频近义词"
+      },
+      {
+        "word": "des lunettes",
+        "zh": "眼镜",
+        "note": "眼部日常核心搭配（常作复数）"
+      },
+      {
+        "word": "voir",
+        "zh": "看见、看到",
+        "note": "视觉核心动词"
+      }
+    ]
+  },
+  "œuf": {
+    "breakdown": {
+      "formula": "拉丁语 ōvum（蛋、卵）→ 古法语 oef / uef → 法语 un œuf（正式衍生词保留拉丁词干 ov-，如 ovale！）",
+      "latin": "拉丁语 ōvum（蛋、卵；同源于古代印欧语「蛋」词根）",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "oval / ovum / egg",
+        "note": "英语 oval（椭圆形的，字面「像蛋一样的」）与生物学 ovum（卵细胞）正是法语 œuf 的拉丁直系亲属！法语里「椭圆形」也一模一样拼作 ovale！"
+      }
+    ],
+    "memoryImage": "记住法语语音界的「魔术鸡蛋」：盘子里放着一颗蛋，末尾 f 必须干脆念出来——un œuf [œ̃.nœf]；一旦变成一盒蛋，f 和 s 双双隐身、元音收圆变 [ø]——des œufs [de.zø]！法国早餐与小酒馆常客：煎蛋 un œuf au plat、溏心蛋 un œuf à la coque、白煮蛋 un œuf dur！",
+    "simpleTip": "阳性名词，牢记单复数读音巨变（与 bœuf 同规律）：un œuf [œf]（读出 f）vs des œufs [ø]（f 与 s 均静音，联诵 [de.zø]）！地道成语 marcher sur des œufs = 如履薄冰、小心翼翼。",
+    "family": [
+      {
+        "word": "ovale",
+        "zh": "椭圆形的、卵形的",
+        "note": "保留拉丁词干 ov-（像蛋一样的形状）"
+      },
+      {
+        "word": "une omelette",
+        "zh": "法式煎蛋卷",
+        "note": "法式厨房鸡蛋经典菜肴（词源不同，饮食强关联）"
+      },
+      {
+        "word": "un poulet",
+        "zh": "鸡、鸡肉",
+        "note": "禽蛋类日常食材搭档"
+      }
+    ]
+  },
+  "œuvre": {
+    "breakdown": {
+      "formula": "拉丁语 opera（劳作、作品，opus 的中性复数转为阴性单数）→ 古法语 uevre → 法语 une œuvre",
+      "latin": "拉丁语 opus, operis / 复数 opera（劳作、成果；和同组词 opéra、opération、ouvrier 全是同一个大家族！）",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "oeuvre / masterpiece / work",
+        "note": "英语艺术评论直接借用了法语 oeuvre（艺术家毕生全部作品）和 chef-d’œuvre（代表作/杰作）！同时它和英语 opera、operate 共享拉丁语祖先 *opus / opera*！"
+      }
+    ],
+    "memoryImage": "博物馆展厅里凝结心血的油画与雕塑是 une œuvre d’art，众人常年投身的公益慈善叫 une œuvre caritative，把纸上方案真正落到实处干起来叫 mettre en œuvre（实施、落实）！最神奇的是把本组四个同源亲戚一网打尽：œuvre（作品）↔ ouvrier（做工的人）↔ opéra（歌剧作品）↔ opération（操作作业），全来自拉丁语 *opera*！",
+    "simpleTip": "日常一律记作阴性名词（une œuvre / une belle œuvre）；必背短语 mettre en œuvre（实施、执行）、se mettre à l’œuvre（着手干活）；注意复合词 un chef-d’œuvre（杰作）反而是阳性！（学术界指某作家「作品全集」时偶作阳性 *l’œuvre complet*，日常用阴性即可。）",
+    "family": [
+      {
+        "word": "œuvrer",
+        "zh": "致力于、努力工作",
+        "note": "直接派生动词（œuvrer pour la paix 为和平奔走）"
+      },
+      {
+        "word": "un chef-d’œuvre",
+        "zh": "杰作、名著、代表作",
+        "note": "超高频复合词（注意整体为阳性！）"
+      },
+      {
+        "word": "un ouvrage",
+        "zh": "著作、书籍、土木工程作品",
+        "note": "同源家族名词（偏编纂书籍或工程）"
+      },
+      {
+        "word": "un ouvrier",
+        "zh": "工人",
+        "note": "拉丁语 opera 家族隐藏同源词"
+      },
+      {
+        "word": "mettre en œuvre",
+        "zh": "实施、落实、投入使用",
+        "note": "B1 写作与新闻高频固定表达"
+      }
+    ],
+    "contrast": {
+      "title": "une œuvre vs un travail vs un ouvrage",
+      "items": [
+        {
+          "fr": "une œuvre",
+          "zh": "作品、艺术/文学创作、公益事业",
+          "diff": "强调创造性、艺术审美价值或长远社会意义（une œuvre d’art、un chef-d’œuvre）"
+        },
+        {
+          "fr": "un travail",
+          "zh": "工作、劳动、职业、作业",
+          "diff": "日常最通用，指付出精力干活或谋生岗位（chercher du travail、finir son travail）"
+        },
+        {
+          "fr": "un ouvrage",
+          "zh": "著作、书籍；大型土木建筑工程",
+          "diff": "较正式，常指学术/工具书籍（un ouvrage de référence）或桥梁隧道等工程（un ouvrage d’art）"
+        }
+      ]
+    }
+  },
+  "offre": {
+    "breakdown": {
+      "formula": "由动词 offrir（提供、呈上 ← 俗拉丁语 *offerīre ← 拉丁语 ob- 朝向 + ferre 拿来）直接名词化 → une offre",
+      "latin": "拉丁语 offerre（ob-「迎面、向着」+ ferre「端来、带来」→ 端到对方面前供挑选）",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "offer / supply / deal",
+        "note": "与英语 offer 同源！但法语里 une offre 的版图更广——经济学里的「供求关系」直接叫 l’offre et la demande，所以「交通运力供给（une offre de transport）」「招聘岗位（une offre d’emploi）」「特价优惠（une offre spéciale）」全靠这一个词搞定！"
+      }
+    ],
+    "memoryImage": "想象商家、雇主或市政部门张开双手，把资源稳稳端到你眼前（*ob- + ferre*）：招人贴出的是 une offre d’emploi（招聘启事），商场标红牌的是 une offre spéciale（特价优惠），地铁公交加密班次则是改善了 l’offre de transport（交通服务供给）！",
+    "simpleTip": "阴性名词（une offre）；四大高频搭配一步到位：une offre d’emploi（招聘/录用机会）、une offre spéciale（特价优惠）、faire une offre（报价、出价）、l’offre et la demande（供求关系）。",
+    "family": [
+      {
+        "word": "offrir",
+        "zh": "提供、赠送、请客",
+        "note": "词基核心动词（offrir un café 请喝咖啡）"
+      },
+      {
+        "word": "offert",
+        "zh": "免费赠送的",
+        "note": "过去分词作形容词（livraison offerte 免运费）"
+      },
+      {
+        "word": "une demande",
+        "zh": "需求、请求、申请",
+        "note": "经典配对反义词（l’offre et la demande 供求）"
+      },
+      {
+        "word": "une proposition",
+        "zh": "提议、建议、方案",
+        "note": "日常语境近义辨析词"
+      }
+    ],
+    "contrast": {
+      "title": "une offre vs une proposition",
+      "items": [
+        {
+          "fr": "une offre",
+          "zh": "供给、报价、优惠、招聘岗位",
+          "diff": "偏商业、经济、服务资源或正式出价（une offre d’emploi、une offre de transport、une offre promotionnelle）"
+        },
+        {
+          "fr": "une proposition",
+          "zh": "提议、建议、方案",
+          "diff": "偏日常商量或提出构想请对方考虑（une bonne proposition、accepter une proposition de sortie）"
+        }
+      ]
+    }
+  },
+  "oiseau": {
+    "breakdown": {
+      "formula": "拉丁语 avis（鸟）→ 指小词 avicellus / 晚期拉丁语 aucellus（小鸟）→ 古法语 oisel → 法语 un oiseau",
+      "latin": "晚期拉丁语 aucellus（由古典拉丁语 avis「鸟」演变的小称，久而久之彻底取代原词泛指所有鸟类！）",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "aviation / aviary / bird",
+        "note": "意想不到的隐藏同源！英语 aviation（航空）和法语 un avion（飞机）保留了拉丁原词 *avis*（鸟），而 oiseau 正是 *avis* 的昵称 *aucellus* 一路磨圆读音变来的——难怪古人造飞机时直接按「大鸟」命名！"
+      }
+    ],
+    "memoryImage": "古罗马人爱称枝头的小家伙 *aucellus*，念着念着就滑成了圆润轻盈的法语 un oiseau（复数加 x：des oiseaux）！连量地图上的直线距离，法国人都诗意地说 à vol d’oiseau（字面「照小鸟飞的路线」），而深夜精力最旺的「夜猫子」在法语里竟叫 un oiseau de nuit（夜鸟）！",
+    "simpleTip": "阳性名词，以 -eau 结尾，复数加 x：un oiseau → des oiseaux（读 [wa.zo]）；绝美高频短语：à vol d’oiseau（直线距离）和 un oiseau de nuit（夜猫子）。",
+    "family": [
+      {
+        "word": "un oisillon",
+        "zh": "雏鸟、幼鸟",
+        "note": "由古形 oisel 派生的指小词"
+      },
+      {
+        "word": "un avion",
+        "zh": "飞机",
+        "note": "隐藏同源亲戚（同源自拉丁语 avis「鸟」！）"
+      },
+      {
+        "word": "un nid",
+        "zh": "鸟窝、巢",
+        "note": "核心生态搭配词"
+      },
+      {
+        "word": "voler",
+        "zh": "飞翔、飞行",
+        "note": "核心动作动词（à vol d’oiseau）"
+      }
+    ]
+  },
+  "oncle": {
+    "breakdown": {
+      "formula": "拉丁语 avunculus（母系舅父，avus 祖父之指小词）→ 古法语 oncle → 法语 un oncle（泛指父母双方叔伯舅与姑姨父）",
+      "latin": "拉丁语 avunculus（原专指母亲的兄弟，进入法语后扩大涵盖父母两边的兄弟及姑母姨母的丈夫）",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "uncle",
+        "note": "英语 uncle 直接借自古法语 oncle！两者都像一把亲属大伞，把中文里分得清清楚楚的伯父、叔父、舅父、姑父、姨父统统收进这一个词里。"
+      }
+    ],
+    "memoryImage": "中文逢年过节要分清大伯、小叔、舅舅、姑父、姨父五种喊法，在法国只需一句 mon oncle 全部搞定！若是跟自家人亲昵地聊起叔叔或舅舅，法国小孩和大人都会脱口而出叠词昵称 tonton（正好与称呼阿姨/姑姑的 tata 配成一对）！",
+    "simpleTip": "阳性名词（un oncle），对应的女性亲属是 une tante（伯母/婶母/舅母/姑母/姨母）；家庭日常亲切称呼叫 tonton（叔叔/舅舅）；伯祖父/舅公叫 un grand-oncle。",
+    "family": [
+      {
+        "word": "une tante",
+        "zh": "姑母、姨母、伯母、婶母、舅母",
+        "note": "成对女性亲属称谓"
+      },
+      {
+        "word": "tonton",
+        "zh": "叔叔、舅舅（亲切口语昵称）",
+        "note": "日常家庭高频昵称"
+      },
+      {
+        "word": "un neveu",
+        "zh": "侄子、外甥",
+        "note": "晚辈对应称谓（阴性 une nièce）"
+      },
+      {
+        "word": "un cousin",
+        "zh": "堂兄弟、表兄弟",
+        "note": "大家庭亲属词"
+      }
+    ]
+  },
+  "opéra": {
+    "breakdown": {
+      "formula": "17 世纪借自意大利语 opera (in musica)（音乐作品）← 拉丁语 opera（劳作、作品，opus 复数）→ 法语 un opéra",
+      "latin": "拉丁语 opera 的意大利借词：与法语固有词 une œuvre 竟是同源双生词！",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "opera",
+        "note": "与英语 opera 同源，但法语里 un opéra 多出一份巴黎人的甜蜜彩蛋——走进法式甜品店（pâtisserie）点一块咖啡杏仁夹心、镜面黑巧覆顶的长方形经典名点，名字正是 un opéra（歌剧院蛋糕）！"
+      }
+    ],
+    "memoryImage": "站在巴黎市中心金碧辉煌的加尼叶歌剧院（l’Opéra Garnier）台阶上，里面上演的是交响与咏叹调交织的艺术大作（un opéra），走出剧院拐进街角甜品店再来一块层层分明的黑巧咖啡方糕——还是 un opéra！顺手牢记它和 une œuvre 来自同一个拉丁语词 *opera*（作品）！",
+    "simpleTip": "阳性名词，切勿漏掉尖音符 é（un opéra）；去听歌剧或去歌剧院都说 aller à l’opéra；在巴黎说乘地铁到 Opéra 站，指的就是著名的加尼叶歌剧院一带。",
+    "family": [
+      {
+        "word": "une œuvre",
+        "zh": "作品、成果、事业",
+        "note": "拉丁语 opera 的同源双生词！"
+      },
+      {
+        "word": "un théâtre",
+        "zh": "剧院、戏剧",
+        "note": "演艺场馆与艺术搭档"
+      },
+      {
+        "word": "un concert",
+        "zh": "音乐会",
+        "note": "舞台音乐演出搭档"
+      },
+      {
+        "word": "un chanteur",
+        "zh": "歌手、歌唱家",
+        "note": "舞台表演人物词（un chanteur d’opéra）"
+      }
+    ]
+  },
+  "opération": {
+    "breakdown": {
+      "formula": "opér-（操作、劳作，拉丁语 operārī）+ -ation（行为/过程阴性后缀）→ une opération（操作、作业、手术、运算、交易）",
+      "latin": "拉丁语 operātiō, operātiōnem（行动、作业，源自 opus / opera「工作」——与 œuvre、opéra、ouvrier 共享词根！）",
+      "parts": [
+        {
+          "piece": "opér-",
+          "meaning": "操作、施行（拉丁语 operārī）",
+          "en": "operate"
+        },
+        {
+          "piece": "-ation",
+          "meaning": "阴性动作/过程名词后缀",
+          "en": "-ation"
+        }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "operation / surgery / transaction",
+        "note": "与英语 operation 完全同源，覆盖面也几乎一一对应：工程抢修与抽水「作业」、医院「手术」、数学「四则运算」、银行卡「交易操作」和商家「促销活动」全都能用 une opération！"
+      }
+    ],
+    "memoryImage": "核心动作只有一幅画面——「按步骤对某个目标精准动手处理」：施工队排涝抢修是 une opération de pompage（抽水作业），医生进手术室是 une opération chirurgicale（手术），纸上列式计算是 une opération mathématique（运算），银行账单上每笔收支明细也是 une opération bancaire（银行交易）！",
+    "simpleTip": "阴性名词（-tion 结尾名词几乎全阴性！）；高频搭配：subir une opération（接受手术）、une salle d’opération（手术室）、une opération bancaire（银行交易）、mener une opération（开展一项行动/作业）。",
+    "family": [
+      {
+        "word": "opérer",
+        "zh": "施行手术；操作、实施、奏效",
+        "note": "直接对应的核心同源动词"
+      },
+      {
+        "word": "un opérateur",
+        "zh": "操作员；电信运营商",
+        "note": "同源施事词（un opérateur téléphonique 手机运营商）"
+      },
+      {
+        "word": "une œuvre",
+        "zh": "作品、成果",
+        "note": "同源于拉丁语 opus / opera 大家族"
+      },
+      {
+        "word": "un calcul",
+        "zh": "计算、算计",
+        "note": "数学运算义近义词"
+      }
+    ]
+  },
+  "orange": {
+    "breakdown": {
+      "formula": "梵语 nāraṅga → 波斯语 nārang → 阿拉伯语 nāranj → 古意大利语 arancia → 古法语 pome d’orenge（受法国南部地名 Orange 与黄金 or 影响定型）→ orange",
+      "latin": "穿越丝绸之路与地中海的经典「流浪词」：由鲜亮果皮之名顺理成章衍生出颜色名称！",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "orange",
+        "note": "英语直接借自古法语 orange！不过法语有一条极其关键的语法大坑：作水果名词时可数可变复数（des oranges），但作颜色形容词源于水果名，因此性数永远不变——绝不能加 s（des chaussures orange，× oranges）！"
+      }
+    ],
+    "memoryImage": "一颗沿着地中海商道飘香而来的金黄柑橘（阿拉伯语 *nāranj* 脱去词头 n-，又巧遇法国南部城名 Orange 与黄金 *or*）：剥开吃的水果是阴性 une orange（复数 des oranges）；涂在画布或衣服上的颜色形容词则是高冷的「不变色系」——不管是裙子还是许多朵花，一律只写 orange 不加 s！",
+    "simpleTip": "必考语法铁律！水果：une orange / des oranges（阴性可数，加 s）；颜色形容词：性数永远不变，绝不加 s（une robe orange、des pulls orange）；颜色名词作阳性单数（l’orange）；同理还有 marron（栗色）。",
+    "family": [
+      {
+        "word": "un oranger",
+        "zh": "橙树、橘树",
+        "note": "水果名 + -er 变果树的经典构词（pomme → pommier）"
+      },
+      {
+        "word": "un jus",
+        "zh": "果汁",
+        "note": "早餐必点搭档（un jus d’orange 橙汁）"
+      },
+      {
+        "word": "un citron",
+        "zh": "柠檬",
+        "note": "柑橘类水果搭档"
+      },
+      {
+        "word": "marron",
+        "zh": "栗色的、棕色的（性数不变）",
+        "note": "同为「源于果实而永远不变形」的颜色形容词搭档"
+      }
+    ]
+  },
+  "ordinateur": {
+    "breakdown": {
+      "formula": "ordin-（使有秩序、整理，拉丁语 ōrdināre / ordre）+ -ateur（阳性机器/施事后缀）→ 整理海量信息的机器 → un ordinateur（电脑）",
+      "latin": "拉丁语 ōrdinātor（整理者、赋予秩序者）：1955 年索邦大学拉丁语教授 Jacques Perret 应 IBM 法国部邀请复活此古词来命名计算机！",
+      "parts": [
+        {
+          "piece": "ordin-",
+          "meaning": "整理、排序（ordre / ordonner）",
+          "en": "order / coordinate"
+        },
+        {
+          "piece": "-ateur",
+          "meaning": "阳性施事者/设备后缀",
+          "en": "-ator"
+        }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "computer / order / coordinator",
+        "note": "英语叫 computer（偏「数值计算」），法语却独辟蹊径，用跟英语 order / coordinator 同源的 ordinateur（偏「信息整理与秩序化」）——堪称 20 世纪最成功的法语自造科技词！"
+      }
+    ],
+    "memoryImage": "1955 年 IBM 法国部发愁怎么把 computer 译得地道，索邦教授灵机一动，从 ordre（秩序） 和 ordonner（整理安排） 里请出了古老的 ordinateur——把杂乱数据梳理得井井有条的「秩序大师」！现代口语里法国人常把这四个音节轻松砍半，直接喊 un ordi！",
+    "simpleTip": "阳性名词（un ordinateur），口语高频简称 un ordi；笔记本电脑叫 un ordinateur portable，台式机叫 un ordinateur de bureau；「在电脑上工作」固定用介词 sur：travailler sur ordinateur。",
+    "family": [
+      {
+        "word": "un ordre",
+        "zh": "秩序、顺序、命令",
+        "note": "核心词源根，揭开电脑命名的奥秘！"
+      },
+      {
+        "word": "ordonner",
+        "zh": "整理、安排、命令",
+        "note": "同词源核心动词"
+      },
+      {
+        "word": "l’informatique",
+        "zh": "计算机科学、信息技术",
+        "note": "同领域高频名词"
+      },
+      {
+        "word": "un écran",
+        "zh": "屏幕、显示屏",
+        "note": "电脑硬件核心搭档"
+      },
+      {
+        "word": "un clavier",
+        "zh": "键盘",
+        "note": "电脑硬件核心搭档"
+      }
+    ]
+  },
+  "ordonnance": {
+    "breakdown": {
+      "formula": "ordonn-（安排、规定，ordonner）+ -ance（阴性行为结果名词后缀）→ 权威人士正式写下的规定 → une ordonnance（处方；法令）",
+      "latin": "由古法语 ordonner（← 拉丁语 ōrdināre「安排、规定」）派生，核心画面是「具权威性的书面指令」",
+      "parts": [
+        {
+          "piece": "ordonn-",
+          "meaning": "安排、命令、开方（ordonner）",
+          "en": "order / ordain"
+        },
+        {
+          "piece": "-ance",
+          "meaning": "阴性抽象/结果名词后缀",
+          "en": "-ance"
+        }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "prescription / ordinance",
+        "falseFriend": true,
+        "note": "⚠️ 语义重心大不相同！英语借去的 ordinance 仅指市政法令，而现代法语生活里 une ordonnance 第一高频的意思其实是「医生开的处方单（prescription）」！同时它在政法新闻里也保留了「政府政令 / 法院裁定」之意。"
+      }
+    ],
+    "memoryImage": "在法国看病，医生听诊完毕在桌前唰唰写下一张「用药安排单（ordonner → une ordonnance）」，你拿着这张纸去街角绿十字药房（la pharmacie）就能按方取药报销！把场景放大到国家层面，政府或法官签发的正式行政法令或司法裁定，同样叫 une ordonnance！",
+    "simpleTip": "阴性名词（une ordonnance）；去法国药店必背一对词：sur ordonnance（凭处方、处方药）vs sans ordonnance（无需处方、非处方药）；⚠️ 千万别把 une recette（菜谱）当成医生处方！",
+    "family": [
+      {
+        "word": "ordonner",
+        "zh": "命令、安排、开处方",
+        "note": "直接词基动词"
+      },
+      {
+        "word": "un ordre",
+        "zh": "命令、秩序、顺序",
+        "note": "核心同源名词"
+      },
+      {
+        "word": "un médicament",
+        "zh": "药品、药物",
+        "note": "看病取药必配词（un médicament sur ordonnance）"
+      },
+      {
+        "word": "prescrire",
+        "zh": "开处方、规定",
+        "note": "医生开药最常用近义动词（prescrire un médicament）"
+      },
+      {
+        "word": "une prescription",
+        "zh": "医嘱、处方规定、法律时效",
+        "note": "近义辨析词"
+      }
+    ],
+    "contrast": {
+      "title": "une ordonnance vs une recette vs une prescription",
+      "items": [
+        {
+          "fr": "une ordonnance",
+          "zh": "医生处方单；政府法令/法院裁定",
+          "diff": "去法国药店买处方药出示的那张单据（sur / sans ordonnance），也指政令裁定"
+        },
+        {
+          "fr": "une recette",
+          "zh": "菜谱、食谱；营业收入",
+          "diff": "厨房做菜的配方（une recette de gâteau），绝不指医生处方！"
+        },
+        {
+          "fr": "une prescription",
+          "zh": "医嘱、明文规定；法律时效",
+          "diff": "偏医生给出的具体用药/生活指示内容（suivre les prescriptions du médecin），柜台拿药单多说 ordonnance"
+        }
+      ]
+    }
+  },
+  "ordre": {
+    "breakdown": {
+      "formula": "拉丁语 ōrdō, ōrdinem（队列、排列、次序）→ 古法语 ordene / ordre → 法语 un ordre",
+      "latin": "拉丁语 ōrdō, ōrdinis（行、列、秩序；也是 ordonner、ordonnance、ordinateur、ordinaire 的共同词源！）",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "order",
+        "falseFriend": true,
+        "note": "⚠️ 局部假朋友！英语 order 既可指「顺序/秩序/命令」，也能指「餐馆点餐 / 网购订单」；法语 un ordre 绝不表示点餐或购物订单——点菜下单和快递订单必须用 une commande（动词 commander）！"
+      }
+    ],
+    "memoryImage": "脑中展开一排笔直整齐的列队（拉丁语 *ōrdō*）：房间收拾妥帖是 en ordre（整齐有序，反义 le désordre），名单从 A 排到 Z 是 par ordre alphabétique（按字母顺序），指挥官发话让大家依令行事是 donner un ordre（下达命令），开会待讨论的议题清单叫 l’ordre du jour（日程/议程）！",
+    "simpleTip": "阳性名词（un ordre）；⚠️ 点菜与网购订单绝不用 ordre，必须用 une commande！必背搭配：mettre de l’ordre（整理房间/思路）、être en ordre（井然有序/手续齐备）、de l’ordre de（大约在……数量级）。",
+    "family": [
+      {
+        "word": "ordonner",
+        "zh": "命令、整理、开处方",
+        "note": "核心同源动词"
+      },
+      {
+        "word": "un désordre",
+        "zh": "混乱、凌乱",
+        "note": "直接反义词（dés- + ordre）"
+      },
+      {
+        "word": "une ordonnance",
+        "zh": "处方；法令、裁定",
+        "note": "同源派生名词"
+      },
+      {
+        "word": "un ordinateur",
+        "zh": "电脑、计算机",
+        "note": "同源衍生词（本义「整理秩序的机器」）"
+      },
+      {
+        "word": "une commande",
+        "zh": "订单、点菜；控制键",
+        "note": "必辨析防误用词（对应英语购物/点餐 order）"
+      }
+    ],
+    "contrast": {
+      "title": "un ordre vs une commande（英语都叫 order！）",
+      "items": [
+        {
+          "fr": "un ordre",
+          "zh": "顺序、秩序；命令、指令",
+          "diff": "排列次序、整洁状态或上级指令（par ordre alphabétique、en ordre、donner un ordre）"
+        },
+        {
+          "fr": "une commande",
+          "zh": "点餐、网购订单；操作控制按钮",
+          "diff": "在餐馆点菜或在电商下单必须用它（passer une commande、suivre sa commande）"
+        }
+      ]
+    }
+  },
+  "ordure": {
+    "breakdown": {
+      "formula": "古法语形容词 ord（肮脏的 ← 拉丁语 horridus 粗糙吓人、污秽的）+ -ure（表物质/结果的阴性后缀）→ une ordure（脏污垃圾）",
+      "latin": "源自古法语 ord（肮脏 ← 拉丁语 horridus）+ -ure；现代日常指垃圾几乎固定使用复数 les ordures！",
+      "parts": [
+        {
+          "piece": "ord-",
+          "meaning": "肮脏的（古法语 ord < 拉丁语 horridus）",
+          "en": "horrid"
+        },
+        {
+          "piece": "-ure",
+          "meaning": "阴性物质/结果名词后缀",
+          "en": "-ure"
+        }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "horrid / garbage / trash",
+        "note": "隐藏词源彩蛋：词干 ord- 来自拉丁语 *horridus*，和英语 horrid（令人厌恶可怕的）竟然同源！现代英语说 garbage/trash，法语市政与居家常说复数 les ordures (ménagères)（生活垃圾）。"
+      }
+    ],
+    "memoryImage": "傍晚把厨余和废弃包装打结拎下楼，法国小区回收站牌子上清清楚楚印着 les ordures ménagères（生活垃圾）和 le ramassage des ordures（垃圾清运）！另外要留个心眼：影视剧或小说里单数 une ordure 用来骂人极重，相当于「卑鄙人渣」，平时只谈家务请认准复数 les ordures 或 la poubelle！",
+    "simpleTip": "阴性名词，说「垃圾」几乎一律用复数 les ordures（les ordures ménagères 生活垃圾、un sac d’ordures 垃圾袋）；口语里单数 une ordure 指人属于强烈粗鄙骂人词（「人渣」），务必注意语境！",
+    "family": [
+      {
+        "word": "une poubelle",
+        "zh": "垃圾桶；（口语）一袋垃圾",
+        "note": "日常家务最高频词（sortir la poubelle 倒垃圾）"
+      },
+      {
+        "word": "un déchet",
+        "zh": "废弃物、可回收垃圾",
+        "note": "环保与垃圾分类高频词（trier ses déchets）"
+      },
+      {
+        "word": "sale",
+        "zh": "脏的、不干净的",
+        "note": "语义核心关联形容词"
+      },
+      {
+        "word": "nettoyer",
+        "zh": "清理、打扫",
+        "note": "反方向动作搭档动词"
+      }
+    ],
+    "contrast": {
+      "title": "les ordures vs les déchets vs la poubelle",
+      "items": [
+        {
+          "fr": "les ordures",
+          "zh": "生活垃圾、脏污废物（多用复数）",
+          "diff": "偏家庭厨余杂物及市政垃圾清运（les ordures ménagères、le camion d’ordures）"
+        },
+        {
+          "fr": "les déchets",
+          "zh": "废弃物、废料、垃圾（中性环保词）",
+          "diff": "更中性客观，用于垃圾分类与环保议题（trier les déchets、les déchets plastiques / recyclables）"
+        },
+        {
+          "fr": "la poubelle",
+          "zh": "垃圾桶；待丢弃的一袋垃圾",
+          "diff": "最接地气的日常家务说法（jeter à la poubelle 扔进垃圾桶、sortir la poubelle 出门倒垃圾）"
+        }
+      ]
+    }
+  },
+  "oreille": {
+    "breakdown": {
+      "formula": "拉丁语 auris（耳朵）→ 俗拉丁语指小词 auricula（小耳朵）→ 古法语 oreille → 法语 une oreille",
+      "latin": "俗拉丁语 auricula（古典拉丁语 auris 的指小词，与 oiseau 一样以小称取代了原词！）",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "ear / aural / auricular",
+        "note": "与英语 ear 共享极古老的印欧词根，而英语 aural（听觉的）直接保留了拉丁词干 *aur-*！更妙的是法语里的「枕头」叫 un oreiller——字面意思就是「用来托着耳朵（oreille）睡觉的垫子」！"
+      }
+    ],
+    "memoryImage": "把「耳朵（une oreille）」舒舒服服贴在上面睡觉的，自然就是「枕头（un oreiller）」！法语里耳朵满是生动的画面：毫无牵挂安稳入眠叫 dormir sur ses deux oreilles（高枕无忧），凑近悄悄话叫 chuchoter à l’oreille，音乐感超强则是 avoir l’oreille musicale！",
+    "simpleTip": "阴性名词（une oreille）；必背有趣同源词 un oreiller（枕头，阳性！）与耳饰 des boucles d’oreilles（耳环）；高频习语：dormir sur ses deux oreilles（高枕无忧）、tendre l’oreille（竖起耳朵听）。",
+    "family": [
+      {
+        "word": "un oreiller",
+        "zh": "枕头",
+        "note": "直接派生名词（字面「垫耳朵之物」，注意阳性！）"
+      },
+      {
+        "word": "une boucle d’oreille",
+        "zh": "耳环（常用复数 des boucles d’oreilles）",
+        "note": "高频生活搭配词"
+      },
+      {
+        "word": "entendre",
+        "zh": "听见、听到",
+        "note": "听觉核心动词（强调听到结果）"
+      },
+      {
+        "word": "écouter",
+        "zh": "听、倾听",
+        "note": "听觉核心动词（强调主动聆听）"
+      }
+    ]
+  },
+  "ouest": {
+    "breakdown": {
+      "formula": "12 世纪经航海交流借自古英语 west（西方）→ 古法语用 ou- 拼写 /w/ 音 → 法语 l’ouest",
+      "latin": "日耳曼语借词（与 nord、sud、est 一道由中世纪大西洋与诺曼水手带入法语；拉丁词源同义词则保留在 l’Occident「西方」与 occidental 中！）",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "west",
+        "note": "直接借自古英语 west！中世纪法语不习惯用字母 w，便用 ou- 记录 /w/ 滑音，把 *west* 拼成 ouest。发音务必注意：末尾 -st 全部清晰读出来 [wɛst]！"
+      }
+    ],
+    "memoryImage": "把 ou- 当作英语的 w- 一读，ouest 一秒对上 west！面朝大西洋，布列塔尼与诺曼底位于 l’ouest de la France（法国西部）；而法国年轻人聊天还有句超可爱的口头禅——如果熬夜没睡醒、彻底走神犯迷糊，就会笑着自嘲 Je suis complètement à l’ouest !（我今天完全蒙圈/不在状态！）",
+    "simpleTip": "阳性名词，末尾 -st 必须清晰发音 [wɛst]！必背介词：à l’ouest (de)（在……以西/西部）、dans l’ouest de la France（在法国西部）；作方位小写，指地缘「西方世界/美国西部」常大写 l’Ouest。",
+    "family": [
+      {
+        "word": "l’est",
+        "zh": "东方、东部",
+        "note": "直接反义方位词（末尾 -st 同样发音 [ɛst]）"
+      },
+      {
+        "word": "le nord",
+        "zh": "北方、北部",
+        "note": "四大方位搭档"
+      },
+      {
+        "word": "le sud",
+        "zh": "南方、南部",
+        "note": "四大方位搭档"
+      },
+      {
+        "word": "le nord-ouest",
+        "zh": "西北方、西北部",
+        "note": "复合方位名词"
+      },
+      {
+        "word": "occidental",
+        "zh": "西方的、西洋的",
+        "note": "拉丁词源对应形容词（对应名词 l’Occident）"
+      }
+    ]
+  },
+  "outil": {
+    "breakdown": {
+      "formula": "拉丁语 ūtēnsilia（实用器具，源自 ūtī「使用」）→ 俗拉丁语 *ūsitīlium → 古法语 ostil / outil → 法语 un outil",
+      "latin": "俗拉丁语 *ūsitīlium（与 utile「有用的」、utiliser「使用」及学名双生词 ustensile「厨具」同源自拉丁语 ūtī「使用」！）",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "tool / utility / utensil",
+        "note": "隐藏同源惊喜！英语日常说 tool，而法语 un outil 竟和英语 use、utility（效用）及 utensil（器皿）出于同一拉丁词根 *ūtī*（「使用」）——工具本质就是「让人拿来使用（utile）的帮手」！"
+      }
+    ],
+    "memoryImage": "打开木匠沉甸甸的「工具箱（une boîte à outils）」，里面躺着锤子、扳手、螺丝刀；再切到书桌前，词典、翻译软件、学习笔记也全是得心应手的「学习工具/手段（un outil d’apprentissage）」！读音防坑口诀：末尾字母 l 彻底哑巴，干净利落读 [u.ti]！",
+    "simpleTip": "阳性名词，⚠️ 词尾 l 不发音，单复数皆读 [u.ti]（和 gentil [ʒɑ̃.ti] 同理，切忌把 l 念出来！）；高频搭配：une boîte à outils（工具箱）、un outil de travail（工作工具）、un outil numérique（数字工具）。",
+    "family": [
+      {
+        "word": "l’outillage",
+        "zh": "全套工具、器械设备",
+        "note": "直接集合派生名词（-age 阳性）"
+      },
+      {
+        "word": "un ustensile",
+        "zh": "厨具、日用器皿",
+        "note": "同源于拉丁语 ūtēnsilia 的学名双生词！"
+      },
+      {
+        "word": "utile",
+        "zh": "有用的、实用的",
+        "note": "同词根 ūtī 核心形容词"
+      },
+      {
+        "word": "utiliser",
+        "zh": "使用、利用",
+        "note": "同词根核心动词"
+      },
+      {
+        "word": "un appareil",
+        "zh": "仪器、电器、设备",
+        "note": "物品分类必辨析词"
+      }
+    ],
+    "contrast": {
+      "title": "un outil vs un ustensile vs un appareil",
+      "items": [
+        {
+          "fr": "un outil",
+          "zh": "工具；完成任务的手段/软件工具",
+          "diff": "用于维修制造的手工器具（锤子、钳子），也广泛指抽象或数字工具（un outil de travail / numérique）"
+        },
+        {
+          "fr": "un ustensile",
+          "zh": "厨具、家庭日用器皿",
+          "diff": "专指厨房烹饪或家务小器皿（un ustensile de cuisine：锅铲、打蛋器、削皮刀）"
+        },
+        {
+          "fr": "un appareil",
+          "zh": "电器、仪器、整机设备",
+          "diff": "指带机械或电子结构的整套机器设备（un appareil photo 相机、un appareil électroménager 家用电器）"
+        }
+      ]
+    }
+  },
+  "ouverture": {
+    "breakdown": {
+      "formula": "ouvert-（ouvrir 的过去分词，打开的 ← 拉丁语 aperīre / 俗拉丁语 *operīre）+ -ure（行为/结果阴性后缀）→ une ouverture（开启、开业、开口、序曲）",
+      "latin": "古法语 overture（参照拉丁语 apertūra「开口、开启」由动词 ouvrir 派生而来）",
+      "parts": [
+        {
+          "piece": "ouvert-",
+          "meaning": "打开的（ouvrir 的过去分词）",
+          "en": "overt / open"
+        },
+        {
+          "piece": "-ure",
+          "meaning": "阴性行为/状态名词后缀",
+          "en": "-ure"
+        }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "opening / overture",
+        "note": "英语歌剧开篇的「序曲」overture 正是直接借自古法语 *overture*！现代法语 une ouverture 既保留了音乐「序曲」义，也全面对应英语 opening：店铺营业时间（horaires d’ouverture）、奥运会开幕式（cérémonie d’ouverture）、墙壁开口以及胸怀开明（ouverture d’esprit）！"
+      }
+    ],
+    "memoryImage": "早晨九点面包店卷帘门哗啦升起、奥运火炬点亮 la cérémonie d’ouverture（开幕式）、交响乐奏响歌剧第一段 l’ouverture（序曲）、人与人相处时敞开心扉接纳不同观点的 l’ouverture d’esprit（思想开明）——全是从「紧闭走向敞开」的一脉相承！",
+    "simpleTip": "阴性名词（une ouverture），直接反义词是 une fermeture（关闭、停业）；在法国街头商店门口最常看到的牌子就是 Horaires d’ouverture（营业时间）和 Ouverture prochaine（即将开业）。",
+    "family": [
+      {
+        "word": "ouvrir",
+        "zh": "打开、开门、开业",
+        "note": "词基核心动词"
+      },
+      {
+        "word": "ouvert",
+        "zh": "开着的；开朗包容的",
+        "note": "过去分词与常用形容词（阴性 ouverte）"
+      },
+      {
+        "word": "une fermeture",
+        "zh": "关闭、停业；拉链",
+        "note": "直接反义词"
+      },
+      {
+        "word": "une réouverture",
+        "zh": "重新开放、重新开业",
+        "note": "re-（再次）+ ouverture 派生词"
+      }
+    ]
+  },
+  "ouvrier": {
+    "breakdown": {
+      "formula": "ouvr-（劳作、做工，源自 œuvre ← 拉丁语 opera）+ -ier（阳性职业后缀，阴性 -ière）→ 亲手劳作制造之人 → un ouvrier（工人）",
+      "latin": "拉丁语 operārius（劳作者、工人，源自 opera「工作」——和 œuvre、ouvrage、opéra 同源，与「开门 ouvrir」毫无关系！）",
+      "parts": [
+        {
+          "piece": "ouvr-",
+          "meaning": "劳作、做工（拉丁语 opera / œuvre）",
+          "en": "operate / oeuvre"
+        },
+        {
+          "piece": "-ier",
+          "meaning": "阳性职业人称后缀（阴性 -ière）",
+          "en": "-er"
+        }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "worker / labourer / working-class",
+        "note": "千万别被拼写里的 ouvr- 误导去想 *ouvrir*（打开）！它来自拉丁语 *opera*（劳作），和英语 operate、法语 œuvre 同源。既作名词指「工厂/建筑/体力技术工人」，又作形容词指「工人阶级的」（la classe ouvrière、un quartier ouvrier）！"
+      }
+    ],
+    "memoryImage": "拆掉最大的拼写错觉：ouvrier 不是「开门的人」，而是把原材料变成成品的「做工之人（œuvre + -ier）」！建筑工地戴安全帽的是 un ouvrier du bâtiment，工厂车间流水线上的女工是 une ouvrière，连生物学里勤劳采蜜的工蜂都被叫作 une abeille ouvrière！",
+    "simpleTip": "阳性 un ouvrier，阴性 une ouvrière（-ier → -ière）；专指生产、制造、建筑等体力或蓝领技术工人——办公室白领职员绝不用 ouvrier，而用 un employé / une employée 或 un salarié！",
+    "family": [
+      {
+        "word": "une ouvrière",
+        "zh": "女工人",
+        "note": "对应阴性形式（-ier → -ière）"
+      },
+      {
+        "word": "une œuvre",
+        "zh": "作品、成果、事业",
+        "note": "真正同源核心词（拉丁语 opera）"
+      },
+      {
+        "word": "un ouvrage",
+        "zh": "著作、工程作品、手工制品",
+        "note": "同源于拉丁语 opera 的家族词"
+      },
+      {
+        "word": "une usine",
+        "zh": "工厂",
+        "note": "典型工作场所词"
+      },
+      {
+        "word": "un employé",
+        "zh": "职员、雇员",
+        "note": "办公室/服务业人员，必与 ouvrier 区分"
+      }
+    ],
+    "contrast": {
+      "title": "un ouvrier vs un employé vs un artisan",
+      "items": [
+        {
+          "fr": "un ouvrier",
+          "zh": "工人、产业/建筑工人（阴性 une ouvrière）",
+          "diff": "偏工厂制造、建筑工地等生产或体力技术岗位（un ouvrier qualifié 技术工人、un ouvrier du bâtiment）"
+        },
+        {
+          "fr": "un employé",
+          "zh": "职员、雇员（阴性 une employée）",
+          "diff": "偏办公室、银行、商店或行政服务类受雇人员（un employé de bureau / de mairie）"
+        },
+        {
+          "fr": "un artisan",
+          "zh": "手工业者、个体工匠",
+          "diff": "凭借专业手艺独立开店或接活的匠人（面包师、木匠、水电维修匠等，un artisan boulanger）"
+        }
+      ]
+    }
+  },
+  "paiement": {
+    "breakdown": {
+      "formula": "paie-（付款，payer ← 拉丁语 pācāre「使平息、讲和」）+ -ment（阳性行为/结果名词后缀）→ un paiement（支付、付款）",
+      "latin": "由法语 payer（← 拉丁语 pācāre「安抚、和解」，源自 pāx「和平」→ 付钱让债主满意平息！）加后缀 -ment 派生",
+      "parts": [
+        {
+          "piece": "paie-",
+          "meaning": "付款、支付（payer）",
+          "en": "pay"
+        },
+        {
+          "piece": "-ment",
+          "meaning": "阳性行为/结果名词后缀",
+          "en": "-ment"
+        }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "payment / peace",
+        "note": "英语 payment 直接借自古法语 paiement！更拍案叫绝的隐藏词源：payer / pay 竟然来自拉丁语 *pāx*（法语 la paix / 英语 peace 和平）——古人眼中「付清账单」字面就是「向债主求和、钱货两清」！"
+      }
+    ],
+    "memoryImage": "在咖啡馆收银台拿出银行卡轻轻一贴，「滴」一声结账两清（*pācāre* 讲和平息）——这就是 le paiement sans contact（非接触闪付）！网购结账页让你挑现金、银行卡还是转账，标题永远写着 moyen / mode de paiement（支付方式）！",
+    "simpleTip": "阳性名词（-ment 名词几乎全阳性！），注意中间保留不发音的 e：pai-e-ment（读 [pɛ.mɑ̃]）；高频生活搭配：un moyen de paiement（支付方式）、le paiement par carte / en espèces（刷卡/现金支付）、un délai de paiement（付款期限）。",
+    "family": [
+      {
+        "word": "payer",
+        "zh": "支付、付款、买单",
+        "note": "词基核心动词"
+      },
+      {
+        "word": "la paix",
+        "zh": "和平、安宁",
+        "note": "隐藏拉丁同源根（pāx → pācāre「讲和→付款」）"
+      },
+      {
+        "word": "une facture",
+        "zh": "账单、发票",
+        "note": "付款依据搭配词"
+      },
+      {
+        "word": "une dépense",
+        "zh": "支出、花销",
+        "note": "日常消费财务搭档"
+      },
+      {
+        "word": "un achat",
+        "zh": "购买、采购",
+        "note": "购物交易搭档词"
+      }
+    ]
+  },
+  "pain": {
+    "breakdown": {
+      "formula": "拉丁语 pānis, pānem（面包）→ 古法语 pain → 法语 un pain（拉丁词干 pan- 仍活在 panier「篮子」与 paner「裹面包糠」里！）",
+      "latin": "拉丁语 pānis（面包；拉丁语 *compāniō「一起分面包的人」直接演变出法语 compagnon 和英语 companion！）",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "bread / pantry / companion",
+        "falseFriend": true,
+        "note": "⚠️ 顶级假朋友警报！法语 un pain 绝不是英语「疼痛」（疼痛在法语是 une douleur 或 avoir mal），而是法国人的灵魂主食「面包」！反倒是英语 pantry（原指放面包的储藏室）和 companion（字面「一起分面包吃的同伴」）才是它的真亲戚！"
+      }
+    ],
+    "memoryImage": "⚠️ 见到 pain 千万别喊疼——闭眼闻一闻法国清晨面包房飘出的麦香吧！更浪漫的词源彩蛋：从前盛面包的篮子演化出 un panier（篮子），和你围坐餐桌一起掰面包分着吃的人就成了 un compagnon（同伴/伴侣）！如果法国同事叹气说 J’ai du pain sur la planche（字面「案板上堆满面包」），意思就是「我手头还有一大堆活儿要干」！",
+    "simpleTip": "阳性名词，⚠️ 切记不是英语 pain（痛是 une douleur）！泛指买面包吃用部分冠词 du pain（acheter du pain）；指整只面包或具体品类用可数 un pain（un pain complet 全麦面包、un pain au chocolat 巧克力可颂）；口语成语 avoir du pain sur la planche = 有一大堆活儿等着干。",
+    "family": [
+      {
+        "word": "une boulangerie",
+        "zh": "面包房、面包店",
+        "note": "买面包必去的生活地标"
+      },
+      {
+        "word": "un boulanger",
+        "zh": "面包师（阴性 une boulangère）",
+        "note": "核心职业词"
+      },
+      {
+        "word": "un panier",
+        "zh": "篮子、购物篮",
+        "note": "隐藏同源词（拉丁语 pānārium 原指「装面包的篮子」！）"
+      },
+      {
+        "word": "un compagnon",
+        "zh": "同伴、伴侣",
+        "note": "隐藏同源词（com- 共 + pānis 面包「同分面包之人」！）"
+      },
+      {
+        "word": "paner",
+        "zh": "裹上面包糠（煎炸）",
+        "note": "保留拉丁词干 pan- 的烹饪动词"
+      },
+      {
+        "word": "une baguette",
+        "zh": "法式长棍面包",
+        "note": "法国最具代表性的面包品类"
+      }
+    ],
+    "contrast": {
+      "title": "un pain vs une baguette vs une douleur（防假朋友！）",
+      "items": [
+        {
+          "fr": "un pain",
+          "zh": "面包（总称或整只/品类面包）",
+          "diff": "泛指面食用 du pain，指全麦大面包或甜酥品类用 un pain complet / un pain au chocolat"
+        },
+        {
+          "fr": "une baguette",
+          "zh": "法式长棍面包",
+          "diff": "外脆内软的细长国民面包，去面包房点长棍直接说 une baguette（或 une tradition）"
+        },
+        {
+          "fr": "une douleur",
+          "zh": "疼痛、痛苦",
+          "diff": "⚠️ 对应英语 pain 的真正法语词！切勿把 French pain 误解为「疼痛」"
+        }
+      ]
+    }
+  },
+  "panne": {
+    "breakdown": {
+      "formula": "17 世纪法语航海用语 mettre en panne（把船帆调至正反风力抵消，使船停住不动）→ 现代引申为机器/车辆/供电停摆 → une panne（故障、抛锚）",
+      "latin": "源自法语古典海事术语 en panne（帆船停驶待命，更早词源学界尚无定论）；19 世纪末随汽车与电力普及演变为「设备故障、中断」核心词",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "breakdown / outage / malfunction",
+        "note": "虽无日常同源英语词，却超级省事：法语一个 une panne 就能同时表达汽车「抛锚」、电梯「坏了」、全城「停电（une panne de courant / d’électricité）」、公司「断网（une panne de réseau）」以及写作者「没灵感卡壳（en panne d’idées）」！"
+      }
+    ],
+    "memoryImage": "想象十七世纪大帆船将风帆扯成反向受风，整条船瞬间定在海面纹丝不动（mettre en panne）——这个「原地停摆」的画面一直沿用到了今天！电梯门上挂着 En panne（故障停运），汽车半路熄火叫 tomber en panne（抛锚），连大脑突然卡壳想不出点子都能幽默自嘲 être en panne d’inspiration！",
+    "simpleTip": "阴性名词（une panne）；必背双动词搭配：être en panne（正坏着/故障状态）vs tomber en panne（突然坏了/半路抛锚）！接 de + 无冠词名词 可表断电、断网、没油：une panne d’électricité / d’Internet / d’essence。",
+    "family": [
+      {
+        "word": "dépanner",
+        "zh": "抢修故障、解围救急",
+        "note": "dé-（解除）+ panne（故障）直接派生动词！"
+      },
+      {
+        "word": "un dépannage",
+        "zh": "故障抢修、道路救援",
+        "note": "同源派生名词（un service de dépannage）"
+      },
+      {
+        "word": "réparer",
+        "zh": "修理、修复",
+        "note": "故障后处理的核心近义动词"
+      },
+      {
+        "word": "un problème",
+        "zh": "问题、麻烦",
+        "note": "语义范围更广的关联词"
+      }
+    ],
+    "contrast": {
+      "title": "une panne vs un accident vs un problème",
+      "items": [
+        {
+          "fr": "une panne",
+          "zh": "故障、抛锚、停电/断网",
+          "diff": "机器、交通工具或供应系统自身停止正常运转（l’ascenseur est en panne、une panne de courant）"
+        },
+        {
+          "fr": "un accident",
+          "zh": "事故、车祸、意外事件",
+          "diff": "指突发撞击或导致人身伤害、财产损毁的意外事故（un accident de la route 交通事故）"
+        },
+        {
+          "fr": "un problème",
+          "zh": "问题、困难、麻烦",
+          "diff": "最宽泛通用词，既可指技术毛病，也涵盖生活、工作、数学或人际难题"
+        }
+      ]
+    }
+  }
+}

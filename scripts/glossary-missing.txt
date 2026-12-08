@@ -62,12 +62,14 @@ apprennent
 appris
 approche
 apprécie
+appuie
 armoire
 arrivera
 arrives
 arrivé
 arrivée
 arrière
+arrête
 arrêter
 arrêtez
 arrêtons
@@ -82,6 +84,7 @@ assoie
 assoit
 atlantique
 attache
+attendant
 attendez
 attendons
 attendrons
@@ -89,6 +92,7 @@ attends
 attendu
 au-dessus
 autour
+avais
 avez-vous
 avions
 ayant
@@ -99,6 +103,7 @@ baisse
 baissé
 balai
 balcon
+banc
 bandes
 banque
 basse
@@ -119,6 +124,7 @@ bouger
 bouquet
 bourse
 boutiques
+boîtes
 branche
 brossent
 bruxelles
@@ -128,6 +134,7 @@ budget
 bâtiment
 bébé
 bénéficient
+bénévole
 bénévoles
 cache
 cahiers
@@ -135,8 +142,10 @@ calcul
 calendrier
 calmes
 camarade
+camarades
 camille
 canal
+canard
 candidat
 carafe
 caresses
@@ -145,6 +154,7 @@ cartes
 case
 casse
 cassée
+celle
 celle-ci
 celle-là
 celui
@@ -152,6 +162,7 @@ censé
 cents
 certaines
 certificat
+ceux-là
 champignons
 champs
 change
@@ -173,6 +184,8 @@ chaussure
 chaussures
 chef
 chef-d
+cherchais
+cherchait
 chercheur
 chercheurs
 cherchez
@@ -184,6 +197,7 @@ clair
 claire
 claires
 clairs
+clara
 clients
 cloches
 club
@@ -194,11 +208,13 @@ collège
 collègue
 collégiens
 comité
+commencé
 compare
 complet
 compléter
 comprend
 compréhension
+comptoir
 compétitive
 concentrer
 concerts
@@ -209,6 +225,7 @@ conduire
 confrontés
 connais
 connaissaient
+connaissais
 connaît
 connue
 conseils
@@ -228,6 +245,7 @@ contre
 contrôle
 coordonnées
 corbeaux
+correctement
 correspondant
 couleurs
 couloir
@@ -242,6 +260,7 @@ crevé
 crie
 crient
 crié
+crois
 croûte
 crue
 crème
@@ -261,12 +280,14 @@ demi-heure
 demi-verre
 dentiste
 dents
+descendant
 descendrons
 descendu
 desserts
 dessine
 dessins
 dessinées
+devait
 devez
 devient
 devons
@@ -290,6 +311,7 @@ dossier
 double
 douleur
 drôle
+duolun
 duré
 dès
 débat
@@ -306,6 +328,7 @@ dégagent
 dégagé
 déjeune
 déjeunent
+déjeuners
 déjeunons
 déménager
 déménagé
@@ -318,6 +341,7 @@ dépose
 dépêche-toi
 déroule
 désactivée
+détail
 détendre
 détestes
 développe
@@ -343,6 +367,7 @@ enseigne
 entend
 entendez
 entier
+entières
 entouré
 entrant
 entraînements
@@ -366,6 +391,7 @@ exemple
 exercer
 exercice
 explications
+explique-t-il
 expliques
 expose
 exposée
@@ -395,6 +421,7 @@ finance
 fini
 finissons
 finit
+flaque
 florence
 flou
 floue
@@ -416,6 +443,7 @@ frappe
 frappent
 freins
 froides
+fudan
 fuite
 fuji
 fêtes
@@ -423,8 +451,10 @@ gagner
 gagneras
 gagné
 gant
+gants
 garage
 garagiste
+garde-la
 gardien
 gardienne
 gardons
@@ -515,6 +545,7 @@ lacrymogène
 lacs
 laitiers
 lampe
+laquelle
 lave
 lecteurs
 lentement
@@ -556,6 +587,8 @@ majorité
 maladie
 mange
 mangeons
+mangez
+manquaient
 manque
 manteau
 manuel
@@ -584,6 +617,7 @@ mien
 mijote
 minuit
 miroir
+mise
 mission
 mobilise
 modèle
@@ -595,6 +629,7 @@ montrez
 montré
 morceaux
 moreau
+mots
 mouillé
 mozart
 mur
@@ -617,6 +652,7 @@ naturel
 navette
 navire
 nettoie
+nettoyer
 neufs
 nicolas
 nina
@@ -649,11 +685,13 @@ oranges
 orchestre
 organise
 organisons
+orientation
 orienter
 outils
 outre-mer
 ouverte
 ouvrant
+ouvrent
 page
 paiements
 panier
@@ -670,6 +708,8 @@ pars-tu
 partage
 partagent
 partageons
+partager
+partant
 partent
 participant
 participants
@@ -677,10 +717,12 @@ participe
 participent
 partie
 partons
+parts
 passage
 passe-t-il
 passeport
 passerons
+passion
 passons
 passés
 patience
@@ -738,7 +780,9 @@ portes
 portes-tu
 portion
 possède
+posé
 posée
+pourrez
 poursuivait-il
 poussent
 poussière
@@ -800,10 +844,12 @@ python
 pâtes
 pèse
 pêche
+pêcher
 questions
 quitté
 quotidienne
 raccourci
+raccroche
 raconte
 radiateur
 radio
@@ -827,9 +873,12 @@ recharge
 recommandé
 recueille
 recycler
+refermer
 refuge
+regardait
 rejoindre
 rejoint
+remarqué
 remet
 remonte
 remplit
@@ -839,6 +888,7 @@ rentre
 rentrons
 rentré
 rentrée
+repartir
 repeint
 reprend
 reprennent
@@ -934,6 +984,7 @@ semestre
 sentier
 sera
 seront
+serre
 serrer
 serrure
 sert
@@ -943,6 +994,9 @@ servies
 serviette
 serviettes
 seul
+seuls
+shanghai
+sien
 signe
 signer
 silence
@@ -959,6 +1013,7 @@ solution
 somme
 sommes
 sonne
+sonnette
 sonné
 sont-elles
 sortant
@@ -981,6 +1036,7 @@ surpris
 sécheresse
 séjour
 série
+sérieusement
 séville
 tableau
 tables
@@ -1019,6 +1075,7 @@ traverse
 traversent
 trie
 troisième
+trouveront
 tunnel
 turin
 téléphonons
@@ -1068,6 +1125,7 @@ volume
 vont
 vote
 voté
+voudraient
 voudrais
 voulez
 voyagent
@@ -1087,8 +1145,10 @@ vêtements
 week-end
 yeux
 zone
+zoé
 échanges
 écharpe
+éclats
 éclaté
 écoles
 écris
@@ -1104,6 +1164,7 @@ zone
 électricité
 élèves
 émission
+ému
 épluchures
 époque-là
 épuisée
@@ -1116,12 +1177,14 @@ zone
 éteint
 éteinte
 étend
+étions
 étoile
 études
 étudiante
 étudie
 étudient
 étudié
+étudiée
 évite
 éviter
 êtes

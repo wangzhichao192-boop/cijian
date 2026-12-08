@@ -1,0 +1,488 @@
+{
+  "votre": {
+    "pos": "限定词",
+    "connection": "对应人称代词 vous，核心按礼貌/人数分为「您的」与「你们的」，按后面名词单复数在 votre（单数，阴阳同形）与 vos（复数）之间切换。",
+    "senses": [
+      {
+        "meaning": "您的（对长辈、陌生人或正式场合的礼貌单数；后接单数名词，阴阳同形）",
+        "pattern": "votre + 单数名词（votre nom / votre santé）",
+        "fr": "Monsieur, vous avez oublié votre parapluie près de la porte.",
+        "zh": "先生，您把雨伞忘在门边了。",
+        "form": "votre"
+      },
+      {
+        "meaning": "你们的（对两人及以上说话；后接单数名词）",
+        "pattern": "votre + 单数名词（votre maison / votre voyage）",
+        "fr": "Les enfants, n’oubliez pas de ranger votre chambre avant le dîner !",
+        "zh": "孩子们，晚饭前别忘了整理你们的房间！",
+        "form": "votre"
+      },
+      {
+        "meaning": "您的、你们的（复数形式 vos，后接复数名词，元音前联诵 [voz]）",
+        "pattern": "vos + 复数名词（vos billets / vos amis）",
+        "fr": "Vos billets de train et vos passeports sont prêts sur la table.",
+        "zh": "您的火车票和护照都已经准备好放在桌上了。",
+        "form": "Vos"
+      }
+    ]
+  },
+  "vous": {
+    "pos": "代词",
+    "connection": "第二人称核心代词，一身兼任「尊称单数（您）」与「复数（你们）」，并同时充当主语、直接/间接宾语、自反代词与介词后重读形式。",
+    "senses": [
+      {
+        "pos": "代词",
+        "meaning": "您（礼貌尊称单数主语；动词用复数，形容词按实际性别单数配合）",
+        "pattern": "vous + 动词复数变位（Vous êtes prêt / prête ?）",
+        "fr": "Bonjour madame, vous désirez un café ou un thé pour commencer ?",
+        "zh": "您好女士，您先来杯咖啡还是来杯茶？",
+        "form": "vous"
+      },
+      {
+        "pos": "代词",
+        "meaning": "你们（第二人称复数主语，指两人及以上）",
+        "pattern": "vous + 动词复数变位",
+        "fr": "Les amis, vous venez dîner à la maison samedi soir ?",
+        "zh": "朋友们，周六晚上你们来家里吃晚饭吗？",
+        "form": "vous"
+      },
+      {
+        "pos": "代词",
+        "meaning": "您、你们、给您/你们、您自己（作宾语代词、自反代词或介词后重读代词）",
+        "pattern": "Je vous + 动词 / avec vous / vous vous + 代动词",
+        "fr": "Je vous envoie l’adresse du restaurant par message tout de suite.",
+        "zh": "我马上发消息把餐馆地址发给您。",
+        "form": "vous"
+      }
+    ]
+  },
+  "zéro": {
+    "pos": "数词 / 阳性名词",
+    "connection": "源自阿拉伯语「空位」，既是计数、温度与比分的数词「0」，也可作阳性名词指「零点/起点（repartir de zéro）」，口语还引申为「一窍不通、零分」。",
+    "senses": [
+      {
+        "pos": "数词",
+        "meaning": "零、0（用于温度、比分、电话号码或强调「零失误、毫无」）",
+        "pattern": "zéro degré / zéro faute / zéro stress",
+        "fr": "Ce matin, il fait zéro degré et le trottoir est très glissant.",
+        "zh": "今天早上零度，人行道非常滑。",
+        "form": "zéro"
+      },
+      {
+        "pos": "名词·阳性",
+        "meaning": "数字零；零起点（作名词有复数 zéros；固定搭配 partir de zéro）",
+        "pattern": "un zéro / partir de zéro / repartir de zéro（从零开始）",
+        "fr": "Après dix ans dans la finance, elle a choisi de repartir de zéro en cuisine.",
+        "zh": "在金融行业干了十年后，她选择在烹饪领域从零开始。",
+        "form": "zéro"
+      },
+      {
+        "pos": "形容词",
+        "meaning": "（口语）零分的、极差的、一窍不通的",
+        "pattern": "être zéro en + 学科 / C’est zéro !",
+        "fr": "Je suis presque zéro en bricolage, alors j’ai demandé de l’aide à mon voisin.",
+        "zh": "我在手工修理方面几乎一窍不通，所以请了邻居帮忙。",
+        "form": "zéro"
+      }
+    ]
+  },
+  "asiatique": {
+    "pos": "形容词 / 名词",
+    "connection": "由 Asie（亚洲）派生：小写放名词后作中性形容词「亚洲的」，首字母大写即成为指人名词「亚洲人」（阳阴同形）。",
+    "senses": [
+      {
+        "pos": "形容词",
+        "meaning": "亚洲的、亚洲风味的（阳阴同形，永远小写，放名词后）",
+        "pattern": "un pays / un plat / une épicerie asiatique",
+        "fr": "Nous avons découvert une petite épicerie asiatique pleine de bonnes épices.",
+        "zh": "我们发现了一家摆满优质香料的亚洲小超市。",
+        "form": "asiatique"
+      },
+      {
+        "pos": "名词",
+        "meaning": "亚洲人（首字母大写：un Asiatique / une Asiatique）",
+        "pattern": "un Asiatique / une Asiatique / les Asiatiques",
+        "fr": "De nombreux Asiatiques viennent chaque année visiter les châteaux de la Loire.",
+        "zh": "每年都有许多亚洲人前来游览卢瓦尔河谷的城堡。",
+        "form": "Asiatiques"
+      }
+    ]
+  },
+  "assiette": {
+    "pos": "名词·阴性",
+    "connection": "源自古法语动词 asseoir（安放、坐稳）：一方面指向餐桌上安放好的「个人餐盘」与「一盘食物」，另一方面至今保留古义「稳妥的正常状态（ne pas être dans son assiette）」与「税基/姿态」。",
+    "senses": [
+      {
+        "meaning": "盘子、个人餐盘（平盘 assiette plate / 深盘汤盘 assiette creuse）",
+        "pattern": "une assiette plate / creuse / mettre les assiettes sur la table",
+        "fr": "Peux-tu poser quatre assiettes propres et les verres sur la table ?",
+        "zh": "你能把四个干净盘子和杯子摆到桌上吗？",
+        "form": "assiettes"
+      },
+      {
+        "meaning": "一盘（食物）、拼盘（餐馆菜单常见）",
+        "pattern": "une assiette de + 食物（une assiette de fromages / de crudités）",
+        "fr": "À midi, j’ai commandé une grande assiette de légumes grillés et du pain frais.",
+        "zh": "中午我点了一大盘烤蔬菜配新鲜面包。",
+        "form": "assiette"
+      },
+      {
+        "meaning": "（习语）平时的舒适状态、正常精神状态（仅用于否定 ne pas être dans son assiette）",
+        "pattern": "ne pas être dans son assiette（身体不适、不在状态）",
+        "fr": "Je préfère rentrer tôt ce soir, je ne suis pas vraiment dans mon assiette.",
+        "zh": "我今晚想早点回家，我今天状态不太好，有点不舒服。",
+        "form": "assiette"
+      },
+      {
+        "meaning": "税基、计税基数；（飞机、船只）平衡姿态（专业与新闻语境）",
+        "pattern": "l’assiette de l’impôt / l’assiette d’un avion",
+        "fr": "L’article explique clairement comment l’État calcule l’assiette de cet impôt.",
+        "zh": "这篇文章清楚地解释了国家是如何计算这项税款的税基的。",
+        "form": "assiette"
+      }
+    ]
+  },
+  "atelier": {
+    "pos": "名词·阳性",
+    "connection": "最初指木匠堆放木片干活的工棚，由此自然扩展为三类动手场所：社区/学校「互动工作坊」、艺术家「画室/工作室」以及工匠/修车/工厂「修理与生产车间」。",
+    "senses": [
+      {
+        "meaning": "（动手体验的）工作坊、实操班（烹饪、写作、手工、戏剧等）",
+        "pattern": "participer à / animer un atelier de + 主题",
+        "fr": "Samedi après-midi, elle participe à un atelier de cuisine à la maison de quartier.",
+        "zh": "周六下午她去社区活动中心参加一场烹饪工作坊。",
+        "form": "atelier"
+      },
+      {
+        "meaning": "工作室、画室、手工作坊（画家、陶艺师、裁缝等创作空间）",
+        "pattern": "un atelier d’artiste / de peinture / de couture",
+        "fr": "Ce peintre ouvre les portes de son atelier au public pendant le week-end.",
+        "zh": "这位画家周末向公众开放自己的画室。",
+        "form": "atelier"
+      },
+      {
+        "meaning": "修理间、修理厂；工厂生产车间",
+        "pattern": "un atelier de réparation / un atelier mécanique",
+        "fr": "Mon vélo est encore à l’atelier pour faire réparer les freins.",
+        "zh": "我的自行车还在修理间里修刹车呢。",
+        "form": "atelier"
+      }
+    ]
+  },
+  "attente": {
+    "pos": "名词·阴性",
+    "connection": "由动词 attendre（把心伸向前方）派生：时间上被拉长是「等待、等候（单数多见）」，心理上提前怀有的盼望则是「期望、预期（复数 les attentes 尤高频）」。",
+    "senses": [
+      {
+        "meaning": "等待、等候、等待时间",
+        "pattern": "une longue attente / le temps d’attente / une salle d’attente",
+        "fr": "Malgré la longue attente devant le musée, l’exposition valait vraiment la peine.",
+        "zh": "尽管在博物馆门前排了很久的队，这场展览还是非常值得一看。",
+        "form": "attente"
+      },
+      {
+        "meaning": "期待、期望、预期（极常用复数 les attentes）",
+        "pattern": "répondre aux attentes / être à la hauteur des attentes",
+        "fr": "Cette nouvelle formation correspond tout à fait aux attentes des étudiants.",
+        "zh": "这项新课程完全符合学生们的期望。",
+        "form": "attentes"
+      },
+      {
+        "meaning": "待处理、候补、等待回复的状态（固定短语 en attente）",
+        "pattern": "être en attente (de + 名词) / une liste d’attente",
+        "fr": "Ma demande de carte de transport est encore en attente de validation.",
+        "zh": "我的交通卡申请目前仍在等待审核中。",
+        "form": "attente"
+      }
+    ]
+  },
+  "attention": {
+    "pos": "名词·阴性 / 感叹词",
+    "connection": "源自拉丁语「把心神伸向某处」：集中精神看听是「注意力」，急迫提醒别人留意危险成了感叹词「小心！」，把心思温柔地放到别人身上则是「贴心的小心意」。",
+    "senses": [
+      {
+        "pos": "名词·阴性",
+        "meaning": "注意、注意力、专注（核心短语 faire attention à 注意、当心）",
+        "pattern": "faire attention à / écouter avec attention / attirer l’attention",
+        "fr": "Fais bien attention à ton sac quand le métro est très rempli.",
+        "zh": "地铁特别挤的时候一定要看好自己的包。",
+        "form": "attention"
+      },
+      {
+        "pos": "感叹词",
+        "meaning": "小心！当心！请注意！（用于警示危险或提醒）",
+        "pattern": "Attention ! / Attention à + 名词",
+        "fr": "Attention, le sol est encore humide près de l’entrée !",
+        "zh": "小心，入口处的地面还湿着呢！",
+        "form": "Attention"
+      },
+      {
+        "pos": "名词·阴性",
+        "meaning": "体贴、关照、贴心的小举动/小心意（可数名词）",
+        "pattern": "une petite / gentille attention / être plein d’attentions",
+        "fr": "Merci beaucoup pour ce bouquet de fleurs, c’est une très gentille attention.",
+        "zh": "非常感谢这束花，你真是太有心了。",
+        "form": "attention"
+      }
+    ]
+  },
+  "avenir": {
+    "pos": "名词·阳性",
+    "connection": "源自短语 le temps à venir（即将到来的时光）：既指宏观的时间「未来、今后（à l’avenir）」，也指个人、行业或项目的「前途、发展前景（d’avenir）」。",
+    "senses": [
+      {
+        "meaning": "未来、将来；今后（固定搭配 à l’avenir 今后、以后）",
+        "pattern": "à l’avenir（今后）/ dans l’avenir / penser à l’avenir",
+        "fr": "À l’avenir, nous vérifierons toujours la météo avant de partir en randonnée.",
+        "zh": "以后我们去徒步前一定会先查好天气预报。",
+        "form": "avenir"
+      },
+      {
+        "meaning": "前途、前景、发展空间（人、职业或事业）",
+        "pattern": "avoir de l’avenir / un métier d’avenir / penser à son avenir",
+        "fr": "Les métiers liés à l’énergie propre ont beaucoup d’avenir.",
+        "zh": "与清洁能源相关的职业大有前途。",
+        "form": "avenir"
+      }
+    ]
+  },
+  "avenue": {
+    "pos": "名词·阴性",
+    "connection": "原为古法语「走近、抵达」的阴性分词，由「通往城堡庄园的宽阔林荫来路」演变为现代城市中宽敞气派的「大街、林荫大道」，书面偶作比喻「途径」。",
+    "senses": [
+      {
+        "meaning": "大街、林荫大道（城市中宽阔、常栽行道树并通往地标的道路）",
+        "pattern": "une grande avenue / habiter avenue + 名称 / sur l’avenue",
+        "fr": "Le dimanche matin, le marché s’installe le long de cette grande avenue.",
+        "zh": "每周日早上，集市都会沿着这条宽阔的大街摆开。",
+        "form": "avenue"
+      },
+      {
+        "meaning": "通往庄园或城堡的林荫通道；（比喻）途径、出路",
+        "pattern": "une avenue d’arbres / ouvrir de nouvelles avenues",
+        "fr": "Une longue avenue de grands arbres conduit directement au vieux château.",
+        "zh": "一条长长的大树林荫道笔直通向古老的城堡。",
+        "form": "avenue"
+      }
+    ]
+  },
+  "bac": {
+    "pos": "名词·阳性",
+    "connection": "同形异源三面手：日耳曼语「敞口浅槽」派生出日常「分类桶/盒/沙坑」与「平底摆渡船」，而教育语境中的 le bac 则是法国高考 baccalauréat 的高频简称。",
+    "senses": [
+      {
+        "meaning": "桶、箱、盒、槽、沙坑（垃圾分类回收桶、制冰格、花槽、安检托盘等敞口容器）",
+        "pattern": "un bac jaune / un bac de tri / un bac à glaçons / un bac à sable",
+        "fr": "Dans notre immeuble, on met le papier et le carton dans le bac jaune.",
+        "zh": "在我们这栋楼里，纸张和纸箱要投进黄色回收桶。",
+        "form": "bac"
+      },
+      {
+        "meaning": "法国高中毕业会考、法国高考（baccalauréat 的日常简称）",
+        "pattern": "passer le bac / réviser le bac / avoir son bac / Bac+3",
+        "fr": "Mon petit frère révise sérieusement, car il passe le bac en juin.",
+        "zh": "我弟弟正在认真复习，因为他六月要参加法国高考。",
+        "form": "bac"
+      },
+      {
+        "meaning": "（载人载车的）平底渡船、摆渡船",
+        "pattern": "prendre le bac / traverser en bac",
+        "fr": "Nous avons pris le bac avec nos vélos pour traverser le fleuve.",
+        "zh": "我们推着自行车坐摆渡船过了这条大河。",
+        "form": "bac"
+      }
+    ]
+  },
+  "baccalauréat": {
+    "pos": "名词·阳性",
+    "connection": "由中世纪拉丁语学位名演变而来：在法国固定指升大学前的高中毕业会考及文凭（口语简称 le bac，并非本科），而在魁北克等法语区则指大学学士学位。",
+    "senses": [
+      {
+        "meaning": "（法国）高中毕业会考、高考及相应文凭（简称 le bac；读大学前的全国统考）",
+        "pattern": "passer / obtenir le baccalauréat（简称 le bac）",
+        "fr": "En France, les lycéens passent le baccalauréat en fin de terminale.",
+        "zh": "在法国，高中生在高三结束时参加高中毕业会考。",
+        "form": "baccalauréat"
+      },
+      {
+        "meaning": "（加拿大魁北克等法语区）大学本科学位、学士学位",
+        "pattern": "un baccalauréat en + 专业（魁北克用法）",
+        "fr": "À Montréal, elle a obtenu un baccalauréat en littérature française.",
+        "zh": "她在蒙特利尔获得了法国文学本科学位。",
+        "form": "baccalauréat"
+      }
+    ]
+  },
+  "baguette": {
+    "pos": "名词·阴性",
+    "connection": "源自意大利语「细长小棍」，所有细长条状物皆由此生发：烤成面包是「法棍」，成双夹菜是「筷子（复数）」，握在手里挥动则是「魔杖/指挥棒/鼓槌」，装修里还指「细木条」。",
+    "senses": [
+      {
+        "meaning": "法棍、长棍面包（法国日常主食）",
+        "pattern": "une baguette (tradition) / une demi-baguette",
+        "fr": "Je passe à la boulangerie acheter une baguette encore chaude pour le dîner.",
+        "zh": "我顺路去面包店买一根还热乎的法棍配晚饭。",
+        "form": "baguette"
+      },
+      {
+        "meaning": "筷子（必须用复数 des baguettes）",
+        "pattern": "manger avec des baguettes / une paire de baguettes",
+        "fr": "Tu préfères une fourchette ou des baguettes pour manger ces nouilles ?",
+        "zh": "吃这碗面条你想要叉子还是筷子？",
+        "form": "baguettes"
+      },
+      {
+        "meaning": "魔法棒、魔杖；乐队指挥棒；鼓槌",
+        "pattern": "une baguette magique / une baguette de chef d’orchestre",
+        "fr": "On ne peut pas régler ce problème d’un coup de baguette magique.",
+        "zh": "这个问题没法像挥一下魔法棒那样瞬间解决。",
+        "form": "baguette"
+      },
+      {
+        "meaning": "细木条、细杆、装饰压条",
+        "pattern": "une baguette en bois / en plastique",
+        "fr": "Il a fixé une fine baguette en bois autour du cadre de la fenêtre.",
+        "zh": "他在窗框四周固定了一圈细木条。",
+        "form": "baguette"
+      }
+    ]
+  },
+  "banlieue": {
+    "pos": "名词·阴性",
+    "connection": "原指中世纪城市边界外一里格的管辖圈，现代既中性表示大城市周边城镇「郊区、城郊（en banlieue）」，在复数新闻语境中也常特指大都市外围的住宅社区。",
+    "senses": [
+      {
+        "meaning": "郊区、城郊、近郊（常与介词 en 搭配：en banlieue）",
+        "pattern": "habiter en banlieue / la banlieue parisienne / un train de banlieue",
+        "fr": "Ils travaillent dans le centre mais préfèrent habiter en banlieue avec un jardin.",
+        "zh": "他们在市中心上班，但更喜欢住在带花园的郊区。",
+        "form": "banlieue"
+      },
+      {
+        "meaning": "（复数 les banlieues）城市外围郊区社区（社会、文化与新闻高频话题）",
+        "pattern": "dans les banlieues / la culture des banlieues",
+        "fr": "Ce film raconte avec humour la vie quotidienne des jeunes dans les banlieues.",
+        "zh": "这部电影幽默地讲述了城市郊区年轻人的日常生活。",
+        "form": "banlieues"
+      }
+    ]
+  },
+  "bateau": {
+    "pos": "名词·阳性 / 形容词",
+    "connection": "与英语 boat 同源，日常泛指各类「船、小船、游船、轮船（复数 bateaux）」；口语转作不变形容词放名词后，则俏皮地表示「老套的、陈词滥调的」。",
+    "senses": [
+      {
+        "pos": "名词·阳性",
+        "meaning": "船、小船、游船、轮船（复数 bateaux；乘船用 en bateau）",
+        "pattern": "en bateau / faire du bateau / un bateau de croisière",
+        "fr": "Pendant nos vacances en Bretagne, nous sommes allés sur une petite île en bateau.",
+        "zh": "我们在布列塔尼度假时乘船去了一座小岛。",
+        "form": "bateau"
+      },
+      {
+        "pos": "形容词",
+        "meaning": "（口语、不变性数）老套的、陈词滥调的、毫无新意的",
+        "pattern": "une question / une phrase / une blague bateau",
+        "fr": "Pendant l’entretien, on m’a posé quelques questions assez bateau.",
+        "zh": "面试时面试官问了我几个挺老套的问题。",
+        "form": "bateau"
+      }
+    ]
+  },
+  "belge": {
+    "pos": "形容词 / 名词",
+    "connection": "源自古高卢族群名 Belgae，词尾自带 -e 阳阴同形：小写放名词后表示「比利时的」，首字母大写则是指人名词「比利时人」。",
+    "senses": [
+      {
+        "pos": "形容词",
+        "meaning": "比利时的、比利时风味的（阳阴同形，永远小写）",
+        "pattern": "du chocolat belge / une bande dessinée belge / l’accent belge",
+        "fr": "À Bruxelles, nous avons goûté de délicieuses gaufres belges bien chaudes.",
+        "zh": "在布鲁塞尔我们尝到了热乎美味的比利时华夫饼。",
+        "form": "belges"
+      },
+      {
+        "pos": "名词",
+        "meaning": "比利时人（首字母大写：un Belge / une Belge）",
+        "pattern": "un Belge / une Belge / les Belges",
+        "fr": "Notre nouveau collègue est un Belge très chaleureux qui vient de Namur.",
+        "zh": "我们的新同事是一位来自那慕尔、非常热情的比利时人。",
+        "form": "Belge"
+      }
+    ]
+  },
+  "besoin": {
+    "pos": "名词·阳性",
+    "connection": "由 be- + soin（操心照料）合成，核心画面是「眼下欠缺、亟待补足」：最常与 avoir 组成「需要……」，也用于「必要时」及复数「基本生活需求/贫困」。",
+    "senses": [
+      {
+        "meaning": "需要、需求（高频核心结构：avoir besoin de + 名词/动词不定式）",
+        "pattern": "avoir besoin de + 名词 / 不定式 / pas besoin de",
+        "fr": "J’ai besoin d’un peu de silence pour finir tranquillement ce travail.",
+        "zh": "我需要一点安静，好从容地把这份工作做完。",
+        "form": "besoin"
+      },
+      {
+        "meaning": "必要、紧急需求（固定短语 au besoin / en cas de besoin 必要时）",
+        "pattern": "au besoin / si besoin / en cas de besoin",
+        "fr": "Garde mon numéro et appelle-moi en cas de besoin ce week-end.",
+        "zh": "存好我的号码，这个周末要是有需要就给我打电话。",
+        "form": "besoin"
+      },
+      {
+        "meaning": "（基本）生活需求、生计；贫困（常复数 les besoins，或 dans le besoin）",
+        "pattern": "les besoins essentiels / être dans le besoin（陷入贫困）",
+        "fr": "Cette association distribue des repas chauds aux personnes dans le besoin.",
+        "zh": "这家公益协会向生活困难的人们分发热饭。",
+        "form": "besoin"
+      }
+    ]
+  },
+  "beurre": {
+    "pos": "名词·阳性",
+    "connection": "源自古希腊语「牛奶酪」，在法语饮食里指不可或缺的「黄油（阳性名词，配部分冠词 du beurre）」，也衍生出多个生动的法式生活习语。",
+    "senses": [
+      {
+        "meaning": "黄油（阳性名词；beurre doux 无盐黄油 / beurre demi-sel 半咸黄油）",
+        "pattern": "du beurre / du beurre demi-sel / une tartine de beurre",
+        "fr": "Pour cette recette de gâteau, fais fondre doucement cinquante grammes de beurre.",
+        "zh": "做这款蛋糕，请把五十克黄油小火融化。",
+        "form": "beurre"
+      },
+      {
+        "meaning": "（习语）贴补家用的额外收入；不算数（mettre du beurre dans les épinards / compter pour du beurre）",
+        "pattern": "mettre du beurre dans les épinards（改善生活）/ compter pour du beurre（不算数）",
+        "fr": "Donner des cours particuliers le samedi met un peu de beurre dans les épinards.",
+        "zh": "周六兼职做家教能贴补一点家用，让日子更宽裕些。",
+        "form": "beurre"
+      }
+    ]
+  },
+  "bibliothèque": {
+    "pos": "名词·阴性",
+    "connection": "由古希腊语 biblio-（书）+ -thèque（存放处）构成：在公共空间是借书自习的「图书馆」，在家里是放书的「书柜/书架」，在数字时代延伸为「媒体库/资料库」。",
+    "senses": [
+      {
+        "meaning": "图书馆（免费借书、阅览与自习的公共或学校机构，区别于买书的 librairie）",
+        "pattern": "aller à la bibliothèque / emprunter un livre à la bibliothèque",
+        "fr": "Chaque samedi matin, j’emprunte deux romans à la bibliothèque de mon quartier.",
+        "zh": "每周六早上，我都会去我们街区的图书馆借两本小说。",
+        "form": "bibliothèque"
+      },
+      {
+        "meaning": "书柜、书架（家里的放书家具）",
+        "pattern": "ranger ses livres dans la bibliothèque / une bibliothèque en bois",
+        "fr": "Nous avons installé une grande bibliothèque en bois contre le mur du salon.",
+        "zh": "我们在客厅靠墙装了一组大木书柜。",
+        "form": "bibliothèque"
+      },
+      {
+        "meaning": "个人藏书；（电脑、应用中的）资料库、媒体库",
+        "pattern": "une bibliothèque musicale / la bibliothèque de photos",
+        "fr": "Tu peux classer tous tes albums préférés dans la bibliothèque de l’application.",
+        "zh": "你可以把所有喜欢的专辑都整理进这款应用的媒体库里。",
+        "form": "bibliothèque"
+      }
+    ]
+  }
+}

@@ -1,0 +1,907 @@
+{
+  "intelligence": {
+    "breakdown": {
+      "formula": "inter-（在……之间）+ leg-（挑选、阅读理解，拉丁语 legere）+ -ence → 在纷繁信息中精准辨析的能力 → l’intelligence（智力、智能）",
+      "latin": "拉丁语 intellegentia（源自 inter- + legere「在事物之间分辨挑选」——和 lire「阅读」竟是同一个词根！）",
+      "parts": [
+        {
+          "piece": "intel-",
+          "meaning": "在……之间（inter-）",
+          "en": "inter-"
+        },
+        {
+          "piece": "-lig-",
+          "meaning": "挑选、读懂（legere）",
+          "en": "legible / lecture"
+        },
+        {
+          "piece": "-ence",
+          "meaning": "阴性抽象名词后缀",
+          "en": "-ence"
+        }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "intelligence",
+        "note": "完全同源！拉丁语「在字里行间挑选读懂（inter + legere）」→ 人的「智慧/才智」，也成了当代最高频的 intelligence artificielle（人工智能，法语简称 IA，注意字母顺序和英语 AI 相反！）！"
+      }
+    ],
+    "memoryImage": "拆出词根 leg-（读懂/挑选）：能从一堆线索里一眼挑出关键脉络就是 intelligence！法语新闻里看到 l’IA 千万秒懂就是 AI（intelligence artificielle，形容词放名词后所以缩写成 IA）！",
+    "simpleTip": "阴性名词（l’intelligence）；记住法语缩写 l’IA = l’intelligence artificielle（人工智能）；注意英语「军事情报（intelligence）」在法语通常用 le renseignement。",
+    "family": [
+      {
+        "word": "intelligent",
+        "zh": "聪明的、有智慧的",
+        "note": "同源核心形容词"
+      },
+      {
+        "word": "une intelligence artificielle",
+        "zh": "人工智能（IA）",
+        "note": "当代高频词组"
+      },
+      {
+        "word": "lire",
+        "zh": "阅读",
+        "note": "隐藏同源词根（拉丁语 legere）"
+      }
+    ]
+  },
+  "intempéries": {
+    "breakdown": {
+      "formula": "in-（失去、不）+ tempér-（调和、温和气候，拉丁语 temperiēs）+ -ies → 失去温和节制的天气 → les intempéries（恶劣天气、风雨灾害）",
+      "latin": "拉丁语 intemperiēs（气候失调、暴风骤雨）",
+      "parts": [
+        {
+          "piece": "in-",
+          "meaning": "不、失去",
+          "en": "in-"
+        },
+        {
+          "piece": "tempér-",
+          "meaning": "适度、温和（température）",
+          "en": "temperate"
+        },
+        {
+          "piece": "-ies",
+          "meaning": "复数阴性名词词尾",
+          "en": "-ies"
+        }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "inclement weather / intemperate",
+        "note": "与英语 temperate（温带/温和的）和法语 température（温度）同源！几乎永远用复数 les intempéries，法国气象新闻和交通延误公告里出镜率极高！"
+      }
+    ],
+    "memoryImage": "老天爷脾气失控（in-tempér-）——狂风、暴雨、冰雹、暴雪打包统称 les intempéries（恶劣天气），法铁 SNCF 晚点广播里常听见 « en raison des intempéries »（因恶劣天气）！",
+    "simpleTip": "阴性名词，几乎固定使用复数 les intempéries（à cause des intempéries / en raison des intempéries 因为恶劣天气）。",
+    "family": [
+      {
+        "word": "la température",
+        "zh": "温度、气温、体温",
+        "note": "同源于拉丁语 temperāre（调和、适度）"
+      },
+      {
+        "word": "une tempête",
+        "zh": "暴风雨、风暴",
+        "note": "相关灾害天气词"
+      },
+      {
+        "word": "la météo",
+        "zh": "天气预报、气象",
+        "note": "日常天气关联词"
+      }
+    ]
+  },
+  "interdiction": {
+    "breakdown": {
+      "formula": "inter-（插在中间）+ dict-（说、宣判，拉丁语 dīcere）+ -ion → 插话叫停的明令 → une interdiction（禁令、禁止）",
+      "latin": "拉丁语 interdictiō（源自 inter- + dīcere「插嘴喝止、宣布禁止」）",
+      "parts": [
+        {
+          "piece": "inter-",
+          "meaning": "在中间阻断",
+          "en": "inter-"
+        },
+        {
+          "piece": "dict-",
+          "meaning": "说、宣令（dire）",
+          "en": "dictate / dictionary"
+        },
+        {
+          "piece": "-ion",
+          "meaning": "阴性名词后缀",
+          "en": "-ion"
+        }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "ban / prohibition / interdiction",
+        "note": "词根 dict-（说）和英语 dictate、dictionary、法语 dire 完全同源！法国公共场所告示牌最常写 Interdiction de fumer / de stationner（严禁吸烟/禁止停车）！"
+      }
+    ],
+    "memoryImage": "一块醒目的红圈斜杠标志牌，法官或管理员大声「插话叫停（inter-dict）」：Interdiction d’entrer（禁止入内）、lever une interdiction（解除禁令）！",
+    "simpleTip": "阴性名词（une interdiction）；后接禁止动作固定用 interdiction de + 动词不定式（Interdiction de prendre des photos 禁止拍照）。",
+    "family": [
+      {
+        "word": "interdire",
+        "zh": "禁止、不准",
+        "note": "核心同源动词"
+      },
+      {
+        "word": "interdit",
+        "zh": "被禁止的",
+        "note": "常用形容词（Il est interdit de…）"
+      },
+      {
+        "word": "dire",
+        "zh": "说",
+        "note": "底层词源动词（dīcere）"
+      }
+    ]
+  },
+  "intérêt": {
+    "breakdown": {
+      "formula": "拉丁语 interest（inter 在其中 + est 在 → 「身在其中、攸关切身」）→ 古法语 interest → 脱落 s 戴尖帽 ê 成 un intérêt",
+      "latin": "拉丁语动词短语 interest（「此事关系重大、与我有关」直接名词化！）",
+      "parts": [
+        {
+          "piece": "inté-",
+          "meaning": "在……之中（inter-）",
+          "en": "inter-"
+        },
+        {
+          "piece": "-rêt",
+          "meaning": "存在、身处（拉丁语 est → 尖帽 ê 标示脱落的 s）",
+          "en": "-rest (interest)"
+        }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "interest",
+        "note": "尖帽规则秒配对：把 intérêt 里的 ê 还原成 es → interest！和英语一样，从「与我切身有关」生出三大义项：兴趣、利益/好处、银行利息！"
+      }
+    ],
+    "memoryImage": "一件事「与你切身相干（inter-est）」：心里好奇想看就是「兴趣（un centre d’intérêt 兴趣爱好）」，对你有利划算就是「利益/意义（Quel est l’intérêt ? 有啥意义？）」；银行钱生钱的收益就是「利息（un taux d’intérêt 利率）」！",
+    "simpleTip": "阳性名词（un intérêt）；极地道口语句型：avoir intérêt à + 不定式 = 「最好还是……（为了自身利益）」（Tu as intérêt à partir tôt 你最好早点出发！）。",
+    "family": [
+      {
+        "word": "intéresser",
+        "zh": "使感兴趣；s’intéresser à 对……感兴趣",
+        "note": "高频同源动词"
+      },
+      {
+        "word": "intéressant",
+        "zh": "有趣的、划算的",
+        "note": "同源核心形容词"
+      }
+    ]
+  },
+  "intérieur": {
+    "breakdown": {
+      "formula": "拉丁语 interior（更靠里的，比较级）→ 法语 intérieur（内部的；里面、室内）",
+      "latin": "拉丁语 interior（往里边的，反义 exterior → extérieur）",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "interior / inside",
+        "note": "完全同源！英语说 inside，法语最常用 à l’intérieur (de)（在……里面）；另外法国政府的 ministère de l’Intérieur 就是「内政部」！"
+      }
+    ],
+    "memoryImage": "推开门跨进屋里就是 à l’intérieur（在室内/里面），门外露台则是 à l’extérieur（在室外/外面）；走进别人家赞美装修品味，可以说 « Quel bel intérieur ! »（室内布置真美！）。",
+    "simpleTip": "作名词阳性（un intérieur / à l’intérieur de 在……内部），作形容词阴性加 e（intérieure：la cour intérieure 内院、la paix intérieure 内心平静）。",
+    "family": [
+      {
+        "word": "extérieur",
+        "zh": "外部的；外面、室外",
+        "note": "直接反义搭档（à l’extérieur）"
+      },
+      {
+        "word": "dedans",
+        "zh": "在里面（副词）",
+        "note": "日常不接宾语时的短副词"
+      },
+      {
+        "word": "interne",
+        "zh": "内部的、体内的",
+        "note": "同源词根形容词"
+      }
+    ]
+  },
+  "internet": {
+    "breakdown": {
+      "formula": "英语 Internet（inter- 互联 + net 网络）→ 借入法语 Internet / l’Internet",
+      "latin": "20 世纪后期借自英语 interconnected network 缩合词",
+      "parts": [
+        {
+          "piece": "inter-",
+          "meaning": "互相、之间",
+          "en": "inter-"
+        },
+        {
+          "piece": "-net",
+          "meaning": "网络",
+          "en": "net"
+        }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "Internet",
+        "note": "日常法语里经常不加冠词直接说 sur Internet（在网上，注意用介词 sur 而不是 dans！）和 avoir Internet（家里通了网），大小写（Internet / internet）目前都常见。"
+      }
+    ],
+    "memoryImage": "法语上网冲浪最常挂嘴边的短语：chercher sur Internet（在网上查）、un site Internet（网站）、une connexion Internet（网络连接）——牢记介词是 sur（像把网页摊在桌面上一样）！",
+    "simpleTip": "阳性名词，日常多省冠词：sur Internet（在网上）、un site Internet（网站）、un internaute（网民）。",
+    "family": [
+      {
+        "word": "un site",
+        "zh": "网站（un site Internet）；景点",
+        "note": "高频搭配名词"
+      },
+      {
+        "word": "une connexion",
+        "zh": "网络连接",
+        "note": "高频搭配名词"
+      },
+      {
+        "word": "numérique",
+        "zh": "数字的、数码的",
+        "note": "法语官方对应 digital 的标准词"
+      }
+    ]
+  },
+  "intrus": {
+    "breakdown": {
+      "formula": "in-（向里）+ trus-（推挤，拉丁语 trūdere）→ 硬挤进来格格不入的人或物 → un intrus（闯入者；异类词）",
+      "latin": "拉丁语 intrūsus（未经允许挤进去的）",
+      "parts": [
+        {
+          "piece": "in-",
+          "meaning": "向内",
+          "en": "in-"
+        },
+        {
+          "piece": "-trus",
+          "meaning": "推挤（拉丁语 trūdere）",
+          "en": "intrude / protrude"
+        }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "intruder / odd one out",
+        "note": "与英语 intruder（闯入者）同源！在法语教材和 DELF 考试题里，它有句经典指令几乎人人都遇过：« Chassez l’intrus ! »（把混进来的那个「异类/不同类词」找出来踢掉！）"
+      }
+    ],
+    "memoryImage": "一行四个词里混进一个格格不入的「不速之客」（例如 pomme, poire, fraise, chaise）——那个硬挤（in-trus）进水果堆的椅子就是 l’intrus！",
+    "simpleTip": "阳性 un intrus（词尾 s 静音读 [ɛ̃.tʁy]），阴性 une intruse；法语作业题常见指令：Trouvez / Chassez l’intrus（找出不同类的一项）。",
+    "family": [
+      {
+        "word": "entrer",
+        "zh": "进入",
+        "note": "语义相关动词"
+      }
+    ]
+  },
+  "italie": {
+    "breakdown": {
+      "formula": "拉丁语 Ītalia → 法语 l’Italie（意大利）",
+      "latin": "拉丁语 Ītalia（古意大利半岛国名）",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "Italy",
+        "note": "以 -e 结尾的典型阴性国名（l’Italie），所以去/在意大利一律用 en Italie，来自意大利一律用 d’Italie（不加冠词）！"
+      }
+    ],
+    "memoryImage": "法语地理国名黄金规律的模范生：阴性以元音开头 → 独用带省音冠词 l’Italie，表示「在/去」直接 en Italie，表示「来自」直接 d’Italie！",
+    "simpleTip": "阴性国名（l’Italie）；说「去意大利旅游」用 aller en Italie，「意大利的奶酪」用 du fromage d’Italie。",
+    "family": [
+      {
+        "word": "italien",
+        "zh": "意大利的；意大利语；意大利人",
+        "note": "对应语言、形容词与国籍词"
+      },
+      {
+        "word": "la France",
+        "zh": "法国",
+        "note": "同为阴性邻国国名（en France）"
+      }
+    ]
+  },
+  "italien": {
+    "breakdown": {
+      "formula": "Itali(e)（意大利）+ -ien（表示国籍/语言的后缀）→ italien（阴性 italienne）",
+      "latin": "由国名 Italie 派生；遵循 -ien → 阴性双写 n 加 e（-ienne）的铁律！",
+      "parts": [
+        {
+          "piece": "Itali-",
+          "meaning": "意大利",
+          "en": "Italy"
+        },
+        {
+          "piece": "-ien",
+          "meaning": "国籍/语言后缀（阴性 -ienne）",
+          "en": "-ian"
+        }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "Italian",
+        "note": "同源对应，遵循法语通用大小写铁律：形容词和语言小写（la cuisine italienne, parler italien），指「意大利人」作名词才大写（un Italien, une Italienne）！"
+      }
+    ],
+    "memoryImage": "看阴性变身：italien（阳性鼻音 [jɛ̃]）→ italienne（阴性双写 n 开口读 [jɛn]），和 canadien/canadienne、parisien/parisienne 完全同一套节奏！",
+    "simpleTip": "大小写分工：l’italien（意大利语，小写）、un film italien（形容词，小写）、un Italien / une Italienne（意大利人，大写）。",
+    "family": [
+      {
+        "word": "l’Italie",
+        "zh": "意大利",
+        "note": "国名原词"
+      },
+      {
+        "word": "français",
+        "zh": "法国的；法语；法国人",
+        "note": "同套大小写规则参照词"
+      }
+    ]
+  },
+  "jambe": {
+    "breakdown": {
+      "formula": "晚期拉丁语 gamba（马腿、蹄关节）→ 古法语 jambe → 法语 une jambe（人的腿）",
+      "latin": "晚期拉丁语 gamba（源自希腊语 kampḗ「弯曲处」；意大利语至今叫 gamba！）",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "jambon / gambit / leg",
+        "note": "超好玩联想！法国人每天三明治里夹的 le jambon（火腿）字面就是「大猪腿（jambe + -on）」！国际象棋的 gambit（弃兵开局，源自意大利语「绊腿一脚」）也出自同一词根 gamba！"
+      }
+    ],
+    "memoryImage": "记住 jambe（腿）→ jambon（火腿），一辈子忘不掉！长途火车坐麻了想下车活动一下筋骨，法语说 se dégourdir les jambes（溜达溜达伸伸腿）；两条腿跑得飞快则是 courir à toutes jambes！",
+    "simpleTip": "阴性名词（une jambe）；人体「腿」用 une jambe（从臀到脚），动物食用腿/鸡腿用 une cuisse，而家具桌腿、椅腿则用 un pied（un pied de table，不用 jambe）！",
+    "family": [
+      {
+        "word": "un pied",
+        "zh": "脚；桌椅腿",
+        "note": "人体下肢配对词，注意家具腿用 pied 不用 jambe"
+      },
+      {
+        "word": "un bras",
+        "zh": "手臂",
+        "note": "四肢配对词"
+      },
+      {
+        "word": "un pantalon",
+        "zh": "长裤",
+        "note": "une jambe de pantalon（裤腿）"
+      }
+    ]
+  },
+  "jardin": {
+    "breakdown": {
+      "formula": "古法兰克语 *gardō（围起来的院子/园地）+ 指小后缀 -in → 古法语 jardin → 法语 un jardin（花园、公园、菜园）",
+      "latin": "日耳曼语借词（与英语 garden、yard 完全同源！法兰克语 g- 在 a 前规律变为法语 j-！）",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "garden / yard",
+        "note": "完美展示法英音变规律（g- ↔ j-）：法语 jardin ↔ 英语 garden！注意在巴黎，大型古典园林公园也常叫 Jardin（如 le Jardin du Luxembourg 卢森堡公园、le Jardin des Tuileries 杜乐丽花园）！"
+      }
+    ],
+    "memoryImage": "院子里种满花草的私家小花园（un petit jardin），周末带本书去坐绿色铁椅晒太阳的巴黎卢森堡公园（le Jardin du Luxembourg），还有心灵深处不想示人的秘密角落——son jardin secret（内心小秘密花园）！",
+    "simpleTip": "阳性名词（un jardin）；超美地道表达：avoir son jardin secret（保留自己的小秘密/私密内心世界）；un jardin public（公共花园/公园）。",
+    "family": [
+      {
+        "word": "un parc",
+        "zh": "公园",
+        "note": "近义词：parc 偏大型开阔绿地，jardin 偏花草庭院或法式古典园林"
+      },
+      {
+        "word": "une fleur",
+        "zh": "花",
+        "note": "花园核心关联词"
+      }
+    ]
+  },
+  "jeudi": {
+    "breakdown": {
+      "formula": "拉丁语 Jovis diēs（众神之王朱庇特/木星之日）→ 古法语 juesdi / jeudi → 法语 jeudi（星期四）",
+      "latin": "拉丁语 Jovis（主神 Jupiter 属格）+ diēs（日；法语周一到周六的 -di 全是拉丁语 diēs！）",
+      "parts": [
+        {
+          "piece": "jeu-",
+          "meaning": "朱庇特/木星（Jovis）",
+          "en": "Jupiter / Jove"
+        },
+        {
+          "piece": "-di",
+          "meaning": "日（拉丁语 diēs）",
+          "en": "-day"
+        }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "Thursday / Jupiter",
+        "note": "东西方神话一一对应！罗马主神雷神是朱庇特（Jovis → jeudi），北欧日耳曼雷神是索尔（Thor → Thursday），连中文「木曜日」都是同一颗木星！"
+      }
+    ],
+    "memoryImage": "法语七天全藏着罗马星神密码：lundi（月）mardi（火）mercredi（水）jeudi（木星/朱庇特） vendredi（金）samedi（土）dimanche（主日）！记住法语星期一律阳性且首字母小写！",
+    "simpleTip": "阳性名词，首字母小写！关键语法区别：jeudi（无冠词）= 这个/下个周四（一次）；le jeudi（加定冠词 le）= 每周四（习惯性重复：Le jeudi, j’ai cours de français）！",
+    "family": [
+      {
+        "word": "lundi",
+        "zh": "星期一（月亮之日）",
+        "note": "同系列 -di 星期名词"
+      },
+      {
+        "word": "mercredi",
+        "zh": "星期三（水星之日）",
+        "note": "前一天"
+      },
+      {
+        "word": "vendredi",
+        "zh": "星期五（金星之日）",
+        "note": "后一天"
+      }
+    ]
+  },
+  "jour": {
+    "breakdown": {
+      "formula": "拉丁语 diurnum（白天的，源自 diēs 日）→ 古法语 jor → 法语 un jour（一天、白天、某天）",
+      "latin": "拉丁语 diurnus（白昼的；与英语 journal 同源！）",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "day / journal / sojourn",
+        "note": "英语 journal（日报/日记）和 sojourn（旅居数日）全借自法语 jour 家族！记住法语双胞胎分工：un jour 用于计数、日期和「白天（反义 nuit）」，une journée 强调这一整天里经历的内容与长度！"
+      }
+    ],
+    "memoryImage": "数字倒计时用 trois jours（三天），天亮了叫 il fait jour（天亮了），更新跟上最新进度叫 être à jour（跟上最新），充满憧憬说 un jour（总有一天）！",
+    "simpleTip": "阳性名词（un jour）；必背黄金对比：数天数（trois jours）、说每天（tous les jours）、某天（un jour）用 jour；强调一整天过得怎样（Bonne journée ! / toute la journée）用 journée！",
+    "family": [
+      {
+        "word": "une journée",
+        "zh": "一天（强调过程与时段感受）",
+        "note": "核心配对阴性词（-ée 表容纳时段）"
+      },
+      {
+        "word": "un journal",
+        "zh": "报纸；日记；新闻节目",
+        "note": "每日出版/记录之物"
+      },
+      {
+        "word": "toujours",
+        "zh": "总是；仍然",
+        "note": "tous + jours"
+      },
+      {
+        "word": "bonjour",
+        "zh": "你好",
+        "note": "bon + jour"
+      }
+    ]
+  },
+  "journal": {
+    "breakdown": {
+      "formula": "jour（日）+ -al（……的）→ 拉丁语 diurnālis（每日的）→ un journal（报纸、日记、每日新闻）",
+      "latin": "拉丁语 diurnālis（按日进行的→日报/日记）",
+      "parts": [
+        {
+          "piece": "journ-",
+          "meaning": "日、每天（jour）",
+          "en": "day / journey"
+        },
+        {
+          "piece": "-al",
+          "meaning": "阳性名词后缀（复数 -aux）",
+          "en": "-al"
+        }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "journal / newspaper / diary",
+        "note": "英语借自法语 journal，但注意：法语最日常的「报纸（newspaper）」就叫 un journal（复数 des journaux），写给自己的「日记」叫 un journal intime，晚上八点的电视新闻则叫 le journal télévisé（简称 le JT）！"
+      }
+    ],
+    "memoryImage": "一词三用全凭「每天（jour）记一次」串起来：早起报亭买一份「日报（un journal）」，晚上打开电视看八点档「每日新闻（le journal de 20 heures）」，睡前翻开本子写两行「私密日记（un journal intime）」！",
+    "simpleTip": "阳性名词，不规则复数：un journal → des journaux；记住 un journal intime = 日记本，le journal télévisé (JT) = 电视新闻。",
+    "family": [
+      {
+        "word": "un / une journaliste",
+        "zh": "记者",
+        "note": "为报刊媒体采写新闻的人"
+      },
+      {
+        "word": "un jour",
+        "zh": "天、日子",
+        "note": "核心词源名词"
+      },
+      {
+        "word": "la presse",
+        "zh": "报刊、新闻界",
+        "note": "行业集合词"
+      }
+    ]
+  },
+  "journée": {
+    "breakdown": {
+      "formula": "jour（白天/天）+ -ée（表示一整段容纳其中的时间或内容）→ une journée（一整天）",
+      "latin": "法语派生：jour + 阴性后缀 -ée（同套还有 an→année, matin→matinée, soir→soirée！）",
+      "parts": [
+        {
+          "piece": "journ-",
+          "meaning": "白天、一天（jour）",
+          "en": "day"
+        },
+        {
+          "piece": "-ée",
+          "meaning": "表完整时段/容量的阴性后缀",
+          "en": "-ful / duration"
+        }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "journey / day (duration)",
+        "falseFriend": true,
+        "note": "⚠️ 经典假朋友！英语 journey（旅程）原本借自古法语 journée（「一整天能走完的路程」），但现代法语 une journée 绝不是「旅行（un voyage）」，它只指「一整天、白天的时光」！"
+      }
+    ],
+    "memoryImage": "记住法语时间后缀 -ée 的魔力：它像一个装满经历和情绪的大篮子！所以道别祝人家今天过得开心说 Bonne journée !（绝不说 Bon jour 道别），说忙了一整天说 toute la journée！",
+    "simpleTip": "阴性名词（une journée）；见面倒打招呼用 Bonjour !，分别祝今天愉快必须用 Bonne journée !；别把它当成英语 journey（旅行是 un voyage）！",
+    "family": [
+      {
+        "word": "un jour",
+        "zh": "一天（计数/日期）",
+        "note": "基础计数配对词"
+      },
+      {
+        "word": "une matinée",
+        "zh": "一整个上午",
+        "note": "同模式 -ée 时段词"
+      },
+      {
+        "word": "une soirée",
+        "zh": "一整个晚上；晚会",
+        "note": "同模式 -ée 时段词"
+      },
+      {
+        "word": "une année",
+        "zh": "一整年",
+        "note": "同模式 -ée 时段词"
+      }
+    ]
+  },
+  "juin": {
+    "breakdown": {
+      "formula": "拉丁语 Iūnius（罗马天后朱诺 Juno 之月）→ 法语 juin（六月）",
+      "latin": "拉丁语 Iūnius mēnsis（六月）",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "June",
+        "note": "同源！发音要留神鼻化元音：juin 读 [ʒɥɛ̃]（先撮口滑过 [ʒɥ]，落进鼻元音 [ɛ̃]，单音节一气呵成）！"
+      }
+    ],
+    "memoryImage": "六月 21 日夏至那天，全法国街头巷尾免费开唱的「音乐节（la Fête de la musique）」就在 en juin！记住法语月份全阳性、首字母全小写。",
+    "simpleTip": "阳性名词，首字母小写；表达「在六月」说 en juin 或 au mois de juin；和七月 juillet 一起配对记。",
+    "family": [
+      {
+        "word": "mai",
+        "zh": "五月",
+        "note": "前一个月"
+      },
+      {
+        "word": "juillet",
+        "zh": "七月",
+        "note": "后一个月"
+      },
+      {
+        "word": "un été",
+        "zh": "夏天",
+        "note": "六月下旬步入夏季"
+      }
+    ]
+  },
+  "jus": {
+    "breakdown": {
+      "formula": "拉丁语 iūs（肉汁、汤卤）→ 法语 un jus（果汁、肉汁、液体）",
+      "latin": "拉丁语 iūs（食材榨出或熬出的原汁）",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "juice / au jus",
+        "note": "完全同源！英语 juice 直接借自古法语 jus，美式牛排菜单上的 au jus（配原味肉汁）更是直接沿用法语！"
+      }
+    ],
+    "memoryImage": "早餐一杯鲜榨橙汁（un jus d’orange 词尾 s 平时静音，读 [ʒy]！），厨师浇在烤肉上的醇香肉汁（le jus de cuisson），甚至法语老口语还管黑咖啡和电力也戏称 le jus（没电了 = plus de jus）！",
+    "simpleTip": "阳性名词，单复数同形（un jus / deux jus），词尾 s 不发音读 [ʒy]！点单常用：un jus d’orange / un jus de pomme / un jus de fruits。",
+    "family": [
+      {
+        "word": "un fruit",
+        "zh": "水果",
+        "note": "黄金搭档 un jus de fruits"
+      },
+      {
+        "word": "une orange",
+        "zh": "橙子",
+        "note": "早餐最常见 un jus d’orange"
+      }
+    ]
+  },
+  "kilo": {
+    "breakdown": {
+      "formula": "希腊语 khílioi（一千）→ 法国大革命公制新词 kilogramme（千克）的日常截短 → un kilo（公斤）",
+      "latin": "1795 年法国大革命制定公制单位时，将希腊语「千（kilo-）」与「克（gramme）」组合创造并推广至全世界！",
+      "parts": [
+        {
+          "piece": "kilo-",
+          "meaning": "一千（希腊语 khílioi）",
+          "en": "kilo-"
+        }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "kilo / kilogram",
+        "note": "公制单位的法语原产词汇！买菜称重几乎全用简称 un kilo de + 名词（un kilo de pommes 一公斤苹果），很少说全称 kilogramme。"
+      }
+    ],
+    "memoryImage": "去法国集市买菜必用句型：Je voudrais un kilo de tomates / un demi-kilo de fraises（我要一公斤番茄 / 半公斤草莓）——记住和数量词一样，后面的名词用无冠词 de 连接！",
+    "simpleTip": "阳性名词（un kilo / deux kilos），接商品必用 un kilo de + 无冠词名词（un kilo de cerises）。",
+    "family": [
+      {
+        "word": "un kilomètre",
+        "zh": "公里、千米",
+        "note": "同含公制前缀 kilo-（一千）"
+      },
+      {
+        "word": "un gramme",
+        "zh": "克（重量单位）",
+        "note": "原全称 kilogramme 的基础单位"
+      }
+    ]
+  },
+  "kilomètre": {
+    "breakdown": {
+      "formula": "kilo-（一千，希腊语 khílioi）+ mètre（米，希腊语 métron 尺/度量）→ un kilomètre（千米、公里）",
+      "latin": "同样诞生于 1795 年法国大革命公制改革的标准长度单位",
+      "parts": [
+        {
+          "piece": "kilo-",
+          "meaning": "一千",
+          "en": "kilo-"
+        },
+        {
+          "piece": "-mètre",
+          "meaning": "米、度量单位",
+          "en": "meter"
+        }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "kilometer / kilometre",
+        "note": "拼写中带左斜重音 è（kilomètre），简称 km；在欧洲公路和徒步路标上全按公里算（à cinq kilomètres d’ici 离这儿五公里）。"
+      }
+    ],
+    "memoryImage": "一千步大跨步（kilo + mètre）量出公路上的 1 km，车速表上写着 km/h（kilomètres à l’heure / kilomètres par heure 每小时公里）！",
+    "simpleTip": "阳性名词（un kilomètre）；表达距离常用 à + 数字 + kilomètres de（Le lac est à dix kilomètres du village）。",
+    "family": [
+      {
+        "word": "un mètre",
+        "zh": "米（长度单位）",
+        "note": "基础长度词"
+      },
+      {
+        "word": "un kilo",
+        "zh": "公斤、千克",
+        "note": "同含 kilo- 前缀"
+      }
+    ]
+  },
+  "lac": {
+    "breakdown": {
+      "formula": "拉丁语 lacus（湖泊、蓄水池）→ 法语 un lac",
+      "latin": "拉丁语 lacus（内陆湖泊）",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "lake",
+        "note": "完全同源！法语比英语短一个字母，词尾 c 清晰发音 [lak]（绝不静音！），法国著名的阿讷西湖就是 le lac d’Annecy！"
+      }
+    ],
+    "memoryImage": "阿尔卑斯群山怀抱里一面碧蓝如镜的湖水（au bord du lac 在湖边、faire le tour du lac 绕湖散步）——记住发音结尾干脆利落收在 [k] 音：[lak]！",
+    "simpleTip": "阳性名词（un lac），词尾 c 发音 [lak]；高频搭配：au bord du lac（在湖边）、se baigner dans le lac（在湖里游泳）。",
+    "family": [
+      {
+        "word": "une rivière",
+        "zh": "河流（支流）",
+        "note": "内陆水体相关词"
+      },
+      {
+        "word": "la mer",
+        "zh": "海、海洋",
+        "note": "水体对比词"
+      }
+    ]
+  },
+  "lait": {
+    "breakdown": {
+      "formula": "拉丁语 lac, lactem（乳汁、牛奶）→ 古法语 lait → 法语 le lait",
+      "latin": "拉丁语 lac, lactis（乳汁；意大利语 latte、西语 leche 均出自同一词！）",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "latte / lactose / milk",
+        "note": "咖啡店里的 latte（意大利语牛奶）和英语 lactose（乳糖）全与法语 lait 同源于拉丁语 lact-！法语点拿铁/奶咖就叫 un café au lait！"
+      }
+    ],
+    "memoryImage": "早餐碗里热腾腾的牛奶咖啡（un café au lait），超市货架上的乳制品区（les produits laitiers），还有植物奶（du lait d’amande 杏仁奶、du lait de soja 豆奶）——全用阳性词 le lait（词尾 t 不发音读 [lɛ]）！",
+    "simpleTip": "阳性名词，词尾 t 不发音 [lɛ]；喝点牛奶用部分冠词 du lait，咖啡加奶叫 un café au lait，牛奶巧克力叫 du chocolat au lait。",
+    "family": [
+      {
+        "word": "laitier",
+        "zh": "乳制品的、产奶的",
+        "note": "常见于 un produit laitier（乳制品）"
+      },
+      {
+        "word": "un produit laitier",
+        "zh": "乳制品",
+        "note": "高频饮食分类词组"
+      },
+      {
+        "word": "un fromage",
+        "zh": "奶酪",
+        "note": "乳制品核心成员"
+      },
+      {
+        "word": "un yaourt",
+        "zh": "酸奶",
+        "note": "乳制品核心成员"
+      }
+    ]
+  },
+  "langage": {
+    "breakdown": {
+      "formula": "langue（语言、舌头）+ -age（体系、行为集合后缀）→ un langage（语言能力、表达方式、符号/编程语言）",
+      "latin": "古法语 langage（由 langue 派生，后借入英语拼作 language！）",
+      "parts": [
+        {
+          "piece": "lang-",
+          "meaning": "语言、舌头（langue）",
+          "en": "language / tongue"
+        },
+        {
+          "piece": "-age",
+          "meaning": "阳性集合/体系后缀",
+          "en": "-age"
+        }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "language",
+        "falseFriend": true,
+        "note": "⚠️ 高频细微假朋友！英语只有一个 language，法语却把 langue 和 langage 分得很清：具体哪一门外语（法语/中文/英语）必须用 une langue（parler trois langues，绝不说 trois langages！）；人类的语言能力、语体措辞（langage familier）、肢体语言（langage corporel）和计算机编程语言（langage de programmation）才用 un langage！"
+      }
+    ],
+    "memoryImage": "画一道清晰的分界线：护照和地图上的各民族语言叫 une langue（法语、汉语、母语）；抽象的表达系统、口语/书面语体风格、蜜蜂的舞蹈或 Python 代码才叫 un langage！",
+    "simpleTip": "阳性名词（所有 -age 词几乎都是阳性！）；记住绝不说 apprendre un langage étranger，学外语必说 apprendre une langue étrangère！",
+    "family": [
+      {
+        "word": "une langue",
+        "zh": "具体某门语言；舌头",
+        "note": "必须与 langage 清晰区分的词基"
+      },
+      {
+        "word": "un mot",
+        "zh": "词语、字",
+        "note": "语言构成单位"
+      }
+    ],
+    "contrast": {
+      "title": "une langue vs un langage（英语都叫 language！）",
+      "items": [
+        {
+          "fr": "une langue",
+          "zh": "具体一门语言；舌头",
+          "diff": "指法语、中文、英语等自然语言或人体舌头（parler deux langues；langue maternelle 母语）"
+        },
+        {
+          "fr": "un langage",
+          "zh": "语言能力、措辞语体、符号/编程语言",
+          "diff": "指表达方式或符号系统（langage familier 口语；langage corporel 肢体语言；langage informatique 编程语言）"
+        }
+      ]
+    }
+  },
+  "langue": {
+    "breakdown": {
+      "formula": "拉丁语 lingua（舌头 → 语言）→ 法语 une langue",
+      "latin": "拉丁语 lingua（舌头；与英语 tongue 同属远古印欧词根！）",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "language / bilingual / tongue",
+        "note": "英语 bilingual（双语的）和 linguistics（语言学）保留了拉丁词根 lingu-！法语和中文「舌头/口舌」一样，一词同时指嘴里的「舌头」和人类说的「语言」！"
+      }
+    ],
+    "memoryImage": "一幅妙趣横生的法语成语画：猜不出谜底干脆投降认输，法国人不说「我放弃」，而是说 Je donne ma langue au chat !（我把我的舌头给猫啦！）——既记住了「舌头」，也记住了「语言」！",
+    "simpleTip": "阴性名词（une langue）；高频搭配：une langue maternelle（母语）、une langue étrangère（外语）、une langue vivante（现代活语言）、avoir un mot sur le bout de la langue（话到嘴边却想不起来）。",
+    "family": [
+      {
+        "word": "un langage",
+        "zh": "语言能力、语体、编程语言",
+        "note": "必与 langue 辨析的派生词"
+      },
+      {
+        "word": "une langue maternelle",
+        "zh": "母语",
+        "note": "高频固定名词短语"
+      }
+    ]
+  },
+  "lecteur": {
+    "breakdown": {
+      "formula": "拉丁语 lēctor（朗读者、阅读者，源自 legere 阅读）→ 法语 un lecteur（读者；播放器/读卡器）",
+      "latin": "拉丁语 lēctor（读书之人；与 lire「读」同属 legere/lēct- 词根家族！）",
+      "parts": [
+        {
+          "piece": "lect-",
+          "meaning": "阅读（lire 的拉丁词干）",
+          "en": "lecture / legible"
+        },
+        {
+          "piece": "-teur",
+          "meaning": "阳性施事/设备后缀（阴性 -trice）",
+          "en": "-tor"
+        }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "reader / player / lecturer",
+        "falseFriend": true,
+        "note": "⚠️ 注意区别！英语 lecturer 是「大学讲师」，而现代法语 un lecteur / une lectrice 最核心的意思是「读者（les lecteurs d’un roman）」以及能读取数据的「播放器 / 读卡器 / 驱动器（un lecteur audio / lecteur de carte）」！"
+      }
+    ],
+    "memoryImage": "既指捧着纸质书沉浸其中的「读者（un grand lecteur 爱读书的人）」，又随着科技演化成替我们「读取」音乐、视频、芯片卡的电子设备（un lecteur audio 音频播放器、un lecteur de carte 读卡器）！",
+    "simpleTip": "阳性 un lecteur，阴性 une lectrice（-teur → -trice）；设备义常为阳性（un lecteur audio / MP3 / DVD）。",
+    "family": [
+      {
+        "word": "lire",
+        "zh": "阅读",
+        "note": "核心同源动词"
+      },
+      {
+        "word": "une lecture",
+        "zh": "阅读、读物",
+        "note": "同源抽象名词"
+      },
+      {
+        "word": "un livre",
+        "zh": "书",
+        "note": "语义核心搭档"
+      }
+    ]
+  }
+}

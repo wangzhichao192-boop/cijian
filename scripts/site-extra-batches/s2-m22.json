@@ -1,0 +1,178 @@
+[
+  {
+    "key": "assaisonner",
+    "lemma": "assaisonner",
+    "pos": "动词",
+    "referenceOnly": true,
+    "meaning": "给菜肴调味、加调料拌匀（源自古法语 a- + saison，本义「使食材进入恰当时令风味」，英语动词 season 亦借自此词）",
+    "fr": "Avant de servir, j’assaisonne la salade avec un peu d’huile d’olive, du vinaigre et une pincée de sel.",
+    "zh": "上桌前，我用一点橄榄油、醋和一撮盐把沙拉拌匀调味。",
+    "form": "assaisonne",
+    "forms": ["assaisonner", "assaisonne", "assaisonnes", "assaisonnons", "assaisonnez", "assaisonnent", "assaisonné", "assaisonnée"]
+  },
+  {
+    "key": "autoroute",
+    "lemma": "une autoroute",
+    "pos": "阴性名词",
+    "referenceOnly": true,
+    "meaning": "高速公路（由 auto- + route 构成；法国多数高速设有收费站 un péage，编号以 A 开头如 A6）",
+    "fr": "Pour gagner du temps jusqu’à Lyon, nous avons pris l’autoroute dès sept heures du matin.",
+    "zh": "为了早点赶到里昂，我们早上七点就上了高速公路。",
+    "form": "autoroute",
+    "forms": ["autoroute", "autoroutes"]
+  },
+  {
+    "key": "boulevard",
+    "lemma": "un boulevard",
+    "pos": "阳性名词",
+    "referenceOnly": true,
+    "meaning": "环城大道、宽阔通衢大街（源自荷兰语 bolwerk「堡垒」，原指拆除古城墙后修筑的宽阔林荫大道）",
+    "fr": "Le soir, les terrasses du grand boulevard s’animent dès la sortie des théâtres.",
+    "zh": "傍晚时分，剧场一散场，这条宽阔大道两旁的露天座就热闹起来。",
+    "form": "boulevard",
+    "forms": ["boulevard", "boulevards"]
+  },
+  {
+    "key": "brasserie",
+    "lemma": "une brasserie",
+    "pos": "阴性名词",
+    "referenceOnly": true,
+    "meaning": "法式全天候酒馆餐馆；啤酒厂（原指酿酒坊，现代街头指全天连续供应传统简餐与饮品的热闹大众餐馆）",
+    "fr": "À quinze heures, comme les petits restaurants étaient fermés, nous avons déjeuné dans une brasserie près de la gare.",
+    "zh": "下午三点小餐馆都打烊了，我们就在火车站附近的一家法式酒馆餐馆吃了午饭。",
+    "form": "brasserie",
+    "forms": ["brasserie", "brasseries"]
+  },
+  {
+    "key": "cycle",
+    "lemma": "un cycle",
+    "pos": "阳性名词",
+    "referenceOnly": true,
+    "meaning": "周期、循环；大学学习阶段；自行车类（源自古希腊语 kúklos「圆圈、轮子」，如 le cycle de l’eau 水循环）",
+    "fr": "En classe de sciences, les élèves étudient le cycle de l’eau et le rôle des nuages.",
+    "zh": "在科学课上，学生们正在学习水循环以及云层的作用。",
+    "form": "cycle",
+    "forms": ["cycle", "cycles"]
+  },
+  {
+    "key": "irrégulier",
+    "lemma": "irrégulier",
+    "pos": "形容词",
+    "referenceOnly": true,
+    "meaning": "不规则的、不规律的、时断时续的（阴性 irrégulière；否定前缀 ir- + régulier，语法中常见 un verbe irrégulier 不规则动词）",
+    "fr": "En français, aller et être sont deux verbes très fréquents mais complètement irréguliers.",
+    "zh": "在法语里，aller 和 être 是两个极高频但完全不规则的动词。",
+    "form": "irréguliers",
+    "forms": ["irrégulier", "irrégulière", "irréguliers", "irrégulières"]
+  },
+  {
+    "key": "promotion",
+    "lemma": "une promotion",
+    "pos": "阴性名词",
+    "referenceOnly": true,
+    "meaning": "促销特惠活动（口语常简称 une promo）；职场晋升；同届毕业生（源自拉丁语 prōmōtiō「向前推进」）",
+    "fr": "Cette semaine, le café en grains est en promotion au supermarché du quartier.",
+    "zh": "这周街区超市里的咖啡豆正在做特价促销。",
+    "form": "promotion",
+    "forms": ["promotion", "promotions"]
+  },
+  {
+    "key": "réaliste",
+    "lemma": "réaliste",
+    "pos": "形容词 / 名词",
+    "referenceOnly": true,
+    "meaning": "现实的、务实的、逼真的；现实主义者（由 réalité / réel + -iste 构成，如 un objectif réaliste 切实可行的目标）",
+    "fr": "Pour tenir sur la durée, il vaut mieux se fixer un rythme d’étude simple et réaliste.",
+    "zh": "为了能长期坚持下去，最好给自己定一个简单又切实可行的学习节奏。",
+    "form": "réaliste",
+    "forms": ["réaliste", "réalistes"]
+  },
+  {
+    "key": "reconditionner",
+    "lemma": "reconditionner",
+    "pos": "动词",
+    "referenceOnly": true,
+    "meaning": "翻新整备（二手电子设备/机械）；重新包装分装（由 re- + conditionner 构成）",
+    "fr": "Cette entreprise locale reconditionne des ordinateurs portables pour les revendre avec une garantie de deux ans.",
+    "zh": "这家本地企业翻新整备二手笔记本电脑，再附带两年质保重新出售。",
+    "form": "reconditionne",
+    "forms": ["reconditionner", "reconditionne", "reconditionnons", "reconditionnez", "reconditionnent", "reconditionné", "reconditionnée", "reconditionnés"]
+  },
+  {
+    "key": "république",
+    "lemma": "une république",
+    "pos": "阴性名词",
+    "referenceOnly": true,
+    "meaning": "共和国、共和政体（源自拉丁语 rēs pūblica「公共事务」，与 réalité 共享词根 rēs「事物」；大写 la République 常指法兰西共和国）",
+    "fr": "La devise de la République française est gravée sur la façade des mairies : Liberté, Égalité, Fraternité.",
+    "zh": "法兰西共和国的格言刻在市政厅外墙上：自由、平等、博爱。",
+    "form": "République",
+    "forms": ["république", "républiques", "République"]
+  },
+  {
+    "key": "restaurateur",
+    "lemma": "un restaurateur",
+    "pos": "阳性名词",
+    "referenceOnly": true,
+    "meaning": "餐馆老板、餐饮经营者；文物/古画修复师（阴性 une restauratrice；源自 restaurer「使恢复、修复」）",
+    "fr": "Ce jeune restaurateur choisit chaque matin ses légumes directement auprès des producteurs de la région.",
+    "zh": "这位年轻的餐馆老板每天清晨都直接向本地区的农户挑选蔬菜。",
+    "form": "restaurateur",
+    "forms": ["restaurateur", "restauratrice", "restaurateurs", "restauratrices"]
+  },
+  {
+    "key": "risotto",
+    "lemma": "un risotto",
+    "pos": "阳性名词",
+    "referenceOnly": true,
+    "meaning": "意式烩饭（借自意大利语 riso「大米」的派生词，与法语 le riz 同源于古希腊语 óruza）",
+    "fr": "Pour le dîner, il a mijoté un risotto crémeux aux champignons et au parmesan.",
+    "zh": "晚饭他小火慢炖了一锅浓郁顺滑的蘑菇帕玛森芝士意式烩饭。",
+    "form": "risotto",
+    "forms": ["risotto", "risottos"]
+  },
+  {
+    "key": "robotiser",
+    "lemma": "robotiser",
+    "pos": "动词",
+    "referenceOnly": true,
+    "meaning": "使机器人化、使（生产或流程）自动化（由 robot + -iser 构成，其中字母 t 清晰发音）",
+    "fr": "L’usine a décidé de robotiser les tâches les plus lourdes pour protéger la santé des ouvriers.",
+    "zh": "工厂决定将最繁重的工序自动化，以保护工人的身体健康。",
+    "form": "robotiser",
+    "forms": ["robotiser", "robotise", "robotisons", "robotisez", "robotisent", "robotisé", "robotisée", "robotisés"]
+  },
+  {
+    "key": "romantique",
+    "lemma": "romantique",
+    "pos": "形容词",
+    "referenceOnly": true,
+    "meaning": "浪漫的、富有诗意的；浪漫主义的（源于 roman「小说」，经英语 romantic 回借入法语）",
+    "fr": "Au coucher du soleil, une promenade le long de la Seine a toujours un charme très romantique.",
+    "zh": "日落时分沿着塞纳河散步，总是带着一种格外浪漫的韵味。",
+    "form": "romantique",
+    "forms": ["romantique", "romantiques"]
+  },
+  {
+    "key": "routine",
+    "lemma": "une routine",
+    "pos": "阴性名词",
+    "referenceOnly": true,
+    "meaning": "日常惯例、固定作息、千篇一律的生活套路（源自 route「路」，字面指「反复走熟的小路」）",
+    "fr": "Partir quelques jours à la montagne en hiver nous aide à casser la routine du quotidien.",
+    "zh": "冬天去山里住上几天，能帮我们打破日复一日的平淡日常。",
+    "form": "routine",
+    "forms": ["routine", "routines"]
+  },
+  {
+    "key": "tardif",
+    "lemma": "tardif",
+    "pos": "形容词",
+    "referenceOnly": true,
+    "meaning": "迟来的、晚到的、晚熟的（阴性 tardive；与 tard「晚」及 retard「迟到」同源于拉丁语 tardus）",
+    "fr": "En avril, une gelée tardive a malheureusement abîmé une partie des arbres fruitiers.",
+    "zh": "四月份一场晚来的霜冻遗憾地冻伤了一部分果树。",
+    "form": "tardive",
+    "forms": ["tardif", "tardive", "tardifs", "tardives"]
+  }
+]

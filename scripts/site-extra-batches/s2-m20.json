@@ -1,0 +1,5 @@
+[
+  {"key":"populaire","lemma":"populaire","pos":"形容词","meaning":"大众的、受欢迎的、通俗的、平民的","fr":"Ce petit marché du dimanche est très populaire dans tout le quartier.","zh":"这个周日小集市在整个街区都很受欢迎。","form":"populaire","forms":["populaires"]},
+  {"key":"nuage","lemma":"un nuage","pos":"名词 (m.)","meaning":"云、云朵；一点儿（往茶里加一点奶 un nuage de lait）","fr":"De gros nuages gris arrivent par l’ouest avant l’orage.","zh":"暴风雨来临前，大片厚重的乌云正从西边飘来。","form":"nuages","forms":["nuages"]},
+  {"key":"poivron","lemma":"un poivron","pos":"名词 (m.)","meaning":"甜椒、彩椒（蔬菜，区别调味料 le poivre 胡椒）","fr":"J’ai coupé un poivron rouge et un poivron jaune pour la ratatouille.","zh":"我切了一个红彩椒和一个黄彩椒来做普罗旺斯炖菜。","form":"poivron","forms":["poivrons"]}
+]

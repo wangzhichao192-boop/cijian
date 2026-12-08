@@ -1,0 +1,411 @@
+{
+  "son": {
+    "pos": "限定词 / 阳性名词",
+    "connection": "同形异源的两个高频词：限定词 son（他的/她的）只随后面名词变性数（不随主人男女变）；名词 un son 则指声音或声响。",
+    "senses": [
+      {
+        "pos": "限定词",
+        "meaning": "他的、她的、它的（用于阳性单数或元音/哑音 h 开头的阴性单数名词前）",
+        "pattern": "son + 阳性单数名词 / 元音开头阴性单数名词（阴性 sa，复数 ses）",
+        "fr": "Elle range toujours son manteau et son écharpe dans l’entrée.",
+        "zh": "她总是把大衣和围巾收在玄关里。",
+        "form": "son"
+      },
+      {
+        "pos": "名词·阳性",
+        "meaning": "声音、声响、音量",
+        "pattern": "un son / monter ou baisser le son",
+        "fr": "Peux-tu baisser un peu le son de la radio, s’il te plaît ?",
+        "zh": "请问你能把收音机的音量调小一点吗？",
+        "form": "son"
+      }
+    ]
+  },
+  "sous": {
+    "pos": "介词",
+    "connection": "核心意象是「位于……下方」，从物理空间自然延伸到天气笼罩、条件制约与时间期限之内。",
+    "senses": [
+      {
+        "meaning": "在……下面、在……底下（物理位置）",
+        "pattern": "sous + 名词",
+        "fr": "Le chat adore dormir sous la grande table du salon.",
+        "zh": "猫特别喜欢睡在客厅大桌子底下。",
+        "form": "sous"
+      },
+      {
+        "meaning": "冒着（雨、雪）、在……笼罩下",
+        "pattern": "sous la pluie / sous le soleil / sous la neige",
+        "fr": "Nous avons couru sous la pluie jusqu’à l’entrée du métro.",
+        "zh": "我们冒着雨一路跑到地铁口。",
+        "form": "sous"
+      },
+      {
+        "meaning": "在……（条件/压力/名义）之下；在……（期限）之内",
+        "pattern": "sous pression / sous réserve de / sous huit jours",
+        "fr": "Vous recevrez une réponse officielle sous quelques jours.",
+        "zh": "您将在几天内收到正式回复。",
+        "form": "sous"
+      }
+    ]
+  },
+  "souvent": {
+    "pos": "副词",
+    "connection": "表示行为多次反复发生，常与 très / assez / le plus 搭配。",
+    "senses": [
+      {
+        "meaning": "经常、常常、多半",
+        "pattern": "动词 + souvent / le plus souvent（大多数时候）",
+        "fr": "Le samedi matin, nous allons souvent acheter des fruits au marché.",
+        "zh": "周六早上我们经常去集市买水果。",
+        "form": "souvent"
+      }
+    ]
+  },
+  "sur": {
+    "pos": "介词",
+    "connection": "核心意象是「落在表面或上方」：延伸为「在网络/媒体平台上」「关于某主题」「朝向某方向」以及「在总数中占多少比例」。",
+    "senses": [
+      {
+        "meaning": "在……上面、落在表面上",
+        "pattern": "sur + 名词（表面、街道、楼层）",
+        "fr": "J’ai posé tes clés sur la petite table près de la porte.",
+        "zh": "我把你的钥匙放在门边小桌上了。",
+        "form": "sur"
+      },
+      {
+        "meaning": "关于、就……话题",
+        "pattern": "un livre / un film / une question sur + 主题",
+        "fr": "Elle prépare un exposé sur l’histoire du cinéma français.",
+        "zh": "她正在准备一个关于法国电影史的报告。",
+        "form": "sur"
+      },
+      {
+        "meaning": "在……（数字、平台、媒体）上；占……比例（多少分之几）",
+        "pattern": "sur Internet / sur dix（十分之……）",
+        "fr": "Neuf étudiants sur dix utilisent le bus ou le vélo chaque matin.",
+        "zh": "十分之九的学生每天早上坐公交或骑车。",
+        "form": "sur"
+      },
+      {
+        "meaning": "朝向、通向（窗户/门对着何处）",
+        "pattern": "donner sur + 地点",
+        "fr": "La fenêtre de ma chambre donne sur un petit jardin calme.",
+        "zh": "我卧室的窗户正对着一个小巧安静的花园。",
+        "form": "sur"
+      }
+    ]
+  },
+  "tard": {
+    "pos": "副词",
+    "connection": "描述一天钟点或时机偏后（强调「时间本身晚」，区别于表示「比约定晚」的 en retard）。",
+    "senses": [
+      {
+        "meaning": "晚、迟（钟点或阶段靠后）",
+        "pattern": "il est tard / rentrer tard / plus tard（以后、稍后）",
+        "fr": "Il est déjà tard, nous continuerons cette discussion plus tard.",
+        "zh": "时间已经很晚了，我们改天再接着聊吧。",
+        "form": "tard"
+      },
+      {
+        "meaning": "最迟、至晚；迟早",
+        "pattern": "au plus tard / tôt ou tard",
+        "fr": "Il faut envoyer ce formulaire vendredi soir au plus tard.",
+        "zh": "这份表格最迟周五晚上要发出去。",
+        "form": "tard"
+      }
+    ]
+  },
+  "te": {
+    "pos": "代词",
+    "connection": "紧贴动词前的第二人称单数非重读宾语代词，兼任直接宾语、间接宾语和反身代词。",
+    "senses": [
+      {
+        "meaning": "你（作直接或间接宾语，位于动词前）",
+        "pattern": "主语 + te (t’) + 动词",
+        "fr": "Je te prête ce roman avec plaisir, tu vas l’adorer.",
+        "zh": "我很乐意把这本小说借给你，你一定会超喜欢。",
+        "form": "te"
+      },
+      {
+        "meaning": "你自己（作代词式动词的反身代词）",
+        "pattern": "tu + te (t’) + 代词式动词",
+        "fr": "À quelle heure est-ce que tu te lèves le dimanche ?",
+        "zh": "你周日几点起床？",
+        "form": "te"
+      }
+    ]
+  },
+  "toi": {
+    "pos": "代词",
+    "connection": "第二人称单数重读代词，专门用于介词后、独立问答、强调以及肯定命令式。",
+    "senses": [
+      {
+        "meaning": "你（用于介词后或单独提问、强调）",
+        "pattern": "avec / pour / chez toi / Et toi ?",
+        "fr": "Je vais prendre un thé chaud, et toi, tu veux quelque chose ?",
+        "zh": "我要点一杯热茶，你呢，想喝点什么？",
+        "form": "toi"
+      },
+      {
+        "meaning": "你自己（用于代词式动词的肯定命令式）",
+        "pattern": "动词-toi !",
+        "fr": "Installe-toi confortablement, le dîner sera prêt dans cinq minutes.",
+        "zh": "你先舒舒服服坐下吧，晚饭五分钟就好。",
+        "form": "Installe-toi"
+      }
+    ]
+  },
+  "ton": {
+    "pos": "限定词 / 阳性名词",
+    "connection": "同形异源：限定词 ton（你的）按后面名词性数变 ton/ta/tes；名词 un ton 指说话语气、音调或色彩调子。",
+    "senses": [
+      {
+        "pos": "限定词",
+        "meaning": "你的（用于阳性单数或元音/哑音 h 开头的阴性单数名词前）",
+        "pattern": "ton + 名词（阴性 ta，复数 tes）",
+        "fr": "N’oublie pas ton parapluie ni ton écharpe avant de sortir.",
+        "zh": "出门前别忘了带你的雨伞和围巾。",
+        "form": "ton"
+      },
+      {
+        "pos": "名词·阳性",
+        "meaning": "语气、腔调；音调；色调",
+        "pattern": "sur un ton + 形容词 / donner le ton",
+        "fr": "Il nous a répondu sur un ton très calme et amical.",
+        "zh": "他用非常平静友好的语气回答了我们。",
+        "form": "ton"
+      }
+    ]
+  },
+  "tôt": {
+    "pos": "副词",
+    "connection": "标定事件在时间轴上靠前，常与 plus / trop / assez / le plus 搭配。",
+    "senses": [
+      {
+        "meaning": "早、提早（时间点靠前）",
+        "pattern": "se lever tôt / plus tôt（更早）/ au plus tôt（尽早）",
+        "fr": "Nous partons très tôt demain matin pour éviter la foule.",
+        "zh": "我们明天一大早就出发，避开人潮。",
+        "form": "tôt"
+      }
+    ]
+  },
+  "toujours": {
+    "pos": "副词",
+    "connection": "字面「每一天（tous jours）」分出两大主线：反复不停就是「总是」，延续到眼下还没结束就是「仍然」。",
+    "senses": [
+      {
+        "meaning": "总是、一直、一向",
+        "pattern": "动词 + toujours / pour toujours（永远）",
+        "fr": "Elle garde toujours un petit carnet dans la poche de sa veste.",
+        "zh": "她外套口袋里总是放着一个小笔记本。",
+        "form": "toujours"
+      },
+      {
+        "meaning": "仍然、还是、依旧（状态延续至今）",
+        "pattern": "主语 + 动词 + toujours",
+        "fr": "Est-ce que tu habites toujours dans le même quartier à Lyon ?",
+        "zh": "你现在仍然住在里昂同一个街区吗？",
+        "form": "toujours"
+      }
+    ]
+  },
+  "tout": {
+    "pos": "限定词 / 代词 / 副词",
+    "connection": "统一围绕「完整、全部」展开：限定名词时区分「整个（单数）」与「所有（复数）」，作代词指「一切/大家」，作副词则表「完全、非常」。",
+    "senses": [
+      {
+        "pos": "限定词",
+        "meaning": "整个的、全……的（接单数名词，需变 tout / toute）",
+        "pattern": "tout le / toute la + 单数名词",
+        "fr": "Il a neigé doucement pendant toute la matinée.",
+        "zh": "整个上午都在轻轻下雪。",
+        "form": "toute"
+      },
+      {
+        "pos": "限定词",
+        "meaning": "所有的、每隔……的（接复数名词，变 tous / toutes）",
+        "pattern": "tous les / toutes les + 复数名词（s 不发音）",
+        "fr": "Je prends le bus tous les matins à huit heures.",
+        "zh": "我每天早上八点坐公交车。",
+        "form": "tous"
+      },
+      {
+        "pos": "代词",
+        "meaning": "一切、全部（tout）；所有人、大家（tous，读 /tus/）",
+        "pattern": "Tout va bien / Ils sont tous là",
+        "fr": "Ne t’inquiète pas, tout est déjà prêt pour le dîner.",
+        "zh": "别担心，晚饭的一切都已经准备好了。",
+        "form": "tout"
+      },
+      {
+        "pos": "副词",
+        "meaning": "完全、非常、很（修饰形容词/副词；阴性辅音前变 toute(s)）",
+        "pattern": "tout + 形容词/副词（如 tout simple / toute contente）",
+        "fr": "En ouvrant le paquet, elle était toute surprise et ravie.",
+        "zh": "打开包裹时，她又惊又喜。",
+        "form": "toute"
+      }
+    ]
+  },
+  "très": {
+    "pos": "副词",
+    "connection": "源自「超越界限」，专职给形容词、副词以及少量 avoir 感受短语加强程度。",
+    "senses": [
+      {
+        "meaning": "很、非常（修饰形容词或副词）",
+        "pattern": "très + 形容词 / 副词",
+        "fr": "Ce petit café est très calme et le pain y est très bon.",
+        "zh": "这家小咖啡馆很安静，那里的面包也很好吃。",
+        "form": "très"
+      },
+      {
+        "meaning": "非常（搭配 avoir faim / soif / froid / chaud / envie 等固定短语）",
+        "pattern": "avoir très + faim / froid / peur / envie",
+        "fr": "Après cette longue marche dans le vent, j’ai très faim.",
+        "zh": "迎着风走了这么久，我饿坏了。",
+        "form": "très"
+      }
+    ]
+  },
+  "trop": {
+    "pos": "副词",
+    "connection": "核心是「越过适度红线（过于、太多）」；日常口语中常夸张转为极度赞美「超级、太……了」。",
+    "senses": [
+      {
+        "meaning": "太、过于、过分（表超出合理限度）",
+        "pattern": "trop + 形容词/副词 / 动词 + trop",
+        "fr": "Ce café est encore trop chaud pour le boire tout de suite.",
+        "zh": "这杯咖啡还太烫，没法马上喝。",
+        "form": "trop"
+      },
+      {
+        "meaning": "太多（修饰名词，必须加 de 且不带冠词）",
+        "pattern": "trop de + 无冠词名词",
+        "fr": "Il y a trop de bruit dans cette rue le samedi soir.",
+        "zh": "周六晚上这条街上噪音太大了。",
+        "form": "trop"
+      },
+      {
+        "meaning": "（口语）超级、太……啦（表热烈赞叹）",
+        "pattern": "C’est trop bien / trop sympa / trop bon !",
+        "fr": "Ce gâteau maison au chocolat est trop bon !",
+        "zh": "这个自制巧克力蛋糕也太好吃了吧！",
+        "form": "trop"
+      }
+    ]
+  },
+  "un": {
+    "pos": "限定词 / 数词 / 代词",
+    "connection": "从数词「一」自然生出法语最基础的不定冠词「一个/一种」，并可加定冠词构成代词 l’un（其中一个）。",
+    "senses": [
+      {
+        "pos": "限定词",
+        "meaning": "一个、一种（阳性单数不定冠词；阴性 une，复数 des）",
+        "pattern": "un + 阳性单数名词",
+        "fr": "Nous avons trouvé un petit hôtel très agréable près du port.",
+        "zh": "我们在港口附近找到了一家很惬意的小旅馆。",
+        "form": "un"
+      },
+      {
+        "pos": "数词",
+        "meaning": "一（1，表精确数量；阴性 une）",
+        "pattern": "un / une + 单数名词（常与 deux, trois 对比）",
+        "fr": "Je voudrais juste un croissant et deux baguettes, s’il vous plaît.",
+        "zh": "请问我要一个可颂和两根法棍就行。",
+        "form": "un"
+      },
+      {
+        "pos": "代词",
+        "meaning": "其中一个、彼此（l’un… l’autre）",
+        "pattern": "l’un de + 复数名词 / l’un l’autre",
+        "fr": "C’est l’un des films français que je préfère.",
+        "zh": "这是我最喜欢的法国电影之一。",
+        "form": "un"
+      }
+    ]
+  },
+  "vers": {
+    "pos": "介词 / 阳性名词",
+    "connection": "介词源自「转向」，空间表「朝向大方向」，时间表「大约在某点左右」；同形名词 un vers 指「一行诗」。",
+    "senses": [
+      {
+        "pos": "介词",
+        "meaning": "朝、向（指向大体方向，不一定到达）",
+        "pattern": "marcher / regarder / se diriger vers + 地点",
+        "fr": "En fin d’après-midi, nous marchons lentement vers la plage.",
+        "zh": "傍晚时分我们慢慢朝海滩走去。",
+        "form": "vers"
+      },
+      {
+        "pos": "介词",
+        "meaning": "大约在、将近（用于钟点、年份或年龄）",
+        "pattern": "vers + 钟点 / 时间点（如 vers midi）",
+        "fr": "Le train arrive à la gare vers dix-huit heures.",
+        "zh": "火车大约在晚上六点到站。",
+        "form": "vers"
+      },
+      {
+        "pos": "名词·阳性",
+        "meaning": "诗行、诗句（诗歌里的一行）",
+        "pattern": "un vers / réciter des vers",
+        "fr": "J’ai encore en tête les premiers vers de ce vieux poème.",
+        "zh": "我脑子里还记得这首老诗的开头几句。",
+        "form": "vers"
+      }
+    ]
+  },
+  "vite": {
+    "pos": "副词",
+    "connection": "法语最口语利落的速度副词，永远只修饰动词（或作祈使催促），绝不直接修饰名词。",
+    "senses": [
+      {
+        "meaning": "快、迅速地、赶紧（修饰动作速度或时间流逝）",
+        "pattern": "动词 + vite / Plus vite ! / Vite !",
+        "fr": "Le week-end passe toujours trop vite quand on s’amuse bien avec ses amis !",
+        "zh": "和朋友玩得开心的时候，周末总是过得太快了！",
+        "form": "vite"
+      }
+    ]
+  },
+  "voici": {
+    "pos": "呈现词",
+    "connection": "字面「看这里」，用于展示眼前事物或引出下文即将展开的内容，也可带时间表「……以前/已经」。",
+    "senses": [
+      {
+        "meaning": "这是、这里是（递物、介绍或引出下文）",
+        "pattern": "Voici + 名词 / 代词 + voici",
+        "fr": "Voici la liste des livres que je te conseille pour cet été.",
+        "zh": "这是我推荐你今年夏天读的书单。",
+        "form": "Voici"
+      }
+    ]
+  },
+  "voilà": {
+    "pos": "呈现词 / 感叹词",
+    "connection": "字面「看那里」，日常口语极万能：指向某人某物、总结收尾「好了/就是这样」，或接时间表「已经过去……」。",
+    "senses": [
+      {
+        "meaning": "那就是、这就是、给你（指出人或物、递交物品）",
+        "pattern": "Voilà + 名词 / Le voilà（他来了）",
+        "fr": "Voilà votre café et votre verre d’eau, bonne journée !",
+        "zh": "这是您的咖啡和一杯水，祝您今天愉快！",
+        "form": "Voilà"
+      },
+      {
+        "meaning": "好了、搞定、就是这样（总结发言或完成动作）",
+        "pattern": "Et voilà ! / Voilà, c’est fini.",
+        "fr": "On ajoute un peu de sel, on mélange, et voilà, c’est prêt !",
+        "zh": "加点盐拌一拌，好了，大功告成！",
+        "form": "voilà"
+      },
+      {
+        "meaning": "已经过去……（相当于 il y a + 时间）",
+        "pattern": "Voilà + 时间段 + que + 从句",
+        "fr": "Voilà déjà deux ans que nous habitons dans ce quartier.",
+        "zh": "我们住在这个街区已经两年了。",
+        "form": "Voilà"
+      }
+    ]
+  }
+}

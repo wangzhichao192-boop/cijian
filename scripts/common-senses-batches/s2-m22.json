@@ -1,0 +1,604 @@
+{
+  "réalité": {
+    "pos": "阴性名词",
+    "connection": "源自拉丁语「事物（rēs）→ 真实存在」，核心指与幻想、理论相对的「客观现实」，进一步发展出高频口语短语 en réalité（其实、实际上），以及复数 les réalités（种种具体处境与国情）。",
+    "senses": [
+      {
+        "meaning": "现实、实际情况（客观存在，与幻想、梦想或虚拟世界相对）",
+        "pattern": "dans la réalité / faire face à la réalité（正视现实）/ la réalité virtuelle（虚拟现实）",
+        "fr": "Entre le projet idéal sur le papier et la réalité quotidienne, il y a souvent un grand écart.",
+        "zh": "纸面上的理想方案和日常实际情况之间，往往存在很大的差距。",
+        "form": "réalité"
+      },
+      {
+        "meaning": "实际上、其实（固定短语 en réalité，用于澄清误解或补充真相）",
+        "pattern": "en réalité / en toute réalité",
+        "fr": "Il a l’air très sérieux au premier abord, mais en réalité il adore faire des blagues.",
+        "zh": "他乍一看特别严肃，但其实特别爱开玩笑。",
+        "form": "réalité"
+      },
+      {
+        "meaning": "具体现实、客观处境、现状（常作复数 les réalités）",
+        "pattern": "les réalités du terrain / les réalités économiques / s’adapter aux réalités",
+        "fr": "Avant de décider, il faut écouter les habitants pour comprendre les réalités locales.",
+        "zh": "做决定之前，得先听听居民的意见，了解当地的真实处境。",
+        "form": "réalités"
+      }
+    ]
+  },
+  "reconditionnement": {
+    "pos": "阳性名词",
+    "connection": "由 re-（重新）+ conditionner（使处于适用状态、包装）+ -ment 构成，一指让二手电子设备重获新生的「翻新整备」，二指商品食品的「重新包装分装」。",
+    "senses": [
+      {
+        "meaning": "（二手电子产品、家电、机械设备的）翻新、整备",
+        "pattern": "le reconditionnement d’un téléphone / un atelier de reconditionnement / le marché du reconditionnement",
+        "fr": "Le reconditionnement des ordinateurs permet de réduire les déchets électroniques et de payer moins cher.",
+        "zh": "电脑翻新整备既能减少电子垃圾，又能让买家花更少的钱。",
+        "form": "reconditionnement"
+      },
+      {
+        "meaning": "（商品、食品、药品的）重新包装、再分装",
+        "pattern": "le reconditionnement des produits / le reconditionnement en petits paquets",
+        "fr": "Avant la vente en boutique, l’entrepôt s’occupe du reconditionnement du thé en sachets individuels.",
+        "zh": "上架门店销售前，仓库负责把茶叶重新分装成独立小包装。",
+        "form": "reconditionnement"
+      }
+    ]
+  },
+  "reconnaissance": {
+    "pos": "阴性名词",
+    "connection": "源自 reconnaître（再次认出、承认），四大高频义全由「认明并承认」生长而来：辨认脸庞或声音是「识别」，肯定价值或资质是「认可」，铭记他人恩情是「感激」，先去摸清陌生地形则是「侦察、勘察」。",
+    "senses": [
+      {
+        "meaning": "识别、辨认（含人脸识别、语音识别等技术义）",
+        "pattern": "la reconnaissance faciale / la reconnaissance vocale / un système de reconnaissance",
+        "fr": "Ce nouveau téléphone s’ouvre en une seconde grâce à la reconnaissance faciale.",
+        "zh": "这部新手机靠人脸识别一秒就能解锁。",
+        "form": "reconnaissance"
+      },
+      {
+        "meaning": "认可、承认、赏识（法律资质承认或社会职场肯定）",
+        "pattern": "la reconnaissance d’un diplôme / un manque de reconnaissance / la reconnaissance professionnelle",
+        "fr": "Après des années d’efforts discrets, elle a enfin obtenu la reconnaissance de toute son équipe.",
+        "zh": "经过多年默默努力，她终于赢得了整个团队的认可。",
+        "form": "reconnaissance"
+      },
+      {
+        "meaning": "感激、谢意（记住并感谢他人的帮助）",
+        "pattern": "en signe de reconnaissance（聊表谢意）/ avoir de la reconnaissance envers quelqu’un",
+        "fr": "Nous lui avons offert un bouquet de fleurs en signe de reconnaissance pour son aide précieuse.",
+        "zh": "我们送了她一束鲜花，以表达对她宝贵帮助的感激之情。",
+        "form": "reconnaissance"
+      },
+      {
+        "meaning": "侦察、勘察、提前踩点（军事、登山或路线考察）",
+        "pattern": "partir en reconnaissance / faire une reconnaissance du terrain",
+        "fr": "Les guides sont partis tôt en reconnaissance pour vérifier l’état du sentier après l’orage.",
+        "zh": "向导们一大早就去实地勘察，确认暴风雨后山路的通行状况。",
+        "form": "reconnaissance"
+      }
+    ]
+  },
+  "récupération": {
+    "pos": "阴性名词",
+    "connection": "核心意象是「把本该属于自己或差点浪费的东西重新收回来」：快递与物品的「取回」、废料雨水的「回收再利用」、运动劳累后的「体力恢复」和加班「补休」，以及舆论上的「借机利用」。",
+    "senses": [
+      {
+        "meaning": "取回、领取、找回（包裹、文件、遗失物或数据）",
+        "pattern": "la récupération d’un colis / un point de récupération / la récupération de données",
+        "fr": "Pour la récupération de votre colis en boutique, pensez à apporter une pièce d’identité.",
+        "zh": "到店领取包裹时，请记得带好身份证件。",
+        "form": "récupération"
+      },
+      {
+        "meaning": "（旧物、雨水、废料等的）回收、收集再利用",
+        "pattern": "la récupération de l’eau de pluie / des meubles de récupération / faire de la récupération",
+        "fr": "Ils ont installé un grand réservoir dans le jardin pour la récupération de l’eau de pluie.",
+        "zh": "他们在花园里装了一个大储水箱，用来收集并再利用雨水。",
+        "form": "récupération"
+      },
+      {
+        "meaning": "（运动、劳累、病后的）体力恢复、休整；加班补休（调休）",
+        "pattern": "un temps de récupération / une journée de récupération（补休日，口语 récup）",
+        "fr": "Après un marathon, une bonne phase de récupération est aussi importante que l’entraînement.",
+        "zh": "跑完马拉松后，充分的休整恢复阶段和赛前训练同样重要。",
+        "form": "récupération"
+      },
+      {
+        "meaning": "（政治、商业）借机利用、趁机收割（某事件或思潮）",
+        "pattern": "une récupération politique / éviter toute récupération commerciale",
+        "fr": "Les organisateurs refusent toute récupération politique de cette marche citoyenne.",
+        "zh": "组织者拒绝任何方面对这场市民游行进行政治利用。",
+        "form": "récupération"
+      }
+    ]
+  },
+  "recyclage": {
+    "pos": "阳性名词",
+    "connection": "由 re-（再次）+ cycle（循环）+ -age 构成，既指废旧材料进入再生流程的环保「回收利用」，也指职场人员更新专业知识的「回炉再培训」。",
+    "senses": [
+      {
+        "meaning": "（纸张、玻璃、塑料等废旧材料的）回收利用、循环再生",
+        "pattern": "le recyclage des déchets / un centre de recyclage / le recyclage du verre",
+        "fr": "Dans notre immeuble, chacun trie le papier et le verre pour faciliter le recyclage.",
+        "zh": "在我们这栋楼里，大家都会把纸张和玻璃分类投放，方便回收利用。",
+        "form": "recyclage"
+      },
+      {
+        "meaning": "（职场、专业技能的）再培训、回炉进修、知识更新",
+        "pattern": "un stage de recyclage / suivre un recyclage professionnel",
+        "fr": "Tous les deux ans, les secouristes suivent un recyclage pour mettre à jour leurs gestes.",
+        "zh": "每两年，急救员们都会参加一次复训，更新他们的急救操作规范。",
+        "form": "recyclage"
+      }
+    ]
+  },
+  "réduction": {
+    "pos": "阴性名词",
+    "connection": "源自拉丁语「往回拉低」，价格被拉低是日常最高频的「折扣、优惠」，数量开支被拉低是「缩减、减少」，在厨房里小火把酱汁收干变浓也叫「收汁浓缩」。",
+    "senses": [
+      {
+        "meaning": "折扣、减价、优惠（购物、火车票、门票最高频义）",
+        "pattern": "une réduction de 20 % / une carte de réduction / bénéficier d’une réduction",
+        "fr": "Avec ma carte jeune, j’ai droit à trente pour cent de réduction sur presque tous les trains.",
+        "zh": "凭我的青年优惠卡，坐几乎所有火车都能享受七折优惠。",
+        "form": "réduction"
+      },
+      {
+        "meaning": "减少、缩减、降低（排放、开支、噪音、工时等）",
+        "pattern": "la réduction des déchets / la réduction des coûts / une réduction du temps de travail",
+        "fr": "La ville a lancé un plan ambitieux pour la réduction des émissions de carbone d’ici cinq ans.",
+        "zh": "市政府推出了一项雄心勃勃的计划，要在五年内减少碳排放。",
+        "form": "réduction"
+      },
+      {
+        "meaning": "（烹饪）酱汁收浓、熬汁；（医学）骨折/脱臼复位",
+        "pattern": "une réduction de vin rouge / une réduction de vinaigre balsamique",
+        "fr": "Le chef arrose les légumes rôtis d’une légère réduction de vinaigre balsamique.",
+        "zh": "主厨在烤蔬菜上淋了一层微微熬浓的黑醋汁。",
+        "form": "réduction"
+      }
+    ]
+  },
+  "région": {
+    "pos": "阴性名词",
+    "connection": "源自拉丁语「划定疆界的一片土地」，既泛指地理文化上的「地区、地带」，又专指法国等国高于省（département）的最高一级地方行政单位「大区」。",
+    "senses": [
+      {
+        "meaning": "地区、区域、地带（地理、气候或文化片区）",
+        "pattern": "dans la région / une région montagneuse / la région parisienne / les spécialités de la région",
+        "fr": "Cette région du sud-ouest est connue pour ses forêts de pins et ses plages immenses.",
+        "zh": "法国西南部的这一地区以大片松林和辽阔海滩而闻名。",
+        "form": "région"
+      },
+      {
+        "meaning": "（法国等国地方行政区划）大区（高于省 département）",
+        "pattern": "la région Bretagne / le conseil régional / les treize régions de France métropolitaine",
+        "fr": "En France, chaque région gère notamment les lycées publics et les trains régionaux.",
+        "zh": "在法国，各大区负责管理公立高中和区域铁路等重要公共事务。",
+        "form": "région"
+      }
+    ]
+  },
+  "règle": {
+    "pos": "阴性名词",
+    "connection": "来自拉丁语「木直尺（rēgula）」：画直线的文具是「直尺」，衡量行为对错的准绳是「规则、规定」，证件手续合乎准绳叫「en règle」，而每月按规律周期到访的生理期则用复数「les règles」。",
+    "senses": [
+      {
+        "meaning": "规则、规定、准则（游戏、语法、社会或生活惯例）",
+        "pattern": "les règles du jeu / une règle de grammaire / respecter les règles / en règle générale（一般而言）",
+        "fr": "En règle générale, on lit les règles du jeu ensemble avant de lancer la première partie.",
+        "zh": "一般而言，我们都会在开第一局之前一起把游戏规则读清楚。",
+        "form": "règles"
+      },
+      {
+        "meaning": "直尺、尺子（文具或测量工具）",
+        "pattern": "une règle en bois / mesurer à la règle / tracer un trait avec une règle",
+        "fr": "Tu peux me prêter ta règle pour tracer un tableau propre dans mon cahier ?",
+        "zh": "能把你的尺子借我一下吗？我想在笔记本里画一张工整的表格。",
+        "form": "règle"
+      },
+      {
+        "meaning": "合规、手续齐全（固定短语 être en règle）",
+        "pattern": "être en règle / se mettre en règle（补齐手续）",
+        "fr": "Avant de partir à l’étranger, vérifie bien que ton passeport et ton assurance sont en règle.",
+        "zh": "出国之前，一定要仔细确认你的护照和保险都合规有效。",
+        "form": "règle"
+      },
+      {
+        "meaning": "月经、例假（恒用复数 les règles）",
+        "pattern": "avoir ses règles / des douleurs de règles",
+        "fr": "Elle a posé une bouillotte chaude sur son ventre parce qu’elle a mal pendant ses règles.",
+        "zh": "因为来例假肚子疼，她在小腹上敷了一个暖暖的热水袋。",
+        "form": "règles"
+      }
+    ]
+  },
+  "régularité": {
+    "pos": "阴性名词",
+    "connection": "源自 régulier（有规律的）+ -ité，核心描绘「像尺规一样稳定匀称」的特质：学习运动的「规律坚持」、公交铁路的「准点率」，以及程序文件的「合规合法性」。",
+    "senses": [
+      {
+        "meaning": "规律性、持之以恒、匀称整齐（作息、练习、节奏或线条）",
+        "pattern": "avec régularité（有规律地）/ la régularité du rythme / travailler avec régularité",
+        "fr": "Pour progresser en français, la régularité compte beaucoup plus qu’une longue séance isolée.",
+        "zh": "想在法语上取得进步，规律坚持比偶尔一次长时间突击重要得多。",
+        "form": "régularité"
+      },
+      {
+        "meaning": "（铁路、公交等服务的）准点率、运行稳定性",
+        "pattern": "la régularité des trains / la régularité du trafic / un taux de régularité",
+        "fr": "Les voyageurs demandent une meilleure régularité sur cette ligne de train très fréquentée.",
+        "zh": "乘客们呼吁提高这条高客流铁路线的准点稳定性。",
+        "form": "régularité"
+      },
+      {
+        "meaning": "（法律、行政、选举程序的）合规性、合法性",
+        "pattern": "vérifier la régularité d’un vote / la régularité d’une procédure",
+        "fr": "Une commission indépendante a contrôlé la régularité du scrutin du début à la fin.",
+        "zh": "一个独立委员会从头到尾核查了这次投票程序的合规性。",
+        "form": "régularité"
+      }
+    ]
+  },
+  "remerciement": {
+    "pos": "阳性名词",
+    "connection": "由 remercier（道谢）+ -ment 构成，把口头的一声 merci 凝成正式的「谢意、致谢辞」或书面答谢；现实使用中极常以复数 remerciements 出现。",
+    "senses": [
+      {
+        "meaning": "感谢、谢意、道谢的话语（书信与演讲极常用复数 remerciements）",
+        "pattern": "tous mes remerciements / une lettre de remerciement / avec mes remerciements anticipés（预先致谢）",
+        "fr": "Je vous adresse tous mes remerciements pour votre accueil chaleureux lors de notre visite.",
+        "zh": "谨向您致以诚挚谢意，感谢您在我们到访期间的热情接待。",
+        "form": "remerciements"
+      },
+      {
+        "meaning": "答谢（心意或回礼）；（书籍、论文的）致谢页、鸣谢",
+        "pattern": "en remerciement de（作为对……的答谢）/ les remerciements en début de livre",
+        "fr": "En remerciement de son coup de main pour le déménagement, nous l’avons invité au restaurant.",
+        "zh": "为了答谢他帮忙搬家，我们请他去餐馆吃了一顿大餐。",
+        "form": "remerciement"
+      }
+    ]
+  },
+  "repas": {
+    "pos": "阳性名词",
+    "connection": "源自古法语 repast（进餐、食物），单复数同形且 s 不发音，既泛指一日三餐中的「一顿饭、正餐」，也指呼朋唤友或全家围坐的「聚餐、饭局」。",
+    "senses": [
+      {
+        "meaning": "一餐、一顿饭、正餐（早午晚餐总称）",
+        "pattern": "prendre un repas / préparer le repas / trois repas par jour / pendant le repas",
+        "fr": "Malgré nos horaires différents, nous essayons toujours de partager au moins un repas par jour.",
+        "zh": "尽管大家作息不同，我们还是尽量每天至少一起吃一顿饭。",
+        "form": "repas"
+      },
+      {
+        "meaning": "聚餐、宴席、饭局（家庭、朋友或商务餐叙）",
+        "pattern": "un repas de famille / un repas d’affaires / un repas de fête",
+        "fr": "Dimanche midi, un grand repas de famille réunit trois générations autour de la table.",
+        "zh": "周日中午有一场盛大的家庭聚餐，祖孙三代围坐在餐桌旁。",
+        "form": "repas"
+      }
+    ]
+  },
+  "repos": {
+    "pos": "阳性名词",
+    "connection": "由 reposer（停歇，源自晚期拉丁语 pausāre「暂停」）逆生而来，核心是「活动停下来的间隙」：既指人的身心「休息、休息日」，也指物体、面团或设备的「静止、静置状态」。",
+    "senses": [
+      {
+        "meaning": "休息、歇息、休养；休息日",
+        "pattern": "avoir besoin de repos / prendre du repos / un jour de repos / bon repos",
+        "fr": "Après cette semaine très chargée, deux vrais jours de repos à la campagne vont nous faire du bien.",
+        "zh": "忙完这超满的一周，去乡下痛痛快快歇两天肯定让我们元气满满。",
+        "form": "repos"
+      },
+      {
+        "meaning": "静止、静置、休眠状态（烘焙醒发、物理、医疗或机械）",
+        "pattern": "au repos / laisser la pâte au repos（让面团静置醒发）/ mettre au repos",
+        "fr": "Pour des crêpes bien légères, laissez la pâte une heure au repos avant de la cuire.",
+        "zh": "想把可丽饼摊得松软轻盈，下锅前先把面糊静置醒发一小时。",
+        "form": "repos"
+      }
+    ]
+  },
+  "restaurant": {
+    "pos": "阳性名词",
+    "connection": "源自动词 restaurer（使恢复元气）的现在分词，最初指 18 世纪巴黎卖给行人补体力的滋补高汤，后来成为通行全球的「餐馆」一词，在法国也用于组成高校或企业「食堂」。",
+    "senses": [
+      {
+        "meaning": "餐馆、餐厅、饭店（口语常简称 un resto）",
+        "pattern": "aller au restaurant / réserver une table au restaurant / un restaurant traditionnel",
+        "fr": "Pour fêter son anniversaire, nous avons réservé une table dans un petit restaurant du quartier.",
+        "zh": "为了庆祝她的生日，我们在街区一家小餐馆订了位子。",
+        "form": "restaurant"
+      },
+      {
+        "meaning": "（大学、企事业单位的）公共食堂、职工餐厅",
+        "pattern": "le restaurant universitaire (RU) / le restaurant d’entreprise",
+        "fr": "À midi, la plupart des étudiants déjeunent ensemble au restaurant universitaire près de la bibliothèque.",
+        "zh": "中午时分，大多数学生都会去图书馆旁边的大学食堂一起吃午饭。",
+        "form": "restaurant"
+      }
+    ]
+  },
+  "retard": {
+    "pos": "阳性名词",
+    "connection": "由 retarder（推迟、拖慢）逆生而来，核心描绘「落后于预定时刻或预期进度」：人和车没按点到是「迟到、晚点」，学习或工程落下任务则是「进度滞后、积压」。",
+    "senses": [
+      {
+        "meaning": "迟到、晚点、延误（人、航班、列车或交付超时）",
+        "pattern": "être en retard / avoir dix minutes de retard / un retard de train / avec du retard",
+        "fr": "Excuse-moi, mon train a eu vingt minutes de retard à cause d’un problème technique.",
+        "zh": "不好意思，因为设备故障，我坐的火车晚点了二十分钟。",
+        "form": "retard"
+      },
+      {
+        "meaning": "（进度、功课、发展）落后、滞后、积压",
+        "pattern": "prendre du retard / rattraper son retard（赶上落下的进度）/ un retard accumulé",
+        "fr": "J’ai manqué deux cours cette semaine, mais je vais vite rattraper mon retard ce week-end.",
+        "zh": "我这周缺了两节课，不过这个周末我会抓紧把落下的进度补回来。",
+        "form": "retard"
+      }
+    ]
+  },
+  "riz": {
+    "pos": "阳性名词",
+    "connection": "经古丝绸之路传来的稻米名称（词尾 z 静音 [ʁi]），法语里生米和煮熟的米饭共用同一个词 le riz，按语境自然区分。",
+    "senses": [
+      {
+        "meaning": "大米、稻米（谷物原料，不可数，常配部分冠词 du riz）",
+        "pattern": "un paquet de riz / du riz complet（糙米）/ un grain de riz / faire cuire le riz",
+        "fr": "J’achète toujours du riz parfumé en grand sac dans l’épicerie asiatique du centre-ville.",
+        "zh": "我总是在市中心的亚洲超市买大袋装的香米。",
+        "form": "riz"
+      },
+      {
+        "meaning": "米饭（煮熟的主食或甜点米糊）",
+        "pattern": "un bol de riz / du riz blanc / du riz cantonais（炒饭）/ du riz au lait（法式牛奶米布丁）",
+        "fr": "Ce soir, j’ai préparé du poulet au curry servi avec un grand bol de riz blanc.",
+        "zh": "今晚我做了咖喱鸡，配一大碗热腾腾的白米饭。",
+        "form": "riz"
+      }
+    ]
+  },
+  "robot": {
+    "pos": "阳性名词",
+    "connection": "源自捷克语「劳役（robota）」，词尾 t 在法语中静音 [ʁɔ.bo]：从科幻与工业「机器人」，延伸到法国家庭厨房几乎家家必备的「多功能料理机」，再到互联网世界的「自动程序/聊天机器人」。",
+    "senses": [
+      {
+        "meaning": "机器人、智能自动化机械装置",
+        "pattern": "un robot industriel / un robot aspirateur（扫地机器人）/ un robot humanoïde",
+        "fr": "Depuis qu’ils ont un robot aspirateur, le sol du salon reste propre presque sans effort.",
+        "zh": "自从买了扫地机器人，他们家客厅的地板几乎不费吹灰之力就能保持干干净净。",
+        "form": "robot"
+      },
+      {
+        "meaning": "（法国家庭高频义）厨房多功能料理机、厨师机",
+        "pattern": "un robot de cuisine / un robot ménager / mixer au robot",
+        "fr": "Elle utilise son robot de cuisine pour pétrir la pâte à pain et mixer les soupes en quelques minutes.",
+        "zh": "她用厨房料理机几分钟就能揉好面包面团、打好浓汤。",
+        "form": "robot"
+      },
+      {
+        "meaning": "（互联网与软件）网络机器人、自动聊天程序",
+        "pattern": "un robot conversationnel（聊天机器人）/ un robot informatique",
+        "fr": "Sur ce site, un robot conversationnel répond d’abord aux questions simples avant de passer à un conseiller.",
+        "zh": "在这个网站上，会先由聊天机器人解答简单问题，再转接人工客服。",
+        "form": "robot"
+      }
+    ]
+  },
+  "roman": {
+    "pos": "阳性名词 / 形容词",
+    "connection": "原指中世纪相对拉丁文而言的「通俗罗曼语（romanz）」，由此衍生出名词「用白话写的长篇小说」（口语也戏称长篇大论），而作形容词 roman / romane 时仍保留「罗曼语族的、罗马式建筑的」历史原义。",
+    "senses": [
+      {
+        "pos": "名词·阳性",
+        "meaning": "长篇小说（泛指所有体裁的虚构长篇，对应英语 novel）",
+        "pattern": "lire un roman / un roman policier（侦探小说）/ un roman historique / un roman de science-fiction",
+        "fr": "Cet été, j’ai dévoré un roman policier passionnant pendant mon trajet en train.",
+        "zh": "今年夏天，我在坐火车途中一口气读完了一本扣人心弦的侦探小说。",
+        "form": "roman"
+      },
+      {
+        "pos": "名词·阳性",
+        "meaning": "（口语·比喻）长篇大论、说来话长的曲折故事",
+        "pattern": "écrire tout un roman / C’est tout un roman !（这事说来话长！）",
+        "fr": "Ne m’envoie pas tout un roman par message, appelle-moi ce soir pour tout me raconter !",
+        "zh": "别在短信里给我写长篇大论啦，今晚直接打电话把经过讲给我听吧！",
+        "form": "roman"
+      },
+      {
+        "pos": "形容词",
+        "meaning": "罗曼语（族）的；罗马式建筑风格的（阴性 romane）",
+        "pattern": "les langues romanes（罗曼语族）/ une église romane（罗马式教堂）/ l’art roman",
+        "fr": "Le français, l’espagnol et l’italien font tous partie de la grande famille des langues romanes.",
+        "zh": "法语、西班牙语和意大利语都属于庞大的罗曼语族大家庭。",
+        "form": "romanes"
+      }
+    ]
+  },
+  "route": {
+    "pos": "阴性名词",
+    "connection": "源自晚期拉丁语「劈开出来的路（via rupta）」，从城际通车的实体「公路」，自然延伸到「行进路途、上路出发」与抽象的「航线、方向」。",
+    "senses": [
+      {
+        "meaning": "公路、大路（尤指城际间通车道路）",
+        "pattern": "une route nationale / traverser la route / une petite route de campagne",
+        "fr": "Nous préférons prendre les petites routes de campagne pour admirer les villages en chemin.",
+        "zh": "我们更喜欢走乡间小公路，沿途欣赏一个个村落。",
+        "form": "routes"
+      },
+      {
+        "meaning": "路途、行程、行进中（上路、一路顺风等高频短语）",
+        "pattern": "prendre la route（上路）/ être en route（在路上）/ Bonne route !（一路顺风！）/ en cours de route",
+        "fr": "Les valises sont dans le coffre : nous prenons la route demain matin très tôt. Bonne route à vous aussi !",
+        "zh": "行李箱都放进后备箱了：我们明早一大早就上路。也祝你们一路顺风！",
+        "form": "route"
+      },
+      {
+        "meaning": "（交通、历史或比喻）路线、航线、方向",
+        "pattern": "la route de la soie（丝绸之路）/ faire fausse route（走错路、判断失误）/ garder le cap sur sa route",
+        "fr": "En relisant les chiffres, ils ont vite compris qu’ils avaient fait fausse route depuis le début.",
+        "zh": "重新核对数据后，他们很快意识到自己从一开始就走错了方向。",
+        "form": "route"
+      }
+    ]
+  },
+  "rue": {
+    "pos": "阴性名词",
+    "connection": "源自拉丁语「细长折痕（rūga）」，特指城镇里两旁有房屋商铺的「街道」（固定用介词 dans la rue），也常转喻充满烟火气的「街头生活、民众示威与露宿街头」。",
+    "senses": [
+      {
+        "meaning": "（城镇中的）街道、马路（在街上固定用 dans la rue）",
+        "pattern": "dans la rue / traverser la rue / une rue piétonne（步行街）/ au bout de la rue",
+        "fr": "Notre boulangerie préférée se trouve dans une petite rue piétonne très calme derrière la place.",
+        "zh": "我们最喜欢的面包店藏在广场后面一条特别安静的步行小街里。",
+        "form": "rue"
+      },
+      {
+        "meaning": "街头（艺术/生活）、民众上街示威、无家可归（转喻义）",
+        "pattern": "descendre dans la rue（上街游行）/ être à la rue（流落街头）/ l’art de rue（街头艺术）",
+        "fr": "Samedi après-midi, plusieurs milliers de citoyens sont descendus dans la rue pour défendre les transports publics.",
+        "zh": "周六下午，数千名市民走上街头，呼吁保障公共交通服务。",
+        "form": "rue"
+      }
+    ]
+  },
+  "sac": {
+    "pos": "阳性名词",
+    "connection": "源自拉丁语「麻布袋（saccus）」，在现代法语中是极高产的万能软包词，既指购物垃圾等各类「袋子」，也涵盖双肩包、手提包、行李袋、睡袋等全部随身「包袋」。",
+    "senses": [
+      {
+        "meaning": "袋子、购物袋、垃圾袋（盛装物品的软袋）",
+        "pattern": "un sac en toile（帆布袋）/ un sac plastique / un sac poubelle（垃圾袋）",
+        "fr": "N’oublie pas d’emporter un grand sac en tissu pour faire les courses au marché.",
+        "zh": "去菜市场买菜别忘了带上一个大帆布袋。",
+        "form": "sac"
+      },
+      {
+        "meaning": "随身包、双肩包、手提包、旅行袋",
+        "pattern": "un sac à dos（双肩包）/ un sac à main（手提包）/ un sac de sport / faire son sac（收拾包）",
+        "fr": "Elle a vérifié son passeport et ses clés avant de refermer son sac à dos pour partir à la gare.",
+        "zh": "出发去火车站前，她确认好护照和钥匙才拉上双肩包的拉链。",
+        "form": "sac"
+      },
+      {
+        "meaning": "睡袋及特殊功能袋；固定习惯表达",
+        "pattern": "un sac de couchage（睡袋）/ mettre tout le monde dans le même sac（一概而论、一棍子打死）",
+        "fr": "Pour camper en montagne en été, il faut tout de même prévoir un sac de couchage bien chaud.",
+        "zh": "夏天去山里露营，照样得准备一条足够保暖的睡袋。",
+        "form": "sac"
+      }
+    ]
+  },
+  "saison": {
+    "pos": "阴性名词",
+    "connection": "源自拉丁语「播种的恰当时令（satiō）」，从一年的「春夏秋冬四季」和蔬果「当季时令」，顺理成章延伸到旅游、演艺、体育的「淡旺季/赛季」以及剧集播客的「季、辑」。",
+    "senses": [
+      {
+        "meaning": "季节（春夏秋冬四季之一）",
+        "pattern": "les quatre saisons / changer de saison / ma saison préférée",
+        "fr": "L’automne est ma saison préférée parce que les parcs prennent de magnifiques couleurs dorées.",
+        "zh": "秋天是我最喜欢的季节，因为公园里都会染上绚丽的金黄色。",
+        "form": "saison"
+      },
+      {
+        "meaning": "（食材、蔬果）当季、时令",
+        "pattern": "des fruits de saison / des légumes de saison / C’est la pleine saison des fraises.",
+        "fr": "Au marché, j’essaie toujours de cuisiner avec des légumes de saison cultivés près d’ici.",
+        "zh": "逛菜场时，我总是尽量挑本地种的应季蔬菜来做饭。",
+        "form": "saison"
+      },
+      {
+        "meaning": "（旅游、演艺、体育）旺季/淡季、演出季、赛季",
+        "pattern": "la haute saison / la basse saison / hors saison（淡季）/ la saison sportive",
+        "fr": "En voyageant hors saison au mois de mai, on trouve des hôtels beaucoup plus calmes et abordables.",
+        "zh": "五月份淡季出行的话，能订到清静得多、价格也亲民得多的酒店。",
+        "form": "saison"
+      },
+      {
+        "meaning": "（电视剧、播客、综艺）季、辑",
+        "pattern": "la première saison d’une série / la nouvelle saison",
+        "fr": "Nous avons tellement aimé la première saison de cette série que nous attendons la suite avec impatience.",
+        "zh": "我们太喜欢这部剧的第一季了，正迫不及待地等着下一季上线。",
+        "form": "saison"
+      }
+    ]
+  },
+  "salade": {
+    "pos": "阴性名词",
+    "connection": "源自拉丁语「加盐拌的生菜叶（herba salāta）」，在法国既指餐桌上的「沙拉凉拌菜」，也指菜场里买回家的整颗「生菜/绿叶菜」；把真假混在一起瞎拌则引申出口语义「胡扯、鬼话（des salades）」。",
+    "senses": [
+      {
+        "meaning": "沙拉、凉拌菜（蔬菜沙拉、法式特色沙拉或水果沙拉）",
+        "pattern": "une salade verte / une salade composée（什锦沙拉）/ une salade de fruits（水果沙拉）",
+        "fr": "En été, j’adore préparer une grande salade composée avec des tomates, du concombre et du fromage frais.",
+        "zh": "夏天我特别喜欢做一大碗什锦沙拉，放上番茄、黄瓜和新鲜奶酪。",
+        "form": "salade"
+      },
+      {
+        "meaning": "生菜、莴苣等绿叶沙拉菜（整颗蔬菜）",
+        "pattern": "acheter une salade / laver la salade / une feuille de salade",
+        "fr": "J’ai acheté une belle salade croquante chez le maraîcher, je vais la laver avant le dîner.",
+        "zh": "我在菜农那儿买了一颗鲜嫩爽脆的生菜，晚饭前把它洗一洗。",
+        "form": "salade"
+      },
+      {
+        "meaning": "（口语·常作复数 des salades）胡话、鬼话、瞎编的借口",
+        "pattern": "raconter des salades（胡说八道、瞎编理由）",
+        "fr": "Arrête de raconter des salades et dis-moi simplement pourquoi tu es arrivé en retard !",
+        "zh": "别再瞎编借口啦，直接告诉我你为什么迟到吧！",
+        "form": "salades"
+      }
+    ]
+  },
+  "salaire": {
+    "pos": "阳性名词",
+    "connection": "源自古罗马给官兵发放的「购盐补贴（salārium）」，现代专指受雇工作的「工资、薪金」，书面语中偶尔也保留比喻义「应得的回报或报应」。",
+    "senses": [
+      {
+        "meaning": "工资、薪金、薪水（受雇工作所得的定期报酬）",
+        "pattern": "toucher un salaire / un salaire brut（税前工资）/ un salaire net（税后工资）/ une augmentation de salaire",
+        "fr": "Lors de l’entretien, il est tout à fait normal de demander si le salaire proposé est indiqué en brut ou en net.",
+        "zh": "面试的时候，问清楚对方报的薪水是税前还是税后，完全合情合理。",
+        "form": "salaire"
+      },
+      {
+        "meaning": "（比喻·书面）应得的报偿、回报或恶果",
+        "pattern": "recevoir le juste salaire de ses efforts",
+        "fr": "Cette médaille d’or est le juste salaire de cinq années de travail patient et rigoureux.",
+        "zh": "这枚金牌是对五年来耐心刻苦训练最公允的回报。",
+        "form": "salaire"
+      }
+    ]
+  },
+  "salle": {
+    "pos": "阴性名词",
+    "connection": "源自古法兰克语「大厅（*sal）」，现代法语中既作万能「功能房间积木」（浴室、教室、餐厅、会议室、健身房等），也指容纳大众的「礼堂、影厅、演出厅」，并转指剧院或餐馆的「观众席/前厅就餐区」。",
+    "senses": [
+      {
+        "meaning": "（居家或公共建筑中按用途命名的）厅、室、专用房间",
+        "pattern": "une salle de bain / une salle à manger / une salle de classe / une salle de réunion / une salle d’attente",
+        "fr": "La réunion de projet aura lieu dans la petite salle au deuxième étage à quatorze heures.",
+        "zh": "项目会议将于下午两点在二楼那间小会议室举行。",
+        "form": "salle"
+      },
+      {
+        "meaning": "大厅、礼堂、影厅、音乐厅；健身房（口语简称 la salle）",
+        "pattern": "une salle de sport / aller à la salle（去健身房）/ une salle de cinéma / une salle de concert",
+        "fr": "Trois fois par semaine, il passe une heure à la salle de sport juste après son travail.",
+        "zh": "他每周三次一下班就去健身房锻炼一小时。",
+        "form": "salle"
+      },
+      {
+        "meaning": "（剧院、音乐厅）全场观众、观众席；（餐馆）前厅就餐区（相对后厨 en cuisine）",
+        "pattern": "une salle comble（座无虚席）/ toute la salle a applaudi / travailler en salle（在餐馆前厅服务）",
+        "fr": "À la fin du spectacle, toute la salle s’est levée pour applaudir les musiciens pendant plusieurs minutes.",
+        "zh": "演出落幕时，全场观众起立为乐手们鼓掌了好几分钟。",
+        "form": "salle"
+      }
+    ]
+  }
+}

@@ -1,0 +1,1415 @@
+{
+  "marché": {
+    "breakdown": {
+      "formula": "拉丁语 mercātus（贸易、交易集会，源自 merx「商品」）→ 古法语 marchié → 法语 un marché（集市、市场、交易协议）",
+      "latin": "拉丁语 mercātus（买卖集市；与 marcher「走路」毫无词源关系，仅拼写差一个闭音符 é！）",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "market / merchant / commerce",
+        "note": "拉丁词根 merc-（商品贸易）一网打尽英语 market（市场）、merchant（商人） 和 commerce（商业）！牢记：它和英语 march（行军）、法语 marcher（走路） 完全不同源！"
+      }
+    ],
+    "memoryImage": "周末清早拎着布袋逛露天农贸集市（faire le marché），摊主喊着新鲜蔬果的价格；画面拉远到整个经济领域，买卖双方汇聚就是「就业市场（le marché du travail）」；握手敲定一笔买卖大喊一声 « Marché conclu ! »，就是「成交！」",
+    "simpleTip": "阳性名词（un marché）；千万别漏写闭音符 é（un marché 市场 vs une marche 步行/台阶）；记死固定短语 bon marché（便宜的，永远不变性数：des fruits bon marché）。",
+    "family": [
+      {
+        "word": "un marchand",
+        "zh": "商人、商贩、摊主（阴性 une marchande）",
+        "relation": "派生名词",
+        "note": "在集市摆摊做买卖的人"
+      },
+      {
+        "word": "marchander",
+        "zh": "讨价还价、砍价",
+        "relation": "派生动词",
+        "note": "跳蚤市场上最实用的动作"
+      },
+      {
+        "word": "bon marché",
+        "zh": "便宜的、实惠的（不变形）",
+        "relation": "固定搭配",
+        "note": "字面「好交易」，比较级 meilleur marché"
+      },
+      {
+        "word": "un supermarché",
+        "zh": "超市、超级市场",
+        "relation": "派生名词",
+        "note": "super- + marché，现代室内超市"
+      },
+      {
+        "word": "le commerce",
+        "zh": "商业、贸易、店铺",
+        "relation": "同族词",
+        "note": "同源于拉丁词根 merx（商品）"
+      }
+    ],
+    "contrast": {
+      "title": "un marché vs une marche vs un supermarché",
+      "items": [
+        {
+          "fr": "un marché",
+          "zh": "露天集市；经济市场；交易合同",
+          "diff": "带闭音符 é、阳性，来自拉丁语 mercātus（贸易）；法国人周末逛菜场必说 faire le marché"
+        },
+        {
+          "fr": "une marche",
+          "zh": "步行、徒步；台阶",
+          "diff": "无重音、阴性，来自走路动词 marcher，与「市场」毫无词源关系，漏掉一撇意思全变"
+        },
+        {
+          "fr": "un supermarché",
+          "zh": "现代室内超市",
+          "diff": "专指货架式现代连锁超市（faire ses courses au supermarché），而非露天农贸集市"
+        }
+      ]
+    }
+  },
+  "mardi": {
+    "breakdown": {
+      "formula": "拉丁语 Mārtis diēs（罗马战神玛尔斯/火星之日）→ 古法语 mardi → 法语 mardi（星期二）",
+      "latin": "拉丁语 Mārtis（战神 Mārs 属格）+ diēs（日；法语周一到周六末尾的 -di 全是拉丁语 diēs！）",
+      "parts": [
+        {
+          "piece": "mar-",
+          "meaning": "战神玛尔斯 / 火星（Mārs）",
+          "en": "Mars"
+        },
+        {
+          "piece": "-di",
+          "meaning": "日、天（拉丁语 diēs）",
+          "en": "-day"
+        }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "Tuesday / Mardi Gras",
+        "note": "罗马神话与北欧神话的跨语种镜像：罗马战神玛尔斯（Mārs → mardi）对应北欧战神提尔（Tīw → Tuesday），日语/中文「火曜日」也指向火星 Mars！英语里的狂欢节 Mardi Gras 更是直接借用法语「油腻星期二」！"
+      }
+    ],
+    "memoryImage": "披着红斗篷的火星战神 Mars 掌管星期二（mardi）与三月（mars）！记住法国最欢乐的星期二叫 Mardi Gras（狂欢节，字面「肥星期二」），传统上大家要在大斋期前把黄油鸡蛋做成香喷喷的可丽饼和甜甜圈吃光光！",
+    "simpleTip": "阳性名词，首字母小写！核心语法：mardi（无冠词）= 这/下周二（单次）；le mardi（加定冠词 le）= 每周二（习惯重复：Le mardi, je vais à la piscine）。",
+    "family": [
+      {
+        "word": "mars",
+        "zh": "三月；火星（Mars）",
+        "relation": "同族词",
+        "note": "同样献给罗马战神 Mārs"
+      },
+      {
+        "word": "lundi",
+        "zh": "星期一（月亮之日）",
+        "relation": "同族词",
+        "note": "前一天，同含拉丁语 -di（日）"
+      },
+      {
+        "word": "mercredi",
+        "zh": "星期三（水星之日）",
+        "relation": "同族词",
+        "note": "后一天，同含拉丁语 -di（日）"
+      }
+    ]
+  },
+  "mari": {
+    "breakdown": {
+      "formula": "拉丁语 marītus（已婚男子、丈夫）→ 古法语 mari → 法语 un mari（丈夫、老公）",
+      "latin": "拉丁语 marītus（配偶、丈夫；由此派生出法语 marier、mariage 及英语 marry、marriage！）",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "marry / marital / husband",
+        "note": "英语「丈夫」用的是日耳曼词 husband，但英语的 marry（结婚）、marriage（婚姻）、marital（婚姻的） 全是从法语 mari 家族传过去的！看到 mari 马上联想到「已婚的另一半」！"
+      }
+    ],
+    "memoryImage": "日常聊起自己另一半时，法国人最自然脱口而出的称呼就是 mon mari（我老公）和 ma femme（我老婆）——千万别被字面吓到，在法语里 ma femme 就是最地道自然的「我妻子」！",
+    "simpleTip": "阳性名词（un mari）；日常称「我丈夫/我妻子」最自然用 mon mari / ma femme；填正式表格或婚礼致辞才用更书面的 époux / épouse。",
+    "family": [
+      {
+        "word": "se marier",
+        "zh": "结婚（se marier avec qqn）",
+        "relation": "派生动词",
+        "note": "注意「和某人结婚」用介词 avec！"
+      },
+      {
+        "word": "un mariage",
+        "zh": "婚礼；婚姻",
+        "relation": "派生名词",
+        "note": "一词兼具仪式与婚姻关系"
+      },
+      {
+        "word": "un marié",
+        "zh": "新郎；已婚男子（阴性 une mariée 新娘）",
+        "relation": "派生名词",
+        "note": "les mariés 指一对新人"
+      },
+      {
+        "word": "une femme",
+        "zh": "妻子；女人",
+        "relation": "同族词",
+        "note": "与 un mari 构成日常夫妻配对"
+      }
+    ],
+    "contrast": {
+      "title": "un mari vs un époux vs un compagnon",
+      "items": [
+        {
+          "fr": "un mari",
+          "zh": "丈夫、老公",
+          "diff": "日常口语最自然高频（mon mari），专指合法结婚的男性配偶"
+        },
+        {
+          "fr": "un époux",
+          "zh": "配偶、丈夫（阴性 une épouse）",
+          "diff": "偏书面、正式礼仪或行政表格用语（les époux 夫妇双方）"
+        },
+        {
+          "fr": "un compagnon",
+          "zh": "人生伴侣、同居伴侣（阴性 une compagne）",
+          "diff": "法国极常用：指长期共同生活但未必领结婚证的伴侣"
+        }
+      ]
+    }
+  },
+  "mariage": {
+    "breakdown": {
+      "formula": "mari(er)（嫁娶、结合，源自拉丁语 marītāre）+ -age（行为/状态阳性名词后缀）→ un mariage（婚礼、婚姻、融合）",
+      "latin": "拉丁语 marītāre（缔结婚约）→ 古法语 marier + -age → mariage（后借入英语拼作 marriage）",
+      "parts": [
+        {
+          "piece": "mari-",
+          "meaning": "配偶、嫁娶（mari / marier）",
+          "en": "marry"
+        },
+        {
+          "piece": "-age",
+          "meaning": "阳性行为/状态后缀",
+          "en": "-age"
+        }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "marriage / wedding",
+        "note": "英语直接借自古法语 mariage（多写了一个 r 成 marriage），但英语把 wedding（婚礼） 和 marriage（婚姻） 分成了两个词；法语 un mariage 一词全包——既能指那天热闹的婚礼，也能指婚后的漫长婚姻！"
+      }
+    ],
+    "memoryImage": "在法国结婚，新人们先去市政厅（la mairie）由市长主持具有法律效力的 mariage civil（民事婚礼），再开派对庆祝。法国美食家还特爱借它夸食材绝配：un beau mariage entre le chocolat et la framboise（巧克力与树莓的天作之合）！",
+    "simpleTip": "阳性名词（以 -age 结尾几乎都是阳性！）；常用搭配：assister à un mariage（参加婚礼）、demander quelqu’un en mariage（向某人求婚）、un voyage de noces / un mariage civil。",
+    "family": [
+      {
+        "word": "se marier",
+        "zh": "结婚",
+        "relation": "派生动词",
+        "note": "对应核心动词（se marier avec qqn）"
+      },
+      {
+        "word": "un mari",
+        "zh": "丈夫",
+        "relation": "同族词",
+        "note": "同源词基名词"
+      },
+      {
+        "word": "un marié",
+        "zh": "新郎（复数 les mariés 新人）",
+        "relation": "同族词",
+        "note": "婚礼主角称呼"
+      },
+      {
+        "word": "un couple",
+        "zh": "夫妻、情侣、一对伴侣",
+        "relation": "同族词",
+        "note": "婚姻与情感关系高频词"
+      }
+    ]
+  },
+  "mars": {
+    "breakdown": {
+      "formula": "拉丁语 Mārtius (mēnsis)（献给罗马战神玛尔斯的月份）→ 古法语 marz → 法语 mars（三月）",
+      "latin": "拉丁语 Mārtius（古罗马最早的历法以三月为新年伊始，冰雪消融、农耕与出征重启，献给战神兼农神 Mārs！）",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "March / Mars",
+        "note": "月份 March 与行星 Mars 同出一源！⚠️ 发音头号陷阱：虽然法语词尾的 s 通常静音，但 mars 结尾的 s 必须清晰发音，读作 [maʁs]，和英语 Mars 尾音一样响亮！"
+      }
+    ],
+    "memoryImage": "三月春风吹醒大地（en mars，3 月 20 日左右春分入春），法国谚语说 les giboulées de mars（三月的阵雨——说下就下、说晴就晴的早春俏皮天气）！大写的 Mars 则仰望夜空里的红色火星！",
+    "simpleTip": "阳性名词，月份首字母小写，词尾 s 必须发音 [maʁs]！表达「在三月」说 en mars 或 au mois de mars；大写的 Mars 指火星或罗马战神。",
+    "family": [
+      {
+        "word": "mardi",
+        "zh": "星期二（火星/战神之日）",
+        "relation": "同族词",
+        "note": "同源于罗马战神 Mārs"
+      },
+      {
+        "word": "février",
+        "zh": "二月",
+        "relation": "同族词",
+        "note": "前一个月"
+      },
+      {
+        "word": "avril",
+        "zh": "四月",
+        "relation": "同族词",
+        "note": "后一个月"
+      },
+      {
+        "word": "le printemps",
+        "zh": "春天",
+        "relation": "同族词",
+        "note": "三月下旬正式步入春季"
+      }
+    ]
+  },
+  "mathématiques": {
+    "breakdown": {
+      "formula": "古希腊语 máthēma（学到的知识，源自 manthánein「学习」）+ 形容词后缀 -ique（复数 -iques）→ les mathématiques（数学）",
+      "latin": "古希腊语 mathēmatikḗ (tékhnē)（「学习之艺」）→ 拉丁语 mathēmatica → 法语 les mathématiques",
+      "parts": [
+        {
+          "piece": "mathémat-",
+          "meaning": "学问、知识（希腊语 máthēma）",
+          "en": "mathemat-"
+        },
+        {
+          "piece": "-iques",
+          "meaning": "阴性复数学科后缀",
+          "en": "-ics"
+        }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "mathematics",
+        "note": "词尾规律完美对应（-ique ↔ -ic），但有个关键语法坑：英语 mathematics is 接单数动词，而法语 les mathématiques 是地道的阴性复数，动词和形容词必须按复数配合（Les mathématiques sont passionnantes）！"
+      }
+    ],
+    "memoryImage": "在古希腊哲学家眼中，数学根本不只是算账，而是「一切真正值得学习的学问（máthēma）」！正式成绩单、大学专业和书本封面上写全称 les mathématiques，平时和同学吐槽考试则几乎全喊简称 les maths！",
+    "simpleTip": "恒为阴性复数（les mathématiques）；记住动词用复数（Les mathématiques sont utiles），谈学科能力用介词 en（être fort en mathématiques）。",
+    "family": [
+      {
+        "word": "les maths",
+        "zh": "数学、数学课（日常口语简称）",
+        "relation": "同族词",
+        "note": "校园对话最高频截短形式"
+      },
+      {
+        "word": "un mathématicien",
+        "zh": "数学家（阴性 une mathématicienne）",
+        "relation": "派生名词",
+        "note": "专门研究数学的学者"
+      },
+      {
+        "word": "un calcul",
+        "zh": "计算、演算",
+        "relation": "同族词",
+        "note": "数学核心基础活动"
+      },
+      {
+        "word": "la géométrie",
+        "zh": "几何学",
+        "relation": "同族词",
+        "note": "数学重要分支（字面「测地术」）"
+      }
+    ],
+    "contrast": {
+      "title": "les mathématiques vs les maths",
+      "items": [
+        {
+          "fr": "les mathématiques",
+          "zh": "数学（正式全称）",
+          "diff": "用于教材、简历、学术报告和正式书面语，阴性复数"
+        },
+        {
+          "fr": "les maths",
+          "zh": "数学、数学课（口语简称）",
+          "diff": "法国校园与日常对话首选（un prof de maths, un contrôle de maths），同样是阴性复数，读作 [mat]"
+        }
+      ]
+    }
+  },
+  "maths": {
+    "breakdown": {
+      "formula": "mathématiques（数学）的口语截短词（apocope）→ 保留复数 s 成为 les maths（数学、数学课）",
+      "latin": "现代法语校园高频缩略造词法（同类还有 la philo ← philosophie、la géo ← géographie、l’info ← informatique）",
+      "parts": [
+        {
+          "piece": "math-",
+          "meaning": "截取自 mathématiques 词首",
+          "en": "math-"
+        },
+        {
+          "piece": "-s",
+          "meaning": "保留阴性复数标记（静音）",
+          "en": "-s"
+        }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "maths / math",
+        "note": "拼写和英式英语 maths 一字不差！⚠️ 发音要留神：法语里根本没有英语咬舌音 [θ]，th 只读清晰的 [t]，末尾 s 不发音，所以 les maths 干脆读成 [le mat]！"
+      }
+    ],
+    "memoryImage": "下课铃一响，法国中学生背着书包喊：« J’ai un contrôle de maths demain ! »（明天有数学测验！）、« Mon prof de maths est super sympa ! »（我数学老师人超好！）——日常口语里它比长长的 mathématiques 亲切十倍！",
+    "simpleTip": "阴性复数名词，读作 [mat]（th 读 [t]，s 不发音）；高频校园短语：un cours de maths（数学课）、un prof de maths（数学老师）、être nul / fort en maths（数学很差/很强）。",
+    "family": [
+      {
+        "word": "les mathématiques",
+        "zh": "数学（正式全称）",
+        "relation": "同族词",
+        "note": "被截短的正式原词"
+      },
+      {
+        "word": "un mathématicien",
+        "zh": "数学家（阴性 une mathématicienne）",
+        "relation": "同族词",
+        "note": "同源学者称呼"
+      },
+      {
+        "word": "la physique",
+        "zh": "物理学、物理课",
+        "relation": "同族词",
+        "note": "校园理科常见搭档学科"
+      }
+    ]
+  },
+  "matin": {
+    "breakdown": {
+      "formula": "拉丁语 mātūtīnum (tempus)（清晨时光，源自罗马黎明女神 Mātūta）→ 通俗拉丁语 *matīnum → 古法语 matin → 法语 un matin",
+      "latin": "拉丁语 mātūtīnus（清晨的，与罗马黎明女神 Mātūta 及 māne「早」同源）",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "morning / matins / matinee",
+        "note": "虽然英语「早晨」用日耳曼词 morning，但英语宗教词 matins（晨祷） 与剧场词 matinee（日场） 都直接源自法语 matin 家族，意大利语 mattina 也是同源姐妹！"
+      }
+    ],
+    "memoryImage": "清晨阳光刚爬上窗台，面包房飘出牛角包香气——法国人问你是不是早起星人，会用超地道的表达 « Tu es du matin ? »（你是早起型的人吗？），讲故事开头则常用 « Un beau matin… »（有一天一大早……）！",
+    "simpleTip": "阳性名词（un matin）；注意搭配规律：ce matin（今早）、demain matin（明早）、le matin（每天早上，习惯性）、à sept heures du matin（早上七点，用 du matin）；强调一整个上午的过程则换 une matinée！",
+    "family": [
+      {
+        "word": "une matinée",
+        "zh": "一整个上午、上午这段时光",
+        "relation": "派生名词",
+        "note": "加时段后缀 -ée，强调持续过程"
+      },
+      {
+        "word": "matinal",
+        "zh": "清晨的、习惯早起的（阴性 matinale）",
+        "relation": "派生形容词",
+        "note": "une promenade matinale 晨间散步"
+      },
+      {
+        "word": "un soir",
+        "zh": "傍晚、晚上",
+        "relation": "反义词",
+        "note": "du matin au soir（从早到晚）"
+      },
+      {
+        "word": "demain",
+        "zh": "明天",
+        "relation": "同族词",
+        "note": "拉丁语 dē māne「次日清晨」，同属黎明词族"
+      }
+    ],
+    "contrast": {
+      "title": "un matin vs une matinée vs l’aube",
+      "items": [
+        {
+          "fr": "un matin",
+          "zh": "早晨、早上（时间点/习惯）",
+          "diff": "用于具体某早、时刻和习惯（ce matin、hier matin、le matin、à 8 h du matin）"
+        },
+        {
+          "fr": "une matinée",
+          "zh": "一整个上午（持续时段与体验）",
+          "diff": "带 -ée 强调从早到中午的整段过程（toute la matinée、dans la matinée、faire la grasse matinée 睡懒觉）"
+        },
+        {
+          "fr": "une aube",
+          "zh": "黎明、破晓",
+          "diff": "专指天刚蒙蒙亮、日出前后的那短短一刻（à l’aube 在拂晓时分）"
+        }
+      ]
+    }
+  },
+  "matinée": {
+    "breakdown": {
+      "formula": "matin（早晨）+ -ée（表示一整段容纳其中的时间/内容后缀）→ 古法语 matinee → 法语 une matinée（一整个上午）",
+      "latin": "法语标准时段构词法：matin + 阴性后缀 -ée（与 jour→journée、soir→soirée、an→année 完全同一家族！）",
+      "parts": [
+        {
+          "piece": "matin-",
+          "meaning": "早晨（matin）",
+          "en": "morning"
+        },
+        {
+          "piece": "-ée",
+          "meaning": "表完整时段/容量的阴性后缀",
+          "en": "duration / -ful"
+        }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "matinee",
+        "falseFriend": true,
+        "note": "⚠️ 半假朋友提醒！英语借去的 matinee 几乎只指剧院/电影院的「下午日场演出」；而现代法语 une matinée 95% 的时候都指「一整个上午（从起床到中午的时光）」，只有在看剧买票说 en matinée 时才对应英语的「日场」！"
+      }
+    ],
+    "memoryImage": "周末不用定闹钟、蒙头睡到快中午的幸福时光，法语有个绝妙成语叫 faire la grasse matinée（字面「过一个肥滋滋的上午」= 睡大懒觉！）——一下子把阴性 la matinée 和「整段上午时光」钉进大脑！",
+    "simpleTip": "阴性名词（une matinée）；必背三大实用短语：dans la matinée（在上午期间，不确定具体几点）、toute la matinée（整整一上午）、faire la grasse matinée（睡懒觉）。",
+    "family": [
+      {
+        "word": "un matin",
+        "zh": "早晨（时间点/习惯）",
+        "relation": "同族词",
+        "note": "基础词基名词"
+      },
+      {
+        "word": "matinal",
+        "zh": "清晨的、早起的",
+        "relation": "派生形容词",
+        "note": "同源形容词"
+      },
+      {
+        "word": "une journée",
+        "zh": "一整天",
+        "relation": "同族词",
+        "note": "同模式 -ée 时段名词"
+      },
+      {
+        "word": "une soirée",
+        "zh": "一整个晚上；晚会",
+        "relation": "同族词",
+        "note": "同模式 -ée 时段名词（剧院 en soirée 晚场）"
+      }
+    ],
+    "contrast": {
+      "title": "une matinée vs un matin",
+      "items": [
+        {
+          "fr": "une matinée",
+          "zh": "一整个上午；剧院日场",
+          "diff": "强调持续长度、上午期间发生的事和感受（toute la matinée, dans la matinée, une belle matinée）"
+        },
+        {
+          "fr": "un matin",
+          "zh": "早晨、早上",
+          "diff": "侧重时间定位与日常习惯（ce matin, demain matin, tous les matins, à 9 h du matin）"
+        }
+      ]
+    }
+  },
+  "médiathèque": {
+    "breakdown": {
+      "formula": "média（媒体、多元媒介，源自拉丁语 media）+ -thèque（存放馆/藏品处，源自古希腊语 thḗkē）→ une médiathèque（多媒体图书馆）",
+      "latin": "现代法语古典构词：拉丁词根 média + 古希腊词根 thḗkē（「匣子/藏所」，和 bibliothèque 同款后缀！）",
+      "parts": [
+        {
+          "piece": "média-",
+          "meaning": "多元媒介、影音与数字载体",
+          "en": "media"
+        },
+        {
+          "piece": "-thèque",
+          "meaning": "收藏处、馆（希腊语 thḗkē）",
+          "en": "-theca / repository"
+        }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "media library",
+        "note": "拆成 média（媒体）+ -thèque（馆） 瞬间秒懂！法国几乎每座城镇都有免费或极低年费的市政 médiathèque，除了纸质书和漫画，还能直接借电影 DVD、音乐 CD、有声书和桌游回家！"
+      }
+    ],
+    "memoryImage": "对比传统只藏「书（biblio-）」的 bibliothèque，走进法国社区的 médiathèque 就像推开一座现代文化宝库：一楼看报借漫画，二楼挑黑胶唱片和文艺片 DVD，还能连 Wi-Fi 自习！",
+    "simpleTip": "阴性名词（所有 -thèque 结尾的名词一律是阴性：une médiathèque, une bibliothèque）；千万别把卖书的书店 une librairie 误当成借书的图书馆！",
+    "family": [
+      {
+        "word": "un média",
+        "zh": "媒体、传播媒介（常用复数 les médias）",
+        "relation": "同族词",
+        "note": "构词前段"
+      },
+      {
+        "word": "une bibliothèque",
+        "zh": "图书馆；家用书架/藏书",
+        "relation": "同族词",
+        "note": "同含希腊语后缀 -thèque"
+      },
+      {
+        "word": "une librairie",
+        "zh": "书店（卖书，非图书馆！）",
+        "relation": "同族词",
+        "note": "必辨析的超级假朋友"
+      }
+    ],
+    "contrast": {
+      "title": "une médiathèque vs une bibliothèque vs une librairie",
+      "items": [
+        {
+          "fr": "une médiathèque",
+          "zh": "多媒体图书馆",
+          "diff": "法国现代市政公共文化馆：既借纸质书，也借电影、音乐、漫画和电子资源"
+        },
+        {
+          "fr": "une bibliothèque",
+          "zh": "传统/大学图书馆；书架",
+          "diff": "偏重图书与文献收藏（如大学图书馆 la BU），也可指家里的书柜"
+        },
+        {
+          "fr": "une librairie",
+          "zh": "书店（⚠️ 经典假朋友！）",
+          "diff": "不是英语 library！是花钱买新书的独立书店或综合书店"
+        }
+      ]
+    }
+  },
+  "médicament": {
+    "breakdown": {
+      "formula": "拉丁语 medicāmentum（由 medicārī「医治」+ -mentum「手段/物质后缀」构成）→ 法语借入 un médicament（药物、药品）",
+      "latin": "拉丁语 medicāmentum（疗愈药剂；与 medicus「医生」同源自印欧词根 *med-「丈量、斟酌照料」）",
+      "parts": [
+        {
+          "piece": "médica-",
+          "meaning": "治疗、医治（拉丁语 medicārī）",
+          "en": "medicate"
+        },
+        {
+          "piece": "-ment",
+          "meaning": "阳性工具/物质名词后缀",
+          "en": "-ment"
+        }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "medication / medicine",
+        "falseFriend": true,
+        "note": "⚠️ 英语母语者与中文学习者最易踩的拆分坑！英语一个 medicine 同时管「医学」和「吃的药」，但法语严丝合缝地拆成两个词：吃的药必须叫 un médicament，「医学」才叫 la médecine！绝对不能把「吃药」说成 prendre de la médecine！"
+      }
+    ],
+    "memoryImage": "发烧去法国街头亮着绿色霓虹十字的药房（la pharmacie），递上医生开的处方单（une ordonnance），药剂师递过来一盒药嘱咐你：« Prenez ce médicament matin et soir après le repas. »（早晚饭后吃这药）！",
+    "simpleTip": "阳性名词（以 -ment 结尾名词几乎都是阳性！）；「吃药/服药」固定用动词 prendre（prendre un médicament / ses médicaments），绝不用 manger！",
+    "family": [
+      {
+        "word": "un médecin",
+        "zh": "医生、医师",
+        "relation": "同族词",
+        "note": "同源于拉丁词根 medic-（医治）"
+      },
+      {
+        "word": "la médecine",
+        "zh": "医学、医疗行业（非具体药片！）",
+        "relation": "同族词",
+        "note": "务必与 médicament 分清"
+      },
+      {
+        "word": "médical",
+        "zh": "医学的、医疗的（复数 médicaux）",
+        "relation": "派生形容词",
+        "note": "un rendez-vous médical 看病预约"
+      },
+      {
+        "word": "une ordonnance",
+        "zh": "医生处方",
+        "relation": "同族词",
+        "note": "un médicament sur ordonnance 处方药"
+      },
+      {
+        "word": "une pharmacie",
+        "zh": "药房、药店",
+        "relation": "同族词",
+        "note": "购买药物的场所"
+      }
+    ],
+    "contrast": {
+      "title": "un médicament vs la médecine vs un médecin",
+      "items": [
+        {
+          "fr": "un médicament",
+          "zh": "药物、药品",
+          "diff": "治病服用或外用的具体药品（prendre un médicament 吃药）"
+        },
+        {
+          "fr": "la médecine",
+          "zh": "医学、医术",
+          "diff": "学科或行业（étudier la médecine 学医），不指盒子里那颗药片"
+        },
+        {
+          "fr": "un médecin",
+          "zh": "医生、医师",
+          "diff": "为你看病开处方的职业人（aller chez le médecin 看医生）"
+        }
+      ]
+    }
+  },
+  "membre": {
+    "breakdown": {
+      "formula": "拉丁语 membrum（身体的肢体、器官 → 整体的一部分）→ 古法语 membre → 法语 un membre（成员；四肢）",
+      "latin": "拉丁语 membrum（肢体；古人把国家、家庭或社团比喻成活生生的身体，里面每个人就像身体的一条手臂或一条腿！）",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "member / limb",
+        "note": "英语 member 直接借自古法语 membre！但英语日常已很少用它指「四肢」，而法语至今仍活跃保留两大义项：社团/家庭/欧盟的「成员」（un membre de l’équipe）和医疗/运动里的人体「四肢」（les membres supérieurs 上肢）！"
+      }
+    ],
+    "memoryImage": "把一个大家庭或一支球队想象成一个运转默契的身体（un corps）：缺了哪条手臂（un membre）都不完整，所以团队里每个不可或缺的人就叫 un membre de l’équipe！",
+    "simpleTip": "阳性名词（un membre），即使指女性成员也常用阳性（Elle est membre du club / un membre actif）；常用无冠词表身份：être membre de + 组织（Je suis membre de cette association）。",
+    "family": [
+      {
+        "word": "un corps",
+        "zh": "身体；团体机构",
+        "relation": "同族词",
+        "note": "「身体—肢体」隐喻的整体搭档"
+      },
+      {
+        "word": "une équipe",
+        "zh": "团队、球队",
+        "relation": "同族词",
+        "note": "高频搭配：un membre de l’équipe"
+      },
+      {
+        "word": "une association",
+        "zh": "协会、社团",
+        "relation": "同族词",
+        "note": "高频搭配：être membre d’une association"
+      },
+      {
+        "word": "un groupe",
+        "zh": "群体、小组、乐队",
+        "relation": "同族词",
+        "note": "les membres d’un groupe 乐队/小组成员"
+      }
+    ]
+  },
+  "mémoire": {
+    "breakdown": {
+      "formula": "拉丁语 memoria（记忆力、追忆、记载，源自 memor「牢记的」）→ 古法语 memoire → 法语 la mémoire（记忆/内存）与 un mémoire（论文/报告）",
+      "latin": "拉丁语 memoria；法语中凭阴阳性分化出截然不同的词义：阴性守住抽象「记忆/内存」，阳性指写成文字备查的「论文/专题报告」！",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "memory / memoir / thesis",
+        "note": "英语用两个拼写区分 memory（记忆/内存） 和 memoir（回忆录），法语则用性数区分一切：la mémoire（阴性）= 记忆/电脑内存；un mémoire（阳性）= 硕士毕业论文/调研报告；les mémoires（阳性复数）= 回忆录！"
+      }
+    ],
+    "memoryImage": "脑海里有一座温柔的「记忆宝库」（阴性 la mémoire——记性好、一时断片叫 un trou de mémoire，手机快满了也叫 manquer de mémoire）；书桌上则摆着一本厚厚的「硕士论文」（阳性 un mémoire de master），换个冠词直接换赛道！",
+    "simpleTip": "法语最经典的变性变义词！阴性 la mémoire = 记忆力、纪念、手机/电脑内存；阳性 un mémoire = 硕士学位论文、书面专题报告（复数 des mémoires = 回忆录）。",
+    "family": [
+      {
+        "word": "mémoriser",
+        "zh": "记住、熟记、背诵",
+        "relation": "派生动词",
+        "note": "把新单词写进大脑记忆库"
+      },
+      {
+        "word": "mémorable",
+        "zh": "难忘的、值得铭记的",
+        "relation": "派生形容词",
+        "note": "une soirée mémorable 难忘的夜晚"
+      },
+      {
+        "word": "un souvenir",
+        "zh": "具体的一段回忆；纪念品",
+        "relation": "同族词",
+        "note": "必与 la mémoire 辨析的核心近义词"
+      },
+      {
+        "word": "une thèse",
+        "zh": "博士论文；论点",
+        "relation": "同族词",
+        "note": "与阳性 un mémoire（硕士论文）常对照出现"
+      }
+    ],
+    "contrast": {
+      "title": "la mémoire（阴）vs un mémoire（阳）vs un souvenir",
+      "items": [
+        {
+          "fr": "la mémoire",
+          "zh": "记忆力、集体记忆、电子内存（阴性）",
+          "diff": "指记东西的「能力」或「存储空间」（avoir une bonne mémoire / la mémoire du téléphone），通常不可数"
+        },
+        {
+          "fr": "un mémoire",
+          "zh": "硕士/学位论文、专题报告（阳性）",
+          "diff": "法国大学生毕业必写的长篇研究论文（rédiger / soutenir un mémoire de master）"
+        },
+        {
+          "fr": "un souvenir",
+          "zh": "具体某段回忆；旅游纪念品",
+          "diff": "可数名词，指具体某件往事（un beau souvenir d’enfance）或旅行带回的小礼物"
+        }
+      ]
+    }
+  },
+  "mer": {
+    "breakdown": {
+      "formula": "拉丁语 mare（海，中性名词；进入古法语后受复数 maria 词形及 la terre 类比影响转为阴性）→ 古法语 mer → 法语 la mer",
+      "latin": "拉丁语 mare（海洋；意大利语 il mare 为阳性，法语 la mer 则变成温柔的阴性！）",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "marine / maritime / submarine / sea",
+        "note": "英语日常词 sea 来自日耳曼语，但英语中所有高大上的海洋词——marine（海的/海军陆战队）、maritime（海事的）、submarine（潜艇）——全保留着拉丁语 mare 的词根 mar-，和法语 mer 一脉相承！"
+      }
+    ],
+    "memoryImage": "法语界最出圈的三胞胎同音词：la mer（大海）、la mère（母亲）、le maire（市长）全都读 [mɛʁ]！想象夏天去海边（au bord de la mer），妈妈（mère）和市长（maire）一起在海风里吃着海鲜拼盘（les fruits de mer，字面「大海的果实」）！",
+    "simpleTip": "阴性名词（la mer），与 la mère（母亲）、le maire（市长）完全同音 [mɛʁ]！常用搭配：aller à la mer（去海边度假）、au bord de la mer（在海边）、avoir le mal de mer（晕船）。",
+    "family": [
+      {
+        "word": "marin",
+        "zh": "海洋的；水手、海员",
+        "relation": "同族词",
+        "note": "保留拉丁词干 mar-（un vent marin 海风）"
+      },
+      {
+        "word": "maritime",
+        "zh": "海上的、海运的、沿海的",
+        "relation": "同族词",
+        "note": "le transport maritime 海上运输"
+      },
+      {
+        "word": "un sous-marin",
+        "zh": "潜水艇",
+        "relation": "派生名词",
+        "note": "sous（在……下）+ marin（海）"
+      },
+      {
+        "word": "un océan",
+        "zh": "大洋、海洋",
+        "relation": "同族词",
+        "note": "比 la mer 更辽阔的大洋"
+      },
+      {
+        "word": "une plage",
+        "zh": "海滩、沙滩",
+        "relation": "同族词",
+        "note": "海边度假黄金搭档"
+      }
+    ],
+    "contrast": {
+      "title": "la mer vs l’océan",
+      "items": [
+        {
+          "fr": "la mer",
+          "zh": "海、海边",
+          "diff": "面积相对较小、常邻近陆地（la mer Méditerranée 地中海），也是法国人说「去海边度假（partir à la mer）」的日常首选词"
+        },
+        {
+          "fr": "un océan",
+          "zh": "大洋、远洋",
+          "diff": "指跨洲际的广阔大洋（l’océan Atlantique 大西洋、l’océan Pacifique 太平洋），比喻巨大数量时也用 un océan de"
+        }
+      ]
+    }
+  },
+  "mercredi": {
+    "breakdown": {
+      "formula": "拉丁语 Mercuriī diēs（罗马信使兼商神墨丘利/水星之日）→ 古法语 mercredi → 法语 mercredi（星期三）",
+      "latin": "拉丁语 Mercuriī（神名 Mercurius 属格，商神名亦与 merx「商品」→ marché 同源！）+ diēs（日）",
+      "parts": [
+        {
+          "piece": "mercre-",
+          "meaning": "墨丘利 / 水星（Mercurius）",
+          "en": "Mercury"
+        },
+        {
+          "piece": "-di",
+          "meaning": "日、天（拉丁语 diēs）",
+          "en": "-day"
+        }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "Wednesday / Mercury",
+        "note": "罗马水星之神 Mercury（Mercurius）→ mercredi，北欧主神奥丁 Wōden → Wednesday，中文「水曜日」同样指向水星！有个冷知识：商神 Mercurius 竟和法语「市场 marché」同源于拉丁语商品 merx！"
+      }
+    ],
+    "memoryImage": "在法国，le mercredi（每周三）对小学生来说简直像「小周末」——传统上法国小学星期三全天或下午不上课，所以每周三操场、音乐学校和公园里全是去上兴趣班的孩子！另外注意法国新电影通常都在 le mercredi 首映！",
+    "simpleTip": "阳性名词，首字母小写；单次用无冠词 mercredi（mercredi soir 这周三晚），每周习惯加定冠词 le mercredi（Les nouveaux films sortent le mercredi）。",
+    "family": [
+      {
+        "word": "mardi",
+        "zh": "星期二",
+        "relation": "同族词",
+        "note": "前一天，同含拉丁语 -di（日）"
+      },
+      {
+        "word": "jeudi",
+        "zh": "星期四",
+        "relation": "同族词",
+        "note": "后一天，同含拉丁语 -di（日）"
+      },
+      {
+        "word": "un marché",
+        "zh": "市场、集市",
+        "relation": "同族词",
+        "note": "商神 Mercurius 与 merx（商品）同源的有趣远亲"
+      }
+    ]
+  },
+  "mère": {
+    "breakdown": {
+      "formula": "拉丁语 māter, mātrem（母亲，源自原始印欧语 *méh₂tēr）→ 古法语 mere → 法语 une mère（母亲）",
+      "latin": "拉丁语 māter（中间的 t 在古法语演变中脱落，元音演变为左斜重音 è；与英语 mother 为远古印欧同源姐妹词！）",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "mother / maternal / maternity",
+        "note": "英语 mother 与法语 mère 在数千年前同出印欧一源；而英语书面词 maternal（母爱的）、maternity（母性/产科） 则原样保留了拉丁词干 mater-，正对应法语 maternel 与 la maternité！"
+      }
+    ],
+    "memoryImage": "法语三个最经典的同音词再温习一遍：la mère（母亲）、la mer（大海）、le maire（市长）全都读 [mɛʁ]——记住「母亲的胸怀像大海一样宽广」，一下子把阴性 la mère / la mer 抱在一起记牢！",
+    "simpleTip": "阴性名词（une mère），与 la mer / le maire 同音 [mɛʁ]！称呼区分：向别人提起说 ma mère（我母亲），当面撒娇或喊妈妈一定要喊 Maman !（绝不直呼 Mère !）。",
+    "family": [
+      {
+        "word": "maman",
+        "zh": "妈妈（亲昵称呼）",
+        "relation": "同族词",
+        "note": "当面称呼母亲时必用"
+      },
+      {
+        "word": "maternel",
+        "zh": "母亲的、母爱的；母语的（阴性 maternelle）",
+        "relation": "派生形容词",
+        "note": "保留拉丁词干 mater-：langue maternelle 母语、école maternelle 幼儿园"
+      },
+      {
+        "word": "une maternité",
+        "zh": "母性；妇产科医院、产科病房",
+        "relation": "派生名词",
+        "note": "un congé maternité 产假"
+      },
+      {
+        "word": "un père",
+        "zh": "父亲",
+        "relation": "反义词",
+        "note": "同套演变（拉丁语 pater → père）"
+      },
+      {
+        "word": "les parents",
+        "zh": "父母、家长",
+        "relation": "同族词",
+        "note": "家庭核心配对词"
+      }
+    ],
+    "contrast": {
+      "title": "une mère vs maman",
+      "items": [
+        {
+          "fr": "une mère",
+          "zh": "母亲",
+          "diff": "中性偏正式的亲属名词，向他人介绍或谈论时常用（ma mère, une mère de deux enfants），不用于直接当面呼唤"
+        },
+        {
+          "fr": "maman",
+          "zh": "妈妈、妈咪",
+          "diff": "亲昵口语称呼，当面呼唤必用（Maman, tu es là ?），在亲近的朋友圈中也常说 ma maman"
+        }
+      ]
+    }
+  },
+  "message": {
+    "breakdown": {
+      "formula": "拉丁语 missus（派遣、送出，动词 mittere 过去分词）→ 通俗拉丁语 *missāticum → 古法语 message（原指信使及所带口信）→ 法语 un message",
+      "latin": "通俗拉丁语 *missāticum（源自拉丁语 mittere「派出去、发送」——与 mission、transmettre、envoyer 的传递意象一脉相通！）",
+      "parts": [
+        {
+          "piece": "mess-",
+          "meaning": "派送出去的（拉丁语 missus）",
+          "en": "miss- (mission / transmit)"
+        },
+        {
+          "piece": "-age",
+          "meaning": "阳性名词后缀",
+          "en": "-age"
+        }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "message / messenger / mission",
+        "note": "英语 message 与 messenger 直接从古法语搬过去，拼写近乎一致！法语读作 [me.saʒ]（注意末尾 e 静音，g 读柔和的 [ʒ]），无论是手机短信、微信留言、语音信箱还是电影主旨，一个 un message 全搞定！"
+      }
+    ],
+    "memoryImage": "中世纪快马加鞭的「信使（un messager）」把封着火漆的口信送到城门；今天你点一下发送键（envoyer un message），一条短信或语音留言（un message vocal）就一秒飞进对方手机——变的是工具，不变的是「送达对方（miss-）」！",
+    "simpleTip": "阳性名词（un message）；四大高频动词搭配：envoyer un message（发消息）、recevoir un message（收消息）、laisser un message（留口信/语音留言）、faire passer un message（传达一种观点/讯息）。",
+    "family": [
+      {
+        "word": "un messager",
+        "zh": "信使、报信人（阴性 une messagère）",
+        "relation": "派生名词",
+        "note": "送信传话的人"
+      },
+      {
+        "word": "une messagerie",
+        "zh": "电子邮箱；即时通讯软件；语音信箱",
+        "relation": "派生名词",
+        "note": "la messagerie vocale 语音信箱"
+      },
+      {
+        "word": "envoyer",
+        "zh": "发送、寄出",
+        "relation": "同族词",
+        "note": "最核心动词搭档：envoyer un message"
+      },
+      {
+        "word": "un courriel",
+        "zh": "电子邮件",
+        "relation": "同族词",
+        "note": "法语官方正式「邮件」词"
+      },
+      {
+        "word": "un SMS",
+        "zh": "手机短信",
+        "relation": "同族词",
+        "note": "日常手机短消息同域词"
+      }
+    ]
+  },
+  "métal": {
+    "breakdown": {
+      "formula": "古希腊语 métallon（矿井、矿藏 → 金属）→ 拉丁语 metallum → 法语借入 un métal（金属材料）",
+      "latin": "拉丁语 metallum ← 古希腊语 métallon（原指地下开掘的矿坑，后专指从矿石中冶炼出的金属）",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "metal / metallic",
+        "note": "完全同源，只多一撇闭音符 é（métal），形容词 métallique 对应 metallic！有个好玩的小区别：现代法语里不带重音的 le metal 常专门用来指重金属摇滚乐（heavy metal）！"
+      }
+    ],
+    "memoryImage": "敲上去铿锵作响的铁盒（une boîte en métal）、回收站里闪闪发亮的易拉罐、首饰盒里的贵金属（les métaux précieux）——记住所有表达「用……材质做的」几乎都用介词 en + 无冠词材质：en métal（金属制的）！",
+    "simpleTip": "阳性名词，不规则复数：un métal → des métaux（和 un journal → des journaux 同规律！）；表材质用 en métal（une chaise en métal 金属椅子）。",
+    "family": [
+      {
+        "word": "métallique",
+        "zh": "金属制的、金属般的、带金属光泽/声音的",
+        "relation": "派生形容词",
+        "note": "une porte métallique 金属门"
+      },
+      {
+        "word": "le fer",
+        "zh": "铁；熨斗",
+        "relation": "同族词",
+        "note": "常见具体金属"
+      },
+      {
+        "word": "l’or",
+        "zh": "黄金、金色",
+        "relation": "同族词",
+        "note": "贵金属代表（les métaux précieux）"
+      },
+      {
+        "word": "le bois",
+        "zh": "木头、木材",
+        "relation": "同族词",
+        "note": "常见对比材质（en bois 木制的）"
+      },
+      {
+        "word": "le plastique",
+        "zh": "塑料",
+        "relation": "同族词",
+        "note": "常见对比材质（en plastique 塑料制的）"
+      }
+    ]
+  },
+  "météo": {
+    "breakdown": {
+      "formula": "la météorologie（气象学，源自古希腊语 metéōros「高悬空中的」+ -logía「学说」）的日常截短 → la météo（天气预报、天气状况）",
+      "latin": "现代法语截短词，直接继承原词 la météorologie 的阴性词性！（古希腊人把云雨雷电与流星统称「高空现象」metéōra！）",
+      "parts": [
+        {
+          "piece": "météo-",
+          "meaning": "高空大气现象（希腊语 metéōros）",
+          "en": "meteor / meteorology"
+        }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "weather forecast / meteorology / meteor",
+        "note": "英语 meteor（流星） 和 meteorology（气象学） 与法语 météo 同源于希腊语「悬在高空之物」！日常法语里绝不会傻傻去说长长的 météorologie，看天气预报一律说 regarder / consulter la météo！"
+      }
+    ],
+    "memoryImage": "晚上八点半电视新闻结束，法国人紧盯着主持人身后画满太阳和雨云的法国地图——这就是全法家喻户晓的 la météo！现在出门前打开手机点开图标查明天要不要带伞，同样叫 vérifier la météo！",
+    "simpleTip": "阴性名词（la météo，源自阴性词 la météorologie，不要因为 o 结尾误当成阳性！）；高频表达：regarder / consulter la météo（看天气预报）、selon la météo（据天气预报）。",
+    "family": [
+      {
+        "word": "la météorologie",
+        "zh": "气象学（正式全称）",
+        "relation": "同族词",
+        "note": "la météo 的完整原词"
+      },
+      {
+        "word": "le temps",
+        "zh": "当下天气；时间",
+        "relation": "同族词",
+        "note": "日常问天气必用 Quel temps fait-il ?"
+      },
+      {
+        "word": "le climat",
+        "zh": "长期气候；氛围",
+        "relation": "同族词",
+        "note": "与短期天气 météo / temps 区分"
+      },
+      {
+        "word": "une prévision",
+        "zh": "预报、预测",
+        "relation": "同族词",
+        "note": "les prévisions météo 天气预报信息"
+      },
+      {
+        "word": "les intempéries",
+        "zh": "恶劣天气、风雨灾害",
+        "relation": "同族词",
+        "note": "天气新闻高频关联词"
+      }
+    ],
+    "contrast": {
+      "title": "la météo vs le temps vs le climat",
+      "items": [
+        {
+          "fr": "la météo",
+          "zh": "天气预报；近期天气状况",
+          "diff": "最常指电视/手机上的天气预报（regarder la météo），也指几天内具体的气象走势"
+        },
+        {
+          "fr": "le temps",
+          "zh": "当下的天气（也指时间）",
+          "diff": "抬头看窗外说今天冷热晴雨的日常首选词（Quel temps fait-il ? / Il fait beau temps）"
+        },
+        {
+          "fr": "le climat",
+          "zh": "气候（长期规律）",
+          "diff": "指某地区常年稳定的气候特征或全球变化（un climat doux / le changement climatique）"
+        }
+      ]
+    }
+  },
+  "métro": {
+    "breakdown": {
+      "formula": "(chemin de fer) métropolitain（巴黎大都会铁路，源自希腊语 mētrópolis「母城/大都市」）的口语截短 → un métro（地铁）",
+      "latin": "1900 年巴黎世博会开通 « le chemin de fer métropolitain »，巴黎人随口简称 le métro，反而风靡全球、输出给英语和世界多国！",
+      "parts": [
+        {
+          "piece": "métro-",
+          "meaning": "大都会（截取自 métropolitain ← 希腊语 mḗtēr 母 + pólis 城）",
+          "en": "metro / metropolitan"
+        }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "metro / subway / underground",
+        "note": "英语里的 metro 正是反过来从巴黎法语 le métro 借去的！注意站点说法的区别：火车站叫 une gare，地铁站则必须叫 une station de métro（不是 gare de métro）！"
+      }
+    ],
+    "memoryImage": "走进新艺术风格铁艺拱门下的巴黎地铁口，站台贴满白色斜角小瓷砖，闸机滴滴作响；打工人吐槽千篇一律的城市通勤日常，全法国都会心一笑说出那句经典顺口溜：« Métro, boulot, dodo ! »（地铁、搬砖、睡觉！）",
+    "simpleTip": "阳性名词（un métro）；搭地铁固定用 prendre le métro（坐地铁）或 aller en métro（乘地铁去）；地铁站叫 une station de métro，末班车叫 le dernier métro。",
+    "family": [
+      {
+        "word": "métropolitain",
+        "zh": "大都会的；法国本土的（la France métropolitaine）",
+        "relation": "同族词",
+        "note": "métro 的完整原词"
+      },
+      {
+        "word": "une station",
+        "zh": "地铁站、电车站；度假胜地",
+        "relation": "同族词",
+        "note": "高频搭配：une station de métro"
+      },
+      {
+        "word": "un tramway",
+        "zh": "有轨电车（简称 le tram）",
+        "relation": "同族词",
+        "note": "法国外省城市最常见的路面轨道交通"
+      },
+      {
+        "word": "un bus",
+        "zh": "公交车、巴士",
+        "relation": "同族词",
+        "note": "城市公共交通并列词"
+      },
+      {
+        "word": "un train",
+        "zh": "火车、城际列车",
+        "relation": "同族词",
+        "note": "城际长途铁路（停靠在 une gare）"
+      }
+    ]
+  },
+  "midi": {
+    "breakdown": {
+      "formula": "古法语 mi（正中、一半，源自拉丁语 medius）+ di（白昼、日，源自拉丁语 diēs）→ 「白天的正中央」→ midi（中午十二点；正南）",
+      "latin": "古法语合成词 mi- + di（词尾 di 和 lundi..samedi 的 -di 一模一样，都是拉丁语「日」diēs！）",
+      "parts": [
+        {
+          "piece": "mi-",
+          "meaning": "正中、一半（拉丁语 medius）",
+          "en": "mid-"
+        },
+        {
+          "piece": "-di",
+          "meaning": "白天、日（拉丁语 diēs）",
+          "en": "day"
+        }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "midday / noon / meridian",
+        "note": "构词与英语 midday 丝丝入扣！⚠️ 超实用文化彩蛋：北半球正午太阳高挂正南方，所以首字母大写的 le Midi 在法国地理和旅游里专指阳光明媚的「法国南部（普罗旺斯、图卢兹、蔚蓝海岸一带）」！"
+      }
+    ],
+    "memoryImage": "太阳走到天空正中央（mi + di），巴黎街角小酒馆准点飘出午市套餐的香味：« On déjeune ensemble à midi ? »（中午十二点一起吃午饭吧？）。还有个搞笑成语叫 chercher midi à quatorze heures（在十四点找中午十二点 = 庸人自扰、把简单事想复杂）！",
+    "simpleTip": "阳性名词；法语 12 小时制报时铁律：中午 12 点绝不说 « Il est douze heures »，必须说 Il est midi！（十二点半 = midi et demi，注意 demi 阳性不加 e！）；下午是 l’après-midi。",
+    "family": [
+      {
+        "word": "minuit",
+        "zh": "午夜、半夜零点",
+        "relation": "反义词",
+        "note": "同模式构词 mi- + nuit（Il est minuit）"
+      },
+      {
+        "word": "un après-midi",
+        "zh": "下午",
+        "relation": "派生名词",
+        "note": "字面「中午之后」，阴阳性皆可用（常用阳性）"
+      },
+      {
+        "word": "déjeuner",
+        "zh": "吃午饭",
+        "relation": "同族词",
+        "note": "中午时段的核心日常动词"
+      },
+      {
+        "word": "le sud",
+        "zh": "南方、南部",
+        "relation": "同族词",
+        "note": "大写 le Midi 即指法国南部地区"
+      }
+    ],
+    "contrast": {
+      "title": "midi vs minuit vs l’après-midi",
+      "items": [
+        {
+          "fr": "midi",
+          "zh": "中午十二点；正午；法国南部（le Midi）",
+          "diff": "报时直接用 Il est midi（不加冠词，不用 douze heures），也指午饭时光（ce midi 今天中午）"
+        },
+        {
+          "fr": "minuit",
+          "zh": "午夜零点、半夜十二点",
+          "diff": "mi- + nuit，同样直接报时 Il est minuit（不说 vingt-quatre heures），半点用 minuit et demi"
+        },
+        {
+          "fr": "un après-midi",
+          "zh": "下午（从中午后到傍晚）",
+          "diff": "带冠词使用（cet après-midi 今天下午、dans l’après-midi 在下午期间）"
+        }
+      ]
+    }
+  },
+  "ministère": {
+    "breakdown": {
+      "formula": "拉丁语 ministerium（由 minister「执事/辅佐者」+ 抽象机构后缀 -ium 构成）→ 法语借入 un ministère（政府部委、部门大楼）",
+      "latin": "拉丁语 ministerium（公职、职责；原意谦称辅佐国家料理政务的「服务职责」，后来定格为国家行政最高部门「部」）",
+      "parts": [
+        {
+          "piece": "minist-",
+          "meaning": "执事、服务公务（源自拉丁语 minus「居下辅佐」）",
+          "en": "minist- (minister)"
+        },
+        {
+          "piece": "-ère",
+          "meaning": "机构/职责名词词尾（拉丁语 -erium）",
+          "en": "-ry (ministry)"
+        }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "ministry / department",
+        "note": "完全同源对应英语 ministry！一秒和 ministre（部长） 分家不混：拼写多出一截 -ère 的 un ministère 像一座宽大的「部委大楼/机构」，短一点的 un ministre 才是里面办公的「部长本人」！"
+      }
+    ],
+    "memoryImage": "巴黎塞纳河畔一座座庄严的古典府邸，门口挂着三色旗与铜牌：Ministère de la Culture（文化部）、Ministère de l’Éducation nationale（国民教育部）、Ministère des Affaires étrangères（外交部）——这一整套国家职能机关和大楼都叫 un ministère！",
+    "simpleTip": "阳性名词（un ministère）；死记区分诀窍：ministère（多出 -ère）= 部委机构/大楼，ministre（较短）= 部长/人！机关名常用 le ministère de + 领域。",
+    "family": [
+      {
+        "word": "un ministre",
+        "zh": "部长、大臣（女性 une ministre）",
+        "relation": "同族词",
+        "note": "负责领导 ministère 的官员，切勿混淆！"
+      },
+      {
+        "word": "ministériel",
+        "zh": "部级的、内阁部长的（阴性 ministérielle）",
+        "relation": "派生形容词",
+        "note": "un arrêté ministériel 部长令"
+      },
+      {
+        "word": "une administration",
+        "zh": "行政机关、政府部门",
+        "relation": "同族词",
+        "note": "法国公共政务核心词"
+      },
+      {
+        "word": "l’État",
+        "zh": "国家、政府（大写 É）",
+        "relation": "同族词",
+        "note": "各部委所属的国家机构体系"
+      }
+    ],
+    "contrast": {
+      "title": "un ministère（机构）vs un ministre（人）",
+      "items": [
+        {
+          "fr": "un ministère",
+          "zh": "政府部门、部委（及其办公大楼）",
+          "diff": "指行政机构或办公场所，永远阳性（travailler au ministère de la Santé 在卫生部工作）"
+        },
+        {
+          "fr": "un ministre",
+          "zh": "部长、大臣（可作阴性 une ministre）",
+          "diff": "指主管某个部委的内阁成员本人（le ministre / la ministre de la Santé 卫生部长）"
+        }
+      ]
+    }
+  },
+  "ministre": {
+    "breakdown": {
+      "formula": "拉丁语 minister（侍奉者、辅佐办事的人，源自 minus「较少/次于主君」）→ 古法语 ministre → 法语 un / une ministre（部长、大臣）",
+      "latin": "拉丁语 minister（与 magister「主人/大师 → maître」构成一对反义词！昔日「辅佐君主的公仆」随历史演变为握有大权的「部长」）",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "minister / Prime Minister",
+        "note": "完全同源！法国政府首脑「总理」就叫 le Premier ministre / la Première ministre（字面「首席部长」，完全对应 Prime Minister）！注意在英语里 minister 也能指教堂「牧师」，法语里教堂新教牧师常用 un pasteur，ministre 日常几乎专指政府「部长」！"
+      }
+    ],
+    "memoryImage": "拉丁语词源藏着超酷的政治哲学：最高导师叫 magister（更多 → maître 大师），辅佐治理政务的官员则谦称 minister（更少/公仆 → ministre 部长）！如今每周三上午，法国总统都会在爱丽舍宫主持 le Conseil des ministres（部长会议）！",
+    "simpleTip": "阴阳性同形名词：un / le ministre（男部长），une / la ministre（女部长，当代法语已普遍规范使用）；牢记 ministre = 人（部长），ministère = 部门（部委）！",
+    "family": [
+      {
+        "word": "un ministère",
+        "zh": "部、政府部委机构",
+        "relation": "派生名词",
+        "note": "部长掌管的政府部门，务必分开记！"
+      },
+      {
+        "word": "ministériel",
+        "zh": "部级的、部长的（阴性 ministérielle）",
+        "relation": "派生形容词",
+        "note": "un conseil ministériel 部长级会议"
+      },
+      {
+        "word": "la politique",
+        "zh": "政治、政策",
+        "relation": "同族词",
+        "note": "la vie politique 政治生活"
+      },
+      {
+        "word": "l’État",
+        "zh": "国家、政府",
+        "relation": "同族词",
+        "note": "un secrétaire d’État 国务秘书"
+      }
+    ],
+    "contrast": {
+      "title": "un ministre（人）vs un ministère（部门）",
+      "items": [
+        {
+          "fr": "un ministre",
+          "zh": "部长、大臣（女性 une ministre）",
+          "diff": "指具体担任内阁要职的人（le Premier ministre 总理、la ministre de la Culture 文化部长）"
+        },
+        {
+          "fr": "un ministère",
+          "zh": "政府部门、部委机构",
+          "diff": "指行政部门本身或大楼（le ministère de la Culture 文化部）"
+        }
+      ]
+    }
+  },
+  "minute": {
+    "breakdown": {
+      "formula": "中世纪拉丁语 (pars) minūta (prīma)（把小时首次 60 等分的「第一细小份」，源自 minūtus「微小的」）→ 古法语 minute → 法语 une minute",
+      "latin": "拉丁语 minūtus（微小的，与 minus「更少」同根！第一次细分叫 minūta prīma → minute 分钟，再细切一次叫 minūta secunda → seconde 秒！）",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "minute",
+        "note": "完全同源！这组拉丁彩蛋一记管俩词：小时先切第一份「细份（minūta prīma）」叫 minute（分钟），再切第二份「次细份（minūta secunda）」就叫 seconde（秒）！另外法语感叹句单喊 « Minute ! » =「慢着！等一下！」"
+      }
+    ],
+    "memoryImage": "赶火车卡着点在最后一分钟冲进车厢（à la dernière minute 在最后一刻）；朋友催你快出门，你一边系鞋带一边笑着喊：« Minute, papillon ! »（别急呀小蝴蝶！——法国人超爱用的押韵俏皮口头禅，意思就是「稍微等一下嘛！」）",
+    "simpleTip": "阴性名词（une minute）；报整点后的分钟通常省掉 minute（Il est huit heures dix 八点十分），但说「时长/多久后」必须保留（dans cinq minutes 五分钟后、pendant dix minutes 持续十分钟）。",
+    "family": [
+      {
+        "word": "une seconde",
+        "zh": "秒；一瞬间",
+        "relation": "同族词",
+        "note": "拉丁语「第二细份」，minute 的时间姐妹词"
+      },
+      {
+        "word": "une heure",
+        "zh": "小时；时刻",
+        "relation": "同族词",
+        "note": "上级时间单位（60 minutes = 1 heure）"
+      },
+      {
+        "word": "minutieux",
+        "zh": "细致入微的、一丝不苟的（阴性 minutieuse）",
+        "relation": "派生形容词",
+        "note": "保留拉丁语 minūtus「微小精细」原意"
+      },
+      {
+        "word": "minuter",
+        "zh": "精确计时、限定分钟数",
+        "relation": "派生动词",
+        "note": "un programme minuté 精确到分钟的日程"
+      }
+    ],
+    "contrast": {
+      "title": "une minute vs une seconde vs un instant",
+      "items": [
+        {
+          "fr": "une minute",
+          "zh": "分钟；一小会儿；等一下！（感叹）",
+          "diff": "精确计时 60 秒，口语也常指稍微等一会儿（J’arrive dans deux minutes / Minute !）"
+        },
+        {
+          "fr": "une seconde",
+          "zh": "秒；极短一瞬间",
+          "diff": "精确 1/60 分钟，口语夸张表「马上就好」（Attends une seconde ! 等一秒钟！）"
+        },
+        {
+          "fr": "un instant",
+          "zh": "片刻、瞬间",
+          "diff": "不绑死具体数字，职场或礼貌请对方稍候最地道（Un instant, s’il vous plaît 请稍等片刻）"
+        }
+      ]
+    }
+  }
+}

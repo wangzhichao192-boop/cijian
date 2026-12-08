@@ -1,0 +1,194 @@
+{
+  "travail": {
+    "pos": "阳性名词（不规则复数：des travaux）",
+    "connection": "单数指「工作、职业、劳动、学习任务/作品」，不规则复数 les travaux 则在生活与新闻里高频指代「道路施工、建筑或房屋装修工程」。",
+    "senses": [
+      { "meaning": "工作、岗位、劳动；功课、成果作品", "pattern": "aller au travail / chercher du travail / un bon travail", "fr": "Depuis qu’il travaille près de chez lui, il profite beaucoup plus de son temps libre après le travail.", "zh": "自从他在家附近上班以来，下班后的空闲时间宽裕多了。", "form": "travail" },
+      { "meaning": "（复数 les travaux）工程、施工、房屋装修", "pattern": "en travaux（施工中）/ faire des travaux（做装修/施工）", "fr": "La rue principale est fermée aux voitures ce mois-ci à cause de grands travaux.", "zh": "因为大型施工，主干道这个月对机动车封闭。", "form": "travaux" }
+    ]
+  },
+  "tri": {
+    "pos": "阳性名词",
+    "connection": "由 trier 派生，核心指按类别把物品清晰分开——日常最常用于环保「垃圾分类（le tri sélectif）」与居家整理「断舍离」。",
+    "senses": [
+      { "meaning": "分类、分拣、整理筛选", "pattern": "le tri sélectif（垃圾分类）/ faire du tri（整理筛选）", "fr": "Dans notre immeuble, presque tous les voisins respectent très sérieusement le tri sélectif.", "zh": "在我们这栋楼里，几乎所有邻居都非常认真地做好垃圾分类。", "form": "tri" }
+    ]
+  },
+  "université": {
+    "pos": "阴性名词",
+    "connection": "指授予学士、硕士、博士学位的高等学府「大学」（法国学生口语中常简称 la fac）。",
+    "senses": [
+      { "meaning": "大学、高校", "pattern": "aller à l’université / étudier à l’université / une bibliothèque universitaire", "fr": "Après le lycée, elle a choisi d’étudier la biologie à l’université de Strasbourg.", "zh": "高中毕业后，她选择去斯特拉斯堡大学攻读生物学。", "form": "université" }
+    ]
+  },
+  "vacances": {
+    "pos": "阴性复数名词（表示假期时固定用复数）",
+    "connection": "源自「把平日日程清空（vacāre）」，复数 les vacances 专指学校寒暑假与职场年假「假期、休假」（单数 une vacance 仅指「职位空缺」）。",
+    "senses": [
+      { "meaning": "假期、休假、度假（恒用阴性复数）", "pattern": "partir en vacances / être en vacances / Bonnes vacances ! / les grandes vacances（暑假）", "fr": "Où est-ce que vous comptez partir en vacances au mois d’août cette année ?", "zh": "今年八月份你们打算去哪儿度假？", "form": "vacances" }
+    ]
+  },
+  "vague": {
+    "pos": "阴性名词 / 形容词（双源同形词）",
+    "connection": "阴性名词源自北欧航海词，指海洋「波浪」及气象/社会「热浪、浪潮」；形容词源自拉丁语「游荡不定」，指概念或印象「模糊的、含糊的」。",
+    "senses": [
+      { "pos": "名词·阴性", "meaning": "海浪、波浪；一阵浪潮（热浪、寒潮、潮流）", "pattern": "de grandes vagues / une vague de chaleur（热浪）/ la Nouvelle Vague（新浪潮）", "fr": "Sur la côte atlantique, les vagues sont souvent assez hautes pour faire du surf.", "zh": "在大西洋海岸，海浪常常高得足够冲浪。", "form": "vagues" },
+      { "pos": "形容词", "meaning": "模糊的、含糊的、不确切的（男女同形）", "pattern": "une idée vague / un vague souvenir / rester vague", "fr": "Je n’ai qu’un vague souvenir de ce village où nous sommes allés quand j’étais tout petit.", "zh": "我对小时候去过的那个村庄只剩下一段模糊的记忆了。", "form": "vague" }
+    ]
+  },
+  "vaisselle": {
+    "pos": "阴性单数集合名词",
+    "connection": "把桌上的盘碗碟杯打包成一个不可数集合整体，既指成套「餐具」，也指饭后等着清洗的一堆「脏碗碟」。",
+    "senses": [
+      { "meaning": "餐具、碗碟（恒用单数）", "pattern": "faire la vaisselle（洗碗）/ un lave-vaisselle（洗碗机）/ une belle vaisselle", "fr": "Comme c’est toi qui as préparé tout le dîner, je m’occupe volontiers de faire la vaisselle.", "zh": "既然晚饭全是你做的，洗碗的事我非常乐意包下来。", "form": "vaisselle" }
+    ]
+  },
+  "valeur": {
+    "pos": "阴性名词",
+    "connection": "核心围着「分量与意义（valoir）」展开：物品的经济或情感「价值」、数据的「数值」、复数 les valeurs 指做人的「价值观」，固定短语 mettre en valeur 指「突出衬托」。",
+    "senses": [
+      { "meaning": "价值、意义、数值；突出展现（mettre en valeur）", "pattern": "avoir de la valeur / un objet de valeur / mettre en valeur（衬托、突出）", "fr": "Cette petite lampe chaude met vraiment en valeur les tableaux sur le mur du salon.", "zh": "这盏暖光小灯把客厅墙上的画衬托得特别出彩。", "form": "valeur" },
+      { "meaning": "（复数 les valeurs）价值观、道德准则、信念", "pattern": "partager les mêmes valeurs / des valeurs familiales", "fr": "Le respect et la solidarité sont des valeurs essentielles dans cette association.", "zh": "尊重与互助是这家协会最核心的价值观。", "form": "valeurs" }
+    ]
+  },
+  "vélo": {
+    "pos": "阳性名词",
+    "connection": "vélocipède 的日常简称，现代法语里表达「自行车」与「骑车出行/运动」的首选高频词。",
+    "senses": [
+      { "meaning": "自行车、单车；骑行运动（faire du vélo）", "pattern": "faire du vélo / aller à vélo / un vélo électrique", "fr": "Quand il fait beau, j’adore traverser la ville à vélo le long du fleuve.", "zh": "天气好的时候，我超爱沿着河边骑自行车穿过城市。", "form": "vélo" }
+    ]
+  },
+  "vendeur": {
+    "pos": "阳性名词（阴性 une vendeuse）",
+    "connection": "由 vendre 派生，在零售店里指服务顾客的「售货员、店员」，在买卖交易与合同里指「卖方、卖家」。",
+    "senses": [
+      { "meaning": "售货员、店员；卖家、卖方（阴性 une vendeuse）", "pattern": "demander au vendeur / une vendeuse souriante", "fr": "La vendeuse m’a gentiment aidé à choisir une pointure plus confortable pour ces bottines.", "zh": "女店员热心地帮我给这双短靴挑了一个更舒服的鞋码。", "form": "vendeuse" }
+    ]
+  },
+  "vendredi": {
+    "pos": "阳性名词（首字母小写）",
+    "connection": "星期五（维纳斯/金星日）：不加冠词指单次「这/下周五」，加定冠词 le vendredi 指习惯「每周五」。",
+    "senses": [
+      { "meaning": "星期五", "pattern": "vendredi soir / le vendredi（每周五）/ vendredi prochain", "fr": "Le vendredi après-midi, l’ambiance au bureau est toujours un peu plus détendue.", "zh": "每周五下午，办公室里的气氛总是轻松一些。", "form": "vendredi" }
+    ]
+  },
+  "vent": {
+    "pos": "阳性名词",
+    "connection": "指自然流动的「风、气流」（描述天气固定说 Il y a du vent），也在当代口语中演化出 prendre un vent（被冷落无视）。",
+    "senses": [
+      { "meaning": "风、气流", "pattern": "Il y a du vent（刮风了）/ un vent fort / un coup de vent（一阵风）", "fr": "Prends une écharpe, il y a un vent glacé qui souffle du nord aujourd’hui.", "zh": "带条围巾吧，今天刮着一阵刺骨的北风。", "form": "vent" }
+    ]
+  },
+  "ventre": {
+    "pos": "阳性名词",
+    "connection": "指人体与动物躯干前下方的「肚子、腹部」，也是日常看病说「肚子疼（avoir mal au ventre）」的标准用词。",
+    "senses": [
+      { "meaning": "肚子、腹部", "pattern": "avoir mal au ventre（肚子疼）/ dormir sur le ventre（趴着睡）/ le ventre vide", "fr": "Il ne faut pas courir tout de suite après le déjeuner, sinon on risque d’avoir mal au ventre.", "zh": "吃完午饭不要马上跑步，不然容易肚子疼。", "form": "ventre" }
+    ]
+  },
+  "verre": {
+    "pos": "阳性名词",
+    "connection": "由透明材质「玻璃」（环保回收常指此义）自然延伸为玻璃制品——无把手的「玻璃杯/一杯饮品」以及「眼镜片」。",
+    "senses": [
+      { "meaning": "玻璃（材料，垃圾分类常用义）", "pattern": "en verre / une bouteille en verre / recycler le verre", "fr": "Nous déposons toutes les bouteilles et les pots en verre dans le grand conteneur vert.", "zh": "我们把所有玻璃瓶和玻璃罐都投进绿色大回收箱里。", "form": "verre" },
+      { "meaning": "玻璃杯；一杯（饮品）；约出去小酌（prendre un verre）", "pattern": "un verre d’eau / prendre un verre（喝一杯聚聚）", "fr": "Est-ce que tu es libre jeudi soir pour aller prendre un verre près de la place ?", "zh": "周四晚上你有空去广场附近喝一杯聊聊天吗？", "form": "verre" },
+      { "meaning": "（眼镜）镜片", "pattern": "les verres de lunettes / nettoyer ses verres", "fr": "Je dois changer les verres de mes lunettes parce que ma vue a légèrement baissé.", "zh": "我得换一下眼镜片了，因为我的视力稍微降了一点。", "form": "verres" }
+    ]
+  },
+  "veste": {
+    "pos": "阴性名词",
+    "connection": "专指带袖子的齐腰「夹克、短外套、西装上衣」（≠ 英语无袖背心 vest；长款厚大衣用 un manteau）。",
+    "senses": [
+      { "meaning": "夹克、短外套、西装上衣", "pattern": "une veste en jean / une veste de costume / enfiler une veste", "fr": "Prends une petite veste légère, les soirées au bord de la mer peuvent être fraîches.", "zh": "带件轻便短外套吧，海边的夜晚可能会有点凉。", "form": "veste" }
+    ]
+  },
+  "viande": {
+    "pos": "阴性名词",
+    "connection": "由古义「维持生命的口粮」收窄而来，现代餐饮中专指畜禽等「肉、肉类」（区别海鲜鱼类 le poisson）。",
+    "senses": [
+      { "meaning": "肉、肉类", "pattern": "de la viande rouge / blanche / manger de la viande", "fr": "Dans ce restaurant de quartier, il y a toujours un bon plat végétarien sans viande.", "zh": "这家社区小餐馆总有一道不含肉的美味素食主菜。", "form": "viande" }
+    ]
+  },
+  "victime": {
+    "pos": "阴性名词（恒为阴性，不论性别）",
+    "connection": "指在事故、灾害、犯罪或不公中承受伤害的「受害者、受灾者」，也常搭配 être victime de 表示「遭受……之害」。",
+    "senses": [
+      { "meaning": "受害者、受灾者；遭受……之害（être victime de）", "pattern": "être victime de / secourir les victimes / être victime de son succès", "fr": "Heureusement, la tempête d’hier soir n’a fait aucune victime dans la région.", "zh": "幸运的是，昨晚的暴风雨在当地没有造成任何人员伤亡。", "form": "victime" }
+    ]
+  },
+  "vie": {
+    "pos": "阴性名词",
+    "connection": "核心涵盖生物学意义的「生命」、时间跨度意义的「一生/人生」以及日常状态意义的「生活、生计」。",
+    "senses": [
+      { "meaning": "生活、生活方式、生计", "pattern": "la vie quotidienne / gagner sa vie（谋生）/ C’est la vie !", "fr": "Il adore la vie tranquille à la campagne, loin du bruit des grandes avenues.", "zh": "他热爱乡间宁静的生活，远离大马路的喧嚣。", "form": "vie" },
+      { "meaning": "生命、一生、人生", "pattern": "en vie（活着的）/ sauver la vie / toute ma vie", "fr": "Ce voyage autour du monde a été la plus belle aventure de toute sa vie.", "zh": "这次环球旅行是他一生中最精彩的一次冒险。", "form": "vie" }
+    ]
+  },
+  "village": {
+    "pos": "阳性名词",
+    "connection": "与 une ville 同源于拉丁语「乡庄（vīlla）」，但保留了乡村尺度的「村庄、乡村小镇」义。",
+    "senses": [
+      { "meaning": "村庄、乡村小镇", "pattern": "un petit village / la place du village / un village de montagne", "fr": "Pendant nos vacances, nous avons découvert un charmant village médiéval perché sur une colline.", "zh": "度假期间，我们发现了一座坐落在山丘上的迷人中世纪小村庄。", "form": "village" }
+    ]
+  },
+  "ville": {
+    "pos": "阴性名词（注意读音：[vil]，双 ll 发 [l]）",
+    "connection": "泛指大中小各类「城市、城镇」，固定短语 en ville 常特指「在/去市中心逛街」。",
+    "senses": [
+      { "meaning": "城市、城镇；市中心（en ville）", "pattern": "une grande ville / en ville（在/去城里）/ le centre-ville / l’hôtel de ville（市政厅）", "fr": "Samedi après-midi, nous allons faire quelques achats en ville puis boire un chocolat chaud.", "zh": "周六下午我们去市中心买点东西，然后再喝杯热巧克力。", "form": "ville" }
+    ]
+  },
+  "vin": {
+    "pos": "阳性名词",
+    "connection": "法国饮食文化的象征之一，专指发酵而成的「葡萄酒」（红、白、桃红、热红酒）。",
+    "senses": [
+      { "meaning": "葡萄酒", "pattern": "du vin rouge / blanc / rosé / un verre de vin / du vin chaud", "fr": "Pour accompagner le fromage, notre hôte a servi un excellent vin rouge de Bourgogne.", "zh": "为了搭配奶酪，主人倒了一款极佳的勃艮第红葡萄酒。", "form": "vin" }
+    ]
+  },
+  "vitesse": {
+    "pos": "阴性名词",
+    "connection": "由 vite（快）派生，既指移动或运转的「速度、车速」，也指手动挡汽车变速箱的「挡位」。",
+    "senses": [
+      { "meaning": "速度、车速、速率", "pattern": "à grande vitesse / à toute vitesse / la limitation de vitesse（限速）", "fr": "Sur l’autoroute, la limitation de vitesse baisse dès qu’il commence à pleuvoir.", "zh": "在高速公路上，只要一下雨限速标准就会下调。", "form": "vitesse" },
+      { "meaning": "（汽车）挡位、变速挡", "pattern": "passer une vitesse（换挡）/ une boîte de vitesses（变速箱）", "fr": "En côte, pense à passer une vitesse inférieure pour que le moteur garde de la force.", "zh": "上坡时记得换一个低挡位，让发动机保持动力。", "form": "vitesse" }
+    ]
+  },
+  "voie": {
+    "pos": "阴性名词（与 une voix 声音同音 [vwa]）",
+    "connection": "源自拉丁语「道路（via）」，在交通里专指「铁路轨道、火车站股道」和「公路车道」，在抽象层面则指「途径、方式、进程」。",
+    "senses": [
+      { "meaning": "铁路轨道、火车站股道；公路车道、通道", "pattern": "voie + 数字（火车站股道）/ sur les voies / une voie cyclable", "fr": "Attention au départ : le train à destination de Bordeaux partira voie quatre.", "zh": "请注意发车信息：开往波尔多的列车将在四号轨道发车。", "form": "voie" },
+      { "meaning": "途径、渠道、方式；发展进程（en voie de）", "pattern": "par voie postale / en voie de disparition（濒临灭绝）/ trouver sa voie（找到人生方向）", "fr": "Grâce à ce stage passionnant, elle a enfin le sentiment d’avoir trouvé sa voie.", "zh": "通过这次令人着迷的实习，她终于感觉找到了自己的人生方向。", "form": "voie" }
+    ]
+  },
+  "voisin": {
+    "pos": "阳性名词 / 形容词（阴性 voisine）",
+    "connection": "源自「同住一街区的人」，作名词指「邻居、邻座」，作形容词指空间或性质上「邻近的、隔壁的、相近的」。",
+    "senses": [
+      { "pos": "名词·人称", "meaning": "邻居；邻座（阴性 une voisine）", "pattern": "mon voisin / ma voisine / un voisin de palier（同层邻居）/ un voisin de siège", "fr": "Notre voisine du dessus nous arrose gentiment nos plantes pendant les vacances.", "zh": "我们楼上的女邻居会在我们度假期间热心地帮我们浇花。", "form": "voisine" },
+      { "pos": "形容词", "meaning": "邻近的、隔壁的、相邻的（阴性 voisine）", "pattern": "un pays voisin / la table voisine / le quartier voisin", "fr": "Dimanche, nous irons visiter le grand marché artisanal du village voisin.", "zh": "周日我们打算去隔壁村庄逛逛那个大型手工艺集市。", "form": "voisin" }
+    ]
+  },
+  "voiture": {
+    "pos": "阴性名词",
+    "connection": "现代日常主要指公路上的「小汽车」，在法国铁路车票与站台指示中则专指一节客运「火车车厢」。",
+    "senses": [
+      { "meaning": "汽车、小轿车", "pattern": "en voiture / conduire une voiture / louer une voiture", "fr": "Pour explorer les petits villages de la côte, nous avons loué une petite voiture pour trois jours.", "zh": "为了探索海岸沿线的小村庄，我们租了一辆小汽车玩三天。", "form": "voiture" },
+      { "meaning": "（火车、高铁）客运车厢", "pattern": "voiture + 数字（车票上的车厢号）", "fr": "Nos places se trouvent en voiture douze, juste à côté du bar du train.", "zh": "我们的座位在十二号车厢，紧挨着列车餐吧。", "form": "voiture" }
+    ]
+  },
+  "voyage": {
+    "pos": "阳性名词",
+    "connection": "源自「上路盘缠（viāticum）」，泛指一切出行游览或公干的「旅行、旅途、出差」（远比英语 voyage 用法宽广）。",
+    "senses": [
+      { "meaning": "旅行、旅途、出差", "pattern": "faire un voyage / Bon voyage ! / un voyage d’affaires（出差）/ une agence de voyages", "fr": "Ils préparent depuis six mois leur grand voyage en train à travers l’Europe.", "zh": "他们已经花了半年时间筹备这次乘火车横穿欧洲的大旅行。", "form": "voyage" }
+    ]
+  },
+  "yaourt": {
+    "pos": "阳性名词（不省音不连诵：le yaourt / des yaourts）",
+    "connection": "借自土耳其语的日常乳制品「酸奶」，在法国家庭餐桌上常作为午晚餐后的轻食甜点。",
+    "senses": [
+      { "meaning": "酸奶、优格", "pattern": "un yaourt nature（原味酸奶）/ un yaourt aux fruits / manger un yaourt", "fr": "Pour le goûter, j’aime mélanger un yaourt nature avec un peu de miel et des fraises.", "zh": "下午加餐时，我喜欢把一杯原味酸奶拌上一点蜂蜜和草莓。", "form": "yaourt" }
+    ]
+  }
+}

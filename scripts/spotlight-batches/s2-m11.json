@@ -1,0 +1,788 @@
+{
+  "façon": {
+    "breakdown": {
+      "formula": "拉丁语 factiō（做法、造法，源自 facere 做）→ 古法语 façon → 法语 une façon（方式、方法、样子）",
+      "latin": "拉丁语 factiō, factiōnem（制作、样式）",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "fashion / faction",
+        "note": "超惊喜同源！英语 fashion（时尚、风格、方式：in this fashion）就是直接从古法语 façon 借过去的！两者老祖宗都是「做法（facere → faire）」！"
+      }
+    ],
+    "memoryImage": "同一件事可以横着做也能竖着做——那种专属的「做法与样式（fashion / façon）」就是 une façon！口语最常用 de toute façon（不管怎么说、反正），写作则爱用 de façon à（以便）。",
+    "simpleTip": "阴性名词（une façon），搭配动词用 façon de + 不定式（sa façon de parler 他说话的方式）；超高频连接语：de toute façon（反正、无论如何）、de cette façon（这样一来）。",
+    "family": [
+      {
+        "word": "faire",
+        "zh": "做、制作",
+        "note": "最底层的拉丁词源同族动词（facere）"
+      },
+      {
+        "word": "une manière",
+        "zh": "方式、举止",
+        "note": "最常用的近义词（de toute manière 反正）"
+      },
+      {
+        "word": "une méthode",
+        "zh": "方法、系统方法",
+        "note": "比 façon 更强调科学/条理步骤"
+      }
+    ]
+  },
+  "faculté": {
+    "breakdown": {
+      "formula": "拉丁语 facultās（能力、条件，源自 facilis 容易办到的）→ 法语 une faculté（学院、大学；能力）",
+      "latin": "拉丁语 facultās（能做到的本领→中世纪大学授予教学资格的各学科「学院」）",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "faculty",
+        "note": "注意小区别！英语 faculty 在美语里常指「全体教职工」，而法语 une faculté（大学生口语几乎全都简称 la fac！）指的通常是「综合大学（或其中的某个学院）」，例如 aller à la fac = 去上大学！"
+      }
+    ],
+    "memoryImage": "法国大学生聊天绝少说 université，十句里有九句直接说 la fac（Je vais à la fac 我去学校上课啦）；同时在医学和心理学里，它还保留「机能、能力（les facultés mentales 智力）」的本义。",
+    "simpleTip": "阴性名词（une faculté）；日常听懂 la fac = 大学/学院，facultatif = 选修的、非强制的（反义 obligatoire）。",
+    "family": [
+      {
+        "word": "facile",
+        "zh": "容易的",
+        "note": "隐藏同源词（拉丁语 facilis 容易办到 → facultās 办到的能力）"
+      },
+      {
+        "word": "une université",
+        "zh": "综合大学",
+        "note": "与 la fac 日常对应"
+      }
+    ]
+  },
+  "faim": {
+    "breakdown": {
+      "formula": "拉丁语 famēs（饥饿）→ 古法语 faim → 法语 une faim",
+      "latin": "拉丁语 famēs（饥饿、渴望）",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "famine / famished",
+        "note": "同源！英语 famine（饥荒）和 famished（饿坏了）都借自法语同族词 la famine / affamé！"
+      }
+    ],
+    "memoryImage": "记住法语表达生理感受绝不用 être，必须用 avoir（拥有）！所以说「我饿了」绝不能说 Je suis faim，必须说 J’ai faim（我正拥有饥饿），饿到能吞下一头牛就说 J’ai une faim de loup（饿得像狼一样）！",
+    "simpleTip": "铁律：avoir faim（饿了，不加冠词；加强用 avoir très faim），搭配形容词才加冠词（avoir une grande faim / une petite faim 有点嘴馋小饿）。注意和 la fin（结束）完全同音 [fɛ̃]！",
+    "family": [
+      {
+        "word": "la soif",
+        "zh": "口渴（avoir soif）",
+        "note": "与 avoir faim 配套记忆的生理名词"
+      },
+      {
+        "word": "manger",
+        "zh": "吃",
+        "note": "高频语义关联动词"
+      },
+      {
+        "word": "la fin",
+        "zh": "结束",
+        "note": "完全同音词 [fɛ̃]，注意拼写区分！"
+      }
+    ]
+  },
+  "famille": {
+    "breakdown": {
+      "formula": "拉丁语 familia（一户人家、家族）→ 法语 une famille",
+      "latin": "拉丁语 familia（原指同屋檐下的家人与家仆，后专指家庭/家族）",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "family / familiar",
+        "note": "完全同源！英语 familiar（熟悉的）对应法语 familier（熟悉的；口语随意的，如 un mot familier 口语词）。"
+      }
+    ],
+    "memoryImage": "周末一家人围在长木桌旁吃饭（en famille 和家人一起）；法语里填表格看到的 nom de famille 就是「姓氏」，situation de famille 是「婚姻家庭状况」。",
+    "simpleTip": "阴性名词（une famille），读音 [fa.mij]（-ille 读 [ij]，不像 ville/tranquille 读 [il]！）；常用搭配：en famille（全家一起）、nom de famille（姓氏）。",
+    "family": [
+      {
+        "word": "familial",
+        "zh": "家庭的、家常的",
+        "note": "与家庭直接相关的形容词（un repas familial 家宴）"
+      },
+      {
+        "word": "familier",
+        "zh": "熟悉的；口语随意的",
+        "note": "区分：familial 关乎家庭，familier 指熟悉或口语语体"
+      },
+      {
+        "word": "un parent",
+        "zh": "父母（复数）；亲戚",
+        "note": "家庭核心成员词"
+      }
+    ]
+  },
+  "femme": {
+    "breakdown": {
+      "formula": "拉丁语 fēmina（女性、妻子）→ 古法语 fame/feme → 法语 une femme",
+      "latin": "拉丁语 fēmina（女人、妻子）",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "feminine / female / femme fatale",
+        "note": "同源！但千万别被拼写里的 e 骗了——femme 是全法语最著名的拼读特例之一，e 必须读成 [a]，整词读 [fam]！"
+      }
+    ],
+    "memoryImage": "把字母 e 想象成被双写 mm 压扁变成了 a，所以 femme 读清脆的 [fam]！记住它身兼两职：泛指是「女人（une jeune femme）」，前面一旦换上领属词 ma / sa femme 立刻变成「我的/他的妻子」！",
+    "simpleTip": "发音铁律：femme 读 [fam]（绝不读 [fɛm]）！就像 homme（男人/丈夫）一样，加领属词 ma femme = 我妻子，un mari = 丈夫。",
+    "family": [
+      {
+        "word": "féminin",
+        "zh": "女性的；阴性的（语法）",
+        "note": "保留了拉丁词根 fēmin-"
+      },
+      {
+        "word": "un homme",
+        "zh": "男人、人类",
+        "note": "对称核心名词"
+      },
+      {
+        "word": "une fille",
+        "zh": "女孩；女儿",
+        "note": "年龄与亲属相关词"
+      }
+    ]
+  },
+  "fenêtre": {
+    "breakdown": {
+      "formula": "拉丁语 fenestra（窗户）→ 古法语 fenestre → 脱落 s 戴尖帽 ê 成 une fenêtre",
+      "latin": "拉丁语 fenestra（窗洞、窗户）",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "defenestrate / window",
+        "note": "超好玩同源！把 ê 里的尖帽还原成 s → fenestre，立刻对接拉丁语 fenestra、德语 Fenster，以及英语冷门搞笑动词 defenestrate（把人/物扔出窗外）！"
+      }
+    ],
+    "memoryImage": "古法语 fenestre 的 s 变成了 ê 头顶的「小窗檐」，既透进阳光空气（ouvrir la fenêtre 开窗），又成了电脑屏幕上的「窗口（fermer une fenêtre）」！",
+    "simpleTip": "阴性名词（une fenêtre）；看窗外说 regarder par la fenêtre（用介词 par「穿过窗户」），靠窗坐说 côté fenêtre。",
+    "family": [
+      {
+        "word": "une porte",
+        "zh": "门",
+        "note": "最常配对的家居词（porte-fenêtre 落地玻璃门窗）"
+      },
+      {
+        "word": "un mur",
+        "zh": "墙",
+        "note": "常见建筑空间关联词"
+      }
+    ]
+  },
+  "fer": {
+    "breakdown": {
+      "formula": "拉丁语 ferrum（铁）→ 法语 le fer",
+      "latin": "拉丁语 ferrum（铁金属——化学元素符号 Fe 的来源！）",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "Fe / ferrous / iron",
+        "note": "元素周期表里的 Fe 正是拉丁语 ferrum！英语里和铁相关的专业词（ferrous 含铁的、ferry 并非同源注意别混）也沿用拉丁词干。"
+      }
+    ],
+    "memoryImage": "看见化学符号 Fe 一秒锁定 le fer（铁，阳性，词尾 r 清晰发音 [fɛʁ]）！顺带一串法语日常名物全靠它拼出：铁铺的路 le chemin de fer（铁路），熨衣服的铁 un fer à repasser（电熨斗），还有巴黎地标铁娘子 la tour Eiffel（虽然 Eiffel 是人名，全塔正是铸铁造的！）",
+    "simpleTip": "阳性名词，读 [fɛʁ]（与 faire 同音！）；常记地道词组：un chemin de fer（铁路）、un fer à repasser（熨斗）、avoir une santé de fer（身体棒得像铁打的）。",
+    "family": [
+      {
+        "word": "ferroviaire",
+        "zh": "铁路的",
+        "note": "fer + voie（铁道）构成的书面形容词"
+      },
+      {
+        "word": "voie ferrée",
+        "zh": "铁轨、铁路线",
+        "note": "同源词 ferré（铺铁的）"
+      }
+    ]
+  },
+  "fête": {
+    "breakdown": {
+      "formula": "拉丁语 fēsta（节日庆典）→ 古法语 feste → 脱落 s 戴尖帽 ê 成 une fête",
+      "latin": "拉丁语 fēsta（复数名词转法语阴性单数：佳节、盛宴）",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "feast / festival / fête",
+        "note": "尖帽规则一眼透视！把 fête 里的 ê 还原成 es → feste，英语 feast（盛宴）和 festival（节庆）瞬间归队！"
+      }
+    ],
+    "memoryImage": "戴着节日小尖帽 ê 的 fête：既指日历上的大日子（la fête nationale 法国 7 月 14 日国庆节、les fêtes de fin d’année 圣诞新年季），也指朋友们端着饮料热热闹闹开派对（faire la fête 狂欢聚会）！",
+    "simpleTip": "阴性名词（une fête）；祝福语记牢：Bonne fête !（节日快乐！也用于法国特有的「命名日/圣人节」）、Bonnes fêtes !（圣诞新年佳节愉快！）。",
+    "family": [
+      {
+        "word": "fêter",
+        "zh": "庆祝（生日、节日）",
+        "note": "同源高频动词（fêter son anniversaire）"
+      },
+      {
+        "word": "un festival",
+        "zh": "艺术节、电影节、音乐节",
+        "note": "同源保留了 s 的词"
+      },
+      {
+        "word": "un anniversaire",
+        "zh": "生日；周年纪念日",
+        "note": "注意：祝生日快乐说 Bon anniversaire !，不说 Bonne fête（魁北克除外）"
+      }
+    ]
+  },
+  "feu": {
+    "breakdown": {
+      "formula": "拉丁语 focus（壁炉、炉灶）→ 通俗拉丁语指「炉中之火」→ 古法语 fu/feu → 法语 un feu",
+      "latin": "拉丁语 focus（炉灶→火；经典拉丁语「火」本是 ignis，口语里用炉灶 focus 取代了它！）",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "focus / fuel / fire",
+        "note": "超精彩词源！拉丁语 focus（炉灶）一分为二：借进英语成 focus（焦点，因为火光和全家人围炉聚焦之处），在法语磨损成 feu（火）并衍生出 foyer（壁炉/家庭/焦点）！"
+      }
+    ],
+    "memoryImage": "古罗马人冬天围着炉灶（focus）取暖 → 火苗跳起来（faire du feu 生火）→ 烟花在夜空炸开（un feu d’artifice 烟火）→ 路口亮起红绿信号灯（le feu rouge / le feu vert）！",
+    "simpleTip": "阳性名词，不规则复数加 x：des feux（les feux de circulation 交通信号灯；un feu de bois 柴火）；烹饪里 à feu doux = 用小火慢炖。",
+    "family": [
+      {
+        "word": "un foyer",
+        "zh": "住户、家庭；壁炉；焦点",
+        "note": "与 feu 同源自拉丁语 focus！"
+      },
+      {
+        "word": "un incendie",
+        "zh": "火灾（失控大火）",
+        "note": "区分：feu 可指受控小火/炉火/信号灯，incendie 专指灾害性大火"
+      },
+      {
+        "word": "allumer",
+        "zh": "点燃、开灯",
+        "note": "高频搭配动词（allumer le feu）"
+      }
+    ]
+  },
+  "feuille": {
+    "breakdown": {
+      "formula": "拉丁语 folia（树叶，folium 的复数）→ 古法语 fueille → 法语 une feuille（树叶 / 一张纸）",
+      "latin": "拉丁语 folia（薄片、叶片，后转为法语阴性单数）",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "foliage / portfolio / folio",
+        "note": "同源！英语 foliage（枝叶，源自法语 feuillage）和 portfolio（公文夹/作品集，原意「装纸页的夹子」！）都出自拉丁语 folium！"
+      }
+    ],
+    "memoryImage": "把树叶和纸张放在一起看——都是「又轻又薄的一片（folia）」！所以法语里一词两用：秋风吹落 une feuille d’arbre（树叶），写笔记撕下 une feuille de papier（一张纸）！",
+    "simpleTip": "阴性名词，读 [fœj]；常用搭配：une feuille blanche（一张白纸）、les feuilles mortes（落叶）；动词 feuilleter = 随手翻阅（书页）。",
+    "family": [
+      {
+        "word": "un arbre",
+        "zh": "树",
+        "note": "高频语义关联词"
+      },
+      {
+        "word": "le papier",
+        "zh": "纸",
+        "note": "une feuille de papier（一张纸）"
+      },
+      {
+        "word": "une page",
+        "zh": "页（纸的一面）",
+        "note": "区分：une feuille 是整张双面纸，une page 是其中一面"
+      }
+    ]
+  },
+  "février": {
+    "breakdown": {
+      "formula": "拉丁语 Februārius（净化之月，源自 februa 古罗马二月净化祭典）→ 法语 février（二月）",
+      "latin": "拉丁语 Februārius mēnsis（古罗马历年底洁净祭祀之月）",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "February",
+        "note": "完全同源！注意两点法语习惯：① 法语月份首字母一律小写（février，不像英语大写 February）；② 表示「在二月」用 en février（不加冠词）！"
+      }
+    ],
+    "memoryImage": "一年里最短的那个月份（28 或 29 天），在法国刚好赶上吃可丽饼的圣蜡节（la Chandeleur，2 月 2 日）和寒假滑雪季！",
+    "simpleTip": "阳性名词，首字母小写；表达「在二月」说 en février 或 au mois de février；拼写留心第一个 e 带右斜音符 é（février）。",
+    "family": [
+      {
+        "word": "janvier",
+        "zh": "一月",
+        "note": "前一个月"
+      },
+      {
+        "word": "mars",
+        "zh": "三月",
+        "note": "后一个月"
+      },
+      {
+        "word": "un mois",
+        "zh": "月、月份",
+        "note": "上位时间名词"
+      }
+    ]
+  },
+  "fièvre": {
+    "breakdown": {
+      "formula": "拉丁语 febris（发热、发烧）→ 古法语 fievre → 法语 une fièvre",
+      "latin": "拉丁语 febris（身体发烫）",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "fever / febrile",
+        "note": "完全同源！英语 fever 和法语 fièvre 同出拉丁语 febris，医学形容词 fébrile / febrile（发烧的、焦虑躁动的）也一模一样。"
+      }
+    ],
+    "memoryImage": "额头滚烫、体温计飙红（avoir de la fièvre 发烧了）——引申到情绪上，全城为比赛或节日陷入狂热也可以叫 la fièvre（狂热、热潮）！",
+    "simpleTip": "阴性名词（une fièvre）；看病必用表达：avoir de la fièvre（发烧，注意用部分冠词 de la！）、prendre sa température（量体温）、une forte / violente fièvre（高烧）。",
+    "family": [
+      {
+        "word": "malade",
+        "zh": "生病的",
+        "note": "看病核心形容词"
+      },
+      {
+        "word": "la température",
+        "zh": "体温、温度",
+        "note": "高频医疗搭配词"
+      },
+      {
+        "word": "un / une médecin",
+        "zh": "医生",
+        "note": "就医核心人物词"
+      }
+    ]
+  },
+  "fille": {
+    "breakdown": {
+      "formula": "拉丁语 fīlia（女儿、年轻女子）→ 法语 une fille",
+      "latin": "拉丁语 fīlia（女儿；与阳性 fīlius → fils「儿子」配对）",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "girl / daughter",
+        "note": "英语分 girl（女孩）和 daughter（女儿）两个词，法语用一个 fille 统管！看前面的冠词一眼分辨：泛指 une fille = 女孩，带领属词 ma / sa fille = 我的/他（她）的女儿！"
+      }
+    ],
+    "memoryImage": "记住那道极其关键的「小连字符分水岭」：une petite fille（不加连字符）= 一个小女孩；une petite-fille（加连字符）= 孙女 / 外孙女！读音 [fij]（-ille 读 [ij]）。",
+    "simpleTip": "阴性名词，读 [fij]；区分 une jeune fille（少女）、une petite fille（小女孩）、ma petite-fille（我的孙女/外孙女）、ma fille（我的女儿）。",
+    "family": [
+      {
+        "word": "un fils",
+        "zh": "儿子",
+        "note": "拉丁语同源阳性配对词（fīlius）"
+      },
+      {
+        "word": "une fillette",
+        "zh": "小女孩、小姑娘",
+        "note": "fille + -ette 指小派生词"
+      },
+      {
+        "word": "un garçon",
+        "zh": "男孩；餐厅男侍者",
+        "note": "语义对称词"
+      }
+    ]
+  },
+  "film": {
+    "breakdown": {
+      "formula": "英语 film（薄膜 → 电影胶片 → 电影）→ 现代法语借词 un film",
+      "latin": "直接借自英语 film（古英语 filmen「薄膜」）",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "film / movie",
+        "note": "拼写与英语完全相同，现代法语里既指「电影（regarder un film）」，在厨房里也指「保鲜膜（film alimentaire）」！"
+      }
+    ],
+    "memoryImage": "一层薄薄的感光胶片（film）在银幕上投出光影故事——去电影院看片说 aller voir un film au cinéma，厨房盖剩菜也扯一段 film alimentaire（食品保鲜膜）！",
+    "simpleTip": "阳性名词（un film）；搭配动词看电影最地道用 voir un film（去影院看）或 regarder un film（在家看）；拍电影用 tourner un film。",
+    "family": [
+      {
+        "word": "filmer",
+        "zh": "拍摄、录像",
+        "note": "派生动词"
+      },
+      {
+        "word": "le cinéma",
+        "zh": "电影院、电影艺术",
+        "note": "核心关联名词"
+      },
+      {
+        "word": "un réalisateur",
+        "zh": "导演",
+        "note": "电影核心职业词"
+      }
+    ]
+  },
+  "fils": {
+    "breakdown": {
+      "formula": "拉丁语 fīlius（儿子）→ 古法语主格 filz/fils → 法语 un fils",
+      "latin": "拉丁语 fīlius（儿子，保留了古法语主格词尾 -s！）",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "son / filial",
+        "note": "英语书语 filial（子女的、孝顺的）正与法语 fils 同源！记住全法语最常念错的读音之一：fils 里的 l 完全静音，s 必须清晰发音——读 [fis]（和复数一样拼写，单复数全读 [fis]）！"
+      }
+    ],
+    "memoryImage": "拿一根细线（un fil，读 [fil]，复数 des fils 读 [fil]）和「儿子（un fils，读 [fis]）」摆在一起：记住「儿子把 l 藏起来，响亮发出 s 音 [fis]」，这辈子绝不会把「我的儿子（mon fils）」念成「我的线头」！",
+    "simpleTip": "发音铁律：un fils / mes fils 都读 [fis]（l 不发音，s 发音），单复数同形！",
+    "family": [
+      {
+        "word": "une fille",
+        "zh": "女儿；女孩",
+        "note": "同源阴性配对词（fīlia）"
+      },
+      {
+        "word": "un père",
+        "zh": "父亲",
+        "note": "固定谚语 Tel père, tel fils（有其父必有其子）"
+      }
+    ]
+  },
+  "fleur": {
+    "breakdown": {
+      "formula": "拉丁语 flōs, flōrem（花朵、精华）→ 古法语 flur/flor → 法语 une fleur",
+      "latin": "拉丁语 flōs, flōrem（花、开花之最美部分）",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "flower / floral / flour",
+        "note": "双料同源彩蛋！英语 flower（花）和 flour（面粉——原意正是「麦子磨出的最精细『精华之花』fleur de farine」！）竟然全借自古法语 flor/fleur！"
+      }
+    ],
+    "memoryImage": "一朵盛开的鲜花（un bouquet de fleurs 一束花），也是世间最精细的上乘精华——所以法国顶级海盐叫 fleur de sel（盐之花），对人网开一面给个小甜头则叫 faire une fleur à quelqu’un！",
+    "simpleTip": "阴性名词（une fleur，尽管以 -eur 结尾但它是少数经典阴性词之一！）；常见搭配：être en fleurs（正在盛开）、acheter des fleurs chez le fleuriste。",
+    "family": [
+      {
+        "word": "un / une fleuriste",
+        "zh": "花商、花店",
+        "note": "卖花的人/花店（chez le fleuriste）"
+      },
+      {
+        "word": "un jardin",
+        "zh": "花园",
+        "note": "语义核心关联词"
+      }
+    ]
+  },
+  "fleuve": {
+    "breakdown": {
+      "formula": "拉丁语 fluvius（奔流的大河，源自 fluere 流动）→ 法语 un fleuve（直接流入大海的河流）",
+      "latin": "拉丁语 fluvius（大川、奔流之水）",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "fluid / fluent / river",
+        "note": "词根 flu- 与英语 fluid（流体）、fluent（流利的）完全同源！记住法语地理的硬核规矩：英语全叫 river，法语却严格区分——最终直通大海的叫 fleuve（塞纳河、卢瓦尔河、罗讷河），汇入另一条河的支流叫 rivière！"
+      }
+    ],
+    "memoryImage": "顺着水流一路漂到底：只要它最后亲自奔向大海或大洋（la Seine, la Loire, le Nil），哪怕河面不算极宽也尊称 un fleuve；如果半路汇进别的河里当支流，就叫 une rivière！",
+    "simpleTip": "阳性名词（un fleuve）；记住地理分界：入海干流 = un fleuve，汇入他河的支流 = une rivière；比喻义可指滔滔不绝（un roman-fleuve 超长篇巨著）。",
+    "family": [
+      {
+        "word": "une rivière",
+        "zh": "河流（汇入他河的支流）",
+        "note": "必与 fleuve 对比的地理搭档"
+      },
+      {
+        "word": "la mer",
+        "zh": "海、海洋",
+        "note": "fleuve 的最终归宿"
+      },
+      {
+        "word": "un cours d’eau",
+        "zh": "水道、河流（总称）",
+        "note": "不区分干支流时的上位词"
+      }
+    ],
+    "contrast": {
+      "title": "地理必分：un fleuve vs une rivière",
+      "items": [
+        {
+          "fr": "un fleuve",
+          "zh": "直接流入大海/大洋的河流",
+          "diff": "不管长度如何，终点是大海就叫 fleuve（la Seine est un fleuve）"
+        },
+        {
+          "fr": "une rivière",
+          "zh": "汇入另一条河的河流（支流）",
+          "diff": "终点是另一条河或湖泊（la Marne est une rivière qui se jette dans la Seine）"
+        }
+      ]
+    }
+  },
+  "fois": {
+    "breakdown": {
+      "formula": "拉丁语 vicem（轮次、交替的一次）→ 古法语 feiz/foiz → 法语 une fois（一次、一回）",
+      "latin": "拉丁语 vicis, vicem（轮换、回次）",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "vice versa / time(s)",
+        "note": "隐藏同源！拉丁短语 vice versa（反之亦然，字面「次序反过来」）里的 vice，就是法语 fois 的亲老祖宗！单复数永远带 s（une fois, deux fois），绝不再多加 s！"
+      }
+    ],
+    "memoryImage": "法语三个最容易混的「时间/次」一秒拆开：讲「光阴/天气」用 le temps，讲「钟点/小时」用 une heure，数「发生过一回两回」或做乘法（trois fois quatre 3×4）一律找 une fois！",
+    "simpleTip": "阴性名词，单复数同形（une fois / plusieurs fois）；必记短语：une fois（一次/一旦）、à la fois（同时）、parfois（有时）、la première fois（第一次）、Il était une fois…（从前……童话开头）。",
+    "family": [
+      {
+        "word": "parfois",
+        "zh": "有时、偶尔",
+        "note": "par + fois"
+      },
+      {
+        "word": "autrefois",
+        "zh": "从前、昔日",
+        "note": "autre + fois"
+      },
+      {
+        "word": "le temps",
+        "zh": "时间；天气",
+        "note": "注意：英语都叫 time，但法语数次数用 fois 不用 temps！"
+      }
+    ]
+  },
+  "formation": {
+    "breakdown": {
+      "formula": "former（塑造、培养）+ -ation（过程/项目）→ une formation（培训课程；形成）",
+      "latin": "拉丁语 fōrmātiō, fōrmātiōnem（成形、塑造）",
+      "parts": [
+        {
+          "piece": "form-",
+          "meaning": "形状、塑造",
+          "en": "form"
+        },
+        {
+          "piece": "-ation",
+          "meaning": "阴性名词后缀",
+          "en": "-ation"
+        }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "formation / training",
+        "note": "注意高频实义拓展！英语 formation 多指「形成/队形」，而现代法语职场和简历里 une formation 最高频的意思是「职业培训、进修课程、教育背景（suivre une formation 参加培训）」！"
+      }
+    ],
+    "memoryImage": "给一块陶土慢慢塑形（former）是物体的「形成（la formation des nuages 云的形成）」，给一个人打磨专业技能就是「培养、培训（une formation en informatique 计算机培训）」！",
+    "simpleTip": "阴性名词（所有 -tion 结尾名词几乎都是阴性）；求职/学习高频搭配：suivre une formation（参加培训/修读课程）、formation continue（在职继续教育）。",
+    "family": [
+      {
+        "word": "former",
+        "zh": "组成、形成；培训",
+        "note": "核心同源动词"
+      },
+      {
+        "word": "une forme",
+        "zh": "形状、形式；状态（en forme）",
+        "note": "词根名词"
+      },
+      {
+        "word": "une formule",
+        "zh": "公式；套餐；措辞",
+        "note": "同根指小词"
+      }
+    ]
+  },
+  "formule": {
+    "breakdown": {
+      "formula": "拉丁语 fōrmula（forma「形式」的指小词 → 固定小套路/规则）→ 法语 une formule",
+      "latin": "拉丁语 fōrmula（小样式、固定套语）",
+      "parts": [
+        {
+          "piece": "form-",
+          "meaning": "形式、规矩",
+          "en": "form"
+        },
+        {
+          "piece": "-ule",
+          "meaning": "指小后缀",
+          "en": "-ule / -ula"
+        }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "formula / set meal",
+        "note": "除数学化学「公式（formula）」外，在法国餐馆门外黑板上每天都能看到 formule midi / formule entrée + plat——意思就是「特惠午间套餐组合」！"
+      }
+    ],
+    "memoryImage": "只要是「事先打包配好的固定套路」，法语都爱叫 une formule：理科课本上是「公式」，写邮件结尾是「礼貌套语（formule de politesse）」，坐进法式小酒馆则是超划算的「午市套餐（formule du midi）」！",
+    "simpleTip": "阴性名词（une formule）；下馆子必认词：la formule du midi（午间套餐，常含前菜+主菜或主菜+甜点）；写信常用 une formule de politesse（敬语套话）。",
+    "family": [
+      {
+        "word": "une forme",
+        "zh": "形式、形状",
+        "note": "词根名词"
+      },
+      {
+        "word": "une formation",
+        "zh": "培训；形成",
+        "note": "同源名词"
+      },
+      {
+        "word": "un menu",
+        "zh": "套餐；菜单",
+        "note": "餐厅语境近义词"
+      }
+    ]
+  },
+  "foyer": {
+    "breakdown": {
+      "formula": "通俗拉丁语 *focārium（壁炉处，源自 focus 炉灶）→ 古法语 foier → 法语 un foyer",
+      "latin": "拉丁语 focus（壁炉、炉火，与 feu「火」是亲兄弟！）",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "foyer / household / hearth",
+        "note": "英语借去了「剧场/建筑门厅（foyer）」，而现代法语新闻与日常生活里 un foyer 最高频的意思是「一户家庭、住户（les foyers français 法国家庭/户数）」以及「学生/青年宿舍（un foyer étudiant）」和「疫源/中心（foyer）」！"
+      }
+    ],
+    "memoryImage": "古时候家里最暖和的地方是烧着柴火（feu）的壁炉（foyer）→ 围在炉边过日子的一家人叫「住户/家庭（un foyer）」→ 剧院让人暖身歇脚的大堂叫「门厅（le foyer du théâtre）」→ 热量/事件向外扩散的中心叫「震源/病灶/发源地」！",
+    "simpleTip": "阳性名词（un foyer）；新闻和统计数据里看到 10 000 foyers 就是「一万户家庭」（注意此时不是指门厅！）。",
+    "family": [
+      {
+        "word": "un feu",
+        "zh": "火；信号灯",
+        "note": "同源自拉丁语 focus！"
+      },
+      {
+        "word": "une famille",
+        "zh": "家庭（重血缘亲情）",
+        "note": "对比：famille 重亲属关系，foyer 重同一屋檐下的「户/家」"
+      },
+      {
+        "word": "un logement",
+        "zh": "住房、居所",
+        "note": "居住相关词"
+      }
+    ]
+  },
+  "frais": {
+    "breakdown": {
+      "formula": "① 形容词「新鲜/凉爽」：古法兰克语 *frisk → frais（阴性 fraîche）；② 复数名词「费用」：古法语 frait（< 拉丁语 fractus 折损补偿）→ les frais",
+      "latin": "同形异源：形容词源自日耳曼语 *frisk（鲜活、凉爽）；名词 les frais 源自古法语「折损开支」",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "fresh / cool / fees",
+        "note": "一对长相相同的双胞胎：① 形容词 frais（阴性 fraîche！）与英语 fresh 同源，既指食物「新鲜」又指天气「凉爽」；② 复数阳性名词 les frais 则指「费用、手续费、运费（frais de livraison）」！"
+      }
+    ],
+    "memoryImage": "逛超市和看账单全靠语境一眼拆开：买刚出炉的面包和迎着清晨微风是 frais / fraîche（du pain frais / une matinée fraîche）；网购结账看到 frais de port offerts（免运费）或 sans frais（免手续费），一定是复数阳性名词 les frais！",
+    "simpleTip": "记住形容词不规则阴性：frais → fraîche（加尖帽 î 和 ch！de l’eau fraîche 凉水）；名词「费用」永远是阳性复数 les frais（des frais supplémentaires 额外费用）。",
+    "family": [
+      {
+        "word": "un prix",
+        "zh": "价格",
+        "note": "与名词 les frais 同属消费辨析词组"
+      },
+      {
+        "word": "un coût",
+        "zh": "成本、开销",
+        "note": "费用相关词"
+      },
+      {
+        "word": "froid",
+        "zh": "冷的、寒冷的",
+        "note": "对比形容词 frais：frais 是惬意的「微凉」，froid 是「寒冷」"
+      }
+    ]
+  },
+  "fraise": {
+    "breakdown": {
+      "formula": "拉丁语 frāga（草莓，复数）受 framboise（覆盆子）词尾影响 → 法语 une fraise",
+      "latin": "拉丁语 frāgum / frāga（野草莓，与英语 fragrant「芬芳的」同出芳香词根！）",
+      "parts": []
+    },
+    "englishLinks": [
+      {
+        "en": "fragrant / strawberry",
+        "note": "超浪漫隐藏同源！拉丁语 frāga（草莓）和英语 fragrant（芳香的）竟是亲戚——因为野草莓最迷人的就是那一阵清甜果香！"
+      }
+    ],
+    "memoryImage": "春天集市红彤彤的一篮草莓（une barquette de fraises），切开蘸点奶油做草莓挞（une tarte aux fraises）！法国口语还有句超可爱的俗语：ramener sa fraise（不请自来凑热闹/爱插嘴）！",
+    "simpleTip": "阴性名词（une fraise）；注意法语里草莓口味用 à la fraise（une glace à la fraise 草莓冰淇淋，单数），而放整颗草莓的挞用 aux fraises（复数）。",
+    "family": [
+      {
+        "word": "un fruit",
+        "zh": "水果",
+        "note": "上位词"
+      },
+      {
+        "word": "une cerise",
+        "zh": "樱桃",
+        "note": "同季红色浆果"
+      }
+    ]
+  },
+  "français": {
+    "breakdown": {
+      "formula": "France（法国）+ -ais（表示国籍、地区或语言的后缀）→ français（法国的 / 法语 / 法国人）",
+      "latin": "由古法兰克人名 Franci（自由勇猛的法兰克部族）→ France → français",
+      "parts": [
+        {
+          "piece": "Franç-",
+          "meaning": "法国、法兰克",
+          "en": "France"
+        },
+        {
+          "piece": "-ais",
+          "meaning": "国籍/语言/地区形容词后缀",
+          "en": "-ese / -ish"
+        }
+      ]
+    },
+    "englishLinks": [
+      {
+        "en": "French",
+        "note": "大不同！英语不管形容词、语言还是国籍一律大写 French；法语却严格靠大小写分工：语言和形容词全部小写（le français, un film français），只有指「法国人」时首字母才大写（un Français, une Française）！"
+      }
+    ],
+    "memoryImage": "记牢法语全套国籍/语言通用规则：把首字母大写留给「活生生的人」（un Français 一位法国男士，une Française 一位法国女士），语言本身（parler français）和形容词（la cuisine française）统统小写！",
+    "simpleTip": "大小写铁律：说「我会说法语」写 Je parle français（小写，parler 后常省冠词）；说「法语很美」写 Le français est beau（小写）；说「我邻居是法国人」写 Mon voisin est français（作表语形容词小写）或 C’est un Français（带冠词作名词才大写）！",
+    "family": [
+      {
+        "word": "la France",
+        "zh": "法国",
+        "note": "国名原词"
+      },
+      {
+        "word": "francophone",
+        "zh": "讲法语的；法语区人士",
+        "note": "franco- + -phone（说……语的）"
+      },
+      {
+        "word": "une langue",
+        "zh": "语言；舌头",
+        "note": "关联核心词"
+      }
+    ]
+  }
+}

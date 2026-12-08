@@ -14,11 +14,14 @@ export function searchLibrary(catalog, query, {studied, mastered, favorites, qui
    continue;
   }
   let rank;
+  const plainSearch = entry.search.replace(/（[^）]*）|\([^)]*\)/g,'');
+  const glossParts = plainSearch.split(/[\s、，；,;/·。！？!?：:或]+/).filter(Boolean);
   if (exact) rank=0;
   else if (entry.aliases.includes(query)) rank=1;
   else if (entry.key.startsWith(query) || entry.head.startsWith(query)) rank=2;
-  else if (entry.search.replace(/（[^）]*）|\([^)]*\)/g,'').includes(query)) rank=3;
-  else if (entry.search.includes(query) || entry.aliases.some(form=>form.includes(query))) rank=4;
+  else if (glossParts.some(seg=>seg===query || (query.length>=2 && seg.endsWith(query)))) rank=3;
+  else if (plainSearch.includes(query)) rank=4;
+  else if (entry.search.includes(query) || entry.aliases.some(form=>form.includes(query))) rank=5;
   else continue;
   matches.push({entry, rank, outside:!visible});
  }

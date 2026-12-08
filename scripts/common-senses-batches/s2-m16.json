@@ -1,0 +1,492 @@
+{
+  "marché": {
+    "pos": "阳性名词",
+    "connection": "源自拉丁语「交易集会」，从实体的「露天集市」自然延伸到宏观经济的「行业市场」、买卖双方谈妥的「交易合同」，以及固定不变的便宜形容语「bon marché」。",
+    "senses": [
+      {
+        "meaning": "露天集市、农贸市场、特色市集",
+        "pattern": "faire le marché（逛集市买菜）/ un marché aux puces（跳蚤市场）/ un marché de Noël",
+        "fr": "Chaque samedi matin, j’aime faire le marché sur la grande place pour acheter des légumes frais.",
+        "zh": "每周六早上，我都喜欢去大广场逛露天集市买新鲜蔬菜。",
+        "form": "marché"
+      },
+      {
+        "meaning": "（经济、商业）市场、行情、销路",
+        "pattern": "le marché du travail（就业市场）/ le marché immobilier / sur le marché",
+        "fr": "Le marché du travail évolue vite dans le secteur du numérique.",
+        "zh": "数字领域的就业市场变化得很快。",
+        "form": "marché"
+      },
+      {
+        "meaning": "交易、协议、合同；成交！",
+        "pattern": "conclure un marché（达成交易）/ Marché conclu !（成交！）/ un marché public",
+        "fr": "Je t’aide à réviser ton exposé et tu m’invites à déjeuner : marché conclu ?",
+        "zh": "我帮你复习展示稿，你请我吃午饭：一言为定？",
+        "form": "marché"
+      },
+      {
+        "meaning": "便宜的、划算的（固定短语 bon marché，永不变性数）",
+        "pattern": "bon marché / meilleur marché（更便宜的）",
+        "fr": "Nous avons trouvé un petit hôtel très propre et bon marché près de la gare.",
+        "zh": "我们在火车站附近找到了一家又干净又实惠的小旅馆。",
+        "form": "marché"
+      }
+    ]
+  },
+  "mardi": {
+    "pos": "阳性名词",
+    "connection": "星期二（首字母小写）：无冠词指单次「这/下周二」，加定冠词 le mardi 指「每周二」；也是法国传统狂欢节 Mardi Gras（忏悔星期二）的名称来源。",
+    "senses": [
+      {
+        "meaning": "星期二（mardi 单次；le mardi 每周二）",
+        "pattern": "mardi prochain / le mardi（每周二）/ mardi soir",
+        "fr": "Le mardi soir, je retrouve mes amis au club de badminton après le travail.",
+        "zh": "每周二晚上，我下班后都会去羽毛球俱乐部和朋友们碰面。",
+        "form": "mardi"
+      },
+      {
+        "meaning": "狂欢节、忏悔星期二（固定节名 Mardi Gras）",
+        "pattern": "Mardi Gras / fêter Mardi Gras",
+        "fr": "Pour Mardi Gras, les enfants de l’école se sont déguisés et ont préparé des crêpes.",
+        "zh": "为了过狂欢节，学校里的孩子们都换上了变装服，还一起做了可丽饼。",
+        "form": "Mardi"
+      }
+    ]
+  },
+  "mari": {
+    "pos": "阳性名词",
+    "connection": "日常口语中最自然亲切的「丈夫、老公」，对应「妻子（une femme）」；与更正式书面的「配偶（un époux）」或未婚同居伴侣「un compagnon」形成分工。",
+    "senses": [
+      {
+        "meaning": "丈夫、老公（合法婚姻中的男性配偶）",
+        "pattern": "mon mari / son mari / mari et femme（夫妻）",
+        "fr": "Mon mari adore cuisiner le dimanche pendant que je m’occupe des plantes sur le balcon.",
+        "zh": "我老公周日特别爱做饭，我就负责在阳台上打理花草。",
+        "form": "mari"
+      }
+    ]
+  },
+  "mariage": {
+    "pos": "阳性名词",
+    "connection": "由动词 marier 加 -age 构成，法语中一词包揽英语的 wedding（婚礼仪式）与 marriage（婚后关系），还常用来赞美风味、色彩或风格的「完美融合」。",
+    "senses": [
+      {
+        "meaning": "婚礼、结婚仪式",
+        "pattern": "assister à un mariage / un mariage civil（市政厅民事婚礼）/ une robe de mariage",
+        "fr": "Nous sommes invités au mariage de ma cousine au mois de juin en Provence.",
+        "zh": "我们受邀六月份去普罗旺斯参加我表妹的婚礼。",
+        "form": "mariage"
+      },
+      {
+        "meaning": "婚姻、婚姻生活、婚约",
+        "pattern": "un mariage heureux / demander quelqu’un en mariage（向某人求婚）",
+        "fr": "Après vingt ans de mariage, mes parents se disputent toujours pour choisir le film du soir.",
+        "zh": "结婚二十年了，我爸妈晚上挑电影时还是总要争两句。",
+        "form": "mariage"
+      },
+      {
+        "meaning": "（比喻·美食/艺术）绝妙搭配、完美融合",
+        "pattern": "un beau mariage entre A et B / un mariage de saveurs",
+        "fr": "Ce dessert réussit un mariage étonnant entre le chocolat noir et le basilic frais.",
+        "zh": "这道甜点把黑巧克力和新鲜罗勒融合得令人惊艳。",
+        "form": "mariage"
+      }
+    ]
+  },
+  "mars": {
+    "pos": "阳性名词 / 专有名词",
+    "connection": "源自罗马战神玛尔斯（Mārs），小写指一年中的「三月」（词尾 s 必须发音 [maʁs]），首字母大写则指红色行星「火星」和罗马战神。",
+    "senses": [
+      {
+        "pos": "名词·阳性",
+        "meaning": "三月（首字母小写，词尾 s 发音 [maʁs]）",
+        "pattern": "en mars / au mois de mars / le 15 mars",
+        "fr": "En mars, les jours rallongent vite et les premiers arbres commencent à fleurir.",
+        "zh": "三月份白天很快变长，最早的一批树也开始开花了。",
+        "form": "mars"
+      },
+      {
+        "pos": "专有名词",
+        "meaning": "火星（行星）；古罗马战神玛尔斯（首字母大写 Mars）",
+        "pattern": "la planète Mars / une mission vers Mars",
+        "fr": "Ce soir, le ciel est si clair qu’on distingue facilement la planète Mars à l’œil nu.",
+        "zh": "今晚夜空特别澄澈，肉眼就能轻松辨认出火星。",
+        "form": "Mars"
+      }
+    ]
+  },
+  "mathématiques": {
+    "pos": "阴性复数名词",
+    "connection": "源自古希腊语「所学之学问（máthēma）」，正式书面语中恒作阴性复数 les mathématiques，动词与形容词均须用复数配合。",
+    "senses": [
+      {
+        "meaning": "数学（正式全称，恒为阴性复数）",
+        "pattern": "les mathématiques / étudier les mathématiques / être doué en mathématiques",
+        "fr": "Les mathématiques demandent de la rigueur, mais aussi beaucoup d’imagination.",
+        "zh": "数学不仅需要严谨，同样需要丰富的想象力。",
+        "form": "mathématiques"
+      }
+    ]
+  },
+  "maths": {
+    "pos": "阴性复数名词",
+    "connection": "mathématiques 的日常校园截短简称，保持阴性复数属性，发音简洁作 [mat]（th 读 [t]，s 不发音）。",
+    "senses": [
+      {
+        "meaning": "数学、数学课（口语高频简称，读作 [mat]）",
+        "pattern": "un cours de maths / un prof de maths / être fort en maths / réviser les maths",
+        "fr": "J’ai passé deux heures à réviser les maths pour le contrôle de demain.",
+        "zh": "为了明天的测验，我花了两个小时复习数学。",
+        "form": "maths"
+      }
+    ]
+  },
+  "matin": {
+    "pos": "阳性名词",
+    "connection": "侧重「早晨」这一时间点、具体某天早上或习惯性每天早晨；想强调从早到中午的持续时段和过程时，则换用带 -ée 的 une matinée。",
+    "senses": [
+      {
+        "meaning": "早晨、早上（具体某早、时刻或习惯性每天早上）",
+        "pattern": "ce matin / demain matin / le matin（每天早上）/ à sept heures du matin / du matin au soir",
+        "fr": "Le matin, je prends toujours un grand café noir avant d’ouvrir mes messages.",
+        "zh": "每天早上，我在点开消息之前总会先喝一大杯黑咖啡。",
+        "form": "matin"
+      },
+      {
+        "meaning": "某天清早（叙事开头）；习惯早起的人（être du matin）",
+        "pattern": "un beau matin（有天一大早）/ être du matin（是早起型人格）",
+        "fr": "Honnêtement, je ne suis pas du tout du matin : avant neuf heures, j’ai du mal à parler.",
+        "zh": "说实话我真不是早起型的人：九点之前我连话都懒得说。",
+        "form": "matin"
+      }
+    ]
+  },
+  "matinée": {
+    "pos": "阴性名词",
+    "connection": "由 matin 加时段容量后缀 -ée 构成，核心指「一整个上午（从起床到中午的时光与经历）」，在剧院演出语境里也可指相对晚场的「日场（en matinée）」。",
+    "senses": [
+      {
+        "meaning": "上午、一整个上午（强调过程与持续时段）",
+        "pattern": "dans la matinée / toute la matinée / passer une bonne matinée / faire la grasse matinée（睡懒觉）",
+        "fr": "Le livreur doit passer dans la matinée, donc je reste travailler à la maison.",
+        "zh": "快递员上午期间会送货上门，所以我留在家办公。",
+        "form": "matinée"
+      },
+      {
+        "meaning": "（剧院、音乐厅、马戏团）日场演出、下午场",
+        "pattern": "en matinée（日场）/ une représentation en matinée",
+        "fr": "Comme nous venons avec les enfants, nous avons réservé la pièce de théâtre en matinée.",
+        "zh": "因为我们要带孩子一起看，所以订了这场话剧的日场票。",
+        "form": "matinée"
+      }
+    ]
+  },
+  "médiathèque": {
+    "pos": "阴性名词",
+    "connection": "由 média（多元媒介）+ -thèque（收藏馆）组合而成，代表法国当代将纸质图书、电影、音乐、漫画和数字资源融为一体的公共多媒体图书馆。",
+    "senses": [
+      {
+        "meaning": "多媒体图书馆、现代公共文化馆（可借书、影音、漫画及电子资源）",
+        "pattern": "aller à la médiathèque / emprunter un film ou un livre à la médiathèque",
+        "fr": "À la médiathèque du quartier, on peut emprunter gratuitement des romans, des bandes dessinées et des films.",
+        "zh": "在社区的多媒体图书馆里，可以免费借阅小说、漫画和电影。",
+        "form": "médiathèque"
+      }
+    ]
+  },
+  "médicament": {
+    "pos": "阳性名词",
+    "connection": "专指治病服用或使用的具体「药物、药品」，与学科「医学（la médecine）」和职业「医生（un médecin）」分工明确，绝不混用。",
+    "senses": [
+      {
+        "meaning": "药物、药品、药剂（服药固定用动词 prendre）",
+        "pattern": "prendre un médicament / un médicament sur ordonnance（处方药）/ sans ordonnance",
+        "fr": "Le pharmacien m’a conseillé de prendre ce médicament pendant le repas avec un grand verre d’eau.",
+        "zh": "药剂师建议我随餐就着一大杯水服下这种药。",
+        "form": "médicament"
+      }
+    ]
+  },
+  "membre": {
+    "pos": "阳性名词",
+    "connection": "源自拉丁语「肢体」，先指人体的「四肢」，再借「集体如同一个身体」的隐喻广泛用来指家庭、团队、社团或国际组织的「成员」。",
+    "senses": [
+      {
+        "meaning": "成员、会员、委员（表身份常省冠词 être membre de）",
+        "pattern": "un membre de la famille / être membre d’une association / un État membre",
+        "fr": "Elle est membre de la chorale municipale depuis presque trois ans.",
+        "zh": "她成为市立合唱团的成员已经快三年了。",
+        "form": "membre"
+      },
+      {
+        "meaning": "（人体解剖）肢体、四肢",
+        "pattern": "les membres supérieurs（上肢）/ les membres inférieurs（下肢）",
+        "fr": "Après cette longue randonnée en montagne, j’ai tous les membres un peu raides.",
+        "zh": "爬完这趟长途山路后，我四肢都有点发僵了。",
+        "form": "membres"
+      }
+    ]
+  },
+  "mémoire": {
+    "pos": "阴性名词 / 阳性名词",
+    "connection": "法语最经典的变性变义核心词：阴性 la mémoire 承袭拉丁语抽象「记忆力、历史缅怀」并延伸至计算机「内存」；阳性 un mémoire 则指写成文本备查的「硕士/学位论文、专题报告」（复数阳性指「回忆录」）。",
+    "senses": [
+      {
+        "pos": "名词·阴性",
+        "meaning": "记忆力、记性（不可数；一时想不起来叫 un trou de mémoire）",
+        "pattern": "avoir une bonne mémoire / de mémoire（凭记忆）/ un trou de mémoire（断片）",
+        "fr": "Pardon, j’ai un trou de mémoire : comment s’appelle déjà ce restaurant près du canal ?",
+        "zh": "不好意思，我一时断片了：运河边那家餐馆叫什么来着？",
+        "form": "mémoire"
+      },
+      {
+        "pos": "名词·阴性",
+        "meaning": "记忆、追念、历史纪念",
+        "pattern": "garder en mémoire / en mémoire de（为纪念……）/ le devoir de mémoire",
+        "fr": "Ce monument a été construit en mémoire des habitants qui ont protégé le village.",
+        "zh": "这座纪念碑是为纪念当年守护村庄的居民们而修建的。",
+        "form": "mémoire"
+      },
+      {
+        "pos": "名词·阴性",
+        "meaning": "（手机、电脑）内存、存储空间",
+        "pattern": "la mémoire du téléphone / manquer de mémoire / une carte mémoire",
+        "fr": "Mon téléphone m’affiche encore une alerte parce que sa mémoire est presque pleine.",
+        "zh": "我手机又弹出提醒了，因为存储内存快满啦。",
+        "form": "mémoire"
+      },
+      {
+        "pos": "名词·阳性",
+        "meaning": "硕士论文、学位论文、专题报告；复数 des mémoires 指「回忆录」",
+        "pattern": "rédiger un mémoire de master / soutenir son mémoire / écrire ses mémoires",
+        "fr": "Il travaille tard tous les soirs pour terminer son mémoire de master avant le mois de juin.",
+        "zh": "为了在六月前写完硕士论文，他每天晚上都忙到很晚。",
+        "form": "mémoire"
+      }
+    ]
+  },
+  "mer": {
+    "pos": "阴性名词",
+    "connection": "指广阔咸水体「海」和大家度假向往的「海边」，也用来描述当下的「海面/海况」；与 la mère（母亲）、le maire（市长）完全同音 [mɛʁ]。",
+    "senses": [
+      {
+        "meaning": "海、大海、海边（度假说 partir / aller à la mer）",
+        "pattern": "au bord de la mer / partir à la mer / les fruits de mer（海鲜）/ le mal de mer（晕船）",
+        "fr": "Cet été, nous avons loué une petite maison au bord de la mer pour toute la famille.",
+        "zh": "今年夏天，我们为全家人租了一栋海边小屋。",
+        "form": "mer"
+      },
+      {
+        "meaning": "海面状况、海浪状态；公海（en pleine mer）",
+        "pattern": "la mer est calme / agitée / en pleine mer",
+        "fr": "Heureusement, la mer était très calme pendant toute la traversée vers la Corse.",
+        "zh": "幸好去科西嘉岛的整个航程海面都非常平静。",
+        "form": "mer"
+      }
+    ]
+  },
+  "mercredi": {
+    "pos": "阳性名词",
+    "connection": "星期三（首字母小写）：无冠词指单次「这/下周三」，加定冠词 le mercredi 指「每周三」——也是法国新电影每周固定上映日和小学生传统的兴趣班之日。",
+    "senses": [
+      {
+        "meaning": "星期三（mercredi 单次；le mercredi 每周三）",
+        "pattern": "mercredi prochain / le mercredi（每周三）/ mercredi après-midi",
+        "fr": "En France, les nouveaux films sortent presque toujours au cinéma le mercredi.",
+        "zh": "在法国，新电影几乎总是在每周三登陆院线。",
+        "form": "mercredi"
+      }
+    ]
+  },
+  "mère": {
+    "pos": "阴性名词",
+    "connection": "基本义为「母亲」（与亲昵当面称呼 maman 分工），也引申构成「母公司、核心主旨」等表示「本源、发源」的复合表达。",
+    "senses": [
+      {
+        "meaning": "母亲（中性正式称谓；与 la mer / le maire 同音 [mɛʁ]）",
+        "pattern": "ma mère / une mère de famille / la fête des Mères（母亲节）/ une grand-mère",
+        "fr": "Ma mère m’a appris à préparer cette tarte aux pommes quand j’étais encore enfant.",
+        "zh": "我母亲在我还是个孩子的时候就教我做这道苹果派了。",
+        "form": "mère"
+      },
+      {
+        "meaning": "（作定语/复合词）母体的、总部的、核心本源的",
+        "pattern": "une maison mère（母公司、总公司）/ une société mère / une idée mère",
+        "fr": "La maison mère de cette entreprise se trouve à Lyon, mais elle a des bureaux partout en Europe.",
+        "zh": "这家企业的总公司设在里昂，但它在欧洲各地都有办事处。",
+        "form": "mère"
+      }
+    ]
+  },
+  "message": {
+    "pos": "阳性名词",
+    "connection": "源自「派送出去的口信」，既涵盖现代手机、邮箱与语音信箱里的具体「消息、短信、留言」，也指作品、演讲或行为背后想要传递的「主旨、寓意、信号」。",
+    "senses": [
+      {
+        "meaning": "消息、短信、留言、口信",
+        "pattern": "envoyer un message / recevoir un message / laisser un message vocal",
+        "fr": "Envoie-moi un message dès que ton train arrive en gare, je viendrai te chercher.",
+        "zh": "你火车一进站就给我发条消息，我过去接你。",
+        "form": "message"
+      },
+      {
+        "meaning": "主旨、寓意、信号；系统提示信息",
+        "pattern": "faire passer un message（传达观点/寓意）/ un message d’espoir / un message d’erreur",
+        "fr": "Malgré son ton léger, cette comédie réussit à faire passer un vrai message sur l’amitié.",
+        "zh": "虽然基调轻松，这部喜剧却成功传达了关于友谊的真挚主旨。",
+        "form": "message"
+      }
+    ]
+  },
+  "métal": {
+    "pos": "阳性名词",
+    "connection": "源自古希腊语「矿藏/金属」，复数不规则作 des métaux；表达材质用 en métal，不带重音的 metal 在现代口语里还常指重金属摇滚乐。",
+    "senses": [
+      {
+        "meaning": "金属、金属材料（复数 des métaux）",
+        "pattern": "en métal（金属制的）/ les métaux précieux（贵金属）/ recycler le métal",
+        "fr": "J’ai rangé toutes mes vieilles cartes postales dans une jolie boîte en métal.",
+        "zh": "我把自己所有的旧明信片都收进了一个漂亮的金属盒子里。",
+        "form": "métal"
+      },
+      {
+        "meaning": "（音乐风格，亦常作 le metal）金属摇滚乐、重金属音乐",
+        "pattern": "écouter du métal / un groupe de métal",
+        "fr": "Mon voisin est très calme dans la vie, mais il adore écouter du métal avec son casque.",
+        "zh": "我邻居平时文文静静的，却超爱戴着耳机听重金属音乐。",
+        "form": "métal"
+      }
+    ]
+  },
+  "météo": {
+    "pos": "阴性名词",
+    "connection": "la météorologie 的阴性缩略词，日常既指电视或手机软件里的「天气预报」，也指近期一段时间的「气象状况」。",
+    "senses": [
+      {
+        "meaning": "天气预报、气象播报",
+        "pattern": "regarder / consulter la météo / selon la météo / le bulletin météo",
+        "fr": "D’après la météo, il va pleuvoir toute la journée demain : pense à prendre ton parapluie !",
+        "zh": "根据天气预报，明天一整天都会下雨：记得带伞！",
+        "form": "météo"
+      },
+      {
+        "meaning": "天气状况、气象条件",
+        "pattern": "une météo clémente / capricieuse / les conditions météo",
+        "fr": "Nous avons eu beaucoup de chance avec la météo pendant notre semaine en Bretagne.",
+        "zh": "我们在布列塔尼待的那一周，天气运气好极了。",
+        "form": "météo"
+      }
+    ]
+  },
+  "métro": {
+    "pos": "阳性名词",
+    "connection": "诞生于 1900 年巴黎「大都会铁路（métropolitain）」的简称，日常涵盖「地铁交通系统」与「具体一班地铁列车」，并衍生出脍炙人口的城市生活俗语 métro, boulot, dodo。",
+    "senses": [
+      {
+        "meaning": "地铁、地铁列车、地铁系统",
+        "pattern": "prendre le métro / aller en métro / une station de métro / rater le dernier métro",
+        "fr": "À l’heure de pointe, il vaut souvent mieux prendre le métro que la voiture.",
+        "zh": "在高峰时段，坐地铁往往比开车划算得多。",
+        "form": "métro"
+      },
+      {
+        "meaning": "（固定俗语 métro, boulot, dodo）地铁—上班—睡觉的千篇一律通勤日常",
+        "pattern": "métro, boulot, dodo",
+        "fr": "Après des mois de métro, boulot, dodo, j’ai vraiment besoin de quelques jours au grand air.",
+        "zh": "过了好几个月地铁、上班、睡觉的三点一线生活，我真需要去户外透几天新鲜空气。",
+        "form": "métro"
+      }
+    ]
+  },
+  "midi": {
+    "pos": "阳性名词",
+    "connection": "字面「白天的正中（mi + di）」，先表时间正午「中午十二点」与「午饭时段」，再借北半球正午太阳的方向引申为方位「正南」及大写的「法国南部地区（le Midi）」。",
+    "senses": [
+      {
+        "meaning": "中午十二点、正午（12 小时制报时必用 Il est midi，不说 douze heures）",
+        "pattern": "Il est midi / à midi / midi et demi（十二点半）/ vers midi",
+        "fr": "Il est déjà midi et demi : on fait une pause pour aller déjeuner ?",
+        "zh": "已经十二点半了：我们休息一下去吃午饭吧？",
+        "form": "midi"
+      },
+      {
+        "meaning": "中午时段、午饭时间",
+        "pattern": "ce midi（今天中午）/ la pause de midi / le repas de midi",
+        "fr": "Qu’est-ce que tu as envie de manger ce midi ?",
+        "zh": "今天中午你想吃点什么？",
+        "form": "midi"
+      },
+      {
+        "meaning": "（方位/地理）正南；法国南部地区（大写 le Midi）",
+        "pattern": "le Midi de la France / exposé plein midi（朝正南）",
+        "fr": "Beaucoup de retraités rêvent de s’installer dans le Midi pour profiter du soleil toute l’année.",
+        "zh": "许多退休老人梦想搬到法国南部定居，一年四季都能享受阳光。",
+        "form": "Midi"
+      }
+    ]
+  },
+  "ministère": {
+    "pos": "阳性名词",
+    "connection": "源自拉丁语「公务职责」，现代法语核心指中央政府各职能「部委机构」及其办公大楼（务必与指「部长本人」的 ministre 分清）。",
+    "senses": [
+      {
+        "meaning": "（政府）部、部委机构、部委办公大楼",
+        "pattern": "le ministère de l’Éducation nationale / de la Culture / des Affaires étrangères / travailler au ministère",
+        "fr": "Le ministère de la Culture organise chaque année les Journées européennes du patrimoine.",
+        "zh": "文化部每年都会主办欧洲文化遗产日活动。",
+        "form": "ministère"
+      },
+      {
+        "meaning": "（书面/宗教）部长任期与职责；神职使命",
+        "pattern": "exercer un ministère / pendant son ministère",
+        "fr": "Elle a lancé plusieurs réformes importantes au cours de son ministère.",
+        "zh": "在她担任部长履职期间，推动了多项重要改革。",
+        "form": "ministère"
+      }
+    ]
+  },
+  "ministre": {
+    "pos": "阳性/阴性名词",
+    "connection": "源自拉丁语「辅佐政务之人」，现代法语专指政府内阁「部长、大臣」（含总理 le Premier ministre），阴阳性同形，由冠词区分性别（le / la ministre）。",
+    "senses": [
+      {
+        "pos": "名词·阳性/阴性",
+        "meaning": "部长、大臣；总理（le Premier ministre / la Première ministre）",
+        "pattern": "le / la ministre de + 领域 / le Premier ministre / le Conseil des ministres",
+        "fr": "La ministre des Transports a annoncé de nouveaux investissements pour les trains régionaux.",
+        "zh": "交通部长宣布将对大区列车追加新一轮投资。",
+        "form": "ministre"
+      }
+    ]
+  },
+  "minute": {
+    "pos": "阴性名词 / 感叹词",
+    "connection": "源自中世纪拉丁语把小时第一次 60 等分得到的「第一细份」，既是精确计时单位「分钟」，也在口语里常用来表「一小会儿」或单用感叹「慢着！等一下！」。",
+    "senses": [
+      {
+        "pos": "名词·阴性",
+        "meaning": "分钟（精确时间或角度单位）",
+        "pattern": "dans cinq minutes / pendant dix minutes / à la dernière minute（在最后一刻）",
+        "fr": "Le bus passe dans trois minutes, il faut marcher un peu plus vite si on ne veut pas le rater !",
+        "zh": "公交车三分钟后就来了，不想错过的话我们得走快点！",
+        "form": "minutes"
+      },
+      {
+        "pos": "名词·阴性",
+        "meaning": "一会儿、片刻（口语泛指极短时间）",
+        "pattern": "attends une minute / j’en ai pour deux minutes（我两分钟就好）/ à chaque minute",
+        "fr": "Attends-moi juste une petite minute, je prends mes clés et mon manteau !",
+        "zh": "稍微等我一小会儿，我拿上钥匙和外套就来！",
+        "form": "minute"
+      },
+      {
+        "pos": "感叹词",
+        "meaning": "慢着！等一下！先别急！（口语单用感叹）",
+        "pattern": "Minute ! / Minute, papillon !（俏皮口语：别急嘛！）",
+        "fr": "Minute ! Ne ferme pas encore la valise, j’ai oublié mon chargeur sur la table.",
+        "zh": "等一下！先别合上行李箱，我把充电器忘在桌上了。",
+        "form": "Minute"
+      }
+    ]
+  }
+}

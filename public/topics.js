@@ -1,6 +1,6 @@
 import {playRecording} from './audio.js?v=20261129-drama2';
 import {bodyArt} from './body-art.js?v=20261127-p1';
-import {bindWordPages} from './word-pages.js?v=20261203-s2';
+import {bindWordPages} from './word-pages.js?v=20261208-s2';
 import {escapeHtml as esc} from './core.js?v=20261127-p1';
 
 // A read-only knowledge atlas: viewing a topic never writes learning evidence.

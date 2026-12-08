@@ -1,0 +1,417 @@
+{
+  "faire sa toilette": {
+    "pos": "动词短语",
+    "connection": "日常指早晚「洗漱、梳洗、擦身」（物主形容词须随主语变化：je fais ma toilette / tu fais ta toilette），也可用于猫、鸟等动物「舔毛理羽」；注意单数 la toilette 指洗漱打扮，复数 les toilettes 才指洗手间。",
+    "senses": [
+      { "meaning": "（人）洗漱、梳洗、擦洗身体", "pattern": "faire ma / ta / sa toilette（物主形容词随主语变化）", "fr": "Chaque matin, je fais vite ma toilette avant de descendre prendre mon petit déjeuner.", "zh": "每天早上我都麻利地洗漱好，再下楼吃早饭。", "form": "toilette" },
+      { "meaning": "（猫、鸟等动物）舔毛梳理、清洁身体", "pattern": "Le chat / L’oiseau fait sa toilette", "fr": "Après avoir mangé, notre chat s’installe sur le rebord de la fenêtre pour faire sa toilette au soleil.", "zh": "吃完饭后，我们家的猫就窝在窗台上晒着太阳舔毛理毛。", "form": "toilette" }
+    ]
+  },
+  "faire sauter": {
+    "pos": "动词短语",
+    "connection": "由使役结构 faire + sauter 构成的多义高频表达：厨房里指热锅颠勺「快炒、翻面」，日常可指「崩开、炸毁、使保险丝跳闸」，口语里则常表示干脆「取消、跳过、免除」。",
+    "senses": [
+      { "meaning": "（烹饪）快炒、颠锅翻炒；抛翻（可丽饼等）", "pattern": "faire sauter des légumes / des pommes de terre / des crêpes", "fr": "J’ai fait sauter quelques courgettes et des champignons à l’huile d’olive dans une poêle bien chaude.", "zh": "我用热锅和橄榄油快炒了一些西葫芦和蘑菇。", "form": "sauter" },
+      { "meaning": "使跳闸；砰地崩开（瓶塞）；炸毁", "pattern": "faire sauter les plombs（弄跳闸）/ faire sauter un bouchon / un pont", "fr": "Ne branche pas le four et le radiateur en même temps, tu vas encore faire sauter les plombs !", "zh": "别把烤箱和电暖器同时插着开，你又要弄跳闸啦！", "form": "sauter" },
+      { "meaning": "（口语）取消、跳过、省去、删掉", "pattern": "faire sauter une étape / un exercice / un rendez-vous", "fr": "Comme nous manquons de temps aujourd’hui, le professeur a décidé de faire sauter le dernier exercice.", "zh": "因为今天时间不够，老师决定把最后一道练习跳过。", "form": "sauter" }
+    ]
+  },
+  "faire un choix": {
+    "pos": "动词短语",
+    "connection": "表示在若干方案、路线或选项之间「作出选择、拿定主意」，常搭配 entre … et … 说明备选范围；阳性名词 choix 单复数同形（un choix / des choix）。",
+    "senses": [
+      { "meaning": "作出选择、做出决定", "pattern": "faire un choix difficile / faire un choix entre … et …", "fr": "Toutes ces formations sont intéressantes, mais je dois faire un choix définitif avant vendredi soir.", "zh": "这些课程都很有意思，不过我得在周五晚上前作出最终选择。", "form": "choix" }
+    ]
+  },
+  "faire un séjour à paris": {
+    "pos": "动词短语",
+    "connection": "句型 faire un séjour à + 城市名 用于表达「在某地小住、短期停留度假或访学」（区别于长期居住 habiter）；城市名前固定用介词 à，Paris 首字母大写。",
+    "senses": [
+      { "meaning": "在巴黎小住、去巴黎短期旅居或停留", "pattern": "faire un court / long séjour à Paris（泛指其他城市同用 à）", "fr": "Cet été, mes cousins canadiens vont faire un séjour à Paris pendant deux semaines pour visiter les musées.", "zh": "今年夏天，我的加拿大表亲们要去巴黎小住两周，逛逛博物馆。", "form": "séjour" }
+    ]
+  },
+  "faire un stage": {
+    "pos": "动词短语",
+    "connection": "法国校园与职场极常用短语：既指学生进入企业或机构「做实习」，也指参加短期的技能、艺术、运动或语言「培训班、集训营」（接单位用 dans / chez，接内容用 de / en）。",
+    "senses": [
+      { "meaning": "（在企业、机构）实习", "pattern": "faire un stage dans une entreprise / un stage de six mois", "fr": "En dernière année d’université, chaque étudiant doit faire un stage de quatre mois dans une entreprise.", "zh": "在大学最后一年，每位学生都必须去企业实习四个月。", "form": "stage" },
+      { "meaning": "参加短期培训班、进修班或集训", "pattern": "faire un stage de cuisine / de théâtre / de langue", "fr": "Pendant les vacances de printemps, Léa va faire un stage de cuisine provençale près d’Avignon.", "zh": "春假期间，莱娅要去阿维尼翁附近参加一个普罗旺斯烹饪短期班。", "form": "stage" }
+    ]
+  },
+  "faire un tour": {
+    "pos": "动词短语",
+    "connection": "轻松自然的口语高频表达，既可指外出「转一圈、兜个风、逛逛」，也可接 à / chez / dans 表示「顺道去某处看一眼」；注意阳性 un tour 指“一圈、一趟”，阴性 une tour 才是“塔”。",
+    "senses": [
+      { "meaning": "出去转一圈、逛逛、透透气", "pattern": "aller faire un tour / faire un petit tour dans le quartier", "fr": "Il ne pleut plus, viens avec moi faire un petit tour dans le quartier pour prendre l’air.", "zh": "雨停了，跟我一起去街区里转一小圈透透气吧。", "form": "tour" },
+      { "meaning": "顺道去某处逛一逛、看一眼", "pattern": "faire un tour au marché / à la librairie / chez un ami", "fr": "Samedi matin, j’irai faire un tour au marché pour acheter des fraises et du fromage frais.", "zh": "周六早上我打算去市集逛一圈，买点草莓和新鲜奶酪。", "form": "tour" }
+    ]
+  },
+  "faire une promenade": {
+    "pos": "动词短语",
+    "connection": "表示悠闲放松地「散步、漫步、逛一逛」，与反身动词 se promener 意思相近；不仅限步行（à pied），还可接 à vélo（骑车兜风）或 en bateau（乘船游览）。",
+    "senses": [
+      { "meaning": "散步、漫步；悠闲出游", "pattern": "faire une promenade à pied / en forêt / au bord de la mer", "fr": "Dimanche après-midi, nous avons fait une longue promenade en forêt avec le chien de mes voisins.", "zh": "周日下午我们带着邻居家的狗在森林里散了好长一会儿步。", "form": "promenade" }
+    ]
+  },
+  "fait divers": {
+    "pos": "名词短语·阳性",
+    "connection": "法国报纸与电视新闻的经典板块，专指不属于重大政治经济议题的「社会新闻、民生奇闻、突发小案」（如交通意外、奇特失窃或趣闻）；复数两个词都要加 s，写作 des faits divers。",
+    "senses": [
+      { "meaning": "社会新闻、社会杂闻、突发民生报道（复数 des faits divers）", "pattern": "un fait divers / la rubrique des faits divers（社会新闻栏）", "fr": "Dans le journal régional, on lit parfois un fait divers étonnant sur un chat retrouvé à cent kilomètres de chez lui.", "zh": "在地方报纸上，有时能读到令人惊奇的社会杂闻，比如一只猫在离家一百公里外被找到。", "form": "fait" }
+    ]
+  },
+  "fondant au chocolat": {
+    "pos": "名词短语·阳性",
+    "connection": "法国餐厅和甜品店菜单上的招牌热甜点，指外层柔润、内里温热绵软或微流心的「软心巧克力蛋糕／巧克力熔岩蛋糕」（常配一球香草冰淇淋享用，阳性 un fondant）。",
+    "senses": [
+      { "meaning": "软心巧克力蛋糕、巧克力熔岩蛋糕", "pattern": "un fondant au chocolat / commander un fondant au chocolat", "fr": "Pour le dessert, j’ai commandé un fondant au chocolat servi tiède avec une boule de glace à la vanille.", "zh": "甜点我点了一份温热的软心巧克力蛋糕，配一球香草冰淇淋。", "form": "fondant" }
+    ]
+  },
+  "formule déjeuner": {
+    "pos": "名词短语·阴性",
+    "connection": "法国小酒馆、咖啡馆和面包店午间菜单上的高频标示，指价格比单点更实惠的固定搭配「午餐套餐」（如前菜+主菜或主菜+甜点；une formule 为阴性）。",
+    "senses": [
+      { "meaning": "午餐套餐、午市特惠组合", "pattern": "une formule déjeuner / choisir la formule déjeuner", "fr": "En semaine, ce petit bistrot propose une formule déjeuner très abordable avec plat du jour et café compris.", "zh": "工作日里，这家小酒馆推出非常实惠的午餐套餐，包含今日主菜和咖啡。", "form": "formule" }
+    ]
+  },
+  "formule du jour": {
+    "pos": "名词短语·阴性",
+    "connection": "法国餐馆门口小黑板最常见的招牌之一，指按当天新鲜食材推出的「今日套餐、当日特选套餐」（常含当日主菜 plat du jour 加前菜或甜点；une formule 为阴性）。",
+    "senses": [
+      { "meaning": "今日套餐、当日特选套餐", "pattern": "la formule du jour / proposer une formule du jour", "fr": "Nous n’avions pas beaucoup de temps à midi, alors nous avons tous choisi la formule du jour affichée sur l’ardoise.", "zh": "中午时间不多，所以我们全都点了小黑板上写的今日套餐。", "form": "formule" }
+    ]
+  },
+  "frites gratuites": {
+    "pos": "名词短语·阴性复数",
+    "connection": "快餐店和优惠活动中的常见说法「免费薯条」；注意 une frite 是阴性且几乎恒用复数 les frites，因此形容词 gratuit 必须做阴性复数配合变成 gratuites。",
+    "senses": [
+      { "meaning": "免费薯条（阴性复数配合）", "pattern": "des frites gratuites / servi avec des frites gratuites", "fr": "Pour l’ouverture du nouveau restaurant, chaque burger commandé le vendredi soir est servi avec des frites gratuites.", "zh": "为庆祝新餐厅开业，周五晚上每点一个汉堡都附送一份免费薯条。", "form": "frites" }
+    ]
+  },
+  "garder le lit": {
+    "pos": "固定动词短语",
+    "connection": "就医与书面叙事中的地道表达，专指因生病、发烧或身体虚弱而「卧床休息、卧床静养」（语气比口语 rester au lit 更偏医嘱和正式语体）。",
+    "senses": [
+      { "meaning": "（因病）卧床休息、卧床静养", "pattern": "devoir garder le lit / garder le lit pendant quelques jours", "fr": "Le médecin lui a conseillé de garder le lit pendant trois jours pour guérir complètement de sa grippe.", "zh": "医生建议他卧床休息三天，好让流感彻底痊愈。", "form": "lit" }
+    ]
+  },
+  "grâce à": {
+    "pos": "介词短语",
+    "connection": "用于引出带来积极、正面结果的原因——「多亏……、幸亏……、得益于……」（后接名词或重读代词，à + le/les 缩合为 au/aux）；若是导致负面结果，须换用 à cause de（由于/都怪）。",
+    "senses": [
+      { "meaning": "多亏……、幸亏……、得益于……（仅引出积极结果）", "pattern": "grâce à + 名词 / 重读人称代词（负面原因用 à cause de）", "fr": "Grâce à tes encouragements et à tes notes très claires, j’ai réussi mon examen oral sans paniquer.", "zh": "多亏了你的鼓励和条理清晰的笔记，我顺利通过了口试，一点也没慌。", "form": "Grâce" }
+    ]
+  },
+  "grand-mère": {
+    "pos": "复合名词·阴性",
+    "connection": "法语不区分父系与母系，统一表示「奶奶、外婆」（亲昵口语常叫 mamie）；注意 grand 在复合词中不加 -e，复数通常写作 des grands-mères（新正字法也接受 des grand-mères）。",
+    "senses": [
+      { "meaning": "奶奶、外婆、祖母（亲昵称呼 mamie）", "pattern": "ma grand-mère / chez ma grand-mère / un remède de grand-mère（土方子、家传妙招）", "fr": "Chaque dimanche, nous déjeunons chez ma grand-mère, qui prépare une tarte aux pommes inoubliable.", "zh": "每个周日我们都在奶奶家吃午饭，她做的苹果派让人回味无穷。", "form": "grand-mère" }
+    ]
+  },
+  "grand-père": {
+    "pos": "复合名词·阳性",
+    "connection": "同样不区分父系与母系，表示「爷爷、外公」（亲昵口语常叫 papi）；复数前后两词均加 s，写作 des grands-pères。",
+    "senses": [
+      { "meaning": "爷爷、外公、祖父（亲昵称呼 papi）", "pattern": "mon grand-père / les souvenirs de mon grand-père", "fr": "Mon grand-père adore jardiner tôt le matin et nous offrir les tomates mûres de son potager.", "zh": "我爷爷喜欢一大早在园子里干活，还把菜园里熟透的番茄送给我们吃。", "form": "grand-père" }
+    ]
+  },
+  "grands-parents": {
+    "pos": "复合名词·阳性复数",
+    "connection": "指「爷爷奶奶」或「外公外婆」，作阳性复数使用（mes grands-parents / chez ses grands-parents）；两个成分均带复数词尾 s。",
+    "senses": [
+      { "meaning": "祖父母、外祖父母、爷爷奶奶／外公外婆", "pattern": "mes grands-parents / passer les vacances chez ses grands-parents", "fr": "Pendant les grandes vacances, les enfants passent toujours une semaine heureuse chez leurs grands-parents à la campagne.", "zh": "放暑假时，孩子们总会在乡下爷爷奶奶家度过快乐的一周。", "form": "grands-parents" }
+    ]
+  },
+  "huîtres gratinées": {
+    "pos": "名词短语·阴性复数",
+    "connection": "法国海鲜餐馆经典热前菜「焗烤生蚝」（区别于最常见的生吃生蚝 huîtres crues）；une huître 为阴性且 h 为哑音须联诵（des huîtres），形容词随阴复配合写作 gratinées。",
+    "senses": [
+      { "meaning": "焗烤生蚝、芝士或蒜香烤生蚝", "pattern": "des huîtres gratinées / commander des huîtres gratinées", "fr": "Si tu n’aimes pas les fruits de mer crus, goûte ces huîtres gratinées au beurre persillé, elles sont délicieuses.", "zh": "如果你不喜欢吃生海鲜，尝尝这盘欧芹黄油焗生蚝吧，味道棒极了。", "form": "huîtres" }
+    ]
+  },
+  "il y a": {
+    "pos": "无人称固定结构",
+    "connection": "法语最核心的无人称结构之一，动词始终按第三人称单数随时间变位（il y avait / il y aura / il y a eu，否定 il n’y a pas de），不受后面名词单复数影响；除表「有」外，接时间段意为「在……之前」，口语还可问「怎么了」。",
+    "senses": [
+      { "meaning": "（某处）有、存在（动词恒用第三人称单数）", "pattern": "il y a + 单/复数名词 / il n’y a pas de + 无冠词名词", "fr": "Au bout de notre rue, il y a une librairie indépendante où l’on peut aussi boire un excellent thé.", "zh": "在我们这条街尽头有一家独立书店，在里面还能喝到很棒的茶。", "form": "y" },
+      { "meaning": "（接时间段）在……以前、……之前", "pattern": "il y a + 时间段（常与复合过去时连用）", "fr": "Nous avons visité Lyon il y a trois ans et nous gardons un très beau souvenir de ses vieux quartiers.", "zh": "我们三年前去里昂旅游过，对那里的老街区一直留着非常美好的回忆。", "form": "y" },
+      { "meaning": "（口语疑问）怎么了、出什么事了", "pattern": "Qu’est-ce qu’il y a ? / Il y a un souci ?", "fr": "Tu as l’air inquiet depuis tout à l’heure : qu’est-ce qu’il y a, quelque chose ne va pas ?", "zh": "你刚才起就显得忧心忡忡的：怎么了，出什么事了吗？", "form": "y" }
+    ]
+  },
+  "intelligence artificielle": {
+    "pos": "名词短语·阴性",
+    "connection": "科技、职场与新闻高频词「人工智能」，日常高频缩写为阴性 l’IA（une IA）；因为 une intelligence 是阴性名词，形容词 artificiel 须配合为 artificielle。",
+    "senses": [
+      { "meaning": "人工智能、AI（阴性，常简称 l’IA）", "pattern": "l’intelligence artificielle / un outil d’intelligence artificielle", "fr": "Aujourd’hui, l’intelligence artificielle aide les médecins à analyser certaines radios beaucoup plus rapidement.", "zh": "如今，人工智能能帮助医生更快地分析一些医学影像片。", "form": "artificielle" }
+    ]
+  },
+  "jus d'orange": {
+    "pos": "名词短语·阳性",
+    "connection": "早餐与咖啡馆高频饮品名「橙汁」；un jus 为阳性且词尾 s 不发音（读作 [ʒy]），de 在 orange 前省音成 d’orange 且不加冠词。",
+    "senses": [
+      { "meaning": "橙汁、橘子汁（阳性 un jus d’orange）", "pattern": "un verre de jus d’orange / boire du jus d’orange", "fr": "Au petit déjeuner, je préfère un grand verre de jus d’orange bien frais plutôt qu’un deuxième café.", "zh": "吃早饭时，我更喜欢喝一大杯冰爽的橙汁，而不是续第二杯咖啡。", "form": "jus" }
+    ]
+  },
+  "jus d'orange pressé": {
+    "pos": "名词短语·阳性",
+    "connection": "法国咖啡馆早餐菜单上区分现榨与瓶装的常见说法——「鲜榨橙汁」；注意过去分词 pressé 修饰的是阳性名词 jus（不是阴性 orange），因此不加 -e。",
+    "senses": [
+      { "meaning": "鲜榨橙汁、现榨橙汁（pressé 配合阳性 jus）", "pattern": "un jus d’orange pressé / commander un jus d’orange pressé", "fr": "Sur la terrasse du café, elle commande toujours un croissant chaud et un jus d’orange pressé.", "zh": "在咖啡馆露台上，她每次都会点一个热乎的可颂和一杯鲜榨橙汁。", "form": "pressé" }
+    ]
+  },
+  "jusqu'à": {
+    "pos": "介词短语",
+    "connection": "标示时间、空间或数量程度的终点——「直到……为止、一直到……、多达……」。注意 à + le / les 须缩合为 jusqu’au / jusqu’aux；若后接完整从句，则须用 jusqu’à ce que + 虚拟式。",
+    "senses": [
+      { "meaning": "（时间）直到……为止、一直到……", "pattern": "jusqu’à + 时间/日期 / jusqu’au soir / jusqu’à demain", "fr": "La piscine municipale reste ouverte jusqu’à vingt et une heures le mardi et le jeudi soir.", "zh": "市立游泳馆周二和周四晚上一直开放到二十一点。", "form": "jusqu’à" },
+      { "meaning": "（空间）一直到达……、走到……为止", "pattern": "jusqu’à la gare / jusqu’au rond-point / jusqu’au bout de la rue", "fr": "Continuez tout droit sur cette avenue jusqu’au grand rond-point, puis prenez la deuxième rue à droite.", "zh": "顺着这条大道一直往前走到大环岛，然后右转进第二条街。", "form": "jusqu’au" },
+      { "meaning": "（数量、程度）多达……、甚至达到……", "pattern": "jusqu’à + 数字 / aller jusqu’à + 动词不定式（甚至做到……）", "fr": "Cette petite salle de concert peut accueillir jusqu’à trois cents personnes debout.", "zh": "这座小型演出厅站立观看时最多可容纳三百人。", "form": "jusqu’à" }
+    ]
+  },
+  "kilo de bœuf": {
+    "pos": "数量名词短语·阳性",
+    "connection": "肉铺（la boucherie）与菜市场常用重量搭配——「一公斤牛肉」（un kilo 为阳性）；法语中重量与容器名词后接食材固定用 de + 无冠词名词（不说 un kilo du bœuf）。",
+    "senses": [
+      { "meaning": "一公斤牛肉（数量名词 + de + 无冠词名词）", "pattern": "un kilo de bœuf / un demi-kilo de bœuf", "fr": "Pour préparer le pot-au-feu de dimanche, mon père est allé acheter un kilo de bœuf chez le boucher du coin.", "zh": "为了做周日的法式炖牛肉，爸爸去街角肉铺买了一公斤牛肉。", "form": "bœuf" }
+    ]
+  },
+  "là-bas": {
+    "pos": "地点副词",
+    "connection": "指示视野或心理距离较远的「那边、那里」（距离感比单独的 là 更明显，常与 ici 相对），也常用来回指前文已经提到过的某个遥远城市或国家。",
+    "senses": [
+      { "meaning": "（指较远处）在那边、去那里", "pattern": "là-bas / tout là-bas（就在那头）/ par là-bas（往那边一带）", "fr": "Regarde le banc libre tout là-bas sous le grand platane, nous serons parfaitement à l’ombre.", "zh": "看那边大梧桐树下的空长椅，我们坐那儿刚好能完全遮阴。", "form": "là-bas" },
+      { "meaning": "（回指远方的城市或国家）在那里、在当地", "pattern": "vivre là-bas / retourner là-bas", "fr": "Ma sœur vit au Québec depuis cinq ans et elle s’est fait beaucoup d’amis là-bas.", "zh": "我姐姐在魁北克住了五年，在当地交到了很多朋友。", "form": "là-bas" }
+    ]
+  },
+  "laisser à désirer": {
+    "pos": "固定动词表达",
+    "connection": "语气克制得体的委婉批评表达——「不尽如人意、欠佳、有待改进」，常用于评价服务、卫生、质量或组织安排，比直说太差更显礼貌客观。",
+    "senses": [
+      { "meaning": "不尽如人意、不够理想、有待改进", "pattern": "La qualité / La propreté / L’organisation laisse à désirer", "fr": "L’hôtel était bien situé près de la gare, mais la propreté de la salle de bains laissait vraiment à désirer.", "zh": "酒店挨着火车站位置不错，但浴室的卫生状况实在不尽如人意。", "form": "désirer" }
+    ]
+  },
+  "laisser de la place à": {
+    "pos": "固定动词短语",
+    "connection": "既用于具体空间「给……留出空位」，也极常用于抽象层面「给……留出余地、创造发挥空间」；注意使用部分冠词 de la place，否定句中则缩减为 ne pas laisser de place à。",
+    "senses": [
+      { "meaning": "（具体空间）给……留出空位、腾出地方", "pattern": "laisser de la place à qqn / qqch dans la valise / sur la table", "fr": "Ne remplis pas trop ta valise à l’aller : il faut laisser de la place aux souvenirs que tu rapporteras.", "zh": "去的时候别把行李箱塞太满，得给回程要带的纪念品留点地方。", "form": "place" },
+      { "meaning": "（抽象层面）给……留出余地、留出空间或机会", "pattern": "laisser de la place à la créativité / au doute / à l’imprévu", "fr": "Ce nouveau cours de dessin laisse beaucoup de place à la créativité personnelle de chaque élève.", "zh": "这门新开的绘画课给每位学生的个人创造力留出了很大空间。", "form": "place" }
+    ]
+  },
+  "langue française": {
+    "pos": "名词短语·阴性",
+    "connection": "文化、教育、新闻与正式场合中对「法语、法兰西语言」的完整称呼（une langue 为阴性，故 française 作阴性配合且小写）；日常说「讲/学法语」则更常直接用阳性名词 le français。",
+    "senses": [
+      { "meaning": "法语、法兰西语言（偏文化或正式表述，日常常说 le français）", "pattern": "la langue française / la richesse de la langue française", "fr": "En lisant des romans contemporains, on découvre toute la richesse et les nuances de la langue française.", "zh": "通过阅读当代小说，人们能体会到法语全部的丰富表达与微妙之处。", "form": "française" }
+    ]
+  },
+  "langue maternelle": {
+    "pos": "名词短语·阴性",
+    "connection": "指自幼习得的第一语言「母语」（对应 une langue étrangère 外语、une langue seconde 第二语言）；une langue 为阴性，形容词 maternel 双写 l 加 e 变为 maternelle。",
+    "senses": [
+      { "meaning": "母语、第一语言", "pattern": "ma langue maternelle / parler dans sa langue maternelle", "fr": "Même s’il parle très bien espagnol et anglais, le chinois reste sa langue maternelle.", "zh": "虽然他西班牙语和英语都说得很好，但中文依然是他的母语。", "form": "maternelle" }
+    ]
+  },
+  "laver les mains": {
+    "pos": "动词短语",
+    "connection": "表示「洗手」时要特别留意代动词用法：给自己洗手固定用 se laver les mains（自反代词已标明归属，手前用定冠词 les 而不是主有形容词 mes）；帮孩子等别人洗手才用 laver les mains à qqn。",
+    "senses": [
+      { "meaning": "洗手（给自己洗手须用 se laver les mains，配定冠词 les）", "pattern": "se laver les mains au savon / laver les mains d’un enfant", "fr": "Les enfants, n’oubliez pas de vous laver les mains au savon avant de passer à table !", "zh": "孩子们，上桌吃饭前别忘了用肥皂洗手！", "form": "mains" }
+    ]
+  },
+  "lentilles de contact": {
+    "pos": "名词短语·阴性复数",
+    "connection": "指「隐形眼镜」（une lentille 为阴性，因成对佩戴常作复数，语境明确时口语也常简称 des lentilles）；注意餐桌上的同形词 les lentilles 则指「扁豆」。",
+    "senses": [
+      { "meaning": "隐形眼镜（常作复数，口语常简称 les lentilles）", "pattern": "porter des lentilles de contact / mettre / enlever ses lentilles", "fr": "Quand il joue au basket, Hugo porte toujours des lentilles de contact pour ne pas casser ses lunettes.", "zh": "雨果打篮球时总是戴隐形眼镜，免得把眼镜磕坏。", "form": "lentilles" }
+    ]
+  },
+  "long de": {
+    "pos": "介词短语",
+    "connection": "实际句中必须带定冠词构成 le long de（de + le/les 缩合为 du/des），表空间「沿着……、顺着……」；加上 tout au 构成 tout au long de + 时间则表示「贯穿整个……期间」。",
+    "senses": [
+      { "meaning": "（空间，用 le long de）沿着……、顺着……", "pattern": "le long du canal / de la rivière / de la route", "fr": "Nous avons loué des vélos pour pédaler tranquillement le long du canal jusqu’au village voisin.", "zh": "我们租了自行车，沿着运河悠闲地一直骑到了邻村。", "form": "long" },
+      { "meaning": "（时间，常用 tout au long de）贯穿整个……、在……整个期间", "pattern": "tout au long de l’année / du voyage / de la semaine", "fr": "Tout au long de l’année, le centre culturel organise des projections gratuites et des rencontres d’auteurs.", "zh": "一整年里，文化中心都会举办免费放映会和作家见面会。", "form": "long" }
+    ]
+  },
+  "long de la seine": {
+    "pos": "介词短语",
+    "connection": "游览巴黎时最具画面感的常用地点短语「沿着塞纳河、顺着塞纳河畔」；句中必带定冠词 le 写作 le long de la Seine，河流名 la Seine 为阴性且首字母大写。",
+    "senses": [
+      { "meaning": "沿着塞纳河、顺着塞纳河畔", "pattern": "se promener / marcher / courir le long de la Seine", "fr": "En fin d’après-midi, beaucoup de Parisiens aiment marcher le long de la Seine en regardant les bouquinistes.", "zh": "傍晚时分，许多巴黎人喜欢沿着塞纳河散步，顺便逛逛旧书摊。", "form": "Seine" }
+    ]
+  },
+  "longtemps": {
+    "pos": "时间副词",
+    "connection": "表示持续时间跨度长——「很久、长时间、长久地」（词尾 p 和 s 均不发音，读作 [lɔ̃.tɑ̃]）；修饰动词时紧跟动词或助动词，常与 depuis、il y a、ça fait … que 组成高频时间表达。",
+    "senses": [
+      { "meaning": "长时间、很久、长久地", "pattern": "attendre longtemps / très longtemps / plus longtemps", "fr": "Le bus avait beaucoup de retard, donc nous avons attendu longtemps sous la pluie devant l’arrêt.", "zh": "公交车晚点很厉害，所以我们在站牌前淋着雨等了好久。", "form": "longtemps" },
+      { "meaning": "（构成固定时间表达）很久以来、很久以前、好久不见", "pattern": "depuis longtemps / il y a longtemps / ça fait longtemps que", "fr": "Ça fait longtemps que je n’ai pas revu Julie, je vais lui envoyer un message ce soir.", "zh": "我好久没见到朱莉了，今晚给她发条消息问候一下。", "form": "longtemps" }
+    ]
+  },
+  "lors de": {
+    "pos": "介词短语",
+    "connection": "新闻报道、公务通知与书面语中极高频的时间介词短语——「在……期间、在……之际」，后接表示事件或活动的名词（注意 de + le/les 缩合为 lors du / lors des，不可直接接动词）。",
+    "senses": [
+      { "meaning": "在……期间、在……之际、当某活动／事件发生时", "pattern": "lors de la réunion / lors du séjour / lors des vacances", "fr": "Lors de notre séjour à Marseille, nous avons eu la chance d’assister à un concert en plein air.", "zh": "在马赛逗留期间，我们有幸听了一场露天音乐会。", "form": "Lors" }
+    ]
+  },
+  "madame": {
+    "pos": "名词·阴性 / 礼貌称呼",
+    "connection": "对成年女性最标准通用的礼貌敬称「女士、夫人、太太」（法国公文与职场现已统一用 Madame 不分婚否；缩写为 Mme，复数不规则写作 Mesdames，直呼或接姓氏时不加冠词）。",
+    "senses": [
+      { "meaning": "女士、太太、夫人（标准敬称，缩写 Mme，复数 Mesdames）", "pattern": "Bonjour Madame / Madame Dupont / Mesdames et Messieurs", "fr": "Bonjour Madame, pourriez-vous m’indiquer où se trouve le guichet des billets internationaux ?", "zh": "女士您好，请问国际车票售票窗口在哪里？", "form": "Madame" },
+      { "meaning": "（口语、童语中带冠词）一位女士、一位阿姨", "pattern": "une madame / cette madame", "fr": "Une madame très gentille m’a aidé à retrouver mon écharpe oubliée sur le siège du tramway.", "zh": "一位非常热心的女士帮我找回了落在电车座位上的围巾。", "form": "madame" }
+    ]
+  },
+  "même si": {
+    "pos": "让步连词短语",
+    "connection": "日常与书面皆高频的让步连词「即使、哪怕、纵然」。关键语法规则：其后永远接直陈式（indicatif）而绝不用虚拟式（对比 bien que + 虚拟式），且 si 仅在 il / ils 前省音为 même s’il / même s’ils。",
+    "senses": [
+      { "meaning": "即使、哪怕、纵然（后必接直陈式）", "pattern": "même si + 直陈式（仅在 il / ils 前省音，在 elle / on 前不省音）", "fr": "Même s’il fait un peu froid ce matin, je vais quand même marcher jusqu’au bureau pour me réveiller.", "zh": "即使今早有点冷，我还是打算走路去办公室提提神。", "form": "Même" }
+    ]
+  },
+  "mettre en œuvre": {
+    "pos": "固定动词短语",
+    "connection": "偏书面与正式语体的高频表达，意为把计划、政策、改革或措施「付诸实施、贯彻落实、运用起来」（œuvre 前不加冠词，常与 un plan / des mesures / une stratégie 搭配）。",
+    "senses": [
+      { "meaning": "实施、落实、付诸行动；运用（手段、方案）", "pattern": "mettre en œuvre un plan / des mesures / un projet", "fr": "La mairie va mettre en œuvre un nouveau plan pour rendre les rues autour des écoles plus sûres.", "zh": "市政府将实施一项新计划，让学校周边的街道更加安全。", "form": "œuvre" }
+    ]
+  },
+  "mettre en service": {
+    "pos": "固定动词短语",
+    "connection": "交通、市政、科技与工程公告中的高频短语，指将新线路、设备、系统或设施正式「投入使用、启用、开通运营」（反义表达为 mettre hors service 停用／报废）。",
+    "senses": [
+      { "meaning": "（使设备、线路、系统）投入使用、正式启用、开通运营", "pattern": "mettre en service une ligne / un appareil / un réseau", "fr": "La région mettra en service trois trains électriques supplémentaires sur cette ligne dès le mois de septembre.", "zh": "大区将从九月起在这条线路上新增三列电力列车投入运营。", "form": "service" }
+    ]
+  },
+  "mettre tout en œuvre pour": {
+    "pos": "固定动词短语",
+    "connection": "mettre en œuvre 的加强版正式表达，常见于官方声明、客服致歉或郑重承诺，意为「竭尽全力、动用一切手段去……」（后接 pour + 动词不定式，或 pour que + 虚拟式；tout 也可前置成 tout mettre en œuvre pour）。",
+    "senses": [
+      { "meaning": "尽一切努力去……、动用一切手段以……", "pattern": "mettre tout en œuvre pour + 不定式（或 tout mettre en œuvre pour）", "fr": "Toute l’équipe met tout en œuvre pour résoudre la panne de chauffage avant la tombée de la nuit.", "zh": "整个团队正竭尽全力在天黑之前修好供暖故障。", "form": "œuvre" }
+    ]
+  },
+  "mode d'emploi": {
+    "pos": "名词短语·阳性",
+    "connection": "必记阴阳性辨析：阳性 un mode 指「方式、模式」，阴性 la mode 才指「时尚」，因此「使用说明、操作指南」一定是阳性 un mode d’emploi！除实物说明书外，也常比喻「实用攻略、入门指南」。",
+    "senses": [
+      { "meaning": "（电器、设备、药品的）使用说明书、操作说明（阳性 un mode）", "pattern": "lire / suivre le mode d’emploi", "fr": "Avant d’allumer la nouvelle machine à café, prends deux minutes pour lire le mode d’emploi.", "zh": "在打开新咖啡机之前，先花两分钟看一看使用说明书吧。", "form": "emploi" },
+      { "meaning": "（比喻）实用攻略、操作指南", "pattern": "un mode d’emploi pour + 不定式 / le mode d’emploi de + 名词", "fr": "Cet article propose un vrai mode d’emploi pratique pour préparer facilement son premier voyage en train en Europe.", "zh": "这篇文章给出了一份非常实用的攻略，教你轻松筹备第一次欧洲火车之旅。", "form": "mode" }
+    ]
+  },
+  "monde fou": {
+    "pos": "口语名词短语·阳性",
+    "connection": "日常口语形容场所人满为患时最地道的夸张说法，几乎总带不定冠词用于 il y a un monde fou——「人特别多、人山人海、挤爆了」（此处 fou 表达程度之惊人，并非指发疯）。",
+    "senses": [
+      { "meaning": "人特别多、人山人海、多得不得了", "pattern": "il y a un monde fou + 地点 / attirer un monde fou", "fr": "Le premier samedi des soldes, il y avait un monde fou dans le centre commercial et les caisses débordaient.", "zh": "打折季第一个周六，商场里人山人海，收银台前排得水泄不通。", "form": "fou" }
+    ]
+  },
+  "monde musulman": {
+    "pos": "名词短语·阳性",
+    "connection": "历史、文化与国际新闻中的常见专称，指以伊斯兰文化与宗教传统为主的国家和地区整体——「穆斯林世界、伊斯兰世界」（通常带定冠词作 le monde musulman）。",
+    "senses": [
+      { "meaning": "穆斯林世界、伊斯兰世界", "pattern": "le monde musulman / l’art et l’histoire du monde musulman", "fr": "Cette exposition présente de superbes manuscrits anciens et des objets d’art venus de tout le monde musulman.", "zh": "这场展览展出了来自整个穆斯林世界的精美古手稿和艺术珍品。", "form": "musulman" }
+    ]
+  },
+  "monsieur": {
+    "pos": "名词·阳性 / 礼貌称呼",
+    "connection": "对成年男性最标准的礼貌敬称「先生」：拼写与读音反差极大，标准读作 [mə.sjø]，法语缩写为 M.（不用 Mr），复数不规则写作 Messieurs [me.sjø]；带冠词 un monsieur 在叙述中指「一位男士／先生」。",
+    "senses": [
+      { "meaning": "先生（标准敬称，缩写 M.，复数 Messieurs，读作 [mə.sjø]）", "pattern": "Bonjour Monsieur / Monsieur Martin / Mesdames et Messieurs", "fr": "Excusez-moi Monsieur, je crois que vous venez de faire tomber vos gants près de la porte.", "zh": "打扰一下先生，我觉得您刚才在门边把手套掉地上了。", "form": "Monsieur" },
+      { "meaning": "（带冠词）一位先生、一位男士", "pattern": "un monsieur / ce monsieur / le monsieur qui…", "fr": "Le monsieur assis à côté de moi dans le train m’a recommandé un très bon restaurant près de la gare.", "zh": "火车上坐在我旁边的那位先生给我推荐了一家车站附近很棒的餐馆。", "form": "monsieur" }
+    ]
+  },
+  "monter dans l'avion": {
+    "pos": "动词短语",
+    "connection": "日常表达「登机、上飞机」（进入封闭式大型交通工具多用 monter dans + 交通工具；机场正式登机广播更常用 embarquer）；注意 monter 作不及物动词时复合过去时助动词用 être（je suis monté(e) dans l’avion）。",
+    "senses": [
+      { "meaning": "登机、上飞机（复合过去时助动词用 être）", "pattern": "monter dans l’avion / avant de monter dans l’avion", "fr": "Avant de monter dans l’avion, vérifie bien que ton passeport et ta carte d’embarquement sont à portée de main.", "zh": "登机前一定要检查好，把护照和登机牌放在顺手拿得到的地方。", "form": "avion" }
+    ]
+  },
+  "montrer le chemin": {
+    "pos": "动词短语",
+    "connection": "日常问路场景中指「给某人指路、带路」（搭配 à + 人：montrer le chemin à qqn），也常引申到抽象语境表示「指明方向、起示范带头作用」。",
+    "senses": [
+      { "meaning": "指路、带路", "pattern": "montrer le chemin à qqn / demander à qqn de montrer le chemin", "fr": "Un habitant du village nous a gentiment montré le chemin pour redescendre vers la plage sans nous perdre.", "zh": "一位村民热心地给我们指了路，让我们顺着走回海滩没迷路。", "form": "chemin" },
+      { "meaning": "（比喻）指明方向、树立榜样、带头示范", "pattern": "montrer le chemin à suivre / montrer le chemin à qqn", "fr": "En réduisant ses déchets plastiques dès 2020, cette petite commune a montré le chemin à toute la région.", "zh": "这座小镇从 2020 年起就开始削减塑料垃圾，为整个大区树立了榜样。", "form": "chemin" }
+    ]
+  },
+  "moules au poivre": {
+    "pos": "名词短语·阴性复数",
+    "connection": "法国与比利时小酒馆经典海鲜菜「胡椒味青口贝／贻贝」（常配炸薯条吃）；une moule 为阴性且按份上菜恒用复数，法餐菜单习惯用 au / à la + 调料 标明风味。",
+    "senses": [
+      { "meaning": "胡椒味青口贝、黑椒焖贻贝", "pattern": "des moules au poivre / une marmite de moules au poivre", "fr": "À la brasserie du port, nous avons partagé une grande marmite de moules au poivre avec des frites maison.", "zh": "在港口边的小酒馆里，我们分着吃了一大锅胡椒味青口贝配自制薯条。", "form": "moules" }
+    ]
+  },
+  "mouvement social": {
+    "pos": "名词短语·阳性",
+    "connection": "法国新闻与公交铁路公告里的高频官方委婉词：在交通或企业通知中通常暗指「罢工或工会集体抗议」，而在广义社会政治语境下则指各类「社会运动、群众动员」（不可把所有语境一概译成罢工；复数 des mouvements sociaux）。",
+    "senses": [
+      { "meaning": "（交通、企业公告中常委婉指）劳工抗议行动、罢工", "pattern": "en raison d’un mouvement social / un mouvement social perturbe le trafic", "fr": "En raison d’un mouvement social dans les transports, plusieurs lignes de métro circulent moins souvent aujourd’hui.", "zh": "因交通部门发生劳工抗议行动，今天多条地铁线路班次有所减少。", "form": "social" },
+      { "meaning": "（广义社会政治）社会运动、集体维权或群众动员", "pattern": "un grand mouvement social / des mouvements sociaux", "fr": "En cours d’histoire, nous étudions comment les grands mouvements sociaux du siècle dernier ont amélioré les conditions de travail.", "zh": "历史课上，我们在学习上个世纪的重大社会运动如何改善了劳动条件。", "form": "mouvements" }
+    ]
+  },
+  "moyen de transport": {
+    "pos": "名词短语·阳性",
+    "connection": "谈论日常通勤、旅游与绿色出行时的核心表达「交通工具、出行方式」（阳性 un moyen；变复数时通常写作 des moyens de transport，末尾 transport 保持单数；公共交通另称 les transports en commun）。",
+    "senses": [
+      { "meaning": "交通工具、出行方式（复数 des moyens de transport）", "pattern": "un moyen de transport écologique / changer de moyen de transport", "fr": "Pour éviter les embouteillages du matin, le vélo est devenu mon moyen de transport préféré en ville.", "zh": "为了避开早高峰堵车，骑自行车成了我在城里最喜欢的出行方式。", "form": "transport" }
+    ]
+  },
+  "n'importe": {
+    "pos": "固定限定搭配",
+    "connection": "表达「随便、无论、任何」的核心前缀，必须接疑问词才完整：n’importe qui（随便谁）、n’importe quoi（随便什么）、n’importe où（任何地方）、n’importe quand（随时）、n’importe quel(le)(s) + 名词（随便哪个，quel 须配合名词性数）。",
+    "senses": [
+      { "meaning": "无论……、随便……、任何……（须接疑问词构成完整短语）", "pattern": "n’importe quel(le) + 名词 / n’importe qui / où / quand / comment", "fr": "Cette carte de cinéma te permet d’aller voir un film n’importe quel jour de la semaine.", "zh": "这张电影卡可以让你在一周里的任意一天去看电影。", "form": "n’importe" },
+      { "meaning": "（口语搭配 quoi：dire / faire n’importe quoi）胡说八道、瞎扯、胡来", "pattern": "C’est n’importe quoi ! / dire n’importe quoi / faire n’importe quoi", "fr": "Ne l’écoute pas quand il est fatigué, il raconte vraiment n’importe quoi pour faire rire la salle !", "zh": "他累的时候别听他的，净胡说八道逗大家笑！", "form": "n’importe" }
+    ]
+  },
+  "ne… jamais": {
+    "pos": "否定框式结构",
+    "connection": "表达绝对频率否定「从不、从来没有、绝不」：ne（元音前 n’）与 jamais 夹住变位动词或复合时态助动词，不再加 pas；单用 Jamais ! 可作坚决否定回答，而无 ne 时 jamais 在疑问/条件句中反而意为「曾经」。",
+    "senses": [
+      { "meaning": "从不、从来没有、绝不（与 ne 配对，不可同时再用 pas）", "pattern": "ne + 变位动词 + jamais / ne + 助动词 + jamais + 过去分词", "fr": "Paul ne boit jamais de café après seize heures, sinon il n’arrive pas à dormir la nuit.", "zh": "保罗下午四点之后从不喝咖啡，不然晚上会睡不着觉。", "form": "jamais" },
+      { "meaning": "（独立简答）从来没有、绝不", "pattern": "Non, jamais ! / Plus jamais !（再也不！）", "fr": "Tu as déjà essayé le saut en parachute ? — Non, jamais, j’ai beaucoup trop le vertige !", "zh": "你试过跳伞吗？——没有，从来没有过，我恐高得厉害！", "form": "jamais" }
+    ]
+  },
+  "ne... pas": {
+    "pos": "基础否定结构",
+    "connection": "法语最核心的否定框式结构「不、没有」：ne（元音或哑音 h 前省音为 n’）与 pas 夹住变位动词或助动词，否定不定式时两者并排置于前（ne pas + 不定式）；否定直接宾语前的不定冠词/部分冠词多变为 de（être 后不变），口语常省去 ne 但书写必留。",
+    "senses": [
+      { "meaning": "不、不是、没有（夹住变位动词或助动词）", "pattern": "ne + 变位动词 + pas / ne + 助动词 + pas + 过去分词", "fr": "Je ne comprends pas encore toutes les blagues rapides à la radio, mais je progresse chaque semaine.", "zh": "广播里那些语速很快的笑话我还不能全听懂，但我每周都在进步。", "form": "pas" },
+      { "meaning": "（置于不定式前）不要……、切勿……", "pattern": "ne pas + 动词不定式（如 Ne pas fumer 请勿吸烟）", "fr": "Merci de ne pas utiliser votre téléphone portable pendant toute la durée du spectacle.", "zh": "演出全程请勿使用手机，谢谢配合。", "form": "pas" }
+    ]
+  },
+  "ne… plus": {
+    "pos": "否定框式结构",
+    "connection": "表示原先存在的状态或习惯已经终止——「不再……、已经没有了」（夹住变位动词或助动词，不可再用 pas）；关键读音陷阱：作否定「不再」时 plus 词尾 s 不发音（读 [ply]，元音前联诵 [plyz]），以区别于表示「更多」时读 [plys] 的肯定 plus。",
+    "senses": [
+      { "meaning": "不再……、已经不……了（强调过去状态结束，s 不发音）", "pattern": "ne + 变位动词 + plus / ne + 助动词 + plus + 过去分词", "fr": "Depuis qu’il habite près de son bureau, Marc ne prend plus la voiture pour aller travailler.", "zh": "自从搬到离办公室很近的地方住，马克就不再开车上班了。", "form": "plus" },
+      { "meaning": "没有多余的了、已经用光了（常配 de 或代词 en）", "pattern": "il n’y a plus de + 名词 / ne plus avoir de / je n’en ai plus", "fr": "Il n’y a plus de lait dans le frigo, peux-tu en acheter une bouteille en rentrant ?", "zh": "冰箱里没牛奶了，你回来路上能买一瓶吗？", "form": "plus" }
+    ]
+  },
+  "ni... ni...": {
+    "pos": "否定并列结构",
+    "connection": "表示双重或多重否定「既不……也不……」，句中动词前须保留 ne 而不再加 pas；被 ni 并列的名词原本若是部分冠词或不定冠词通常省去冠词，若是定冠词或主有形容词则照常保留。",
+    "senses": [
+      { "meaning": "既不……也不……（配 ne 不用 pas；不定和部分冠词常省去）", "pattern": "ne + 动词 + ni A ni B / Ni A ni B ne + 动词", "fr": "Je ne prends ni sucre ni lait dans mon café, je le préfère bien noir et chaud.", "zh": "我喝咖啡既不加糖也不加奶，就喜欢喝滚烫的黑咖啡。", "form": "ni" }
+    ]
+  },
+  "nombreux / nombreuse": {
+    "pos": "形容词",
+    "connection": "比口语 beaucoup de 更偏书面雅致的「众多的、许多的」（阳性单复同形 nombreux，阴性 nombreuse / nombreuses）；置复数名词前须把 des 变为 de（de nombreux amis），作表语则高频构成 être nombreux à + 不定式。",
+    "senses": [
+      { "meaning": "众多的、许多的（常置于复数名词前，配 de 而非 des）", "pattern": "de nombreux + 阳复名词 / de nombreuses + 阴复名词", "fr": "De nombreux étudiants étrangers choisissent de venir perfectionner leur français dans cette ville universitaire.", "zh": "许多外国学生选择来这座大学城精进自己的法语。", "form": "nombreux" },
+      { "meaning": "人数众多的、不少的（作表语，常构成 être nombreux à + 不定式）", "pattern": "être nombreux à + 不定式 / une famille nombreuse（多子女家庭）", "fr": "Malgré la pluie, les spectateurs étaient très nombreux à applaudir les musiciens sur la place.", "zh": "尽管下着雨，广场上依然来了非常多观众为乐手们鼓掌。", "form": "nombreux" }
+    ]
+  },
+  "non plus": {
+    "pos": "否定呼应副词短语",
+    "connection": "专门用于附和或承接前文否定内容的「也不」（切忌把肯定句的 aussi 用在否定回应里！肯定附和说 Moi aussi，否定附和必说 Moi non plus，也可放在完整否定句句尾）。",
+    "senses": [
+      { "meaning": "也不（回应或承接否定句，对比肯定的 aussi）", "pattern": "Moi non plus ! / Lui non plus / ne … pas … non plus", "fr": "Je n’ai pas encore vu le dernier film de ce réalisateur. — Moi non plus, on pourrait y aller samedi ?", "zh": "我还没看这位导演的新片呢。——我也没看，咱们周六一块儿去吧？", "form": "non" }
+    ]
+  }
+}

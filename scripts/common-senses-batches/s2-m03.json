@@ -1,0 +1,670 @@
+{
+  "local": {
+    "pos": "形容词 / 阳性名词",
+    "connection": "围绕拉丁词根「具体地点（locus）」展开：作形容词既指贴近某座市镇街区的「当地的」，也指限于身体或区域一小块的「局部的」；作阳性名词则指划出来办公、经营或活动的「场所、用房」（复数 les locaux 常指公司办公场所）。",
+    "senses": [
+      {
+        "pos": "形容词",
+        "meaning": "当地的、本地的（属于某一市镇或街区）",
+        "pattern": "des produits locaux / un marché local / la presse locale",
+        "fr": "Sur ce marché, les agriculteurs vendent surtout des produits locaux.",
+        "zh": "在这个集市上，农户们主要售卖当地农产品。",
+        "form": "locaux"
+      },
+      {
+        "pos": "形容词",
+        "meaning": "局部的（限于身体某部位或一小块范围）",
+        "pattern": "une anesthésie locale / une douleur locale / des pluies locales",
+        "fr": "Le dentiste a fait une petite anesthésie locale avant de soigner la dent.",
+        "zh": "牙医在补牙前做了一次小小的局部麻醉。",
+        "form": "locale"
+      },
+      {
+        "pos": "名词·阳性",
+        "meaning": "房间、场地、办公或商用用房（复数 les locaux 常指机构办公场所）",
+        "pattern": "un local (commercial / à vélos) / les locaux d’une entreprise",
+        "fr": "Notre association vient de louer un nouveau local près de la gare.",
+        "zh": "我们协会刚在火车站附近租了一处新场地。",
+        "form": "local"
+      }
+    ]
+  },
+  "long": {
+    "pos": "形容词 / 阳性名词",
+    "connection": "核心意象是「拉得长」：空间上指路程、衣物或头发「长的」，时间上指过程「漫长的」，引申指人或机器做事「耗时久、慢吞吞的」；作阳性名词表「长度」，高频出现在短语 le long de（沿着）中。",
+    "senses": [
+      {
+        "pos": "形容词",
+        "meaning": "长的、绵长的（空间距离、物体、衣发长度）",
+        "pattern": "un long chemin / des cheveux longs / une longue robe",
+        "fr": "Elle a choisi une longue robe bleue pour le mariage de sa sœur.",
+        "zh": "她为姐姐的婚礼选了一条蓝色长裙。",
+        "form": "longue"
+      },
+      {
+        "pos": "形容词",
+        "meaning": "漫长的、持续时间久的（时间跨度）",
+        "pattern": "une longue journée / un long voyage / un long silence",
+        "fr": "Après une longue journée de travail, j’aime marcher un peu au parc.",
+        "zh": "漫长的一天工作结束后，我喜欢去公园稍微走走。",
+        "form": "longue"
+      },
+      {
+        "pos": "形容词",
+        "meaning": "耗时长的、动作慢的",
+        "pattern": "être long à + 不定式 / c’est long de + 不定式",
+        "fr": "Ce vieux train régional est un peu long à démarrer.",
+        "zh": "这趟老旧的区间列车起步有点慢。",
+        "form": "long"
+      },
+      {
+        "pos": "名词·阳性",
+        "meaning": "长度；沿着……（固定短语 le long de）",
+        "pattern": "le long de + 地点 / en long et en large（详尽地）",
+        "fr": "Nous avons marché tranquillement le long de la rivière.",
+        "zh": "我们沿着河边悠闲地散了步。",
+        "form": "long"
+      }
+    ]
+  },
+  "magnifique": {
+    "pos": "形容词",
+    "connection": "源自「宏伟壮观」，现代法语既形容令人震撼的风景与建筑「壮丽的」，也高频用于日常夸赞物品、天气「美极了」或表现、举动「非常出色」。",
+    "senses": [
+      {
+        "meaning": "壮丽的、美极了的（风景、建筑、天气、物品）",
+        "pattern": "un paysage / un temps / une vue + magnifique",
+        "fr": "Depuis le sommet de la colline, la vue sur la mer est magnifique.",
+        "zh": "从山顶望去，海景壮丽极了。",
+        "form": "magnifique"
+      },
+      {
+        "meaning": "精彩绝伦的、太棒了的（表演、礼物、举动）",
+        "pattern": "un concert / un geste / un cadeau + magnifique",
+        "fr": "Les musiciens nous ont offert un concert magnifique hier soir.",
+        "zh": "乐手们昨晚为我们献上了一场精彩绝伦的音乐会。",
+        "form": "magnifique"
+      }
+    ]
+  },
+  "malade": {
+    "pos": "形容词 / 名词",
+    "connection": "源自「状态不佳（male habitus）」：核心义指身体「生病的」，名词化就是「病人、患者」；在口语里由「有病」夸张引申为「疯了、神经质」，也指对某事极度着迷的「狂热分子」。",
+    "senses": [
+      {
+        "pos": "形容词",
+        "meaning": "生病的、不舒服的（也指晕车、晕船）",
+        "pattern": "être / tomber malade / être malade en voiture",
+        "fr": "Léo n’est pas venu en cours aujourd’hui parce qu’il est malade.",
+        "zh": "莱奥今天没来上课，因为他生病了。",
+        "form": "malade"
+      },
+      {
+        "pos": "形容词",
+        "meaning": "（口语）疯了的、神经质的；难受极了的",
+        "pattern": "Tu es malade ! / ça me rend malade",
+        "fr": "Tu veux sortir sans manteau par ce froid ? Tu es malade !",
+        "zh": "这么冷的天你不穿外套就想出门？你疯了吧！",
+        "form": "malade"
+      },
+      {
+        "pos": "名词·阴阳同形",
+        "meaning": "病人、患者；（口语）疯子、狂热迷",
+        "pattern": "un / une malade / soigner un malade",
+        "fr": "Le médecin prend toujours le temps d’écouter chaque malade.",
+        "zh": "这位医生总是花时间倾听每一位病人。",
+        "form": "malade"
+      }
+    ]
+  },
+  "marié": {
+    "pos": "形容词 / 名词",
+    "connection": "源自 marier（结婚）的过去分词：作形容词表示处于「已婚的」状态；名词化则专指婚礼当天的「新郎（le marié）」「新娘（la mariée）」或复数「新婚夫妇（les mariés）」。",
+    "senses": [
+      {
+        "pos": "形容词",
+        "meaning": "已婚的、结了婚的",
+        "pattern": "être marié(e) (avec quelqu’un)",
+        "fr": "Mes parents sont mariés depuis plus de trente ans.",
+        "zh": "我父母结婚已经三十多年了。",
+        "form": "mariés"
+      },
+      {
+        "pos": "名词·阳性/阴性",
+        "meaning": "新郎（le marié）；新娘（la mariée）；新婚夫妇（les mariés）",
+        "pattern": "le marié / la mariée / les jeunes mariés",
+        "fr": "Tous les invités ont applaudi quand les jeunes mariés sont sortis de la mairie.",
+        "zh": "新婚夫妇走出市政厅时，所有宾客都鼓起了掌。",
+        "form": "mariés"
+      }
+    ]
+  },
+  "maternel": {
+    "pos": "形容词 / 阴性名词",
+    "connection": "紧扣拉丁词根「母亲（māter）」延展：先指情感上的「母性的」和亲属关系上的「母系的」，再延伸至自幼习得的「母语的」，以及法国专门照顾低龄幼儿的「幼儿园（la maternelle）」。",
+    "senses": [
+      {
+        "pos": "形容词",
+        "meaning": "母亲的、母性的、充满母爱的",
+        "pattern": "l’amour maternel / une tendresse maternelle",
+        "fr": "Elle parle toujours avec une tendresse maternelle aux jeunes enfants.",
+        "zh": "她跟小孩子说话时总是带着母亲般的温柔。",
+        "form": "maternelle"
+      },
+      {
+        "pos": "形容词",
+        "meaning": "母系的、外祖父/外祖母一方的",
+        "pattern": "grand-père maternel / grand-mère maternelle / côté maternel",
+        "fr": "Mon grand-père maternel habite un petit village près de Lyon.",
+        "zh": "我的外公住在里昂附近的一个小村庄里。",
+        "form": "maternel"
+      },
+      {
+        "pos": "形容词",
+        "meaning": "母语的（固定搭配 langue maternelle）",
+        "pattern": "la langue maternelle",
+        "fr": "Le chinois est ma langue maternelle, mais j’apprends le français avec plaisir.",
+        "zh": "中文是我的母语，但我很开心地在学法语。",
+        "form": "maternelle"
+      },
+      {
+        "pos": "名词·阴性",
+        "meaning": "（法国）幼儿园（l’école maternelle 的简称）",
+        "pattern": "aller à la maternelle / l’école maternelle",
+        "fr": "Leur fille de quatre ans adore aller à la maternelle chaque matin.",
+        "zh": "他们四岁的女儿每天早上都很喜欢去幼儿园。",
+        "form": "maternelle"
+      }
+    ]
+  },
+  "mauvais": {
+    "pos": "形容词",
+    "connection": "作为 bon 最核心的反义词，从「质量差、不好」辐射出四大高频场景：品质或味道糟、天气恶劣或有害健康、选错或弄错（相当于英语 wrong），以及形容脾气、情绪或神情「不好、凶恶」（放名词后常强调凶相）。",
+    "senses": [
+      {
+        "meaning": "坏的、糟糕的、质量差的；难吃的（常放名词前或作表语）",
+        "pattern": "un mauvais + 名词 / être mauvais",
+        "fr": "J’ai eu une très mauvaise idée en prenant ce raccourci.",
+        "zh": "走这条近路真是个糟糕透顶的主意。",
+        "form": "mauvaise"
+      },
+      {
+        "meaning": "错误的、不对的、搞错的（相当于英语 wrong）",
+        "pattern": "le mauvais numéro / le mauvais train / le mauvais chemin",
+        "fr": "Excusez-moi, je crois que vous avez composé le mauvais numéro.",
+        "zh": "不好意思，我想您拨错号码了。",
+        "form": "mauvais"
+      },
+      {
+        "meaning": "恶劣的（天气）；有害的（对健康等）",
+        "pattern": "il fait mauvais / être mauvais pour la santé",
+        "fr": "Il fait mauvais aujourd’hui, restons à la maison lire tranquillement.",
+        "zh": "今天天气不好，我们待在家里安安静静看书吧。",
+        "form": "mauvais"
+      },
+      {
+        "meaning": "心情不好的；凶恶的、不友善的（un air mauvais 放名词后指神情凶恶）",
+        "pattern": "être de mauvaise humeur / avoir un air mauvais",
+        "fr": "Ne lui parle pas tout de suite, il est de mauvaise humeur ce matin.",
+        "zh": "别马上跟他说话，他今天早上心情不好。",
+        "form": "mauvaise"
+      }
+    ]
+  },
+  "médical": {
+    "pos": "形容词",
+    "connection": "紧扣拉丁词根「医生与治疗（medicus）」，涵盖临床看病诊疗相关的「医疗的、医务的」与学术研究层面的「医学的」。",
+    "senses": [
+      {
+        "meaning": "医疗的、医务的、看病诊疗相关的",
+        "pattern": "un certificat médical / un examen médical / des soins médicaux",
+        "fr": "Il faut présenter un certificat médical pour s’inscrire au club de sport.",
+        "zh": "报名这家体育俱乐部需要提交一份医疗体检证明。",
+        "form": "médical"
+      },
+      {
+        "meaning": "医学的、医术研究领域的",
+        "pattern": "la recherche médicale / les progrès médicaux",
+        "fr": "La recherche médicale avance vite grâce aux nouvelles technologies.",
+        "zh": "得益于新技术，医学研究进展迅速。",
+        "form": "médicale"
+      }
+    ]
+  },
+  "même": {
+    "pos": "形容词 / 副词",
+    "connection": "源自拉丁语「它自身（ipse）」的极致加强：放在名词前把对象锁定为「同一个」，放在名词或重读代词后聚光强调「正是/本人」，作不变副词时再往极端推进一步，表达「甚至连……也」。",
+    "senses": [
+      {
+        "pos": "形容词",
+        "meaning": "同一个、相同的（置于名词前，随名词变复数 mêmes）",
+        "pattern": "le / la / les + même(s) + 名词",
+        "fr": "Nous prenons presque tous les matins le même bus pour aller en ville.",
+        "zh": "我们几乎每天早上都坐同一班公交车进城。",
+        "form": "même"
+      },
+      {
+        "pos": "形容词",
+        "meaning": "正是……、就在……、……本人（置于名词或重读代词后）",
+        "pattern": "名词 + même（le jour même）/ moi-même, lui-même",
+        "fr": "Le directeur a répondu à ma lettre le jour même.",
+        "zh": "主任当天就回复了我的信。",
+        "form": "même"
+      },
+      {
+        "pos": "副词",
+        "meaning": "甚至、连……都（永不变形）",
+        "pattern": "même + 名词 / 代词 / 形容词 / 动词 + même",
+        "fr": "Il faisait si chaud que même les chats restaient à l’ombre.",
+        "zh": "天气热得连猫都待在阴凉处不动。",
+        "form": "même"
+      },
+      {
+        "pos": "固定表达",
+        "meaning": "即使（même si）；还是、尽管如此（quand même）",
+        "pattern": "même si + 直陈式从句 / quand même",
+        "fr": "Même s’il pleut un peu dimanche, nous irons marcher au parc.",
+        "zh": "即使周天下点小雨，我们还是会去公园散步。",
+        "form": "Même"
+      }
+    ]
+  },
+  "merveilleux": {
+    "pos": "形容词",
+    "connection": "由 merveille（奇迹、奇观）派生：日常最常用来热情夸赞人、时光或经历「极好的、美妙绝伦的」，在文学和童话语境中则保留原初的「神奇的、奇幻的」含义。",
+    "senses": [
+      {
+        "meaning": "极好的、美妙绝伦的、令人惊叹的",
+        "pattern": "un voyage / un week-end / une soirée + merveilleux(se)",
+        "fr": "Nous avons passé un week-end merveilleux au bord de la mer.",
+        "zh": "我们在海边度过了一个美妙极了的周末。",
+        "form": "merveilleux"
+      },
+      {
+        "meaning": "神奇的、奇幻的、童话色彩的",
+        "pattern": "un conte / un monde / un univers + merveilleux",
+        "fr": "Les enfants adorent les histoires où un monde merveilleux s’ouvre derrière une porte.",
+        "zh": "孩子们特别喜欢一推开门就展开奇幻世界的故事。",
+        "form": "merveilleux"
+      }
+    ]
+  },
+  "métropolitain": {
+    "pos": "形容词",
+    "connection": "源自希腊语「母城（mētropolis）」：在法国地理与行政语境中极高频特指欧洲大陆的「法国本土的」（相对海外省与领地），同时也保留「大都会的、大都市区的」本义。",
+    "senses": [
+      {
+        "meaning": "（法国）本土的、欧洲本土的（与海外省相对）",
+        "pattern": "la France métropolitaine / un département métropolitain",
+        "fr": "Ce colis est livré gratuitement partout en France métropolitaine.",
+        "zh": "这件包裹在法国本土全境免费配送。",
+        "form": "métropolitaine"
+      },
+      {
+        "meaning": "大都会的、大都市区的",
+        "pattern": "une aire / une zone / un réseau + métropolitain(e)",
+        "fr": "Le nouveau réseau de bus relie toute l’aire métropolitaine.",
+        "zh": "新的公交网络连通了整个大都会区。",
+        "form": "métropolitaine"
+      }
+    ]
+  },
+  "moindre": {
+    "pos": "形容词",
+    "connection": "继承自拉丁语比较级「更小（minor）」：泛指时表示抽象程度、成本或风险「更小、更轻」；带上定冠词 le / la moindre 则把底线压到极致，在否定或条件语境中意为「哪怕最微小的、丝毫」。",
+    "senses": [
+      {
+        "meaning": "哪怕最微小的、一丝一毫的（常用于否定句表「毫无……」或条件语境）",
+        "pattern": "ne… pas le / la moindre + 名词 / au moindre + 名词",
+        "fr": "Je n’ai pas la moindre idée de l’endroit où j’ai posé mes clés.",
+        "zh": "我完全不知道自己把钥匙放哪儿了。",
+        "form": "moindre"
+      },
+      {
+        "meaning": "更小的、更低的、更轻微的（抽象程度、代价或风险）",
+        "pattern": "être moindre / à moindre coût / une moindre importance",
+        "fr": "Avec ce nouvel appareil, la consommation d’électricité est bien moindre.",
+        "zh": "用上这台新设备后，耗电量小多了。",
+        "form": "moindre"
+      }
+    ]
+  },
+  "mondial": {
+    "pos": "形容词 / 阳性名词",
+    "connection": "由 monde（世界）直接派生：作形容词表示范围覆盖整个地球的「全球的、世界的」；体育报道中名词化为 le Mondial，特指全球顶级大赛（尤指足球世界杯）。",
+    "senses": [
+      {
+        "pos": "形容词",
+        "meaning": "世界的、全球的、世界性的",
+        "pattern": "un record mondial / une crise mondiale / la population mondiale",
+        "fr": "Le climat est aujourd’hui un sujet qui concerne la population mondiale.",
+        "zh": "气候如今是一个关乎全球人口的议题。",
+        "form": "mondiale"
+      },
+      {
+        "pos": "名词·阳性",
+        "meaning": "世界杯、世界锦标赛（常大写 le Mondial）",
+        "pattern": "suivre / gagner / la finale du Mondial",
+        "fr": "Cet été, tout le quartier a regardé la finale du Mondial ensemble.",
+        "zh": "今年夏天，整个街区的人一起看了世界杯决赛。",
+        "form": "Mondial"
+      }
+    ]
+  },
+  "moral": {
+    "pos": "形容词 / 阳性名词",
+    "connection": "源自拉丁语「操守与品行（mōs）」：作形容词既指是非伦理的「道德的」，也相对肉体指「精神上的」；作阳性名词 le moral 则专门指人内在的「心情、士气与精神状态」（切勿与阴性 la morale「道德、寓意」混用）。",
+    "senses": [
+      {
+        "pos": "形容词",
+        "meaning": "道德的、伦理的",
+        "pattern": "un devoir moral / des principes moraux / une valeur morale",
+        "fr": "Il considère que protéger la nature est un devoir moral.",
+        "zh": "他认为保护自然是一项道德义务。",
+        "form": "moral"
+      },
+      {
+        "pos": "形容词",
+        "meaning": "精神上的、心理上的（与 physique 相对）",
+        "pattern": "un soutien moral / une fatigue morale",
+        "fr": "Pendant cette période difficile, ton soutien moral m’a beaucoup aidé.",
+        "zh": "在那段艰难时期，你的精神支持帮了我大忙。",
+        "form": "moral"
+      },
+      {
+        "pos": "名词·阳性",
+        "meaning": "心情、情绪、士气、干劲（仅阳性单数 le moral）",
+        "pattern": "avoir le moral / garder le moral / remonter le moral à quelqu’un",
+        "fr": "Une petite promenade au soleil suffit souvent à me remonter le moral.",
+        "zh": "在阳光下散一会儿步，往往就足以让我心情好起来。",
+        "form": "moral"
+      }
+    ]
+  },
+  "municipal": {
+    "pos": "形容词 / 阴性复数名词",
+    "connection": "紧扣法国基层市镇（commune）治理体系：最常用作形容词指市政府管辖的机构、设施与选举；新闻与口语中阴性复数 les municipales 可直接代指「市政选举」。",
+    "senses": [
+      {
+        "pos": "形容词",
+        "meaning": "市镇的、市政的、市立的",
+        "pattern": "la bibliothèque municipale / le conseil municipal / la piscine municipale",
+        "fr": "J’emprunte souvent des romans et des films à la bibliothèque municipale.",
+        "zh": "我经常去市立图书馆借小说和电影。",
+        "form": "municipale"
+      },
+      {
+        "pos": "名词·阴性复数",
+        "meaning": "市政选举（les élections municipales 的简称）",
+        "pattern": "les municipales / voter aux municipales",
+        "fr": "Les habitants du quartier débattent déjà des projets pour les municipales.",
+        "zh": "街区居民们已经在讨论市政选举的各项方案了。",
+        "form": "municipales"
+      }
+    ]
+  },
+  "musulman": {
+    "pos": "形容词 / 名词",
+    "connection": "源自阿拉伯语 muslim（伊斯兰教信徒），在法语中既作形容词修饰与该宗教及文化相关的事物，也直接作名词指代穆斯林个人（通常首字母小写）。",
+    "senses": [
+      {
+        "pos": "形容词",
+        "meaning": "穆斯林的、伊斯兰教的（修饰人、文化、建筑、节日等）",
+        "pattern": "la culture musulmane / une fête musulmane / le monde musulman",
+        "fr": "Nous avons visité une exposition passionnante sur l’architecture musulmane.",
+        "zh": "我们参观了一场关于伊斯兰建筑的精彩展览。",
+        "form": "musulmane"
+      },
+      {
+        "pos": "名词·阳性/阴性",
+        "meaning": "穆斯林、伊斯兰教徒",
+        "pattern": "un musulman / une musulmane",
+        "fr": "Pendant le ramadan, de nombreux musulmans jeûnent du lever au coucher du soleil.",
+        "zh": "斋月期间，许多穆斯林从日出禁食到日落。",
+        "form": "musulmans"
+      }
+    ]
+  },
+  "national": {
+    "pos": "形容词 / 阴性名词",
+    "connection": "由 nation（国家、民族）派生：形容词指代表国家或覆盖全国范围的事物；在法国日常出行中，阴性名词 une nationale 则特指免费通行的「国道（route nationale）」。",
+    "senses": [
+      {
+        "pos": "形容词",
+        "meaning": "国家的、全国性的、民族的",
+        "pattern": "la fête nationale / un parc national / une équipe nationale",
+        "fr": "En France, le 14 juillet est le jour de la fête nationale.",
+        "zh": "在法国，7 月 14 日是国庆节。",
+        "form": "nationale"
+      },
+      {
+        "pos": "名词·阴性",
+        "meaning": "国道（route nationale 的简称，相对收费高速公路）",
+        "pattern": "prendre / suivre la nationale",
+        "fr": "Pour éviter le péage de l’autoroute, nous avons pris la nationale.",
+        "zh": "为了避开高速公路收费站，我们走了国道。",
+        "form": "nationale"
+      }
+    ]
+  },
+  "noir": {
+    "pos": "形容词 / 阳性名词",
+    "connection": "核心意象是「纯黑与无光」：从物理上的黑色（颜色、黑咖啡、黑巧克力），延伸到光线全无的「漆黑」，再比喻为情绪的「悲观阴郁」以及游离于法律之外的「暗箱、非法（黑市、打黑工）」。",
+    "senses": [
+      {
+        "pos": "形容词",
+        "meaning": "黑色的；（咖啡、巧克力）不加奶的、黑的",
+        "pattern": "un manteau noir / un café noir / du chocolat noir",
+        "fr": "Le matin, je prends simplement un café noir sans sucre.",
+        "zh": "早上我只喝一杯不加糖的黑咖啡。",
+        "form": "noir"
+      },
+      {
+        "pos": "形容词",
+        "meaning": "漆黑的、光线全无的；极度拥挤的（noir de monde）",
+        "pattern": "il fait noir / une nuit noire / noir de monde",
+        "fr": "En hiver, il fait déjà tout noir à dix-sept heures.",
+        "zh": "冬天下午五点天就已经全黑了。",
+        "form": "noir"
+      },
+      {
+        "pos": "形容词",
+        "meaning": "悲观的、阴郁的、灰暗的（情绪或题材）",
+        "pattern": "avoir des idées noires / de l’humour noir",
+        "fr": "Quand il pleut toute la semaine, il a tendance à avoir des idées noires.",
+        "zh": "一整周都在下雨时，他容易胡思乱想、情绪低落。",
+        "form": "noires"
+      },
+      {
+        "pos": "名词·阳性",
+        "meaning": "黑色；黑暗（dans le noir）；暗中、非法（au noir）",
+        "pattern": "dans le noir / en noir et blanc / travailler au noir",
+        "fr": "Les enfants ont parfois peur de dormir dans le noir complet.",
+        "zh": "小孩子有时害怕在漆黑一片中睡觉。",
+        "form": "noir"
+      }
+    ]
+  },
+  "normal": {
+    "pos": "形容词",
+    "connection": "源自木匠「标准尺（nōrma）」：落在常规标尺内就是「正常的」，合乎情理就是「理所当然的、应该的」，在法国教育体系中还保留了「树立教学典范→师范的」专义。",
+    "senses": [
+      {
+        "meaning": "正常的、常规的、标准的",
+        "pattern": "une vie normale / un rythme normal / des résultats normaux",
+        "fr": "Après quelques jours de repos, sa température est redevenue normale.",
+        "zh": "休息了几天后，他的体温恢复正常了。",
+        "form": "normale"
+      },
+      {
+        "meaning": "合乎情理的、理所当然的；应该的（回应感谢）",
+        "pattern": "c’est normal / il est normal de + 不定式 / il est normal que + 虚拟式",
+        "fr": "Tu es un peu stressé avant l’examen ? C’est tout à fait normal !",
+        "zh": "考前有点紧张吗？这再正常不过了！",
+        "form": "normal"
+      },
+      {
+        "meaning": "师范的（法国专指培养教师的院校，如 École normale supérieure）",
+        "pattern": "une école normale",
+        "fr": "Elle prépare le concours d’entrée à l’École normale supérieure.",
+        "zh": "她正在准备巴黎高等师范学院的入学竞考。",
+        "form": "normale"
+      }
+    ]
+  },
+  "nouveau": {
+    "pos": "形容词 / 阳性名词",
+    "connection": "源自拉丁语「新（novellus）」：放名词前侧重对当事人而言「新换的、另一个」；放名词后强调事物本身「新颖的、前所未见的」；名词化可指「新人」或「新进展」，固定短语 de nouveau 则表「重新、再次」。",
+    "senses": [
+      {
+        "pos": "形容词",
+        "meaning": "新的、新换的、新来的（放名词前，哪怕不是全新出厂）",
+        "pattern": "un nouveau / nouvel + 阳单名词 / une nouvelle + 阴单名词",
+        "fr": "Nous avons emménagé dans un nouvel appartement près du parc.",
+        "zh": "我们搬进了公园附近的一套新公寓。",
+        "form": "nouvel"
+      },
+      {
+        "pos": "形容词",
+        "meaning": "新颖的、新出现的、前所未见的（放名词后或作表语）",
+        "pattern": "名词 + nouveau(elle) / c’est nouveau",
+        "fr": "C’est une méthode nouvelle qui aide beaucoup les débutants.",
+        "zh": "这是一种非常有助于初学者的新颖方法。",
+        "form": "nouvelle"
+      },
+      {
+        "pos": "名词·阳性",
+        "meaning": "新人、新成员；新鲜事、新消息（du nouveau）",
+        "pattern": "un nouveau / y a-t-il du nouveau ?",
+        "fr": "Il y a un nouveau dans notre équipe depuis lundi matin.",
+        "zh": "从周一早上起，我们团队里来了一位新成员。",
+        "form": "nouveau"
+      },
+      {
+        "pos": "固定表达",
+        "meaning": "再次、重新（de nouveau / à nouveau）",
+        "pattern": "动词 + de nouveau / à nouveau",
+        "fr": "Le soleil brille de nouveau après deux jours de pluie.",
+        "zh": "下了两天雨之后，太阳又重新照耀起来。",
+        "form": "nouveau"
+      }
+    ]
+  },
+  "numérique": {
+    "pos": "形容词 / 阳性名词",
+    "connection": "由拉丁语「数字（numerus）」派生：先指数学与计数中的「数值的」，电脑时代把影像与信息全部编成 0 和 1 后，成为法语表达「数码的、数字化的」核心词，名词化 le numérique 更泛指整个数字科技行业。",
+    "senses": [
+      {
+        "pos": "形容词",
+        "meaning": "数码的、数字化的（对应英语 digital）",
+        "pattern": "un livre numérique / un appareil photo numérique / les outils numériques",
+        "fr": "En voyage, j’emporte souvent un livre numérique pour alléger mon sac.",
+        "zh": "旅行时我常带一本电子书，好让背包轻一点。",
+        "form": "numérique"
+      },
+      {
+        "pos": "形容词",
+        "meaning": "数字的、数值的（用数字表示的）",
+        "pattern": "un clavier numérique / une valeur numérique / une donnée numérique",
+        "fr": "Tape le code sur le clavier numérique à droite de la porte.",
+        "zh": "在门右侧的数字键盘上输入密码。",
+        "form": "numérique"
+      },
+      {
+        "pos": "名词·阳性",
+        "meaning": "数字技术、数字行业（统称）",
+        "pattern": "travailler dans le numérique / les métiers du numérique",
+        "fr": "Elle travaille dans le numérique depuis la fin de ses études.",
+        "zh": "毕业后她一直在数字科技行业工作。",
+        "form": "numérique"
+      }
+    ]
+  },
+  "occidental": {
+    "pos": "形容词 / 名词",
+    "connection": "源自拉丁语「太阳落下的方向（occidēns）」：先表示地图方位上的「西部的」，再延伸至历史与文化概念中的「西方的」，首字母大写名词化则指「西方人」。",
+    "senses": [
+      {
+        "pos": "形容词",
+        "meaning": "西部的、位于西边的（地理方位）",
+        "pattern": "la côte occidentale / la partie occidentale",
+        "fr": "Le vent souffle fort toute l’année sur la côte occidentale de l’île.",
+        "zh": "岛屿西海岸全年风都很大。",
+        "form": "occidentale"
+      },
+      {
+        "pos": "形容词",
+        "meaning": "西方的、欧美的（文化、社会、政治）",
+        "pattern": "les pays occidentaux / la culture occidentale / l’art occidental",
+        "fr": "Ce musée compare l’art asiatique et l’art occidental du XIXe siècle.",
+        "zh": "这座博物馆对比了 19 世纪的亚洲艺术与西方艺术。",
+        "form": "occidental"
+      },
+      {
+        "pos": "名词·阳性/阴性",
+        "meaning": "西方人（首字母通常大写）",
+        "pattern": "un Occidental / une Occidentale / les Occidentaux",
+        "fr": "Beaucoup d’Occidentaux découvrent la cuisine chinoise en voyageant en Asie.",
+        "zh": "许多西方人是在亚洲旅行时认识中国美食的。",
+        "form": "Occidentaux"
+      }
+    ]
+  },
+  "occupé": {
+    "pos": "形容词",
+    "connection": "源自拉丁语「占据（occupāre）」：时间被事务占满就是人「忙碌的」，空间被别人占着就是座位或房间「有人的」，电话线路被占着就是「占线的」。",
+    "senses": [
+      {
+        "meaning": "忙的、忙碌的（时间被事情占满）",
+        "pattern": "être occupé(e) / être occupé(e) à + 不定式",
+        "fr": "Désolé, je suis très occupé cette semaine, on peut se voir lundi ?",
+        "zh": "抱歉，我这周特别忙，我们周一见面可以吗？",
+        "form": "occupé"
+      },
+      {
+        "meaning": "被占用的、有人的（座位、房间、洗手间等）",
+        "pattern": "cette place / la salle est occupée",
+        "fr": "Excusez-moi, est-ce que cette chaise est libre ou occupée ?",
+        "zh": "打扰一下，这把椅子是空着的还是有人坐了？",
+        "form": "occupée"
+      },
+      {
+        "meaning": "占线的（电话线路）",
+        "pattern": "la ligne / le numéro est occupé(e)",
+        "fr": "J’ai essayé d’appeler le cabinet médical, mais la ligne est encore occupée.",
+        "zh": "我试着给诊所打电话，但线路还是占线。",
+        "form": "occupée"
+      }
+    ]
+  },
+  "oral": {
+    "pos": "形容词 / 阳性名词",
+    "connection": "源自拉丁语「嘴（ōs）」：作形容词表示用嘴说出的「口头的」和经嘴服用的「口服的」；作阳性名词 l’oral 则高频指「口试」，或用于短语 à l’oral（在口语中、口头上）。",
+    "senses": [
+      {
+        "pos": "形容词",
+        "meaning": "口头的、口语的（与 écrit 相对）",
+        "pattern": "la compréhension orale / l’expression orale / une tradition orale",
+        "fr": "Pour réussir le DELF, il faut bien travailler la compréhension orale.",
+        "zh": "要想通过 DELF 考试，必须好好练习听力理解。",
+        "form": "orale"
+      },
+      {
+        "pos": "形容词",
+        "meaning": "口服的、经口的（医学用药途径）",
+        "pattern": "par voie orale",
+        "fr": "Ce médicament se prend par voie orale, avec un grand verre d’eau.",
+        "zh": "这种药需要口服，配一大杯水送服。",
+        "form": "orale"
+      },
+      {
+        "pos": "名词·阳性",
+        "meaning": "口试、面试；口头上、口语里（à l’oral）",
+        "pattern": "passer un oral / réussir l’oral / à l’oral",
+        "fr": "Elle est un peu timide à l’oral, mais elle écrit très bien en français.",
+        "zh": "她口语表达有点害羞，但法语写得非常好。",
+        "form": "oral"
+      }
+    ]
+  }
+}

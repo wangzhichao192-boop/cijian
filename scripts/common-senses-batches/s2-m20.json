@@ -1,0 +1,184 @@
+{
+  "pied": {
+    "pos": "阳性名词",
+    "connection": "核心是「立足支撑的最底端」：人的「脚」、家具的「桌腿/椅脚」、山或建筑的「底部/脚下」，以及固定方式表达「步行（à pied）」。",
+    "senses": [
+      { "meaning": "脚；步行（à pied，固定单数）", "pattern": "avoir mal aux pieds / aller à pied（走路去）", "fr": "Comme le bureau n’est qu’à quinze minutes de chez moi, j’y vais presque toujours à pied.", "zh": "因为办公室离我家只要十五分钟，我几乎总是步行去。", "form": "pied" },
+      { "meaning": "（家具）腿、脚；（山、建筑）底部、脚下", "pattern": "un pied de table / au pied de la montagne / au pied de l’immeuble", "fr": "Il y a une petite boulangerie ouverte tôt juste au pied de notre immeuble.", "zh": "就在我们楼下有一家很早就开门的小面包店。", "form": "pied" }
+    ]
+  },
+  "place": {
+    "pos": "阴性名词",
+    "connection": "围绕「圈定出来的专属空间」展开：城市里的「广场」、剧场与车厢里的「座位/票」、可容纳物或人的「空位空间」，以及引申的「立场/职位」。",
+    "senses": [
+      { "meaning": "广场（城市公共开阔地）", "pattern": "la place du village / sur la place / la place de la République", "fr": "Le soir, les habitants aiment prendre un verre sur la grande place du centre-ville.", "zh": "傍晚居民们喜欢在市中心的大广场上小酌一杯。", "form": "place" },
+      { "meaning": "座位、名额、门票、车位", "pattern": "une place assise / réserver deux places de concert / une place de parking", "fr": "Nous avons eu de la chance de trouver les deux dernières places pour ce concert.", "zh": "我们运气真好，买到了这场音乐会最后两张票。", "form": "places" },
+      { "meaning": "空间、空位；位置、处境（à la place de 代替）", "pattern": "faire de la place / sur place（堂食/当场）/ à ta place（换作是你）", "fr": "À ta place, je prendrais un manteau parce que le vent est assez frais ce soir.", "zh": "换作是你的话，我会带件大衣，因为今晚风挺凉的。", "form": "place" }
+    ]
+  },
+  "plage": {
+    "pos": "阴性名词",
+    "connection": "核心画面是「平铺延展的一片带状区域」：自然地理中指「海滩、沙滩」，日程与技术里则指「可选时段、区间」。",
+    "senses": [
+      { "meaning": "海滩、沙滩", "pattern": "aller à la plage / sur la plage / une plage de sable", "fr": "En fin d’après-midi, la plage est plus calme et la lumière devient dorée.", "zh": "下午晚些时候海滩更安静，阳光也变成金黄色的了。", "form": "plage" },
+      { "meaning": "（时间、数值的）时段、区间", "pattern": "une plage horaire（时间段）", "fr": "Merci de choisir une plage horaire pour la livraison de votre colis demain matin.", "zh": "请为明早的包裹配送选择一个收货时间段。", "form": "plage" }
+    ]
+  },
+  "plaisir": {
+    "pos": "阳性名词",
+    "connection": "由 plaire（讨人喜欢）而来，表达内心的「愉悦、快乐、乐趣」以及社交中的「荣幸、很乐意（Avec plaisir !）」。",
+    "senses": [
+      { "meaning": "快乐、愉悦、乐趣；乐意、荣幸（Avec plaisir !）", "pattern": "avec plaisir / faire plaisir à qqn / prendre plaisir à + 不定式", "fr": "Merci beaucoup pour ton invitation, je viendrai dîner samedi avec grand plaisir !", "zh": "非常感谢你的邀请，周六我很乐意来吃晚饭！", "form": "plaisir" }
+    ]
+  },
+  "plan": {
+    "pos": "阳性名词",
+    "connection": "源自「平铺展开的平面」：把街道画在纸上是「市区/地铁平面图」，把步骤列在纸上是「计划/提纲」，摄影里是「镜头景别」，口语里则指「好主意/划算门路（bon plan）」。",
+    "senses": [
+      { "meaning": "（市区、地铁、建筑）平面图、线路图", "pattern": "un plan de la ville / un plan du métro / le plan d’un immeuble", "fr": "Prends un plan du métro gratuit au guichet, ce sera beaucoup plus simple pour te repérer.", "zh": "在售票窗口拿一张免费地铁图吧，这样认路方便多了。", "form": "plan" },
+      { "meaning": "计划、方案、文章提纲；好门路（un bon plan）", "pattern": "un plan de travail / changer de plan / un bon plan（划算好去处）", "fr": "Avant de rédiger ton essai, prépare d’abord un plan clair en trois parties.", "zh": "写文章之前，先拟一个分成三部分的清晰提纲。", "form": "plan" },
+      { "meaning": "层面、角度；电影「镜头」、画面景别", "pattern": "sur le plan professionnel / un gros plan（特写镜头）/ au premier plan", "fr": "Sur le plan professionnel, cette nouvelle mission est une excellente opportunité.", "zh": "从职业发展的角度看，这项新任务是一次绝佳的机会。", "form": "plan" }
+    ]
+  },
+  "plastique": {
+    "pos": "阳性名词 / 形容词",
+    "connection": "源自希腊语「易于塑形」，日常最常指合成材料「塑料」（阳性名词）及「塑料制的」，在艺术领域则保留原义「造型艺术（les arts plastiques）」。",
+    "senses": [
+      { "pos": "名词·阳性", "meaning": "塑料、塑料材料", "pattern": "en plastique / trier le plastique / un sac en plastique", "fr": "J’utilise toujours une gourde en métal pour éviter d’acheter des bouteilles en plastique.", "zh": "我总是用金属水壶，避免购买塑料瓶装水。", "form": "plastique" },
+      { "pos": "形容词", "meaning": "塑料的；造型的、可塑的", "pattern": "un sac plastique / les arts plastiques（美术造型课）/ la chirurgie plastique", "fr": "Au collège, son cours préféré était de loin celui d’arts plastiques.", "zh": "上初中时，她最喜欢的课毫无疑问是美术造型课。", "form": "plastiques" }
+    ]
+  },
+  "plat": {
+    "pos": "阳性名词 / 形容词（阴性 plate）",
+    "connection": "从形容词「平坦的、扁平的、无气的」转为名词「平浅大盘」，再借代为盘中盛放的「一道菜、主菜」。",
+    "senses": [
+      { "pos": "名词·阳性", "meaning": "一道菜、主菜；盛菜的大盘/烤盘", "pattern": "le plat du jour（今日特餐）/ un plat principal / un plat traditionnel", "fr": "Pour le déjeuner, je vais prendre le plat du jour et un café, s’il vous plaît.", "zh": "午饭请问我要今日例菜和一杯咖啡。", "form": "plat" },
+      { "pos": "形容词", "meaning": "平坦的、平的；（饮用水）无气泡的；（电池/人）没电耗尽的（à plat）", "pattern": "de l’eau plate / un paysage plat / être à plat（精疲力竭、没电了）", "fr": "Vous préférez une carafe d’eau plate ou de l’eau gazeuse avec votre repas ?", "zh": "用餐时您更喜欢一壶普通静态水还是气泡水？", "form": "plate" }
+    ]
+  },
+  "pluie": {
+    "pos": "阴性名词",
+    "connection": "指自然界降落的「雨、雨水」，也常比喻接踵而至的「一阵、一连串（une pluie de…）」。",
+    "senses": [
+      { "meaning": "雨、雨水", "pattern": "sous la pluie / la pluie tombe / un temps de pluie", "fr": "La pluie s’est arrêtée juste au moment où nous sommes sortis du cinéma.", "zh": "正好在我们走出电影院的那一刻，雨停了。", "form": "pluie" }
+    ]
+  },
+  "pneu": {
+    "pos": "阳性名词（复数例外：des pneus 加 s）",
+    "connection": "pneumatique 的日常简称，专指自行车、摩托车或汽车的充气「轮胎」。",
+    "senses": [
+      { "meaning": "轮胎（复数 des pneus）", "pattern": "gonfler un pneu（给轮胎打气）/ crever un pneu（爆胎）/ un pneu d’hiver", "fr": "Avant de partir en balade, je dois regonfler le pneu arrière de mon vélo.", "zh": "出门骑行之前，我得给自行车后轮再打点气。", "form": "pneu" }
+    ]
+  },
+  "pneumonie": {
+    "pos": "阴性名词（词首 p 发音：[pnø.mɔ.ni]）",
+    "connection": "源自希腊语「肺（pneúmōn）」，专指肺部急性或细菌/病毒感染引发的「肺炎」。",
+    "senses": [
+      { "meaning": "肺炎", "pattern": "avoir une pneumonie / soigner une pneumonie", "fr": "Le médecin lui a prescrit du repos complet pour bien guérir de sa pneumonie.", "zh": "医生叮嘱他彻底休息，以便从肺炎中完全康复。", "form": "pneumonie" }
+    ]
+  },
+  "poison": {
+    "pos": "阳性名词（单 s 读浊音 [pwa.zɔ̃]，区分 poisson 鱼）",
+    "connection": "指危害生命的「毒药、毒物」，口语中也常比喻令人极度头疼或有害的人与风气。",
+    "senses": [
+      { "meaning": "毒药、毒物；（比喻）祸害、极烦人的人或事", "pattern": "un poison mortel / contenir du poison", "fr": "Dans ce roman policier, le détective découvre que le poison venait d’une plante rare.", "zh": "在这本侦探小说里，侦探发现毒药来自一种罕见植物。", "form": "poison" }
+    ]
+  },
+  "poisson": {
+    "pos": "阳性名词（双 ss 读清音 [pwa.sɔ̃]，区分 poison 毒药）",
+    "connection": "既指水里游的「鱼」，也指餐桌上的「鱼肉菜肴」，并衍生出法国愚人节习俗 un poisson d’avril。",
+    "senses": [
+      { "meaning": "鱼、鱼肉；愚人节玩笑（poisson d’avril）", "pattern": "du poisson frais / un poisson rouge（金鱼）/ un poisson d’avril", "fr": "Le vendredi, ils achètent souvent du poisson frais directement sur le marché.", "zh": "周五他们经常直接在集市上买新鲜的鱼。", "form": "poisson" }
+    ]
+  },
+  "poitrine": {
+    "pos": "阴性名词",
+    "connection": "指人体上半身前侧的「胸部、胸膛」，在烹饪食材里也指禽类胸肉或烟熏五花肉（poitrine fumée）。",
+    "senses": [
+      { "meaning": "胸部、胸膛、胸口", "pattern": "avoir mal à la poitrine / respirer à pleine poitrine（畅快深呼吸）", "fr": "En arrivant au sommet, nous avons respiré l’air pur de la montagne à pleine poitrine.", "zh": "到达山顶后，我们痛痛快快地深吸了一口山间清新空气。", "form": "poitrine" }
+    ]
+  },
+  "poivre": {
+    "pos": "阳性名词",
+    "connection": "指厨房与餐桌常见香辛料「胡椒」（黑胡椒、白胡椒；蔬菜彩椒叫 un poivron）。",
+    "senses": [
+      { "meaning": "胡椒、胡椒粉", "pattern": "du sel et du poivre / du poivre noir / un moulin à poivre（胡椒研磨器）", "fr": "Peux-tu me passer le sel et le poivre, s’il te plaît ?", "zh": "能把盐和胡椒递给我吗？", "form": "poivre" }
+    ]
+  },
+  "politique": {
+    "pos": "阴性名词 / 形容词",
+    "connection": "源自古希腊「城邦公共事务（pólis）」：既包揽宏观的「政治、政坛」，也指机构与企业的具体「政策、方针」。",
+    "senses": [
+      { "pos": "名词·阴性", "meaning": "政治、政治事务", "pattern": "faire de la politique（从政）/ parler politique / la vie politique", "fr": "Au dîner de famille, ils évitent parfois de parler politique pour garder une ambiance détendue.", "zh": "家庭聚餐时，他们有时会避开谈论政治，好保持轻松氛围。", "form": "politique" },
+      { "pos": "名词·阴性", "meaning": "政策、方针、策略", "pattern": "la politique environnementale / la politique de retour（退换货政策）", "fr": "La mairie a lancé une nouvelle politique de soutien aux transports en commun.", "zh": "市政府推出了一项扶持公共交通的新政策。", "form": "politique" },
+      { "pos": "形容词", "meaning": "政治的、政界的", "pattern": "un parti politique / un débat politique / une décision politique", "fr": "Plusieurs journalistes commentent ce soir le grand débat politique à la radio.", "zh": "今晚多位记者在广播里点评这场重要的政治辩论。", "form": "politique" }
+    ]
+  },
+  "pomme": {
+    "pos": "阴性名词",
+    "connection": "单用指水果「苹果」，同时作为保留古义「圆果」的构词要素组成土豆（pomme de terre）、松果（pomme de pin）和花洒莲蓬头（pomme de douche）。",
+    "senses": [
+      { "meaning": "苹果（及固定复合词：pomme de terre 土豆等）", "pattern": "une pomme rouge / une tarte aux pommes / une pomme de terre（土豆）", "fr": "Chaque automne, ma grand-mère prépare une délicieuse tarte aux pommes maison.", "zh": "每年秋天，我奶奶都会做一道超好吃的自制苹果派。", "form": "pommes" }
+    ]
+  },
+  "pompage": {
+    "pos": "阳性名词",
+    "connection": "由 pomper 派生，指利用泵机把水或其他液体抽出、输送的「抽水、泵送」作业过程。",
+    "senses": [
+      { "meaning": "抽水、泵送", "pattern": "le pompage de l’eau / une station de pompage（泵站）", "fr": "Après l’orage, les secours ont organisé le pompage de l’eau dans les caves inondées.", "zh": "暴雨过后，救援人员组织了对进水地下室的抽水作业。", "form": "pompage" }
+    ]
+  },
+  "pompe": {
+    "pos": "阴性名词",
+    "connection": "机械义涵盖「水泵、打气筒、加油枪」，健身口语中复数 des pompes 指「俯卧撑」，而拉丁同形词保留在成语 en grande pompe（隆重盛大地）中。",
+    "senses": [
+      { "meaning": "水泵、泵机；打气筒；加油机", "pattern": "une pompe à vélo（打气筒）/ une pompe à essence（加油泵）/ une pompe à eau", "fr": "Est-ce que tu peux me prêter ta pompe à vélo pour regonfler ma roue avant ?", "zh": "你能把你的自行车打气筒借我给前轮打点气吗？", "form": "pompe" },
+      { "meaning": "（复数）俯卧撑；盛大排场（en grande pompe）", "pattern": "faire des pompes（做俯卧撑）/ en grande pompe（盛大隆重地）", "fr": "Chaque matin, il fait vingt pompes et quelques étirements avant la douche.", "zh": "每天早上冲澡前他都会做二十个俯卧撑和一点拉伸。", "form": "pompes" }
+    ]
+  },
+  "pompier": {
+    "pos": "阳性名词（阴性 une pompière）",
+    "connection": "源于操作水泵灭火的职业名，现代法国消防员（les pompiers）同时承担灭火、车祸救援和日常突发急救任务。",
+    "senses": [
+      { "meaning": "消防员、紧急救援队员", "pattern": "appeler les pompiers / une caserne de pompiers（消防站）", "fr": "Les pompiers sont arrivés en cinq minutes pour secourir le cycliste blessé.", "zh": "消防救援队员五分钟就赶到了，救助那名受伤的骑行者。", "form": "pompiers" }
+    ]
+  },
+  "pont": {
+    "pos": "阳性名词",
+    "connection": "核心意象是「跨接两端」：实体建筑中是跨河跨路的「桥」与船上「甲板」，法国职场文化里则指把节日与周末串成小长假的「连休（faire le pont）」。",
+    "senses": [
+      { "meaning": "桥、桥梁；（船的）甲板", "pattern": "traverser un pont / sur le pont / le Pont Neuf", "fr": "Nous aimons nous promener le soir sur ce vieux pont en pierre qui traverse le fleuve.", "zh": "我们喜欢傍晚在这座横跨大河的老石桥上散步。", "form": "pont" },
+      { "meaning": "（法国职场）拼假连休、搭桥小长假（faire le pont）", "pattern": "faire le pont（周四放假请周五连休四天）", "fr": "Comme jeudi est férié, beaucoup de collègues posent leur vendredi pour faire le pont.", "zh": "因为周四是法定假日，很多同事都请了周五的假凑个连休。", "form": "pont" }
+    ]
+  },
+  "population": {
+    "pos": "阴性名词",
+    "connection": "源自「人民（populus）」，既指统计意义上的「人口数量」，也指生活在某地的「全体居民、百姓」及生态「种群」。",
+    "senses": [
+      { "meaning": "人口、全体居民", "pattern": "la population locale / la population mondiale / une augmentation de la population", "fr": "En vingt ans, la population de cette ville universitaire a augmenté rapidement.", "zh": "二十年来，这座大学城的人口增长得很快。", "form": "population" }
+    ]
+  },
+  "port": {
+    "pos": "阳性名词（同形双源：港口 vs 佩戴/邮资）",
+    "connection": "一脉源自拉丁语 portus 指船只停泊的「港口」及电脑「端口」；另一脉源自法语 porter，指「佩戴/穿着」以及寄送物品的「邮费/运费」。",
+    "senses": [
+      { "meaning": "港口、海港、码头；（电脑）端口", "pattern": "un port de pêche / le Vieux-Port / un port USB", "fr": "À Marseille, nous avons pris un café en regardant les bateaux rentrer au port.", "zh": "在马赛，我们一边喝咖啡一边看着船只驶回港口。", "form": "port" },
+      { "meaning": "佩戴、穿戴；运费、邮费（les frais de port）", "pattern": "le port du casque（戴头盔）/ les frais de port（邮费/运费）", "fr": "Sur cette boutique en ligne, les frais de port sont gratuits dès trente euros d’achat.", "zh": "在这家网店购物满三十欧元就免邮费。", "form": "port" }
+    ]
+  },
+  "portable": {
+    "pos": "阳性名词 / 形容词",
+    "connection": "由 porter + -able 构词表示「方便随身携带的」，日常法语中省去中心名词直接用来指代「手机」或「笔记本电脑」。",
+    "senses": [
+      { "pos": "名词·阳性", "meaning": "手机（téléphone portable 简称）；笔记本电脑（ordinateur portable 简称）", "pattern": "mon portable / un numéro de portable / un ordinateur portable", "fr": "Zut, j’ai oublié mon portable sur la table de l’entrée ce matin !", "zh": "糟了，我今早把手机忘在玄关桌子上了！", "form": "portable" },
+      { "pos": "形容词", "meaning": "便携的、可随身携带的", "pattern": "une batterie portable / une enceinte portable（便携音箱）", "fr": "J’emporte toujours une petite batterie portable quand je voyage en train.", "zh": "我坐火车出行时总是会带一块小移动电源。", "form": "portable" }
+    ]
+  },
+  "porte": {
+    "pos": "阴性名词",
+    "connection": "核心指建筑或空间的「门、出入口」，也广泛用于机场「登机口」、巴黎历史地标「城门」及比喻性的「门户、契机」。",
+    "senses": [
+      { "meaning": "门、房门；机场登机口；城门", "pattern": "ouvrir la porte / frapper à la porte / la porte d’embarquement / mettre à la porte（开除）", "fr": "Est-ce que tu peux fermer la porte du balcon ? Il commence à faire frais.", "zh": "你能把阳台的门关上吗？开始变凉了。", "form": "porte" }
+    ]
+  }
+}
