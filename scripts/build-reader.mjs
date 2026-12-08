@@ -66,6 +66,17 @@ addLookupForms(glossary,wordLexicon,data.words);
 addNominalForms(glossary);
 const articles=JSON.parse(fs.readFileSync('scripts/reading-help.json','utf8'));
 const specific=JSON.parse(fs.readFileSync('scripts/sentence-notes.json','utf8'));
+const sentenceWords={};
+const sentenceGuideDir='scripts/sentence-guides';
+if(fs.existsSync(sentenceGuideDir)){
+ for(const file of fs.readdirSync(sentenceGuideDir).filter(f=>f.endsWith('.json')).sort()){
+  const batch=JSON.parse(fs.readFileSync(`${sentenceGuideDir}/${file}`,'utf8'));
+  for(const [fr,entry] of Object.entries(batch)){
+   if(entry?.notes?.length)specific[fr]=entry.notes;
+   if(entry?.words?.length)sentenceWords[fr]=entry.words;
+  }
+ }
+}
 const exampleRefs=JSON.parse(fs.readFileSync('scripts/lexicon-example-refs.json','utf8'));
 const exampleAdditions=JSON.parse(fs.readFileSync('scripts/lexicon-example-additions.json','utf8'));
 const commonSenses=JSON.parse(fs.readFileSync('scripts/common-senses.json','utf8'));
@@ -162,7 +173,7 @@ for(const [lemma,word] of Object.entries(commonSenses)){
   }
   if(!matches.length)throw Error('Missing '+lemma+' in '+sense.fr);
   for(const token of matches){
-   (curatedContexts[sense.fr]??={})[token.start]={lemma,pos:sense.pos||defaultPos,meaning:sense.meaning,reason:sense.pattern};
+   (curatedContexts[sense.fr]??={})[token.start]={lemma,pos:sense.pos||defaultPos,meaning:sense.meaning,reason:sense.pattern?'常见搭配：'+sense.pattern:'本例句对应词义'};
   }
   for(const token of tokens(sense.fr)){
    const extra=exampleGlosses[token.text];
@@ -223,6 +234,7 @@ const fullEngine={...engine,resolve(sentence,token,start,settings){
 for(const fr of new Set(commonSenseSentences)){
  contexts[fr]=tokens(fr).map(t=>({...fullEngine.resolve(fr,t.text,t.start),start:t.start,end:t.end}));
 }
+result.sentenceWords=sentenceWords;
 fs.writeFileSync('public/reader-data.json',JSON.stringify(result));
 const {contexts:fullContexts,...helpData}=result;
 fs.writeFileSync('public/reader-help.json',JSON.stringify(helpData));
@@ -240,13 +252,13 @@ for(const [fr,records] of Object.entries(contexts)){
   const pieces=resolvePhraseComponents(fullEngine,fr,phrase);
   if(pieces.length)components[key]=pieces;
  }
- sentenceShards[wordHelpShard(fr)][fr]={records,zh:translations[fr],notes:specific[fr],...(Object.keys(components).length?{components}:{})};
+ sentenceShards[wordHelpShard(fr)][fr]={records,zh:translations[fr],notes:specific[fr],...(sentenceWords[fr]?{words:sentenceWords[fr]}:{}),...(Object.keys(components).length?{components}:{})};
 }
 fs.mkdirSync('public/sentence-help',{recursive:true});
 sentenceShards.forEach((shard,index)=>fs.writeFileSync(`public/sentence-help/${index}.json`,JSON.stringify(shard)));
 fs.mkdirSync('public/article-help',{recursive:true});
 for(const a of data.articles){
- const artHelp=buildArticleHelp(a,{articles,contexts,translations,notes:specific,lexicon,engine:fullEngine});
+ const artHelp=buildArticleHelp(a,{articles,contexts,translations,notes:specific,sentenceWords,lexicon,engine:fullEngine});
  fs.writeFileSync(`public/article-help/${a.id}.json`,JSON.stringify(artHelp));
 }
 const bodyTopic=JSON.parse(fs.readFileSync('public/topics/body-parts.json','utf8'));
@@ -265,6 +277,8 @@ const buildHash=crypto.createHash('sha256')
  .update(fs.readFileSync('public/audio-index.json'))
  .update(fs.readFileSync('public/topics/body-parts.json'))
  .update(fs.readFileSync('public/topics/kitchen.json'))
+ .update(JSON.stringify(specific))
+ .update(JSON.stringify(sentenceWords))
  .update(wordKnowledgeJson)
  .update(studyCoreJson)
  .update(lookupIndexJson)

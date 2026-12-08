@@ -1,0 +1,3320 @@
+{
+  "Tous les jeudis, Nina et Karim se retrouvent dans la petite salle de leur immeuble pour jouer aux cartes.": {
+    "notes": [
+      "全句用直陈式现在时配合句首 Tous les jeudis，表达每周固定的习惯安排。",
+      "句尾 pour + 动词不定式（pour jouer aux cartes）清楚交代两人碰面的目的。"
+    ],
+    "words": [
+      {
+        "t": "Tous les jeudis",
+        "l": "jeudi",
+        "m": "每个星期四",
+        "n": "tous les + 星期复数表示“每逢周几”的规律频率，不是单指这周四。"
+      },
+      {
+        "t": "se retrouvent",
+        "l": "retrouver",
+        "m": "相聚、碰面",
+        "n": "代词式 se retrouver 表互相会合，这里不是“找回失物”。"
+      },
+      {
+        "t": "immeuble",
+        "l": "immeuble",
+        "m": "公寓楼、住宅楼",
+        "n": "指他们同住的那栋楼，de leur immeuble 用来限定前面的小活动室。"
+      },
+      {
+        "t": "jouer aux cartes",
+        "l": "carte",
+        "m": "打牌、玩纸牌",
+        "n": "jouer à + 游戏名；这里的 carte 指纸牌，不是地图或菜单。"
+      }
+    ]
+  },
+  "Mais actuellement, la salle est fermée : on repeint les murs.": {
+    "notes": [
+      "冒号后解释活动室关闭的原因，用泛指代词 on 表示“有人正在刷墙”，汉语常译作被动或无主句。",
+      "est fermée 描述此刻“关着”的状态，过去分词 fermée 与阴性主语 la salle 性数配合。"
+    ],
+    "words": [
+      {
+        "t": "actuellement",
+        "l": "actuellement",
+        "m": "目前、这阵子",
+        "n": "注意不是英语 actually（实际上），这里指当下这段时期。"
+      },
+      {
+        "t": "est fermée",
+        "l": "fermer",
+        "m": "关着、处于关闭状态",
+        "n": "être + 过去分词表状态，因主语 la salle 是阴性单数而加 -e。"
+      },
+      {
+        "t": "on",
+        "l": "on",
+        "m": "人们、有人在……",
+        "n": "泛指主语，不点明具体施工人员，谓语按第三人称单数变位。"
+      },
+      {
+        "t": "repeint",
+        "l": "repeindre",
+        "m": "正在重新粉刷",
+        "n": "repeindre（re- + peindre）的现在时，表示这段时间正在进行的动作。"
+      }
+    ]
+  },
+  "Nina a prévenu tout le monde, sauf Monsieur Vidal, qui n’a pas de téléphone portable.": {
+    "notes": [
+      "a prévenu 用复合过去时交代已经提前通知过的事实，为后文维达尔先生白跑一趟埋伏笔。",
+      "否定句里不定冠词 un 变成 de：n’a pas de téléphone portable，中间不再加冠词。"
+    ],
+    "words": [
+      {
+        "t": "a prévenu",
+        "l": "prévenir",
+        "m": "通知了、提前告知",
+        "n": "prévenir 的复合过去时，指提前打招呼通知，避免大家扑空。"
+      },
+      {
+        "t": "tout le monde",
+        "l": "tout le monde",
+        "m": "大家、所有人",
+        "n": "固定表达，指牌友群体，虽然意思是“大家”，语法上作单数处理。"
+      },
+      {
+        "t": "sauf",
+        "l": "sauf",
+        "m": "除了……以外",
+        "n": "介词，把维达尔先生单独从已通知的人群里排除出去。"
+      },
+      {
+        "t": "qui",
+        "l": "qui",
+        "m": "（关系代词）指维达尔先生",
+        "n": "在从句中作主语，引出补充说明他为什么没收到消息。"
+      },
+      {
+        "t": "téléphone portable",
+        "l": "portable",
+        "m": "手机、移动电话",
+        "n": "否定式 n’a pas de 后省去不定冠词 un，交代联系不上他的原因。"
+      }
+    ]
+  },
+  "À sept heures, Nina le trouve devant la salle avec son jeu de cartes à la main.": {
+    "notes": [
+      "直接宾语代词 le 置于动词 trouve 前，回指上文没接到通知的维达尔先生。",
+      "avec son jeu de cartes à la main 作伴随状语，生动写出他兴冲冲拿牌赴约的样子。"
+    ],
+    "words": [
+      {
+        "t": "le",
+        "l": "le",
+        "m": "他（指维达尔先生）",
+        "n": "这里是直接宾语代词而非冠词，放动词 trouve 前，替代 Monsieur Vidal。"
+      },
+      {
+        "t": "trouve",
+        "l": "trouver",
+        "m": "碰见、看到他在……",
+        "n": "此处表示“到现场看见某人在那儿”，不是“觉得/认为”。"
+      },
+      {
+        "t": "devant",
+        "l": "devant",
+        "m": "在……门前",
+        "n": "方位介词，交代他正站在锁着门的活动室外干等。"
+      },
+      {
+        "t": "jeu de cartes",
+        "l": "jeu",
+        "m": "一副纸牌",
+        "n": "jeu 这里指成套用具“一副牌”，不是抽象的“游戏”。"
+      },
+      {
+        "t": "à la main",
+        "l": "main",
+        "m": "拿在手里",
+        "n": "固定搭配表示物件正握在手中，身体部位前用定冠词 la。"
+      }
+    ]
+  },
+  "« Ça m’agace.": {
+    "notes": [
+      "简短地道的口语抱怨，主语 Ça 概括眼前“活动室关门却没人通知自己”的整件事。"
+    ],
+    "words": [
+      {
+        "t": "Ça",
+        "l": "ça",
+        "m": "这事、这种情况",
+        "n": "口语指示代词，回指没接到通知又吃闭门羹的窘境。"
+      },
+      {
+        "t": "m’agace",
+        "l": "agacer",
+        "m": "真让我心烦",
+        "n": "agacer 表惹人心烦毛躁，m’ 是直宾 me（我）在元音前的省音。"
+      }
+    ]
+  },
+  "La semaine dernière, j’ai attendu ici pendant vingt minutes.": {
+    "notes": [
+      "La semaine dernière 点明过去明确时间，谓语用复合过去时 j’ai attendu 回忆上周那次空等。",
+      "介词 pendant 引出一段已经结束的持续时长（二十分钟）。"
+    ],
+    "words": [
+      {
+        "t": "La semaine dernière",
+        "l": "semaine",
+        "m": "上周、上个星期",
+        "n": "dernière 置时间名词后表“上一个”，直接作状语，前面不加介词。"
+      },
+      {
+        "t": "j’ai attendu",
+        "l": "attendre",
+        "m": "我等了",
+        "n": "attendre 的复合过去时，过去分词 attendu，句中承语境省去等待对象。"
+      },
+      {
+        "t": "pendant",
+        "l": "pendant",
+        "m": "持续了（多久）",
+        "n": "时间介词接明确时长 vingt minutes，强调干等了整整二十分钟。"
+      }
+    ]
+  },
+  "Aujourd’hui, je suis encore descendu pour rien ! »": {
+    "notes": [
+      "descendre 在此作不及物位移动词（自己下楼），复合过去时用助动词 être：je suis descendu。",
+      "encore 与 pour rien 联手，把上周白等、今天又白跑一趟的委屈情绪推到顶点。"
+    ],
+    "words": [
+      {
+        "t": "Aujourd’hui",
+        "l": "aujourd'hui",
+        "m": "今天",
+        "n": "与前句的 La semaine dernière 形成对照，突出倒霉事接连上演。"
+      },
+      {
+        "t": "encore",
+        "l": "encore",
+        "m": "又、再次",
+        "n": "插在助动词 suis 与过去分词 descendu 之间，强调再次扑空。"
+      },
+      {
+        "t": "descendu",
+        "l": "descendre",
+        "m": "下楼来了",
+        "n": "descendre 作位移动词用 être 助动词；说话人为男性，分词不加 -e。"
+      },
+      {
+        "t": "pour rien",
+        "l": "rien",
+        "m": "白白地、白跑一趟",
+        "n": "固定口语表达，直译“为了什么也没有”，表示徒劳无功。"
+      }
+    ]
+  },
+  "Karim descend avec deux chaises.": {
+    "notes": [
+      "短句切回现在时叙事，写出卡里姆干脆利落搬椅子下楼救场的行动力。"
+    ],
+    "words": [
+      {
+        "t": "descend",
+        "l": "descendre",
+        "m": "下楼来",
+        "n": "descendre 的现在时三单，搭配 avec… 表示“拿着……下楼”。"
+      },
+      {
+        "t": "avec",
+        "l": "avec",
+        "m": "拿着、带着",
+        "n": "介词表随身携带，比另起一个拿取动词更轻快自然。"
+      },
+      {
+        "t": "chaises",
+        "l": "chaise",
+        "m": "椅子",
+        "n": "复数名词，先搬来两把椅子，自然引出下句维达尔先生追问桌子。"
+      }
+    ]
+  },
+  "Il propose de jouer au fond du hall.": {
+    "notes": [
+      "proposer de + 动词不定式表示“提议做某事”，主语 Il 指刚搬椅子下楼的卡里姆。"
+    ],
+    "words": [
+      {
+        "t": "propose de",
+        "l": "proposer",
+        "m": "提议（做某事）",
+        "n": "proposer 后接动词不定式必须带介词 de，用来提出建议。"
+      },
+      {
+        "t": "jouer",
+        "l": "jouer",
+        "m": "打牌",
+        "n": "承接前文语境，这里无需重复 aux cartes 就清楚指打纸牌。"
+      },
+      {
+        "t": "au fond du",
+        "l": "fond",
+        "m": "在……最里面",
+        "n": "固定方位短语 au fond de，表示空间靠里处，du 为 de + le 缩合。"
+      },
+      {
+        "t": "hall",
+        "l": "hall",
+        "m": "大厅、门厅",
+        "n": "指公寓楼一楼公共门厅，拿来当活动室关闭时的临时牌局场地。"
+      }
+    ]
+  },
+  "Monsieur Vidal regarde les chaises et sourit : « Et la table ? »": {
+    "notes": [
+      "口语里用 Et + 名词？ 直接承接眼前状况反问“那……呢？”，简洁又带着笑意。"
+    ],
+    "words": [
+      {
+        "t": "regarde",
+        "l": "regarder",
+        "m": "打量着、看看",
+        "n": "直接及物动词，直接接 les chaises，法语中不加介词。"
+      },
+      {
+        "t": "sourit",
+        "l": "sourire",
+        "m": "笑了起来、微笑",
+        "n": "sourire 的现在时三单，说明他的怒气已被卡里姆的机灵逗散。"
+      },
+      {
+        "t": "Et la table ?",
+        "l": "table",
+        "m": "那桌子呢？",
+        "n": "句首 Et 引出省略疑问，打趣说光搬椅子没桌子可没法出牌。"
+      }
+    ]
+  },
+  "Nina remonte chez elle chercher une petite table pliante.": {
+    "notes": [
+      "法语位移核心动词（remonter, aller, venir 等）后可直接接不定式表目的，中间不加 pour：remonte … chercher。"
+    ],
+    "words": [
+      {
+        "t": "remonte",
+        "l": "remonter",
+        "m": "重新上楼",
+        "n": "前缀 re- 表示“再次/回去”，呼应妮娜住在楼上、刚才刚下楼。"
+      },
+      {
+        "t": "chez elle",
+        "l": "chez",
+        "m": "回她自己家",
+        "n": "chez + 重读人称代词 elle 表示“在或去她家中”。"
+      },
+      {
+        "t": "chercher",
+        "l": "chercher",
+        "m": "去拿、去取来",
+        "n": "接在位移去某处后，chercher 常表示“去把某物拿来”，不只是翻找。"
+      },
+      {
+        "t": "table pliante",
+        "l": "pliant",
+        "m": "折叠桌",
+        "n": "形容词 pliant 加 -e 与阴性名词 table 配合，指便携可折的小桌。"
+      }
+    ]
+  },
+  "Pendant ce temps, Karim accroche un mot à la porte de la salle pour indiquer où ils jouent.": {
+    "notes": [
+      "主干是 Karim accroche un mot à la porte，后接 pour indiquer + 间接疑问从句 où ils jouent 交代用意。",
+      "où 在此是疑问副词“在哪里”，引导宾语从句时保持主谓正常语序，不倒装。"
+    ],
+    "words": [
+      {
+        "t": "Pendant ce temps",
+        "l": "temps",
+        "m": "与此同时、趁这工夫",
+        "n": "固定时间过渡语，承接妮娜上楼拿桌子的那段空档。"
+      },
+      {
+        "t": "accroche",
+        "l": "accrocher",
+        "m": "挂上、贴在……上",
+        "n": "accrocher à 表示把物件挂或附在门、墙表面，便于过路人看到。"
+      },
+      {
+        "t": "un mot",
+        "l": "mot",
+        "m": "一张字条、留言条",
+        "n": "日常语境里 un mot 常指简短便条，这里不是单个“单词”。"
+      },
+      {
+        "t": "pour indiquer",
+        "l": "indiquer",
+        "m": "为了指明、好告知",
+        "n": "pour + 不定式表目的，indiquer 后接间接问句交代新地点。"
+      },
+      {
+        "t": "où ils jouent",
+        "l": "où",
+        "m": "他们在哪儿打牌",
+        "n": "间接疑问从句语序不倒装；ils 指妮娜、卡里姆和维达尔先生。"
+      }
+    ]
+  },
+  "À huit heures, ils sont cinq autour de la table.": {
+    "notes": [
+      "法语表达“一共几个人”，常用主语人称代词 + être + 数词（ils sont cinq），比直译“有五个人”更地道。"
+    ],
+    "words": [
+      {
+        "t": "ils sont cinq",
+        "l": "cinq",
+        "m": "他们一共有五个人",
+        "n": "人称代词 + être + 基数词用来报人数，包含原本三人加新来的两邻居。"
+      },
+      {
+        "t": "autour de",
+        "l": "autour",
+        "m": "围着、在……周围",
+        "n": "复合介词，描绘五个人围坐在这张小折叠桌边的热闹画面。"
+      },
+      {
+        "t": "table",
+        "l": "table",
+        "m": "那张折叠桌",
+        "n": "定冠词 la 回指上段妮娜从楼上搬下来的小折叠桌。"
+      }
+    ]
+  },
+  "Deux voisins sont venus après avoir lu le mot.": {
+    "notes": [
+      "après + 过去不定式（avoir lu）是表达“做完某事之后”的固定结构，不能说 après lire。",
+      "venir 的复合过去时用助动词 être，过去分词 venus 须与阳性复数主语 Deux voisins 配合加 -s。"
+    ],
+    "words": [
+      {
+        "t": "voisins",
+        "l": "voisin",
+        "m": "邻居",
+        "n": "此处作名词指同楼住户，与 Deux 搭配点出新加入牌局的两人。"
+      },
+      {
+        "t": "sont venus",
+        "l": "venir",
+        "m": "来了",
+        "n": "venir 用 être 构成复合过去时，过去分词加 -s 与复数主语配合。"
+      },
+      {
+        "t": "après avoir lu",
+        "l": "lire",
+        "m": "看过之后、读完以后",
+        "n": "après 后须接过去不定式（avoir + lu）表示先发生的动作。"
+      },
+      {
+        "t": "le mot",
+        "l": "mot",
+        "m": "那张字条",
+        "n": "定冠词 le 回指卡里姆贴在活动室门上的留言条。"
+      }
+    ]
+  },
+  "La salle rouvre jeudi prochain, mais Monsieur Vidal a déjà une autre idée : « S’il fait beau, on joue dans la cour ! »": {
+    "notes": [
+      "条件句 S’il fait beau, on joue… 用“si + 现在时，主句现在时”表达轻快笃定的提议，口语中很常见。",
+      "rouvre 虽是现在时，配合 jeudi prochain（下周四）表示日程既定的近期将来。"
+    ],
+    "words": [
+      {
+        "t": "rouvre",
+        "l": "rouvrir",
+        "m": "重新开放",
+        "n": "rouvrir 现在时配 jeudi prochain，表日程既定的重开日期。"
+      },
+      {
+        "t": "jeudi prochain",
+        "l": "prochain",
+        "m": "下周四",
+        "n": "prochain 置星期名词后表“下一个”，作时间状语前不加介词。"
+      },
+      {
+        "t": "déjà",
+        "l": "déjà",
+        "m": "已经",
+        "n": "放在动词 a 后，凸显维达尔先生心情大好，早早盘算起新玩法。"
+      },
+      {
+        "t": "S’il fait beau",
+        "l": "si",
+        "m": "要是天气好的话",
+        "n": "si 遇 il 省音为 s’il；il fait beau 是无人称天气表达，il 无实指。"
+      },
+      {
+        "t": "la cour",
+        "l": "cour",
+        "m": "院子、中庭",
+        "n": "阴性名词指公寓庭院，注意区别于带 -s 的阳性词 le cours（课程）。"
+      }
+    ]
+  },
+  "Samedi matin, Alice retrouve son cousin Victor devant la gare.": {
+    "notes": [
+      "开篇交待时间、人物与地点；这里 retrouve 是普通及物动词“与约好的人汇合”，不同于反身式 se retrouver。"
+    ],
+    "words": [
+      {
+        "t": "Samedi matin",
+        "l": "samedi",
+        "m": "周六上午",
+        "n": "前面不加定冠词 le，专指具体的“这个周六早上”，而非“每周六”。"
+      },
+      {
+        "t": "retrouve",
+        "l": "retrouver",
+        "m": "见到、与……汇合",
+        "n": "retrouver 某人指按约定去接站或碰头，不是“找回丢失之物”。"
+      },
+      {
+        "t": "cousin",
+        "l": "cousin",
+        "m": "表弟、堂兄弟",
+        "n": "阳性亲属名词，法语不细分表堂，本篇语境译作表弟。"
+      },
+      {
+        "t": "devant la gare",
+        "l": "gare",
+        "m": "在火车站门前",
+        "n": "gare 特指火车站，devant 点明两人约好碰头的具体位置。"
+      }
+    ]
+  },
+  "Il vient voir le centre historique et les environs du fleuve.": {
+    "notes": [
+      "主语 Il 指刚到站的维克多；venir 直接接不定式 voir（不加 de）表示“来参观”，注意与下句 vient de（刚刚）区分。"
+    ],
+    "words": [
+      {
+        "t": "vient voir",
+        "l": "venir",
+        "m": "来逛、来参观",
+        "n": "venir + 不定式表“来做某事”，中间不加 de；对比下句 venir de 表刚刚。"
+      },
+      {
+        "t": "centre historique",
+        "l": "historique",
+        "m": "老城区、历史中心",
+        "n": "指城市保留传统古建筑的核心旧城区，historique 置名词后作限定。"
+      },
+      {
+        "t": "les environs",
+        "l": "environs",
+        "m": "周边一带、附近地区",
+        "n": "固定以阳性复数形式出现，泛指某地周围的街区和风景。"
+      },
+      {
+        "t": "du fleuve",
+        "l": "fleuve",
+        "m": "大河的、河畔的",
+        "n": "fleuve 多指最终入海的大河，du 为介词 de 与定冠词 le 的缩合。"
+      }
+    ]
+  },
+  "La ville vient de mettre en service une navette électrique.": {
+    "notes": [
+      "venir de + 动词不定式构成最近过去时，表示“刚刚完成某事”，与上句 vient voir（来看）形成绝佳对照。"
+    ],
+    "words": [
+      {
+        "t": "La ville",
+        "l": "ville",
+        "m": "市政府、城里",
+        "n": "这里借代城市管理部门，作启用新公交线路的主语。"
+      },
+      {
+        "t": "vient de",
+        "l": "venir",
+        "m": "刚刚……",
+        "n": "venir de + 不定式构成最近过去时，说明小巴线路才刚开通不久。"
+      },
+      {
+        "t": "mettre en service",
+        "l": "mettre en service",
+        "m": "投入使用、正式启用",
+        "n": "固定搭配，常用于交通线路、车辆或公共设施正式上线运营。"
+      },
+      {
+        "t": "navette électrique",
+        "l": "navette",
+        "m": "电动接驳小巴",
+        "n": "navette 指短途往返的接驳班车，électrique 点明是电动车型。"
+      }
+    ]
+  },
+  "Alice sort un plan en papier, mais Victor sourit : « Garde ton papier !": {
+    "notes": [
+      "sortir 带直接宾语 un plan 时作及物动词，意思是“拿出、掏出”，而不是“走出去”。",
+      "Garde 是第一组动词 garder 的 tu 命令式，须去掉词尾 -s。"
+    ],
+    "words": [
+      {
+        "t": "sort",
+        "l": "sort",
+        "m": "拿出、掏出",
+        "n": "sortir 作及物动词接物体时指“从包里取出”，不是“出门”。"
+      },
+      {
+        "t": "plan",
+        "l": "plan",
+        "m": "平面图、城市交通图",
+        "n": "这里指印有街道和路线的城市平面图，不是“计划方案”。"
+      },
+      {
+        "t": "en papier",
+        "l": "papier",
+        "m": "纸质的",
+        "n": "en + 无冠词材质名词表材料，与下句的数字应用形成对照。"
+      },
+      {
+        "t": "Garde",
+        "l": "garder",
+        "m": "留着吧、自己收好",
+        "n": "garder 的 tu 命令式省去 -s，透出维克多嫌纸质图老土的自信。"
+      }
+    ]
+  },
+  "Avec l’application numérique, ce moyen de transport est bien plus simple. »": {
+    "notes": [
+      "比较级 plus simple 前加副词 bien 表示“简单得多”，加强程度，相当于 beaucoup plus。"
+    ],
+    "words": [
+      {
+        "t": "l’application",
+        "l": "application",
+        "m": "应用程序、手机软件",
+        "n": "在电子设备语境下指手机 App，这里用于查公交时刻和买票。"
+      },
+      {
+        "t": "numérique",
+        "l": "numérique",
+        "m": "数字化的、电子的",
+        "n": "修饰 application，与前句的 en papier（纸质）正面对比。"
+      },
+      {
+        "t": "moyen de transport",
+        "l": "moyen de transport",
+        "m": "交通工具、出行方式",
+        "n": "固定名词短语，这里指刚投入使用的电动接驳小巴。"
+      },
+      {
+        "t": "bien plus simple",
+        "l": "bien",
+        "m": "简单得多",
+        "n": "bien 置比较级 plus + 形容词前起强调作用，意为“……得多”。"
+      }
+    ]
+  },
+  "À l’arrêt, Victor ouvre son téléphone pour consulter les horaires et essayer le paiement.": {
+    "notes": [
+      "pour 后并列两个不定式 consulter … et essayer …，交代维克多打开手机想办的两件事。"
+    ],
+    "words": [
+      {
+        "t": "À l’arrêt",
+        "l": "arrêt",
+        "m": "在公交站台",
+        "n": "arrêt 在交通语境专指公交或接驳车停靠站点，不是抽象的“停止”。"
+      },
+      {
+        "t": "ouvre",
+        "l": "ouvrir",
+        "m": "打开（解锁手机）",
+        "n": "ouvrir 的现在时三单，日常里常用它指点亮手机或开启软件。"
+      },
+      {
+        "t": "consulter",
+        "l": "consulter",
+        "m": "查询、查阅",
+        "n": "查看时刻表、信息或资料常用 consulter，比 regarder 更强调检索。"
+      },
+      {
+        "t": "horaires",
+        "l": "horaire",
+        "m": "时刻表、发车时间",
+        "n": "交通班次时刻表通常用复数形式 les horaires。"
+      },
+      {
+        "t": "paiement",
+        "l": "paiement",
+        "m": "付款、支付功能",
+        "n": "动词 payer 的派生名词，这里指尝试用手机 App 线上买票。"
+      }
+    ]
+  },
+  "Aussitôt, l’écran se bloque.": {
+    "notes": [
+      "短促一句与上文维克多吹捧数字应用多方便形成瞬间“打脸”的喜剧反差。"
+    ],
+    "words": [
+      {
+        "t": "Aussitôt",
+        "l": "aussitôt",
+        "m": "立刻、马上",
+        "n": "时间副词放句首，突出刚打开手机就瞬间卡死的尴尬节奏。"
+      },
+      {
+        "t": "l’écran",
+        "l": "écran",
+        "m": "手机屏幕",
+        "n": "阳性名词 écran 前加省音定冠词 l’，指手机显示界面。"
+      },
+      {
+        "t": "se bloque",
+        "l": "bloquer",
+        "m": "卡住了、动不了",
+        "n": "代词式 se bloquer 表示机器或屏幕自身陷入卡顿停滞状态。"
+      }
+    ]
+  },
+  "Alice lit en riant : « Mémoire pleine !": {
+    "notes": [
+      "en riant 是副动词（en + 现在分词），交代与主句动作 lit 同时发生的伴随神态：“笑着念出来”。",
+      "Mémoire pleine ! 是典型的手机系统弹窗省略短语，省去冠词和动词。"
+    ],
+    "words": [
+      {
+        "t": "lit",
+        "l": "lire",
+        "m": "念出来、读道",
+        "n": "lire 的现在时三单，指爱丽丝凑过去把屏幕上的报错字样念出声。"
+      },
+      {
+        "t": "en riant",
+        "l": "rire",
+        "m": "笑着、忍俊不禁地",
+        "n": "rire 的副动词形式（en + riant），说明她边念边忍不住笑。"
+      },
+      {
+        "t": "Mémoire pleine",
+        "l": "mémoire",
+        "m": "内存已满",
+        "n": "mémoire 在电子产品语境指存储空间，阴性 pleine 与之性数配合。"
+      }
+    ]
+  },
+  "Tu as encore trois cents photos de ton chat ? »": {
+    "notes": [
+      "陈述语序配句末升调构成日常口语问句，encore 透出爱丽丝对表弟爱存猫照的熟稔调侃。",
+      "trois cents 中 cent 前有倍数词 trois 且后面不再跟零头，因此须加复数 -s。"
+    ],
+    "words": [
+      {
+        "t": "encore",
+        "l": "encore",
+        "m": "还、依然（留着）",
+        "n": "副词表示“到现在还没清理”，带出早知如此的打趣语气。"
+      },
+      {
+        "t": "trois cents",
+        "l": "cent",
+        "m": "三百",
+        "n": "cent 在整百倍数且后无其他数词时加 -s，修饰复数名词 photos。"
+      },
+      {
+        "t": "photos",
+        "l": "photo",
+        "m": "照片",
+        "n": "photographie 的常用简称，阴性复数，点破塞满手机内存的元凶。"
+      }
+    ]
+  },
+  "Victor devient tout rouge : « Bon… je dois changer de téléphone. »": {
+    "notes": [
+      "changer de + 无冠词名词（changer de téléphone）固定表示“换成另一部新的……”，中间绝不加 un 或 le。"
+    ],
+    "words": [
+      {
+        "t": "devient",
+        "l": "devenir",
+        "m": "变得",
+        "n": "devenir 的现在时三单，描绘被说中痛点后脸色的瞬间变化。"
+      },
+      {
+        "t": "tout rouge",
+        "l": "tout",
+        "m": "涨得通红",
+        "n": "tout 放在形容词前作副词，意为“完全、十分”，加强脸红程度。"
+      },
+      {
+        "t": "Bon",
+        "l": "bon",
+        "m": "好吧、行吧",
+        "n": "口语话语标记，表达尴尬认账、无奈妥协的语气。"
+      },
+      {
+        "t": "changer de téléphone",
+        "l": "changer",
+        "m": "换一部手机",
+        "n": "固定搭配 changer de + 裸名词表彻底换新，名词前不带冠词。"
+      }
+    ]
+  },
+  "Alice paie les deux billets et lui passe le plan.": {
+    "notes": [
+      "间接宾语代词 lui 放动词 passe 前，替代 à Victor（把平面图递给他）。"
+    ],
+    "words": [
+      {
+        "t": "paie",
+        "l": "payer",
+        "m": "付钱买了",
+        "n": "payer 直接接所买物品 les deux billets，表示代付两张车票钱。"
+      },
+      {
+        "t": "billets",
+        "l": "billet",
+        "m": "车票",
+        "n": "这里指接驳小巴的车票，不是钞票纸币的意思。"
+      },
+      {
+        "t": "lui",
+        "l": "lui",
+        "m": "给他（指维克多）",
+        "n": "三单间接宾语代词放动词前，对应 passer qqch à qqn。"
+      },
+      {
+        "t": "passe",
+        "l": "passer",
+        "m": "递给",
+        "n": "passer + 物 + à 人 表示顺手把东西递过去，这里不是“路过”。"
+      },
+      {
+        "t": "plan",
+        "l": "plan",
+        "m": "那张纸质平面图",
+        "n": "定冠词 le 回指刚才维克多嫌弃过的纸质地图，喜剧呼应很强。"
+      }
+    ]
+  },
+  "Victor veut quand même faire le guide : « Ne t’inquiète pas, je sais lire un plan ! »": {
+    "notes": [
+      "否定命令式 Ne t’inquiète pas 要把反身代词放在动词前；第一组动词 tu 命令式去掉词尾 -s。",
+      "savoir + 动词不定式（sais lire）表示“会做某项技能”，不用 connaître。"
+    ],
+    "words": [
+      {
+        "t": "quand même",
+        "l": "même",
+        "m": "还是、依旧",
+        "n": "固定副词短语表让步：虽然手机卡了，他还是不服输想当向导。"
+      },
+      {
+        "t": "faire le guide",
+        "l": "guide",
+        "m": "当向导、负责带路",
+        "n": "faire le + 角色名常带点“充当/扮起某角色”的生动意味。"
+      },
+      {
+        "t": "Ne t’inquiète pas",
+        "l": "s'inquiéter",
+        "m": "别担心",
+        "n": "代词式 s’inquiéter 的 tu 否定命令式，省去 -s，安慰爱丽丝放心。"
+      },
+      {
+        "t": "je sais lire",
+        "l": "savoir",
+        "m": "我会看、懂得读",
+        "n": "savoir + 不定式表掌握看图本领，凸显维克多盲目自信的架势。"
+      }
+    ]
+  },
+  "Une navette bleue arrive.": {
+    "notes": [
+      "颜色形容词 bleue 置于阴性名词 navette 后并加 -e 配合，为后文把环线蓝线误认成去博物馆的车埋下视觉线索。"
+    ],
+    "words": [
+      {
+        "t": "navette",
+        "l": "navette",
+        "m": "接驳小巴",
+        "n": "不定冠词 Une 引出刚驶进站台的这辆具体班车。"
+      },
+      {
+        "t": "bleue",
+        "l": "bleu",
+        "m": "蓝色的",
+        "n": "阴性单数形式与 navette 配合，车身颜色正好对应地图上的蓝线。"
+      },
+      {
+        "t": "arrive",
+        "l": "arriver",
+        "m": "开了过来、进站了",
+        "n": "现在时刻画小巴驶近站台的即时画面，节奏紧凑。"
+      }
+    ]
+  },
+  "« C’est celle-là ! »": {
+    "notes": [
+      "阴性单数指示代词 celle-là 回指刚进站的那辆蓝色小巴（une navette），避免重复名词。"
+    ],
+    "words": [
+      {
+        "t": "C’est",
+        "l": "être",
+        "m": "就是",
+        "n": "用于干脆地指认眼前出现目标，语气笃定十足。"
+      },
+      {
+        "t": "celle-là",
+        "l": "celle-là",
+        "m": "那辆（蓝色小巴）",
+        "n": "阴性指示代词 celle 对应阴性词 navette，-là 指向驶近的车。"
+      }
+    ]
+  },
+  "Ils se hâtent de monter.": {
+    "notes": [
+      "se hâter de + 动词不定式意为“赶紧做某事”，写出两人急着赶车、没空核对图例的匆忙状态。"
+    ],
+    "words": [
+      {
+        "t": "se hâtent de",
+        "l": "se hâter",
+        "m": "赶紧、急忙",
+        "n": "代词式动词，后接 de + 不定式，比 se dépêcher 略带书面叙述感。"
+      },
+      {
+        "t": "monter",
+        "l": "monter",
+        "m": "上车",
+        "n": "交通语境里 monter 单独即可表示“登上公交车”，不必另加宾语。"
+      }
+    ]
+  },
+  "Comme il y a du bruit, Alice hausse la voix : « On va bien au musée ? »": {
+    "notes": [
+      "句首 Comme 在此表示原因“因为”，常放主句前交代背景，相当于 parce que。",
+      "问句里插入副词 bien（On va bien… ?）不是“好”，而是向对方核实：“咱们确实是……吧？”"
+    ],
+    "words": [
+      {
+        "t": "Comme",
+        "l": "comme",
+        "m": "因为、由于",
+        "n": "置句首引出原因从句，解释爱丽丝为什么必须扯高嗓门发问。"
+      },
+      {
+        "t": "il y a du bruit",
+        "l": "il y a",
+        "m": "很吵、有嘈杂声",
+        "n": "il y a + 部分冠词 du + 不可数名词 bruit，描写车厢内嘈杂环境。"
+      },
+      {
+        "t": "hausse la voix",
+        "l": "hausser",
+        "m": "提高嗓门、放大声音",
+        "n": "固定搭配，字面“把声音抬高”，用于盖过车厢里的噪音。"
+      },
+      {
+        "t": "On va bien",
+        "l": "bien",
+        "m": "咱们确实去……吧",
+        "n": "疑问句里的 bien 表示确认核实，透露爱丽丝心里已隐隐犯嘀咕。"
+      }
+    ]
+  },
+  "Victor montre une ligne bleue : « Bien sûr !": {
+    "notes": [
+      "维克多只凭颜色对应就指着 ligne bleue 一口答应 Bien sûr !，为后文绕圈回原点铺好了反差。"
+    ],
+    "words": [
+      {
+        "t": "montre",
+        "l": "montrer",
+        "m": "指着、指给对方看",
+        "n": "表示用手指着平面图上的蓝线给爱丽丝看，语气信心满满。"
+      },
+      {
+        "t": "ligne bleue",
+        "l": "ligne",
+        "m": "蓝色线路",
+        "n": "ligne 在交通图上专指公交或地铁线路，与蓝色车身对应。"
+      },
+      {
+        "t": "Bien sûr",
+        "l": "bien sûr",
+        "m": "当然啦",
+        "n": "固定肯定答语，体现他压根没细看图例就拍胸脯保证。"
+      }
+    ]
+  },
+  "Dans trois arrêts. »": {
+    "notes": [
+      "介词 dans 接未来时长或站数，表示“再过……就到”，这里承接对话省去了主谓部分。"
+    ],
+    "words": [
+      {
+        "t": "Dans",
+        "l": "dans",
+        "m": "再过……（之后）",
+        "n": "表从此刻向后推算的间隔站数或时间，不是空间里的“在……里面”。"
+      },
+      {
+        "t": "trois arrêts",
+        "l": "arrêt",
+        "m": "三站（公交站）",
+        "n": "复数 arrêts 计量还要坐几站，意思是“再坐三站就到博物馆”。"
+      }
+    ]
+  },
+  "Dix minutes plus tard, Alice regarde par la fenêtre : « Dis donc, on n’est pas déjà passés devant cette boulangerie ? »": {
+    "notes": [
+      "passer 表“路过某地”用助动词 être；虽然 on 的动词用单数 est，但指代爱丽丝和维克多两人，过去分词 passés 按实际意义加 -s。",
+      "否定疑问句 on n’est pas déjà passés… ? 满含狐疑与求证：“咱们刚才不是已经路过这儿了吗？”"
+    ],
+    "words": [
+      {
+        "t": "plus tard",
+        "l": "tard",
+        "m": "……之后",
+        "n": "时长 + plus tard 表“过了多久以后”，推进到绕圈穿帮的节点。"
+      },
+      {
+        "t": "par la fenêtre",
+        "l": "fenêtre",
+        "m": "透过窗户、往窗外",
+        "n": "regarder par la fenêtre 固定用介词 par，表示视线穿过窗口望出。"
+      },
+      {
+        "t": "Dis donc",
+        "l": "dire",
+        "m": "喂、我说",
+        "n": "高频口语感叹语，用来突然提醒对方注意一件意外发现。"
+      },
+      {
+        "t": "on n’est pas déjà passés",
+        "l": "passer",
+        "m": "咱们是不是已经路过",
+        "n": "passer 表经过用 être，因 on 实指两人（一男一女），分词加 -s。"
+      },
+      {
+        "t": "cette boulangerie",
+        "l": "boulangerie",
+        "m": "这家面包店",
+        "n": "指示形容词 cette 指向窗外眼熟的街角面包店，戳破绕圈真相。"
+      }
+    ]
+  },
+  "Victor tourne le plan, puis lit enfin la légende en bas.": {
+    "notes": [
+      "tourne le plan（把图翻来转去）搭配 enfin（终于），把维克多察觉不对才乖乖看图例的窘态写得很传神。"
+    ],
+    "words": [
+      {
+        "t": "tourne",
+        "l": "tourner",
+        "m": "把……转了转",
+        "n": "及物动词现在时，写他左右转动纸质地图试图核对方向。"
+      },
+      {
+        "t": "enfin",
+        "l": "enfin",
+        "m": "终于、这才",
+        "n": "副词带出轻微调侃：早该读的内容，绕了一大圈才终于肯看。"
+      },
+      {
+        "t": "légende",
+        "l": "légende",
+        "m": "图例、符号说明",
+        "n": "地图或图表里的 légende 指图例注释，不是“神话传说”。"
+      },
+      {
+        "t": "en bas",
+        "l": "bas",
+        "m": "在底部、最下面",
+        "n": "方位短语，交代图例印在平面图底端不起眼的位置。"
+      }
+    ]
+  },
+  "Silence.": {
+    "notes": [
+      "用单个名词独立成句，在叙述节奏中制造瞬间冷场的停顿，喜剧张力十足。"
+    ],
+    "words": [
+      {
+        "t": "Silence",
+        "l": "silence",
+        "m": "一阵沉默、瞬间安静",
+        "n": "无动词独立名词句，用骤然的静默衬托维克多看清图例后的尴尬。"
+      }
+    ]
+  },
+  "Il rit doucement : « Euh… la ligne bleue est une boucle.": {
+    "notes": [
+      "主语 Il 指维克多；doucement（轻轻地）与犹豫词 Euh… 传神刻画出他发现闹乌龙后的尴尬自嘲。"
+    ],
+    "words": [
+      {
+        "t": "rit",
+        "l": "rire",
+        "m": "笑了起来",
+        "n": "rire 的现在时三单，这里是意识到坐错车后不好意思的干笑。"
+      },
+      {
+        "t": "doucement",
+        "l": "doucement",
+        "m": "轻轻地、小声地",
+        "n": "修饰 rit，写出他略带心虚、底气不足的笑声。"
+      },
+      {
+        "t": "Euh",
+        "l": "euh",
+        "m": "呃……（迟疑语气）",
+        "n": "法语口语停顿感叹词，表示一时不知该怎么开口坦白看错了图。"
+      },
+      {
+        "t": "boucle",
+        "l": "boucle",
+        "m": "环线、闭环路线",
+        "n": "指首尾相连的环形公交线路，并不是单向开往博物馆的直达车。"
+      }
+    ]
+  },
+  "Elle fait le tour du vieux quartier et revient devant la gare ! »": {
+    "notes": [
+      "主语代词 Elle 回指上一句的阴性名词 la ligne bleue（蓝线），完整解释环线怎么把两人又带回起点。"
+    ],
+    "words": [
+      {
+        "t": "Elle",
+        "l": "elle",
+        "m": "它（指蓝色环线）",
+        "n": "阴性主语代词，精准回指前一句提到的 la ligne bleue。"
+      },
+      {
+        "t": "fait le tour du",
+        "l": "tour",
+        "m": "绕着……转一圈",
+        "n": "固定表达 faire le tour de；阳性 tour 指转一圈，非阴性“塔”。"
+      },
+      {
+        "t": "vieux quartier",
+        "l": "vieux",
+        "m": "老城区、旧街区",
+        "n": "vieux 常置于名词前，描述历史悠久的老街区。"
+      },
+      {
+        "t": "revient",
+        "l": "revenir",
+        "m": "又回到、折返",
+        "n": "revenir（re- + venir）现在时三单，揭晓笑点：绕一圈又回火车站了。"
+      }
+    ]
+  },
+  "Le chauffeur sourit dans son rétroviseur : « Ne vous inquiétez pas, vous n’êtes pas les premiers ! »": {
+    "notes": [
+      "司机同时安慰表姐弟两人，因此用复数 vous：Ne vous inquiétez pas 与 vous n’êtes pas les premiers。",
+      "les premiers 省去后面的名词，意思是“第一批（坐错这趟环线的人）”。"
+    ],
+    "words": [
+      {
+        "t": "chauffeur",
+        "l": "chauffeur",
+        "m": "司机、驾驶员",
+        "n": "指驾驶这辆电动接驳小巴的公交车司机。"
+      },
+      {
+        "t": "rétroviseur",
+        "l": "rétroviseur",
+        "m": "后视镜",
+        "n": "车内反光镜，司机从镜子里把两人窘态尽收眼底并善意打圆场。"
+      },
+      {
+        "t": "Ne vous inquiétez pas",
+        "l": "s'inquiéter",
+        "m": "别担心、不用介意",
+        "n": "s’inquiéter 的 vous 否定命令式，呼应前文 Ne t’inquiète pas。"
+      },
+      {
+        "t": "les premiers",
+        "l": "premier",
+        "m": "头一批（坐错的人）",
+        "n": "序数词前加定冠词作表语，说明搞混环线的乘客大有人在。"
+      }
+    ]
+  },
+  "Devant la gare, Alice descend et dit à son cousin : « Au moins, tu as vu les environs sans marcher, toi qui détestes ça ! »": {
+    "notes": [
+      "sans + 动词不定式（sans marcher）表示“一步没走/不用走路”，简洁表伴随否定。",
+      "句尾 toi qui détestes ça 用重读代词 toi 加关系从句调侃表弟；从句动词 détestes 与 toi 保持二单一致，ça 回指“走路”。"
+    ],
+    "words": [
+      {
+        "t": "descend",
+        "l": "descendre",
+        "m": "下了车",
+        "n": "交通语境中 descendre 表示下车，与前文匆忙 monter（上车）相对。"
+      },
+      {
+        "t": "Au moins",
+        "l": "au moins",
+        "m": "至少、起码",
+        "n": "副词短语，爱丽丝借它用幽默口吻给这场乌龙找补。"
+      },
+      {
+        "t": "tu as vu",
+        "l": "voir",
+        "m": "你逛了一圈、看到了",
+        "n": "voir 的复合过去时，过去分词 vu，指隔着车窗把周边看了个遍。"
+      },
+      {
+        "t": "sans marcher",
+        "l": "sans",
+        "m": "没走路、不用迈步",
+        "n": "介词 sans 直接接不定式 marcher，表“在没有做该动作的情况下”。"
+      },
+      {
+        "t": "toi qui détestes ça",
+        "l": "toi",
+        "m": "你这个最讨厌走路的人",
+        "n": "重读代词 toi + qui 补充调侃，动词随 toi 用 -es，ça 代指走路。"
+      }
+    ]
+  },
+  "Victor plie le plan : « Tu as gagné.": {
+    "notes": [
+      "Tu as gagné 用复合过去时，字面是“你赢了”，在斗嘴语境里就是痛快认输：“算你赢了”。"
+    ],
+    "words": [
+      {
+        "t": "plie",
+        "l": "plier",
+        "m": "折好、叠起来",
+        "n": "plier 的现在时三单，把摊开的纸质平面图老老实实叠好收起。"
+      },
+      {
+        "t": "Tu as gagné",
+        "l": "gagner",
+        "m": "算你赢了、我服了",
+        "n": "gagner 的复合过去时，回扣开篇两人关于纸质图和手机之争，彻底认输。"
+      }
+    ]
+  },
+  "La prochaine fois, je lis la légende avant de monter… et j’efface la moitié des photos de mon chat.": {
+    "notes": [
+      "尽管说的是下次（La prochaine fois）的打算，口语里用现在时 je lis / j’efface 更显痛下决心的干脆。",
+      "avant de + 动词不定式（avant de monter）表示“在做某事之前”。"
+    ],
+    "words": [
+      {
+        "t": "La prochaine fois",
+        "l": "prochain",
+        "m": "下一次",
+        "n": "prochain 放 fois 前表“下次”，作时间状语领起痛定思痛的承诺。"
+      },
+      {
+        "t": "avant de monter",
+        "l": "avant",
+        "m": "在上车之前",
+        "n": "avant 后接动词不定式须带 de，吸取这回急忙上车没看图例的教训。"
+      },
+      {
+        "t": "j’efface",
+        "l": "effacer",
+        "m": "我就删掉",
+        "n": "effacer 在电子设备语境指删除照片或数据，现在时表果断决心。"
+      },
+      {
+        "t": "la moitié des",
+        "l": "moitié",
+        "m": "……的一半",
+        "n": "数量表达 la moitié de + 限定复数名词，des 为 de + les 缩合。"
+      }
+    ]
+  },
+  "Pas toutes, quand même ! »": {
+    "notes": [
+      "省略句，补全即 Je n’efface pas toutes les photos, quand même !；阴性复数代词 toutes 精准回指上句的 photos。"
+    ],
+    "words": [
+      {
+        "t": "Pas toutes",
+        "l": "tout",
+        "m": "可不能全删",
+        "n": "toutes 为阴性复数代词，替代上句的 photos（猫的照片），护猫心切。"
+      },
+      {
+        "t": "quand même",
+        "l": "même",
+        "m": "不管怎么说、到底还是",
+        "n": "置句末加强口语让步撒娇感：“删一半可以，全删那可不行啊！”"
+      }
+    ]
+  },
+  "Dans la petite commune de Valmont, les intempéries ont réveillé tout le quartier.": {
+    "notes": [
+      "新闻简讯式开篇，用复合过去时 ont réveillé 交代恶劣天气突袭的既成事件。",
+      "这里用的是及物动词 réveiller（把街区居民吵醒），助动词用 avoir，区别于自己醒来 se réveiller。"
+    ],
+    "words": [
+      {
+        "t": "commune",
+        "l": "commune",
+        "m": "市镇、小镇",
+        "n": "法国基层行政区划单位，对应后文出现的 mairie（镇政府）和 maire（镇长）。"
+      },
+      {
+        "t": "intempéries",
+        "l": "intempéries",
+        "m": "恶劣天气、暴风雨",
+        "n": "通常以阴性复数形式出现，泛指狂风暴雨等极端坏天气。"
+      },
+      {
+        "t": "ont réveillé",
+        "l": "se réveiller",
+        "m": "吵醒了、惊醒了",
+        "n": "此处为及物用法 réveiller 某人（用 avoir 助动词），不是代词式自己醒来。"
+      },
+      {
+        "t": "tout le quartier",
+        "l": "quartier",
+        "m": "整个街区（的居民）",
+        "n": "tout le + 单数名词表“整个……”，在此借代街区里所有的住户。"
+      }
+    ]
+  },
+  "Suite à de fortes précipitations, la rivière a débordé et a inondé la place.": {
+    "notes": [
+      "形容词 fortes 置于复数名词 précipitations 之前，复数不定冠词 des 按规范简化为 de：de fortes précipitations。",
+      "两个复合过去时 a débordé et a inondé 依次呈现河水先漫堤、再淹广场的先后因果。"
+    ],
+    "words": [
+      {
+        "t": "Suite à",
+        "l": "suite à",
+        "m": "由于、继……之后",
+        "n": "较正式的介词短语，新闻和通告中常用，引出引发水患的原因。"
+      },
+      {
+        "t": "de fortes précipitations",
+        "l": "précipitation",
+        "m": "强降雨、大雨",
+        "n": "气象用语指降水；前置形容词 fortes 让复数不定冠词 des 变为 de。"
+      },
+      {
+        "t": "a débordé",
+        "l": "déborder",
+        "m": "漫出河岸、溢水",
+        "n": "déborder 的复合过去时，指河水暴涨并漫过堤岸。"
+      },
+      {
+        "t": "a inondé",
+        "l": "inonder",
+        "m": "淹没了",
+        "n": "inonder 的复合过去时，直接接宾语 la place（镇中心广场）。"
+      }
+    ]
+  },
+  "Plusieurs foyers ont subi une coupure d’eau.": {
+    "notes": [
+      "subir 专用于搭配停水、灾情或损失等被动承受的负面遭遇，带出新闻报道的简练客观。"
+    ],
+    "words": [
+      {
+        "t": "Plusieurs",
+        "l": "plusieurs",
+        "m": "好几个、若干",
+        "n": "自带复数含义的不定限定词，直接修饰复数名词，不再另加冠词。"
+      },
+      {
+        "t": "foyers",
+        "l": "foyer",
+        "m": "住户、家庭",
+        "n": "民生报道里的 foyer 指“户/人家”，这里不是“壁炉”或“门厅”。"
+      },
+      {
+        "t": "ont subi",
+        "l": "subir",
+        "m": "遭遇了、遭受了",
+        "n": "subir 的复合过去时，强调多户居民被动承受停水的不便。"
+      },
+      {
+        "t": "coupure d’eau",
+        "l": "coupure d'eau",
+        "m": "停水、供水中断",
+        "n": "固定名词搭配，coupure 表“切断/中断”，常见于停水停电通告。"
+      }
+    ]
+  },
+  "À huit heures, la mairie a prévenu les habitants : un plombier travaillait déjà pour rétablir l’eau courante.": {
+    "notes": [
+      "前半句复合过去时 a prévenu 交代八点发通知的瞬间动作；冒号后未完成过去时 travaillait 描述当时早已在进行中的抢修背景。"
+    ],
+    "words": [
+      {
+        "t": "mairie",
+        "l": "mairie",
+        "m": "镇政府、市政厅",
+        "n": "这里借代发布通告的镇政府机构，后文也指市政厅办公楼。"
+      },
+      {
+        "t": "a prévenu",
+        "l": "prévenir",
+        "m": "通知了、告知",
+        "n": "prévenir 的复合过去时，表示及时向居民通报维修进展。"
+      },
+      {
+        "t": "plombier",
+        "l": "plombier",
+        "m": "水管工、管道技工",
+        "n": "专门检修给排水管线的师傅，负责解决停水故障。"
+      },
+      {
+        "t": "travaillait déjà",
+        "l": "travailler",
+        "m": "已经在抢修了",
+        "n": "未完成过去时表示八点发通知那一刻，抢修早已在持续进行中。"
+      },
+      {
+        "t": "rétablir",
+        "l": "rétablir",
+        "m": "恢复（供应）",
+        "n": "前缀 ré- + établir，常用于恢复水电供应或正常秩序。"
+      },
+      {
+        "t": "l’eau courante",
+        "l": "eau courante",
+        "m": "自来水、日常供水",
+        "n": "固定搭配，指接通入户的管道自来水，不是指流动的河水。"
+      }
+    ]
+  },
+  "Une équipe de bénévoles est venue aider au nettoyage.": {
+    "notes": [
+      "集合名词 Une équipe 是阴性单数，所以谓语用单数 est venue 且过去分词加 -e 配合，不跟复数 bénévoles 配合。",
+      "aider à + 事务名词（aider au nettoyage）意为“帮忙做某项工作”，au 为 à + le 缩合。"
+    ],
+    "words": [
+      {
+        "t": "équipe",
+        "l": "équipe",
+        "m": "一队、小队",
+        "n": "阴性单数集合名词，决定了助动词用单数 est 且过去分词加 -e。"
+      },
+      {
+        "t": "bénévoles",
+        "l": "bénévole",
+        "m": "志愿者、义工",
+        "n": "指自发无偿前来帮忙灾后清淤的社区居民。"
+      },
+      {
+        "t": "est venue",
+        "l": "venir",
+        "m": "赶来了、前来",
+        "n": "venir 的复合过去时，后可直接接不定式 aider 交代来意。"
+      },
+      {
+        "t": "au nettoyage",
+        "l": "nettoyage",
+        "m": "清理工作、大扫除",
+        "n": "aider à + 名词；nettoyage 来自动词 nettoyer，指灾后清淤打扫。"
+      }
+    ]
+  },
+  "Camille, qui tient le journal du quartier, voulait prendre une photo pour remercier les bénévoles.": {
+    "notes": [
+      "主干是 Camille voulait prendre une photo…，中间用关系从句 qui tient le journal du quartier 交代她的身份。",
+      "voulait 用未完成过去时，描绘她当时一直存着的拍照致谢念头。"
+    ],
+    "words": [
+      {
+        "t": "tient",
+        "l": "tenir",
+        "m": "负责运营、主持",
+        "n": "tenir le journal 表“主办/打理一份社区小报”，不是“手里拿着”。"
+      },
+      {
+        "t": "journal du quartier",
+        "l": "journal",
+        "m": "街区小报、社区报",
+        "n": "指面向本街区居民发行的小型社区新闻报刊。"
+      },
+      {
+        "t": "voulait",
+        "l": "vouloir",
+        "m": "想要、打算",
+        "n": "未完成过去时交代她当时持续怀有的拍照意愿。"
+      },
+      {
+        "t": "prendre une photo",
+        "l": "prendre",
+        "m": "拍一张照片",
+        "n": "法语“拍照”固定用 prendre une photo，不搭配 faire。"
+      },
+      {
+        "t": "pour remercier",
+        "l": "remercier",
+        "m": "为了感谢",
+        "n": "pour + 不定式引出拍照目的，remercier 直接接感谢对象。"
+      }
+    ]
+  },
+  "Le maire lui a prêté une chaise pliante pour qu’elle puisse se placer un peu plus haut.": {
+    "notes": [
+      "pour que 引导目的从句时必须接虚拟式，所以 pouvoir 变位成虚拟式现在时 puisse。",
+      "间接宾语代词 lui 替代 à Camille（借给她），prêter 指“借出”，区别于 emprunter（借入）。"
+    ],
+    "words": [
+      {
+        "t": "lui a prêté",
+        "l": "prêter",
+        "m": "借给了她",
+        "n": "prêter 表借出，lui 指卡米耶，复合过去时交代镇长主动帮忙。"
+      },
+      {
+        "t": "chaise pliante",
+        "l": "pliant",
+        "m": "折叠椅",
+        "n": "pliant 加 -e 与阴性名词 chaise 配合，拿来当拍照垫脚凳。"
+      },
+      {
+        "t": "pour qu’elle puisse",
+        "l": "pouvoir",
+        "m": "好让她能够",
+        "n": "连词 pour que 后必须用虚拟式，puisse 是 pouvoir 的虚拟式三单。"
+      },
+      {
+        "t": "se placer",
+        "l": "placer",
+        "m": "站到（合适位置）",
+        "n": "代词式 se placer 强调给自己找好拍摄站位与取景角度。"
+      },
+      {
+        "t": "un peu plus haut",
+        "l": "haut",
+        "m": "稍微高一点",
+        "n": "haut 在此作副词修饰 se placer，表示站上椅子垫高机位。"
+      }
+    ]
+  },
+  "Puis il a pris un balai.": {
+    "notes": [
+      "简短一句交代镇长抢镜前的关键动作：顺手抄起扫帚摆出干活架势，喜剧感立刻冒头。"
+    ],
+    "words": [
+      {
+        "t": "Puis",
+        "l": "puis",
+        "m": "接着、然后",
+        "n": "承接上文借椅子的动作，无缝切到镇长自己准备入镜。"
+      },
+      {
+        "t": "a pris",
+        "l": "prendre",
+        "m": "拿起了、抄起",
+        "n": "prendre 的复合过去时，过去分词 pris，这里是最本义的“拿在手中”。"
+      },
+      {
+        "t": "balai",
+        "l": "balai",
+        "m": "扫帚",
+        "n": "灾后清扫工具，镇长拿它当合影道具，想拍出卖力劳动的样子。"
+      }
+    ]
+  },
+  "« Attendez, je vais me mettre au premier rang ! »": {
+    "notes": [
+      "je vais me mettre 是最近将来时（aller + 不定式），表达立刻就要去做的动作：“我马上站到第一排去！”",
+      "代词式 se mettre 的反身代词随主语变 me，紧贴不定式 mettre 前。"
+    ],
+    "words": [
+      {
+        "t": "Attendez",
+        "l": "attendre",
+        "m": "等等、先别拍",
+        "n": "attendre 的 vous 命令式，镇长急忙招呼卡米耶和大家等他站好。"
+      },
+      {
+        "t": "je vais me mettre",
+        "l": "mettre",
+        "m": "我要站到……去",
+        "n": "最近将来时配代词式 se mettre，表示立刻移动并站到某处。"
+      },
+      {
+        "t": "au premier rang",
+        "l": "rang",
+        "m": "在第一排、最前排",
+        "n": "固定搭配，rang 指队列或合影的“排”，凸显镇长想抢占前排的心思。"
+      }
+    ]
+  },
+  "Au moment de la photo, un chien est passé en courant entre les jambes du maire.": {
+    "notes": [
+      "est passé 用复合过去时（助动词 être）记述突然闯入的瞬间动作，副动词 en courant 补充穿过的方式。"
+    ],
+    "words": [
+      {
+        "t": "Au moment de",
+        "l": "au moment de",
+        "m": "正当……的一刻",
+        "n": "时间介词短语，卡准快门即将按下的节骨眼。"
+      },
+      {
+        "t": "est passé",
+        "l": "passer",
+        "m": "穿了过去、跑过",
+        "n": "passer 表位移经过时用 être 构成复合过去时，描写突发插曲。"
+      },
+      {
+        "t": "en courant",
+        "l": "courant",
+        "m": "跑着、飞奔着",
+        "n": "courir 的副动词（en + courant），描绘小狗一路小跑穿过的动态。"
+      },
+      {
+        "t": "entre les jambes",
+        "l": "jambe",
+        "m": "在两腿之间",
+        "n": "介词 entre 表两者之间，du maire 限定是镇长的双腿，画面滑稽。"
+      }
+    ]
+  },
+  "Il avait un gant de ménage dans la gueule.": {
+    "notes": [
+      "未完成过去时 avait 定格描绘小狗闯入镜头时的搞笑细节，为后文“像刚打扫完”的吐槽埋梗。",
+      "动物的嘴法语习惯用 la gueule，而人的嘴用 la bouche。"
+    ],
+    "words": [
+      {
+        "t": "Il avait",
+        "l": "avoir",
+        "m": "它叼着、嘴里有",
+        "n": "Il 指那条狗；未完成过去时描写它跑来时身上带着的画面细节。"
+      },
+      {
+        "t": "gant de ménage",
+        "l": "gant",
+        "m": "家务手套、清洁手套",
+        "n": "de ménage 说明是做清洁用的手套，正好贴合灾后打扫主题。"
+      },
+      {
+        "t": "dans la gueule",
+        "l": "gueule",
+        "m": "在嘴里（动物口中）",
+        "n": "gueule 专指动物的嘴，比 bouche 更地道形象，前用定冠词 la。"
+      }
+    ]
+  },
+  "Tout le monde a éclaté de rire et Camille a bougé.": {
+    "notes": [
+      "Tout le monde 含义虽是“大家”，语法上固定按第三人称单数配合，所以助动词用 a（a éclaté），不用 ont。"
+    ],
+    "words": [
+      {
+        "t": "Tout le monde",
+        "l": "tout le monde",
+        "m": "大家、在场所有人",
+        "n": "固定主语短语，作主语时谓语动词永远采用第三人称单数。"
+      },
+      {
+        "t": "a éclaté de rire",
+        "l": "éclater",
+        "m": "一下子爆笑出来",
+        "n": "固定表达 éclater de rire，字面“笑声炸开”，形容瞬间笑翻。"
+      },
+      {
+        "t": "a bougé",
+        "l": "bougé",
+        "m": "手晃动了、动了一下",
+        "n": "bouger 的复合过去时，交代拍照瞬间因手抖导致画面拍糊的原因。"
+      }
+    ]
+  },
+  "Sur l’écran, le maire et son balai étaient flous.": {
+    "notes": [
+      "未完成过去时 étaient 静态描绘回看屏幕时的照片效果；并列阳性主语 le maire et son balai 让 flous 加 -s 配合。"
+    ],
+    "words": [
+      {
+        "t": "Sur l’écran",
+        "l": "écran",
+        "m": "在相机屏幕上",
+        "n": "指拍照后回看预览用的相机或手机显示屏。"
+      },
+      {
+        "t": "étaient",
+        "l": "être",
+        "m": "（画面中）显得是",
+        "n": "未完成过去时，静态描写拍完后照片里呈现的模糊状态。"
+      },
+      {
+        "t": "flous",
+        "l": "flou",
+        "m": "模糊的、拍糊了",
+        "n": "摄影常用形容词 flou（虚焦/晃糊），因并列主语为阳性复数加 -s。"
+      }
+    ]
+  },
+  "Pourtant, on voyait très bien le chien : lui, il s’était arrêté juste devant l’objectif.": {
+    "notes": [
+      "冒号后用愈过去时 s’était arrêté，交代在“大家回看照片（voyait）”之前，小狗早已先一步在镜头前站定。",
+      "lui, il … 用重读代词 lui 放逗号前做强烈对比：“镇长拍糊了，偏偏它自己停得稳稳当当”。"
+    ],
+    "words": [
+      {
+        "t": "Pourtant",
+        "l": "pourtant",
+        "m": "然而、可是偏偏",
+        "n": "转折副词，引出与镇长拍糊截然相反的爆笑结果。"
+      },
+      {
+        "t": "on voyait",
+        "l": "voir",
+        "m": "能看清（在照片里）",
+        "n": "voir 的未完成过去时，描写回看照片时格外清晰的画面效果。"
+      },
+      {
+        "t": "lui",
+        "l": "lui",
+        "m": "至于它（强调那条狗）",
+        "n": "重读代词置主语 il 前，把站定不动的小狗与拍糊的镇长形成对比。"
+      },
+      {
+        "t": "s’était arrêté",
+        "l": "arrêter",
+        "m": "早已停了下来",
+        "n": "代词式 s’arrêter 的愈过去时，表先于回看照片已完成的停步动作。"
+      },
+      {
+        "t": "l’objectif",
+        "l": "objectif",
+        "m": "相机镜头",
+        "n": "摄影语境中 objectif 指相机镜头，这里不是抽象的“目标”。"
+      }
+    ]
+  },
+  "De retour chez elle, Camille a demandé l’avis de sa sœur.": {
+    "notes": [
+      "句首 De retour chez elle 是紧凑的状语短语，省去时间从句，自然切入回家选片的新场景。"
+    ],
+    "words": [
+      {
+        "t": "De retour",
+        "l": "retour",
+        "m": "回到……之后",
+        "n": "固定短语 de retour + 地点表“回到某处”，后接 chez elle 指回家。"
+      },
+      {
+        "t": "a demandé",
+        "l": "demander",
+        "m": "征询了、问了",
+        "n": "demander l’avis de quelqu’un 固定表示“向某人征求看法”。"
+      },
+      {
+        "t": "l’avis",
+        "l": "avis",
+        "m": "意见、看法",
+        "n": "阳性名词 avis 在此指个人评价，区别于下一篇 r14 中“通知/告示”义。"
+      }
+    ]
+  },
+  "« Tu veux un tirage de celle-ci ?": {
+    "notes": [
+      "阴性单数指示代词 celle-ci 回指眼前正看着的这张照片（cette photo），后缀 -ci 强调“眼前这一张”。"
+    ],
+    "words": [
+      {
+        "t": "tirage",
+        "l": "tirage",
+        "m": "冲印照片、纸质印本",
+        "n": "摄影语境里 un tirage 指冲印出来的实体照片，不是“抽签”。"
+      },
+      {
+        "t": "celle-ci",
+        "l": "celle-ci",
+        "m": "这一张（糊掉的照片）",
+        "n": "阴性指示代词替代 photo，-ci 指近处这张，语气透着不敢相信。"
+      }
+    ]
+  },
+  "Le maire est tout flou ! »": {
+    "notes": [
+      "tout 放在形容词 flou 前作副词，意为“完全、整个人都”，加强卡米耶觉得照片没法用的惊讶语气。"
+    ],
+    "words": [
+      {
+        "t": "tout",
+        "l": "tout",
+        "m": "完全地、整个人都",
+        "n": "此处作程度副词修饰形容词 flou，表“彻底糊了”，非代词“全部”。"
+      },
+      {
+        "t": "flou",
+        "l": "flou",
+        "m": "模糊的、虚掉的",
+        "n": "阳性单数形式与主语 Le maire 配合，点出卡米耶犹豫的原因。"
+      }
+    ]
+  },
+  "Sa sœur a regardé la photo de plus près.": {
+    "notes": [
+      "de plus près 要连成整体理解为“凑近点、近距离细看”，切勿拆成连词短语 de plus（此外）。"
+    ],
+    "words": [
+      {
+        "t": "a regardé",
+        "l": "regarder",
+        "m": "端详了、看了看",
+        "n": "regarder 的复合过去时，配 de plus près 写出姐姐仔细瞧照片的神态。"
+      },
+      {
+        "t": "de plus près",
+        "l": "près",
+        "m": "凑近点、更近距离地",
+        "n": "固定副词短语（de près 的比较级），指凑近细看，不是“此外 de plus”。"
+      }
+    ]
+  },
+  "« À mon avis, c’est la meilleure.": {
+    "notes": [
+      "meilleure 是 bon 的不规则最高级（la meilleure），加阴性定冠词 la 并省略名词 photo，指“最好的一张”。"
+    ],
+    "words": [
+      {
+        "t": "À mon avis",
+        "l": "avis",
+        "m": "在我看来、我觉得",
+        "n": "高频观点表达，正好呼应前文卡米耶向姐姐征求 avis。"
+      },
+      {
+        "t": "la meilleure",
+        "l": "meilleur",
+        "m": "最好的一张",
+        "n": "bon 的阴性单数最高级，省略前文提过的 photo，替指“最佳照片”。"
+      }
+    ]
+  },
+  "Regarde le chien : on dirait qu’il vient de finir le nettoyage ! »": {
+    "notes": [
+      "on dirait que… 是条件式凝固而成的口语高频表达，意为“简直像、活像……”，极富画面感。",
+      "从句用最近过去时 vient de finir，调侃叼着家务手套的小狗活像刚干完大扫除的头号功臣。"
+    ],
+    "words": [
+      {
+        "t": "Regarde",
+        "l": "regarder",
+        "m": "快看、你瞧",
+        "n": "regarder 的 tu 命令式省去 -s，招呼卡米耶把焦点转到小狗身上。"
+      },
+      {
+        "t": "on dirait",
+        "l": "dire",
+        "m": "简直像、看起来仿佛",
+        "n": "dire 的条件式固定口语表达，后接 que 从句引出惟妙惟肖的联想。"
+      },
+      {
+        "t": "vient de finir",
+        "l": "venir",
+        "m": "刚刚完成",
+        "n": "venir de + 不定式（最近过去时），笑称小狗像刚把活干完一样。"
+      },
+      {
+        "t": "nettoyage",
+        "l": "nettoyage",
+        "m": "清扫工作、大扫除",
+        "n": "呼应第二段志愿者前来清理的主线，把抢镜小狗捧成“功臣”。"
+      }
+    ]
+  },
+  "Le lendemain, Camille a affiché le tirage à la mairie.": {
+    "notes": [
+      "在过去叙事的时间线里，“第二天/次日”必须用 Le lendemain，而不用以说话当下为基准的 demain。"
+    ],
+    "words": [
+      {
+        "t": "Le lendemain",
+        "l": "lendemain",
+        "m": "第二天、次日",
+        "n": "过去叙事里交代“次日”的专用说法，区别于相对今天的 demain。"
+      },
+      {
+        "t": "a affiché",
+        "l": "afficher",
+        "m": "张贴了、贴了出来",
+        "n": "afficher 指把海报、告示或照片贴在公共墙面或公告栏供人观赏。"
+      },
+      {
+        "t": "tirage",
+        "l": "tirage",
+        "m": "那张冲印照",
+        "n": "定冠词 le 回指前段姐妹俩拍板选中的那张搞笑神照。"
+      }
+    ]
+  },
+  "Sous la photo, elle a écrit : « Un grand merci à toute l’équipe.": {
+    "notes": [
+      "主语 elle 指卡米耶；配文用名词短语 Un grand merci à… 简洁大方地向志愿者致谢。"
+    ],
+    "words": [
+      {
+        "t": "Sous",
+        "l": "sous",
+        "m": "在……下面",
+        "n": "方位介词，交代这句致谢配文就写在照片正下方。"
+      },
+      {
+        "t": "a écrit",
+        "l": "écrire",
+        "m": "写道、写下了",
+        "n": "écrire 的复合过去时，过去分词是不规则形式 écrit。"
+      },
+      {
+        "t": "Un grand merci",
+        "l": "merci",
+        "m": "非常感谢、衷心致谢",
+        "n": "merci 此处作阳性名词，加 un grand 加强诚意，后接 à 引出致谢对象。"
+      },
+      {
+        "t": "toute l’équipe",
+        "l": "tout",
+        "m": "全体队员",
+        "n": "限定词 toute 阴性单数与阴性名词 équipe 配合，指所有志愿者。"
+      }
+    ]
+  },
+  "Le gant a été retrouvé. »": {
+    "notes": [
+      "a été retrouvé 是复合过去时被动语态（a été + 过去分词），模仿正式失物招领通告幽默宣告手套归位。"
+    ],
+    "words": [
+      {
+        "t": "Le gant",
+        "l": "gant",
+        "m": "那只手套",
+        "n": "定冠词回指照片里小狗嘴里叼着的家务手套，妙趣横生。"
+      },
+      {
+        "t": "a été retrouvé",
+        "l": "retrouver",
+        "m": "已经被找回了",
+        "n": "复合过去时被动语态，用一本正经的公告口吻收束失物彩蛋。"
+      }
+    ]
+  },
+  "Le maire est venu voir la photo et a aussitôt demandé un deuxième tirage.": {
+    "notes": [
+      "同一主语 Le maire 连做两个过去动作，各自按动词选助动词：venir 用 être（est venu），demander 用 avoir（a demandé）。"
+    ],
+    "words": [
+      {
+        "t": "est venu voir",
+        "l": "venir",
+        "m": "过来看了",
+        "n": "venir 用 être 构成复合过去时，后直接接不定式 voir 表来意，不加 de。"
+      },
+      {
+        "t": "aussitôt",
+        "l": "aussitôt",
+        "m": "立刻、马上",
+        "n": "插在助动词 a 和过去分词 demandé 之间，足见镇长毫不介意反倒很喜欢。"
+      },
+      {
+        "t": "un deuxième tirage",
+        "l": "tirage",
+        "m": "第二张冲印照",
+        "n": "序数词 deuxième 修饰 tirage，让卡米耶误以为镇长要留一张挂办公室。"
+      }
+    ]
+  },
+  "« Pour votre bureau ? »": {
+    "notes": [
+      "极简口语确认问句，省略了 C’est；卡米耶用敬称 votre 称呼镇长。"
+    ],
+    "words": [
+      {
+        "t": "Pour",
+        "l": "pour",
+        "m": "给……用的、放……里",
+        "n": "介词引出卡米耶猜想的这张加印照片的去处。"
+      },
+      {
+        "t": "votre bureau",
+        "l": "bureau",
+        "m": "您的办公室",
+        "n": "votre 是对镇长的礼貌尊称；bureau 在此指镇长办公场所。"
+      }
+    ]
+  },
+  "a demandé Camille.": {
+    "notes": [
+      "直接引语后的提示语在法语中固定主谓倒装：a demandé Camille，不用 Camille a demandé。"
+    ],
+    "words": [
+      {
+        "t": "a demandé",
+        "l": "demander",
+        "m": "问道",
+        "n": "直接引语后的复合过去时提示动词，遵循“动词在前、主语在后”倒装。"
+      },
+      {
+        "t": "Camille",
+        "l": "camille",
+        "m": "卡米耶（主语）",
+        "n": "倒装在动词之后，明确前一句猜测提问的说话人。"
+      }
+    ]
+  },
+  "« Non, pour le chien.": {
+    "notes": [
+      "沿用上句 Pour votre bureau ? 的介词框架干脆否定，抖出镇长大度又幽默的包袱。"
+    ],
+    "words": [
+      {
+        "t": "Non",
+        "l": "non",
+        "m": "不、不是的",
+        "n": "直接否认卡米耶关于挂进镇长办公室的猜测。"
+      },
+      {
+        "t": "pour le chien",
+        "l": "chien",
+        "m": "给那条狗的",
+        "n": "与上句 Pour votre bureau 形成对仗反转，揭晓加印照片的真正主人。"
+      }
+    ]
+  },
+  "Il a bien mérité sa photo officielle. »": {
+    "notes": [
+      "主语 Il 指那条抢镜小狗；bien 夹在助动词与过去分词之间表“完全、确实”，幽默点题收尾。"
+    ],
+    "words": [
+      {
+        "t": "a bien mérité",
+        "l": "mériter",
+        "m": "确实配得上、当之无愧",
+        "n": "mériter 的复合过去时，插副词 bien 强调“完全值得、理所应当”。"
+      },
+      {
+        "t": "photo officielle",
+        "l": "officiel",
+        "m": "正式照、官方肖像照",
+        "n": "officiel 加 -le 与阴性 photo 配合，镇长把小狗捧成官方功臣，回扣标题。"
+      }
+    ]
+  },
+  "Samedi, Lina trouve un avis dans le hall de son immeuble : « Déjeuner dans la cour à midi.": {
+    "notes": [
+      "引号里的公告省去主语和动词，是法语贴士最地道的名词短语写法。",
+      "注意这里句首的 Déjeuner 是名词“午餐聚会”，而第四句里的 déjeuner 则是动词不定式“吃午饭”。"
+    ],
+    "words": [
+      {
+        "t": "trouve",
+        "l": "trouver",
+        "m": "看到、发现",
+        "n": "这里表示进出楼门时无意中看到通知，并非刻意寻找。"
+      },
+      {
+        "t": "un avis",
+        "l": "avis",
+        "m": "一则通知、告示",
+        "n": "公共场所的 avis 指书面公告，不同于 r13 里表示“意见/看法”。"
+      },
+      {
+        "t": "hall",
+        "l": "hall",
+        "m": "门厅、楼道大厅",
+        "n": "公寓楼一楼进门处常设公告栏的公共门厅。"
+      },
+      {
+        "t": "Déjeuner",
+        "l": "déjeuner",
+        "m": "午餐聚会、午间聚餐",
+        "n": "此处作名词领起告示标题，区别于下文作动词的 déjeuner。"
+      },
+      {
+        "t": "à midi",
+        "l": "midi",
+        "m": "在中午十二点",
+        "n": "固定时间表达，midi 前不带冠词，直接配介词 à。"
+      }
+    ]
+  },
+  "Nous disposons de deux grandes tables et d’une seule prise électrique. »": {
+    "notes": [
+      "disposer de 表示“有某项资源可供使用”，后接两个并列对象时，第二个前面须重复介词 de（d’une seule…）。",
+      "注意这里的 prise 是阴性名词“插座”（une prise électrique），不是动词 prendre 的过去分词！"
+    ],
+    "words": [
+      {
+        "t": "disposons de",
+        "l": "disposer de",
+        "m": "有……可供使用",
+        "n": "固定结构，公告中常用来礼貌列出当前可供支配的设施条件。"
+      },
+      {
+        "t": "d’une seule",
+        "l": "seul",
+        "m": "只有一个",
+        "n": "重复 disposer de 的 de（省音 d’）；seule 前置强调“仅此一个”。"
+      },
+      {
+        "t": "prise électrique",
+        "l": "électrique",
+        "m": "电源插座",
+        "n": "prise 在此是阴性名词“插座”，不是 prendre 的过去分词，为后文被占埋伏笔。"
+      }
+    ]
+  },
+  "Lina habite au deuxième étage.": {
+    "notes": [
+      "文化小提醒：法国楼层从地面层（rez-de-chaussée）往上算第一层，所以 le deuxième étage 相当于国内三楼。"
+    ],
+    "words": [
+      {
+        "t": "habite",
+        "l": "habiter",
+        "m": "住在",
+        "n": "habiter 后接具体楼层固定搭配介词 à（au 为 à + le 缩合）。"
+      },
+      {
+        "t": "au deuxième étage",
+        "l": "étage",
+        "m": "在二层（国内三楼）",
+        "n": "法国地面层不算 étage，deuxième étage 往上数两层，呼应标题“隔着两层楼”。"
+      }
+    ]
+  },
+  "Elle a hâte de déjeuner avec ses voisins : d’habitude, ils se disent seulement bonjour dans l’escalier.": {
+    "notes": [
+      "avoir hâte de + 动词不定式意为“迫不及待想做某事”；这里的 déjeuner 接在 de 后，是动词不定式。",
+      "ils se disent … bonjour 中的 se 表相互（彼此打招呼），属相互代词式用法。"
+    ],
+    "words": [
+      {
+        "t": "a hâte de",
+        "l": "avoir hâte de + infinitif",
+        "m": "迫不及待想、热切盼望",
+        "n": "固定结构 avoir hâte de + 不定式，写活莉娜对邻里聚餐的期待。"
+      },
+      {
+        "t": "déjeuner",
+        "l": "déjeuner",
+        "m": "一起吃午饭",
+        "n": "接在 de 后的动词不定式，与第一句作名词的 Déjeuner 词性不同。"
+      },
+      {
+        "t": "d’habitude",
+        "l": "d'habitude",
+        "m": "平时、通常情况下",
+        "n": "固定副词短语，引出平日邻里间彼此略显生分的常态。"
+      },
+      {
+        "t": "se disent seulement bonjour",
+        "l": "dire",
+        "m": "只是互相打个招呼",
+        "n": "相互代词式 se dire 表“彼此对对方说”，突出平时交流止于客套。"
+      },
+      {
+        "t": "dans l’escalier",
+        "l": "escalier",
+        "m": "在楼梯间里",
+        "n": "法语泛指公寓楼梯间常用单数 l’escalier，不一定用复数。"
+      }
+    ]
+  },
+  "Lina descend dans la cour avec des légumes et un couteau.": {
+    "notes": [
+      "descendre dans la cour 交代莉娜提着食材从楼上下到院子，准备大展身手做汤。"
+    ],
+    "words": [
+      {
+        "t": "descend",
+        "l": "descendre",
+        "m": "下楼来到",
+        "n": "不及物位移动词现在时，承接她住三楼的背景，表示下到院子里。"
+      },
+      {
+        "t": "cour",
+        "l": "cour",
+        "m": "院子、庭院",
+        "n": "阴性名词 la cour 指公寓中庭，注意与 le cours（课程）区分。"
+      },
+      {
+        "t": "légumes",
+        "l": "légume",
+        "m": "蔬菜",
+        "n": "复数名词，莉娜原打算拿这些新鲜蔬菜在院里现煮热汤。"
+      },
+      {
+        "t": "couteau",
+        "l": "couteau",
+        "m": "菜刀、小刀",
+        "n": "阳性名词，与蔬菜并列，展现她备好家什准备下厨的干劲。"
+      }
+    ]
+  },
+  "Sur une des tables, un petit panneau indique : « Ces assiettes sont à votre disposition. »": {
+    "notes": [
+      "une des tables 是“那两张桌子中的一张”，des 为 de + les 缩合；être à la disposition de 与首段 disposer de 遥相呼应。"
+    ],
+    "words": [
+      {
+        "t": "une des tables",
+        "l": "table",
+        "m": "其中一张桌子上",
+        "n": "une des + 复数名词表示“某几张之一”，回指首段提到的两张大桌。"
+      },
+      {
+        "t": "panneau",
+        "l": "panneau",
+        "m": "小牌子、提示牌",
+        "n": "此处指摆在桌上的小告示牌，不限于马路上的大型指示牌。"
+      },
+      {
+        "t": "indique",
+        "l": "indiquer",
+        "m": "写着、标明",
+        "n": "主语是告示牌等物品时，indiquer 译为“上面写着”最为自然。"
+      },
+      {
+        "t": "assiettes",
+        "l": "assiette",
+        "m": "盘子、餐盘",
+        "n": "阴性复数名词，由 Ces 限定，指桌牌旁摆好的一摞公用餐盘。"
+      },
+      {
+        "t": "à votre disposition",
+        "l": "être à la disposition de",
+        "m": "供大家随意取用",
+        "n": "礼貌固定表达，直译“听候您支配”，公共场合意为“请自由使用”。"
+      }
+    ]
+  },
+  "Mais la seule prise est déjà occupée par la machine à café de Monsieur Moreau.": {
+    "notes": [
+      "est occupée par… 构成被动结构，par 引出占着插座的“施动者”（莫罗先生的咖啡机）。",
+      "machine à café 用介词 à 连接器械与用途，表示“专门煮咖啡的机器”。"
+    ],
+    "words": [
+      {
+        "t": "la seule prise",
+        "l": "seul",
+        "m": "唯一的那个插座",
+        "n": "回指公告里强调的唯一插座；prise 是阴性名词“插座”，非 prendre 分词。"
+      },
+      {
+        "t": "est déjà occupée",
+        "l": "occupé",
+        "m": "已经被占用了",
+        "n": "occupée 与阴性名词 prise 性数配合，说明插座此刻已插上别的电器。"
+      },
+      {
+        "t": "par",
+        "l": "par",
+        "m": "被（引出占用者）",
+        "n": "被动语态的施动者介词，点明是谁的电器先占了插座。"
+      },
+      {
+        "t": "machine à café",
+        "l": "machine",
+        "m": "咖啡机",
+        "n": "“名词 + à + 用途”构词法，为后文莫罗先生端来咖啡作铺垫。"
+      }
+    ]
+  },
+  "« Je peux préparer la soupe chez moi, dit Lina.": {
+    "notes": [
+      "对话中间插入的叙述提示语 dit Lina 按法语书面规范须主谓倒装，不用 Lina dit。"
+    ],
+    "words": [
+      {
+        "t": "peux",
+        "l": "pouvoir",
+        "m": "可以",
+        "n": "pouvoir 一单现在时，接不定式 préparer 主动提出变通方案。"
+      },
+      {
+        "t": "préparer",
+        "l": "préparer",
+        "m": "煮、做好（菜肴）",
+        "n": "法语里备菜煮汤常用 préparer，比宽泛的 faire 更贴切厨房语境。"
+      },
+      {
+        "t": "chez moi",
+        "l": "chez",
+        "m": "在我家、回我家",
+        "n": "chez + 重读代词 moi 表示“在自己家里”，因为楼上家里有灶台。"
+      },
+      {
+        "t": "dit Lina",
+        "l": "dire",
+        "m": "莉娜说",
+        "n": "插在引语中的提示语，固定采用“动词 + 主语”倒装语序。"
+      }
+    ]
+  },
+  "Prévenez-moi quand les voisins seront là. »": {
+    "notes": [
+      "quand 引导将来时间从句时，法语必须老老实实用简单将来时（seront），不能用现在时代替将来。",
+      "肯定命令式 Prévenez-moi 要把宾语代词放动词后并用连字符连接，且 me 变成重读形式 moi。"
+    ],
+    "words": [
+      {
+        "t": "Prévenez-moi",
+        "l": "prévenir",
+        "m": "通知我、告诉我一声",
+        "n": "prévenir 的 vous 肯定命令式，宾语代词后置并变为重读形式 moi。"
+      },
+      {
+        "t": "quand",
+        "l": "quand",
+        "m": "当……的时候",
+        "n": "引出将来的时间节点，从句动词按规则须使用将来时。"
+      },
+      {
+        "t": "seront là",
+        "l": "être",
+        "m": "到齐了、都在场了",
+        "n": "être 简单将来时三复；être là 在聚会场景指“人已经到场”。"
+      }
+    ]
+  },
+  "Chez elle, Lina fait bouillir l’eau, ajoute les légumes, puis baisse le feu.": {
+    "notes": [
+      "faire + 动词不定式（fait bouillir）构成使役结构，意思是“把水烧开”（人让水沸腾）。",
+      "三个现在时动词 fait bouillir、ajoute、baisse 连贯铺开，节奏利落地写出煮汤全流程。"
+    ],
+    "words": [
+      {
+        "t": "fait bouillir",
+        "l": "bouillir",
+        "m": "把……烧开、煮沸",
+        "n": "使役结构 faire + bouillir，字面“使水沸腾”，是地道“烧开水”说法。"
+      },
+      {
+        "t": "ajoute",
+        "l": "ajouter",
+        "m": "加入、放进",
+        "n": "ajouter 的现在时三单，把准备好的蔬菜下锅同煮。"
+      },
+      {
+        "t": "baisse le feu",
+        "l": "baisser",
+        "m": "把火调小、转小火",
+        "n": "固定烹饪搭配，baisser 表调低火力，le feu 指炉灶火焰。"
+      }
+    ]
+  },
+  "La soupe mijote doucement.": {
+    "notes": [
+      "极富生活气息的短句，动词 mijoter 精准传达小火咕嘟慢炖的状态，反衬出楼下邻居的急不可耐。"
+    ],
+    "words": [
+      {
+        "t": "mijote",
+        "l": "mijoter",
+        "m": "小火慢炖、咕嘟煮着",
+        "n": "专指汤或炖菜在文火上慢慢煨熟，比普通 cuire 更有画面感。"
+      },
+      {
+        "t": "doucement",
+        "l": "doucement",
+        "m": "慢慢地、缓缓地",
+        "n": "修饰 mijote 强调慢工出细活，与楼下不停催问形成有趣反差。"
+      }
+    ]
+  },
+  "Pendant ce temps, dans la cour, les voisins crient toutes les deux minutes : « Alors, la soupe ? »": {
+    "notes": [
+      "toutes les + 数词 + 复数时间词（toutes les deux minutes）表示“每隔多久一次”，夸张写出不停催汤的频率。",
+      "口语问句 Alors, la soupe ? 省去动词，直译就是“怎么样，汤好了没？”。"
+    ],
+    "words": [
+      {
+        "t": "Pendant ce temps",
+        "l": "temps",
+        "m": "与此同时、就在这时",
+        "n": "固定时间过渡语，把镜头从三楼厨房切回楼下院子。"
+      },
+      {
+        "t": "crient",
+        "l": "crier",
+        "m": "冲楼上喊、大声嚷",
+        "n": "crier 的现在时三复，指隔着楼层扯嗓子往上喊话。"
+      },
+      {
+        "t": "toutes les deux minutes",
+        "l": "minutes",
+        "m": "每隔两分钟",
+        "n": "固定频率表达，因 minute 是阴性复数，tout 须配合写作 toutes。"
+      },
+      {
+        "t": "Alors, la soupe ?",
+        "l": "alors",
+        "m": "怎么样，汤好了没？",
+        "n": "句首 Alors 在口语里常用来催问进展，省去动词更显急切。"
+      }
+    ]
+  },
+  "Ça commence à agacer Lina.": {
+    "notes": [
+      "commencer à + 动词不定式表示“开始……”，主语 Ça 概括楼下每隔两分钟就喊一声的吵闹举动。"
+    ],
+    "words": [
+      {
+        "t": "Ça",
+        "l": "ça",
+        "m": "这事（不停的催促声）",
+        "n": "口语代词回指前面院子里反复传上来的催汤吆喝。"
+      },
+      {
+        "t": "commence à",
+        "l": "commencer",
+        "m": "开始……",
+        "n": "commencer 后接动词不定式必须带介词 à。"
+      },
+      {
+        "t": "agacer",
+        "l": "agacer",
+        "m": "惹……心烦、让人烦躁",
+        "n": "直接及物动词，后直接接感到心烦的人 Lina，用法同 r11。"
+      }
+    ]
+  },
+  "Elle ouvre la fenêtre : « Si vous lui parlez moins fort, elle arrivera peut-être plus vite. »": {
+    "notes": [
+      "条件句采用“Si + 现在时（parlez），主句简单将来时（arrivera）”的标准结构，表达现实可能结果。",
+      "笑点藏在两个代词里：lui（跟它说话）和 elle（它）都把阴性名词 la soupe 拟人化，妙趣横生！"
+    ],
+    "words": [
+      {
+        "t": "ouvre",
+        "l": "ouvrir",
+        "m": "推开、打开",
+        "n": "ouvrir 的现在时三单，莉娜推窗往下回怼，也为结尾请人关窗埋梗。"
+      },
+      {
+        "t": "lui parlez",
+        "l": "lui",
+        "m": "跟它说话（指那锅汤）",
+        "n": "间接宾语代词 lui 替代 à la soupe，故意把汤拟人化来俏皮吐槽。"
+      },
+      {
+        "t": "moins fort",
+        "l": "fort",
+        "m": "声音小一点",
+        "n": "fort 此处作副词意为“大声地”，parler moins fort 即说话轻点。"
+      },
+      {
+        "t": "elle arrivera",
+        "l": "arriver",
+        "m": "它就会来（汤会端下去）",
+        "n": "elle 回指阴性 la soupe，简单将来时配条件从句 Si vous parlez。"
+      },
+      {
+        "t": "peut-être",
+        "l": "peut-être",
+        "m": "说不定、兴许",
+        "n": "副词带出半开玩笑的调侃语气，既回嘴又不伤邻里和气。"
+      }
+    ]
+  },
+  "À midi, quelqu’un crie : « Tout le monde est là ! »": {
+    "notes": [
+      "这里刻意用模糊的不定代词 quelqu’un（有人）卖个关子，让莉娜误以为是莫罗先生喊的，留待下段揭晓真相。"
+    ],
+    "words": [
+      {
+        "t": "quelqu’un",
+        "l": "quelqu'un",
+        "m": "有个人、不知是谁",
+        "n": "不定代词故意隐去喊话人身份，为后文小女孩自首埋下悬念。"
+      },
+      {
+        "t": "Tout le monde",
+        "l": "tout le monde",
+        "m": "大家都、所有人",
+        "n": "作主语谓语用三单 est，正好呼应莉娜之前“人齐就叫我”的交代。"
+      },
+      {
+        "t": "est là",
+        "l": "là",
+        "m": "到齐了、都在场了",
+        "n": "être là 在聚会语境表示“人已经到场”，并非机械译作“在那里”。"
+      }
+    ]
+  },
+  "Lina descend enfin avec sa casserole.": {
+    "notes": [
+      "enfin（终于）呼应了楼上慢炖、楼下干等的漫长铺垫，万众期待的热汤正式登场。"
+    ],
+    "words": [
+      {
+        "t": "descend",
+        "l": "descendre",
+        "m": "下楼来",
+        "n": "搭配 avec sa casserole 画面感十足，顺势译作“端着锅下楼”。"
+      },
+      {
+        "t": "enfin",
+        "l": "enfin",
+        "m": "终于",
+        "n": "凸显众人期盼已久的时刻到来，汤总算炖好出锅。"
+      },
+      {
+        "t": "casserole",
+        "l": "casserole",
+        "m": "炖锅、汤锅",
+        "n": "阴性名词，指法国家庭厨房最常用来煮汤炖菜的金属锅。"
+      }
+    ]
+  },
+  "Un voisin jette les épluchures à la poubelle et met deux bouteilles vides dans le bac à verre.": {
+    "notes": [
+      "并列动作展现邻里齐心收拾的默契，同时自然呈现法国垃圾分类习惯：厨余进 poubelle，空玻璃瓶进 bac à verre。"
+    ],
+    "words": [
+      {
+        "t": "jette",
+        "l": "jeter",
+        "m": "扔进、丢掉",
+        "n": "动词 jeter 变位时在哑音 e 前须双写 t，第三人称单数作 jette。"
+      },
+      {
+        "t": "épluchures",
+        "l": "épluchure",
+        "m": "菜皮、果蔬削皮",
+        "n": "通常以复数形式出现，指刚才备菜削下来的蔬菜外皮。"
+      },
+      {
+        "t": "à la poubelle",
+        "l": "poubelle",
+        "m": "进垃圾桶",
+        "n": "固定搭配 jeter à la poubelle，指投入普通生活垃圾桶。"
+      },
+      {
+        "t": "bouteilles vides",
+        "l": "vide",
+        "m": "空瓶子",
+        "n": "形容词 vide 加 -s 与复数名词 bouteilles 配合，指喝完的玻璃瓶。"
+      },
+      {
+        "t": "bac à verre",
+        "l": "bac",
+        "m": "玻璃回收桶",
+        "n": "“名词 + à + 回收材质”，指法国社区专门投放玻璃瓶罐的分类箱。"
+      }
+    ]
+  },
+  "Monsieur Moreau apporte un café sans sucre à Lina.": {
+    "notes": [
+      "apporter 用于“携带、端来可手持的物品”，呼应第二段莫罗先生用咖啡机煮咖啡的细节，邻里礼尚往来很暖心。"
+    ],
+    "words": [
+      {
+        "t": "apporte",
+        "l": "apporter",
+        "m": "端来、拿来",
+        "n": "apporter + 物 + à 人 表示把物品亲手送到某人面前。"
+      },
+      {
+        "t": "sans sucre",
+        "l": "sans sucre",
+        "m": "不加糖的、无糖的",
+        "n": "固定饮食搭配，介词 sans 后名词不加冠词，说明是黑咖啡。"
+      }
+    ]
+  },
+  "« Merci de m’avoir prévenue que tout le monde était là », lui dit-elle.": {
+    "notes": [
+      "Merci de + 过去不定式（avoir prévenue）表“谢谢你做了某事”；直宾代词 m’（女性莉娜）在分词前，故 prévenue 加 -e 配合！",
+      "主句回指过去已发生的通知动作，因此从句顺应间接引语时态配合，用未完成过去时 était。"
+    ],
+    "words": [
+      {
+        "t": "Merci de",
+        "l": "merci",
+        "m": "谢谢（你做了……）",
+        "n": "merci 后接动词不定式交代感谢缘由时，固定使用介词 de。"
+      },
+      {
+        "t": "m’avoir prévenue",
+        "l": "prévenir",
+        "m": "通知了我",
+        "n": "过去不定式表先前善举；前置直宾 m’ 指女性莉娜，分词加 -e 配合。"
+      },
+      {
+        "t": "était là",
+        "l": "être",
+        "m": "已经到齐了",
+        "n": "在间接引语过去时态框架里，原句 est là 配合变为未完成过去时。"
+      },
+      {
+        "t": "lui dit-elle",
+        "l": "lui",
+        "m": "她对他说",
+        "n": "引语后主谓倒装 dit-elle（莉娜），间接宾语 lui 指莫罗先生。"
+      }
+    ]
+  },
+  "« Euh… ce n’était pas moi », répond-il.": {
+    "notes": [
+      "强调句型 ce n’était pas moi 用未完成过去时回指刚才喊话那一刻，引语后倒装 répond-il 指莫罗先生。"
+    ],
+    "words": [
+      {
+        "t": "Euh",
+        "l": "euh",
+        "m": "呃……",
+        "n": "迟疑感叹词，写出莫罗先生被突然道谢后一脸纳闷的反应。"
+      },
+      {
+        "t": "ce n’était pas moi",
+        "l": "moi",
+        "m": "那不是我",
+        "n": "c’est + 重读代词的否定过去式，澄清刚才喊话的另有其人。"
+      },
+      {
+        "t": "répond-il",
+        "l": "répondre",
+        "m": "他回答说",
+        "n": "直接引语后的标准主谓倒装提示语，主语 il 指莫罗先生。"
+      }
+    ]
+  },
+  "À ce moment-là, une voix crie de nouveau : « Alors, la soupe ? »": {
+    "notes": [
+      "À ce moment-là 紧扣莫罗先生刚否认的下一秒，同一句熟悉台词再次响起，瞬间把喜剧悬念拉满。"
+    ],
+    "words": [
+      {
+        "t": "À ce moment-là",
+        "l": "à ce moment-là",
+        "m": "就在这时、正在当口",
+        "n": "固定时间过渡语，承接上句纳闷，紧接着揭开谜底。"
+      },
+      {
+        "t": "voix",
+        "l": "voix",
+        "m": "一个声音、人声",
+        "n": "阴性名词，先闻其声未见其人，保留最后半秒悬念。"
+      },
+      {
+        "t": "de nouveau",
+        "l": "nouveau",
+        "m": "又一次、再次",
+        "n": "固定副词短语意为“重新/再一次”，呼应前文反复响起的催汤喊声。"
+      }
+    ]
+  },
+  "Tout le monde lève la tête.": {
+    "notes": [
+      "法语表达抬头、举手等身体动作时，身体部位前通常用定冠词 la（la tête），不必加物主限定词。"
+    ],
+    "words": [
+      {
+        "t": "Tout le monde",
+        "l": "tout le monde",
+        "m": "所有人、大家",
+        "n": "作主语时谓语按三单变位 lève，描绘全院人齐刷刷仰望楼上的画面。"
+      },
+      {
+        "t": "lève la tête",
+        "l": "lever",
+        "m": "抬起头来",
+        "n": "固定搭配，身体部位前用定冠词 la 即已明确指代各人自己的头。"
+      }
+    ]
+  },
+  "C’est une petite fille au premier étage.": {
+    "notes": [
+      "C’est + 名词用来指认抬头看到的对象；法国的 premier étage 是地面层往上一层（国内二楼），夹在院子和莉娜家之间。"
+    ],
+    "words": [
+      {
+        "t": "C’est",
+        "l": "être",
+        "m": "原来是、正是",
+        "n": "用于辨认并介绍眼前突然看到的人物。"
+      },
+      {
+        "t": "petite fille",
+        "l": "fille",
+        "m": "小女孩",
+        "n": "揭晓一直在楼上喊“汤好了没”的真正“元凶”，既意外又可爱。"
+      },
+      {
+        "t": "au premier étage",
+        "l": "étage",
+        "m": "在二楼（法国一层）",
+        "n": "正处于院子与三楼莉娜家中间，难怪上下动静全被她听了个真切。"
+      }
+    ]
+  },
+  "Elle est encore en pyjama.": {
+    "notes": [
+      "介词 en + 无冠词衣物名词（en pyjama）固定表示“穿着某种衣着状态”。"
+    ],
+    "words": [
+      {
+        "t": "encore",
+        "l": "encore",
+        "m": "还、仍然",
+        "n": "副词交代都到中午饭点了小女孩还窝在睡衣里，画面很萌。"
+      },
+      {
+        "t": "en pyjama",
+        "l": "pyjama",
+        "m": "穿着睡衣",
+        "n": "en + 裸衣物名词表穿着装束，中间不加冠词。"
+      }
+    ]
+  },
+  "« C’est moi qui ai crié !": {
+    "notes": [
+      "法语强调主语的经典分裂句 C’est … qui …！因强调的是第一人称 moi，qui 后的助动词须跟 moi 配合变成 ai（不用 a）。"
+    ],
+    "words": [
+      {
+        "t": "C’est moi qui",
+        "l": "moi",
+        "m": "是我（喊的）",
+        "n": "C’est + 重读代词 + qui 构成主语强调句，小女孩大方自首。"
+      },
+      {
+        "t": "ai crié",
+        "l": "crier",
+        "m": "喊的、大声叫了",
+        "n": "复合过去时，因关系代词 qui 的先行词是 moi，助动词用一单 ai。"
+      }
+    ]
+  },
+  "Je peux descendre ?": {
+    "notes": [
+      "口语里直接用陈述语序配问号升调征求许可：“我能下来吗？”，天真自然。"
+    ],
+    "words": [
+      {
+        "t": "Je peux",
+        "l": "pouvoir",
+        "m": "我可以……吗",
+        "n": "pouvoir 一单现在时用于问句表请求允许，比倒装 Puis-je 更符合童声口吻。"
+      },
+      {
+        "t": "descendre",
+        "l": "descendre",
+        "m": "下楼来",
+        "n": "承接她在二楼窗边的站位，眼巴巴地问能不能下楼一起喝汤。"
+      }
+    ]
+  },
+  "Depuis ce matin, j’entends parler de cette soupe. »": {
+    "notes": [
+      "depuis + 时间起点 + 现在时（j’entends）表示从过去一直持续到现在的动作，注意不能误用过去时。",
+      "entendre parler de… 是固定表达，意为“听说、一直听到有人议论……”。"
+    ],
+    "words": [
+      {
+        "t": "Depuis ce matin",
+        "l": "depuis",
+        "m": "从今天早上起（至今）",
+        "n": "depuis 表动作持续到现在，所以主句动词 j’entends 保持现在时。"
+      },
+      {
+        "t": "j’entends parler de",
+        "l": "entendre",
+        "m": "我一直听人说起",
+        "n": "固定表达 entendre parler de + 事物，指不断听闻大家聊起这锅汤。"
+      },
+      {
+        "t": "cette soupe",
+        "l": "soupe",
+        "m": "这锅汤",
+        "n": "指示限定词 cette 带点馋嘴意味，小女孩听了一上午早就动心了。"
+      }
+    ]
+  },
+  "Lina prend une assiette de plus.": {
+    "notes": [
+      "数量名词 + de plus 表示“多拿一个、额外再加一个”，暖心展现莉娜爽快欢迎小女孩加入。"
+    ],
+    "words": [
+      {
+        "t": "prend",
+        "l": "prendre",
+        "m": "拿了、取来",
+        "n": "prendre 的现在时三单，从桌上公用餐盘里顺手多拿一只。"
+      },
+      {
+        "t": "assiette",
+        "l": "assiette",
+        "m": "盘子、汤盘",
+        "n": "呼应第二段桌牌上写明可供自由取用的餐盘。"
+      },
+      {
+        "t": "de plus",
+        "l": "de plus",
+        "m": "多一个、额外再添",
+        "n": "放在数量名词后表示“再多……”，不同于放句首作连词的“此外”。"
+      }
+    ]
+  },
+  "« Oui, mais en passant devant chez moi, tu peux fermer ma fenêtre ?": {
+    "notes": [
+      "en passant 是副动词（en + 现在分词），表示“路过的时候顺带做某事”；tu peux + 不定式是日常亲切的请求方式。"
+    ],
+    "words": [
+      {
+        "t": "en passant",
+        "l": "passant",
+        "m": "路过的时候、顺路时",
+        "n": "passer 的副动词形式，表示经过时顺脚附带帮一个小忙。"
+      },
+      {
+        "t": "devant chez moi",
+        "l": "chez",
+        "m": "在我家门口",
+        "n": "devant + chez moi 合起来指“经过我家门前”，拜托顺便搭把手。"
+      },
+      {
+        "t": "tu peux fermer",
+        "l": "fermer",
+        "m": "你能帮忙关一下吗",
+        "n": "亲切的口语请求句式，回扣第三段莉娜曾开窗冲楼下说话的细节。"
+      },
+      {
+        "t": "ma fenêtre",
+        "l": "fenêtre",
+        "m": "我家的窗户",
+        "n": "呼应前面为了回怼楼下而推开的厨房窗，顺理成章引出下句打趣。"
+      }
+    ]
+  },
+  "Tout l’immeuble connaît déjà le menu. »": {
+    "notes": [
+      "幽默点题收束全文：Tout l’immeuble 借代“整栋楼的住户”，调侃窗户大开加来回喊话，连菜谱都传遍全楼了。"
+    ],
+    "words": [
+      {
+        "t": "Tout l’immeuble",
+        "l": "immeuble",
+        "m": "整栋楼（的所有住户）",
+        "n": "tout le + 单数建筑名借代楼里全部居民，谓语用三单 connaît。"
+      },
+      {
+        "t": "connaît",
+        "l": "connaître",
+        "m": "都知道了、一清二楚",
+        "n": "connaître 直接接名词 le menu，表示对某事已然熟知。"
+      },
+      {
+        "t": "menu",
+        "l": "menu",
+        "m": "今日菜单、吃什么",
+        "n": "诙谐地把这锅人人尽知的汤戏称为“今日菜单”，俏皮收尾。"
+      }
+    ]
+  },
+  "Au début, Hugo pense qu’il connaît bien son vélo.": {
+    "notes": [
+      "pense qu’il connaît… 用连词 que 引出陈述式宾语从句，交代于戈最初对自己车况的盲目自信，紧接着下句 Mais 反转。"
+    ],
+    "words": [
+      {
+        "t": "Au début",
+        "l": "au début",
+        "m": "一开始、起初",
+        "n": "时间起点短语，往往预示着后面很快就会出现剧情反转。"
+      },
+      {
+        "t": "pense qu’il",
+        "l": "penser",
+        "m": "以为自己、觉得他",
+        "n": "penser que 后接完整陈述句，qu’ 是 que 在元音前的省音。"
+      },
+      {
+        "t": "connaît bien",
+        "l": "connaître",
+        "m": "很了解、摸透了",
+        "n": "connaître 直接接物（son vélo），加副词 bien 表非常熟悉。"
+      }
+    ]
+  },
+  "Mais samedi, en descendant la rue, il serre le frein et entend un bruit de canard.": {
+    "notes": [
+      "en descendant la rue 是副动词作时间状语，描绘骑车顺街下坡的同时，捏刹车竟爆出鸭叫怪声的窘境。"
+    ],
+    "words": [
+      {
+        "t": "en descendant",
+        "l": "descendre",
+        "m": "顺着……往下骑时",
+        "n": "descendre 的副动词（en + 现在分词），接 la rue 指骑车下坡。"
+      },
+      {
+        "t": "serre le frein",
+        "l": "serrer",
+        "m": "捏紧刹车",
+        "n": "骑行固定搭配，serrer 本义是“捏紧/夹紧”，配 frein 指刹车。"
+      },
+      {
+        "t": "entend",
+        "l": "entendre",
+        "m": "听见",
+        "n": "entendre 指声音自然传入耳中，不同于刻意倾听 écouter。"
+      },
+      {
+        "t": "bruit de canard",
+        "l": "canard",
+        "m": "像鸭子叫一样的怪声",
+        "n": "de + 无冠词名词 canard 形象比喻刹车刺耳的嘎嘎异响，埋下后文笑点。"
+      }
+    ]
+  },
+  "En plus, le pneu arrière est presque à plat.": {
+    "notes": [
+      "En plus（而且/雪上加霜的是）继续叠加故障，à plat 形象表示轮胎漏气变瘪。"
+    ],
+    "words": [
+      {
+        "t": "En plus",
+        "l": "plus",
+        "m": "而且、雪上加霜的是",
+        "n": "口语常用递进连接语，引出刹车异响之外的第二个车况毛病。"
+      },
+      {
+        "t": "pneu arrière",
+        "l": "pneu",
+        "m": "后轮胎",
+        "n": "arrière 置名词后作不变形容词表示“后部的”，对应前轮 pneu avant。"
+      },
+      {
+        "t": "presque",
+        "l": "presque",
+        "m": "几乎、差不多",
+        "n": "程度副词，说明轮胎里的气快漏光、已经骑不动了。"
+      },
+      {
+        "t": "à plat",
+        "l": "plat",
+        "m": "没气了、瘪掉了",
+        "n": "固定表达，用于轮胎指漏气发瘪，也常形容电池没电或人累趴。"
+      }
+    ]
+  },
+  "La boutique près de la gare est fermée, alors il pousse son vélo jusqu’à un atelier en face du marché.": {
+    "notes": [
+      "alors 引出无奈结果“于是只好”；全句用 près de、jusqu’à、en face du 三个空间介词把推车路线交代得清清楚楚。"
+    ],
+    "words": [
+      {
+        "t": "près de la gare",
+        "l": "près de la gare",
+        "m": "火车站附近的",
+        "n": "方位短语直接作定语限定 La boutique，指他原本打算去的车店。"
+      },
+      {
+        "t": "alors",
+        "l": "alors",
+        "m": "于是、只好",
+        "n": "结果连词，连接“车店关门”和“改推去修车工坊”的因果。"
+      },
+      {
+        "t": "pousse",
+        "l": "pousser",
+        "m": "推着走",
+        "n": "因后胎漏气没法骑行，只能下车一路手推自行车前行。"
+      },
+      {
+        "t": "jusqu’à",
+        "l": "jusqu'à",
+        "m": "一直到……",
+        "n": "表示位移的终点，强调把车一路推到了目的地门口。"
+      },
+      {
+        "t": "atelier",
+        "l": "atelier",
+        "m": "修车工坊、自助修理铺",
+        "n": "这里指社区公益自行车自助修车坊，不是纯艺术画室。"
+      },
+      {
+        "t": "en face du",
+        "l": "face",
+        "m": "在……对面",
+        "n": "固定方位短语 en face de，du 是 de + le 缩合，定位工坊在市场对面。"
+      }
+    ]
+  },
+  "À l’atelier, une bénévole lui montre quel outil utiliser pour régler le frein.": {
+    "notes": [
+      "quel outil utiliser 是“疑问词 + 动词不定式”构成的凝练间接问句，相当于“该用哪件工具”。",
+      "间接宾语代词 lui 放动词 montre 前，回指前来修车的于戈。"
+    ],
+    "words": [
+      {
+        "t": "bénévole",
+        "l": "bénévole",
+        "m": "女志愿者、义工",
+        "n": "前接阴性不定冠词 une，点明这是一家由志愿者免费指导的公益工坊。"
+      },
+      {
+        "t": "lui montre",
+        "l": "montrer",
+        "m": "教他、示范给他看",
+        "n": "lui 指于戈；montrer 在此有手把手示范指导的意味。"
+      },
+      {
+        "t": "quel outil utiliser",
+        "l": "outil",
+        "m": "该用哪件工具",
+        "n": "疑问形容词 quel + 名词 + 不定式，简洁表达“应该使用哪样工具”。"
+      },
+      {
+        "t": "pour régler",
+        "l": "régler",
+        "m": "用来调试、校准",
+        "n": "régler 在机械语境指调节刹车松紧与位置，不是“付账”或“解决”。"
+      }
+    ]
+  },
+  "Elle lui prête aussi une pompe pour gonfler le pneu.": {
+    "notes": [
+      "句首两个代词分工明确：主语 Elle 指女志愿者，间接宾语 lui 指于戈（借给他）；pour + 不定式说明气筒用途。"
+    ],
+    "words": [
+      {
+        "t": "lui prête",
+        "l": "prêter",
+        "m": "借给他",
+        "n": "prêter 表免费借出工具，lui 替代 à Hugo，凸显工坊的互助氛围。"
+      },
+      {
+        "t": "pompe",
+        "l": "pompe",
+        "m": "打气筒、气泵",
+        "n": "修车语境里的 une pompe 特指自行车打气筒。"
+      },
+      {
+        "t": "pour gonfler",
+        "l": "gonfler",
+        "m": "用来打气、充气",
+        "n": "gonfler le pneu 是给车胎打气的固定搭配，直接回应前段瘪胎问题。"
+      }
+    ]
+  },
+  "Hugo demande combien ça coûte.": {
+    "notes": [
+      "combien ça coûte 是作 demande 宾语的间接疑问从句，因此保持主谓正常语序，句末不加问号。"
+    ],
+    "words": [
+      {
+        "t": "demande",
+        "l": "demander",
+        "m": "问、打听",
+        "n": "引出间接问句，于戈还不清楚这是一家不收费的公益修车坊。"
+      },
+      {
+        "t": "combien",
+        "l": "combien",
+        "m": "多少钱",
+        "n": "疑问副词询问价格，直接领起后面的宾语从句。"
+      },
+      {
+        "t": "ça coûte",
+        "l": "coûter",
+        "m": "这要花（多少钱）",
+        "n": "口语问价高频表达 combien ça coûte，ça 泛指刚才的指导和借工具。"
+      }
+    ]
+  },
+  "La bénévole lui explique qu’il n’y a pas de frais et qu’il peut rendre les outils en partant.": {
+    "notes": [
+      "explique 后用 et 并列两个由 que 引导的宾语从句；法语里第二个从句绝不能省 que，须重复写成 et qu’il peut…。",
+      "il n’y a pas de frais 是否定存在句，原本的复数不定冠词 des 统一变为 de。"
+    ],
+    "words": [
+      {
+        "t": "lui explique",
+        "l": "expliquer",
+        "m": "向他解释说",
+        "n": "lui 指于戈；后面连带两个 que 从句说明公益工坊的使用规则。"
+      },
+      {
+        "t": "il n’y a pas de frais",
+        "l": "frais",
+        "m": "没有费用、不收费",
+        "n": "复数名词 frais 这里指“费用/开支”，不是形容词“新鲜凉爽”；否定用 de。"
+      },
+      {
+        "t": "rendre",
+        "l": "rendre",
+        "m": "归还、还回来",
+        "n": "rendre + 借用物品表示“归还”，呼应上文借出 prêter，不是“使变得”。"
+      },
+      {
+        "t": "en partant",
+        "l": "partir",
+        "m": "走的时候、离开时",
+        "n": "partir 的副动词形式（en + partant），交代还工具的时间点。"
+      }
+    ]
+  },
+  "Au moment de repartir, Hugo essaie le frein.": {
+    "notes": [
+      "Au moment de + 动词不定式（repartir）表示“正要出发之际”，转入临走验车的轻松节奏。"
+    ],
+    "words": [
+      {
+        "t": "Au moment de",
+        "l": "au moment de",
+        "m": "正要……时、临……前",
+        "n": "固定介词短语，此处直接接动词不定式 repartir 表示临走之际。"
+      },
+      {
+        "t": "repartir",
+        "l": "repartir",
+        "m": "重新出发、骑车离开",
+        "n": "re- + partir，指把车修好之后准备再次上路。"
+      },
+      {
+        "t": "essaie",
+        "l": "essayer",
+        "m": "试了一下、测试",
+        "n": "essayer 的现在时三单（词干 y 在哑音 e 前变 i），验收调好的刹车。"
+      }
+    ]
+  },
+  "Cette fois, aucun bruit.": {
+    "notes": [
+      "利落的无动词短句，限定词 aucun 自带否定含义（一点也没有），其后名词固定用单数且不带冠词。"
+    ],
+    "words": [
+      {
+        "t": "Cette fois",
+        "l": "fois",
+        "m": "这一次",
+        "n": "与之前一捏刹车就嘎嘎乱叫的狼狈场面形成畅快对比。"
+      },
+      {
+        "t": "aucun bruit",
+        "l": "aucun",
+        "m": "一点声音也没有",
+        "n": "aucun 表“没有任何”，自带否定力，后接单数名词 bruit 且省冠词。"
+      }
+    ]
+  },
+  "Il appuie ensuite sur la sonnette : « Merci ! »": {
+    "notes": [
+      "appuyer sur + 按钮/开关是固定搭配，意为“按下……”；冒号后车铃竟冷不丁喊出一声 « Merci ! »，惊喜感十足。"
+    ],
+    "words": [
+      {
+        "t": "appuie",
+        "l": "appuyer",
+        "m": "按了一下",
+        "n": "与后文 sur 构成固定搭配 appuyer sur（按压），词干 y 在哑音 e 前变 i。"
+      },
+      {
+        "t": "ensuite",
+        "l": "ensuite",
+        "m": "接着、随后",
+        "n": "副词插在动词与介词 sur 之间，承接试完刹车后的下一个动作。"
+      },
+      {
+        "t": "sonnette",
+        "l": "sonnette",
+        "m": "自行车车铃",
+        "n": "既可指门铃，此处专指车把上的车铃，点出全文标题里的核心物件。"
+      }
+    ]
+  },
+  "Hugo regarde sa sonnette, puis la bénévole.": {
+    "notes": [
+      "后半句承前省略动词 regarde，两道来回切换的视线生动刻画出于戈满头雾水的错愕神情。"
+    ],
+    "words": [
+      {
+        "t": "regarde",
+        "l": "regarder",
+        "m": "看着、瞧瞧",
+        "n": "一前一后统管两个宾语 sa sonnette 和 la bénévole，写出他一脸懵的反应。"
+      },
+      {
+        "t": "puis",
+        "l": "puis",
+        "m": "接着又（看向）",
+        "n": "连接视线从车铃移向女志愿者的细微动作，省略重复动词更利落。"
+      },
+      {
+        "t": "bénévole",
+        "l": "bénévole",
+        "m": "那位女志愿者",
+        "n": "定冠词 la 回指前面热心教他修车的女志愿者。"
+      }
+    ]
+  },
+  "Elle sourit.": {
+    "notes": [
+      "极短的两词句，在揭开秘密前留出一拍会心微笑，悬念与暖意都在这片刻停顿里。"
+    ],
+    "words": [
+      {
+        "t": "Elle",
+        "l": "elle",
+        "m": "她（指女志愿者）",
+        "n": "承接上句，女志愿者心里早就知道车铃的来历，所以笑而不语。"
+      },
+      {
+        "t": "sourit",
+        "l": "sourire",
+        "m": "笑了笑、露出微笑",
+        "n": "sourire 的现在时三单，从容地引出下段温暖又可爱的解释。"
+      }
+    ]
+  },
+  "« C’est un cadeau de mon fils.": {
+    "notes": [
+      "C’est 中的 ce 指车把上那只神奇的“谢谢车铃”，揭开这份惊喜背后的母子温情。"
+    ],
+    "words": [
+      {
+        "t": "C’est",
+        "l": "être",
+        "m": "这（只车铃）是",
+        "n": "代词 ce 回指刚才一按就说出“谢谢”的那只奇特车铃。"
+      },
+      {
+        "t": "cadeau",
+        "l": "cadeau",
+        "m": "礼物",
+        "n": "阳性名词，点出这只车铃原本是儿子送给妈妈的心意礼物。"
+      },
+      {
+        "t": "fils",
+        "l": "fils",
+        "m": "儿子",
+        "n": "阳性单数名词，词尾的 -s 是原形固有拼写且要发音，不表示复数。"
+      }
+    ]
+  },
+  "Il l’a mise sur ton vélo pendant que tu cherchais la pompe.": {
+    "notes": [
+      "注意过去分词性数配合！直接宾语代词 l’ 回指阴性名词 la sonnette 且位于助动词 a 之前，因此过去分词 mis 须加 -e 写作 mise。",
+      "pendant que 引出同时进行的背景动作，用未完成过去时 cherchais 衬托儿子悄悄装铃的复合过去时 a mise。"
+    ],
+    "words": [
+      {
+        "t": "l’a mise",
+        "l": "mettre",
+        "m": "把它装在了……上",
+        "n": "mettre 复合过去时；前置直宾 l’ 指阴性 sonnette，故分词作 mise。"
+      },
+      {
+        "t": "pendant que",
+        "l": "pendant",
+        "m": "就在……的时候",
+        "n": "连词短语连接两个同步事件，交代儿子是趁于戈没留神动的手。"
+      },
+      {
+        "t": "tu cherchais",
+        "l": "chercher",
+        "m": "你当时正在找",
+        "n": "未完成过去时描绘当时持续中的背景动作，衬托装车铃这一插曲。"
+      }
+    ]
+  },
+  "Il a trouvé que le canard faisait trop de bruit. »": {
+    "notes": [
+      "trouver que + 从句意为“觉得/认为……”，主句用复合过去时 a trouvé，从句用未完成过去时 faisait 体现间接引语时态配合。",
+      "孩子天真地直接把刺耳的刹车声喊作 le canard（那只鸭子），童趣十足又首尾呼应。"
+    ],
+    "words": [
+      {
+        "t": "a trouvé que",
+        "l": "trouver",
+        "m": "觉得、认为",
+        "n": "trouver 接 que 从句表个人评价，不是“找到”；指儿子嫌刹车太吵。"
+      },
+      {
+        "t": "le canard",
+        "l": "canard",
+        "m": "那只“鸭子”（刹车怪声）",
+        "n": "孩子俏皮地把开篇像鸭叫一样的刹车异响直接称作“那只鸭子”。"
+      },
+      {
+        "t": "faisait trop de bruit",
+        "l": "bruit",
+        "m": "太吵了、动静太大",
+        "n": "trop de + 无冠词名词 bruit 表“声音过吵”，未完成过去时配合主句过去时。"
+      }
+    ]
+  },
+  "Hugo lui propose de garder la sonnette, mais elle secoue la tête : « Garde-la.": {
+    "notes": [
+      "proposer de + 动词不定式表“提出/提议……”；lui 指女志愿者（于戈想请她把儿子送的车铃自己留着）。",
+      "肯定命令式 Garde-la 中，第一组动词 garder 省去词尾 -s，阴性直宾代词 la 后置并用连字符相连，回指 la sonnette。"
+    ],
+    "words": [
+      {
+        "t": "lui propose de",
+        "l": "proposer",
+        "m": "向她提议……",
+        "n": "lui 指女志愿者；于戈不好意思夺人所爱，提出把车铃留给她。"
+      },
+      {
+        "t": "garder",
+        "l": "garder",
+        "m": "留着、保留下来",
+        "n": "此处指让女志愿者自己保留礼物，与后半句 Garde-la 的归属视角对调。"
+      },
+      {
+        "t": "secoue la tête",
+        "l": "secouer",
+        "m": "摇了摇头",
+        "n": "固定动作表达表婉言谢绝；身体部位 la tête 前用定冠词 la。"
+      },
+      {
+        "t": "Garde-la",
+        "l": "garder",
+        "m": "你留着它吧",
+        "n": "tu 肯定命令式省去 -s，连字符后的阴性代词 la 回指 la sonnette。"
+      }
+    ]
+  },
+  "Ça lui fera plaisir d’entendre un merci qui roule. »": {
+    "notes": [
+      "faire plaisir à quelqu’un de + 动词不定式是“做某事会让某人开心”的地道句式；Ça 是形式主语，真正主语是后面的 d’entendre…，lui 指志愿者的儿子。",
+      "fera 是 faire 的不规则简单将来时，而 un merci qui roule（会骑着跑的“谢谢”）为整篇故事画下温柔诗意的句点。"
+    ],
+    "words": [
+      {
+        "t": "Ça lui fera plaisir",
+        "l": "plaisir",
+        "m": "这一定会让他很开心",
+        "n": "faire plaisir à qqn 的简单将来时（fera），lui 回指她的儿子。"
+      },
+      {
+        "t": "d’entendre",
+        "l": "entendre",
+        "m": "听到",
+        "n": "介词 de（省音 d’）引出真正令儿子高兴的事，与前文形式主语 Ça 呼应。"
+      },
+      {
+        "t": "un merci",
+        "l": "merci",
+        "m": "一声“谢谢”",
+        "n": "感叹词 merci 前加不定冠词 un 名词化，指车铃按响时发出的“谢谢”。"
+      },
+      {
+        "t": "qui roule",
+        "l": "rouler",
+        "m": "会骑着跑的、在轮上滚的",
+        "n": "rouler 指车轮滚动行驶，把装了车铃上路的单车诗意地比作“会跑的谢谢”。"
+      }
+    ]
+  }
+}

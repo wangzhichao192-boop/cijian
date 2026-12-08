@@ -1,0 +1,2805 @@
+{
+  "Dans un petit café, Alice trouve une boîte près de la porte.": {
+    "notes": [
+      "全句用现在时展开故事场景：地点状语前置，主干是 Alice trouve une boîte。",
+      "注意 café 在这里指“咖啡馆”，和后文指饮品“咖啡”的用法不同。"
+    ],
+    "words": [
+      {
+        "t": "un petit café",
+        "l": "café",
+        "m": "一家小咖啡馆",
+        "n": "café 在这里指供人喝咖啡的店面，而非饮品；petit 置于阳性名词前。"
+      },
+      {
+        "t": "trouve",
+        "l": "trouver",
+        "m": "发现；找到",
+        "n": "动词 trouver 的现在时三单，后接具体物品 une boîte，意为无意间发现。"
+      },
+      {
+        "t": "une boîte",
+        "l": "boîte",
+        "m": "一个盒子",
+        "n": "阴性名词，在故事里指咖啡馆专门放顾客遗失物品的失物招领盒。"
+      },
+      {
+        "t": "près de",
+        "l": "près de",
+        "m": "在……附近、靠近",
+        "n": "固定地点介词短语，后接 la porte 说明盒子放在门边显眼位置。"
+      }
+    ]
+  },
+  "Sur la boîte, il y a une phrase : « Vous avez oublié quelque chose ?": {
+    "notes": [
+      "前半分句用 il y a 引出盒子上的字；引号里是贴给客人的问句，用复合过去时问“是不是忘了东西”。",
+      "vous 在这里泛指来咖啡馆的各位顾客，属于礼貌且通用的告示口气。"
+    ],
+    "words": [
+      {
+        "t": "il y a",
+        "l": "il y a",
+        "m": "有（写着）",
+        "n": "法语存在句式，用来引出盒子表面上写着的一句话，中文常意译为“写着”。"
+      },
+      {
+        "t": "une phrase",
+        "l": "phrase",
+        "m": "一句话",
+        "n": "阴性名词，指贴在或写在失物盒上的提示语。"
+      },
+      {
+        "t": "avez oublié",
+        "l": "oublier",
+        "m": "忘记了；落下",
+        "n": "动词 oublier 的复合过去时（avoir + 过去分词），表示此前把东西忘在店里。"
+      },
+      {
+        "t": "quelque chose",
+        "l": "quelque chose",
+        "m": "某样东西；什么东西",
+        "n": "固定不定代词短语，在疑问句中自然译作“什么东西”。"
+      }
+    ]
+  },
+  "Regardez ici ! »": {
+    "notes": [
+      "这是盒子告示的后半句，用 vous 对应的命令式，客气地招呼客人低头往盒子里看。"
+    ],
+    "words": [
+      {
+        "t": "Regardez",
+        "l": "regarder",
+        "m": "看看；请看",
+        "n": "动词 regarder 的第二人称复数命令式，省略主语 vous，用作告示的礼貌提示。"
+      },
+      {
+        "t": "ici",
+        "l": "ici",
+        "m": "这里（盒子里）",
+        "n": "地点副词，指代贴着这句话的失物盒内部。"
+      }
+    ]
+  },
+  "À l’intérieur, elle voit un livre, trois clés et une petite cuillère.": {
+    "notes": [
+      "句首 À l’intérieur 交代视线位置，接着列举 Alice 在盒子里看到的三样失物。",
+      "注意法语并列清单中，前两项用逗号隔开，最后一项前用 et 连接。"
+    ],
+    "words": [
+      {
+        "t": "À l’intérieur",
+        "l": "intérieur",
+        "m": "在里面；盒内",
+        "n": "固定地点表达，指失物盒的内部；阳性名词 intérieur 以元音开头，冠词省音。"
+      },
+      {
+        "t": "voit",
+        "l": "voir",
+        "m": "看见；看到",
+        "n": "动词 voir 的现在时三单，主语 elle 指代 Alice，描写她往盒子里看的结果。"
+      },
+      {
+        "t": "trois clés",
+        "l": "clé",
+        "m": "三把钥匙",
+        "n": "阴性名词 clé 的复数形式，跟在数词 trois 后面加词尾 s。"
+      },
+      {
+        "t": "une petite cuillère",
+        "l": "cuillère",
+        "m": "一把小勺子",
+        "n": "cuillère 为阴性名词，修饰它的 petite 相应采用阴性形式，是后文关键物品。"
+      }
+    ]
+  },
+  "Alice demande au serveur pourquoi il garde cette cuillère.": {
+    "notes": [
+      "这是间接疑问句：demander à quelqu’un + pourquoi 从句，从句保持主谓正常语序，不倒装。",
+      "注意 demander à 表示“向某人询问”，au 是介词 à 与阳性定冠词 le 的缩合。"
+    ],
+    "words": [
+      {
+        "t": "demande au serveur",
+        "l": "demander",
+        "m": "问服务员",
+        "n": "搭配 demander à 表“问某人”；au 是 à + le 缩合，serveur 为阳性。"
+      },
+      {
+        "t": "pourquoi",
+        "l": "pourquoi",
+        "m": "为什么（原因）",
+        "n": "引导间接疑问从句，说明 Alice 好奇服务员留着勺子的原因。"
+      },
+      {
+        "t": "garde",
+        "l": "garder",
+        "m": "留着；保存",
+        "n": "动词 garder 的现在时三单，主语 il 指服务员，意为把这把勺子收留在店里。"
+      },
+      {
+        "t": "cette cuillère",
+        "l": "cuillère",
+        "m": "这把勺子",
+        "n": "指示限定词 cette 配合阴性名词 cuillère，回指上一段盒子里那把小勺。"
+      }
+    ]
+  },
+  "Il répond : « Une cliente l’a apportée de chez elle.": {
+    "notes": [
+      "直接宾语代词 l’ 指代阴性名词 la cuillère，提前放在助动词 a 前，因此过去分词 apportée 加 e 性数配合。",
+      "de chez elle 组合了介词 de（从）与 chez elle（她家里），意思是“从她自己家里”。"
+    ],
+    "words": [
+      {
+        "t": "répond",
+        "l": "répondre",
+        "m": "回答道；回应",
+        "n": "动词 répondre 的现在时三单，主语 il 指服务员，引出他对勺子来历的解释。"
+      },
+      {
+        "t": "Une cliente",
+        "l": "client",
+        "m": "一位女顾客",
+        "n": "client 的阴性形式，说明带勺子来的是一位女性常客。"
+      },
+      {
+        "t": "l’a apportée",
+        "l": "apporter",
+        "m": "带来了它",
+        "n": "复合过去时；前置直宾 l’ 指代阴性 cuillère，故过去分词加阴性尾 e。"
+      },
+      {
+        "t": "de chez elle",
+        "l": "chez",
+        "m": "从她家里",
+        "n": "chez + 重读代词 elle 表“在某人家”，前面加 de 表示起点“从她家”。"
+      }
+    ]
+  },
+  "Elle dit que le café est meilleur avec sa cuillère préférée ! »": {
+    "notes": [
+      "主语 Elle 指那位女顾客，que 引导宾语从句转述她说的话；meilleur 是 bon 的不规则比较级。",
+      "avec 引出她自带的小勺子，préférée 与阴性单数名词 cuillère 配合加 e。"
+    ],
+    "words": [
+      {
+        "t": "dit que",
+        "l": "dire",
+        "m": "说……（转述）",
+        "n": "dire 的现在时三单，连词 que 引出女顾客说过的内容，在法语中不可省略。"
+      },
+      {
+        "t": "le café",
+        "l": "café",
+        "m": "咖啡（饮品）",
+        "n": "这里指杯中喝的咖啡而非第一段的咖啡馆，用定冠词 le 泛指喝到的咖啡。"
+      },
+      {
+        "t": "meilleur",
+        "l": "meilleur",
+        "m": "更好喝；更好的",
+        "n": "形容词 bon 的不规则比较级，与阳性主语 le café 配合，这里特指味道更好。"
+      },
+      {
+        "t": "avec",
+        "l": "avec",
+        "m": "用；配着",
+        "n": "介词 avec 在这里引出使用的器具，说明是用她自带的勺子来搅咖啡。"
+      },
+      {
+        "t": "préférée",
+        "l": "préférer",
+        "m": "最喜欢的",
+        "n": "动词 préférer 的过去分词作形容词，与阴性名词 sa cuillère 配合加 e。"
+      }
+    ]
+  },
+  "Alice trouve cette idée amusante.": {
+    "notes": [
+      "结构 trouver + 名词 + 形容词 表示“觉得某事怎么样”，不同于第一段 trouver une boîte（发现）。",
+      "amusante 与阴性名词 cette idée 保持阴性单数配合。"
+    ],
+    "words": [
+      {
+        "t": "trouve",
+        "l": "trouver",
+        "m": "觉得；认为",
+        "n": "在 trouver + 宾语 + 形容词 结构中表主观感受，区别于第一段的“找到、发现”。"
+      },
+      {
+        "t": "cette idée",
+        "l": "idée",
+        "m": "这个想法",
+        "n": "阴性名词 idée 指女顾客自带专属勺子的点子，用阴性指示词 cette 限定。"
+      },
+      {
+        "t": "amusante",
+        "l": "amusant",
+        "m": "有趣的；好玩的",
+        "n": "形容词 amusant 的阴性形式，作宾语补语修饰阴性名词 idée。"
+      }
+    ]
+  },
+  "Quelques minutes plus tard, une vieille dame entre.": {
+    "notes": [
+      "句首 Quelques minutes plus tard 推进故事情节，引出刚刚提到的那位老太太登场。",
+      "句尾的 entre 是动词 entrer 的变位，别误认成介词 entre（在……之间）。"
+    ],
+    "words": [
+      {
+        "t": "Quelques minutes",
+        "l": "quelque",
+        "m": "几分钟",
+        "n": "quelque 用复数 quelques 修饰复数名词 minutes，表示不多的几分钟。"
+      },
+      {
+        "t": "plus tard",
+        "l": "tard",
+        "m": "以后；之后",
+        "n": "时间比较表达，接在时长 quelques minutes 后面，合译作“过了一会儿”。"
+      },
+      {
+        "t": "une vieille dame",
+        "l": "vieux",
+        "m": "一位老太太",
+        "n": "vieille 是形容词 vieux 的阴性形式，习惯放在阴性名词 dame 之前。"
+      },
+      {
+        "t": "entre",
+        "l": "entrer",
+        "m": "走进来（进门）",
+        "n": "动词 entrer 的现在时三单变位，表走进咖啡馆；注意这里不是介词“在……之间”。"
+      }
+    ]
+  },
+  "Elle cherche sa cuillère, mais elle découvre aussi son livre.": {
+    "notes": [
+      "两个分句由 mais 连接，带出意料之外的小惊喜：本来只找勺子，顺带发现书也忘在这儿了。",
+      "注意主有词性数随被拥有物走：阴性 cuillère 用 sa，阳性 livre 用 son，都指老太太的。"
+    ],
+    "words": [
+      {
+        "t": "cherche",
+        "l": "chercher",
+        "m": "寻找；在找",
+        "n": "动词 chercher 的现在时三单，法语里它直接接宾语，不需要额外加介词。"
+      },
+      {
+        "t": "découvre",
+        "l": "découvrir",
+        "m": "意外发现",
+        "n": "动词 découvrir 的现在时三单，比 voir 更强调原本没料到、突然发现。"
+      },
+      {
+        "t": "aussi",
+        "l": "aussi",
+        "m": "也；还顺带",
+        "n": "副词，放在动词 découvre 后面，呼应第一段盒子里除了勺子还有一本书。"
+      },
+      {
+        "t": "son livre",
+        "l": "livre",
+        "m": "她的书",
+        "n": "livre 是阳性名词，因此虽然主人是老太太，仍要用阳性主有词 son。"
+      }
+    ]
+  },
+  "« J’oublie beaucoup de choses, dit-elle, mais jamais l’heure du café ! »": {
+    "notes": [
+      "插入语 dit-elle 放在直接引语中间，采用法语引语标准的动主倒装。",
+      "后半句省略了重复的主谓 je n’oublie，直接用 mais jamais 形成干脆幽默的对比。"
+    ],
+    "words": [
+      {
+        "t": "J’oublie",
+        "l": "oublier",
+        "m": "我常常忘记",
+        "n": "动词 oublier 的现在时一单，说明老太太平时经常丢三落四的习惯。"
+      },
+      {
+        "t": "beaucoup de choses",
+        "l": "beaucoup",
+        "m": "很多东西",
+        "n": "数量副词 beaucoup 后固定接 de 加无冠词名词，不变成 des。"
+      },
+      {
+        "t": "dit-elle",
+        "l": "dire",
+        "m": "她说（插入语）",
+        "n": "对话中的插入语，固定倒装主语和动词，中间用连字符相连。"
+      },
+      {
+        "t": "jamais",
+        "l": "jamais",
+        "m": "从不；绝不会",
+        "n": "承前省略了 je n’oublie，单独与 mais 连用，强调“但绝不会忘”。"
+      },
+      {
+        "t": "l’heure du café",
+        "l": "heure",
+        "m": "喝咖啡的时间",
+        "n": "du 是 de + le 的缩合，整个短语指每天固定来喝咖啡的钟点。"
+      }
+    ]
+  },
+  "Tout le monde sourit.": {
+    "notes": [
+      "Tout le monde 虽然意为“大家”，在语法上永远视为第三人称单数，所以动词用 sourit。"
+    ],
+    "words": [
+      {
+        "t": "Tout le monde",
+        "l": "tout le monde",
+        "m": "大家；所有人",
+        "n": "固定表达，字面是“整个世界”，在这里指咖啡馆里的所有人，语法上作三单。"
+      },
+      {
+        "t": "sourit",
+        "l": "sourire",
+        "m": "微笑；笑了",
+        "n": "动词 sourire 的现在时三单变位，呼应老太太风趣的话引起的轻松笑声。"
+      }
+    ]
+  },
+  "Avant de partir, Alice vérifie son sac.": {
+    "notes": [
+      "句首用 avant de + 动词原形 表示“做某事之前”，前后主语都是 Alice 才能这样精简连接。",
+      "这一句为结尾的反转埋下伏笔：她特地检查了包，却还是差点落下手机。"
+    ],
+    "words": [
+      {
+        "t": "Avant de partir",
+        "l": "partir",
+        "m": "离开之前",
+        "n": "固定结构 avant de + 不定式，表示动作发生的先后，主语与主句 Alice 一致。"
+      },
+      {
+        "t": "vérifie",
+        "l": "vérifier",
+        "m": "检查；核对",
+        "n": "动词 vérifier 的现在时三单，指离开前清点包里东西是否带齐。"
+      },
+      {
+        "t": "son sac",
+        "l": "sac",
+        "m": "她的包",
+        "n": "阳性名词 sac 搭配阳性主有词 son，即使包的主人 Alice 是女性。"
+      }
+    ]
+  },
+  "Son téléphone est encore sur la table.": {
+    "notes": [
+      "结尾轻轻抖了个包袱：听完老太太爱忘事的故事，Alice 自己也差点把手机落在桌上。",
+      "副词 encore 在这里表状态持续，意思是“仍然、还”，不是“再一次”。"
+    ],
+    "words": [
+      {
+        "t": "Son téléphone",
+        "l": "téléphone",
+        "m": "她的手机",
+        "n": "téléphone 在日常语境中常直接指手机，为阳性名词，故用 son。"
+      },
+      {
+        "t": "encore",
+        "l": "encore",
+        "m": "仍然；还留在",
+        "n": "副词，在这里表示状态未变，手机仍留在桌上没有收进包里。"
+      },
+      {
+        "t": "sur la table",
+        "l": "table",
+        "m": "在桌子上",
+        "n": "介词 sur 表在物体表面上方，点出手机落下的具体位置。"
+      }
+    ]
+  },
+  "Vendredi soir, Hugo invite deux amis à dîner.": {
+    "notes": [
+      "星期前不加定冠词 le，表示具体的“这周五晚上”，而非每周五都如此。",
+      "inviter quelqu’un à + 动词原形 是高频搭配，表示“请某人来做什么”。"
+    ],
+    "words": [
+      {
+        "t": "Vendredi soir",
+        "l": "vendredi",
+        "m": "周五晚上",
+        "n": "不带冠词 le 时指特定的某个周五晚上，直接放在句首作时间状语。"
+      },
+      {
+        "t": "invite",
+        "l": "inviter",
+        "m": "邀请；请",
+        "n": "动词 inviter 的现在时三单，引出后文的受邀对象 deux amis。"
+      },
+      {
+        "t": "deux amis",
+        "l": "ami",
+        "m": "两个朋友",
+        "n": "ami 的复数形式，在后文具体对应前来做客的 Inès 和另一位朋友。"
+      },
+      {
+        "t": "à dîner",
+        "l": "dîner",
+        "m": "来吃晚饭",
+        "n": "inviter à + 不定式 搭配，dîner 这里作动词原形“吃晚饭”，而非名词。"
+      }
+    ]
+  },
+  "Il veut préparer une soupe et un gâteau au chocolat.": {
+    "notes": [
+      "vouloir + 动词原形 表达愿望或计划；法语说做饭备菜常用 préparer。",
+      "食品名后用 au + 食材（à + le 缩合）表示口味或主要配料，如 gâteau au chocolat。"
+    ],
+    "words": [
+      {
+        "t": "veut",
+        "l": "vouloir",
+        "m": "想；打算",
+        "n": "vouloir 的现在时三单，主语 il 指 Hugo，后直接跟不定式 préparer。"
+      },
+      {
+        "t": "préparer",
+        "l": "préparer",
+        "m": "做；准备菜肴",
+        "n": "不定式，在饮食语境中常直接译为“做（某道菜或点心）”。"
+      },
+      {
+        "t": "une soupe",
+        "l": "soupe",
+        "m": "一道汤",
+        "n": "阴性名词，指 Hugo 原计划做的主菜热汤，下文因忘买蔬菜而泡汤。"
+      },
+      {
+        "t": "gâteau au chocolat",
+        "l": "chocolat",
+        "m": "巧克力蛋糕",
+        "n": "法语用介词 à（与 le 缩合为 au）加原料标明甜点口味，不用 de。"
+      }
+    ]
+  },
+  "Mais il lit trop vite sa liste : il achète beaucoup de chocolat et oublie les légumes.": {
+    "notes": [
+      "冒号用来解释前一句的后果：因为看购物清单太急，才出现买多巧克力和漏买蔬菜的乌龙。",
+      "注意 achète 的拼写变化：acheter 在单数人称变位时词干 e 变 è。"
+    ],
+    "words": [
+      {
+        "t": "lit",
+        "l": "lire",
+        "m": "读；看清单",
+        "n": "动词 lire 的现在时三单，这里指 Hugo 匆匆扫了一眼购物清单。"
+      },
+      {
+        "t": "trop vite",
+        "l": "vite",
+        "m": "太快；过于匆忙",
+        "n": "副词 trop（太、过于）修饰副词 vite（快），点出他粗心出错的原因。"
+      },
+      {
+        "t": "sa liste",
+        "l": "liste",
+        "m": "他的购物清单",
+        "n": "阴性名词 liste 指买菜清单，因名词为阴性，主有词用 sa。"
+      },
+      {
+        "t": "achète",
+        "l": "acheter",
+        "m": "买了；买下",
+        "n": "动词 acheter 的现在时三单，词干 e 变为 è 以保持开口发音清晰。"
+      },
+      {
+        "t": "beaucoup de chocolat",
+        "l": "beaucoup",
+        "m": "很多巧克力",
+        "n": "数量副词 beaucoup 后固定接 de，不带部分冠词 du。"
+      },
+      {
+        "t": "oublie les légumes",
+        "l": "légume",
+        "m": "忘了买蔬菜",
+        "n": "oublier 后接定冠词 les légumes，指清单上原定要买来做汤的那批蔬菜。"
+      }
+    ]
+  },
+  "Quand ses amis arrivent, le gâteau est prêt, mais la soupe n’existe pas.": {
+    "notes": [
+      "Quand 引导时间状语从句，后半句用 mais 形成鲜明反差：蛋糕做好了，汤却压根没影子。",
+      "prêt 表示准备好了；la soupe n’existe pas（汤不存在）是幽默说法，指根本没做出汤。"
+    ],
+    "words": [
+      {
+        "t": "Quand",
+        "l": "quand",
+        "m": "当……的时候",
+        "n": "连词，引导时间状语从句，交代两位朋友准时到达 Hugo 家的时间点。"
+      },
+      {
+        "t": "arrivent",
+        "l": "arriver",
+        "m": "到达；来到",
+        "n": "动词 arriver 的现在时三复变位，与复数主语 ses amis 配合。"
+      },
+      {
+        "t": "est prêt",
+        "l": "prêt",
+        "m": "做好了；准备好了",
+        "n": "形容词 prêt 与阳性主语 le gâteau 配合，在烹饪语境指食物已经做好。"
+      },
+      {
+        "t": "n’existe pas",
+        "l": "ne…pas",
+        "m": "不存在；压根没有",
+        "n": "否定结构 ne…pas 夹住动词 exister，幽默地表达汤完全没有做出来。"
+      }
+    ]
+  },
+  "Hugo est un peu gêné.": {
+    "notes": [
+      "主系表结构简洁点出 Hugo 请客却没做好主菜的窘迫心情。"
+    ],
+    "words": [
+      {
+        "t": "un peu",
+        "l": "peu",
+        "m": "有点儿；稍微",
+        "n": "固定程度副词短语，修饰形容词 gêné，表示轻微的不好意思。"
+      },
+      {
+        "t": "gêné",
+        "l": "gêné",
+        "m": "尴尬的；不好意思",
+        "n": "形容词，与阳性主语 Hugo 配合，描写他发现没汤可端时的窘态。"
+      }
+    ]
+  },
+  "« On peut commencer par le dessert », propose Inès.": {
+    "notes": [
+      "口语和日常对话中 on 常代替 nous 表示“我们”，动词按第三人称单数变位（peut）。",
+      "commencer par + 名词 表示“先从某事开始”，引语后的 propose Inès 用动主倒装。"
+    ],
+    "words": [
+      {
+        "t": "On peut",
+        "l": "pouvoir",
+        "m": "我们可以",
+        "n": "on 在对话中指 Hugo 和两位朋友，配 pouvoir 三单 peut 提建议。"
+      },
+      {
+        "t": "commencer par",
+        "l": "commencer",
+        "m": "从……开始；先吃",
+        "n": "固定搭配，介词 par 引出最先进行的一项，这里指打破常规先吃甜点。"
+      },
+      {
+        "t": "le dessert",
+        "l": "dessert",
+        "m": "甜点（蛋糕）",
+        "n": "阳性名词，具体指 Hugo 已经烤好的巧克力蛋糕。"
+      },
+      {
+        "t": "propose",
+        "l": "proposer",
+        "m": "提议说；建议",
+        "n": "动词 proposer 的现在时三单，位于引语后与主语 Inès 倒装。"
+      }
+    ]
+  },
+  "Les trois amis mangent donc une petite part de gâteau avant de sortir ensemble.": {
+    "notes": [
+      "副词 donc 承接上句 Inès 的提议表示“于是”；une petite part 是一小份，part 为阴性名词。",
+      "avant de sortir 采用 avant de + 动词原形 结构，表示“出门之前”。"
+    ],
+    "words": [
+      {
+        "t": "donc",
+        "l": "donc",
+        "m": "于是；因此",
+        "n": "连接副词，放在动词 mangent 后，顺承大家接受先吃甜点的提议。"
+      },
+      {
+        "t": "une petite part",
+        "l": "part",
+        "m": "一小块；一小份",
+        "n": "阴性名词 part 指切下来的一份食物，后接 de gâteau 表示“一块蛋糕”。"
+      },
+      {
+        "t": "avant de sortir",
+        "l": "sortir",
+        "m": "在出门之前",
+        "n": "固定结构 avant de + 不定式，表示先垫点蛋糕再出门去买做汤的蔬菜。"
+      },
+      {
+        "t": "ensemble",
+        "l": "ensemble",
+        "m": "一起；结伴",
+        "n": "副词，修饰 sortir，说明三个人结伴出门而非 Hugo 独自去买菜。"
+      }
+    ]
+  },
+  "Au marché du quartier, ils choisissent des carottes et des pommes de terre.": {
+    "notes": [
+      "choisissent 是第二组规则动词 choisir 的三复变位，复数人称词干带 -iss-。",
+      "pommes de terre 是固定复合名词“土豆”，字面意为“地里的苹果”。"
+    ],
+    "words": [
+      {
+        "t": "Au marché",
+        "l": "marché",
+        "m": "在市场里",
+        "n": "au 是 à + le 的缩合，marché 指露天菜市场或农贸市场。"
+      },
+      {
+        "t": "du quartier",
+        "l": "quartier",
+        "m": "街区的；附近的",
+        "n": "du 是 de + le 缩合，quartier 指居住的社区街区，限定市场的位置。"
+      },
+      {
+        "t": "choisissent",
+        "l": "choisir",
+        "m": "挑选；选购",
+        "n": "第二组动词 choisir 的现在时三复，词干加 -iss-，主语 ils 指三位朋友。"
+      },
+      {
+        "t": "des carottes",
+        "l": "carotte",
+        "m": "一些胡萝卜",
+        "n": "复数不定冠词 des 加 carotte 复数，指买来做汤的食材之一。"
+      },
+      {
+        "t": "pommes de terre",
+        "l": "pomme",
+        "m": "土豆；马铃薯",
+        "n": "固定复合词，字面是“地之苹果”，法语里用来指土豆，复数只变 pommes。"
+      }
+    ]
+  },
+  "De retour chez Hugo, chacun prépare quelque chose.": {
+    "notes": [
+      "De retour 是简练的无动词短语，放在句首表示“回到某地后”，省去了完整的从句。",
+      "不定代词 chacun（每个人）永远作第三人称单数，因此动词用 prépare。"
+    ],
+    "words": [
+      {
+        "t": "De retour",
+        "l": "retour",
+        "m": "回来后；回到",
+        "n": "固定介词短语，后接 chez Hugo 表示三人买完菜回到 Hugo 家。"
+      },
+      {
+        "t": "chacun",
+        "l": "chacun",
+        "m": "每个人；各自",
+        "n": "阳性单数不定代词，指代三位朋友各自负责一部分分工，动词用三单。"
+      },
+      {
+        "t": "prépare",
+        "l": "préparer",
+        "m": "准备；动手做",
+        "n": "动词 préparer 的现在时三单，与单数主语 chacun 配合。"
+      },
+      {
+        "t": "quelque chose",
+        "l": "quelque chose",
+        "m": "一些东西；那份活",
+        "n": "不定代词短语，在这里指每个人各自分担一项备菜任务。"
+      }
+    ]
+  },
+  "La soupe est enfin prête à neuf heures.": {
+    "notes": [
+      "prête 与阴性主语 la soupe 配合加 e，注意这里是形容词 prêt 的阴性，不是动词 prêter（借出）。",
+      "法语说几点钟用 à + 数词 + heure(s)，九点是复数所以 heures 加 s。"
+    ],
+    "words": [
+      {
+        "t": "enfin",
+        "l": "enfin",
+        "m": "终于；总算",
+        "n": "副词，呼应前面忘买菜又出门现买的一番折腾，带出如释重负的语气。"
+      },
+      {
+        "t": "prête",
+        "l": "prêter",
+        "m": "做好了；准备好了",
+        "n": "形容词 prêt 的阴性形式，与阴性主语 la soupe 配合；此处不是动词“借出”。"
+      },
+      {
+        "t": "à neuf heures",
+        "l": "heure",
+        "m": "在九点钟",
+        "n": "介词 à 引出具体钟点，超过一点时 heure 要用复数 heures。"
+      }
+    ]
+  },
+  "« C’est un dîner à l’envers, dit Hugo.": {
+    "notes": [
+      "à l’envers 点题，呼应文章标题，幽默地形容这顿先吃甜点、九点才喝汤的倒序晚餐。"
+    ],
+    "words": [
+      {
+        "t": "un dîner",
+        "l": "dîner",
+        "m": "一顿晚餐",
+        "n": "这里 dîner 作阳性名词使用，区别于第一段 inviter à dîner 中的动词用法。"
+      },
+      {
+        "t": "à l’envers",
+        "l": "envers",
+        "m": "反过来的；颠倒的",
+        "n": "固定短语，指顺序与常规相反（先甜点后正餐），也点出文章标题。"
+      },
+      {
+        "t": "dit Hugo",
+        "l": "dire",
+        "m": "Hugo 说（插入语）",
+        "n": "引语插入语，采用动词在前、主语在后的标准倒装语序。"
+      }
+    ]
+  },
+  "Mais c’est plus amusant de cuisiner ensemble ! »": {
+    "notes": [
+      "句型 C’est + 形容词 + de + 动词原形 非常常用，用来评价做某件事的感受，此处 c’ 是形式主语。",
+      "plus + 形容词 构成比较级，暗指比起一个人按部就班做饭，一起下厨更开心。"
+    ],
+    "words": [
+      {
+        "t": "c’est",
+        "l": "être",
+        "m": "这是……的",
+        "n": "非人称评价句型 C’est + 形容词 + de + 不定式 的开头，真实主语在后面的不定式。"
+      },
+      {
+        "t": "plus amusant",
+        "l": "amusant",
+        "m": "更有趣的",
+        "n": "副词 plus 加形容词构成比较级，句型用中性 ce 作主语，故形容词用阳性单数。"
+      },
+      {
+        "t": "de cuisiner",
+        "l": "cuisiner",
+        "m": "做饭；下厨",
+        "n": "介词 de 引出 C’est + 形容词 的真正主语，动词 cuisiner 强调烹饪做菜过程。"
+      },
+      {
+        "t": "ensemble",
+        "l": "ensemble",
+        "m": "一起；共同",
+        "n": "副词，点明这顿“反过来”的晚餐反而更有乐趣的核心原因。"
+      }
+    ]
+  },
+  "Cette fois, personne n’a besoin de dessert.": {
+    "notes": [
+      "personne 与 ne 配合构成否定主语“没有人”，注意这里不是 une personne（一个人）。",
+      "avoir besoin de 表示“需要”，整句幽默点出这次谁都不需要饭后甜点了。"
+    ],
+    "words": [
+      {
+        "t": "Cette fois",
+        "l": "fois",
+        "m": "这一次",
+        "n": "阴性名词 fois 搭配阴性指示词 cette，指吃完热汤之后的这个时刻。"
+      },
+      {
+        "t": "personne",
+        "l": "personne",
+        "m": "没有人；谁都不",
+        "n": "否定代词作主语，与后面的 n’ 呼应表全否定，不带冠词，别和“一个人”混淆。"
+      },
+      {
+        "t": "n’a besoin de",
+        "l": "avoir besoin de",
+        "m": "不需要",
+        "n": "固定短语 avoir besoin de 的否定形式，因前有 personne，不再加 pas。"
+      },
+      {
+        "t": "dessert",
+        "l": "dessert",
+        "m": "甜点（省略冠词）",
+        "n": "承接前文，大家一开始就吃过蛋糕，所以饭后自然不需要甜点，泛指省冠词。"
+      }
+    ]
+  },
+  "Depuis une semaine, Inès ne va plus à l’université à vélo.": {
+    "notes": [
+      "depuis + 时间段 搭配现在时，表示从过去某时开始一直持续到现在的状态。",
+      "ne…plus 意为“不再”，说明她原本是骑车上学的，一周前才停下来。"
+    ],
+    "words": [
+      {
+        "t": "Depuis une semaine",
+        "l": "depuis",
+        "m": "一周以来",
+        "n": "介词 depuis 引出持续至今的时长，在法语里配现在时而不是过去时。"
+      },
+      {
+        "t": "ne va plus",
+        "l": "ne…plus",
+        "m": "不再去",
+        "n": "否定短语 ne…plus 夹住动词 aller 的三单变位 va，表示原有习惯已经中断。"
+      },
+      {
+        "t": "à l’université",
+        "l": "université",
+        "m": "去大学",
+        "n": "aller à + 地点表目的地，阴性名词 université 以元音开头，冠词省音为 l’。"
+      },
+      {
+        "t": "à vélo",
+        "l": "vélo",
+        "m": "骑自行车",
+        "n": "表交通方式的常用搭配，骑车、步行等非封闭跨乘方式习惯用介词 à。"
+      }
+    ]
+  },
+  "Ses freins ont un problème et elle ne sait pas les réparer.": {
+    "notes": [
+      "savoir + 动词原形 表示“懂得、会做某项技能”，这里否定表示不会修车。",
+      "直宾代词 les 指代前文复数名词 ses freins（刹车），放在不定式 réparer 之前。"
+    ],
+    "words": [
+      {
+        "t": "Ses freins",
+        "l": "frein",
+        "m": "她的刹车",
+        "n": "阳性名词 frein 常用复数指自行车前后刹车，配复数主有词 ses。"
+      },
+      {
+        "t": "ont un problème",
+        "l": "problème",
+        "m": "出了问题",
+        "n": "avoir 三复变位 ont 配合复数主语 ses freins，字面为“有个问题”。"
+      },
+      {
+        "t": "ne sait pas",
+        "l": "savoir",
+        "m": "不会；不知道怎么",
+        "n": "savoir 接不定式时表掌握某项技能，此处为现在时三单否定。"
+      },
+      {
+        "t": "les réparer",
+        "l": "le",
+        "m": "修理它们（刹车）",
+        "n": "les 在这里不是冠词，而是直接宾语代词，指代前文的 ses freins，置于不定式前。"
+      }
+    ]
+  },
+  "Elle prend le bus, mais le trajet est long.": {
+    "notes": [
+      "prendre + 公共交通工具 表示“乘坐”，与上句骑车（à vélo）形成对照。",
+      "trajet 特指从出发地到目的地的单程路途，说明坐公交耗时较长。"
+    ],
+    "words": [
+      {
+        "t": "prend le bus",
+        "l": "prendre",
+        "m": "坐公交车",
+        "n": "动词 prendre 的三单变位，在交通语境下配定冠词加车种表示“乘坐”。"
+      },
+      {
+        "t": "le trajet",
+        "l": "trajet",
+        "m": "这段路程；通勤",
+        "n": "阳性名词，指从家到大学的一趟行程，常用来评价路上耗时或距离。"
+      },
+      {
+        "t": "long",
+        "l": "long",
+        "m": "漫长的；费时的",
+        "n": "形容词，与阳性主语 le trajet 配合，在这里指坐公交花的时间长。"
+      }
+    ]
+  },
+  "Jeudi, elle lit sur son téléphone qu’un atelier gratuit pour apprendre à réparer son vélo va avoir lieu samedi matin.": {
+    "notes": [
+      "句子较长但主干清晰：elle lit qu’un atelier va avoir lieu（她看到一个工作坊将要举行），中间的 pour apprendre… 说明工作坊目的。",
+      "va avoir lieu 是最近将来时（aller + 不定式），表达即将到来的周六活动。"
+    ],
+    "words": [
+      {
+        "t": "lit",
+        "l": "lire",
+        "m": "读到；看到消息",
+        "n": "动词 lire 的现在时三单，指她在手机屏幕上刷到了一则活动信息。"
+      },
+      {
+        "t": "qu’un atelier gratuit",
+        "l": "atelier",
+        "m": "一个免费工作坊",
+        "n": "连词 que 省音引出宾语从句；atelier 指动手实践类工作坊，gratuit 意为免费。"
+      },
+      {
+        "t": "pour apprendre à",
+        "l": "apprendre",
+        "m": "为了学习去……",
+        "n": "pour 引出目的；apprendre 后接不定式必须带介词 à。"
+      },
+      {
+        "t": "va avoir lieu",
+        "l": "avoir lieu",
+        "m": "将要举行",
+        "n": "最近将来时 va 加短语 avoir lieu（举行），主语是前面的 un atelier。"
+      },
+      {
+        "t": "samedi matin",
+        "l": "samedi",
+        "m": "周六上午",
+        "n": "不带冠词表示即将到来的这个周六上午，作时间状语。"
+      }
+    ]
+  },
+  "Elle décide d’aller à cet atelier.": {
+    "notes": [
+      "décider 后接动词原形要加介词 de（遇元音省音为 d’）：décider de faire quelque chose。",
+      "阳性单数名词 atelier 以元音开头，所以指示限定词用 cet 而不用 ce。"
+    ],
+    "words": [
+      {
+        "t": "décide",
+        "l": "décider",
+        "m": "决定；下定决心",
+        "n": "动词 décider 的现在时三单，后接 de + 不定式表达决定的具体行动。"
+      },
+      {
+        "t": "d’aller",
+        "l": "aller",
+        "m": "去（参加活动）",
+        "n": "介词 de 在元音前省音为 d’，搭配 aller à 表示去往某个活动地点。"
+      },
+      {
+        "t": "cet atelier",
+        "l": "atelier",
+        "m": "这个工作坊",
+        "n": "atelier 为元音开头的阳性名词，故指示词 ce 改用 cet 以便连诵。"
+      }
+    ]
+  },
+  "L’atelier a lieu dans une salle près de la bibliothèque.": {
+    "notes": [
+      "与上段预告时的 va avoir lieu 呼应，周六当天直接用现在时 a lieu 交代举办地点。"
+    ],
+    "words": [
+      {
+        "t": "L’atelier",
+        "l": "atelier",
+        "m": "这个工作坊",
+        "n": "上文已经提过，这里改用定冠词并省音，特指这场免费修车工作坊。"
+      },
+      {
+        "t": "a lieu",
+        "l": "avoir lieu",
+        "m": "举行；举办",
+        "n": "固定表达 avoir lieu 的现在时三单，用于说明活动在何地或何时举行。"
+      },
+      {
+        "t": "une salle",
+        "l": "salle",
+        "m": "一个房间；教室",
+        "n": "阴性名词，在校园语境中常指活动室、教室或专用房间。"
+      },
+      {
+        "t": "près de",
+        "l": "près de",
+        "m": "在……附近",
+        "n": "地点介词短语，后接 la bibliothèque 标明这个房间在图书馆旁边。"
+      }
+    ]
+  },
+  "Deux étudiants sont là pour aider les autres.": {
+    "notes": [
+      "être là pour + 动词原形 意思是“在场专门做某事”，les autres 指代前来参加工作坊的其他同学。"
+    ],
+    "words": [
+      {
+        "t": "Deux étudiants",
+        "l": "étudiant",
+        "m": "两名学生志愿者",
+        "n": "复数名词，指负责指导修车的两位学生，其中包括下文发言的 Amina。"
+      },
+      {
+        "t": "sont là",
+        "l": "là",
+        "m": "在那里；在场",
+        "n": "être 的三复变位 sont 配地点副词 là，表示他们在工作坊现场负责接待。"
+      },
+      {
+        "t": "pour aider",
+        "l": "aider",
+        "m": "来帮忙；帮助",
+        "n": "介词 pour 加动词原形引出目的，说明这两位学生在场的作用。"
+      },
+      {
+        "t": "les autres",
+        "l": "autre",
+        "m": "其他人（参与者）",
+        "n": "定冠词 les 加 autres 作代词使用，泛指来修车的其他参与者。"
+      }
+    ]
+  },
+  "« Nous disposons de deux heures, explique Amina.": {
+    "notes": [
+      "disposer de 是固定动词搭配，意为“拥有……可供使用”，注意必须带介词 de，区别于直接及物的 disposer（摆放）。"
+    ],
+    "words": [
+      {
+        "t": "disposons de",
+        "l": "disposer de",
+        "m": "拥有……可用",
+        "n": "固定结构 disposer de 的一复变位，表示手里有可供支配的时间或资源。"
+      },
+      {
+        "t": "deux heures",
+        "l": "heure",
+        "m": "两个小时",
+        "n": "指这场修车工作坊的总时长，数词大于一，heure 加复数词尾 s。"
+      },
+      {
+        "t": "explique",
+        "l": "expliquer",
+        "m": "解释说；说明",
+        "n": "动词 expliquer 的现在时三单，作为引语插入语与主语 Amina 倒装。"
+      }
+    ]
+  },
+  "Les outils sont à votre disposition, mais nous allons travailler ensemble. »": {
+    "notes": [
+      "être à la disposition de / à votre disposition 是固定表达，意为“可供你们使用”，与上句 disposer de 同源呼应。",
+      "后半句用最近将来时 nous allons travailler 点明核心规则：不是代修，而是大家一起动手。"
+    ],
+    "words": [
+      {
+        "t": "Les outils",
+        "l": "outil",
+        "m": "这些修车工具",
+        "n": "阳性名词 outil 的复数形式，指现场备好的扳手、打气筒等修车工具。"
+      },
+      {
+        "t": "sont à votre disposition",
+        "l": "être à la disposition de",
+        "m": "可供你们使用",
+        "n": "固定表达，把 la 换成 votre，礼貌告知大家可随意取用现场工具。"
+      },
+      {
+        "t": "allons travailler",
+        "l": "travailler",
+        "m": "将要一起动手",
+        "n": "最近将来时（aller 一复 + 不定式），这里的 travailler 指动手修车。"
+      },
+      {
+        "t": "ensemble",
+        "l": "ensemble",
+        "m": "一起；共同",
+        "n": "副词，强调志愿者不会包办代替，参与者必须共同动手。"
+      }
+    ]
+  },
+  "Inès pensait simplement donner son vélo aux étudiants et revenir plus tard.": {
+    "notes": [
+      "pensait 用未完成过去时，表达她“原本心里是这样以为的”，与眼下听到的规则形成反差。",
+      "penser + 动词原形（donner… et revenir…）表示“原本打算做某事”。"
+    ],
+    "words": [
+      {
+        "t": "pensait",
+        "l": "penser",
+        "m": "原本以为；本打算",
+        "n": "penser 的未完成过去时三单，用来描写她来工作坊之前的原有想法。"
+      },
+      {
+        "t": "simplement",
+        "l": "simplement",
+        "m": "只是；简简单单地",
+        "n": "副词，突出她原先把事情想得太省事，以为放下车就行。"
+      },
+      {
+        "t": "donner son vélo aux étudiants",
+        "l": "donner",
+        "m": "把车交给学生们",
+        "n": "结构 donner qqch à qqn；aux 是 à + les 缩合，指交给那两位志愿者。"
+      },
+      {
+        "t": "revenir plus tard",
+        "l": "revenir",
+        "m": "过一会儿再回来",
+        "n": "与 donner 并列受 pensait 支配，指修好后再回来取车。"
+      }
+    ]
+  },
+  "Elle comprend qu’elle va faire le travail avec eux.": {
+    "notes": [
+      "从句用最近将来时 va faire，体现她刚刚意识到接下来要亲自动手修车。",
+      "重读人称代词 eux 跟在介词 avec 后面，指代上文那两位学生志愿者。"
+    ],
+    "words": [
+      {
+        "t": "comprend",
+        "l": "comprendre",
+        "m": "明白；意识到",
+        "n": "动词 comprendre 的现在时三单，写出她听完 Amina 解释后的恍然大悟。"
+      },
+      {
+        "t": "va faire",
+        "l": "faire",
+        "m": "将要做；要动手",
+        "n": "最近将来时，表示她马上要投入接下来的修车操作。"
+      },
+      {
+        "t": "le travail",
+        "l": "travail",
+        "m": "这项活；修车工作",
+        "n": "阳性名词，在这里特指修理自己自行车这件事，不是泛指职业工作。"
+      },
+      {
+        "t": "avec eux",
+        "l": "eux",
+        "m": "和他们一起",
+        "n": "重读人称代词 eux 用于介词 avec 后，指代工作坊的两名学生志愿者。"
+      }
+    ]
+  },
+  "Amina lui montre d’abord comment régler les freins.": {
+    "notes": [
+      "间接宾语代词 lui 置于动词 montre 前，指代 Inès（向她展示）；间宾 lui 男女通用。",
+      "comment + 动词原形 表示“怎么去做某事”，表达简洁自然。"
+    ],
+    "words": [
+      {
+        "t": "lui",
+        "l": "lui",
+        "m": "向她（指 Inès）",
+        "n": "第三人称单数间宾代词，替代 à Inès；注意间宾 lui 不分男女，此处指女性。"
+      },
+      {
+        "t": "montre",
+        "l": "montrer",
+        "m": "展示；示范",
+        "n": "动词 montrer 的现在时三单，搭配 montrer qqch à qqn，指一步步做示范。"
+      },
+      {
+        "t": "d’abord",
+        "l": "d'abord",
+        "m": "首先；先",
+        "n": "时间顺序副词，与后文的 Ensuite（接着）呼应，梳理修车步骤。"
+      },
+      {
+        "t": "comment régler",
+        "l": "régler",
+        "m": "怎样调节",
+        "n": "comment 加不定式表方法；régler 在机械语境中指调校、调准零件。"
+      },
+      {
+        "t": "les freins",
+        "l": "frein",
+        "m": "自行车刹车",
+        "n": "阳性复数名词，呼应第一段提到出故障的自行车刹车。"
+      }
+    ]
+  },
+  "Inès regarde, puis essaie.": {
+    "notes": [
+      "短句连用两个动作，节奏干脆地写出“先看示范、再自己上手”的学习过程。"
+    ],
+    "words": [
+      {
+        "t": "regarde",
+        "l": "regarder",
+        "m": "看；观察示范",
+        "n": "动词 regarder 的现在时三单，指 Inès 认真看 Amina 的示范动作。"
+      },
+      {
+        "t": "puis",
+        "l": "puis",
+        "m": "然后；接着",
+        "n": "时间连接副词，串联前后两个紧接发生的动作。"
+      },
+      {
+        "t": "essaie",
+        "l": "essayer",
+        "m": "尝试；试着做",
+        "n": "动词 essayer 的现在时三单，词干中 y 在不发音 e 前变为 i。"
+      }
+    ]
+  },
+  "Elle ne réussit pas tout de suite.": {
+    "notes": [
+      "ne…pas 否定动词 réussir，配合句尾 tout de suite，表示“没有一下子就成功”，而非彻底失败。"
+    ],
+    "words": [
+      {
+        "t": "Elle",
+        "l": "elle",
+        "m": "她（指 Inès）",
+        "n": "承接上句主语 Inès，说明她刚开始上手调刹车时并不顺利。"
+      },
+      {
+        "t": "ne réussit pas",
+        "l": "réussir",
+        "m": "没有成功",
+        "n": "第二组动词 réussir 的现在时三单否定式，描述初次尝试的结果。"
+      },
+      {
+        "t": "tout de suite",
+        "l": "tout de suite",
+        "m": "马上；一下子",
+        "n": "固定时间副词短语，放在否定句末表部分否定：第一次没立刻做成。"
+      }
+    ]
+  },
+  "Amina explique encore une fois, mais laisse Inès essayer.": {
+    "notes": [
+      "laisser + 某人 + 动词原形 表示“让某人自己去做”，体现 Amina 鼓励她独立掌握技能的耐心。"
+    ],
+    "words": [
+      {
+        "t": "explique",
+        "l": "expliquer",
+        "m": "讲解；解释",
+        "n": "动词 expliquer 的现在时三单，指 Amina 再次口头说明调刹车的要领。"
+      },
+      {
+        "t": "encore une fois",
+        "l": "encore",
+        "m": "再一次；又一遍",
+        "n": "固定表达，这里的 encore 意为“再、又”，区别于“仍然”。"
+      },
+      {
+        "t": "laisse Inès essayer",
+        "l": "laisser",
+        "m": "让 Inès 自己尝试",
+        "n": "结构 laisser + 某人 + 不定式，表示放手不代劳，让对方亲自动手。"
+      }
+    ]
+  },
+  "Cette fois, Inès réussit à régler les freins.": {
+    "notes": [
+      "réussir 后接动词原形必须用介词 à（réussir à faire quelque chose），表示“成功做成某事”。"
+    ],
+    "words": [
+      {
+        "t": "Cette fois",
+        "l": "fois",
+        "m": "这一次",
+        "n": "与上句“没有马上成功”形成对比，指听完第二次讲解后的尝试。"
+      },
+      {
+        "t": "réussit à",
+        "l": "réussir à + infinitif",
+        "m": "成功做到",
+        "n": "固定结构 réussir à + 不定式，表示经过努力顺利达成某项操作。"
+      },
+      {
+        "t": "régler les freins",
+        "l": "régler",
+        "m": "调好刹车",
+        "n": "不定式短语作 réussit à 的补语，说明刹车故障终于解决。"
+      }
+    ]
+  },
+  "Ensuite, elle prend une pompe et apprend à gonfler les pneus.": {
+    "notes": [
+      "Ensuite 承接前文的 d’abord，引入修车的第二步；apprendre à + 动词原形 再次复现“学习做某事”。"
+    ],
+    "words": [
+      {
+        "t": "Ensuite",
+        "l": "ensuite",
+        "m": "接着；随后",
+        "n": "顺序副词，承接前文调好刹车，过渡到下一个修车步骤。"
+      },
+      {
+        "t": "prend une pompe",
+        "l": "pompe",
+        "m": "拿起打气筒",
+        "n": "prendre 这里指用手拿起工具；阴性名词 pompe 在修车语境中指打气筒。"
+      },
+      {
+        "t": "apprend à",
+        "l": "apprendre",
+        "m": "学习去……",
+        "n": "动词 apprendre 的现在时三单，后接动作必须带介词 à。"
+      },
+      {
+        "t": "gonfler les pneus",
+        "l": "gonfler",
+        "m": "给轮胎打气",
+        "n": "动词 gonfler 意为充气、使鼓起；阳性名词 pneu 的复数直接加 s。"
+      }
+    ]
+  },
+  "Avant de partir, elle essaie son vélo dans la cour, avec Amina.": {
+    "notes": [
+      "essaie 在这里带直接宾语 son vélo，意思是“试用、试骑”，检验刚修好的车能不能正常上路。",
+      "注意 la cour（院子、庭院）是阴性且末尾无 s，别与下段的 cours（课）混淆。"
+    ],
+    "words": [
+      {
+        "t": "Avant de partir",
+        "l": "partir",
+        "m": "离开之前",
+        "n": "固定结构 avant de + 不定式，指离开工作坊之前先测试一下。"
+      },
+      {
+        "t": "essaie son vélo",
+        "l": "essayer",
+        "m": "试骑她的自行车",
+        "n": "essayer 后接具体物品表示试用、试骑，检验刹车和胎压是否正常。"
+      },
+      {
+        "t": "dans la cour",
+        "l": "cour",
+        "m": "在院子里",
+        "n": "阴性名词 cour 指建筑外的庭院或空地，拼写无末尾 s，别与“课”混淆。"
+      }
+    ]
+  },
+  "Elle peut enfin rentrer chez elle à vélo.": {
+    "notes": [
+      "rentrer chez elle 表示“回她自己家”，与开头“一周来不能骑车去大学”形成圆满呼应。"
+    ],
+    "words": [
+      {
+        "t": "peut",
+        "l": "pouvoir",
+        "m": "能够；可以",
+        "n": "动词 pouvoir 的现在时三单，后接原形 rentrer，体现修好车后的自由。"
+      },
+      {
+        "t": "enfin",
+        "l": "enfin",
+        "m": "终于；总算",
+        "n": "副词，呼应她一周只能挤公交的烦恼，点出修成后的喜悦。"
+      },
+      {
+        "t": "rentrer chez elle",
+        "l": "rentrer",
+        "m": "回她自己家",
+        "n": "动词 rentrer 专门指返回原处或回家，常与 chez + 重读代词搭配。"
+      },
+      {
+        "t": "à vélo",
+        "l": "vélo",
+        "m": "骑自行车",
+        "n": "方式状语，说明这次不用推车也不用坐公交，可以直接骑回去。"
+      }
+    ]
+  },
+  "Le prochain atelier aura lieu dans un mois.": {
+    "notes": [
+      "aura lieu 是 avoir lieu 的简单将来时；dans + 时间段 放在将来语境里表示“在……之后”，不是“在……里面”。"
+    ],
+    "words": [
+      {
+        "t": "Le prochain atelier",
+        "l": "prochain",
+        "m": "下一次工作坊",
+        "n": "prochain 放在名词前多表示顺序上的“下一个”，与阳性 atelier 配合。"
+      },
+      {
+        "t": "aura lieu",
+        "l": "avoir lieu",
+        "m": "将会举行",
+        "n": "固定短语 avoir lieu 的简单将来时三单，预告未来的活动安排。"
+      },
+      {
+        "t": "dans un mois",
+        "l": "dans",
+        "m": "一个月之后",
+        "n": "介词 dans 后接时长配合将来时，表示从现在算起“过多久以后”。"
+      }
+    ]
+  },
+  "Inès veut revenir pour apprendre d’autres choses.": {
+    "notes": [
+      "在复数名词前有形容词 autres 时，不定冠词 des 要缩简成 de（元音前省音为 d’），即 d’autres choses。"
+    ],
+    "words": [
+      {
+        "t": "veut revenir",
+        "l": "revenir",
+        "m": "想再来一次",
+        "n": "vouloir 的三单变位加原形 revenir（再来、回来），体现她收获很大。"
+      },
+      {
+        "t": "pour apprendre",
+        "l": "apprendre",
+        "m": "为了学习",
+        "n": "介词 pour 加动词原形表目的，说明她下次再来的动机。"
+      },
+      {
+        "t": "d’autres choses",
+        "l": "autre",
+        "m": "其他东西；别的技能",
+        "n": "复数名词前有前置形容词 autres 时，des 简化为 d’，指其他修车知识。"
+      }
+    ]
+  },
+  "Pour le moment, elle note sur son téléphone ce qu’elle a fait aujourd’hui.": {
+    "notes": [
+      "ce que 是关系代词短语，意为“所……的事情”，在从句中作 a fait 的直接宾语，省音为 ce qu’。",
+      "主句用现在时 note，从句用复合过去时 a fait，区分“现在记录”和“今天已经做完的操作”。"
+    ],
+    "words": [
+      {
+        "t": "Pour le moment",
+        "l": "pour le moment",
+        "m": "眼下；目前",
+        "n": "固定时间短语，对比一个月后的下次活动，拉回到当下的做法。"
+      },
+      {
+        "t": "note",
+        "l": "noter",
+        "m": "记下；做笔记",
+        "n": "动词 noter 的现在时三单，指她在手机里记下修车步骤以免遗忘。"
+      },
+      {
+        "t": "ce qu’elle a fait",
+        "l": "que",
+        "m": "她做过的事情",
+        "n": "ce que 引导名词性从句作 note 的宾语，a fait 为 faire 的复合过去时。"
+      },
+      {
+        "t": "aujourd’hui",
+        "l": "aujourd'hui",
+        "m": "今天（当天）",
+        "n": "时间副词，指这个周六上午参加工作坊的当天。"
+      }
+    ]
+  },
+  "Le lundi suivant, elle prend son vélo pour aller en cours.": {
+    "notes": [
+      "aller en cours 是固定校园表达，意为“去上课”，名词 cours 前不加冠词。",
+      "这里 prend son vélo 指“骑上自己的自行车出门”，与前文 prend le bus 同用 prendre 表选用交通工具。"
+    ],
+    "words": [
+      {
+        "t": "Le lundi suivant",
+        "l": "suivant",
+        "m": "接下来的那个周一",
+        "n": "形容词 suivant 置于星期后，特指工作坊周六之后紧接着的周一。"
+      },
+      {
+        "t": "prend son vélo",
+        "l": "prendre",
+        "m": "骑上她的自行车",
+        "n": "prendre + 交通工具 表选用该方式出行，这里指她重新骑车上学。"
+      },
+      {
+        "t": "aller en cours",
+        "l": "cours",
+        "m": "去上课",
+        "n": "固定短语不带冠词；cours 单复同形总带 s，注意与上段 la cour（院子）区分。"
+      }
+    ]
+  },
+  "Elle arrive à l’heure, sans attendre le bus.": {
+    "notes": [
+      "à l’heure 表示“准时”，sans + 动词原形 表示“不用做某事”，轻松收束全文。"
+    ],
+    "words": [
+      {
+        "t": "arrive",
+        "l": "arriver",
+        "m": "到达；赶到",
+        "n": "动词 arriver 的现在时三单，指她周一上午抵达教室或学校。"
+      },
+      {
+        "t": "à l’heure",
+        "l": "heure",
+        "m": "准时；按时",
+        "n": "固定短语，专指按规定时间到达，不迟到。"
+      },
+      {
+        "t": "sans attendre",
+        "l": "sans",
+        "m": "不用再等；省去等待",
+        "n": "介词 sans 后直接跟动词原形 attendre，表示省去了苦等公交的麻烦。"
+      }
+    ]
+  },
+  "Lundi soir, Léa rentre chez elle et voit un nouvel avis à l’entrée de son immeuble.": {
+    "notes": [
+      "阳性单数名词 avis 以元音开头，前置形容词 nouveau 改用连诵形式 nouvel。",
+      "avis 在楼道布告语境里指“通知、告示”，不是平时常背的“意见、看法”。"
+    ],
+    "words": [
+      {
+        "t": "rentre chez elle",
+        "l": "rentrer",
+        "m": "回她自己家",
+        "n": "rentrer 的现在时三单搭配 chez + 重读代词 elle，表示回到自己住处。"
+      },
+      {
+        "t": "un nouvel avis",
+        "l": "avis",
+        "m": "一张新通知",
+        "n": "avis 这里指公共告示而非“意见”；因其为元音开头的阳性词，nouveau 变 nouvel。"
+      },
+      {
+        "t": "à l’entrée",
+        "l": "entrée",
+        "m": "在入口处",
+        "n": "阴性名词 entrée 指公寓楼的一楼大门厅入口，常用来贴通知。"
+      },
+      {
+        "t": "son immeuble",
+        "l": "immeuble",
+        "m": "她住的公寓楼",
+        "n": "阳性名词 immeuble 指多层住宅楼或办公楼，这里指 Léa 居住的楼房。"
+      }
+    ]
+  },
+  "La gardienne a affiché ce document : il va y avoir une coupure d’eau.": {
+    "notes": [
+      "前半句用复合过去时 a affiché 交代已经贴好通知，冒号后用 il y a 的最近将来时 il va y avoir 说明即将停水。",
+      "gardienne 是法式公寓常见的楼房管理员，负责看管楼房、收信和张贴通知。"
+    ],
+    "words": [
+      {
+        "t": "La gardienne",
+        "l": "gardien",
+        "m": "楼房女管理员",
+        "n": "gardien 的阴性形式，在法国公寓楼中常指常驻一楼的物业看门人。"
+      },
+      {
+        "t": "a affiché",
+        "l": "afficher",
+        "m": "贴出了（通知）",
+        "n": "动词 afficher 的复合过去时，专指把告示、海报张贴在墙面或公告栏上。"
+      },
+      {
+        "t": "il va y avoir",
+        "l": "il y a",
+        "m": "将要有；即将发生",
+        "n": "存在句 il y a 的最近将来时（aller 变位 + y avoir），预告明天发生的停水。"
+      },
+      {
+        "t": "une coupure d’eau",
+        "l": "coupure",
+        "m": "一次停水",
+        "n": "阴性名词 coupure 本义为切断、中断，搭配 d’eau 即指供水中断、停水。"
+      }
+    ]
+  },
+  "« Demain, il n’y aura pas d’eau courante entre neuf heures et midi.": {
+    "notes": [
+      "il n’y aura pas de… 是 il y a 的简单将来时否定，否定后部分冠词 de l’ 变成单纯的 d’。",
+      "eau courante 是固定词组“自来水”，字面为“流动的水”，不要按字面翻成“常见的水”。"
+    ],
+    "words": [
+      {
+        "t": "il n’y aura pas",
+        "l": "avoir",
+        "m": "将不会有",
+        "n": "il y a 的简单将来时否定式（aura 为 avoir 将来时三单），正式通知常用将来时。"
+      },
+      {
+        "t": "d’eau courante",
+        "l": "eau courante",
+        "m": "自来水供应",
+        "n": "固定名词搭配，指管道持续供应的自来水；因前有否定，部分冠词简作 d’。"
+      },
+      {
+        "t": "entre neuf heures et midi",
+        "l": "entre",
+        "m": "九点到中午十二点间",
+        "n": "介词短语 entre…et… 标明停水时段，midi 专指正午十二点。"
+      }
+    ]
+  },
+  "Le plombier doit réparer une fuite dans l’immeuble.": {
+    "notes": [
+      "devoir + 动词原形 在这里表示客观需要，解释明天上午为什么必须停水。",
+      "fuite 除了“逃跑”，在水暖语境里专指“漏水、漏气”。"
+    ],
+    "words": [
+      {
+        "t": "Le plombier",
+        "l": "plombier",
+        "m": "水管工；水暖师傅",
+        "n": "阳性职业名词，指专门维修管道、水暖和供水故障的师傅。"
+      },
+      {
+        "t": "doit réparer",
+        "l": "devoir",
+        "m": "需要修理",
+        "n": "情态动词 devoir 的现在时三单加原形 réparer，说明停水是施工需要。"
+      },
+      {
+        "t": "une fuite",
+        "l": "fuite",
+        "m": "一处漏水点",
+        "n": "阴性名词，在水管语境中指管道渗漏、漏水点，而非“逃跑”。"
+      }
+    ]
+  },
+  "Merci de prévenir les voisins qui ne peuvent pas lire cet avis. »": {
+    "notes": [
+      "Merci de + 动词原形 是法语告示和邮件中最礼貌常见的“请务必做某事”句式。",
+      "关系代词 qui 引导定语从句修饰 les voisins，并在从句中作主语，后面直接接动词 peuvent。"
+    ],
+    "words": [
+      {
+        "t": "Merci de",
+        "l": "merci",
+        "m": "请（谢谢配合）",
+        "n": "固定礼貌表达 Merci de + 不定式，广泛用于告示中委婉请求别人做某事。"
+      },
+      {
+        "t": "prévenir",
+        "l": "prévenir",
+        "m": "提前通知；转告",
+        "n": "动词原形，意为预先告知某人，免得对方措手不及。"
+      },
+      {
+        "t": "qui ne peuvent pas",
+        "l": "qui",
+        "m": "没法……的（邻居）",
+        "n": "qui 指代 les voisins 作主语，pouvoir 变三复 peuvent。"
+      },
+      {
+        "t": "cet avis",
+        "l": "avis",
+        "m": "这张通知",
+        "n": "avis 为元音开头的阳性单数名词，故指示词用 cet。"
+      }
+    ]
+  },
+  "Léa prend une photo du document avec son téléphone.": {
+    "notes": [
+      "prendre une photo de… 是固定搭配“给……拍照片”，这里 du 是 de + le 的缩合。"
+    ],
+    "words": [
+      {
+        "t": "prend une photo",
+        "l": "prendre",
+        "m": "拍了一张照片",
+        "n": "固定搭配，这里的 prendre 意为“拍摄”，不是字面的“拿取”。"
+      },
+      {
+        "t": "du document",
+        "l": "document",
+        "m": "这份文件的",
+        "n": "du 是 de + le 缩合，document 回指楼管贴出的那张停水通知。"
+      },
+      {
+        "t": "avec son téléphone",
+        "l": "téléphone",
+        "m": "用她的手机",
+        "n": "介词 avec 引出拍照工具，son 配合阳性名词 téléphone。"
+      }
+    ]
+  },
+  "Mardi matin, elle invite son voisin Paul à prendre un café avant neuf heures.": {
+    "notes": [
+      "时间挑在 avant neuf heures（九点前），正是为了赶在停水前还能烧水煮咖啡。",
+      "inviter quelqu’un à + 动词原形 搭配 prendre un café（喝杯咖啡），十分地道。"
+    ],
+    "words": [
+      {
+        "t": "invite",
+        "l": "inviter",
+        "m": "邀请；请",
+        "n": "动词 inviter 的现在时三单，主语 elle 指 Léa，搭配介词 à 引出邀请内容。"
+      },
+      {
+        "t": "son voisin",
+        "l": "voisin",
+        "m": "她的邻居",
+        "n": "阳性名词，指住在同一栋公寓楼里的邻居 Paul。"
+      },
+      {
+        "t": "prendre un café",
+        "l": "prendre",
+        "m": "喝杯咖啡",
+        "n": "饮食语境中 prendre 常表吃喝，这里指坐下来喝杯咖啡。"
+      },
+      {
+        "t": "avant neuf heures",
+        "l": "avant",
+        "m": "九点之前",
+        "n": "点出趁九点停水前喝咖啡的时间安排，前后情节紧扣。"
+      }
+    ]
+  },
+  "Elle dispose deux chaises près de la fenêtre et prépare le petit déjeuner.": {
+    "notes": [
+      "注意这里的 disposer 是直接及物动词（不带 de），意思是“摆放、布置”，不同于 disposer de（拥有可用）。"
+    ],
+    "words": [
+      {
+        "t": "dispose",
+        "l": "disposer",
+        "m": "摆好；安置",
+        "n": "及物动词 disposer 的三单变位，直接接物品表示整齐摆放，区别于 disposer de。"
+      },
+      {
+        "t": "deux chaises",
+        "l": "chaise",
+        "m": "两把椅子",
+        "n": "阴性名词 chaise 的复数形式，给 Léa 和邻居 Paul 各留一把。"
+      },
+      {
+        "t": "près de la fenêtre",
+        "l": "près de",
+        "m": "在窗边；靠窗",
+        "n": "地点短语 près de 加阴性名词 la fenêtre，交代摆椅子的舒适位置。"
+      },
+      {
+        "t": "le petit déjeuner",
+        "l": "petit déjeuner",
+        "m": "早餐；早饭",
+        "n": "固定阳性复合名词，专指早饭；法语里 déjeuner 单独用通常指午饭。"
+      }
+    ]
+  },
+  "Paul n’a pas vu l’avis : lundi soir, il est rentré très tard.": {
+    "notes": [
+      "两个分句都用复合过去时回顾前一天晚上的事，冒号引出没看到通知的原因。",
+      "注意助动词区别：voir 用 avoir（n’a pas vu），位移动词 rentrer 用 être（est rentré）。"
+    ],
+    "words": [
+      {
+        "t": "n’a pas vu",
+        "l": "voir",
+        "m": "没有看到",
+        "n": "voir 的复合过去时否定，ne…pas 夹住助动词 a，过去分词 vu 放后面。"
+      },
+      {
+        "t": "l’avis",
+        "l": "avis",
+        "m": "那张通知",
+        "n": "定冠词省音，特指楼管贴在楼房入口处的停水公告。"
+      },
+      {
+        "t": "est rentré",
+        "l": "rentrer",
+        "m": "回家了；回来了",
+        "n": "表位移的 rentrer 在复合过去时中用 être 作助动词，主语 Paul 为阳性单数。"
+      },
+      {
+        "t": "très tard",
+        "l": "tard",
+        "m": "很晚（才回来）",
+        "n": "程度副词 très 修饰时间副词 tard，解释他昨晚回楼时没留意公告。"
+      }
+    ]
+  },
+  "Léa lui montre donc la photo.": {
+    "notes": [
+      "间宾代词 lui 指代 Paul（给他看），donc 顺承上句“他没看到通知”的因果关系。"
+    ],
+    "words": [
+      {
+        "t": "lui",
+        "l": "lui",
+        "m": "给他（指 Paul）",
+        "n": "间宾代词，替代 à Paul，放在动词 montre 之前。"
+      },
+      {
+        "t": "montre",
+        "l": "montrer",
+        "m": "给……看；展示",
+        "n": "动词 montrer 的现在时三单，指把手机里拍下的通知递给 Paul 看。"
+      },
+      {
+        "t": "donc",
+        "l": "donc",
+        "m": "于是；因此",
+        "n": "副词，衔接因果：正因为 Paul 没看到告示，Léa 才亮出照片。"
+      },
+      {
+        "t": "la photo",
+        "l": "photo",
+        "m": "那张照片",
+        "n": "定冠词回指第一段末 Léa 用手机拍的停水通知照片。"
+      }
+    ]
+  },
+  "Paul comprend le problème.": {
+    "notes": [
+      "简短一句交代转折：Paul 看完照片立刻搞清了上午停水这件事。"
+    ],
+    "words": [
+      {
+        "t": "comprend",
+        "l": "comprendre",
+        "m": "明白了；搞清了",
+        "n": "动词 comprendre 的现在时三单，表示看完通知照片后立即领会情况。"
+      },
+      {
+        "t": "le problème",
+        "l": "problème",
+        "m": "情况；这个麻烦",
+        "n": "阳性名词，这里特指九点到十二点大楼要停水这件事。"
+      }
+    ]
+  },
+  "Après le café, il va travailler à la bibliothèque avec elle.": {
+    "notes": [
+      "句中主语 il 是 Paul，句尾重读代词 elle 指 Léa；va travailler 用最近将来时表接下来的打算。",
+      "学生在图书馆 travailler 指“学习、复习”，不只是“上班工作”。"
+    ],
+    "words": [
+      {
+        "t": "Après le café",
+        "l": "après",
+        "m": "喝完咖啡后",
+        "n": "法语常直接用 après + 饮品或餐点名 简练表示“喝完或吃完以后”。"
+      },
+      {
+        "t": "va travailler",
+        "l": "travailler",
+        "m": "要去学习",
+        "n": "最近将来时，学生在图书馆语境下 travailler 指看书、备考学习。"
+      },
+      {
+        "t": "à la bibliothèque",
+        "l": "bibliothèque",
+        "m": "在图书馆",
+        "n": "阴性名词，停水期间去图书馆既方便又不耽误复习。"
+      },
+      {
+        "t": "avec elle",
+        "l": "elle",
+        "m": "和她一起",
+        "n": "重读人称代词 elle 置于介词 avec 后，指代邻居 Léa。"
+      }
+    ]
+  },
+  "Ils peuvent continuer à préparer leurs examens pendant la coupure.": {
+    "notes": [
+      "continuer 后接动词原形常搭配介词 à，这里一连串动词构成 pouvoir + continuer à + préparer。",
+      "主语 Ils 指 Léa 和 Paul 两人，物主限定词 leurs 与复数名词 examens 配合。"
+    ],
+    "words": [
+      {
+        "t": "peuvent",
+        "l": "pouvoir",
+        "m": "能够；可以",
+        "n": "动词 pouvoir 的现在时三复，与主语 Ils（Léa 和 Paul）配合。"
+      },
+      {
+        "t": "continuer à",
+        "l": "continuer",
+        "m": "继续去做……",
+        "n": "固定搭配 continuer à + 不定式，表示备考进度不会因停水而中断。"
+      },
+      {
+        "t": "préparer leurs examens",
+        "l": "examen",
+        "m": "准备他们的考试",
+        "n": "préparer 配考试意为备考；复数物主词 leurs 对应 examens。"
+      },
+      {
+        "t": "pendant la coupure",
+        "l": "pendant",
+        "m": "在停水期间",
+        "n": "介词 pendant 引出持续时段，coupure 省去 d’eau 仍明确回指停水。"
+      }
+    ]
+  },
+  "À midi, Léa rentre et ouvre le robinet de la cuisine.": {
+    "notes": [
+      "通知原定十二点恢复供水，所以 Léa 十二点准时回来拧水龙头试水。",
+      "ouvre 是第三组动词 ouvrir 的现在时三单变位，词尾像第一组动词一样是 -e。"
+    ],
+    "words": [
+      {
+        "t": "À midi",
+        "l": "midi",
+        "m": "在中午十二点",
+        "n": "钟点 midi 前用介词 à 且不带冠词，呼应通知里写的停水截止时间。"
+      },
+      {
+        "t": "ouvre",
+        "l": "ouvrir",
+        "m": "拧开；打开",
+        "n": "动词 ouvrir 的现在时三单变位，配水龙头意为拧开阀门看有没有来水。"
+      },
+      {
+        "t": "le robinet",
+        "l": "robinet",
+        "m": "水龙头",
+        "n": "阳性名词，后接 de la cuisine 限定是厨房里的水龙头。"
+      },
+      {
+        "t": "de la cuisine",
+        "l": "cuisine",
+        "m": "厨房里的",
+        "n": "阴性名词 cuisine 在这里指房间“厨房”，而非“烹饪、菜系”。"
+      }
+    ]
+  },
+  "Il n’y a toujours pas d’eau.": {
+    "notes": [
+      "ne…toujours pas 是非常地道的否定搭配，意为“仍然没有、还是没有”，不是“总是不”。"
+    ],
+    "words": [
+      {
+        "t": "Il n’y a",
+        "l": "ne…pas",
+        "m": "没有（存在句否定）",
+        "n": "存在句 il y a 的否定形式，与后面的 pas 共同否定有水。"
+      },
+      {
+        "t": "toujours pas",
+        "l": "toujours",
+        "m": "仍然没有；还是没",
+        "n": "toujours 与否定词 pas 搭配时专门表状态尚未改变，译作“仍然没有”。"
+      },
+      {
+        "t": "d’eau",
+        "l": "eau",
+        "m": "水；自来水",
+        "n": "否定句中直接宾语前的部分冠词 de l’ 简化为 d’。"
+      }
+    ]
+  },
+  "Dans l’entrée, la gardienne lui explique que le plombier travaille encore.": {
+    "notes": [
+      "句中 lui 指代回家询问情况的 Léa，连词 que 引导宾语从句交代延迟供水的原因。",
+      "句尾副词 encore 表示“仍在、还在”，呼应上句的 toujours pas（还是没水）。"
+    ],
+    "words": [
+      {
+        "t": "Dans l’entrée",
+        "l": "entrée",
+        "m": "在楼房入口处",
+        "n": "指公寓楼一楼门厅，楼管平时待在这里。"
+      },
+      {
+        "t": "lui explique",
+        "l": "expliquer",
+        "m": "向她解释",
+        "n": "间宾代词 lui 替代 à Léa 置于动词前，expliquer 后用 que 引出解释内容。"
+      },
+      {
+        "t": "le plombier",
+        "l": "plombier",
+        "m": "那位水管工",
+        "n": "回指第一段来修漏水管道的那位维修师傅。"
+      },
+      {
+        "t": "travaille encore",
+        "l": "encore",
+        "m": "还在施工干活",
+        "n": "副词 encore 置于动词后表动作持续未完，意为“还在工作”。"
+      }
+    ]
+  },
+  "Il faut attendre un peu.": {
+    "notes": [
+      "无人称结构 Il faut + 动词原形 表示“需要、得做某事”，这里的 il 不指代具体某个人。"
+    ],
+    "words": [
+      {
+        "t": "Il faut",
+        "l": "falloir",
+        "m": "需要；还得",
+        "n": "无人称动词 falloir 的现在时三单，泛指客观上必须做的事。"
+      },
+      {
+        "t": "attendre",
+        "l": "attendre",
+        "m": "等待；等一等",
+        "n": "动词原形，直接跟在 il faut 后面，表示还得等水管工完工。"
+      },
+      {
+        "t": "un peu",
+        "l": "peu",
+        "m": "一会儿；稍微",
+        "n": "修饰动词 attendre 时表时间不长，译为“稍等一会儿”。"
+      }
+    ]
+  },
+  "Léa téléphone à Paul pour le prévenir.": {
+    "notes": [
+      "téléphoner à quelqu’un 接间接宾语，而 prévenir quelqu’un 接直接宾语，因此前用 à Paul，后用直宾代词 le。"
+    ],
+    "words": [
+      {
+        "t": "téléphone à",
+        "l": "téléphone",
+        "m": "给……打电话",
+        "n": "动词 téléphoner 的现在时三单，固定搭配 à + 某人；此处不是名词“手机”。"
+      },
+      {
+        "t": "pour",
+        "l": "pour",
+        "m": "为了（表目的）",
+        "n": "介词引出打电话的目的，后接动词原形短语 le prévenir。"
+      },
+      {
+        "t": "le prévenir",
+        "l": "le",
+        "m": "通知他（Paul）",
+        "n": "le 是直宾代词，指代 Paul，因 prévenir 直接及物故用 le 不用 lui。"
+      }
+    ]
+  },
+  "Il choisit de manger au restaurant universitaire avant de rentrer.": {
+    "notes": [
+      "choisir 后接动词原形要加介词 de（choisir de faire），句主语 Il 指接到电话的 Paul。",
+      "restaurant universitaire 是法国高校学生的“大学食堂”（口语常简称 RU）。"
+    ],
+    "words": [
+      {
+        "t": "choisit de",
+        "l": "choisir",
+        "m": "选择去；决定",
+        "n": "第二组动词 choisir 的现在时三单，后接动作固定带介词 de。"
+      },
+      {
+        "t": "restaurant universitaire",
+        "l": "restaurant universitaire",
+        "m": "大学食堂",
+        "n": "法国大学常见公共食堂的正式名称，前用 au（à + le）表示用餐地点。"
+      },
+      {
+        "t": "avant de rentrer",
+        "l": "rentrer",
+        "m": "在回家之前",
+        "n": "固定结构 avant de + 不定式，表示趁等来水的空当先去食堂吃完饭。"
+      }
+    ]
+  },
+  "À une heure, la fuite est réparée et l’eau courante est revenue.": {
+    "notes": [
+      "两个分句分别展示被动状态（est réparée）与 être 助动词复合过去时（est revenue），两个过去分词都要与各自阴性主语配合加 e。",
+      "注意几点钟说“一点”时 heure 用单数，不加 s。"
+    ],
+    "words": [
+      {
+        "t": "À une heure",
+        "l": "heure",
+        "m": "在一点钟时",
+        "n": "两点及以上用复数 heures，一点钟用阴性单数 une heure，此处指下午一点。"
+      },
+      {
+        "t": "est réparée",
+        "l": "réparer",
+        "m": "已经修好了",
+        "n": "被动状态表达，过去分词 réparée 与阴性主语 la fuite 配合加尾字母 e。"
+      },
+      {
+        "t": "l’eau courante",
+        "l": "eau courante",
+        "m": "自来水供应",
+        "n": "阴性名词搭配，指停了一上午的管道自来水。"
+      },
+      {
+        "t": "est revenue",
+        "l": "revenir",
+        "m": "恢复了；回来了",
+        "n": "位移动词 revenir 用 être 构成复合过去时，过去分词与阴性主语 eau 配合加 e。"
+      }
+    ]
+  },
+  "La gardienne affiche un nouvel avis.": {
+    "notes": [
+      "与第一段楼管贴停水通知遥相呼应，如今贴出恢复供水的新通知，结构完全平行。"
+    ],
+    "words": [
+      {
+        "t": "La gardienne",
+        "l": "gardien",
+        "m": "楼房女管理员",
+        "n": "回指公寓楼管理员，负责更新楼内供水状态的最新公告。"
+      },
+      {
+        "t": "affiche",
+        "l": "afficher",
+        "m": "张贴；贴出",
+        "n": "动词 afficher 的现在时三单，把恢复供水的新告示贴回入口。"
+      },
+      {
+        "t": "un nouvel avis",
+        "l": "avis",
+        "m": "一张新通知",
+        "n": "元音开头的阳性名词 avis 前用 nouvel，这里指宣布来水的新公告。"
+      }
+    ]
+  },
+  "Cette fois, Paul lit l’avis avant de rentrer chez lui.": {
+    "notes": [
+      "幽默收尾：前一晚错过停水公告的 Paul 吃一堑长一智，这次进门前乖乖先看通知。",
+      "chez lui 意为“回他家”，重读代词 lui 指代 Paul 本人。"
+    ],
+    "words": [
+      {
+        "t": "Cette fois",
+        "l": "fois",
+        "m": "这一次",
+        "n": "与前一天晚上没看通知形成鲜明对比，突出 Paul 的小变化。"
+      },
+      {
+        "t": "lit l’avis",
+        "l": "lire",
+        "m": "读了那张通知",
+        "n": "动词 lire 的现在时三单，说明他主动停下来看了门口的新告示。"
+      },
+      {
+        "t": "avant de rentrer",
+        "l": "rentrer",
+        "m": "在回家之前",
+        "n": "固定结构 avant de + 不定式，表示进自己公寓门之前的动作。"
+      },
+      {
+        "t": "chez lui",
+        "l": "lui",
+        "m": "回他自己家",
+        "n": "介词 chez 后接阳性重读代词 lui，表示返回 Paul 自己的住处。"
+      }
+    ]
+  },
+  "La semaine dernière, Léa et Samir ont proposé une petite exposition de photos à l’université.": {
+    "notes": [
+      "时间状语 La semaine dernière（上周）触发复合过去时 ont proposé，交代展览筹备的起点。",
+      "dernier 放在时间名词 semaine 之后意为“上一个的”，与阴性 semaine 配合写作 dernière。"
+    ],
+    "words": [
+      {
+        "t": "La semaine dernière",
+        "l": "dernier",
+        "m": "上周；上星期",
+        "n": "dernier 置于时间词后表“上一个”，与阴性 semaine 配合变 dernière。"
+      },
+      {
+        "t": "ont proposé",
+        "l": "proposer",
+        "m": "提议了；提出了",
+        "n": "动词 proposer 的复合过去时三复，说明两位同学上周向学校提出了办展方案。"
+      },
+      {
+        "t": "exposition de photos",
+        "l": "exposition",
+        "m": "摄影展；照片展",
+        "n": "阴性名词 exposition 指展览，后接 de + 无冠词复数名词说明展览类别。"
+      },
+      {
+        "t": "à l’université",
+        "l": "université",
+        "m": "在大学里",
+        "n": "交代举办和提出这项展览的校园地点。"
+      }
+    ]
+  },
+  "Leur idée est simple : montrer les endroits de l’université où les étudiants aiment passer du temps.": {
+    "notes": [
+      "冒号后用动词原形 montrer 直接具体阐释“想法是什么”，结构非常紧凑。",
+      "关系副词 où 修饰地点先行词 les endroits，引出定语从句说明是怎样的地方。"
+    ],
+    "words": [
+      {
+        "t": "Leur idée",
+        "l": "leur",
+        "m": "他们的想法",
+        "n": "物主限定词 leur 指代两人共有的一个主意，因 idée 为单数不加 s。"
+      },
+      {
+        "t": "les endroits",
+        "l": "endroit",
+        "m": "那些地点角落",
+        "n": "阳性名词 endroit 的复数，泛指校园里的各个角落和场所。"
+      },
+      {
+        "t": "où",
+        "l": "où",
+        "m": "在那里（关系副词）",
+        "n": "引导定语从句修饰先行词 les endroits，表地点，译作“学生们喜欢待着的……”。"
+      },
+      {
+        "t": "passer du temps",
+        "l": "passer",
+        "m": "度过时间；消磨时光",
+        "n": "高频固定搭配，这里的 passer 表示“度过”，du 是部分冠词配不可数 temps。"
+      }
+    ]
+  },
+  "L’exposition ouvre lundi prochain.": {
+    "notes": [
+      "法语里已排定日程的近期将来事件，可以直接用现在时（ouvre）加将来时间词（lundi prochain）。"
+    ],
+    "words": [
+      {
+        "t": "L’exposition",
+        "l": "exposition",
+        "m": "这个摄影展",
+        "n": "定冠词省音，回指上文 Léa 和 Samir 策划的校园摄影展。"
+      },
+      {
+        "t": "ouvre",
+        "l": "ouvrir",
+        "m": "开幕；开放",
+        "n": "动词 ouvrir 的现在时三单，用于展览或场馆时作不及物动词表“开放、开幕”。"
+      },
+      {
+        "t": "lundi prochain",
+        "l": "prochain",
+        "m": "下周一",
+        "n": "星期后接 prochain 表示“下一个”，不加定冠词。"
+      }
+    ]
+  },
+  "Actuellement, ils préparent les photos dans une salle de la bibliothèque.": {
+    "notes": [
+      "注意经典假朋友 Actuellement：在法语里是“目前、眼下”，千万别按英语 actually 理解成“实际上”。"
+    ],
+    "words": [
+      {
+        "t": "Actuellement",
+        "l": "actuellement",
+        "m": "目前；现在",
+        "n": "法英易混词，法语中意为“当前、眼下”，并非英语里的“实际上”。"
+      },
+      {
+        "t": "préparent",
+        "l": "préparer",
+        "m": "正在准备",
+        "n": "préparer 的现在时三复，主语 ils 指两人，指选片和布展准备。"
+      },
+      {
+        "t": "une salle",
+        "l": "salle",
+        "m": "一个房间",
+        "n": "阴性名词，后接 de la bibliothèque 指图书馆里借用的一间研讨室或活动室。"
+      }
+    ]
+  },
+  "Ils ont douze photos, mais il y a seulement de la place pour six grands tirages.": {
+    "notes": [
+      "de la place 用部分冠词表示抽象的“空间、地方”，区别于可数的 une place（一个座位、广场）。",
+      "tirage 在摄影展览语境中专指“冲印出来的照片成品”，grands tirages 即大幅印片。"
+    ],
+    "words": [
+      {
+        "t": "douze",
+        "l": "douze",
+        "m": "十二（张）",
+        "n": "数词，与后文的 six 形成二选一的筛选难题，引出两人的选片讨论。"
+      },
+      {
+        "t": "il y a seulement",
+        "l": "il y a",
+        "m": "仅仅有；只有",
+        "n": "存在句 il y a 搭配副词 seulement，点出展墙空间有限的现实约束。"
+      },
+      {
+        "t": "de la place",
+        "l": "place",
+        "m": "空间；墙面位置",
+        "n": "部分冠词 de la 配阴性名词 place，表示可供布展的墙面空间，而非“广场”。"
+      },
+      {
+        "t": "grands tirages",
+        "l": "tirage",
+        "m": "大幅冲印照片",
+        "n": "阳性名词 tirage 在摄影语境中专指洗印出的照片，grand 放名词前并加复数 s。"
+      }
+    ]
+  },
+  "Samir préfère les images avec beaucoup de couleurs.": {
+    "notes": [
+      "préférer 在单数人称现在时中第二个 é 变成 è（préfère）；定冠词 les images 表示整体偏好的某一类画面。"
+    ],
+    "words": [
+      {
+        "t": "préfère",
+        "l": "préférer",
+        "m": "更喜欢；偏爱",
+        "n": "动词 préférer 的现在时三单，词干第二个 é 变为 è，引出 Samir 的审美倾向。"
+      },
+      {
+        "t": "les images",
+        "l": "image",
+        "m": "画面；照片",
+        "n": "阴性名词 image 的复数，在这里作 photos 的同义替换，避免行文重复。"
+      },
+      {
+        "t": "beaucoup de couleurs",
+        "l": "couleur",
+        "m": "丰富色彩",
+        "n": "数量副词 beaucoup 后固定接 de 加复数名词 couleurs，不加冠词。"
+      }
+    ]
+  },
+  "Léa aime surtout les photos de la vie quotidienne.": {
+    "notes": [
+      "与上句 Samir 偏爱色彩鲜艳相对照，点出两人选片品味上的差异。",
+      "quotidienne 与阴性单数名词 vie 配合，双写 n 再加 e。"
+    ],
+    "words": [
+      {
+        "t": "aime",
+        "l": "aimer",
+        "m": "喜欢（某类题材）",
+        "n": "动词 aimer 的现在时三单，后接定冠词 les photos 表达整体的审美偏好。"
+      },
+      {
+        "t": "surtout",
+        "l": "surtout",
+        "m": "尤其；特别",
+        "n": "副词，放在动词 aime 之后，突出 Léa 最偏爱的拍摄题材。"
+      },
+      {
+        "t": "la vie quotidienne",
+        "l": "quotidien",
+        "m": "日常生活",
+        "n": "quotidien 与阴性 vie 配合，双写 n 加 e 变 quotidienne。"
+      }
+    ]
+  },
+  "Une photo de la cour leur plaît à tous les deux : on y voit trois étudiants qui jouent aux cartes après les cours.": {
+    "notes": [
+      "plaire à quelqu’un 的语序与中文“喜欢”相反：让人喜欢的事物（Une photo）作主语，人用间宾代词 leur，后加 à tous les deux 强调“两人都”。",
+      "副代词 y 代替 sur cette photo（在照片上）；jouer à + 游戏名词 表示“玩某种游戏”。"
+    ],
+    "words": [
+      {
+        "t": "de la cour",
+        "l": "cour",
+        "m": "庭院的（照片）",
+        "n": "阴性名词 cour 指校园庭院，与句尾复数名词 les cours（课程）刚好形成对照。"
+      },
+      {
+        "t": "leur plaît",
+        "l": "plaire",
+        "m": "让他俩喜欢",
+        "n": "plaire 以照片作主语，间宾 leur 指 Léa 和 Samir，即“讨某人喜欢”。"
+      },
+      {
+        "t": "à tous les deux",
+        "l": "tout",
+        "m": "对他们两个人都",
+        "n": "补充强调间宾 leur，表示两人这次难得达成一致，都很喜欢这张照片。"
+      },
+      {
+        "t": "on y voit",
+        "l": "y",
+        "m": "在上面能看到",
+        "n": "副代词 y 指代前文的“那张庭院照片上”，泛指主语 on 译作“画面上可以看到”。"
+      },
+      {
+        "t": "jouent aux cartes",
+        "l": "carte",
+        "m": "打牌；玩纸牌",
+        "n": "固定搭配，aux 是 à + les 缩合，carte 用复数指扑克或纸牌。"
+      },
+      {
+        "t": "après les cours",
+        "l": "cours",
+        "m": "下课后；课后",
+        "n": "阳性名词 cours 意为课程，单复同形，与前文的 la cour（庭院）注意区分。"
+      }
+    ]
+  },
+  "Ils regardent ensuite une image du jardin.": {
+    "notes": [
+      "承接上一段定下庭院照片，用副词 ensuite 推进到下一张候选照片的筛选。"
+    ],
+    "words": [
+      {
+        "t": "regardent",
+        "l": "regarder",
+        "m": "查看；端详",
+        "n": "动词 regarder 的现在时三复，指两人逐一查看备选的十二张照片。"
+      },
+      {
+        "t": "ensuite",
+        "l": "ensuite",
+        "m": "接着；然后",
+        "n": "时间顺序副词，放在动词之后，引出下一张待审的照片。"
+      },
+      {
+        "t": "une image du jardin",
+        "l": "jardin",
+        "m": "一张花园照片",
+        "n": "du 是 de + le 缩合，jardin 为阳性名词，指校园里的花园。"
+      }
+    ]
+  },
+  "Elle est un peu floue, alors ils décident de ne pas la garder.": {
+    "notes": [
+      "主语 Elle 和宾语代词 la 都指代上句阴性名词 une image（那张花园照），所以形容词 flou 加 e 变为 floue。",
+      "动词不定式的否定要把 ne pas 一起放在动词前面（ne pas la garder），而不是夹在动词两侧。"
+    ],
+    "words": [
+      {
+        "t": "un peu floue",
+        "l": "flou",
+        "m": "有点模糊",
+        "n": "flou 专指画面失焦模糊，与指代阴性 image 的主语 Elle 配合加 e。"
+      },
+      {
+        "t": "alors",
+        "l": "alors",
+        "m": "于是；所以",
+        "n": "连词，顺承前因后果：因为照片拍糊了，才决定淘汰。"
+      },
+      {
+        "t": "décident de",
+        "l": "décider",
+        "m": "决定……",
+        "n": "动词 décider 的三复变位，后接动词原形固定带介词 de。"
+      },
+      {
+        "t": "ne pas la garder",
+        "l": "le",
+        "m": "不保留它",
+        "n": "不定式否定时 ne pas 并排前置；直宾代词 la 指代那张模糊的花园照片。"
+      }
+    ]
+  },
+  "Samir regarde souvent son téléphone.": {
+    "notes": [
+      "频率副词 souvent 放在变位动词 regarde 之后，为下句 Léa 的不满做铺垫。"
+    ],
+    "words": [
+      {
+        "t": "regarde",
+        "l": "regarder",
+        "m": "看；刷（手机）",
+        "n": "动词 regarder 的现在时三单，写出 Samir 选片时分心老低头看手机。"
+      },
+      {
+        "t": "souvent",
+        "l": "souvent",
+        "m": "经常；老是",
+        "n": "频率副词，习惯紧跟在简单时态的动词后面。"
+      },
+      {
+        "t": "son téléphone",
+        "l": "téléphone",
+        "m": "他的手机",
+        "n": "阳性名词配主有词 son，正是引起搭档 Léa 不满的导火索。"
+      }
+    ]
+  },
+  "« Ça m’agace, tu ne m’aides pas à choisir les photos », dit Léa.": {
+    "notes": [
+      "主语 Ça（口语中替代 cela）指代上句“Samir 老看手机”这件事；两个 m’ 都是指代说话人 Léa 的直宾代词 me。",
+      "aider quelqu’un à + 动词原形 是固定搭配，表示“帮某人做某事”。"
+    ],
+    "words": [
+      {
+        "t": "Ça",
+        "l": "ça",
+        "m": "这（件事）",
+        "n": "口语常用指示代词，回指 Samir 一直低头看手机分心的举动。"
+      },
+      {
+        "t": "m’agace",
+        "l": "agacer",
+        "m": "让我心烦",
+        "n": "动词 agacer（使烦躁）的三单变位，省音直宾 m’ 指代 Léa 自己。"
+      },
+      {
+        "t": "ne m’aides pas à",
+        "l": "aider",
+        "m": "没帮我……",
+        "n": "aider qqn à faire 的二单否定式，m’ 置于动词前，介词 à 引出具体帮忙的事。"
+      },
+      {
+        "t": "choisir les photos",
+        "l": "choisir",
+        "m": "挑选照片",
+        "n": "不定式短语，指从十二张候选片里选出六张参展照片的工作。"
+      }
+    ]
+  },
+  "Samir met le téléphone dans son sac et ils continuent leur travail.": {
+    "notes": [
+      "mettre qqch dans… 表示“把某物放进……里”，小摩擦很快化解，两人重新专注选片。"
+    ],
+    "words": [
+      {
+        "t": "met",
+        "l": "mettre",
+        "m": "放进；收进",
+        "n": "动词 mettre 的现在时三单，搭配 dans son sac 表示把手机收进包里。"
+      },
+      {
+        "t": "dans son sac",
+        "l": "sac",
+        "m": "放进他的包里",
+        "n": "介词 dans 表进入内部空间，说明 Samir 听进劝告不再玩手机。"
+      },
+      {
+        "t": "continuent",
+        "l": "continuer",
+        "m": "继续进行",
+        "n": "动词 continuer 的现在时三复，这里直接接名词宾语 leur travail。"
+      },
+      {
+        "t": "leur travail",
+        "l": "travail",
+        "m": "他们的工作",
+        "n": "阳性单数名词，指挑选照片和筹备展览的任务，故用单数物主词 leur。"
+      }
+    ]
+  },
+  "Pour chaque photo, ils écrivent une légende avec le nom du lieu.": {
+    "notes": [
+      "légende 在图片、展览语境中意为“图注、图片说明”，不是“神话传说”。",
+      "chaque 后只能接单数名词（chaque photo），表示“每一张照片”。"
+    ],
+    "words": [
+      {
+        "t": "Pour chaque photo",
+        "l": "chaque",
+        "m": "为每一张照片",
+        "n": "限定词 chaque 后固定接单数名词，表示六张参展照逐一配文字。"
+      },
+      {
+        "t": "écrivent",
+        "l": "écrire",
+        "m": "写下；撰写",
+        "n": "不规则动词 écrire 的现在时三复变位，词干带字母 v。"
+      },
+      {
+        "t": "une légende",
+        "l": "légende",
+        "m": "一条图注；说明",
+        "n": "阴性名词，在照片或地图语境下专指说明文字，这里不是“传说故事”。"
+      },
+      {
+        "t": "le nom du lieu",
+        "l": "lieu",
+        "m": "地点的名称",
+        "n": "du 是 de + le 缩合，lieu 指校园里拍摄这张照片的具体位置。"
+      }
+    ]
+  },
+  "La dernière fois, beaucoup d’étudiants ne connaissaient pas les lieux sur les images.": {
+    "notes": [
+      "ne connaissaient pas 用未完成过去时，描写上次办展时许多学生“原本不认识那些地方”的持续状态。",
+      "表“认识某个地方或某个人”用 connaître，不用 savoir。"
+    ],
+    "words": [
+      {
+        "t": "La dernière fois",
+        "l": "dernier",
+        "m": "上一次（办展）",
+        "n": "dernier 放在阴性名词 fois 前并配合变 dernière，回忆此前办展的经验教训。"
+      },
+      {
+        "t": "beaucoup d’étudiants",
+        "l": "beaucoup",
+        "m": "许多学生",
+        "n": "beaucoup 后固定接 de（省音 d’），动词随复数 étudiants 用三复。"
+      },
+      {
+        "t": "ne connaissaient pas",
+        "l": "connaître",
+        "m": "过去不认识",
+        "n": "connaître 的未完成过去时三复否定，表过去的状态；认识地点固定用 connaître。"
+      },
+      {
+        "t": "les lieux",
+        "l": "lieu",
+        "m": "那些地点",
+        "n": "以 -eu 结尾的阳性名词 lieu 变复数时加 x 写作 lieux。"
+      }
+    ]
+  },
+  "Cette fois, les noms des lieux seront juste sous les photos.": {
+    "notes": [
+      "seront 是 être 的简单将来时三复，对应下周一开幕的展览安排。",
+      "副词 juste 在方位介词 sous 前表示“正好、就在”，而不是形容词“公平的、正确的”。"
+    ],
+    "words": [
+      {
+        "t": "les noms des lieux",
+        "l": "nom",
+        "m": "各个地点的名称",
+        "n": "des 在这里是介词 de + 定冠词 les 的缩合，意为“那些地点的名字”。"
+      },
+      {
+        "t": "seront",
+        "l": "être",
+        "m": "将会放在；会位于",
+        "n": "动词 être 的简单将来时三复，与复数主语 les noms 配合，说明布展方案。"
+      },
+      {
+        "t": "juste sous",
+        "l": "juste",
+        "m": "就在……正下方",
+        "n": "副词 juste 修饰方位介词 sous，精确表示紧挨在照片底下，非“公平的”。"
+      }
+    ]
+  },
+  "Il y aura aussi le nom de la personne qui a pris chaque photo.": {
+    "notes": [
+      "主句用简单将来时 Il y aura（将会有），定语从句用复合过去时 a pris（已经拍下了），清楚区分未来展览与过去拍摄。",
+      "la personne 带定冠词指“那个人”，区别于不带冠词的否定代词 personne（没有人）。"
+    ],
+    "words": [
+      {
+        "t": "Il y aura",
+        "l": "il y a",
+        "m": "还将会有",
+        "n": "存在句 il y a 的简单将来时，预告图注里会一并列出的另一项信息。"
+      },
+      {
+        "t": "de la personne",
+        "l": "personne",
+        "m": "那个人的（名字）",
+        "n": "带冠词的阴性名词 personne 指某个人（不限男女），这里指照片拍摄者。"
+      },
+      {
+        "t": "qui a pris",
+        "l": "prendre",
+        "m": "拍摄了……的",
+        "n": "qui 指代 la personne；a pris 是 prendre 复合过去时。"
+      },
+      {
+        "t": "chaque photo",
+        "l": "chaque",
+        "m": "每一张照片",
+        "n": "chaque 接单数名词，表示每张参展照片都会标明作者署名。"
+      }
+    ]
+  },
+  "Vendredi, ils accrochent les six tirages au mur.": {
+    "notes": [
+      "时间推进到开幕前的星期五，accrocher qqch au mur 表示“把某物挂到墙上”。"
+    ],
+    "words": [
+      {
+        "t": "accrochent",
+        "l": "accrocher",
+        "m": "挂上；悬挂",
+        "n": "动词 accrocher 的现在时三复，专指把画、照片或衣物挂到墙面或钩子上。"
+      },
+      {
+        "t": "les six tirages",
+        "l": "tirage",
+        "m": "那六张大幅照片",
+        "n": "定冠词 les 回指前面从十二张里精选出来并印好的六张展品。"
+      },
+      {
+        "t": "au mur",
+        "l": "mur",
+        "m": "挂到墙上",
+        "n": "au 是 à + le 缩合，accrocher à + 表面 表示固定悬挂于墙面。"
+      }
+    ]
+  },
+  "La dernière photo montre la bibliothèque le soir.": {
+    "notes": [
+      "与前文 la semaine dernière（上周）不同，dernier 放在名词 photo 前面表示顺序上的“最后一张”。"
+    ],
+    "words": [
+      {
+        "t": "La dernière photo",
+        "l": "dernier",
+        "m": "最后一张照片",
+        "n": "dernier 置于普通名词前意为“最后的”，与阴性 photo 配合变 dernière。"
+      },
+      {
+        "t": "montre",
+        "l": "montrer",
+        "m": "展示；呈现",
+        "n": "动词 montrer 的现在时三单，以照片作主语，说明画面拍摄的内容。"
+      },
+      {
+        "t": "le soir",
+        "l": "soir",
+        "m": "夜晚的；傍晚时分",
+        "n": "定冠词 le 加时段词 soir，描绘图书馆夜幕亮灯时的景象。"
+      }
+    ]
+  },
+  "À l’entrée, ils préparent une boîte pour un vote.": {
+    "notes": [
+      "une boîte pour un vote 字面是“用于投票的盒子”，中文自然译作“投票箱”。"
+    ],
+    "words": [
+      {
+        "t": "À l’entrée",
+        "l": "entrée",
+        "m": "在入口处",
+        "n": "指展览场地门口，方便参观的学生进出时随手投票。"
+      },
+      {
+        "t": "une boîte",
+        "l": "boîte",
+        "m": "一个箱子；盒子",
+        "n": "阴性名词，在这里用作收集观众选票的投票箱。"
+      },
+      {
+        "t": "pour un vote",
+        "l": "vote",
+        "m": "用于投票",
+        "n": "介词 pour 标明盒子的用途，阳性名词 vote 指观众票选活动。"
+      }
+    ]
+  },
+  "Chaque étudiant peut écrire le nom de sa photo préférée sur un papier et le mettre dans la boîte.": {
+    "notes": [
+      "情态动词 peut 同时支配前后两个并列的动词原形：écrire（写下）和 mettre（放进）。",
+      "后半句的直宾代词 le 指代阳性名词 un papier（那张写好字的纸条），置于原形 mettre 前。"
+    ],
+    "words": [
+      {
+        "t": "Chaque étudiant",
+        "l": "étudiant",
+        "m": "每个学生",
+        "n": "chaque 后接单数名词，作主语时动词用第三人称单数 peut。"
+      },
+      {
+        "t": "sa photo préférée",
+        "l": "préférer",
+        "m": "最喜欢的照片",
+        "n": "préférée 与阴性单数 photo 配合加 e，sa 也随阴性名词 photo 走。"
+      },
+      {
+        "t": "sur un papier",
+        "l": "papier",
+        "m": "在一张纸条上",
+        "n": "阳性名词 papier 加不定冠词 un，日常中指一张小纸片或选票纸。"
+      },
+      {
+        "t": "le mettre",
+        "l": "le",
+        "m": "把它放进",
+        "n": "le 是直宾代词而非冠词，回指刚写完字的阳性名词 un papier，放不定式前。"
+      }
+    ]
+  },
+  "Les deux amis vont préparer la prochaine exposition avec les images qui plaisent le plus.": {
+    "notes": [
+      "vont préparer 是最近将来时，描绘两位朋友对下一届摄影展的构想。",
+      "定语从句 qui plaisent le plus 中，plaire 随复数先行词 les images 变位为 plaisent，le plus 为副词最高级“最”。"
+    ],
+    "words": [
+      {
+        "t": "vont préparer",
+        "l": "préparer",
+        "m": "将要筹备",
+        "n": "最近将来时（aller 三复 vont + 不定式），主语指 Léa 和 Samir 两位朋友。"
+      },
+      {
+        "t": "la prochaine exposition",
+        "l": "prochain",
+        "m": "下一次展览",
+        "n": "prochain 与阴性 exposition 配合变为 prochaine，置于名词前。"
+      },
+      {
+        "t": "qui plaisent",
+        "l": "plaire",
+        "m": "受欢迎的；讨喜的",
+        "n": "关系代词 qui 指代复数 les images，plaire 相应变三复 plaisent。"
+      },
+      {
+        "t": "le plus",
+        "l": "plus",
+        "m": "最（受喜欢）",
+        "n": "副词最高级形式，修饰动词 plaisent，这里的定冠词 le 永远不变性数。"
+      }
+    ]
+  }
+}

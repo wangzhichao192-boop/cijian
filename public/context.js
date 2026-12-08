@@ -113,7 +113,7 @@ export function makeContextEngine(data,glossary={},lexicon={},curated={},index=m
   if(!lemma&&surface==='commande'&&/\b(?:je|tu|il|elle|on|emma)\s*$/.test(before)){lemma='commander';pos='动词';meaning='点餐；点一份饮品或食物';sense='order';reason='这里的 commande 是主语所做的动作，来自 commander；不是订单名词 commande。';}
   if(!lemma&&surface==='part'){if(/\b(?:une|la|sa|ta|ma|petite|dernière|chaque|leur)\s*$/.test(before)){lemma='part';pos='名词';meaning='一份；一部分';reason='这里说的是分出来的一份，属于阴性名词 une part。';}else {lemma='partir';pos='动词';meaning='离开；出发';reason='part 是 partir 的直陈式现在时第三人称单数。';}sense=lemma;}
   if(!lemma&&surface==='suis'){const followsObject=/^\s+(?:ce|cette|ces|le|la|les|un|une|mon|ma|mes|son|sa|ses)\s+(?:chemin|route|cours|conseil|guide|personne|ami|amie|professeur)/.test(after);lemma=followsObject?'suivre':'être';pos='动词';meaning=followsObject?'沿着；跟随':'是；处于某种状态';reason='suis 在这里是 '+lemma+' 的直陈式现在时第一人称单数。';sense=lemma;}
-  if(!lemma&&surface==='marché'){const verb=/\b(?:ai|as|a|avons|avez|ont|avait|avais|avaient|ayant)(?:\s+(?:déjà|beaucoup|bien|longtemps|encore|souvent|vite|trop|peu)){0,4}\s*$/.test(before);lemma=verb?'marcher':'marché';pos=verb?'动词':'名词';meaning=verb?'走路':'市场';reason=verb?'前面有 avoir 助动词；marché 是 marcher 的过去分词。':'这里指可以买卖东西的市场：le marché。';sense=lemma;}
+  if(!lemma&&surface==='marché'){const verb=/(?<!\p{L})(?:ai|as|a|avons|avez|ont|avait|avais|avaient|ayant)(?:\s+(?:déjà|beaucoup|bien|longtemps|encore|souvent|vite|trop|peu)){0,4}\s*$/u.test(before);lemma=verb?'marcher':'marché';pos=verb?'动词':'名词';meaning=verb?'走路':'市场';reason=verb?'前面有 avoir 助动词；marché 是 marcher 的过去分词。':'这里指可以买卖东西的市场：le marché。';sense=lemma;}
   if(!lemma&&/^dispos(?:e|es|ons|ez|ent|er|ait|aient|é)$/.test(surface)){lemma='disposer';pos='动词';meaning='摆放；布置；安排';sense='arrange';reason='这里未使用 disposer de，先按直接安排或摆放的结构理解。';}
   if(!lemma&&surface==='est'){
    const direction=elision?.[1]==='l'||/(?:l'|à l'|vers l'|plein )$/.test(before);
@@ -177,20 +177,20 @@ export function makeContextEngine(data,glossary={},lexicon={},curated={},index=m
   if(!settings.components)for(const c of cardContexts.get(sentence)||[]){const at=targetStart(sentence,c.target);if(at>=0&&start<at+c.target.length&&start+token.length>at){const w=byId.get(c.wordId);cardWordId=w.id;lemma=bare(w.word);pos=w.pos;meaning=c.answer;sense='card:'+c.id;reason='这里采用这条例句明确对应的用法。';break;}}
   if(!phrase&&!cardWordId){
    let exact;
-   if(lemma==='mettre')exact=/^\s+(?:une?|la|le|mon|ma|son|sa)\s+(?:veste|manteau|pull|robe|chemise|chaussures?)/.test(after)?'穿上；戴上':/\b(?:se|me|te)\s*$/.test(before)&&/^\s+à\b/.test(after)?'开始做……':'放；放入／放在';
-   if(lemma==='prendre')exact=/\b(?:train|bus|métro|avion)\b/.test(after)?'乘坐；搭乘':/petit déjeuner/.test(after)?'吃早饭':/\b(?:café|thé|repas|chocolat)\b/.test(after)?'喝／吃；点用':/photo/.test(after)?'拍照':'拿；取';
-   if(lemma==='faire')exact=/^\s+(?:frais|doux|beau|chaud|froid|mauvais)/.test(after)?'天气……（天气表达的一部分）':/^\s+(?:du|de la)\s+sport/.test(after)?'运动；做体育活动':/promenade/.test(after)?'散步':undefined;
-   if(lemma==='trouver')exact=/^\s+(?:ce moment|l['’]idée|cette idée|cela|ça)\b/.test(after)||/^\s+(?:délicieux|agréable|amusant|intéressant|bon|bonne)\b/.test(after)?'觉得；认为……怎么样':'找到；发现';
-   if(lemma==='rester')exact=/\bil\s*$/.test(before)?'剩下；还有':/^\s+(?:libre|noir|calme|ouvert|fermé)/.test(after)?'继续保持某种状态':'留下；停留';
-   if(lemma==='passer')exact=/\b(?:temps|journée|soirée|heure|minutes?)\b/.test(after)?'度过；花费时间':'经过；途经';
-   if(lemma==='porter')exact=/\b(?:veste|manteau|pull|robe|chemise|lunettes|pantalon)\b/.test(after)?'穿着；戴着':'携带；搬运';
-   if(lemma==='rendre')exact=/\b(?:heureux|malade|possible|difficile|facile|triste)\b/.test(after)?'使……变得……':'归还；还给';
-   if(lemma==='carte')exact=/\b(?:chemin|gare|route|touristes?)\b/.test(normalizeForm(sentence))?'地图':/\b(?:restaurant|serveur|gâteau|menu|plat)\b/.test(normalizeForm(sentence))?'菜单':/réduction/.test(after)?'优惠卡':/bancaire/.test(after)?'银行卡':undefined;
-   if(lemma==='place'&&pos!=='动词')exact=/\b(?:séance|étudiants|salle|trente|quarante)\b/.test(normalizeForm(sentence))?'座位':/\b(?:faire|laisser|peu|beaucoup)\b/.test(before)?'空间；余地':'位置；放东西的地方';
-   if(['disponible','libre'].includes(lemma))exact=/\b(?:places?|salle|ressources|livres|argent)\b/.test(normalizeForm(sentence))?(lemma==='libre'?'空着的；未被占用的':'可供使用的；可用的'):'有空的；时间上方便的';
-   if(lemma==='propre')exact=/\b(?:mon|ma|mes|son|sa|ses|ton|ta|tes|notre|votre|leur)\s*$/.test(before)?'自己的；本人特有的':'干净的';
-   if(lemma==='avoir')exact=/^\s+(?:faim|soif|froid|chaud|peur|sommeil)\b/.test(after)?'表示身体或心理感受（与后面的词一起理解）':/^\s+cours\b/.test(after)?'有课':/^\s+(?:(?:déjà|beaucoup|bien|encore|pas|jamais)\s+)*(?:[a-zà-ÿ]+(?:é|ée|és|ées)|eu|été|pris|mis|fait|dit|vu|lu|pu|dû|su|voulu|suivi|senti)\b/.test(after)?'助动词，帮助构成复合时态；这里不单独译成“有”':'有；拥有';
-   if(lemma==='être')exact=/^\s+(?:allé|venu|entré|sorti|rentré|resté|arrivé|parti|tombé)/.test(after)||elision?.[1]==='s'?'助动词，帮助构成复合时态':'是；处于某种状态或位置';
+   if(lemma==='mettre')exact=/^\s+(?:une?|la|le|mon|ma|son|sa)\s+(?:veste|manteau|pull|robe|chemise|chaussures?)(?!\p{L})/u.test(after)?'穿上；戴上':/(?<!\p{L})(?:se|me|te)\s*$/u.test(before)&&/^\s+à(?!\p{L})/u.test(after)?'开始做……':'放；放入／放在';
+   if(lemma==='prendre')exact=/(?<!\p{L})(?:train|bus|métro|avion)(?!\p{L})/u.test(after)?'乘坐；搭乘':/petit déjeuner/u.test(after)?'吃早饭':/(?<!\p{L})(?:café|thé|repas|chocolat)(?!\p{L})/u.test(after)?'喝／吃；点用':/photo/u.test(after)?'拍照':'拿；取';
+   if(lemma==='faire')exact=/^\s+(?:frais|doux|beau|chaud|froid|mauvais)(?!\p{L})/u.test(after)?'天气……（天气表达的一部分）':/^\s+(?:du|de la)\s+sport(?!\p{L})/u.test(after)?'运动；做体育活动':/promenade/u.test(after)?'散步':undefined;
+   if(lemma==='trouver')exact=/^\s+(?:ce moment|l['’]idée|cette idée|cela|ça)(?!\p{L})/u.test(after)||/^\s+(?:délicieux|agréable|amusant|intéressant|bon|bonne)(?!\p{L})/u.test(after)?'觉得；认为……怎么样':'找到；发现';
+   if(lemma==='rester')exact=/(?<!\p{L})il\s*$/u.test(before)?'剩下；还有':/^\s+(?:libre|noir|calme|ouvert|fermé)(?!\p{L})/u.test(after)?'继续保持某种状态':'留下；停留';
+   if(lemma==='passer')exact=/(?<!\p{L})(?:temps|journée|soirée|heure|minutes?|matinée|semaine|week-end)(?!\p{L})/u.test(after)?'度过；花费时间':'经过；途经';
+   if(lemma==='porter')exact=/(?<!\p{L})(?:veste|manteau|pull|robe|chemise|lunettes|pantalon|chapeau)(?!\p{L})/u.test(after)?'穿着；戴着':'携带；搬运';
+   if(lemma==='rendre')exact=/(?<!\p{L})(?:heureux|heureuse|malade|possible|difficile|facile|triste)(?!\p{L})/u.test(after)?'使……变得……':'归还；还给';
+   if(lemma==='carte')exact=/(?<!\p{L})(?:chemin|gare|route|touristes?)(?!\p{L})/u.test(normalizeForm(sentence))?'地图':/(?<!\p{L})(?:restaurant|serveur|gâteau|menu|plat)(?!\p{L})/u.test(normalizeForm(sentence))?'菜单':/réduction/u.test(after)?'优惠卡':/bancaire/u.test(after)?'银行卡':undefined;
+   if(lemma==='place'&&pos!=='动词')exact=/(?<!\p{L})(?:séance|étudiants?|salle|trente|quarante)(?!\p{L})/u.test(normalizeForm(sentence))?'座位':/(?<!\p{L})(?:faire|laisser|peu|beaucoup)(?!\p{L})/u.test(before)?'空间；余地':'位置；放东西的地方';
+   if(['disponible','libre'].includes(lemma))exact=/(?<!\p{L})(?:places?|salle|ressources|livres|argent)(?!\p{L})/u.test(normalizeForm(sentence))?(lemma==='libre'?'空着的；未被占用的':'可供使用的；可用的'):'有空的；时间上方便的';
+   if(lemma==='propre')exact=/(?<!\p{L})(?:mon|ma|mes|son|sa|ses|ton|ta|tes|notre|votre|leur)\s*$/u.test(before)?'自己的；本人特有的':'干净的';
+   if(lemma==='avoir')exact=/^\s+(?:faim|soif|froid|chaud|peur|sommeil|raison|tort|envie)(?!\p{L})/u.test(after)?'表示身体或心理感受（与后面的词一起理解）':/^\s+cours(?!\p{L})/u.test(after)?'有课':/^\s+(?:(?:déjà|beaucoup|bien|encore|pas|jamais|toujours|enfin|vite|trop|peu|aussi|vraiment|presque)\s+)*(?!pitié(?!\p{L}))(?:[a-zà-ÿœ]+(?:é|ée|és|ées)|eu|été|pris|prise|mis|mise|fait|faite|dit|dite|vu|vue|lu|lue|pu|dû|su|voulu|suivi|senti|tenu|ouvert|ouverte|offert|découvert|appris|compris|écrit|connu|perdu|rendu|vendu|attendu|entendu|répondu|subi|fini|choisi|réussi|servi|dormi|ri|bu|cru|reçu|vécu|couru)(?!\p{L})/u.test(after)?'助动词，帮助构成复合时态；这里不单独译成“有”':'有；拥有';
+   if(lemma==='être')exact=/^\s+(?:(?:déjà|encore|pas|jamais|toujours|enfin|vite|trop|aussi|vraiment|bien)\s+)*(?:allé|venu|revenu|devenu|entré|rentré|sorti|resté|arrivé|parti|tombé|né|mort|monté|descendu|retourné)e?s?(?!\p{L})/u.test(after)||elision?.[1]==='s'?'助动词，帮助构成复合时态':'是；处于某种状态或位置';
    if(exact){meaning=exact;sense='usage:'+lemma;}
   }
   let word=cardWordId?byId.get(cardWordId):preferredWordId?byId.get(preferredWordId):find(lemma,pos);if(sense==='language')word=(byLemma.get('français')||[]).find(w=>/名/.test(w.pos)&&/法语/.test(w.meaning));
@@ -198,7 +198,8 @@ export function makeContextEngine(data,glossary={},lexicon={},curated={},index=m
   meaning=meaning||knowledge?.summary;
   const options=(byLemma.get(bare(lemma))||[]).map(w=>({id:w.id,word:w.word,pos:w.pos,meaning:w.meaning}));
   const ambiguous=!reason&&!sense&&options.length>1;
-  const morph=surface!==bare(lemma)&&!phrase?'句中形式 '+original+' → '+lemma:'';
+  const displayLemma=cleanComponentLemma(lemma)||lemma;
+  const morph=surface!==bare(lemma)&&surface!==displayLemma&&!phrase?'句中形式 '+original+' → '+displayLemma:'';
   const override=curated[sentence]?.[start];if(override&&(!settings.components||!/[\s…]|\.\.\./.test(bare(override.lemma||'')))){lemma=override.lemma;meaning=override.meaning;pos=override.pos;reason=override.reason;phrase=null;word=override.wordId?byId.get(override.wordId):find(lemma,pos);sense='curated:'+lemma;}
   return {token:original,lemma,meaning:meaning||'这个形式还没有可靠释义。',pos:pos||knowledge?.pos||word?.pos||'',wordId:word?.id||null,sense:sense||null,precise:!!sense,reason:reason||morph,phrase,elision:elision?elision[1]+"’ 是省音形式":null,ambiguous,options,known:!!meaning};
  }

@@ -1,7 +1,7 @@
 import {escapeHtml as esc} from './core.js?v=20261127-p1';
-import {bare,cleanComponentLemma,sentences} from './context.js?v=20261129-comp1';
-import {showsWordOrigin} from './word-entry.js?v=20261127-p1';
-import {makeWordUsage,splitWordFamily,redundantText} from './word-card-content.js?v=20261127-p1';
+import {bare,cleanComponentLemma,sentences} from './context.js?v=20261208-sg1';
+import {showsWordOrigin} from './word-entry.js?v=20261208-sg1';
+import {makeWordUsage,splitWordFamily,redundantText} from './word-card-content.js?v=20261208-sg1';
 
 function formatJe(form=''){
  if(/^[aeiouyàâäéèêëîïôöùûüœ]/i.test(form)||/^h(?:abit|ésit|onor|éberg|ypoth|umid|url|ygi)/i.test(form))return `j’${form}`;

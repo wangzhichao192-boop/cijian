@@ -1,12 +1,12 @@
-import {createTopicHub as createTopics} from './topic-hub.js?v=20261208-s2';
+import {createTopicHub as createTopics} from './topic-hub.js?v=20261208-sg1';
 import {createReaderPlayer,paragraphStart,recordingFor} from './audio.js?v=20261129-drama2';
 import {translateIcon} from './ui.js?v=20261127-p1';
 import {escapeHtml as esc,isReading,isPlan,isEnrollment,isForgotten,isReviewAction,isReviewArticle,readingAssignments,senseKey,dayKey,reviewSchedule,studyKey,isShortReading,completedSenses} from './core.js?v=20261127-p1';
-import {bare,normalizeForm,cleanComponentLemma,makeContextEngine,makeWordIndex,tokens,sentences,targetStart} from './context.js?v=20261129-comp1';
+import {bare,normalizeForm,cleanComponentLemma,makeContextEngine,makeWordIndex,tokens,sentences,targetStart} from './context.js?v=20261208-sg1';
 import {feedbackCard,reviewSensesByWord} from './sense-feedback.js?v=20261127-p1';
-import {createWordHelp} from './word-help.js?v=20261208-s2';
-import {createWordPages} from './word-pages.js?v=20261208-s2';
-import {emptyWordHelpData,emptyKnowledgeBundle,expandLookupIndex,wordHelpFields,wordHelpShard} from './word-help-data.js?v=20261208-s2';
+import {createWordHelp} from './word-help.js?v=20261208-sg1';
+import {createWordPages} from './word-pages.js?v=20261208-sg1';
+import {emptyWordHelpData,emptyKnowledgeBundle,expandLookupIndex,wordHelpFields,wordHelpShard} from './word-help-data.js?v=20261208-sg1';
 import {renderExercisePanel,formatExercisesForCopy,saveExerciseDraft,parseOrderExercise} from './reading-exercises.js?v=20261127-p1';
 
 export function buildWeakIndex(events,masteredOps=[]){
@@ -84,7 +84,7 @@ export function createReading({data,assetVersion='',setView,getState,announce,on
  let selected=null,selectedBook=null,section=(new URLSearchParams(location.search).has('body')||new URLSearchParams(location.search).has('topic'))?'topics':'shorts',marks=true,sourceWord=null,sourceParagraph=null,rendered=null,startedAt=new Date().toISOString();
  const byId=new Map(data.words.map(w=>[w.id,w])),player=createReaderPlayer(announce),expanded=new Set();
  const reviewSenses=reviewSensesByWord(data.cards);
- const bundle={...emptyWordHelpData(),articles:Object.create(null),contexts:Object.create(null),notes:Object.create(null),components:Object.create(null),knowledge:emptyKnowledgeBundle()};
+ const bundle={...emptyWordHelpData(),articles:Object.create(null),contexts:Object.create(null),notes:Object.create(null),sentenceWords:Object.create(null),components:Object.create(null),knowledge:emptyKnowledgeBundle()};
  const shards=new Map(),relatedEntries=new Set(),shardRelatedEntries=new Set(),lexiconWithUses=new Set(),words=data.words.filter(w=>!w.studyCatalog);
  const loadedArticles=new Set(),articleRequests=new Map(),loadedTopics=new Set(),topicRequests=new Map();
  const exerciseStateByArticle=new Map();
@@ -189,6 +189,7 @@ export function createReading({data,assetVersion='',setView,getState,announce,on
     if(part.contexts)Object.assign(bundle.contexts,part.contexts);
     if(part.translations)Object.assign(bundle.translations,part.translations);
     if(part.notes)Object.assign(bundle.notes,part.notes);
+    if(part.sentenceWords)Object.assign(bundle.sentenceWords,part.sentenceWords);
     if(part.components)Object.assign(bundle.components,part.components);
     for(const lemma of part.lexiconWithUses||[])lexiconWithUses.add(lemma);
     loadedArticles.add(id);
@@ -289,10 +290,11 @@ export function createReading({data,assetVersion='',setView,getState,announce,on
   if(!fullContexts)try{
    await loadShard('sentence-help',wordHelpShard(fr),shard=>{
     if(fullContexts)return;
-    for(const [sentence,{records,zh,notes,components}] of Object.entries(shard)){
+    for(const [sentence,{records,zh,notes,words,components}] of Object.entries(shard)){
      bundle.contexts[sentence]=records;
      if(zh)bundle.translations[sentence]=zh;
      if(notes)bundle.notes[sentence]=notes;
+     if(words)bundle.sentenceWords[sentence]=words;
      if(components)bundle.components[sentence]=components;
     }
    });

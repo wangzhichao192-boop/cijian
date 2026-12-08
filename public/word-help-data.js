@@ -1,4 +1,4 @@
-import {bare} from './context.js?v=20261129-comp1';
+import {bare} from './context.js?v=20261208-sg1';
 
 export const wordHelpFields=['lexicon','wordLexicon','glossary','details','topicDetails','commonSenses','dictionarySenses','wordNotes','translations'];
 export const wordHelpShardCount=64;

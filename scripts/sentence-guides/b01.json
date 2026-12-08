@@ -1,0 +1,2168 @@
+{
+  "Nora habite depuis trois jours dans un petit appartement.": {
+    "notes": [
+      "depuis trois jours 表示动作从三天前开始并持续到现在，法语用现在时 habite，不用过去时。",
+      "主干是 Nora habite dans un petit appartement，时间状语插在动词后，交代刚搬来不久的背景。"
+    ],
+    "words": [
+      {
+        "t": "habite",
+        "l": "habiter",
+        "m": "居住（持续至今）",
+        "n": "habiter 的现在时单数，配 depuis 表“已经住了……”，中文常译为“搬进才三天”。"
+      },
+      {
+        "t": "depuis trois jours",
+        "l": "depuis",
+        "m": "已经三天了",
+        "n": "depuis 引出持续至今的时长，强调状态仍在延续，不同于表示已经结束的 il y a。"
+      },
+      {
+        "t": "dans un petit appartement",
+        "l": "appartement",
+        "m": "在一间小公寓里",
+        "n": "habiter dans 接具体住所，petit 前置修饰阳性名词 appartement。"
+      }
+    ]
+  },
+  "Elle connaît deux voisins et le nom de la boulangerie.": {
+    "notes": [
+      "connaître 用于表示认识某人或熟知某物，这里用 et 同时连接人（邻居）和物（店名）两个直接宾语。",
+      "这句话紧承上句，侧面说明 Nora 刚搬来三天，对街区还很陌生，只认得这点信息。"
+    ],
+    "words": [
+      {
+        "t": "connaît",
+        "l": "connaître",
+        "m": "认识、知道",
+        "n": "connaître 的单数现在时，后接具体名词宾语，不接从句（接从句用 savoir）。"
+      },
+      {
+        "t": "deux voisins",
+        "l": "voisin",
+        "m": "两位邻居",
+        "n": "voisin 的复数形式，指住得近的邻里，为后文认识面包师和 Paul 等人做铺垫。"
+      },
+      {
+        "t": "le nom de la boulangerie",
+        "l": "boulangerie",
+        "m": "面包店的名字",
+        "n": "boulangerie 是阴性名词“面包店”，de la 表示所属关系“……的”。"
+      }
+    ]
+  },
+  "Ce soir, elle prépare une soupe, puis elle ouvre la fenêtre.": {
+    "notes": [
+      "puis 按时间先后衔接两个连续动作：先做汤，再开窗，正好引出下文闻香而来的灰猫。",
+      "句子用现在时叙事，营造故事正在眼前发生的画面感。"
+    ],
+    "words": [
+      {
+        "t": "Ce soir",
+        "l": "ce soir",
+        "m": "今天晚上",
+        "n": "固定时间短语放在句首交代时间背景，不需要再加介词 à 或 dans。"
+      },
+      {
+        "t": "prépare une soupe",
+        "l": "préparer",
+        "m": "做一锅汤",
+        "n": "préparer 接食物时指烹制、准备餐食，这里与阴性名词 soupe 搭配。"
+      },
+      {
+        "t": "puis",
+        "l": "puis",
+        "m": "然后、接着",
+        "n": "表示动作的先后顺序，连接前后两个分句，节奏比 et 更强调先后。"
+      },
+      {
+        "t": "ouvre la fenêtre",
+        "l": "ouvrir",
+        "m": "打开窗户",
+        "n": "ouvrir 是第三组动词，但单数现在时变位 ouvre 形似第一组动词。"
+      }
+    ]
+  },
+  "Un chat gris entre et s’assoit sur sa seule chaise.": {
+    "notes": [
+      "entre 在这里是动词 entrer（进来）的现在时变位，不是介词“在……之间”。",
+      "s’assoit 来自代词式动词 s’asseoir（坐下）；猫毫不客气地霸占唯一一把椅子，呼应标题“不请自来的客人”。"
+    ],
+    "words": [
+      {
+        "t": "Un chat gris",
+        "l": "chat",
+        "m": "一只灰猫",
+        "n": "颜色形容词 gris 放在名词 chat 后面，修饰这只刚翻窗进来的不速之客。"
+      },
+      {
+        "t": "s’assoit",
+        "l": "s'asseoir",
+        "m": "自己坐下来",
+        "n": "s’asseoir 的单数现在时（也可写 s’assied），自反代词 s’ 表示坐下。"
+      },
+      {
+        "t": "seule",
+        "l": "seul",
+        "m": "唯一的一把",
+        "n": "seul 放名词前指“唯一的”，放名词后才指“独自的”；加 e 配合阴性 chaise。"
+      },
+      {
+        "t": "chaise",
+        "l": "chaise",
+        "m": "（她的）椅子",
+        "n": "阴性名词，前面配阴性主有词 sa（指 Nora 的），伏笔直到第六章才回收。"
+      }
+    ]
+  },
+  "Nora pose un petit morceau de poulet dans une assiette.": {
+    "notes": [
+      "un morceau de 后直接接无冠词的食物名词（poulet），表示“一块某食物”。",
+      "poser 强调轻放、摆放在平面或容器里，这里搭配 dans une assiette 表示放进盘子中。"
+    ],
+    "words": [
+      {
+        "t": "pose",
+        "l": "poser",
+        "m": "放、摆下",
+        "n": "poser 在这里表示轻轻放好，不同于表示“提问”的 poser une question。"
+      },
+      {
+        "t": "un petit morceau de",
+        "l": "morceau",
+        "m": "一小块……",
+        "n": "数量短语后直接用介词 de 连接食物，不再加部分冠词 du。"
+      },
+      {
+        "t": "poulet",
+        "l": "poulet",
+        "m": "煮好的鸡肉",
+        "n": "阳性名词，在这里指煮好可吃的鸡肉块，不是活鸡。"
+      },
+      {
+        "t": "dans une assiette",
+        "l": "assiette",
+        "m": "在一个盘子里",
+        "n": "法语说食物放在盘子“里”习惯用 dans，assiette 是阴性名词“餐盘”。"
+      }
+    ]
+  },
+  "Le chat mange, puis regarde la casserole avec beaucoup d’intérêt.": {
+    "notes": [
+      "前后两个动词 mange 和 regarde 共享主语 Le chat，省去了重复主语，动作衔接紧凑。",
+      "avec beaucoup d’intérêt 是“介词 + 抽象名词”作方式状语，相当于“很感兴趣地”。"
+    ],
+    "words": [
+      {
+        "t": "mange",
+        "l": "manger",
+        "m": "把肉吃完了",
+        "n": "manger 的现在时，承接上句的鸡肉，与后面的 puis 一起表示吃完后的举动。"
+      },
+      {
+        "t": "regarde",
+        "l": "regarder",
+        "m": "紧盯着看",
+        "n": "regarder 是直接及物动词，直接接宾语 la casserole，不加介词 à。"
+      },
+      {
+        "t": "la casserole",
+        "l": "casserole",
+        "m": "那口汤锅",
+        "n": "阴性名词，指正在煮 Nora 晚餐汤的带柄锅，定冠词 la 特指上文做汤的锅。"
+      },
+      {
+        "t": "avec beaucoup d’intérêt",
+        "l": "intérêt",
+        "m": "饶有兴致地",
+        "n": "beaucoup de 后名词不加冠词，遇元音省音为 d’intérêt，幽默写出猫的贪吃神态。"
+      }
+    ]
+  },
+  "Nora rit et lui explique que la soupe est pour elle.": {
+    "notes": [
+      "注意句中两个代词的指代：间接宾语 lui 指猫（向它解释），重读代词 elle 指 Nora 自己。",
+      "expliquer que 后接陈述句从句，说明解释的具体内容。"
+    ],
+    "words": [
+      {
+        "t": "rit",
+        "l": "rire",
+        "m": "笑了起来",
+        "n": "不规则动词 rire（笑）的第三人称单数现在时，体现 Nora 觉得猫盯着汤锅很好笑。"
+      },
+      {
+        "t": "lui",
+        "l": "lui",
+        "m": "向它（指灰猫）",
+        "n": "单数间接宾语代词，放在动词前，对应 expliquer à qn 中的“向某人”。"
+      },
+      {
+        "t": "explique que",
+        "l": "expliquer",
+        "m": "解释说……",
+        "n": "连词 que 引出宾语从句，表示向对方说明的内容，本身不必译出。"
+      },
+      {
+        "t": "pour elle",
+        "l": "elle",
+        "m": "给她自己的",
+        "n": "介词 pour 后用重读代词，此处 elle 回指 Nora，意为“给 Nora 自己喝”。"
+      }
+    ]
+  },
+  "Le chat ferme les yeux, comme un client très déçu.": {
+    "notes": [
+      "comme 在这里表示比喻“像……一样”，不是表原因的“因为”。",
+      "法语说闭上自己的眼睛通常用定冠词 les yeux，不用主有词 ses yeux。"
+    ],
+    "words": [
+      {
+        "t": "ferme les yeux",
+        "l": "œil",
+        "m": "闭上眼睛",
+        "n": "yeux 是阳性名词 œil 的不规则复数；身体部位做动作时习惯配定冠词 les。"
+      },
+      {
+        "t": "comme",
+        "l": "comme",
+        "m": "像……一样",
+        "n": "后接名词短语 un client 构成比喻，生动调侃猫喝不到汤时的傲娇表情。"
+      },
+      {
+        "t": "un client",
+        "l": "client",
+        "m": "一位顾客",
+        "n": "把来蹭饭的猫比作餐厅客人，呼应整章轻松幽默的语气。"
+      },
+      {
+        "t": "très déçu",
+        "l": "déçu",
+        "m": "非常失望的",
+        "n": "décevoir 的过去分词作形容词，修饰阳性单数 client，用副词 très 加强程度。"
+      }
+    ]
+  },
+  "Sous son cou, Nora remarque un petit collier rouge.": {
+    "notes": [
+      "remarque 在这里是动词 remarquer（注意到）的变位，不是名词“评论、备注”。",
+      "地点状语 Sous son cou 提前到句首，让读者的视线先聚焦到猫的脖子下方。"
+    ],
+    "words": [
+      {
+        "t": "Sous son cou",
+        "l": "cou",
+        "m": "在它脖子下面",
+        "n": "sous 表“在……下方”，son 回指这只猫，cou 为阳性名词“颈部”。"
+      },
+      {
+        "t": "remarque",
+        "l": "remarquer",
+        "m": "注意到、发现",
+        "n": "动词 remarquer 的现在时第三人称单数，强调无意中留心看到某个细节。"
+      },
+      {
+        "t": "un petit collier rouge",
+        "l": "collier",
+        "m": "一条小红项圈",
+        "n": "collier 指动物项圈，形容词 petit 前置、颜色 rouge 后置是法语常见语序。"
+      }
+    ]
+  },
+  "Sur le collier, elle lit un seul mot : Minuit.": {
+    "notes": [
+      "Minuit 本义是“午夜”，这里大写作为猫的名字，说明它并不是流浪猫。",
+      "lit 是动词 lire（读）的变位，注意与同形名词 le lit（床）区分。"
+    ],
+    "words": [
+      {
+        "t": "Sur le collier",
+        "l": "collier",
+        "m": "在项圈上面",
+        "n": "sur 表“在表面上”，定冠词 le 回指前一句刚提到的红项圈。"
+      },
+      {
+        "t": "lit",
+        "l": "lire",
+        "m": "读到、看到写着",
+        "n": "不规则动词 lire 的第三人称单数现在时，这里指辨认项圈上写着的字。"
+      },
+      {
+        "t": "un seul mot",
+        "l": "mot",
+        "m": "仅仅一个词",
+        "n": "seul 放在名词 mot 前面意为“唯一的、仅仅一个”，强调项圈上没有主人地址。"
+      },
+      {
+        "t": "Minuit",
+        "l": "minuit",
+        "m": "猫名“午夜”",
+        "n": "原义为“半夜十二点”，这里作专有名词，是这只猫的第一个（也是真正的）名字。"
+      }
+    ]
+  },
+  "À huit heures, Minuit saute par la fenêtre et traverse la rue.": {
+    "notes": [
+      "par la fenêtre 中的 par 表示“经由、通过某个通道”，即从窗户这个口子跳出去。",
+      "法语整点时间用 à + 数字 + heure(s)，超过一点时 heure 要加 s。"
+    ],
+    "words": [
+      {
+        "t": "À huit heures",
+        "l": "heure",
+        "m": "在八点钟时",
+        "n": "介词 à 引出具体时刻，huit 是复数，所以 heure 写成复数 heures。"
+      },
+      {
+        "t": "saute",
+        "l": "sauter",
+        "m": "轻巧跳出去",
+        "n": "sauter 的现在时单数，搭配后文的 par la fenêtre 写出猫跃出窗外的动作。"
+      },
+      {
+        "t": "par la fenêtre",
+        "l": "fenêtre",
+        "m": "从窗户（经由窗户）",
+        "n": "par 在此表经过的通道，说明 Minuit 怎么来就怎么走，不走正门。"
+      },
+      {
+        "t": "traverse la rue",
+        "l": "traverser",
+        "m": "穿过街道",
+        "n": "traverser 是直接及物动词，直接接宾语 la rue，表示从街道一侧横穿到另一侧。"
+      }
+    ]
+  },
+  "Il entre dans la boulangerie, qui est pourtant déjà fermée.": {
+    "notes": [
+      "entre 是动词 entrer（进入）的变位，不是介词；关系代词 qui 指代前面的 la boulangerie。",
+      "pourtant（然而、明明）制造悬念：面包店已经关门，猫怎么能进去？为第二章埋下钩子。"
+    ],
+    "words": [
+      {
+        "t": "entre dans la boulangerie",
+        "l": "boulangerie",
+        "m": "走进面包店",
+        "n": "entrer dans 表示“进入某空间”，这里指猫钻进了街对面那家面包店。"
+      },
+      {
+        "t": "qui",
+        "l": "qui",
+        "m": "（指代面包店）",
+        "n": "关系代词在从句中作主语，承接前文阴性名词 la boulangerie，补充说明它的状态。"
+      },
+      {
+        "t": "pourtant",
+        "l": "pourtant",
+        "m": "然而、明明",
+        "n": "转折副词，点出“关了门却进得去”的反常感，引出读者的好奇心。"
+      },
+      {
+        "t": "déjà fermée",
+        "l": "fermer",
+        "m": "已经关门的",
+        "n": "过去分词作表语，主语 qui 指阴性 la boulangerie，故词尾加 e 配合。"
+      }
+    ]
+  },
+  "Le lendemain matin, Nora entre dans la boulangerie pour acheter du pain.": {
+    "notes": [
+      "pour + 动词不定式（pour acheter）表示动作的目的：“为了去买”。",
+      "Le lendemain 专门指叙事中的“次日”，不同于相对说话当下的 demain（明天）。"
+    ],
+    "words": [
+      {
+        "t": "Le lendemain matin",
+        "l": "lendemain",
+        "m": "第二天早上",
+        "n": "lendemain 指故事里的“次日”，接在昨晚偶遇 Minuit 之后，自然推进时间线。"
+      },
+      {
+        "t": "entre dans la boulangerie",
+        "l": "boulangerie",
+        "m": "走进面包店",
+        "n": "entre 是动词 entrer 的现在时，与 dans 搭配表示走进店里，顺便解开昨晚的疑问。"
+      },
+      {
+        "t": "pour acheter",
+        "l": "acheter",
+        "m": "为了买东西",
+        "n": "介词 pour 后直接接动词原形表示目的，说明 Nora 进面包店的日常理由。"
+      },
+      {
+        "t": "du pain",
+        "l": "pain",
+        "m": "一些面包",
+        "n": "pain 是不可数阳性名词，前面用部分冠词 du 表示不定量的一点面包。"
+      }
+    ]
+  },
+  "Derrière la caisse, Minuit dort dans une grande boîte vide.": {
+    "notes": [
+      "dort 是不规则动词 dormir（睡觉）的第三人称单数现在时，词尾 t 不发音。",
+      "一连串具体的空间词（derrière、dans）加上形容词 grande、vide，勾勒出猫窝在店里的惬意画面。"
+    ],
+    "words": [
+      {
+        "t": "Derrière la caisse",
+        "l": "caisse",
+        "m": "在收银台后面",
+        "n": "caisse 在商店语境里指“收银台”，不同于指“箱子”的含义；derrière 表示在后方。"
+      },
+      {
+        "t": "dort",
+        "l": "dormir",
+        "m": "正在睡觉",
+        "n": "dormir 的单数现在时变位，词干去掉 m 后加 t，描写 Nora 进店时看到的情景。"
+      },
+      {
+        "t": "une grande boîte vide",
+        "l": "boîte",
+        "m": "一个大空盒子",
+        "n": "boîte 为阴性名词，故前置形容词 grande 加 e，后置 vide 本身以 e 结尾。"
+      }
+    ]
+  },
+  "Son nez est blanc, et Nora montre son propre nez au boulanger.": {
+    "notes": [
+      "两个 son 的指代不同：前一个 Son nez 是猫沾了面粉的鼻子，后一个 son propre nez 是 Nora 自己的鼻子。",
+      "propre 放在名词前意为“自己的”，不是“干净的”；Nora 指自己鼻子是在逗趣地提醒面包师看猫鼻头。"
+    ],
+    "words": [
+      {
+        "t": "Son nez est blanc",
+        "l": "nez",
+        "m": "它的鼻子白白的",
+        "n": "Son 指猫的，nez 为阳性名词“鼻子”，沾白的原因在下一段揭晓是面粉。"
+      },
+      {
+        "t": "montre",
+        "l": "montrer",
+        "m": "指给……看",
+        "n": "montrer qch à qn 指给某人看某物，引出间接宾语 au boulanger。"
+      },
+      {
+        "t": "son propre nez",
+        "l": "propre",
+        "m": "她自己的鼻子",
+        "n": "propre 放名词前指“自己的”，放名词后才指“干净的”，此处 Nora 指自己示意。"
+      },
+      {
+        "t": "au boulanger",
+        "l": "boulanger",
+        "m": "给面包师（看）",
+        "n": "au 是介词 à 与阳性定冠词 le 的缩合，引出 montrer 的观看对象。"
+      }
+    ]
+  },
+  "Le boulanger regarde le chat et commence à rire.": {
+    "notes": [
+      "commencer à + 不定式是固定搭配，表示“开始做某事”，介词必须用 à。",
+      "两个动词 regarde 和 commence 并列，简洁表现面包师一眼看懂后忍俊不禁的反应。"
+    ],
+    "words": [
+      {
+        "t": "Le boulanger",
+        "l": "boulanger",
+        "m": "那位面包师",
+        "n": "阳性职业名词，与第一章的店名 boulangerie（面包店）同词族。"
+      },
+      {
+        "t": "regarde",
+        "l": "regarder",
+        "m": "转头看了看",
+        "n": "顺着 Nora 的示意转头看猫，现在时单数形式，直接带宾语 le chat。"
+      },
+      {
+        "t": "commence à rire",
+        "l": "commencer",
+        "m": "笑了起来",
+        "n": "commencer 后接不定式必须带介词 à，搭配 rire 表示“开始笑起来”。"
+      }
+    ]
+  },
+  "Il explique que Minuit aime dormir près des sacs de farine.": {
+    "notes": [
+      "主语 Il 指面包师；que 引出宾语从句，解释猫鼻子发白的原因——它爱靠着面粉袋睡觉。",
+      "près des 是 près de + les 的缩合，表示“在……旁边/附近”。"
+    ],
+    "words": [
+      {
+        "t": "explique que",
+        "l": "expliquer",
+        "m": "解释说……",
+        "n": "expliquer 后接连词 que 引出说明内容，解开前文猫鼻子发白的谜题。"
+      },
+      {
+        "t": "aime dormir",
+        "l": "aimer",
+        "m": "喜欢睡觉",
+        "n": "aimer 后直接接动词原形 dormir，不加介词，表示日常喜好或习惯。"
+      },
+      {
+        "t": "près des",
+        "l": "près",
+        "m": "在……旁边",
+        "n": "介词短语 près de 遇复数定冠词 les 缩合为 près des，表示靠近某处。"
+      },
+      {
+        "t": "sacs de farine",
+        "l": "farine",
+        "m": "一袋袋面粉",
+        "n": "de farine 说明袋子里装的内容物（面粉），不加冠词；这也成为第四章找猫的线索。"
+      }
+    ]
+  },
+  "Nora demande si le chat habite ici depuis longtemps.": {
+    "notes": [
+      "si 接在 demander 后构成间接一般疑问句，意思是“是否”，不是表示条件的“如果”。",
+      "depuis longtemps（很久以来）配合现在时 habite，询问持续至今的居住状态。"
+    ],
+    "words": [
+      {
+        "t": "demande",
+        "l": "demander",
+        "m": "问、询问",
+        "n": "demander 在此表示发问，不是“请求”；后接 si 引出是非问句的内容。"
+      },
+      {
+        "t": "si",
+        "l": "si",
+        "m": "是否、是不是",
+        "n": "在间接问句中相当于英语的 if/whether，用来把一般疑问句转述进从句。"
+      },
+      {
+        "t": "habite ici",
+        "l": "habiter",
+        "m": "住在这里",
+        "n": "ici 指面包店里；配合 depuis longtemps 用现在时，问猫是不是早就安家在这儿。"
+      },
+      {
+        "t": "depuis longtemps",
+        "l": "longtemps",
+        "m": "很久以来",
+        "n": "longtemps 是时间副词“很久”，与 depuis 搭配强调从过去延续到现在。"
+      }
+    ]
+  },
+  "Le boulanger répond que le chat vient chaque matin depuis un mois.": {
+    "notes": [
+      "vient 是不规则动词 venir 的单数现在时；chaque matin 表示“每天早上”，后面名词总是单数。",
+      "depuis un mois 配合现在时 vient，表达“一个月来一直每天早上都来”的持续习惯。"
+    ],
+    "words": [
+      {
+        "t": "répond que",
+        "l": "répondre",
+        "m": "回答说……",
+        "n": "répondre 的第三人称单数现在时，词尾 d 不发音，用 que 引出回答内容。"
+      },
+      {
+        "t": "vient",
+        "l": "venir",
+        "m": "会来、过来",
+        "n": "venir 的现在时变位，此处不指此刻正来，而是表示规律性的日常到来。"
+      },
+      {
+        "t": "chaque matin",
+        "l": "chaque",
+        "m": "每天早上",
+        "n": "限定词 chaque（每个）后必须接单数名词且不加冠词，强调天天如此。"
+      },
+      {
+        "t": "depuis un mois",
+        "l": "mois",
+        "m": "已经一个月了",
+        "n": "mois 单复数同形（单数词尾自带 s），搭配 depuis 表示习惯已持续一个月。"
+      }
+    ]
+  },
+  "Il lui donne un peu à manger et une boîte pour dormir.": {
+    "notes": [
+      "Il 指面包师，lui 指猫；句子用 et 并列两样东西：吃的（un peu à manger）和睡的（une boîte pour dormir）。",
+      "注意两种不定式修饰：à manger 指“用来吃的东西”，pour dormir 说明盒子的用途“用来睡觉”。"
+    ],
+    "words": [
+      {
+        "t": "lui donne",
+        "l": "donner",
+        "m": "给它（提供）",
+        "n": "间接宾语代词 lui（指猫）放在动词 donne 前，结构为 donner qch à qn。"
+      },
+      {
+        "t": "un peu à manger",
+        "l": "manger",
+        "m": "一点吃的",
+        "n": "à manger 在法语里常作固定短语指“食物、吃的东西”，un peu 表示少量。"
+      },
+      {
+        "t": "une boîte pour dormir",
+        "l": "boîte",
+        "m": "一个睡觉用的盒子",
+        "n": "pour + 不定式紧跟名词 boîte 后，说明这个盒子专门用来给猫当睡窝。"
+      }
+    ]
+  },
+  "Il ne connaît pas son nom, alors il l’appelle Croissant.": {
+    "notes": [
+      "ne…pas 夹住动词 connaît 构成否定；alors 在这里作结果连接词“所以、于是”。",
+      "l’appelle 中 l’ 是直接宾语代词 le 的省音，指代猫；appeler qn + 名称表示“称某人为……”。"
+    ],
+    "words": [
+      {
+        "t": "ne connaît pas",
+        "l": "ne…pas",
+        "m": "并不知道",
+        "n": "标准否定结构夹住变位动词 connaît，说明面包师没看过猫项圈上的真名。"
+      },
+      {
+        "t": "alors",
+        "l": "alors",
+        "m": "所以、于是",
+        "n": "承接前文原因引出自然结果，比 donc 更偏轻松口语化的叙事节奏。"
+      },
+      {
+        "t": "l’appelle",
+        "l": "appeler",
+        "m": "叫它（称它为）",
+        "n": "l’ 指代这只猫，在元音前省音；appeler 此处意为“称呼”，后直接接名字。"
+      },
+      {
+        "t": "Croissant",
+        "l": "croissant",
+        "m": "牛角包（猫昵称）",
+        "n": "原义是法式牛角面包，面包师顺手拿店里的点心给猫起了第二个名字。"
+      }
+    ]
+  },
+  "Nora regarde le collier rouge : Minuit est toujours écrit dessus.": {
+    "notes": [
+      "toujours 在这里意为“仍然、还是”，不是“总是”；dessus 是副词，指“在（项圈）上面”。",
+      "est écrit 是“être + 过去分词”表示存在的结果状态：“写着”。"
+    ],
+    "words": [
+      {
+        "t": "le collier rouge",
+        "l": "collier",
+        "m": "那条红项圈",
+        "n": "Nora 再次确认项圈，发现其实上面明明写着名字，只是面包师没留意。"
+      },
+      {
+        "t": "toujours",
+        "l": "toujours",
+        "m": "仍然、还是",
+        "n": "在描述延续状态时 toujours 意为“依然”，对应英语的 still，并非“总是”。"
+      },
+      {
+        "t": "écrit",
+        "l": "écrire",
+        "m": "写着（状态）",
+        "n": "écrire 的过去分词，与前面 est 连用描述名字一直留在项圈上的状态。"
+      },
+      {
+        "t": "dessus",
+        "l": "dessus",
+        "m": "在上面（指项圈上）",
+        "n": "地点副词，代替前文提到的 sur le collier，避免重复名词，独立放在句尾。"
+      }
+    ]
+  },
+  "À ce moment, un homme passe devant la porte et appelle le chat.": {
+    "notes": [
+      "À ce moment（就在这时）切入新人物出场——这位路过的男人就是第三章的邻居 Paul。",
+      "注意 appelle 在这里意为“招呼、叫唤（猫过来）”，与上句“起名叫做”的用法不同。"
+    ],
+    "words": [
+      {
+        "t": "À ce moment",
+        "l": "moment",
+        "m": "就在这时",
+        "n": "固定时间短语，用来在叙事中引出突然发生的新情节。"
+      },
+      {
+        "t": "passe devant la porte",
+        "l": "passer",
+        "m": "从门前经过",
+        "n": "passer 作不及物动词配地点介词 devant，表示路过面包店门口。"
+      },
+      {
+        "t": "appelle le chat",
+        "l": "appeler",
+        "m": "招呼这只猫",
+        "n": "appeler 单接一个宾语时常指“喊、招呼某人/某动物”，此处不含起名义。"
+      }
+    ]
+  },
+  "Il lui dit bonjour et l’appelle Capitaine.": {
+    "notes": [
+      "句中两个宾语代词都指猫：lui 是间接宾语（对它说），l’ 是直接宾语（称它为）。",
+      "Capitaine 原意是船长、队长，成了猫的第三个名字，故事的喜剧感一下升级。"
+    ],
+    "words": [
+      {
+        "t": "lui dit bonjour",
+        "l": "dire",
+        "m": "向它问好",
+        "n": "dire bonjour à qn 指打招呼，间接宾语“猫”变为代词 lui 置动词前。"
+      },
+      {
+        "t": "l’appelle",
+        "l": "appeler",
+        "m": "叫它（称呼它）",
+        "n": "l’ 是直接宾语代词 le 的省音，回指猫；后接猫的称呼 Capitaine。"
+      },
+      {
+        "t": "Capitaine",
+        "l": "capitaine",
+        "m": "“船长”（猫昵称）",
+        "n": "原义指船长、上尉或队长，路人给猫起的威风绰号，与 Minuit、Croissant 并列。"
+      }
+    ]
+  },
+  "L’après-midi, Nora retrouve Paul devant son immeuble.": {
+    "notes": [
+      "retrouver 在这里意为“再次见到、重逢”，不是“找回丢失的东西”；Paul 正是上章路过的男人。",
+      "L’après-midi 放句首不加介词，表示当天下午，衔接前文上午的面包店一幕。"
+    ],
+    "words": [
+      {
+        "t": "L’après-midi",
+        "l": "après-midi",
+        "m": "到了下午",
+        "n": "加定冠词作时间状语交代时间推移，复合词连字符书写，单复数同形。"
+      },
+      {
+        "t": "retrouve",
+        "l": "retrouver",
+        "m": "又见到了",
+        "n": "retrouver 接人时常指“再次碰面/会合”，而非“寻找”，呼应早上见过一面。"
+      },
+      {
+        "t": "devant son immeuble",
+        "l": "immeuble",
+        "m": "在公寓楼前",
+        "n": "immeuble 指整栋住宅楼（区别于单套公寓），devant 表示在正前方。"
+      }
+    ]
+  },
+  "Il l’invite à prendre un café chez lui.": {
+    "notes": [
+      "注意代词指代：Il 和 chez lui 都是 Paul，动词前的 l’ 是 la 的省音，指代 Nora。",
+      "inviter quelqu’un à + 不定式是固定结构，表示“邀请某人做某事”。"
+    ],
+    "words": [
+      {
+        "t": "l’invite à",
+        "l": "inviter",
+        "m": "邀请她去……",
+        "n": "l’ 指 Nora，inviter 后接动作必须加介词 à，引出下文“喝咖啡”。"
+      },
+      {
+        "t": "prendre un café",
+        "l": "prendre",
+        "m": "喝一杯咖啡",
+        "n": "法语说喝饮料、吃简餐极常用 prendre，比 boire 更自然地道。"
+      },
+      {
+        "t": "chez lui",
+        "l": "chez",
+        "m": "在他自己家里",
+        "n": "介词 chez 接重读代词 lui，专门表示“在某人家里”，这里指 Paul 的住处。"
+      }
+    ]
+  },
+  "Le chat les suit et monte l’escalier avant eux.": {
+    "notes": [
+      "les 在这里不是冠词，而是复数直接宾语代词，指代 Nora 和 Paul 两人；eux 是介词 avant 后的重读形式。",
+      "猫比主人还熟门熟路地抢先上楼，暗示 Paul 家早就是它的固定据点。"
+    ],
+    "words": [
+      {
+        "t": "les",
+        "l": "le",
+        "m": "他们俩（宾语）",
+        "n": "放在动词 suit 前的直接宾语代词，指代 Nora 和 Paul，切勿误看作复数定冠词。"
+      },
+      {
+        "t": "suit",
+        "l": "suivre",
+        "m": "跟着、尾随",
+        "n": "不规则动词 suivre（跟随）的第三人称单数现在时，词尾 t 不发音。"
+      },
+      {
+        "t": "monte l’escalier",
+        "l": "monter",
+        "m": "走上楼梯",
+        "n": "monter 直接接 l’escalier 表上楼，阳性名词 escalier 遇元音省音。"
+      },
+      {
+        "t": "avant eux",
+        "l": "eux",
+        "m": "在他们之前",
+        "n": "介词 avant 后用重读代词 eux（指 Nora 和 Paul 两人），突出猫很熟路。"
+      }
+    ]
+  },
+  "Dans le salon, une assiette attend déjà sous la table.": {
+    "notes": [
+      "动词 attend（等待）把盘子拟人化，好像盘子早就摆在桌下静候猫的光临。",
+      "déjà（已经）说明这不是临时准备的，而是 Paul 每天例行的安排。"
+    ],
+    "words": [
+      {
+        "t": "Dans le salon",
+        "l": "salon",
+        "m": "在客厅里",
+        "n": "阳性名词 salon 指家里的客厅、起居室，交代两人进屋后的场景。"
+      },
+      {
+        "t": "une assiette",
+        "l": "assiette",
+        "m": "一个盘子",
+        "n": "阴性名词“餐盘”，与第一章 Nora 给猫放鸡肉的盘子形成趣味呼应。"
+      },
+      {
+        "t": "attend déjà",
+        "l": "attendre",
+        "m": "已经等着了",
+        "n": "attendre 的单数现在时，用拟人手法写出盘子早早备好、就等猫来的日常感。"
+      },
+      {
+        "t": "sous la table",
+        "l": "table",
+        "m": "在桌子下面",
+        "n": "sous 表“在……下方”，交代猫在 Paul 家专属的吃饭角落。"
+      }
+    ]
+  },
+  "Paul pose du poisson dedans, et Minuit mange sans hésiter.": {
+    "notes": [
+      "dedans 是副词，指代“在（盘子）里面”，相当于 dans l’assiette，无需再重复名词。",
+      "sans + 动词不定式（sans hésiter）表示“没有做某事/毫不……地”。"
+    ],
+    "words": [
+      {
+        "t": "pose",
+        "l": "poser",
+        "m": "放进去、摆上",
+        "n": "与第一章 Nora 喂鸡肉时用词一致，指把食物放进猫的餐盘里。"
+      },
+      {
+        "t": "du poisson",
+        "l": "poisson",
+        "m": "一些鱼肉",
+        "n": "poisson 指作为食物的鱼时不可数，配阳性部分冠词 du。"
+      },
+      {
+        "t": "dedans",
+        "l": "dedans",
+        "m": "在里面（盘子里）",
+        "n": "地点副词独立使用，承接前一句的 une assiette，意为“往盘子里面”。"
+      },
+      {
+        "t": "sans hésiter",
+        "l": "hésiter",
+        "m": "毫不犹豫地",
+        "n": "介词 sans 后直接接不定式 hésiter 作方式状语，写出 Minuit 熟门熟路开吃。"
+      }
+    ]
+  },
+  "Nora regarde le grand fauteuil bleu près de la fenêtre.": {
+    "notes": [
+      "名词 fauteuil（扶手椅）两侧同时带形容词：表大小的 grand 前置，表颜色的 bleu 后置。",
+      "près de 是固定介词短语，表示“在……附近、紧挨着”。"
+    ],
+    "words": [
+      {
+        "t": "le grand fauteuil bleu",
+        "l": "fauteuil",
+        "m": "那张蓝色大扶手椅",
+        "n": "fauteuil 指单人扶手椅，区别于 chaise；形容词 grand 前置、bleu 后置。"
+      },
+      {
+        "t": "près de",
+        "l": "près de",
+        "m": "在……旁边",
+        "n": "固定方位短语，后接名词 la fenêtre，交代扶手椅靠窗采光的好位置。"
+      },
+      {
+        "t": "la fenêtre",
+        "l": "fenêtre",
+        "m": "客厅那扇窗",
+        "n": "阴性名词，靠窗位置又暖和又能看风景，怪不得会被猫挑中。"
+      }
+    ]
+  },
+  "« C’est sa place », dit Paul.": {
+    "notes": [
+      "place 在这里指“坐卧的专属位子”，不是“广场”；sa 回指这只猫。",
+      "引语后的提示语 dit Paul 采用主谓倒装，是法语书面语对话的常见写法。"
+    ],
+    "words": [
+      {
+        "t": "C’est",
+        "l": "être",
+        "m": "那是……",
+        "n": "指示代词 ce + est，回指上句提到的那张蓝色大扶手椅。"
+      },
+      {
+        "t": "sa place",
+        "l": "place",
+        "m": "它的专座",
+        "n": "place 为阴性名词，故配阴性主有词 sa；在此指猫固定霸占的座位。"
+      },
+      {
+        "t": "dit Paul",
+        "l": "dire",
+        "m": "Paul 说",
+        "n": "dire 的第三人称单数现在时，放在直接引语之后作插叙提示语时须主谓倒装。"
+      }
+    ]
+  },
+  "Nora demande : « Il vient ici tous les jours ? »": {
+    "notes": [
+      "直接引语用陈述句语序加问号构成口语疑问，语气自然。",
+      "tous les jours 表示“每天、天天”，与第二章的 chaque matin 同类，表达规律频率。"
+    ],
+    "words": [
+      {
+        "t": "demande",
+        "l": "demander",
+        "m": "开口问道",
+        "n": "引导直接引语问句，Nora 开始拼凑这只猫一天到晚的行程表。"
+      },
+      {
+        "t": "vient ici",
+        "l": "venir",
+        "m": "来到这里",
+        "n": "venir 的现在时单数，ici 指 Paul 家；用来确认猫是不是每天固定登门。"
+      },
+      {
+        "t": "tous les jours",
+        "l": "tout",
+        "m": "每天、天天",
+        "n": "tous + 复数定冠词 + 复数时间名词表示“每逢……”，注意 tous 在此 s 不发音。"
+      }
+    ]
+  },
+  "« Oui, l’après-midi. »": {
+    "notes": [
+      "l’après-midi 前加定冠词，承接前句“每天都来吗”，表示习惯性的“每天下午”。",
+      "这是日常对话里的省略回答，省去了重复的 il vient ici，简短自然。"
+    ],
+    "words": [
+      {
+        "t": "Oui",
+        "l": "oui",
+        "m": "是的、没错",
+        "n": "肯定回答 Nora 上一句的疑问，确认猫确实天天光顾 Paul 家。"
+      },
+      {
+        "t": "l’après-midi",
+        "l": "après-midi",
+        "m": "（每天）下午",
+        "n": "带定冠词的时间名词在法语中常表习惯规律，意为“每到下午”，点出猫的午后档期。"
+      }
+    ]
+  },
+  "Nora appelle le boulanger et lui raconte la visite.": {
+    "notes": [
+      "注意 appelle 在这里的词义变成“打电话给某人”，不同于第二章里的“招呼”或“称呼”。",
+      "lui 指面包师；raconter qch à qn 表示“向某人讲述某事”。"
+    ],
+    "words": [
+      {
+        "t": "appelle",
+        "l": "appeler",
+        "m": "打电话给……",
+        "n": "appeler 直接接人时，在现代语境里常表示给对方打电话，此处指致电面包师。"
+      },
+      {
+        "t": "lui",
+        "l": "lui",
+        "m": "向他（面包师）",
+        "n": "第三人称单数间接宾语代词，放在动词 raconte 前，指代刚接电话的面包师。"
+      },
+      {
+        "t": "raconte la visite",
+        "l": "raconter",
+        "m": "讲述猫来访的事",
+        "n": "raconter 表示把经过讲给别人听，la visite 是阴性名词“来访、串门”。"
+      }
+    ]
+  },
+  "Le boulanger répète : « L’après-midi ? »": {
+    "notes": [
+      "répète 来自 répéter（重复），这里带疑问语调复述对方的话，表现面包师一时惊讶又开始对时间表。",
+      "注意 répéter 在单数现在时中第二个 é 会变成开口音 è（répète）。"
+    ],
+    "words": [
+      {
+        "t": "Le boulanger",
+        "l": "boulanger",
+        "m": "那位面包师",
+        "n": "电话另一头的人物，听到猫下午在别人家，立刻核对起时间。"
+      },
+      {
+        "t": "répète",
+        "l": "répéter",
+        "m": "反问重复道",
+        "n": "répéter 的现在时变位，词干 é 变为 è，生动写出电话里脱口反问的语气。"
+      },
+      {
+        "t": "L’après-midi",
+        "l": "après-midi",
+        "m": "下午吗？",
+        "n": "单拿这个时间词反问，暗含“那和我早上的时间不冲突啊”的反应。"
+      }
+    ]
+  },
+  "« Alors, tout va bien : le matin, il dort chez moi. »": {
+    "notes": [
+      "tout va bien 是极高频口语套话，表示“那就好、一切都没问题”，面包师松了口气觉得没撞车。",
+      "le matin 加定冠词表习惯“每天上午”，与前文 l’après-midi 形成完美排班对照。"
+    ],
+    "words": [
+      {
+        "t": "Alors",
+        "l": "alors",
+        "m": "那么、那就",
+        "n": "在对话开头承接对方的信息得出结论，带有一点恍然放松的语气。"
+      },
+      {
+        "t": "tout va bien",
+        "l": "aller",
+        "m": "一切都好、没问题",
+        "n": "固定表达，aller 在这里不表“去”，而是指状况“进展顺利”。"
+      },
+      {
+        "t": "le matin",
+        "l": "matin",
+        "m": "每天上午",
+        "n": "带定冠词泛指每个早晨，点出 Minuit 白天第一站固定在面包店补觉。"
+      },
+      {
+        "t": "chez moi",
+        "l": "chez",
+        "m": "在我这儿、在我家",
+        "n": "chez + 重读代词 moi，这里指面包师自己的店里/住处。"
+      }
+    ]
+  },
+  "Nora pense au poulet du soir et regarde Paul.": {
+    "notes": [
+      "penser à 表示“想到、想起某事”，介词 à 与阳性定冠词 le 缩合为 au。",
+      "上午面包店、下午 Paul 家吃鱼、晚上 Nora 家吃鸡——Nora 突然悟出了猫的“三班倒蹭饭表”！"
+    ],
+    "words": [
+      {
+        "t": "pense au",
+        "l": "penser",
+        "m": "想到了……",
+        "n": "penser à qch 表示脑中浮现某事，au 是 à + le 的缩合，引出 poulet。"
+      },
+      {
+        "t": "poulet du soir",
+        "l": "poulet",
+        "m": "晚上的鸡肉",
+        "n": "du soir（de + le soir）指“晚间那顿”，呼应第一章 Nora 喂猫吃鸡肉。"
+      },
+      {
+        "t": "regarde Paul",
+        "l": "regarder",
+        "m": "看向 Paul",
+        "n": "Nora 没说话只看了 Paul 一眼，两人心照不宣地看穿了猫的日程。"
+      }
+    ]
+  },
+  "Tous les deux regardent le chat.": {
+    "notes": [
+      "tous les deux 是固定整体表达，表示“两人一起、他们俩”，作主语时动词用第三人称复数 regardent。",
+      "紧承上句，画面定格在两人齐刷刷盯猫的搞笑瞬间。"
+    ],
+    "words": [
+      {
+        "t": "Tous les deux",
+        "l": "tout",
+        "m": "他们两个人",
+        "n": "固定短语指代前文的 Nora 和 Paul 两人，作主语时 tous 末尾的 s 要发音。"
+      },
+      {
+        "t": "regardent",
+        "l": "regarder",
+        "m": "一起看着",
+        "n": "regarder 的第三人称复数现在时，词尾 -ent 不发音，与复数主语配合。"
+      },
+      {
+        "t": "le chat",
+        "l": "chat",
+        "m": "那只大灰猫",
+        "n": "两位“被同时宠幸的铲屎官”此刻共同审视的对象——Minuit。"
+      }
+    ]
+  },
+  "Minuit commence tranquillement à se laver.": {
+    "notes": [
+      "se laver 是代词式动词，原意“清洗自己”，用在猫身上就是“舔毛洗脸”。",
+      "副词 tranquillement（从容不迫地）插在动词和 à 之间，反衬猫被拆穿后毫不在意的淡定。"
+    ],
+    "words": [
+      {
+        "t": "commence",
+        "l": "commencer",
+        "m": "开始……",
+        "n": "与后文的 à + 不定式组成 commencer à faire（开始做某事）。"
+      },
+      {
+        "t": "tranquillement",
+        "l": "tranquillement",
+        "m": "悠然自得地",
+        "n": "由形容词 tranquille 加 -ment 构成副词，生动凸显猫一点也不心虚。"
+      },
+      {
+        "t": "se laver",
+        "l": "se laver",
+        "m": "洗脸理毛",
+        "n": "代词式动词“给自己清洗”，在语境中自然指猫悠闲舔毛的经典动作。"
+      }
+    ]
+  },
+  "Dimanche matin, la chaise de Nora reste vide.": {
+    "notes": [
+      "rester 在这里作系动词，后接形容词 vide，表示“保持空着的状态”，不是“留在某地”。",
+      "星期名前不加定冠词（Dimanche matin）指“这个星期天早上”，不是泛指每个周日。"
+    ],
+    "words": [
+      {
+        "t": "Dimanche matin",
+        "l": "dimanche",
+        "m": "星期天早上",
+        "n": "不加定冠词 le，特指故事里的这个周日上午，拉开猫“失踪”的一天。"
+      },
+      {
+        "t": "la chaise de Nora",
+        "l": "chaise",
+        "m": "Nora 的椅子",
+        "n": "回扣第一章猫总爱坐的那把椅子，如今没了猫影显得格外冷清。"
+      },
+      {
+        "t": "reste vide",
+        "l": "rester",
+        "m": "一直空着",
+        "n": "rester + 形容词表示持续处于某种状态，vide 意为“空的、没人坐的”。"
+      }
+    ]
+  },
+  "À midi, Paul descend avec une assiette de poisson encore pleine.": {
+    "notes": [
+      "形容词 pleine（满的）是阴性形式，修饰阴性名词 assiette，而不是阳性名词 poisson。",
+      "encore pleine（还是满的）侧面点明猫中午也没去 Paul 家吃饭。"
+    ],
+    "words": [
+      {
+        "t": "À midi",
+        "l": "midi",
+        "m": "在中午时分",
+        "n": "表示“在正午”固定说 à midi，不加冠词，与“在午夜” à minuit 对应。"
+      },
+      {
+        "t": "descend",
+        "l": "descendre",
+        "m": "走下楼来",
+        "n": "descendre 的单数现在时，这里指 Paul 从楼上公寓下来找猫。"
+      },
+      {
+        "t": "une assiette de poisson",
+        "l": "assiette",
+        "m": "一盘鱼肉",
+        "n": "容器名词后用 de 直接接内容物 poisson，表示“一盘鱼”。"
+      },
+      {
+        "t": "encore pleine",
+        "l": "plein",
+        "m": "还是满的（没动过）",
+        "n": "plein 的阴性形式配合 assiette，搭配 encore（仍然）说明猫一口也没来吃。"
+      }
+    ]
+  },
+  "Devant la boulangerie, le boulanger les attend, un peu inquiet.": {
+    "notes": [
+      "les 是复数直接宾语代词，指代前来汇合的 Nora 和 Paul，放在动词 attend 前面。",
+      "un peu inquiet 作为同位语补足状态，形容面包师等不到猫时微微焦虑的神情。"
+    ],
+    "words": [
+      {
+        "t": "Devant la boulangerie",
+        "l": "boulangerie",
+        "m": "在面包店门口",
+        "n": "三人平时和猫最常碰头的地方，自然成了今天寻猫的集合点。"
+      },
+      {
+        "t": "les",
+        "l": "le",
+        "m": "他们俩（宾语）",
+        "n": "直接宾语代词，指代 Nora 和 Paul，不是复数冠词，放在动词 attend 之前。"
+      },
+      {
+        "t": "attend",
+        "l": "attendre",
+        "m": "正在等候",
+        "n": "attendre 是直接及物动词，直接接宾语 les，不需要加介词 pour。"
+      },
+      {
+        "t": "un peu inquiet",
+        "l": "inquiet",
+        "m": "有一点担心",
+        "n": "阳性单数形容词 inquiet 修饰面包师，副词短语 un peu 缓和语气。"
+      }
+    ]
+  },
+  "Ils cherchent ensemble dans la rue, mais personne ne voit le chat.": {
+    "notes": [
+      "主语 Ils 泛指 Nora、Paul 和面包师三人；personne ne… 表示“没有人……”，本身已含否定，不能再加 pas。",
+      "chercher（寻找）和 voir（看见）由转折连词 mais 对比，突出找了半天仍一无所获。"
+    ],
+    "words": [
+      {
+        "t": "cherchent ensemble",
+        "l": "chercher",
+        "m": "一起寻找",
+        "n": "chercher 是直接及物动词，这里不接宾语表泛指搜寻，ensemble 表“一道、共同”。"
+      },
+      {
+        "t": "dans la rue",
+        "l": "rue",
+        "m": "在街上、沿街",
+        "n": "法语说“在街上”习惯用介词 dans（不是 sur），la rue 指他们所在的这条街。"
+      },
+      {
+        "t": "personne ne",
+        "l": "personne",
+        "m": "没有人……",
+        "n": "不定代词 personne 作主语配 ne 构成完全否定，注意后面绝不再加 pas。"
+      },
+      {
+        "t": "voit",
+        "l": "voir",
+        "m": "看见（猫影）",
+        "n": "不规则动词 voir 的第三人称单数现在时，随单数主语 personne 变位。"
+      }
+    ]
+  },
+  "Paul appelle Capitaine et regarde sous les voitures.": {
+    "notes": [
+      "appelle 在这里意为“呼喊（名字）”，三个人各喊各给猫起的名字，喜感十足。",
+      "sous les voitures 表示“在汽车下面”，符合现实中找猫的典型动作。"
+    ],
+    "words": [
+      {
+        "t": "appelle Capitaine",
+        "l": "appeler",
+        "m": "喊着“船长”",
+        "n": "appeler 在寻人寻宠时指大声呼唤名字，Paul 喊的是他一直叫惯的昵称。"
+      },
+      {
+        "t": "regarde",
+        "l": "regarder",
+        "m": "往……看、查看",
+        "n": "这里接地点状语 sous les voitures，表示低头张望车底。"
+      },
+      {
+        "t": "sous les voitures",
+        "l": "voiture",
+        "m": "在汽车下面",
+        "n": "介词 sous 表示下方，复数 les voitures 指街边停着的一排排汽车。"
+      }
+    ]
+  },
+  "Le boulanger appelle Croissant et ouvre son sac de farine.": {
+    "notes": [
+      "面包师不仅喊着自己起的名字 Croissant，还特意打开面粉袋当“诱饵”，幽默呼应第二章猫爱睡面粉袋旁。",
+      "ouvre 是动词 ouvrir 的现在时第三人称单数。"
+    ],
+    "words": [
+      {
+        "t": "appelle Croissant",
+        "l": "appeler",
+        "m": "喊着“牛角包”",
+        "n": "面包师仍沿用自己取的名字呼唤猫，与上一句 Paul 喊 Capitaine 形成搞笑对照。"
+      },
+      {
+        "t": "ouvre",
+        "l": "ouvrir",
+        "m": "打开（袋子）",
+        "n": "ouvrir 的单数现在时变位，面包师想用猫最爱的东西把它吸引出来。"
+      },
+      {
+        "t": "son sac de farine",
+        "l": "sac",
+        "m": "他的面粉袋",
+        "n": "sac 为阳性名词故用 son，de farine 说明袋子内装的是面粉。"
+      }
+    ]
+  },
+  "Nora préfère regarder les fenêtres, car Minuit aime les entrées discrètes.": {
+    "notes": [
+      "car 是表原因的连词“因为”，解释 Nora 为什么不看车底、不拿面粉，而是抬头看窗户。",
+      "这句话呼应第一章 Minuit 悄悄翻窗进门的习惯，体现 Nora 观察敏锐。"
+    ],
+    "words": [
+      {
+        "t": "préfère regarder",
+        "l": "préférer",
+        "m": "更想看看",
+        "n": "préférer 后直接接不定式 regarder，单数现在时词干中第二个 é 变成 è。"
+      },
+      {
+        "t": "car",
+        "l": "car",
+        "m": "因为（表理由）",
+        "n": "并列连词引出理由，多用于书面叙述，只能放在分句之间，不能放句首。"
+      },
+      {
+        "t": "les entrées",
+        "l": "entrée",
+        "m": "进门方式、入口",
+        "n": "阴性名词 entrée 的复数，这里指不声不响溜进去的“登场方式”。"
+      },
+      {
+        "t": "discrètes",
+        "l": "discret",
+        "m": "悄悄的、不显眼的",
+        "n": "形容词 discret 的阴性复数（加 è 和 s），与 les entrées 性数配合。"
+      }
+    ]
+  },
+  "Au bout de la rue, elle remarque une trace blanche sur une porte.": {
+    "notes": [
+      "au bout de 是高频空间短语，表示“在……的尽头”。",
+      "une trace blanche（一道白印）正是猫从面包店面粉袋沾上的白粉，成了破案关键线索！"
+    ],
+    "words": [
+      {
+        "t": "Au bout de la rue",
+        "l": "bout",
+        "m": "在街道尽头",
+        "n": "固定短语 au bout de 表示空间或时间的末端，这里指走到整条街的另一头。"
+      },
+      {
+        "t": "remarque",
+        "l": "remarquer",
+        "m": "注意到、发现",
+        "n": "动词 remarquer 的现在时，表示 Nora 眼尖发现了这处细微线索。"
+      },
+      {
+        "t": "une trace blanche",
+        "l": "trace",
+        "m": "一个白色痕迹",
+        "n": "trace 是阴性名词，所以 blanc 变成阴性 blanche；这白印正是面粉留下的踪迹。"
+      },
+      {
+        "t": "sur une porte",
+        "l": "porte",
+        "m": "在一扇门上",
+        "n": "不确定是哪家，所以先用不定冠词 une porte，下一句再揭晓这是图书馆的门。"
+      }
+    ]
+  },
+  "C’est la porte de la petite bibliothèque du quartier.": {
+    "notes": [
+      "句子连续用两个属格结构层层限定：街区的（du quartier）→小图书馆的（de la petite bibliothèque）→门。",
+      "du 是介词 de 与阳性定冠词 le 的缩合，du quartier 意为“本街区的、社区的”。"
+    ],
+    "words": [
+      {
+        "t": "C’est",
+        "l": "être",
+        "m": "那是……",
+        "n": "承接上句提到的 une porte，用 C’est 点明这扇门的身份。"
+      },
+      {
+        "t": "la petite bibliothèque",
+        "l": "bibliothèque",
+        "m": "社区小图书馆",
+        "n": "阴性名词“图书馆”（注意不是书店 librairie），petite 加 e 与之配合。"
+      },
+      {
+        "t": "du quartier",
+        "l": "quartier",
+        "m": "这个街区的",
+        "n": "du = de + le，quartier 指居住社区或街区，说明这是家附近的小图书馆。"
+      }
+    ]
+  },
+  "Sur la vitre, une affiche annonce que la bibliothèque ouvre le dimanche.": {
+    "notes": [
+      "注意区分词性：une affiche 是名词“告示、海报”，annonce 是动词 annoncer（告知、宣布），不是名词。",
+      "le dimanche 前带定冠词泛指“每逢星期天”，ouvre 在这里指场所“开门营业、开放”。"
+    ],
+    "words": [
+      {
+        "t": "Sur la vitre",
+        "l": "vitre",
+        "m": "在门窗玻璃上",
+        "n": "vitre 指窗户或玻璃门上的那块玻璃板，告示就贴在玻璃表面。"
+      },
+      {
+        "t": "une affiche annonce",
+        "l": "annoncer",
+        "m": "一张告示写着",
+        "n": "affiche 是阴性名词“告示”，动词 annoncer 拟人化地表示告示通知内容。"
+      },
+      {
+        "t": "la bibliothèque",
+        "l": "bibliothèque",
+        "m": "这家图书馆",
+        "n": "作从句主语，解释为什么星期天门前会有动静、猫能溜进去。"
+      },
+      {
+        "t": "ouvre le dimanche",
+        "l": "ouvrir",
+        "m": "星期天开放",
+        "n": "ouvrir 用于商店或公共场所可作不及物动词表“开门营业”，le dimanche 表每周日。"
+      }
+    ]
+  },
+  "Nora pousse la porte et entend une femme parler doucement.": {
+    "notes": [
+      "entendre + 宾语 + 动词不定式（entend une femme parler）是感官动词结构，表示“听见某人正在做某事”。",
+      "doucement（轻声地）非常贴合图书馆安静的氛围，也引出神秘女人的声音。"
+    ],
+    "words": [
+      {
+        "t": "pousse la porte",
+        "l": "pousser",
+        "m": "轻轻推开门",
+        "n": "pousser 表示用力向前推，与 tirer（拉）相对，这里指 Nora 推开图书馆门。"
+      },
+      {
+        "t": "entend",
+        "l": "entendre",
+        "m": "听见（有人说话）",
+        "n": "entendre 的单数现在时，直接接宾语 une femme 和不定式 parler。"
+      },
+      {
+        "t": "parler doucement",
+        "l": "doucement",
+        "m": "轻声说话",
+        "n": "副词 doucement 既可表“慢慢地”也可表“轻声地”，在图书馆语境下指放低声音。"
+      }
+    ]
+  },
+  "Elle demande à quelqu’un de laisser sa place aux lecteurs.": {
+    "notes": [
+      "demander à quelqu’un de + 不定式是核心动词搭配，表示“请求/让某人做某事”。",
+      "这里先用 quelqu’un（某个人）卖个关子，让读者猜到这个占座不走的“某人”八成就是 Minuit！"
+    ],
+    "words": [
+      {
+        "t": "demande à quelqu’un de",
+        "l": "quelqu'un",
+        "m": "请某个人去……",
+        "n": "demander à qn de faire 表请某人做事，quelqu’un 故意留悬念。"
+      },
+      {
+        "t": "laisser sa place",
+        "l": "laisser",
+        "m": "把座位让出来",
+        "n": "laisser 表示“让出、留给”，place 在此指图书馆阅览座位。"
+      },
+      {
+        "t": "aux lecteurs",
+        "l": "lecteur",
+        "m": "给读者们",
+        "n": "aux = à + les，lecteur 意为“读者”，与动词 lire（阅读）同源。"
+      }
+    ]
+  },
+  "Minuit est là, sur une chaise, devant un livre ouvert.": {
+    "notes": [
+      "副词 là（在那里）直接确认找到了猫；一连串方位短语把猫装作认真看书的画面写得惟妙惟肖。",
+      "ouvert 是 ouvrir 的过去分词作形容词，修饰阳性单数 livre，意为“摊开的”。"
+    ],
+    "words": [
+      {
+        "t": "est là",
+        "l": "là",
+        "m": "就在那里",
+        "n": "être là 表示“在场、就在那儿”，一下揭开第四章末尾的悬念。"
+      },
+      {
+        "t": "sur une chaise",
+        "l": "chaise",
+        "m": "坐在一把椅子上",
+        "n": "不管在 Nora 家还是图书馆，猫总能精准挑中椅子占座。"
+      },
+      {
+        "t": "devant un livre ouvert",
+        "l": "ouvert",
+        "m": "在摊开的书前",
+        "n": "ouvert 修饰阳性名词 livre 不加 e，难怪下文图书馆员会戏称它为“教授”。"
+      }
+    ]
+  },
+  "La femme se présente : elle s’appelle Lucie et travaille ici.": {
+    "notes": [
+      "se présenter 是代词式动词，表示“自我介绍”，不同于 présenter quelqu’un（把别人介绍给他人）。",
+      "冒号后具体展开她自我介绍的内容：名字（Lucie）和工作地点（图书馆）。"
+    ],
+    "words": [
+      {
+        "t": "se présente",
+        "l": "présenter",
+        "m": "自我介绍",
+        "n": "加上自反代词 se 后意为“介绍自己”，主语是前章听见声音的那位女士。"
+      },
+      {
+        "t": "s’appelle Lucie",
+        "l": "appeler",
+        "m": "名叫 Lucie",
+        "n": "s’appeler 是说自己名字的固定代词式动词，字面即“称呼自己为……”。"
+      },
+      {
+        "t": "travaille ici",
+        "l": "travailler",
+        "m": "在这里工作",
+        "n": "与 s’appelle 共享主语 elle，ici 指这家社区小图书馆，说明她是馆员。"
+      }
+    ]
+  },
+  "Elle explique que le Professeur occupe souvent la meilleure place.": {
+    "notes": [
+      "le Professeur（教授）首字母大写，是 Lucie 给这只爱趴书前打盹的猫起的第四个昵称！",
+      "meilleure 是 bon 的阴性比较级，前面加上定冠词 la 就构成最高级“最好的”，修饰阴性名词 place。"
+    ],
+    "words": [
+      {
+        "t": "le Professeur",
+        "l": "professeur",
+        "m": "“教授”（猫昵称）",
+        "n": "大写作为猫的绰号，调侃它总坐在摊开的书前装作博学，呼应本章标题。"
+      },
+      {
+        "t": "occupe souvent",
+        "l": "occuper",
+        "m": "经常占据",
+        "n": "occuper une place 表示占用座位，频率副词 souvent 放在动词之后。"
+      },
+      {
+        "t": "la meilleure place",
+        "l": "meilleur",
+        "m": "最好的位子",
+        "n": "la meilleure 是 bon 的阴性最高级，修饰阴性名词 place（阅览座位）。"
+      }
+    ]
+  },
+  "Nora regarde Paul, puis le boulanger : encore un autre nom.": {
+    "notes": [
+      "冒号后是一个没有动词的名词感叹句 encore un autre nom，干净利落地传达三个人面面相觑的无语和好笑。",
+      "encore un autre… 表示“又多了一个……”，猫的别名正式凑齐第四个。"
+    ],
+    "words": [
+      {
+        "t": "regarde Paul",
+        "l": "regarder",
+        "m": "先看看 Paul",
+        "n": "与后文的 puis le boulanger 构成眼神接力，三个刚认识的人立刻心领神会。"
+      },
+      {
+        "t": "puis le boulanger",
+        "l": "puis",
+        "m": "又看看面包师",
+        "n": "省略了重复动词 regarde，puis 表现 Nora 视线依次扫过两人的连贯动作。"
+      },
+      {
+        "t": "encore un autre nom",
+        "l": "autre",
+        "m": "又一个新名字",
+        "n": "encore（又、还）叠用 un autre（另一个），强化“怎么又冒出一个名字”的喜剧感。"
+      }
+    ]
+  },
+  "Lucie connaît bien le chat, car il habite chez elle.": {
+    "notes": [
+      "habiter chez quelqu’un 表示“住在某人家里”，这里终于揭晓全书悬念：Lucie 才是猫的真正主人！",
+      "副词 bien 放在动词 connaît 后加强程度，表示“非常了解、很熟”。"
+    ],
+    "words": [
+      {
+        "t": "connaît bien",
+        "l": "connaître",
+        "m": "很了解、很熟",
+        "n": "bien 修饰 connaître 不指“好”，而是表示熟悉程度深，“再清楚不过”。"
+      },
+      {
+        "t": "car",
+        "l": "car",
+        "m": "因为（揭开真相）",
+        "n": "连词引出决定性原因，把前几章猫到处串门的身世之谜彻底解开。"
+      },
+      {
+        "t": "habite chez elle",
+        "l": "habiter",
+        "m": "住在她家里",
+        "n": "il 指猫，chez elle 的 elle 指 Lucie，说明猫本来就是 Lucie 养的。"
+      }
+    ]
+  },
+  "Son vrai nom est Minuit, et son collier porte son nom.": {
+    "notes": [
+      "porte 在这里是动词 porter（带有、刻有、写着）的变位，不是名词“门”（la porte）。",
+      "vrai 放在名词 nom 前表示“真正的、正式的”，用来区分其他邻居乱起的昵称。"
+    ],
+    "words": [
+      {
+        "t": "Son vrai nom",
+        "l": "vrai",
+        "m": "它真正的名字",
+        "n": "vrai 前置于名词表“真实的、正牌的”，印证第一章 Nora 在项圈上看到的没错。"
+      },
+      {
+        "t": "son collier",
+        "l": "collier",
+        "m": "它的项圈",
+        "n": "前面三个 son 全部指代 Minuit，回扣第一章那条红项圈。"
+      },
+      {
+        "t": "porte son nom",
+        "l": "porter",
+        "m": "写着它的名字",
+        "n": "porter 作动词用于物件上可指“标有、印有文字”，不要和名词 porte（门）混淆。"
+      }
+    ]
+  },
+  "Elle habite derrière la bibliothèque et laisse sa fenêtre ouverte.": {
+    "notes": [
+      "laisser + 宾语 + 形容词（laisse sa fenêtre ouverte）表示“让某物一直保持某种状态”。",
+      "ouverte 是形容词 ouvert 的阴性形式，与阴性名词 fenêtre 配合，解释了猫为何总能自由出入全街区。"
+    ],
+    "words": [
+      {
+        "t": "derrière la bibliothèque",
+        "l": "derrière",
+        "m": "在图书馆后面",
+        "n": "交代 Lucie 住得就在街尾，所以 Minuit 每天沿着这条街从头串到尾。"
+      },
+      {
+        "t": "laisse",
+        "l": "laisser",
+        "m": "让……保持",
+        "n": "laisser 在此不指“离开”，而是指任由窗户保持开启，方便猫进出。"
+      },
+      {
+        "t": "sa fenêtre ouverte",
+        "l": "ouvert",
+        "m": "她的窗户开着",
+        "n": "阴性名词 fenêtre 要求补语形容词 ouverte 加 e，说明猫出入自由的源头。"
+      }
+    ]
+  },
+  "Le dimanche, Minuit vient écouter les histoires pour les enfants.": {
+    "notes": [
+      "Le dimanche 加定冠词泛指“每个星期天”，解释了为什么一到周日猫就不去其他三家。",
+      "venir + 不定式（vient écouter）不加介词，表示“过来做某事”；pour les enfants 说明故事的听众对象。"
+    ],
+    "words": [
+      {
+        "t": "Le dimanche",
+        "l": "dimanche",
+        "m": "每到星期天",
+        "n": "星期名称前加定冠词 le 表示每周的规律习惯，区别于第四章特指的 Dimanche matin。"
+      },
+      {
+        "t": "vient écouter",
+        "l": "écouter",
+        "m": "过来听……",
+        "n": "移动动词 venir 直接接动词原形 écouter 表来的目的，中间不加介词。"
+      },
+      {
+        "t": "les histoires",
+        "l": "histoire",
+        "m": "那些故事",
+        "n": "阴性名词 histoire 的复数，在图书馆场景里指给小朋友朗读的绘本故事。"
+      },
+      {
+        "t": "pour les enfants",
+        "l": "enfant",
+        "m": "面向孩子的",
+        "n": "介词 pour 引出受众对象，说明这是图书馆的周日儿童故事会。"
+      }
+    ]
+  },
+  "Enfin, il vient surtout dormir au milieu des enfants.": {
+    "notes": [
+      "Enfin 在句首不是“终于”，而是口语里补充、自我修正前一句的语气词：“嗯，准确说……”。",
+      "au milieu de 表示“在……中间”，遇复数定冠词 les 缩合为 au milieu des。"
+    ],
+    "words": [
+      {
+        "t": "Enfin",
+        "l": "enfin",
+        "m": "嗯、准确地说",
+        "n": "放在句首用来委婉修正刚说的话，带有“其实吧、说到底”的幽默转折感。"
+      },
+      {
+        "t": "surtout dormir",
+        "l": "surtout",
+        "m": "主要是来睡觉",
+        "n": "副词 surtout 插在 vient 和 dormir 之间，拆穿猫其实根本没听故事。"
+      },
+      {
+        "t": "au milieu des enfants",
+        "l": "milieu",
+        "m": "在孩子们中间",
+        "n": "au milieu de + les 缩合为 au milieu des，写猫钻进孩子堆里睡。"
+      }
+    ]
+  },
+  "Paul montre la photo du fauteuil, et le boulanger parle de sa boîte.": {
+    "notes": [
+      "parler de 表示“谈论、说起某事”；句中 sa 指面包师的，与前文 Paul 手机里的扶手椅照片形成“晒猫大赛”。",
+      "du fauteuil 是 de + le fauteuil 的缩合，作定语说明照片拍的是什么。"
+    ],
+    "words": [
+      {
+        "t": "montre la photo",
+        "l": "montrer",
+        "m": "展示照片",
+        "n": "Paul 拿出手机“晒证据”，photo 为阴性名词，前面用定冠词 la 特指那张照片。"
+      },
+      {
+        "t": "du fauteuil",
+        "l": "fauteuil",
+        "m": "扶手椅的（照片）",
+        "n": "du = de + le，回扣第三章 Minuit 在 Paul 家霸占的蓝色大扶手椅。"
+      },
+      {
+        "t": "parle de",
+        "l": "parler",
+        "m": "聊起、讲起……",
+        "n": "parler de qch 表示谈及某事物，引出面包师店里给猫准备的纸箱。"
+      },
+      {
+        "t": "sa boîte",
+        "l": "boîte",
+        "m": "他的那个盒子",
+        "n": "主有词 sa 指代面包师，阴性形式配合阴性名词 boîte（第二章的空箱子）。"
+      }
+    ]
+  },
+  "Lucie rit et dit que Minuit aime beaucoup ses voisins.": {
+    "notes": [
+      "ses voisins 中的 ses 指代猫（Minuit 的邻居们），而不是 Lucie 的，要结合从句主语 Minuit 判断。",
+      "程度副词 beaucoup 放在动词 aime 之后，表示“非常喜欢”。"
+    ],
+    "words": [
+      {
+        "t": "rit et dit que",
+        "l": "dire",
+        "m": "笑着说……",
+        "n": "rire 和 dire 的单数现在时并列，用连词 que 引出 Lucie 的调侃内容。"
+      },
+      {
+        "t": "aime beaucoup",
+        "l": "beaucoup",
+        "m": "非常喜欢",
+        "n": "beaucoup 修饰动词 aime 放在动词后，注意法语不能说 très aime。"
+      },
+      {
+        "t": "ses voisins",
+        "l": "voisin",
+        "m": "它的邻居们",
+        "n": "复数主有词 ses 承接从句主语 Minuit，幽默地把三位人类当成猫的邻里。"
+      }
+    ]
+  },
+  "Nora précise que Minuit aime aussi beaucoup leurs cuisines.": {
+    "notes": [
+      "leurs（他们的）带词尾 s 与复数名词 cuisines 配合，指代这几位邻居各自的厨房。",
+      "Nora 顺着 Lucie 的话补上一句俏皮话，一针见血点出猫串门的真正动力是蹭饭！"
+    ],
+    "words": [
+      {
+        "t": "précise",
+        "l": "précis",
+        "m": "补充说明",
+        "n": "动词 préciser 的现在时变位（与形容词 précis 同源），指进一步补充具体细节。"
+      },
+      {
+        "t": "aime aussi beaucoup",
+        "l": "aussi",
+        "m": "也非常喜欢",
+        "n": "副词 aussi（也）呼应上句的 aime beaucoup，接住 Lucie 的话头幽默补刀。"
+      },
+      {
+        "t": "leurs cuisines",
+        "l": "cuisine",
+        "m": "他们的厨房",
+        "n": "复数主有词 leurs 指代多位邻居，配合复数阴性名词 cuisines，暗指各家美食。"
+      }
+    ]
+  },
+  "Le soir, Nora invite ses trois voisins à manger chez elle.": {
+    "notes": [
+      "inviter quelqu’un à manger 表示“请某人来吃饭”；chez elle 回指主语 Nora 的公寓。",
+      "第一章 Nora 刚搬来只认得两位邻居，到了第六章她已经邀请三位邻居（Paul、面包师、Lucie）来聚餐。"
+    ],
+    "words": [
+      {
+        "t": "Le soir",
+        "l": "soir",
+        "m": "到了晚上",
+        "n": "交代当天傍晚的时间推移，四人因寻找 Minuit 而从陌生人成了朋友。"
+      },
+      {
+        "t": "invite",
+        "l": "inviter",
+        "m": "热情邀请",
+        "n": "配合后文的介词 à + 不定式 manger，构成 inviter qn à faire 结构。"
+      },
+      {
+        "t": "ses trois voisins",
+        "l": "voisin",
+        "m": "她的三位邻居",
+        "n": "特指 Paul、面包师和 Lucie 三人，呼应第一章只认识两位邻居的开篇。"
+      },
+      {
+        "t": "à manger chez elle",
+        "l": "chez",
+        "m": "来她家里吃饭",
+        "n": "chez elle 中的重读代词 elle 回指 Nora，意为去 Nora 的住处聚餐。"
+      }
+    ]
+  },
+  "Paul apporte deux chaises, et Lucie en apporte une autre.": {
+    "notes": [
+      "副代词 en 放在动词 apporte 前，代替前面提到过的复数名词 chaises，后面保留数量词 une autre。",
+      "大家纷纷自带椅子，贴心地呼应了第一章 Nora 家里只有一把椅子的窘境。"
+    ],
+    "words": [
+      {
+        "t": "apporte",
+        "l": "apporter",
+        "m": "带来（物品）",
+        "n": "apporter 专门用于携带“物品”到说话处（带人或动物通常用 amener）。"
+      },
+      {
+        "t": "deux chaises",
+        "l": "chaise",
+        "m": "两把椅子",
+        "n": "名词 chaise 的复数形式，帮刚搬家的 Nora 解决客人没处坐的问题。"
+      },
+      {
+        "t": "en",
+        "l": "en",
+        "m": "（代替“椅子”）",
+        "n": "代词 en 替代带数量限定的名词 chaises，避免在后半句重复说出同一名词。"
+      },
+      {
+        "t": "une autre",
+        "l": "autre",
+        "m": "另外一把",
+        "n": "因所代名词 chaise 为阴性单数，所以用阴性 une autre 保留精确数量。"
+      }
+    ]
+  },
+  "Le boulanger arrive avec du pain et un gâteau au chocolat.": {
+    "notes": [
+      "arriver avec… 表示“带着某物到来”；au chocolat 用介词 à（à + le = au）表示食物的口味或主要配料。",
+      "面包师发挥本行特长带了面包和蛋糕，顺便为结尾的“空蛋糕盒”埋下伏笔。"
+    ],
+    "words": [
+      {
+        "t": "arrive avec",
+        "l": "arriver",
+        "m": "带着……来了",
+        "n": "arriver 本义“到达”，加上介词 avec 自然表达“手里提着……登门”。"
+      },
+      {
+        "t": "du pain",
+        "l": "pain",
+        "m": "一些面包",
+        "n": "部分冠词 du 配不可数阳性名词 pain，表示数量不定的面包。"
+      },
+      {
+        "t": "un gâteau au chocolat",
+        "l": "gâteau",
+        "m": "一个巧克力蛋糕",
+        "n": "法语用 à + 定冠词表示风味或配料，au chocolat 即“巧克力口味的”。"
+      }
+    ]
+  },
+  "Cette fois, il y a quatre personnes et quatre chaises.": {
+    "notes": [
+      "il y a 是无人称固定结构，表示“有、存在”，不管后面是单数还是复数，动词永远保持第三人称单数 a。",
+      "Cette fois（这一次）对比第一章只有一把椅子还被猫占走的情形，呼应本章标题“大家都有椅子”。"
+    ],
+    "words": [
+      {
+        "t": "Cette fois",
+        "l": "fois",
+        "m": "而这一次",
+        "n": "fois 是阴性名词“次、回”（单复数同形），因此配阴性指示词 cette。"
+      },
+      {
+        "t": "il y a",
+        "l": "il y a",
+        "m": "有（存在）",
+        "n": "法语最常用的“存在有”句型，形式固定不变，后面直接接复数宾语。"
+      },
+      {
+        "t": "quatre personnes",
+        "l": "personne",
+        "m": "总共四个人",
+        "n": "personne 无论指男女永远是阴性名词，复数加 s，指 Nora 和三位邻居。"
+      },
+      {
+        "t": "quatre chaises",
+        "l": "chaise",
+        "m": "四把椅子",
+        "n": "Nora 原有的一把加上邻居带来的三把，刚好一人一把，与开篇形成温暖闭环。"
+      }
+    ]
+  },
+  "Nora prépare sa soupe, et tout le monde parle du chat.": {
+    "notes": [
+      "tout le monde 虽意为“所有人、大家”，但语法上是单数名词短语，后面动词必须用第三人称单数 parle。",
+      "parler du chat 中 du = de + le，表示“谈论这只猫”。"
+    ],
+    "words": [
+      {
+        "t": "prépare sa soupe",
+        "l": "préparer",
+        "m": "做她的拿手汤",
+        "n": "回扣第一章做汤的场景，那时独自一人喝汤，今晚有了满屋新朋友。"
+      },
+      {
+        "t": "tout le monde",
+        "l": "tout le monde",
+        "m": "大家、所有人",
+        "n": "固定短语，字面是“整个世界”，在日常法语里指“大家”，动词用单数。"
+      },
+      {
+        "t": "parle du chat",
+        "l": "parler",
+        "m": "聊着那只猫",
+        "n": "parler de 遇 le 缩合为 du，四个人因为 Minuit 而热络地聊成一片。"
+      }
+    ]
+  },
+  "Lucie remercie ses voisins, mais propose de ne plus lui donner à manger.": {
+    "notes": [
+      "proposer de + 不定式表示“提议做某事”；否定不定式时，ne plus 两个词合在一起放在动词原形 donner 前面。",
+      "lui 是间接宾语代词，指代猫，插在 ne plus 和 donner 之间，语序非常地道。"
+    ],
+    "words": [
+      {
+        "t": "remercie ses voisins",
+        "l": "remercier",
+        "m": "感谢邻居们",
+        "n": "remercier 是直接及物动词，直接接被感谢的对象，不用加介词 à。"
+      },
+      {
+        "t": "propose de",
+        "l": "proposer",
+        "m": "提议（做……）",
+        "n": "proposer 后接动词原形须用介词 de，引出 Lucie 对喂猫问题的新建议。"
+      },
+      {
+        "t": "ne plus",
+        "l": "ne…plus",
+        "m": "不再……",
+        "n": "否定不定式时 ne 和 plus 紧挨着置于不定式（及宾语代词）之前，意为“别再”。"
+      },
+      {
+        "t": "lui donner à manger",
+        "l": "donner",
+        "m": "给它喂吃的",
+        "n": "lui 指猫，donner à manger à qn 是“给某人或动物喂食”的常用说法。"
+      }
+    ]
+  },
+  "Minuit a déjà ses repas chez elle et mange maintenant beaucoup trop.": {
+    "notes": [
+      "chez elle 中的 elle 指猫主人 Lucie；beaucoup trop 叠用程度副词，意为“实在太多”，语气比单独的 trop 更重。",
+      "一句话交代 Lucie 叫停投喂的理由：猫在家正餐不断，外面又连吃三顿，快胖成球了！"
+    ],
+    "words": [
+      {
+        "t": "a déjà ses repas",
+        "l": "repas",
+        "m": "已经有饭吃了",
+        "n": "repas 单复数同形，前配复数主有词 ses，指猫每天定时定点的一日几餐。"
+      },
+      {
+        "t": "chez elle",
+        "l": "chez",
+        "m": "在 Lucie 家里",
+        "n": "elle 回指上句说话人 Lucie，说明猫在自己家并不缺吃喝。"
+      },
+      {
+        "t": "maintenant",
+        "l": "maintenant",
+        "m": "现在、如今",
+        "n": "时间副词放动词后，对比以前只在家吃和现在到处蹭饭的食量变化。"
+      },
+      {
+        "t": "beaucoup trop",
+        "l": "trop",
+        "m": "实在太多了",
+        "n": "副词 beaucoup 修饰 trop 加强程度，表达“远远超量”，带点主人无奈的疼爱。"
+      }
+    ]
+  },
+  "Ils peuvent toujours lui offrir une place pour dormir et des caresses.": {
+    "notes": [
+      "toujours 在这里意为“仍然、还是可以”，不是“总是”；Ils 指三位邻居，lui 指 Minuit。",
+      "offrir 既可接具体空间（睡觉的地方），也可接抽象动作（抚摸），搭配灵活温情。"
+    ],
+    "words": [
+      {
+        "t": "peuvent toujours",
+        "l": "pouvoir",
+        "m": "仍然可以",
+        "n": "pouvoir 的复数现在时配 toujours（仍然），表示虽不喂食，款待猫的方式仍在。"
+      },
+      {
+        "t": "lui offrir",
+        "l": "offrir",
+        "m": "给它提供、送上",
+        "n": "间接宾语代词 lui（指猫）放不定式 offrir 前，表达热情款待之意。"
+      },
+      {
+        "t": "une place pour dormir",
+        "l": "place",
+        "m": "一个睡觉的地方",
+        "n": "pour dormir 说明 place 的用途，呼应前面扶手椅、纸箱和椅子等各家睡窝。"
+      },
+      {
+        "t": "des caresses",
+        "l": "caresse",
+        "m": "抚摸、爱抚",
+        "n": "阴性名词 caresse 的复数，在宠物语境里指温柔地摸摸猫、撸猫。"
+      }
+    ]
+  },
+  "Nora regarde sa chaise et demande où le chat va s’installer.": {
+    "notes": [
+      "va s’installer 是“aller 现在时 + 不定式”构成的最近将来时，表示“接下来将要安顿在……”。",
+      "où 引出间接疑问从句，作 demande 的宾语，语序保持正常主谓顺序（le chat va…），不倒装。"
+    ],
+    "words": [
+      {
+        "t": "sa chaise",
+        "l": "chaise",
+        "m": "她的那把椅子",
+        "n": "四把椅子都被人坐满了，Nora 看看自己那把，好奇今晚猫打算睡哪儿。"
+      },
+      {
+        "t": "demande où",
+        "l": "où",
+        "m": "问在哪里……",
+        "n": "疑问副词 où 引导间接问句，接在 demander 后面，注意带重音符区分连词 ou。"
+      },
+      {
+        "t": "va s’installer",
+        "l": "installer",
+        "m": "要安顿下来",
+        "n": "aller + 不定式表最近将来，s’installer 指找好舒服的位置落座安顿。"
+      }
+    ]
+  },
+  "Personne ne répond, car un bruit vient de la cuisine.": {
+    "notes": [
+      "Personne ne 放句首作主语构成“没有人……”，后面同样不再加 pas。",
+      "venir de 表示“从……传来”，把所有人的注意力一下子引向厨房。"
+    ],
+    "words": [
+      {
+        "t": "Personne ne répond",
+        "l": "personne",
+        "m": "没有人回答",
+        "n": "否定主语 personne 配单数动词 répond，大家刚要开口就被突来的声音打断。"
+      },
+      {
+        "t": "car",
+        "l": "car",
+        "m": "因为（被打断）",
+        "n": "解释为什么没人答话，紧凑地推进全书最后的小高潮。"
+      },
+      {
+        "t": "un bruit vient de",
+        "l": "bruit",
+        "m": "有声音从……传来",
+        "n": "阳性名词 bruit 指动静、响声，搭配 venir de 说明声音的来源方向。"
+      },
+      {
+        "t": "la cuisine",
+        "l": "cuisine",
+        "m": "公寓的厨房",
+        "n": "阴性名词，前面刚说 Minuit 爱各家厨房，这下果真又钻进厨房里去了。"
+      }
+    ]
+  },
+  "Minuit dort déjà dans la boîte vide du gâteau.": {
+    "notes": [
+      "du gâteau（de + le gâteau）说明盒子的来源——就是面包师今晚带来的那个蛋糕盒，蛋糕取出后正好空着。",
+      "猫无缝衔接睡进空纸盒，既贴合猫咪爱钻盒子的天性，又呼应第二章面包店的大空盒。"
+    ],
+    "words": [
+      {
+        "t": "dort déjà",
+        "l": "dormir",
+        "m": "已经睡着了",
+        "n": "déjà 突出猫动作之快：大人们还在操心它睡哪儿，它早就自己找好窝入睡了。"
+      },
+      {
+        "t": "la boîte vide",
+        "l": "boîte",
+        "m": "那个空盒子",
+        "n": "阴性名词 boîte 配形容词 vide（空的），巧合呼应第二章面包店的空箱。"
+      },
+      {
+        "t": "du gâteau",
+        "l": "gâteau",
+        "m": "装蛋糕的（盒子）",
+        "n": "du 是 de + le 的缩合，特指本节前面面包师带来的那个巧克力蛋糕。"
+      }
+    ]
+  },
+  "Devant lui, sur le carton, Nora écrit son cinquième nom : Monsieur le Directeur.": {
+    "notes": [
+      "Devant lui 中的重读代词 lui 指睡在盒子里的 Minuit；全书五个名字到此正式集齐！",
+      "Monsieur le Directeur（经理/院长先生）是法语带点戏谑的正式尊称，调侃猫像视察全街区的老板一样。"
+    ],
+    "words": [
+      {
+        "t": "Devant lui",
+        "l": "lui",
+        "m": "在它面前",
+        "n": "介词 devant 后用重读代词 lui 回指 Minuit，表示就在熟睡的猫正前方。"
+      },
+      {
+        "t": "sur le carton",
+        "l": "carton",
+        "m": "在纸板盒上",
+        "n": "阳性名词 carton 指硬纸板或纸箱，这里换词指代上句的蛋糕纸盒，避免重复。"
+      },
+      {
+        "t": "écrit",
+        "l": "écrire",
+        "m": "亲手写下",
+        "n": "écrire 的第三人称单数现在时（注意与第二章作过去分词的 écrit 同形但用法不同）。"
+      },
+      {
+        "t": "son cinquième nom",
+        "l": "cinquième",
+        "m": "它的第五个名字",
+        "n": "序数词 cinquième（第五）收束全书前四个称呼，迎来压轴新封号。"
+      },
+      {
+        "t": "Monsieur le Directeur",
+        "l": "directeur",
+        "m": "“经理先生”",
+        "n": "法语称呼领导时习惯在头衔前加定冠词 le，用作猫名给整本书画上幽默温馨的句号。"
+      }
+    ]
+  }
+}

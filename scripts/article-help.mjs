@@ -29,7 +29,7 @@ function phraseComponents(fr,records,engine){
  return Object.keys(components).length?components:null;
 }
 
-export function buildArticleHelp(article,{articles,contexts,translations,notes,lexicon,engine}){
+export function buildArticleHelp(article,{articles,contexts,translations,notes,sentenceWords={},lexicon,engine}){
  const contextTexts=new Set(),metaTexts=new Set();
  const artMeta=articles[article.id]||[];
  collectTexts([article.title,...(article.paragraphs||[]),...(article.questions||[])],contextTexts,metaTexts);
@@ -38,7 +38,7 @@ export function buildArticleHelp(article,{articles,contexts,translations,notes,l
  for(const item of article.exerciseItems||[]){
   collectTexts([item.fr,...(item.options||[]),item.answer?.fr,item.answer?.evidence],contextTexts,metaTexts);
  }
- const artContexts={},artTranslations={},artNotes={},artComponents={},lexiconWithUses=new Set();
+ const artContexts={},artTranslations={},artNotes={},artSentenceWords={},artComponents={},lexiconWithUses=new Set();
  for(const fr of contextTexts){
   if(contexts[fr]){
    artContexts[fr]=contexts[fr];
@@ -53,6 +53,7 @@ export function buildArticleHelp(article,{articles,contexts,translations,notes,l
  for(const fr of metaTexts){
   if(translations[fr])artTranslations[fr]=translations[fr];
   if(notes[fr])artNotes[fr]=notes[fr];
+  if(sentenceWords[fr])artSentenceWords[fr]=sentenceWords[fr];
  }
  return {
   id:article.id,
@@ -60,6 +61,7 @@ export function buildArticleHelp(article,{articles,contexts,translations,notes,l
   contexts:artContexts,
   translations:artTranslations,
   notes:artNotes,
+  ...(Object.keys(artSentenceWords).length?{sentenceWords:artSentenceWords}:{}),
   components:artComponents,
   lexiconWithUses:[...lexiconWithUses].sort()
  };
