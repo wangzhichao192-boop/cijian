@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#142027"><meta name="description" content="读圣埃克苏佩里的《小王子》。沿四段航线翻阅法语原著，打开章节旁注，走进广播剧导演的排演现场。">
+<title>小王子 · Le Petit Prince｜词间读书</title>
+<link rel="icon" href="favicon.svg"><link rel="stylesheet" href="petit-prince.css">
+<script defer src="petit-prince-data.js"></script><script defer src="petit-prince.js"></script>
+</head>
+<body>
+<a class="skip" href="#atlas">跳到章节目录</a>
+<header class="mast"><div class="wrap mast-row"><a class="brand" href="./?shelf#reading"><span class="compass" aria-hidden="true">✧</span> 词间<span class="slash">/</span><span class="brand-book">读书</span></a><nav aria-label="本书导航"><a href="#atlas">章节航线</a><a href="#studio">广播剧手记</a></nav></div></header>
+<main>
+<section class="hero" aria-labelledby="book-name">
+<div class="hero-image" role="img" aria-label="沙丘上，系着红围巾的小王子背对我们；右侧停着一架飞机，一弯金色月亮挂在夜空。"></div>
+<div class="wrap hero-inner"><div class="hero-copy"><p class="over gold"><span class="rule"></span> Bibliothèque de vol</p>
+<h1 id="book-name" lang="fr">Le Petit<br><i>Prince</i><span aria-hidden="true">.</span></h1>
+<p class="book-by"><strong>小王子</strong><span></span><em lang="fr">Antoine de Saint-Exupéry</em></p>
+<div class="hero-actions"><a class="primary" id="start" href="#chapitre-1">从第一章读起 <span>→</span></a><a class="quiet-link" href="#atlas">翻看目录 <span aria-hidden="true">↓</span></a></div>
+</div></div><span class="figcap" lang="fr">Le Sahara, avant l’aube.</span></section>
+<section id="atlas" class="paper"><div class="wrap"><div class="section-head"><div><p class="over rust"><span class="rule"></span> L’itinéraire</p><h2>章节航线<span class="italic">Atlas de lecture</span></h2></div><span class="small-meta">四段旅程 <span>／</span> 二十七章</span></div>
+<div id="route-list" class="routes" role="group" aria-label="选择一段旅程"></div>
+<section class="itinerary" aria-labelledby="group-title"><div class="region-intro"><p class="over" id="group-range"></p><h3 id="group-title"></h3><p id="group-help"></p></div><ol id="chapters"></ol></section>
+</div></section>
+<section id="studio" class="studio"><div class="wrap"><div class="section-head"><div><p class="over pink"><span class="rule"></span> Carnet de régie</p><h2>广播剧手记<span class="italic">Dans le studio</span></h2></div><span class="status"><b></b> 排演稿 · 待录音</span></div>
+<div class="studio-grid"><div class="scene-menu"><p>三场法语试戏</p><div id="scene-list" role="group" aria-label="选择排演场景"></div></div><article id="scene-sheet" aria-live="polite"></article></div>
+</div></section>
+</main>
+<footer><div class="wrap foot-row"><a href="./?shelf#reading">← 返回词间书架</a><span lang="fr">Le Petit Prince · 1943</span><a href="#book-name">回到封面 ↑</a></div></footer>
+<dialog id="reader" aria-labelledby="reader-heading"><div class="reader-top"><div><p class="over rust" id="reader-label"></p><h2 id="reader-heading"></h2></div><button class="close" aria-label="关闭阅读器" data-close>×</button></div>
+<div class="reader-tools"><button id="hint-toggle" aria-expanded="false" aria-controls="reader-hint">读前旁注 ＋</button><a id="original" target="_blank" rel="noopener">单独打开原版 ↗</a></div>
+<div id="reader-hint" class="hint" hidden><p id="hint-fr" lang="fr"></p><p id="hint-zh"></p></div>
+<div id="frame-host"></div><div class="reader-bottom"><button id="prev">← 上一章</button><span id="reader-page"></span><button id="next">下一章 →</button></div></dialog>
+<noscript><p>请启用 JavaScript 以使用互动目录。<a href="https://www.ebooksgratuits.com/html/st_exupery_le_petit_prince.html">直接阅读法语原著</a></p></noscript>
+</body></html>
