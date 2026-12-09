@@ -13,6 +13,7 @@
   const dialog = $('reader');
   let chapter = 0;
   let currentScene = 0;
+  let personalBook = PrinceLocalBook.read();
   let opener = null;
   let returnHash = '#atlas';
   function updateStart() {
@@ -99,13 +100,38 @@
     const url=edition+'#_Toc'+(214655239+n);
     $('original').href=url;$('reader-page').textContent=n+' / '+chapters.length;
     $('prev').disabled=n===1;$('next').disabled=n===chapters.length;
-    const frame=document.createElement('iframe');
-    frame.setAttribute('sandbox','allow-same-origin');frame.referrerPolicy='no-referrer';frame.title='法语原著 · 第 '+n+' 章 · Ebooks libres et gratuits';frame.src=url;
-    $('frame-host').replaceChildren(frame);
+    $('import-box').open=false;$('import-status').textContent='';
+    renderChapterPage();
   }
+  function renderChapterPage() {
+    const page=$('chapter-page');page.replaceChildren();
+    const text=(tag,value,cls,lang)=>{const e=document.createElement(tag);e.textContent=value;if(cls)e.className=cls;if(lang)e.lang=lang;page.append(e);return e;};
+    $('remove-book').hidden=!personalBook;
+    if(personalBook) {
+      text('p','Texte français · 本机法语原文','over rust');
+      personalBook[chapter-1].forEach(p=>text('p',p,'original-line','fr'));
+    } else {
+      text('p','Avant de lire · 词间原创导读','over rust');
+      const [fr,zh]=PrinceNotes[chapter-1];text('p',fr,'note-lead','fr');
+      const tr=document.createElement('details');const summary=document.createElement('summary');summary.textContent='展开中文';tr.append(summary);
+      const p=document.createElement('p');p.textContent=zh;tr.append(p);page.append(tr);
+      const go=document.createElement('a');go.className='source-cta';go.href=$('original').href;go.target='_blank';go.rel='noopener';
+      go.textContent='阅读第 '+chapter+' 章法语原著 ↗';page.append(go);
+      text('p','原版插图本 · Ebooks libres et gratuits · 在新标签页打开','source-credit');
+    }
+    $('chapter-surface').scrollTop=0;
+  }
+  $('book-file').addEventListener('change',async event=>{
+    const file=event.target.files[0];if(!file)return;
+    try {const result=await PrinceLocalBook.loadFile(file);personalBook=result.book;renderChapterPage();$('import-box').open=false;
+      $('import-status').textContent=result.persisted?'已载入 27 章，保存在本机。':'已载入 27 章，当前浏览器只能在本次打开期间保留。';}
+    catch(error){$('import-status').textContent=error.message;}
+    finally{event.target.value='';}
+  });
+  $('remove-book').addEventListener('click',()=>{PrinceLocalBook.clear();personalBook=null;renderChapterPage();$('import-status').textContent='已移除本站保存的正文。';});
   function closeReader() {
     if(!dialog.open)return;
-    dialog.close();$('frame-host').replaceChildren();
+    dialog.close();$('chapter-page').replaceChildren();
     if(opener?.isConnected)opener.focus({preventScroll:true});
     else routeList.querySelector('[aria-pressed="true"]').focus({preventScroll:true});
   }
