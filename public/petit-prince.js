@@ -12,6 +12,59 @@
   if (!Number.isInteger(bookmark) || bookmark < 1 || bookmark > chapters.length) bookmark = 0;
   const dialog = $('reader');
   let chapter = 0;
+  const plates = [
+    {file:'desert',fr:'Le Sahara',zh:'沙漠里的黄昏',alt:'暮色中的沙丘，一架飞机停在蜿蜒的脚印旁。'},
+    {file:'rose',fr:'La rose',zh:'星球上的玫瑰',alt:'星空下，一朵红玫瑰从透明玻璃罩里伸向微光。'},
+    {file:'orbits',fr:'Les astéroïdes',zh:'群星之间',alt:'小行星沿金色轨迹散落在夜空，一盏路灯亮着。'},
+    {file:'wheat',fr:'Les blés',zh:'麦田里的风',alt:'一只橘色狐狸坐在金黄麦穗间回望。'}
+  ];
+  const motionPreference = matchMedia('(prefers-reduced-motion: reduce)');
+  const focusButton = $('focus-view');
+  let quietView = false;
+  try { quietView = localStorage.getItem('cijian.petit-prince.focus.v1') === '1'; } catch {}
+  function applyReadingView() {
+    dialog.classList.toggle('quiet-folio', quietView);
+    focusButton.setAttribute('aria-pressed', String(quietView));
+  }
+  applyReadingView();
+  focusButton.addEventListener('click', () => {
+    quietView = !quietView;
+    applyReadingView();
+    try { localStorage.setItem('cijian.petit-prince.focus.v1', quietView ? '1' : '0'); } catch {}
+  });
+  function presentPlate(n, routeIndex, previous) {
+    const plate = plates[n >= 24 ? 0 : routeIndex];
+    const figure = $('folio-plate');
+    const picture = $('plate-image');
+    if (figure.dataset.scene !== plate.file) {
+      figure.dataset.scene = plate.file;
+      picture.src = 'petit-prince-plate-' + plate.file + '.webp';
+      picture.alt = plate.alt;
+      $('plate-fr').textContent = plate.fr;
+      $('plate-zh').textContent = plate.zh;
+    }
+    const glint = dialog.querySelector('.paper-glint');
+    const motes = figure.querySelector('.plate-atmosphere');
+    if (typeof glint.animate !== 'function') return;
+    for (const el of [glint, motes]) el.getAnimations().forEach(animation => animation.cancel());
+    if (quietView || motionPreference.matches || previous === n) return;
+    if (previous) {
+      const direction = n > previous ? 1 : -1;
+      glint.animate([
+        {transform:'translateX('+(-85*direction)+'%)', opacity:0},
+        {opacity:.74, offset:.35},
+        {transform:'translateX('+(85*direction)+'%)', opacity:0}
+      ], {duration:570, easing:'ease-out'});
+    }
+    const drift = {
+      desert:['translate(-12px, 3px)', 'translate(20px, -4px)'],
+      rose:['translate(2px,-12px) rotate(-5deg)', 'translate(-12px,19px) rotate(7deg)'],
+      orbits:['translate(-12px,8px)', 'translate(10px,-7px)'],
+      wheat:['translate(-12px,6px) rotate(-3deg)', 'translate(13px,-8px) rotate(4deg)']
+    }[plate.file];
+    motes.animate([{opacity:0,transform:drift[0]}, {opacity:.84,offset:.4}, {opacity:0,transform:drift[1]}],
+      {duration:2500, easing:'ease-in-out'});
+  }
   let currentScene = 0;
   let personalBook = PrinceLocalBook.read();
   let opener = null;
@@ -90,15 +143,20 @@
   function openReader(n) {
     if(!Number.isInteger(n)||n<1||n>chapters.length)return;
     const [title,zh,question,hint]=chapters[n-1];
+    const previous=dialog.open?chapter:0;
     if(!dialog.open){opener=document.activeElement;dialog.showModal();}
     chapter=n;bookmark=n;
     try{localStorage.setItem(prefix,String(n));}catch{}
-    updateStart();selectRoute(routes.findIndex(r=>r[2]<=n&&r[3]>=n));
-    $('reader-label').textContent='Chapitre '+roman(n)+' · '+zh;
+    const routeIndex=routes.findIndex(r=>r[2]<=n&&r[3]>=n);
+    updateStart();selectRoute(routeIndex);
+    presentPlate(n,routeIndex,previous);
+    $('reader-label').textContent='Chapitre '+roman(n);
+    $('reader-zh').textContent=zh;
     $('reader-heading').textContent=title;$('reader-heading').lang='fr';$('hint-fr').textContent=question;$('hint-zh').textContent=hint;
     $('reader-hint').hidden=true;$('hint-toggle').setAttribute('aria-expanded','false');$('hint-toggle').textContent='读前旁注 ＋';
     const url=edition+'#_Toc'+(214655239+n);
-    $('original').href=url;$('reader-page').textContent=n+' / '+chapters.length;
+    $('original').href=url;$('reader-page').textContent=roman(n)+'　/　XXVII';
+    $('reader-page').setAttribute('aria-label','第 '+n+' 章，共 27 章');
     $('prev').disabled=n===1;$('next').disabled=n===chapters.length;
     $('import-box').open=false;$('import-status').textContent='';
     renderChapterPage();
@@ -108,10 +166,10 @@
     const text=(tag,value,cls,lang)=>{const e=document.createElement(tag);e.textContent=value;if(cls)e.className=cls;if(lang)e.lang=lang;page.append(e);return e;};
     $('remove-book').hidden=!personalBook;
     if(personalBook) {
-      text('p','Texte français · 本机法语原文','over rust');
+      text('p','本机法语原文','text-kind');
       personalBook[chapter-1].forEach(p=>text('p',p,'original-line','fr'));
     } else {
-      text('p','Avant de lire · 词间原创导读','over rust');
+      text('p','词间原创导读','text-kind');
       const [fr,zh]=PrinceNotes[chapter-1];text('p',fr,'note-lead','fr');
       const tr=document.createElement('details');const summary=document.createElement('summary');summary.textContent='展开中文';tr.append(summary);
       const p=document.createElement('p');p.textContent=zh;tr.append(p);page.append(tr);

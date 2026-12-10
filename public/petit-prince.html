@@ -4,8 +4,8 @@
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="theme-color" content="#142027"><meta name="description" content="读圣埃克苏佩里的《小王子》。沿四段航线翻阅法语原著，打开章节旁注，走进广播剧导演的排演现场。">
 <title>小王子 · Le Petit Prince｜词间读书</title>
-<link rel="icon" href="favicon.svg"><link rel="stylesheet" href="petit-prince.css?v=2">
-<script defer src="petit-prince-data.js"></script><script defer src="petit-prince-reader.js"></script><script defer src="petit-prince.js?v=2"></script>
+<link rel="icon" href="favicon.svg"><link rel="stylesheet" href="petit-prince.css?v=folio3">
+<script defer src="petit-prince-data.js"></script><script defer src="petit-prince-reader.js"></script><script defer src="petit-prince.js?v=folio3"></script>
 </head>
 <body>
 <a class="skip" href="#atlas">跳到章节目录</a>
@@ -27,11 +27,38 @@
 </div></section>
 </main>
 <footer><div class="wrap foot-row"><a href="./?shelf#reading">← 返回词间书架</a><span lang="fr">Le Petit Prince · 1943</span><a href="#book-name">回到封面 ↑</a></div></footer>
-<dialog id="reader" aria-labelledby="reader-heading"><div class="reader-top"><div><p class="over rust" id="reader-label"></p><h2 id="reader-heading"></h2></div><button class="close" aria-label="关闭阅读器" data-close>×</button></div>
-<div class="reader-tools"><button id="hint-toggle" aria-expanded="false" aria-controls="reader-hint">读前旁注 ＋</button><a id="original" target="_blank" rel="noopener">法语原版出处 ↗</a></div>
-<div id="reader-hint" class="hint" hidden><p id="hint-fr" lang="fr"></p><p id="hint-zh"></p></div>
-<div id="chapter-surface" tabindex="0"><article id="chapter-page"></article>
-<details id="import-box"><summary>在本页读我的法语电子文本</summary><p>选择有 27 个章标题的 TXT 或 HTML（也可选原版网页的本地 HTML）。载入后在这里排版、翻章，仅保存在此浏览器。</p><label for="book-file">选择本机文件</label><input id="book-file" type="file" accept=".txt,.html,.htm"><button type="button" id="remove-book" class="minor" hidden>移除此书的本机正文</button></details>
-<p id="import-status" role="status"></p></div><div class="reader-bottom"><button id="prev">← 上一章</button><span id="reader-page"></span><button id="next">下一章 →</button></div></dialog>
+<dialog id="reader" aria-labelledby="reader-heading">
+  <header class="folio-bar">
+    <span class="folio-book" lang="fr"><span aria-hidden="true">✧</span> Le Petit Prince</span>
+    <div class="folio-controls">
+      <button id="focus-view" type="button" aria-pressed="false" aria-label="专注阅读"><span aria-hidden="true">◐</span> 专注阅读</button>
+      <button type="button" data-close aria-label="关闭阅读器">合上书 <span aria-hidden="true">×</span></button>
+    </div>
+  </header>
+  <div id="chapter-surface" tabindex="0" aria-label="章节书页">
+    <div class="folio-spread">
+      <figure class="folio-plate" id="folio-plate">
+        <img id="plate-image" alt="" decoding="async">
+        <span class="plate-atmosphere" aria-hidden="true"><i></i><i></i><i></i></span>
+        <figcaption><span id="plate-fr" lang="fr"></span><span id="plate-zh"></span></figcaption>
+      </figure>
+      <div class="folio-leaf">
+        <div class="paper-glint" aria-hidden="true"></div>
+        <div class="folio-measure">
+          <header class="chapter-title">
+            <p id="reader-label" lang="fr"></p><h2 id="reader-heading" lang="fr"></h2><p id="reader-zh"></p>
+            <div class="chapter-rule" aria-hidden="true"><span>✧</span></div>
+          </header>
+          <article id="chapter-page"></article>
+          <div class="reader-tools"><button id="hint-toggle" aria-expanded="false" aria-controls="reader-hint">读前旁注 ＋</button><a id="original" target="_blank" rel="noopener">法语原版出处 ↗</a></div>
+          <aside id="reader-hint" class="hint" hidden><p id="hint-fr" lang="fr"></p><p id="hint-zh"></p></aside>
+          <details id="import-box"><summary>在本页读我的法语电子文本</summary><p>选择有 27 个章标题的 TXT 或 HTML（也可选原版网页的本地 HTML）。载入后在这里排版、翻章，仅保存在此浏览器。</p><label for="book-file">选择本机文件</label><input id="book-file" type="file" accept=".txt,.html,.htm"><button type="button" id="remove-book" class="minor" hidden>移除此书的本机正文</button></details>
+          <p id="import-status" role="status"></p>
+        </div>
+      </div>
+    </div>
+  </div>
+  <nav class="reader-bottom" aria-label="章节翻页"><button id="prev">← 上一章</button><span id="reader-page"></span><button id="next">下一章 →</button></nav>
+</dialog>
 <noscript><p>请启用 JavaScript 以使用互动目录。<a href="https://www.ebooksgratuits.com/html/st_exupery_le_petit_prince.html">直接阅读法语原著</a></p></noscript>
 </body></html>
