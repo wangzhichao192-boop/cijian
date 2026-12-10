@@ -30,10 +30,15 @@
   focusButton.addEventListener('click', () => {
     quietView = !quietView;
     applyReadingView();
+    if(dialog.open)renderChapterPage();
     try { localStorage.setItem('cijian.petit-prince.focus.v1', quietView ? '1' : '0'); } catch {}
   });
   function presentPlate(n, routeIndex, previous) {
-    const plate = plates[n >= 24 ? 0 : routeIndex];
+    const plate = n===2 && !continuous && !personalBook
+      ? {file:'night',fr:'Le Sahara',zh:'撒哈拉',alt:'深蓝色的夜空下，沙丘上停着一架飞机。'}
+      : n===8 && !continuous && !personalBook
+      ? {file:'closed',fr:'Une pousse',zh:'一株新芽',alt:'靛蓝色的黎明中，一颗花苞紧紧合着。'}
+      : plates[n >= 24 ? 0 : routeIndex];
     const figure = $('folio-plate');
     const picture = $('plate-image');
     if (figure.dataset.scene !== plate.file) {
@@ -45,10 +50,21 @@
     }
     const glint = dialog.querySelector('.paper-glint');
     const motes = figure.querySelector('.plate-atmosphere');
+    figure.querySelectorAll('.star-flight').forEach(el=>el.remove());
     if (typeof glint.animate !== 'function') return;
     for (const el of [glint, motes]) el.getAnimations().forEach(animation => animation.cancel());
     if (quietView || motionPreference.matches || previous === n) return;
     if (previous) {
+      const flight = document.createElement('span');
+      flight.className = 'star-flight';
+      flight.setAttribute('aria-hidden', 'true');
+      figure.append(flight);
+      const crossing = flight.animate([
+        {opacity:0,transform:'translate(0,0) rotate(-24deg) scaleX(.15)'},
+        {opacity:.78,offset:.3},
+        {opacity:0,transform:'translate(150px,-66px) rotate(-24deg) scaleX(1.25)'}
+      ], {duration:860,easing:'ease-out'});
+      crossing.onfinish = crossing.oncancel = () => flight.remove();
       const direction = n > previous ? 1 : -1;
       glint.animate([
         {transform:'translateX('+(-85*direction)+'%)', opacity:0},
@@ -61,9 +77,22 @@
       rose:['translate(2px,-12px) rotate(-5deg)', 'translate(-12px,19px) rotate(7deg)'],
       orbits:['translate(-12px,8px)', 'translate(10px,-7px)'],
       wheat:['translate(-12px,6px) rotate(-3deg)', 'translate(13px,-8px) rotate(4deg)']
-    }[plate.file];
+    }[plate.file] || ['translateY(4px)','translateY(-8px)'];
     motes.animate([{opacity:0,transform:drift[0]}, {opacity:.84,offset:.4}, {opacity:0,transform:drift[1]}],
       {duration:2500, easing:'ease-in-out'});
+  }
+  let scenePosition = 0;
+  let continuous = false;
+  let availableScenes = null;
+  let stopDrawing = () => {};
+  let dustFrame = 0;
+  let dustCanvas;
+  const pageMode = $('tableau-mode');
+  function recall(key) {
+    try { return localStorage.getItem('cijian.petit-prince.tableaux.v1.' + key); } catch { return null; }
+  }
+  function remember(key, value) {
+    try { localStorage.setItem('cijian.petit-prince.tableaux.v1.' + key, String(value)); } catch {}
   }
   let currentScene = 0;
   let personalBook = PrinceLocalBook.read();
@@ -149,6 +178,10 @@
     const previous=dialog.open?chapter:0;
     if(!dialog.open){opener=document.activeElement;dialog.showModal();}
     chapter=n;bookmark=n;
+    const saved = Number(recall(n));
+    const count = PrinceTableaux.chapters[n]?.length || 0;
+    scenePosition = Number.isInteger(saved) && saved >= 0 && saved < count ? saved : 0;
+    continuous = recall('continuous') === '1';
     try{localStorage.setItem(prefix,String(n));}catch{}
     const routeIndex=routes.findIndex(r=>r[2]<=n&&r[3]>=n);
     updateStart();selectRoute(routeIndex);
@@ -178,9 +211,106 @@
       if (dialog.open && !personalBook) renderChapterPage();
     });
   }
+  function cancelEffects() {
+    stopDrawing();
+    cancelAnimationFrame(dustFrame);
+    dustCanvas?.remove();
+    dustCanvas = null;
+    $('word-note').hidden = true;
+    for (const ghost of dialog.querySelectorAll('.plate-ghost')) ghost.remove();
+  }
+  function updateTableauPlate(motif) {
+    const figure = $('folio-plate'), pic = $('plate-image');
+    const closed = motif==='seed' || motif==='bud';
+    const file = chapter===2 ? (motif==='dunes' ? 'night' : 'desert') : closed ? 'closed' : 'open';
+    const url = 'petit-prince-plate-' + file + '.webp';
+    if (pic.getAttribute('src') !== url) {
+      if (file!=='night' && file!=='closed' && pic.complete && pic.naturalWidth && !quietView && !motionPreference.matches && typeof pic.animate==='function') {
+        const prior=document.createElement('img');
+        prior.src=pic.src; prior.alt=''; prior.className='plate-ghost';
+        figure.insertBefore(prior,pic.nextSibling);
+        const fade=prior.animate([{opacity:1},{opacity:0}],{duration:650,easing:'ease-in-out',fill:'forwards'});
+        fade.onfinish=()=>prior.remove();
+      }
+      pic.src=url;
+    }
+    figure.dataset.scene=file;
+    figure.dataset.motif=motif;
+    pic.alt=file==='night' ? '暮色沉在沙丘上，机翼在左侧伸入画面。' : chapter===2 ? plates[0].alt : closed ? '夜色中，一株玫瑰的花萼合拢。' : '同一株玫瑰在晨光里绽开红色花瓣。';
+    $('plate-fr').textContent=chapter===2 ? 'Le Sahara' : 'La rose'; $('plate-zh').textContent=chapter===2 ? '撒哈拉' : '小王子的星球';
+  }
+  function showDust(rect) {
+    if (!rect || motionPreference.matches || quietView) return;
+    const box=dialog.getBoundingClientRect(), ink=$('margin-drawing').getBoundingClientRect();
+    const layer=document.createElement('canvas'), ctx=layer.getContext('2d');
+    if (!ctx) return;
+    const top=$('chapter-surface').getBoundingClientRect().top;
+    const seen=rect.top>=top && rect.bottom<box.bottom-44;
+    const tx=ink.left-box.left+ink.width*.42, ty=ink.top-box.top+ink.height*.77;
+    const x=seen ? rect.left-box.left : tx-56, y=seen ? rect.bottom-box.top-4 : ty-22;
+    layer.className='scene-dust';layer.ariaHidden='true';layer.width=box.width;layer.height=box.height;
+    dialog.append(layer); dustCanvas=layer;
+    const stamp=document.createElement('canvas');stamp.width=82;stamp.height=32;
+    const pen=stamp.getContext('2d');pen.font='21px Georgia';pen.fillText('sable',1,23);
+    const mask=pen.getImageData(0,0,82,32).data, grains=[];
+    for(let sy=0;sy<30;sy+=2)for(let sx=0;sx<72;sx+=2) {
+      if(mask[(sy*82+sx)*4+3]>45)grains.push([sx,sy-23]);
+    }
+    const start=performance.now();
+    function drift(now) {
+      const t=Math.min(1,(now-start)/980);ctx.clearRect(0,0,layer.width,layer.height);
+      grains.forEach(([dx,dy],i)=>{
+        const f=Math.max(0,Math.min(1,t*1.34-dx/195)), endX=tx+(i*37%54)-24, endY=ty+(i%5);
+        ctx.fillStyle=i%3?'#ac8455':'#776044';ctx.globalAlpha=(1-t*t)*.86;
+        ctx.fillRect(x+dx+(endX-x-dx)*f, y+dy+(endY-y-dy)*f-Math.sin(f*Math.PI)*(14+i%28),1.5,1.5);
+      });
+      if(t<1) dustFrame=requestAnimationFrame(drift);else layer.remove();
+    }
+    dustFrame=requestAnimationFrame(drift);
+  }
+  function sceneTurn(direction) {
+    if (!availableScenes || continuous) { turnPage(chapter+direction); return; }
+    const next=scenePosition+direction;
+    if(next<0 || next>=availableScenes.length) { turnPage(chapter+direction); return; }
+    const sable = chapter===2 && scenePosition===0 && direction===1 ? $('chapter-page').querySelector('[data-gloss="sable"]')?.getBoundingClientRect() : null;
+    scenePosition=next;remember(chapter,next);
+    renderChapterPage();$('chapter-surface').scrollTop=0;
+    showDust(sable);
+  }
+  pageMode.addEventListener('click',()=>{
+    if(!availableScenes)return;
+    if(continuous){
+      const top=$('chapter-surface').getBoundingClientRect().top;
+      const first=[...$('chapter-page').querySelectorAll('.original-line')].find(el=>el.getBoundingClientRect().bottom>top);
+      const para=Number(first?.dataset.paragraph || 1);
+      scenePosition=availableScenes.findIndex(row=>row[0]>=para);
+      remember(chapter,scenePosition);
+    }
+    continuous=!continuous;remember('continuous',continuous?1:0);
+    renderChapterPage();$('chapter-surface').scrollTop=0;
+    if(continuous && scenePosition>0){
+      const first=availableScenes[scenePosition-1][0]+1;
+      $('chapter-page').querySelector('[data-paragraph="'+first+'"]')?.scrollIntoView({block:'start'});
+    }
+  });
+  dialog.addEventListener('keydown',event=>{
+    if(!availableScenes || continuous || event.altKey || event.metaKey || event.ctrlKey || event.shiftKey || event.target.matches('input,textarea,select') || window.getSelection()?.toString()) return;
+    if(event.key==='ArrowRight' || event.key==='ArrowLeft'){
+      event.preventDefault();sceneTurn(event.key==='ArrowRight'?1:-1);
+    }
+  });
+  $('chapter-page').addEventListener('click', event => {
+    const word = event.target.closest('[data-gloss]');
+    if (!word) return;
+    const note = $('word-note');
+    note.querySelector('strong').textContent = word.textContent;
+    note.querySelector('span').textContent = PrinceTableaux.glosses[word.dataset.gloss];
+    note.hidden = false;
+  });
+  $('word-note').querySelector('button').onclick=()=>{ $('word-note').hidden=true; };
   function renderChapterPage() {
     const page = $('chapter-page');
-    page.replaceChildren();
+    cancelEffects();page.replaceChildren();
     const add = (tag, value, parent = page) => {
       const el = document.createElement(tag);
       el.textContent = value;
@@ -189,14 +319,49 @@
     };
     $('remove-book').hidden = !personalBook;
     const book = personalBook || onlineBook;
-    if (book) {
-      add('p', personalBook ? '法语原文 · 我的版本' : '法语原文').className = 'text-kind';
-      for (const paragraph of book[chapter - 1]) {
-        const el = add('p', paragraph);
-        el.className = 'original-line';
-        el.lang = 'fr';
+    const sequence = PrinceTableaux.chapters[chapter];
+    availableScenes = !personalBook && sequence && book?.[chapter-1]?.length===sequence.at(-1)[0] ? sequence : null;
+    const staged=Boolean(availableScenes && !continuous);
+    const margin=$('margin-drawing'), plate=$('folio-plate');
+    pageMode.hidden=!availableScenes;pageMode.textContent=staged?'连续阅读':'分幕阅读';
+    dialog.classList.toggle('staged',staged); margin.hidden=!staged;
+    const row=staged ? availableScenes[scenePosition] : null;
+    const start=staged && scenePosition ? availableScenes[scenePosition-1][0] : 0;
+    const end=staged ? row[0] : book?.[chapter-1]?.length;
+    $('prev').textContent=staged && scenePosition>0 ? '← 上一幕' : '← 上一章';
+    $('next').textContent=staged && scenePosition<availableScenes.length-1 ? '继续 ✧' : '下一章 →';
+    $('reader-page').textContent=staged ? '第 '+chapter+' 章 · '+(scenePosition+1)+' / '+availableScenes.length+' 幕' : roman(chapter)+'　/　XXVII';
+    $('reader-page').setAttribute('aria-label',staged ? $('reader-page').textContent : '第 '+chapter+' 章，共 27 章');
+    if(staged){
+      const [,fr,zh,motif]=row;
+      updateTableauPlate(motif);
+      $('reader-label').textContent='Chapitre '+roman(chapter)+' · Tableau '+roman(scenePosition+1);
+      $('reader-heading').textContent=fr;$('reader-zh').textContent=zh;
+      const moving = !quietView && !motionPreference.matches;
+      stopDrawing=PrinceTableaux.illustrate(margin,motif,moving);
+      const ornament = $('reader-label');
+      ornament.getAnimations?.().forEach(effect=>effect.cancel());
+      if (moving && typeof ornament.animate === 'function') {
+        ornament.animate([{color:'#865b59'},{color:'#b18a57',offset:.42},{color:'#865b59'}], {duration:700});
       }
-      if (!personalBook) {
+    } else {
+      delete plate.dataset.motif;
+      $('reader-label').textContent='Chapitre '+roman(chapter);
+      $('reader-heading').textContent=chapters[chapter-1][0];$('reader-zh').textContent=chapters[chapter-1][1];
+      if(availableScenes || personalBook) {
+        const base=plates[chapter>=24 ? 0 : routes.findIndex(r=>r[2]<=chapter&&r[3]>=chapter)];
+        plate.dataset.scene=base.file;$('plate-image').src='petit-prince-plate-'+base.file+'.webp';
+        $('plate-image').alt=base.alt;$('plate-fr').textContent=base.fr;$('plate-zh').textContent=base.zh;
+      }
+    }
+    if (book) {
+      add('p', personalBook ? '法语原文 · 我的版本' : '法语原文',page).className='text-kind';
+      for (let i=start;i<end;i++) {
+        const el=add('p','');el.className='original-line';el.lang='fr';el.dataset.paragraph=i+1;
+        if(availableScenes) PrinceTableaux.typeset(el,book[chapter-1][i]);
+        else el.textContent=book[chapter-1][i];
+      }
+      if (!personalBook && (!staged || scenePosition===availableScenes.length-1)) {
         const credit = add('p', 'Antoine de Saint-Exupéry · ');
         credit.className = 'source-credit';
         const source = add('a', '法文转写来源 ↗', credit);
@@ -219,6 +384,7 @@
         original.rel = 'noopener';
       }
     }
+    if(staged && scenePosition<availableScenes.length-1) return;
     const guide = add('details', '');
     add('summary', '本章导读与中文', guide);
     const [fr, zh] = PrinceNotes[chapter - 1];
@@ -235,7 +401,7 @@
   $('remove-book').addEventListener('click',()=>{PrinceLocalBook.clear();personalBook=null;editionError=false;showChapter();$('chapter-surface').scrollTop=0;$('import-status').textContent='已移除导入的版本。';});
   function closeReader() {
     if(!dialog.open)return;
-    dialog.close();$('chapter-page').replaceChildren();
+    cancelEffects();dialog.close();$('chapter-page').replaceChildren();
     if(opener?.isConnected)opener.focus({preventScroll:true});
     else routeList.querySelector('[aria-pressed="true"]').focus({preventScroll:true});
   }
@@ -257,7 +423,7 @@
   dialog.addEventListener('cancel',e=>{e.preventDefault();leaveReader();});
   dialog.addEventListener('click',e=>{if(e.target===dialog){const rect=dialog.getBoundingClientRect();if(e.clientX<rect.left||e.clientX>rect.right||e.clientY<rect.top||e.clientY>rect.bottom)leaveReader();}});
   $('hint-toggle').addEventListener('click',()=>{const hint=$('reader-hint');hint.hidden=!hint.hidden;$('hint-toggle').setAttribute('aria-expanded',String(!hint.hidden));$('hint-toggle').textContent=hint.hidden?'章节旁注 ＋':'收起旁注 −';});
-  $('prev').addEventListener('click',()=>turnPage(chapter-1));$('next').addEventListener('click',()=>turnPage(chapter+1));
+  $('prev').addEventListener('click',()=>sceneTurn(-1));$('next').addEventListener('click',()=>sceneTurn(1));
   const payload=(scene,sample)=>({model_id:'eleven_v3',inputs:(sample?scene.lines.slice(...scene.sample):scene.lines).map(([role,text])=>({voice_id:voices[role].id,text}))});
   function selectScene(i) {
     currentScene=i;const scene=scenes[i];

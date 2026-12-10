@@ -4,8 +4,8 @@
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="theme-color" content="#142027"><meta name="description" content="读圣埃克苏佩里的《小王子》。沿四段航线翻阅法语原著，打开章节旁注，走进广播剧导演的排演现场。">
 <title>小王子 · Le Petit Prince｜词间读书</title>
-<link rel="icon" href="favicon.svg"><link rel="stylesheet" href="petit-prince.css?v=folio3">
-<script defer src="petit-prince-data.js"></script><script defer src="petit-prince-reader.js?v=texte1"></script><script defer src="petit-prince.js?v=texte1"></script>
+<link rel="icon" href="favicon.svg"><link rel="stylesheet" href="petit-prince.css?v=tableaux1">
+<script defer src="petit-prince-data.js"></script><script defer src="petit-prince-reader.js?v=texte1"></script><script defer src="petit-prince-scenes.js?v=1"></script><script defer src="petit-prince.js?v=tableaux1"></script>
 </head>
 <body>
 <a class="skip" href="#atlas">跳到章节目录</a>
@@ -31,6 +31,7 @@
   <header class="folio-bar">
     <span class="folio-book" lang="fr"><span aria-hidden="true">✧</span> Le Petit Prince</span>
     <div class="folio-controls">
+      <button id="tableau-mode" type="button" hidden>连续阅读</button>
       <button id="focus-view" type="button" aria-pressed="false" aria-label="专注阅读"><span aria-hidden="true">◐</span> 专注阅读</button>
       <button type="button" data-close aria-label="关闭阅读器">合上书 <span aria-hidden="true">×</span></button>
     </div>
@@ -49,6 +50,7 @@
             <p id="reader-label" lang="fr"></p><h2 id="reader-heading" lang="fr"></h2><p id="reader-zh"></p>
             <div class="chapter-rule" aria-hidden="true"><span>✧</span></div>
           </header>
+          <canvas id="margin-drawing" aria-hidden="true" hidden></canvas>
           <article id="chapter-page"></article>
           <div class="reader-tools"><button id="hint-toggle" aria-expanded="false" aria-controls="reader-hint">章节旁注 ＋</button><a id="original" target="_blank" rel="noopener">原版插图本 ↗</a></div>
           <aside id="reader-hint" class="hint" hidden><p id="hint-fr" lang="fr"></p><p id="hint-zh"></p></aside>
@@ -58,7 +60,8 @@
       </div>
     </div>
   </div>
-  <nav class="reader-bottom" aria-label="章节翻页"><button id="prev">← 上一章</button><span id="reader-page"></span><button id="next">下一章 →</button></nav>
+  <div id="word-note" role="status" hidden><strong lang="fr"></strong><span></span><button type="button" aria-label="收起词义">×</button></div>
+  <nav class="reader-bottom" aria-label="章节翻页"><button id="prev">← 上一章</button><span id="reader-page" aria-live="polite" aria-atomic="true"></span><button id="next">下一章 →</button></nav>
 </dialog>
 <noscript><p>请启用 JavaScript 以使用互动目录。<a href="https://www.ebooksgratuits.com/html/st_exupery_le_petit_prince.html">直接阅读法语原著</a></p></noscript>
 </body></html>
