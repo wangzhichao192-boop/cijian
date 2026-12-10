@@ -338,6 +338,13 @@
       $('reader-label').textContent='Chapitre '+roman(chapter)+' · Tableau '+roman(scenePosition+1);
       $('reader-heading').textContent=fr;$('reader-zh').textContent=zh;
       const moving = !quietView && !motionPreference.matches;
+      const edge = dialog.querySelector('.edge-life');
+      edge.dataset.margin = chapter===2 ? 'desert' : 'rose';
+      edge.getAnimations?.().forEach(effect=>effect.cancel());
+      if (moving && typeof edge.animate === 'function') {
+        const rise = chapter===2 ? -5 : 4;
+        edge.animate([{opacity:.2,transform:'translateY('+rise+'px)'},{opacity:1,offset:.55},{opacity:1,transform:'none'}],{duration:820,easing:'ease-out'});
+      }
       stopDrawing=PrinceTableaux.illustrate(margin,motif,moving);
       const ornament = $('reader-label');
       ornament.getAnimations?.().forEach(effect=>effect.cancel());

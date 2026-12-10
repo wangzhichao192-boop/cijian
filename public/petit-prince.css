@@ -124,8 +124,9 @@ body:has(#reader[open]){overflow:hidden}
 .quiet-folio.staged .chapter-title{margin-bottom:23px}
 @media(max-width:740px){
   .staged .folio-measure{padding-top:16px}
+  #reader.staged .reader-bottom button{min-height:44px}
   .staged .folio-plate{height:clamp(116px,20dvh,163px)}
-  .staged .folio-plate[data-scene=closed] img,.staged .folio-plate[data-scene=open] img{object-position:50% 60%}
+  .staged .folio-plate[data-scene=closed] img,.staged .folio-plate[data-scene=open] img{object-position:50% 34%}
   #margin-drawing{width:150px;margin:0 auto 2px}
   .folio-bar{gap:4px}.folio-controls{gap:0}.folio-book{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-width:0}
   .folio-controls{flex-shrink:0}.folio-controls button{min-height:44px}
@@ -139,3 +140,16 @@ body:has(#reader[open]){overflow:hidden}
 .star-flight{position:absolute;z-index:2;top:29%;left:12%;width:68px;height:1px;transform-origin:100% 50%;pointer-events:none;background:linear-gradient(90deg,transparent,#ffdd9b)}
 .star-flight::after{content:'';position:absolute;right:-1px;top:-1px;width:3px;height:3px;border-radius:50%;background:#fff3ce;box-shadow:0 0 6px #ffe0a2}
 @media(prefers-reduced-motion:reduce){.star-flight,.scene-dust{display:none!important}}
+
+/* A small movement on the outside edge leaves the text column still. */
+.edge-life{display:none;position:absolute;pointer-events:none;right:10px;top:128px;width:12px;height:68px}
+.staged .edge-life{display:block}
+.edge-life i{display:block;position:absolute;right:1px;top:13px}
+[data-margin=desert] i{width:2px;height:3px;border-radius:70%;background:#b99871;transform:rotate(27deg)}
+[data-margin=desert] i:nth-child(2){right:4px;top:20px;opacity:.7}
+[data-margin=desert] i:nth-child(3){right:2px;top:28px;opacity:.48}
+[data-margin=rose] i{width:5px;height:8px;border:1px solid #b3939b;border-radius:85% 12% 80% 16%;transform:rotate(17deg)}
+[data-margin=rose] i:nth-child(2){right:5px;top:24px;width:4px;height:6px;transform:rotate(-32deg);opacity:.72}
+[data-margin=rose] i:nth-child(3){right:2px;top:32px;width:2px;height:3px;opacity:.4}
+.quiet-folio.staged .edge-life{display:none}
+@media(max-width:740px){.edge-life{right:7px;top:82px}.staged .folio-plate[data-scene=night] img{object-position:50% 82%}}
