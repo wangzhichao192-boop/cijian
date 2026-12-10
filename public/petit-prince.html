@@ -5,7 +5,7 @@
 <meta name="theme-color" content="#142027"><meta name="description" content="读圣埃克苏佩里的《小王子》。沿四段航线翻阅法语原著，打开章节旁注，走进广播剧导演的排演现场。">
 <title>小王子 · Le Petit Prince｜词间读书</title>
 <link rel="icon" href="favicon.svg"><link rel="stylesheet" href="petit-prince.css?v=folio3">
-<script defer src="petit-prince-data.js"></script><script defer src="petit-prince-reader.js"></script><script defer src="petit-prince.js?v=folio3"></script>
+<script defer src="petit-prince-data.js"></script><script defer src="petit-prince-reader.js?v=texte1"></script><script defer src="petit-prince.js?v=texte1"></script>
 </head>
 <body>
 <a class="skip" href="#atlas">跳到章节目录</a>
@@ -50,9 +50,9 @@
             <div class="chapter-rule" aria-hidden="true"><span>✧</span></div>
           </header>
           <article id="chapter-page"></article>
-          <div class="reader-tools"><button id="hint-toggle" aria-expanded="false" aria-controls="reader-hint">读前旁注 ＋</button><a id="original" target="_blank" rel="noopener">法语原版出处 ↗</a></div>
+          <div class="reader-tools"><button id="hint-toggle" aria-expanded="false" aria-controls="reader-hint">章节旁注 ＋</button><a id="original" target="_blank" rel="noopener">原版插图本 ↗</a></div>
           <aside id="reader-hint" class="hint" hidden><p id="hint-fr" lang="fr"></p><p id="hint-zh"></p></aside>
-          <details id="import-box"><summary>在本页读我的法语电子文本</summary><p>选择有 27 个章标题的 TXT 或 HTML（也可选原版网页的本地 HTML）。载入后在这里排版、翻章，仅保存在此浏览器。</p><label for="book-file">选择本机文件</label><input id="book-file" type="file" accept=".txt,.html,.htm"><button type="button" id="remove-book" class="minor" hidden>移除此书的本机正文</button></details>
+          <details id="import-box"><summary>使用我自己的电子文本</summary><p>也可换成自己的法语版本。选择含 27 个章标题的 TXT 或 HTML，导入的内容仅保存在此浏览器。</p><label for="book-file">选择本机文件</label><input id="book-file" type="file" accept=".txt,.html,.htm"><button type="button" id="remove-book" class="minor" hidden>移除此书的本机正文</button></details>
           <p id="import-status" role="status"></p>
         </div>
       </div>

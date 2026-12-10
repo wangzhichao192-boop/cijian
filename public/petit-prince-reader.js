@@ -66,3 +66,69 @@ const PrinceLocalBook = (() => {
   function clear(){try{localStorage.removeItem(key);}catch{}}
   return {read,loadFile,clear};
 })();
+
+// The source edition separates paragraphs with blank lines and dialogue with hyphens.
+const PrinceOnlineBook = (() => {
+  const revision = '21309b5ccfab8ead56e767b11be36f7c3fa95cf2';
+  const project = 'jwackito/littleprince_dataset';
+  const file = 'french/lepetitprince.txt';
+  const source = 'https://github.com/' + project + '/blob/' + revision + '/' + file;
+  const cacheKey = 'cijian.petit-prince.edition.v1.' + revision;
+  const urls = [
+    'https://cdn.jsdelivr.net/gh/' + project + '@' + revision + '/' + file,
+    'https://raw.githubusercontent.com/' + project + '/' + revision + '/' + file,
+  ];
+  const headings = 'I II III IV V VI VII VIII IX X XI XII XIII XIV XV XVI XVII XVIII XIX XX XXI XXII XXIII XXIV XXV XXVI XXVII'.split(' ');
+  function parse(raw) {
+    const chapters = [];
+    let chapter;
+    for (const block of raw.replace(/\r/g, '').split(/\n[ \t]*\n/)) {
+      let lines = [];
+      const finishParagraph = () => {
+        if (lines.length && chapter) chapter.push(lines.join(' '));
+        lines = [];
+      };
+      for (const line of block.split('\n').map(s => s.trim())) {
+        if (!line || /^_{3,}$/.test(line) || line === 'FIN') continue;
+        const heading = /^CHAPITRE ([IVX]+)$/.exec(line);
+        if (heading) {
+          finishParagraph();
+          if (heading[1] !== headings[chapters.length]) throw Error('Unexpected chapter heading');
+          chapter = [];
+          chapters.push(chapter);
+        } else if (chapter) {
+          if (/^[-–—]\s/.test(line)) finishParagraph();
+          lines.push(line);
+        }
+      }
+      finishParagraph();
+    }
+    if (chapters.length !== headings.length || chapters.some(ps => ps.join(' ').length < 300))
+      throw Error('Incomplete French edition');
+    return chapters;
+  }
+  function cached() {
+    try {
+      const raw = localStorage.getItem(cacheKey);
+      return raw ? parse(raw) : null;
+    } catch { return null; }
+  }
+  async function load() {
+    for (const url of urls) {
+      const controller = new AbortController();
+      const timer = setTimeout(() => controller.abort(), 6500);
+      try {
+        const response = await fetch(url, {signal:controller.signal, credentials:'omit', referrerPolicy:'no-referrer'});
+        if (!response.ok) continue;
+        const raw = await response.text();
+        const book = parse(raw);
+        try { localStorage.setItem(cacheKey, raw); } catch {}
+        return book;
+      } catch {
+        // A reader can still use the other host when the first one is unavailable.
+      } finally { clearTimeout(timer); }
+    }
+    throw Error('法语原文暂时未能载入。');
+  }
+  return {source, cached, load};
+})();

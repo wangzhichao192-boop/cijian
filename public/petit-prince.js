@@ -67,6 +67,9 @@
   }
   let currentScene = 0;
   let personalBook = PrinceLocalBook.read();
+  let onlineBook;
+  let editionRequest;
+  let editionError = false;
   let opener = null;
   let returnHash = '#atlas';
   function updateStart() {
@@ -153,40 +156,83 @@
     $('reader-label').textContent='Chapitre '+roman(n);
     $('reader-zh').textContent=zh;
     $('reader-heading').textContent=title;$('reader-heading').lang='fr';$('hint-fr').textContent=question;$('hint-zh').textContent=hint;
-    $('reader-hint').hidden=true;$('hint-toggle').setAttribute('aria-expanded','false');$('hint-toggle').textContent='读前旁注 ＋';
+    $('reader-hint').hidden=true;$('hint-toggle').setAttribute('aria-expanded','false');$('hint-toggle').textContent='章节旁注 ＋';
     const url=edition+'#_Toc'+(214655239+n);
     $('original').href=url;$('reader-page').textContent=roman(n)+'　/　XXVII';
     $('reader-page').setAttribute('aria-label','第 '+n+' 章，共 27 章');
     $('prev').disabled=n===1;$('next').disabled=n===chapters.length;
     $('import-box').open=false;$('import-status').textContent='';
+    showChapter();
+    $('chapter-surface').scrollTop=0;
+  }
+  function showChapter() {
+    if (onlineBook === undefined && !personalBook) onlineBook = PrinceOnlineBook.cached();
     renderChapterPage();
+    if (personalBook || onlineBook || editionRequest || editionError) return;
+    editionRequest = PrinceOnlineBook.load().then(book => {
+      onlineBook = book;
+    }).catch(() => {
+      editionError = true;
+    }).finally(() => {
+      editionRequest = null;
+      if (dialog.open && !personalBook) renderChapterPage();
+    });
   }
   function renderChapterPage() {
-    const page=$('chapter-page');page.replaceChildren();
-    const text=(tag,value,cls,lang)=>{const e=document.createElement(tag);e.textContent=value;if(cls)e.className=cls;if(lang)e.lang=lang;page.append(e);return e;};
-    $('remove-book').hidden=!personalBook;
-    if(personalBook) {
-      text('p','本机法语原文','text-kind');
-      personalBook[chapter-1].forEach(p=>text('p',p,'original-line','fr'));
+    const page = $('chapter-page');
+    page.replaceChildren();
+    const add = (tag, value, parent = page) => {
+      const el = document.createElement(tag);
+      el.textContent = value;
+      parent.append(el);
+      return el;
+    };
+    $('remove-book').hidden = !personalBook;
+    const book = personalBook || onlineBook;
+    if (book) {
+      add('p', personalBook ? '法语原文 · 我的版本' : '法语原文').className = 'text-kind';
+      for (const paragraph of book[chapter - 1]) {
+        const el = add('p', paragraph);
+        el.className = 'original-line';
+        el.lang = 'fr';
+      }
+      if (!personalBook) {
+        const credit = add('p', 'Antoine de Saint-Exupéry · ');
+        credit.className = 'source-credit';
+        const source = add('a', '法文转写来源 ↗', credit);
+        source.href = PrinceOnlineBook.source;
+        source.target = '_blank';
+        source.rel = 'noopener';
+      }
     } else {
-      text('p','词间原创导读','text-kind');
-      const [fr,zh]=PrinceNotes[chapter-1];text('p',fr,'note-lead','fr');
-      const tr=document.createElement('details');const summary=document.createElement('summary');summary.textContent='展开中文';tr.append(summary);
-      const p=document.createElement('p');p.textContent=zh;tr.append(p);page.append(tr);
-      const go=document.createElement('a');go.className='source-cta';go.href=$('original').href;go.target='_blank';go.rel='noopener';
-      go.textContent='阅读第 '+chapter+' 章法语原著 ↗';page.append(go);
-      text('p','原版插图本 · Ebooks libres et gratuits · 在新标签页打开','source-credit');
+      const status = add('p', editionError ? '法语原文暂时未能载入。' : '正在载入法语原文…');
+      status.setAttribute('role', 'status');
+      if (editionError) {
+        const retry = add('button', '重新载入正文');
+        retry.type = 'button';
+        retry.className = 'minor';
+        retry.onclick = () => { editionError = false; showChapter(); };
+        const original = add('a', '打开原版插图本 ↗');
+        original.className = 'minor';
+        original.href = $('original').href;
+        original.target = '_blank';
+        original.rel = 'noopener';
+      }
     }
-    $('chapter-surface').scrollTop=0;
+    const guide = add('details', '');
+    add('summary', '本章导读与中文', guide);
+    const [fr, zh] = PrinceNotes[chapter - 1];
+    add('p', fr, guide).lang = 'fr';
+    add('p', zh, guide).lang = 'zh-CN';
   }
   $('book-file').addEventListener('change',async event=>{
     const file=event.target.files[0];if(!file)return;
-    try {const result=await PrinceLocalBook.loadFile(file);personalBook=result.book;renderChapterPage();$('import-box').open=false;
+    try {const result=await PrinceLocalBook.loadFile(file);personalBook=result.book;showChapter();$('chapter-surface').scrollTop=0;$('import-box').open=false;
       $('import-status').textContent=result.persisted?'已载入 27 章，保存在本机。':'已载入 27 章，当前浏览器只能在本次打开期间保留。';}
     catch(error){$('import-status').textContent=error.message;}
     finally{event.target.value='';}
   });
-  $('remove-book').addEventListener('click',()=>{PrinceLocalBook.clear();personalBook=null;renderChapterPage();$('import-status').textContent='已移除本站保存的正文。';});
+  $('remove-book').addEventListener('click',()=>{PrinceLocalBook.clear();personalBook=null;editionError=false;showChapter();$('chapter-surface').scrollTop=0;$('import-status').textContent='已移除导入的版本。';});
   function closeReader() {
     if(!dialog.open)return;
     dialog.close();$('chapter-page').replaceChildren();
@@ -210,7 +256,7 @@
   dialog.querySelector('[data-close]').addEventListener('click',leaveReader);
   dialog.addEventListener('cancel',e=>{e.preventDefault();leaveReader();});
   dialog.addEventListener('click',e=>{if(e.target===dialog){const rect=dialog.getBoundingClientRect();if(e.clientX<rect.left||e.clientX>rect.right||e.clientY<rect.top||e.clientY>rect.bottom)leaveReader();}});
-  $('hint-toggle').addEventListener('click',()=>{const hint=$('reader-hint');hint.hidden=!hint.hidden;$('hint-toggle').setAttribute('aria-expanded',String(!hint.hidden));$('hint-toggle').textContent=hint.hidden?'读前旁注 ＋':'收起旁注 −';});
+  $('hint-toggle').addEventListener('click',()=>{const hint=$('reader-hint');hint.hidden=!hint.hidden;$('hint-toggle').setAttribute('aria-expanded',String(!hint.hidden));$('hint-toggle').textContent=hint.hidden?'章节旁注 ＋':'收起旁注 −';});
   $('prev').addEventListener('click',()=>turnPage(chapter-1));$('next').addEventListener('click',()=>turnPage(chapter+1));
   const payload=(scene,sample)=>({model_id:'eleven_v3',inputs:(sample?scene.lines.slice(...scene.sample):scene.lines).map(([role,text])=>({voice_id:voices[role].id,text}))});
   function selectScene(i) {
