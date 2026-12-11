@@ -5,7 +5,8 @@
 <meta name="theme-color" content="#142027"><meta name="description" content="读圣埃克苏佩里的《小王子》。沿四段航线翻阅法语原著，打开章节旁注，走进广播剧导演的排演现场。">
 <title>小王子 · Le Petit Prince｜词间读书</title>
 <link rel="icon" href="favicon.svg"><link rel="stylesheet" href="petit-prince.css?v=tableaux3">
-<script defer src="petit-prince-data.js"></script><script defer src="petit-prince-reader.js?v=texte1"></script><script defer src="petit-prince-scenes.js?v=1"></script><script defer src="petit-prince.js?v=tableaux2"></script>
+<script defer src="petit-prince-data.js"></script><script defer src="petit-prince-reader.js?v=texte1"></script><script defer src="petit-prince-scenes.js?v=1"></script><script defer src="prince-film.js?v=1"></script><script defer src="petit-prince.js?v=theatre1"></script>
+<link rel="stylesheet" href="prince-film.css?v=1">
 </head>
 <body>
 <a class="skip" href="#atlas">跳到章节目录</a>
@@ -63,6 +64,27 @@
   </div>
   <div id="word-note" role="status" hidden><strong lang="fr"></strong><span></span><button type="button" aria-label="收起词义">×</button></div>
   <nav class="reader-bottom" aria-label="章节翻页"><button id="prev">← 上一章</button><span id="reader-page" aria-live="polite" aria-atomic="true"></span><button id="next">下一章 →</button></nav>
+<section id="desert-stage" aria-label="第二章逐句剧场" hidden>
+  <div class="film-back" aria-hidden="true"><div class="film-picture"></div><div class="film-picture"></div></div>
+  <div class="film-wash" aria-hidden="true"></div><canvas id="desert-air" aria-hidden="true"></canvas>
+  <header class="film-top">
+    <span class="film-signature" lang="fr">Le Petit Prince</span>
+    <div class="film-top-controls"><button id="film-motion" type="button" aria-pressed="false">静止画面</button><button id="film-whole" type="button">整章阅读</button><button id="film-close" aria-label="合上书" type="button">×</button></div>
+  </header>
+  <div class="film-copy" id="film-copy">
+    <div class="film-typesetting">
+      <div class="film-chapter"><span aria-hidden="true">✦</span><span lang="fr">Chapitre II</span><span class="film-dash"></span><span id="film-scene-zh"></span></div>
+      <h2 id="film-title" lang="fr"></h2>
+      <div id="film-line-box"><p id="film-line" aria-live="polite" aria-atomic="true" lang="fr"></p></div>
+    </div>
+  </div>
+  <div class="film-miniature" aria-hidden="true"><canvas id="desert-sketch"></canvas></div>
+  <aside id="film-gloss" hidden><b lang="fr"></b><span></span><button type="button" aria-label="收起词义">×</button></aside>
+  <nav class="film-dock" aria-label="逐句播放">
+    <div class="film-finder"><span id="film-count"></span><div id="film-marks" aria-label="九幕目录"></div></div>
+    <div class="film-transport"><button id="film-prev" aria-label="上一句" type="button">←</button><button id="film-play" type="button" aria-pressed="false">▷ 连续播放</button><button id="film-next" type="button">下一句 <span aria-hidden="true">→</span></button></div>
+  </nav>
+</section>
 </dialog>
 <noscript><p>请启用 JavaScript 以使用互动目录。<a href="https://www.ebooksgratuits.com/html/st_exupery_le_petit_prince.html">直接阅读法语原著</a></p></noscript>
 </body></html>

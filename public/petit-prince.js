@@ -181,7 +181,7 @@
     const saved = Number(recall(n));
     const count = PrinceTableaux.chapters[n]?.length || 0;
     scenePosition = Number.isInteger(saved) && saved >= 0 && saved < count ? saved : 0;
-    continuous = recall('continuous') === '1';
+    continuous = n===2 ? false : recall('continuous') === '1';
     try{localStorage.setItem(prefix,String(n));}catch{}
     const routeIndex=routes.findIndex(r=>r[2]<=n&&r[3]>=n);
     updateStart();selectRoute(routeIndex);
@@ -279,6 +279,11 @@
   }
   pageMode.addEventListener('click',()=>{
     if(!availableScenes)return;
+    if(chapter===2 && continuous) {
+      const visible=[...$('chapter-page').querySelectorAll('.original-line')].find(el=>el.getBoundingClientRect().bottom>$('chapter-surface').getBoundingClientRect().top);
+      film?.bookmarkParagraph(Number(visible?.dataset.paragraph || 1));
+      continuous=false;renderChapterPage();return;
+    }
     if(continuous){
       const top=$('chapter-surface').getBoundingClientRect().top;
       const first=[...$('chapter-page').querySelectorAll('.original-line')].find(el=>el.getBoundingClientRect().bottom>top);
@@ -294,7 +299,7 @@
     }
   });
   dialog.addEventListener('keydown',event=>{
-    if(!availableScenes || continuous || event.altKey || event.metaKey || event.ctrlKey || event.shiftKey || event.target.matches('input,textarea,select') || window.getSelection()?.toString()) return;
+    if(dialog.classList.contains('prince-cinema') || !availableScenes || continuous || event.altKey || event.metaKey || event.ctrlKey || event.shiftKey || event.target.matches('input,textarea,select') || window.getSelection()?.toString()) return;
     if(event.key==='ArrowRight' || event.key==='ArrowLeft'){
       event.preventDefault();sceneTurn(event.key==='ArrowRight'?1:-1);
     }
@@ -308,6 +313,7 @@
     note.hidden = false;
   });
   $('word-note').querySelector('button').onclick=()=>{ $('word-note').hidden=true; };
+  let film;
   function renderChapterPage() {
     const page = $('chapter-page');
     cancelEffects();page.replaceChildren();
@@ -321,9 +327,26 @@
     const book = personalBook || onlineBook;
     const sequence = PrinceTableaux.chapters[chapter];
     availableScenes = !personalBook && sequence && book?.[chapter-1]?.length===sequence.at(-1)[0] ? sequence : null;
+    if(chapter===2 && availableScenes && !continuous) {
+      if(!film) film=PrinceDesert.create({
+        root:$('desert-stage'), dialog, scenes:availableScenes, recall, remember,
+        close:leaveReader, finish:()=>turnPage(3),
+        readWhole(paragraph) {
+          continuous=true;
+          renderChapterPage();
+          page.querySelector('[data-paragraph="'+paragraph+'"]')?.scrollIntoView({block:'start'});
+          pageMode.focus({preventScroll:true});
+        }
+      });
+      dialog.classList.remove('staged');
+      film.open(book[1], scenePosition);
+      return;
+    }
+    film?.hide();
     const staged=Boolean(availableScenes && !continuous);
     const margin=$('margin-drawing'), plate=$('folio-plate');
     pageMode.hidden=!availableScenes;pageMode.textContent=staged?'连续阅读':'分幕阅读';
+    if(chapter===2 && availableScenes) pageMode.textContent='逐句剧场';
     dialog.classList.toggle('staged',staged); margin.hidden=!staged;
     const row=staged ? availableScenes[scenePosition] : null;
     const start=staged && scenePosition ? availableScenes[scenePosition-1][0] : 0;
@@ -408,7 +431,7 @@
   $('remove-book').addEventListener('click',()=>{PrinceLocalBook.clear();personalBook=null;editionError=false;showChapter();$('chapter-surface').scrollTop=0;$('import-status').textContent='已移除导入的版本。';});
   function closeReader() {
     if(!dialog.open)return;
-    cancelEffects();dialog.close();$('chapter-page').replaceChildren();
+    film?.hide();cancelEffects();dialog.close();$('chapter-page').replaceChildren();
     if(opener?.isConnected)opener.focus({preventScroll:true});
     else routeList.querySelector('[aria-pressed="true"]').focus({preventScroll:true});
   }
